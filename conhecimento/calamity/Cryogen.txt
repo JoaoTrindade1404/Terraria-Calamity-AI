@@ -1,0 +1,2163 @@
+Cryogen
+Map icon
+Statistics
+Type
+Boss
+Environment
+Snow biome
+–
+Ice biome
+Damage
+0 (Contact)
+69 /
+138
+/
+207
+(Charge)
+46 /
+92
+/
+138
+(Ice Blast, Ice Shard)
+112
+/
+168
+(Ice Bomb)
+Max Life
+25,000 /
+40,000
+/
+76,800
+/
+51,000
+/
+97,920
+Defense
+15 (Phase 1)
+13 (Phase 2)
+10 (Phase 3)
+6 (Phase 4)
+0 (Phase 5 and 6)
+DR
+30% (Phase 1)
+27% (Phase 2)
+21% (Phase 3)
+12% (Phase 4)
+0% (Phase 5 and 6)
+KB
+Resist
+100%
+Inflicts
+debuff
+Chilled
+100% chance
+Debuff duration
+2 seconds (Contact)
+1.5 seconds (Ice Bomb)
+1 second (Ice Blast, Ice Shard)
+Debuff tooltip
+Your movement speed has been reduced
+Inflicts
+debuff
+Frostburn
+100% chance
+Debuff duration
+4 seconds (Contact)
+3 seconds (Ice Bomb)
+2 seconds (Ice Blast, Ice Shard)
+Debuff tooltip
+It's either really hot or really cold. Either way it REALLY hurts
+Immune to
+Resistances
+Cold
+Resistant
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Drops
+Coins
+6
+Item
+(Quantity)
+Rate
+Essence of Eleum
+(8-10 /
+10-12
+)
+100%
+Cryo Stone
+25% /
+33.33%
+Frost Flare
+25% /
+33.33%
+Glacial Embrace
+10%
+At least one of the following 4 weapons will always drop:
+Avalanche
+25% /
+33.33%
+Hoarfrost Bow
+25% /
+33.33%
+Snowstorm Staff
+25% /
+33.33%
+Icebreaker
+25% /
+33.33%
+Greater Healing Potion
+(5-15)
+100%
+Cryogen Mask
+14.29%
+Cryogen Trophy
+10%
+The Archmage (Lore)
+(Always on first kill)
+100%
+Treasure Bag
+(Cryogen)
+•
+Soul of Cryogen
+100%
+Cryogen Relic
+(In
+Master
+or
+Revengeance Mode
+only)
+100%
+/
+100%
+Thank You
+1%
+Sounds
+Hurt
+Killed
+Projectiles
+Phase Transition
+Shield Regenerate
+"The spellwork present in this living seal is inspired, and a tragic homage to every lesson Permafrost taught his student."
+Cryogen
+is a
+Hardmode
+boss
+that can be fought in the
+Snow
+or
+Ice biomes
+which possesses many phases and features a multitude of projectiles.
+Defeating Cryogen for the first time will free the
+Archmage
+, as well as generate
+Cryonic Ore
+in the Ice biome.
+Contents
+1
+Spawn
+2
+Behavior
+2.1
+Attacks
+2.1.1
+Phase 1
+2.1.2
+Phase 2
+2.1.3
+Phase 3
+2.1.4
+Phase 4
+2.1.5
+Phase 5
+2.2
+In Expert Mode
+2.3
+In Revengeance Mode
+2.4
+In Death Mode
+2.5
+During the Boss Rush
+2.6
+On the For the worthy seed
+3
+Summons
+4
+Aftermath
+5
+Notes
+6
+Tips
+7
+Trivia
+8
+History
+Spawn
+[
+edit
+]
+Cryogen does not spawn on its own and requires the player to summon it with a
+Cryo Key
+while in the Snow biome or Ice biome at any time.
+Behavior
+[
+edit
+]
+Cryogen has 5 /
+7
+phases, each of which has its own attack pattern and AI. It will progress through these phases as health lowers.
+Cryogen also spawns with an ice shield which protects it and inflicts contact damage; this shield must be destroyed to directly attack Cryogen and will regenerate 18 /
+12
+/
+9
+seconds after being destroyed.
+Cryogen enrages while the player is not in the Snow or Ice biome, greatly increasing its speed and acceleration. Snow and Ice biomes infected by the
+Corruption
+,
+Crimson
+,
+Hallow
+, or
+Astral Infection
+do not cause Cryogen to enrage.
+Attacks
+[
+edit
+]
+Phase 1
+[
+edit
+]
+Slowly chases and levels with the player.
+Fires an evenly spaced ring of 16
+Ice Blasts
+every 2 seconds.
+Phase 2
+[
+edit
+]
+Transitions at 80 /
+85%
+/
+100%
+health.
+Attempts to fly above the player while continuing to fire bursts of
+Ice Blasts
+.
+The amount of ice blasts is reduced to 12 from this phase onwards.
+After firing 3 bursts of ice blasts, briefly spins in place before charging at the player and firing 2 concentric rings of 10 ice blasts before flying up and resuming its pattern.
+Phase 3
+[
+edit
+]
+Transitions at 60% /
+70%
+/
+80%
+health.
+Slowly chases the player but stays slightly below the player.
+After firing 3 bursts of ice blasts, briefly spins in place before charging at the player and fires 3 concentric rings of 8 ice blasts. Cryogen performs this charge twice before resuming its pattern.
+Phase 4
+[
+edit
+]
+Transitions at 40% /
+55%
+/
+60%
+health.
+Slowly chases the player.
+Loses the ability to regenerate its shield.
+Fires
+Ice Blasts
+at double the frequency.
+Every 5 seconds, Cryogen will teleport somewhere near the player and start attacking again.
+The location it teleports to is surrounded by a cloud of blue dust 2 seconds prior to telegraph its location.
+Phase 5
+[
+edit
+]
+Transitions at 30% /
+45%
+/
+50%
+health.
+Stops firing projectiles for the remainder of the fight.
+Rapidly and loosely accelerates towards the player, charging at them when it gets close.
+Its rotation speed increases when at 5% /
+7.5%
+and even further when at 2.5% /
+5%
+/
+30%
+health.
+In
+Expert Mode
+[
+edit
+]
+Regenerates its shield every 12 seconds instead of 18.
+Every 10 seconds, Cryogen releases a burst of 3
+Ice Bombs
+. After these bombs hit tiles or 5 seconds pass, they explode into a hexagonal burst of
+2
+/
+3
+gravity-affected
+Ice Shards
+.
+This occurs in all of the above phases alongside other attacks.
+Velocity of the ice shards increases with every phase, and the number of ice shards created increases by 1 every 2 phases.
+Ice Bombs are smaller and cannot hurt the player or inflict status effects for the first 2 seconds after they are spawned.
+They also inflict the
+Chilled
+and
+Frostburn
+debuffs
+.
+In
+Revengeance Mode
+[
+edit
+]
+Transitions to Phase 2 at 85% health, Phase 3 at 70%, Phase 4 at 55%, and Phase 5 at 45%.
+Cryogen and its projectiles are slightly faster.
+Gains a new phase when at
+25%
+/
+35%
+health:
+At the start of Phase 6, it slows down and spins for 1.5 seconds before charging at the player.
+Attempts to hover above the player.
+The
+Ice Bomb
+attack no longer occurs every 10 seconds. Instead, a set of ice bombs is spawned every 1.25 seconds while hovering.
+It will also begin spawning 2
+Ice Blasts
+with a weak homing effect at certain intervals.
+After spawning 2 sets of projectiles, it rapidly charges the player 3 times before repeating this pattern. While it will only spawn ice bombs during its dedicated attack, it can spawn homing
+Ice Blasts
+during the ends of its dashes as well.
+When at
+15%
+/
+25%
+health, its appearance will change 1 last time and its charges will each fire three concentric rings of Ice Blasts.
+The outer and center rings have 4 ice blasts, while the center ring has 8.
+In
+Death Mode
+[
+edit
+]
+Transitions to Phase 2 immediately instead of 85%.
+Transitions to Phase 3 at 80% health instead of 70%.
+Transitions to Phase 4 at 60% health instead of 55%.
+Transitions to Phase 5 at 50% health instead of 45%.
+Transitions to Phase 6 at 35% health instead of 25%.
+Transitions to Phase 7 at 25% health instead of 15%.
+Regenerates its shield every 9 seconds instead of 12.
+Cryogen's Shield is 20% smaller and only has 700 health instead of 1400.
+During the
+Boss Rush
+[
+edit
+]
+Releases more
+Ice Blasts
+during the whole fight.
+On the
+For the worthy
+seed
+[
+edit
+]
+Cryogen is 20% smaller.
+Cryogen's Shield automatically gains its 80% size modifier from Death Mode.
+Charges more frequently.
+Summons
+[
+edit
+]
+Cryogen's Shield
+Statistics
+Type
+Flying Enemy
+Damage
+60 /
+120
+/
+180
+(Contact)
+46 /
+92
+/
+138
+(Ice Blast)
+Max Life
+2800 /
+3360
+/
+4200
+/
+5040
+Defense
+0
+DR
+40%
+KB
+Resist
+100%
+Inflicts
+debuff
+Chilled
+100% chance
+Debuff duration
+2 seconds (Contact)
+1 second (Ice Blast)
+Debuff tooltip
+Your movement speed has been reduced
+Inflicts
+debuff
+Frostburn
+100% chance
+Debuff duration
+4 seconds (Contact)
+2 seconds (Ice Blast)
+Debuff tooltip
+It's either really hot or really cold. Either way it REALLY hurts
+Immune to
+Resistances
+Cold
+Resistant
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+Aftermath
+[
+edit
+]
+Upon defeating Cryogen for the first time,
+Cryonic Ore
+will generate in the
+Ice biome
+.
+If at least two
+mechanical bosses
+have been defeated,
+Cryo Slimes
+will begin to spawn in the Ice biome.
+If the
+Archmage
+is not in the player's current world, he will drop alongside Cryogen's loot.
+The
+Rimehound
+enemy's stats are increased and will start dropping
+Essence of Eleum
+.
+Notes
+[
+edit
+]
+While Cryogen is alive, the sky above the player is filled with a waving rainbow aurora effect. Unlike most screen effects from other bosses, it cannot be toggled off by lighting options in the Settings Menu.
+Cryogen's projectiles are colored deep blue during the day and white at night.
+All Ice Shards/Blasts are fired in fixed patterns throughout the fight.
+In the case of Ice Bombs, two spreads of three Ice Shards are fired when they explode, one in each direction parallel to the direction the Ice Bomb was moving.
+Cryogen will not fire projectiles if it does not have a direct line of sight to the player, with the exception of Ice Bombs. All of Cryogen's projectiles are also unable to travel through blocks.
+If Cryogen is close to the player when it enters Phase 5, it will briefly spin in place to give the player time to get away from its dash.
+Tips
+[
+edit
+]
+For more elaborate strategies on defeating Cryogen, including
+weapon
+and
+arena
+recommendations, see
+Guide:Cryogen strategies
+.
+It is easier to see Cryogen's projectiles during the night.
+A wide arena with several levels of platforms can help in dodging Cryogen's attacks.
+Putting a roof of solid blocks above the platforms can help protect you during Cryogen's second phase.
+Be careful: Building platforms too far above the ground could cause the player to exit the Snow biome and enrage Cryogen.
+Moving at a constant speed will cause Cryogen to hover in the same place relative to the player, making it an easy target for ranged weapons.
+Moving slowly enough will cause Cryogen to hover directly above the player, this makes it very easy to hit, but be wary of its ice bombs and it potentially getting up close.
+Avoid getting hit by Cryogen's Ice Blasts at all costs as they will
+freeze
+the player, possibly leading to a swift death.
+Cryogen's final phase is one of its most deadly. If on
+Revengeance
+or
+Death Mode
+, saving
+Rage
+and/or
+Adrenaline
+to quickly finish it off during this phase could be a life-saving decision.
+While Cryogen is fought as the first boss in Hardmode, caution is still advised as the fast speed and many projectiles will make this boss tough for an unprepared player.
+In multiplayer, Cryogen does not despawn when off-screen and moves slowly across the map, allowing players to slowly kill the boss.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for  Cryogen:
+"When Yharim realized that the Archmage had defected, Calamitas was ordered to hunt down and kill her former mentor. After a tearful confrontation, she decided to instead seal him away, and fake his death. The spellwork present in this living seal is inspired, and a tragic homage to every lesson Permafrost taught his student."
+Cryogen's
+theme
+is
+Antarctic Reinforcement
+, which was composed by the artist
+DM DOKURO
+.
+The theme was called "Frostbite" in early production.
+There is a 1% (5% during April Fools' Day) chance that a status message will say "Cryogen is derping out!" when the boss enters Phase 6.
+Originally, this effect was guaranteed to happen.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "Cryogen disappears amidst the biting winds of the blizzard."
+In real life,
+cryogens
+are extremely cold substances used for various industrial and medical purposes.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed health from 40,000 /
+64,000
+/
+76,800
+/
+81,600
+/
+97,920
+to 25,000 /
+40,000
+/
+76,800
+/
+51,000
+/
+97,920
+.
+Buffed Cryogen's Shield's health from 1400 /
+700
+/
+2100
+to 2800 /
+3360
+/
+4200
+/
+5040
+.
+Nerfed contact damage from 90 /
+138
+/
+161
+/
+184
+/
+276
+to 69 /
+138
+/
+207
+, ice blast damage from 52 /
+92
+/
+112
+/
+132
+/
+198
+to 46 /
+92
+/
+138
+, ice rain damage from 60 /
+100
+/
+120
+/
+140
+/
+210
+to 46 /
+92
+/
+138
+, and ice bomb damage from 70 /
+120
+/
+136
+/
+152
+/
+228
+to 56 /
+112
+/
+168
+. Nerfed Cryogen's Shield's damage from 80 /
+120
+/
+138
+/
+156
+/
+240
+to 60 /
+120
+/
+180
+.
+No longer enrages outside the Snow biome.
+Now regenerates its shield at the start of the first 3 phases, instead of it regenerating 12 /
+9
+seconds after being broken.
+Contact damage and Cryogen's Shield no longer inflict Frostburn.
+Ice blasts, ice bombs, and ice shards no longer inflict Chilled.
+Ice bombs no longer inflict Glacial State.
+Faster charge speed, shorter charge delay, and spawning an Ice Golem now occur in For the worthy instead of Legendary Mode.
+Decreased coin drop value from
+40
+to
+6
+.
+No longer drops Frozen Key.
+Soul of Cryogen now only drops in Expert Mode.
+2.0.4.006
+: No longer starts rain in Boss Rush.
+2.0.4.003
+:
+Now only swaps targets on phase transitions or before charges.
+Ice bombs no longer inflict Glacial State if the player is already inflicted with Glacial State.
+2.0.4.002
+:
+Buffed ice blast damage from
+168
+to
+198
+, and ice bomb damage from
+210
+to
+228
+.
+Fixed Cryogen's Shield not properly dealing contact damage when fully opaque.
+2.0.4.001
+:
+Buffed health from 30,000 /
+48,000
+/
+57,600
+/
+72,000
+/
+86,400
+to 40,000 /
+64,000
+/
+76,800
+/
+81,600
+/
+97,920
+.
+Buffed contact damage in Classic Mode from 60 to 90. Changed Cryogen's Shield's damage from 60 /
+120
+/
+130
+/
+158
+/
+216
+to 80 /
+120
+/
+130
+/
+156
+/
+240
+.
+Buffed ice blast damage in Death Mode from
+124
+to
+132
+.
+Now properly scales health in Master Mode. This should result in lower health overall.
+No longer uses a global scaling contact damage formula based on boss velocity.
+No longer deals contact damage while not charging.
+Cryogen's Shield no longer deals contact damage unless it is fully opaque.
+Cryogen's Shield is no longer immune to lifesteal.
+Now slows down and spins for 1.5 seconds before charging at the player at the start of phase 6.
+2.0.3.007
+:
+Ice blasts, ice bombs, and ice rain no longer make sounds on death.
+Fixed Cryogen's Shield despawning due to distance.
+2.0.3.002
+: Cryogen's Shield is now affected by the
+Boss Health Boost Percentage
+configuration option.
+2.0.3.001
+:
+Now displays a shield bar on the vanilla boss health bar when its Shield is active.
+Now drops 8-10 /
+10-12
+Essences of Eleum instead of 4-8 /
+5-9
+.
+2.0.2.002
+:
+Changed Boss Checklist Mod despawn message from "Cryogen drifts away, carried on a freezing wind." to "Cryogen disappears amidst the biting winds of the blizzard."
+It and Cryogen's Shield now properly display vanilla debuff colors and Hunter Potion effects.
+2.0.2.001
+:
+It and all of its projectiles now have a darker blue outline effect.
+Added new sounds.
+2.0.1.002
+: Now immune to Frostbite.
+2.0.0.001
+:
+Decreased how often it can spawn in Ice Bomb projectiles, and decreased how many spawn from 4 to 2.
+Increased how many Ice Bomb shrapnel projectiles are spawned, and decreased how fast they travel.
+1.5.1.003
+: Now drops
+40
+.
+1.5.1.001
+:
+Buffed health from 18,795 /
+30,072
+/
+44,784
+to 30,000 /
+48,000
+/
+57,600
+.
+Buffed contact damage from 50 /
+115
+/
+138
+/
+161
+to 60 /
+138
+/
+161
+/
+184
+.
+Buffed Cryogen's Shield damage from 50 /
+100
+/
+120
+/
+134
+to 60 /
+120
+/
+138
+/
+158
+.
+Buffed Ice Blast damage from 46 /
+80
+/
+96
+/
+108
+to 52 /
+92
+/
+112
+/
+124
+.
+Buffed Ice Bomb damage from 58 /
+100
+/
+120
+/
+132
+to 70 /
+120
+/
+136
+/
+152
+.
+Buffed Ice Rain damage from 52 /
+92
+/
+112
+/
+124
+to 60 /
+100
+/
+120
+/
+132
+.
+No longer spawns Aurora Spirits or Cryocores.
+Halved the base velocity of Ice Bombs and reduced the initial Ice Shards count from 6 to
+2
+/
+3
+. The velocity increases after every phase and amount of Ice Shards increases by 1 every 2 phases. Slightly decreased the velocity of Ice Shards resulting from Ice Bombs in Expert Mode. Decreased the amount of Ice Bombs released from 4 to 3.
+Phase 5 transition now occurs at 30% /
+45%
+/
+50%
+instead of 20% /
+40%
+.
+It and its Shield are now vulnerable to heat debuffs but resistant to cold and sickness debuffs.
+Death Mode changes:
+Transitions into Phase 2 immediately instead of 85%.
+Transitions into Phase 3 at 80% health instead of 70%.
+Transitions into Phase 4 at 60% health instead of 55%.
+Transitions into Phase 5 at 50% health instead of 40%.
+Transitions into Phase 6 at 35% health instead of 25%.
+Transitions into Phase 7 at 25% health instead of 15%.
+Reduced time to spawn Cryogen's Shield from 12 seconds to 9.
+Decreased Cryogen's Shield size by 20% and health from 1400 to 700.
+Cryogen's Shield bursts into 6 blasts instead of 4 when destroyed.
+Now drops Soul of Cryogen regardless of world difficulty.
+Increased Frozen Key drop rate from 20% to 33%, and it now drops directly from the boss.
+Removed Ice Star from Cryogen's
+Boss Checklist
+loot list.
+1.5.0.001
+:
+Buffed health from 17,900 /
+26,300
+/
+42,080
+to 18,795 /
+30,072
+/
+44,184
+.
+Nerfed Boss Rush health from 3,000,000 /
+4,800,000
+to 300,000 /
+480,000
+.
+Nerfed phase 6 defense from 18 to 0.
+No longer immune to any debuffs except Confused, Pearl Aura, Glacial State, and Exo Freeze.
+Overall movement is now more fluid.
+Projectiles now always follow a set pattern in all phases.
+Ice Bomb placement has been adjusted to make it more fair.
+It and its Shield now use a circular hitbox.
+Increased its out of biome enrage velocity by 50%.
+Now drops
+10
+instead of
+12
+.
+No longer drops Frost Cores or Frigid Bars.
+Ice Blasts and Bombs now create less dust.
+1.4.5.006
+: Ice Bomb and Ice Blast projectiles are now more visible during the day.
+1.4.5.004
+:
+Can now always be seen during its last phase and its projectiles are now blue during the day.
+Now enrages when outside of the Snow biome.
+No longer transitions between phases 1-5 at different healths in each difficulty mode. Instead it transitions to phases 2, 3, 4 and 5 at 85%, 70%, 55% and 40% health respectively.
+Updated the health thresholds for transitioning to final phase(s):
+Phase 6 now begins at 15% /
+20%
+/
+25%
+/
+30%
+health, instead of 15% /
+27%
+/
+40%
+.
+Phase 7 now begins at
+10%
+/
+15%
+health, instead of
+15%
+/
+25%
+.
+The first increase to rotation speed now happens at 5% /
+7.5%
+health instead of 10% /
+22.5%
+.
+The second increase to rotation speed now happens at 2.5% /
+5%
+/
+30%
+health instead of 5% /
+20%
+/
+40%
+.
+1.4.5.003
+:
+No longer deals increased contact damage in its final phase.
+Buffed contact damage from 50 /
+90
+/
+112
+/
+128
+to 50 /
+115
+/
+138
+/
+161
+.
+Buffed Cryogen's Shield damage from 50 /
+100
+/
+114
+/
+124
+to 50 /
+100
+/
+120
+/
+134
+.
+Buffed Ice Blast damage from 46 /
+80
+/
+96
+/
+105
+to 46 /
+80
+/
+96
+/
+108
+.
+Buffed Ice Rain damage from 52 /
+92
+/
+110
+/
+121
+to 52 /
+92
+/
+112
+/
+124
+.
+1.4.5.002
+:
+No longer immune to the Life Drain debuff.
+All projectiles now have glowmasks to make them more visible.
+1.4.5.001
+:
+Added an aurora effect above the player during the fight.
+Reduced the amount of ice shards rained in phases 3 and 4 from 15 to 6 and 12 respectively.
+Ice Bombs and Ice Blasts are now fired in evenly-spaced rings.
+No longer immune to Shadowflame or War Cleave.
+1.4.4.004
+: Now forces the rain to stop.
+1.4.4.002
+: No longer drops Souls of Might.
+1.4.4.001
+: Resprited. Previous sprites were
+1.4.3.002
+:
+No longer rains down ice while above the player.
+No longer drops Ice Stars.
+Projectiles now emit light.
+No longer immune to Astral Infection, Celled, Dryad's Bane, or Oiled.
+1.4.3.001
+:
+Nerfed contact damage from 50 /
+90
+/
+112
+/
+129
+to 50 /
+90
+/
+103
+/
+111
+.
+Nerfed final phase contact damage from 75 /
+135
+/
+168
+/
+194
+to 75 /
+135
+/
+155
+/
+167
+.
+Nerfed Cryogen's Shield damage from 50 /
+100
+/
+125
+/
+143
+to 50 /
+100
+/
+114
+/
+124
+.
+Nerfed Ice Blast damage from 46 /
+80
+/
+100
+/
+114
+to 46 /
+80
+/
+96
+/
+105
+.
+Nerfed Ice Bomb damage from
+100
+/
+125
+/
+143
+to
+100
+/
+120
+/
+132
+.
+Nerfed Ice Rain damage from 52 /
+92
+/
+115
+/
+132
+to 52 /
+92
+/
+110
+/
+121
+.
+No longer immune to Betsy's Curse.
+Added a new phase in Revengeance Mode at
+15%
+/
+25%
+health where it alternates between a chain of charges, spawning ice bombs, and raining ice shards.
+Cryogen now rotates in Phase 2 and 4.
+Increased the spread of Phase 3 ice rain attack by 1.8x and decreased its gravity by 1.5x.
+Increased the spread of Phase 4 ice rain attack by 3.6x and increased its gravity by 4x.
+Increased Ice Bomb's lifespan from 3 seconds to 5.
+Ice shards from Ice Bombs no longer have increased gravity.
+Death Mode changes:
+Transitions into Phase 2 immediately instead of below 93%.
+Transitions into Phase 3 below 80% health instead of 76%.
+Transitions into Phase 4 below 70% health instead of 59%.
+Transitions into Phase 5 below 55% health instead of 42%.
+Transitions into Phase 6 below 40% health instead of 25%.
+Decreased Ice Bomb spawn frequency for the first 6 phases.
+1.4.2.106
+:
+Buffed Boss Rush health from 2,700,000 /
+4,320,000
+/
+4,800,000
+to 3,000,000 /
+4,800,000
+/
+5,120,000
+.
+Nerfed contact damage from 60 /
+96
+to 50 /
+90
+, and buffed defense from 10 to 12.
+Buffed Ice Bomb damage from 44 /
+88
+to 50 /
+100
+, and made them slower.
+Buffed Cryogen's Shield damage from 25 /
+50
+to 50 /
+100
+.
+Now has an indicator for where it is going to teleport.
+Now teleports quicker.
+Decreased how many ice shards are created during Ice Rain attack.
+Fixed Cryogen's Shield gores spawning in the wrong place.
+1.4.2.105
+:
+Can no longer teleport on top of the player, and can now be damaged at all times, but can also damage the player at all times.
+Teleportation now happens at a set time interval instead of having a variable of randomness.
+Now fades in and out during teleportation faster.
+Teleport is now accompanied by a sound.
+1.4.2.104
+: Increased speed in phases 3 and 5.
+1.4.2.103
+: Increased overall speed.
+1.4.2.101
+:
+Cryogen's Shield can now only hit the player while fully visible.
+Fixed it latching onto the player and stun locking them.
+1.4.2.001
+:
+Nerfed Boss Rush health from 5,400,000 /
+8,640,000
+/
+9,600,000
+to 2,700,000 /
+4,320,000
+/
+4,800,000
+.
+Nerfed Cryogen's Shield Boss Rush health from 200,000 to 100,000.
+Projectiles now have more descriptive names.
+Increased Essence of Eleum drop count from 3-5 /
+4-5
+to 4-9 /
+5-9
+.
+1.4.1.003
+: Increased minimum coin drop amount from
+10
+to
+12
+.
+1.4.1.001
+:
+Buffed Boss Rush health from 4,200,000 /
+6,720,000
+/
+7,840,000
+to 5,400,000 /
+8,640,000
+/
+9,600,000
+.
+Buffed Cryogen's Shield's Boss Rush health from 170,000 /
+340,000
+to 200,000 /
+400,000
+.
+Buffed Boss Rush damage modifier from 3x to 4x.
+No longer regenerates its Shield during phases 4 and 5.
+No longer takes 50% damage from Crystal Bullet shards and Holy Arrow stars.
+Now spawns the Archmage when defeated if he isn't currently present.
+Now guaranteed to inflict Frostburn on contact, and also inflicts Chilled now.
+Increased Frozen's duration from Ice Blasts from 1 second to 1.5.
+Ice Blasts, Ice Rains, and Ice Bombs now inflict Frostburn and Chilled.
+Ice Rain no longer inflicts Frozen.
+Cryogen's Shield now inflicts Frostburn and Chilled on contact.
+1.4.0.001
+:
+Buffed health from 17,900 /
+28,640
+/
+38,880
+/
+59,040
+to 17,900 /
+28,640
+/
+42,080
+/
+63,840
+.
+Nerfed damage reduction from 15% to 10%, and Cryogen's Shield damage reduction from 60% to 40%.
+Now shoots Ice Bombs less often.
+Ice Blasts now use sprites instead of dust.
+1.3.4.103
+:
+Sprite now changes in final phase.
+Resprited it and its Shield, gores, and map icon. Previous sprites were
+1.3.4.101
+:
+Buffed health from 17,900 /
+28,640
+/
+32,400
+/
+49,200
+to 17,900 /
+28,640
+/
+38,880
+/
+59,040
+.
+Nerfed damage reduction from 35% to 15%.
+1.3.4.001
+:
+Nerfed health from 22,500 /
+36,000
+/
+40,000
+/
+88,000
+to 17,900 /
+28,640
+/
+32,400
+/
+49,200
+.
+Nerfed Cryogen's Shield health from 2000 to 1200.
+No longer becomes invincible when outside the Snow biome.
+Increased aggressiveness when outside the Snow biome.
+Now takes 50% damage from Crystal Bullet shards, Holy Arrow stars, split Terra Arrows, and split Terra Bullets.
+Fixed it not enraging when out of the Snow biome in Death Mode.
+1.3.3.001
+:
+Now drops 20-41 /
+25-41
+Souls of Might.
+Now removes the early-Hardmode nerf to enemy health and damage when defeated.
+Cryogen's Shield is now affected by the early Hardmode health and damage nerfs.
+1.3.2.001
+:
+Nerfed ice blast damage from 70 /
+100
+/
+105
+/
+150
+to 46 /
+80
+/
+84
+/
+120
+.
+Nerfed ice rain damage from 64 /
+128
+/
+134
+/
+192
+to 52 /
+92
+/
+96
+/
+138
+.
+No longer immune to Abyssal Flames, Armor Crunch, Brimstone Flames, Cursed Inferno, Daybroken, Demon Flames, God Slayer Inferno, Holy Flames, Marked for Death, Nightwither, On Fire!, Plague, Shred, or Whispering Death.
+Now spawns Cryonic Ore when defeated.
+1.3.1.001
+: Now fades in and out quicker.
+1.3.0.001
+:
+It and its Shield now have gores.
+Can no longer be homed in on while teleporting.
+No longer regenerates its Shield in phase 5.
+1.2.4.201
+:
+Buffed contact damage from 50 /
+80
+to 60 /
+96
+.
+Now has 10 defense.
+Can no longer fire projectiles unless fully opaque.
+Now teleports more slowly.
+Now shoots ice blasts more often.
+No longer gains additional damage and defense based on its remaining health.
+Fixed contact damage going to Normal Mode values after teleporting in Expert Mode.
+1.2.4.101
+: Buffed health in Death Mode from
+44,800
+to
+88,000
+.
+1.2.4.002
+:
+Buffed health from 13,500 /
+21,600
+/
+24,000
+/
+32,000
+to 22,500 /
+36,000
+/
+40,000
+/
+44,800
+.
+Buffed Cryogen's Shield health from 500 /
+600
+to 2000 /
+2000
+.
+Replaced phase 5 where it spins in place while firing frost bolt barrages, ice shards, and star-shaped frost bolt patterns, while also summoning Cryocores and Aurora Spirits. Now teleports near the player from time to time while continuing its other attacks.
+Cryogen's Shield now fires extra ice blasts.
+Reduced dust idly spawned from both Cryogen's Shield and Cryogen itself.
+1.2.4.001
+: Cryo Stone, Frost Flare, and Frozen Key now drop from the Treasure Bag instead of directly from the boss in Expert Mode.
+1.2.3.004
+: Phases now happen earlier in Death Mode.
+1.2.3.002
+:
+Now gets
+32,000
+health in Death Mode.
+Now shoots more often in Death Mode.
+1.2.3.001
+:
+Increased projectile speed.
+Now has a smaller chance of summoning minions.
+1.2.1.007
+:
+Stats:
+Buffed health from 12,500 /
+20,000
+/
+22,400
+to 13,500 /
+21,600
+/
+24,000
+.
+Nerfed contact damage from 65 /
+104
+/
+130
+to 50 /
+80
+/
+100
+.
+Buffed ice bomb damage from 44 /
+88
+/
+125
+to 50 /
+100
+/
+125
+.
+Buffed phase 5's ice blast damage from 60 /
+92
+/
+115
+to 70 /
+100
+/
+125
+.
+Nerfed Cryogen's Shield's damage from 30 /
+60
+/
+75
+to 25 /
+50
+/
+62
+.
+AI:
+Transitions into its phases at higher percentages of health. From 74%, 52%, 35%, and 10% to 83%, 66%, 49%, and 15%.
+Now creates ice bombs half as often.
+Now spawns 8-11 minions per 17% health lost instead of 1-3 per 2% health lost.
+Lowered chance to shoot ice blasts in phase 3.
+Phase 4 now exclusively uses its ice shard spread attack instead of exclusively using its ice blast shotgun attack.
+Phase 4 will now attempt to hover above the player and rain ice shards down on them.
+Phase 5 can no longer use its ice blast shotgun attack.
+Phase 6 can no longer use any projectile attacks.
+1.2.1.004
+:
+Nerfed health from 14,000 /
+22,400
+/
+25,600
+to 12,500 /
+20,000
+/
+22,400
+.
+Buffed base Ice Bomb damage from 40 /
+80
+/
+92
+to 44 /
+88
+/
+100
+.
+Buffed base Ice Blast damage from 44 /
+72
+to 52 /
+80
+.
+Buffed base Ice Rain damage from 60 /
+120
+to 64 /
+128
+.
+Decreased speed.
+1.2.1.001
+:
+Buffed Ice Blast damage from 48 /
+80
+to 56 /
+88
+.
+Buffed Ice Rain damage from 36 /
+60
+to 44 /
+68
+.
+Can now drop Frozen Key.
+Fixed it being unable to despawn properly.
+1.2.0.004
+:
+Buffed damage reduction from 20% to 33%.
+Buffed Cryogen's Shield damage reduction from 50% to 60%.
+1.2.0.001
+:
+Now gets
+25,600
+health in Revengeance Mode.
+Nerfed health from 22,000 /
+35,200
+to 14,000 /
+22,400
+, buffed contact damage from 60 /
+96
+to 65 /
+104
+, and nerfed defense from 5 to 0.
+Nerfed Cryogen's Shield's health from 1000 /
+1400
+to 500 /
+600
+, and defense from 5 to 0.
+Nerfed ice bomb damage from 60 /
+120
+to 40 /
+80
+/
+92
+.
+Nerfed base ice blast damage from 50 /
+88
+to 44 /
+72
+.
+Nerfed base ice rain damage from 58 /
+100
+to 48 /
+80
+.
+Now has 20% damage reduction.
+Cryogen's Shield now has 50% damage reduction.
+Lowered ice blast and ice rain's chances to inflict Frozen from 10% to 5%.
+Increased the time it takes to despawn.
+Reduced Frostburn duration from contact from 5 seconds to 1.67.
+No longer immune to Ichor.
+Now has a
+2%
+chance to drop Laudanum or Stress Pills in Revengeance Mode.
+1.1.7.949
+: Now uses custom projectiles instead of reusing vanilla ones.
+1.1.7.913
+: Reimplemented final phase status message.
+1.1.7.901
+:
+Changed health from 26,500 /
+29,150
+to 22,000 /
+35,200
+and buffed contact damage from 40 /
+44
+to 60 /
+96
+.
+Nerfed Cryogen's Shield's health from 1500 to 1000 /
+1400
+, damage from 80 /
+100
+to 30 /
+60
+, and defense from 10 to 5.
+Buffed Frost Blast damage from 50 /
+88
+to 60 /
+104
+and increased their spread.
+Nerfed Ice Shard damage from 70 /
+140
+to 60 /
+120
+.
+Buffed Ice Bomb damage from 46 /
+92
+to 60 /
+120
+.
+Increased speed when below 74% health.
+Decreased Expert Mode health-based damage and defense scaling.
+Increased Cryogen Expert Mode chance to inflict Frostburn on contact from
+25%
+to
+33%
+.
+Increased Cryo Bar drop count from 15-24 /
+20-39
+to 15-25 /
+20-40
+.
+Can now drop Bittercold Staff, Effluvium Bow, Glacial Crusher, Ice Stars, Icebreaker, Permafrost, and Snowstorm Staff in Normal Mode.
+Increased Ice Star drop count from
+50-99
+to
+150-200
+.
+Increased the chances for all weapons to drop.
+Can no longer naturally spawn.
+Removed all health-based status messages.
+Fixed the Treasure Bag being unable to drop Permafrost.
+1.1.7.859
+: Changed 10% health message from "Cryogen's core is all that remains!" to "Cryogen is derping out!".
+1.1.7.804
+: Now uses vanilla enemy spawn chance instead of custom one.
+1.1.7.801
+:
+Nerfed health from
+31,800
+to
+29,150
+.
+Buffed base contact damage from 35 /
+42
+to 40 /
+44
+.
+Nerfed base Ice Bomb damage from 56 /
+112
+to 46 /
+92
+, base Frost Blast damage from 100 /
+112
+to 44 /
+76
+, and base Frost Shard damage from 80 /
+160
+to 70 /
+140
+.
+Now drops
+10
+in Normal Mode.
+1.1.7.701
+: Now becomes invincible instead of despawning if the player leaves the Snow biome.
+1.1.7.56
+:
+Now takes up 7 NPC slots instead of 5.
+Now despawns if brought out of the Snow biome for too long.
+Now uses Antarctic Reinforcement as its theme instead of the Frost Moon theme.
+1.1.7.55
+:
+Introduced Cryogen's Shield.
+Nerfed base contact damage from 70 /
+84
+to 35 /
+42
+, and base defense from 25 to 5.
+Phase 1 no longer teleports in a similar style to Brain of Cthulhu.
+Increased the distance at which phase 2 hovers above the player.
+Defense and contact damage now only scale with its health in Expert Mode and higher instead of all difficulty modes.
+Increased the frequency at which Ice Bombs are fired in phase 1.
+Now has a Shield which surrounds the core while spinning, which can be killed, but comes back after a short period of time.
+No longer spins due to the separation of the shield from the core.
+No longer gets smaller after each phase.
+Rain now starts at the beginning of the fight instead of after phase 1.
+Now immune to all debuffs.
+All phases are now counted as one NPC instead of each phase counting as its own NPC.
+1.1.7.53
+: Decreased the speeds of second, third, and fourth phases.
+1.1.7.5
+: No longer spawns if the player is near a Celestial Pillar.
+1.1.7
+:
+Nerfed phase 1's contact damage from 80 /
+96
+to 70 /
+84
+.
+Nerfed phase 2's contact damage from 90 /
+108
+to 80 /
+96
+.
+Nerfed phase 3 and 4's contact damages from 95 /
+114
+to 85 /
+102
+.
+Nerfed phase 5 and 6's contact damages from 100 /
+120
+to 90 /
+108
+.
+Nerfed Ice Bomb damage from 100 to 56.
+Now drops 3-5 /
+4-5
+Essences of Eleum instead of 2-4 /
+3-5
+.
+Projectiles no longer gain extra damage after defeating Moon Lord.
+No longer gains speed in Prepare to Die Mode.
+Now spawns 25x less frequently.
+1.1.6.17
+:
+Now immune to Armor Crunch.
+Fixed it despawning incorrectly.
+1.1.6.15
+:
+All phases now produce less dust when hit.
+All phases now produce dust when killed.
+1.1.6.1
+: Resprited map icon. Previous sprite was
+1.1.5.095
+: Resprited Ice Bombs. Previous sprite was
+1.1.5.0948
+: Resprited. Previous sprite was
+1.1.5.094
+: Can now drop a Cryogen Trophy.
+1.1.5.091
+:
+Projectiles now last shorter.
+Can now drop a Cryogen Mask.
+1.1.5.071
+: Fixed a typo in one of the status messages saying "loosing" instead of "losing".
+1.1.5.06
+:
+Decreased chance to inflict Frostburn from 100% to 20% /
+25%
+.
+Decreased phase 2's damage.
+1.1.5
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

@@ -1,0 +1,314 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+A
+town
+is a player-created
+mini-biome
+which is created when three or more
+NPCs
+are in close proximity (including the
+Old Man
+,
+Traveling Merchant
+, and
+town pets
+, but excluding the
+Skeleton Merchant
+). Towns have the greatest effect on reducing the
+spawn
+of
+enemies
+[
+1
+]
+, though the enemy spawn reduction effect is weaker in
+the Underworld
+, and will not have effect when some
+events
+are occurring.
+See
+effect of friendly town NPCs on spawn rates
+for details.
+The
+Shadow Candle
+, when placed and activated or when held, prevents the creation of a town mini-biome, even if enough NPCs are present.
+Contents
+1
+Contents
+2
+Notes
+3
+Gallery
+4
+History
+5
+References
+Contents
+[
+edit
+]
+For Sale
+From any
+NPC
+in a specific biome
+Any Pylon
+Music
+Town Day
+Town Night
+Notes
+[
+edit
+]
+Only NPCs that are within a 240×135-tile rectangle centered on the player are considered inhabitants of the town.
+[
+2
+]
+Despite a town having to include at least 3 NPCs,
+pylons
+only require two NPCs (including the
+Old Man
+and
+town pets
+, but excluding the
+Skeleton Merchant
+and the
+Traveling Merchant
+) to function.
+Gallery
+[
+edit
+]
+A town in the
+Jungle
+with 3 NPCs living in it: the
+Witch Doctor
+, the
+Dryad
+, and the
+Painter
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+: Overall spawn rate of Jungle critters in Jungle towns reduced.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SpawnNPC()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AddIntoPlayersTownNPCSlots()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

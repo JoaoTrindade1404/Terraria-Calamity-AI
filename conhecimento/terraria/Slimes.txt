@@ -1,0 +1,4108 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Slimes
+.
+A
+Green Slime
+(right) and a
+Blue Slime
+(left) in a
+Forest
+.
+“
+You look half digested. Have you been chasing slimes again?
+—
+The
+Nurse
+Not to be confused with
+Town Slimes
+.
+Slimes
+are the most common
+enemy
+type. They are almost always the first enemy the
+player
+encounters in a new world. They come in multiple sizes and colors, each with different health, defense, and damage. Slimes generally follow the basic
+Slime AI
+: They hop in the direction of the player and rest a short amount of time afterwards. When a slime is preparing to hop, it bobs up and down rapidly. Slimes can float in
+water
+and move significantly faster while doing so, but only the
+Lava Slime
+can float in
+lava
+.
+Slimes spawned on or near the
+surface
+are usually neutral and do not chase the player during the
+day
+, unless they take damage. All slimes become hostile at night and slimes spawned
+underground
+are always hostile.
+Green
+,
+Blue
+,
+Red
+,
+Purple
+, and
+Yellow Slimes
+usually spawn on or near the surface, while
+Mother Slime
+,
+Baby Slime
+, and
+Black Slime
+can only be found underground.
+Pinky
+may appear anywhere, yet rarely. Similar to Pinky, the
+Golden Slime
+may appear anywhere rarely, but only when the
+Celebration Mk 10
+special world seed
+is active. On
+Windy Days
+, certain slimes can spawn attached to
+Windy Balloons
+.
+Most slime types drop 1–2
+Gel
+, with exceptions noted in the table below, and also have a very small chance of dropping a
+Slime Staff
+.
+Contents
+1
+Variants
+1.1
+Hardmode-only
+2
+Bonus drops
+2.1
+Special variants
+3
+Notes
+4
+Achievements
+5
+Tips
+6
+Trivia
+6.1
+Bestiary
+entries
+7
+See also
+8
+History
+9
+References
+Variants
+[
+edit
+]
+Classic
+Expert
+Master
+2 values: Pre-Hardmode › Hardmode
+3 values: Pre-Hardmode › Hardmode › Post-Plantera
+Type
+Health
+Damage
+Defense
+Coins
+Banner
+Bonus
+drops
+Additional info
+a
+Green Slime
+Internal
+NPC ID
+: -3
+14
+/
+28
+›
+246
+›
+338
+/
+42
+›
+369
+›
+507
+6
+/
+12
+›
+86
+›
+118
+/
+18
+›
+129
+›
+177
+0
+3
+CC
+Pre-Hardmode:
+7
+CC
+Hardmode:
+47
+CC
+Post-Plantera:
+65
+CC
+✔️
+Spawns primarily in the
+Forest biome
+during the day.
+b
+Blue Slime
+Internal
+NPC ID
+: 1
+25
+/
+50
+›
+274
+›
+330
+/
+75
+›
+411
+›
+495
+7
+/
+14
+›
+62
+›
+74
+/
+21
+›
+93
+›
+111
+2
+/
+2
+›
+10
+›
+12
+25
+CC
+Pre-Hardmode:
+62
+CC
+Hardmode:
+2
+SC
+50
+CC
+Post-Plantera:
+3
+SC
+✔️
+Spawns primarily in the
+Forest biome
+during the day.
+c
+Red Slime
+Internal
+NPC ID
+: -8
+35
+/
+70
+›
+230
+›
+308
+/
+105
+›
+345
+›
+462
+12
+/
+24
+›
+64
+›
+86
+/
+36
+›
+96
+›
+129
+4
+/
+4
+›
+12
+›
+16
+8
+CC
+Pre-Hardmode:
+20
+CC
+Hardmode:
+47
+CC
+Post-Plantera:
+62
+CC
+✔️
+Spawns in the
+Underground
+layer.
+d
+Purple Slime
+Internal
+NPC ID
+: -7
+40
+/
+80
+›
+176
+›
+264
+/
+120
+›
+264
+›
+396
+12
+/
+24
+›
+42
+›
+64
+/
+36
+›
+63
+›
+96
+6
+/
+6
+›
+12
+›
+18
+10
+CC
+Pre-Hardmode:
+25
+CC
+Hardmode:
+40
+CC
+Post-Plantera:
+60
+CC
+✔️
+Spawns primarily in the
+Forest biome
+during the day.
+Cannot spawn within 400 tiles of the world's
+spawn point
+(except in Expert Mode).
+e
+Yellow Slime
+Internal
+NPC ID
+: -9
+45
+/
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+15
+/
+30
+›
+54
+›
+80
+/
+45
+›
+81
+›
+120
+7
+/
+7
+›
+14
+›
+21
+10
+CC
+Pre-Hardmode:
+25
+CC
+Hardmode:
+40
+CC
+Post-Plantera:
+60
+CC
+✔️
+Spawns in the
+Underground
+layer.
+f
+Black Slime
+Internal
+NPC ID
+: -6
+45
+/
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+15
+/
+30
+›
+54
+›
+80
+/
+45
+›
+81
+›
+120
+4
+/
+4
+›
+8
+›
+12
+20
+CC
+Pre-Hardmode:
+50
+CC
+Hardmode:
+80
+CC
+Post-Plantera:
+1
+SC
+20
+CC
+✔️
+Spawns in the
+Cavern
+layer.
+May inflict the
+Darkness
+debuff
+.
+r
+Ice Slime
+Internal
+NPC ID
+: 147
+30
+/
+60
+›
+264
+›
+330
+/
+90
+›
+396
+›
+495
+8
+/
+16
+›
+56
+›
+72
+/
+24
+›
+84
+›
+108
+4
+/
+4
+›
+16
+›
+20
+50
+CC
+Pre-Hardmode:
+1
+SC
+25
+CC
+Hardmode:
+4
+SC
+Post-Plantera:
+5
+SC
+❌
+Spawns in the
+Snow biome
+.
+r
+Sand Slime
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 537
+50
+/
+100
+›
+220
+›
+330
+/
+150
+›
+330
+›
+495
+15
+/
+30
+›
+54
+›
+80
+/
+45
+›
+81
+›
+120
+5
+/
+5
+›
+10
+›
+15
+75
+CC
+Pre-Hardmode:
+1
+SC
+87
+CC
+Hardmode:
+3
+SC
+Post-Plantera:
+4
+SC
+50
+CC
+❌
+Spawns in the
+Underground Desert
+.
+j
+Jungle Slime
+Internal
+NPC ID
+: -10
+60
+/
+120
+›
+264
+/
+180
+›
+396
+18
+/
+36
+›
+64
+/
+54
+›
+96
+6
+/
+6
+›
+12
+5
+SC
+Pre-Hardmode:
+12
+SC
+50
+CC
+Hardmode:
+20
+SC
+✔️
+Spawns in the
+Jungle
+.
+r
+Spiked Ice Slime
+Internal
+NPC ID
+: 184
+60
+/
+120
+›
+264
+/
+180
+›
+396
+12
+/
+24
+›
+42
+/
+36
+›
+63
+(contact)
+18
+36
+54
+(
+Ice Spike
+)
+8
+/
+8
+›
+16
+2
+SC
+Pre-Hardmode:
+5
+SC
+Hardmode:
+8
+SC
+❌
+Spawns in the
+Ice biome
+.
+Fires
+Ice Spike
+projectiles.
+Both the projectiles and the slime itself always inflict the
+Chilled
+debuff
+, and have a chance to inflict the
+Frozen
+debuff.
+s
+Spiked Jungle Slime
+Internal
+NPC ID
+: 204
+65
+/
+130
+›
+142
+/
+195
+›
+213
+28
+/
+56
+›
+50
+/
+84
+›
+75
+(contact)
+26
+52
+78
+(
+Jungle Spike
+)
+8
+3
+SC
+Pre-Hardmode:
+7
+SC
+50
+CC
+Hardmode:
+6
+SC
+❌
+Spawns in the
+Underground Jungle
+.
+Fires
+Jungle Spike
+projectiles, which inflict the
+Poisoned
+debuff
+.
+g
+Mother Slime
+Internal
+NPC ID
+: 16
+90
+/
+180
+›
+198
+›
+396
+/
+270
+›
+297
+›
+594
+20
+/
+40
+›
+36
+›
+72
+/
+60
+›
+54
+›
+108
+7
+/
+7
+›
+7
+›
+14
+75
+CC
+Pre-Hardmode:
+1
+SC
+87
+CC
+Hardmode:
+1
+SC
+50
+CC
+Post-Plantera:
+3
+SC
+❌
+Spawns in the
+Cavern
+layer and spawns up to three Baby Slimes upon death.
+h
+Baby Slime
+Internal
+NPC ID
+: -5
+30
+/
+60
+›
+198
+›
+264
+/
+90
+›
+297
+›
+396
+13
+/
+26
+›
+70
+›
+92
+/
+39
+›
+105
+›
+138
+4
+/
+4
+›
+12
+›
+16
+10
+CC
+Pre-Hardmode:
+25
+CC
+Hardmode:
+60
+CC
+Post-Plantera:
+80
+CC
+✔️
+Spawns in groups of three, whenever
+Mother Slime
+is defeated.
+k
+Lava Slime
+Internal
+NPC ID
+: 59
+50
+/
+100
+›
+220
+/
+150
+›
+330
+15
+/
+30
+›
+54
+/
+45
+›
+81
+10
+/
+10
+›
+20
+1
+SC
+20
+CC
+Pre-Hardmode:
+3
+SC
+Hardmode:
+4
+SC
+80
+CC
+❌
+Spawns in the
+Underworld
+.
+Can jump higher than most other slimes.
+Immune to
+lava
+and leaves a small amount of lava upon death in
+Expert Mode
+.
+Does not drop Gel.
+Emits an orange glow.
+k
+Dungeon Slime
+Internal
+NPC ID
+: 71
+150
+/
+300
+›
+330
+/
+450
+›
+495
+30
+/
+60
+›
+54
+/
+90
+›
+81
+7
+1
+SC
+50
+CC
+Pre-Hardmode:
+3
+SC
+75
+CC
+Hardmode:
+3
+SC
+❌
+Spawns in the
+Dungeon
+.
+Drops its
+Golden Key
+, which is not to be confused with bonus drops.
+Does not drop Gel.
+i
+Pinky
+Internal
+NPC ID
+: -4
+150
+/
+300
+›
+330
+›
+660
+/
+450
+›
+495
+›
+990
+5
+/
+10
+›
+8
+›
+18
+/
+15
+›
+12
+›
+27
+5
+/
+5
+›
+5
+›
+10
+1
+GC
+Pre-Hardmode:
+2
+GC
+50
+SC
+Hardmode:
+2
+GC
+Post-Plantera:
+4
+GC
+✔️
+Smallest slime, spawns very rarely.
+Drops 25-50
+Pink Gel
+.
+Defeating grants the Pretty in Pink
+achievement
+.
+i
+Golden Slime
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 667
+300
+/
+600
+›
+600
+›
+660
+/
+900
+›
+900
+›
+990
+5
+/
+10
+›
+10
+›
+8
+/
+15
+›
+15
+›
+12
+5
+15
+GC
+Pre-Hardmode:
+37
+GC
+50
+SC
+Hardmode:
+37
+GC
+50
+SC
+Post-Plantera:
+30
+GC
+n/a
+❌
+Only spawns when the
+Celebration Mk 10
+seed is active.
+Drops a large amount of
+coins
+.
+Does not drop Gel.
+Not needed for the Gelatin World Tour achievement.
+l
+King Slime
+Internal
+NPC ID
+: 50
+2000
+/
+2800
+/
+3570
+40
+/
+64
+/
+96
+10
+1
+GC
+2
+GC
+50
+SC
+❌
+Slime
+boss
+; rarely spawns in the outer sixths of the world, or after killing 150 slimes during a
+Slime Rain
+, but can also be
+manually summoned
+.
+Does not follow the Slime AI.
+Drops several pieces of
+Ninja armor
+upon defeat.
+Does not drop Gel.
+Defeating it grants the Slippery Shinobi achievement.
+l
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 535
+(Expert Mode only)
+100
+›
+220
+›
+330
+/
+150
+›
+330
+›
+495
+28
+›
+50
+›
+74
+/
+42
+›
+75
+›
+111
+(contact)
+36
+54
+(
+Slime Spike
+)
+5
+›
+10
+›
+15
+Pre-Hardmode:
+1
+SC
+Hardmode:
+1
+SC
+60
+CC
+Post-Plantera:
+2
+SC
+40
+CC
+n/a
+❌
+Expert Mode
+-exclusive.
+Summoned by
+King Slime
+in
+Expert Mode
+.
+Not needed for the Gelatin World Tour achievement.
+Fires
+Slime Spike
+projectiles.
+s
+Umbrella Slime
+Internal
+NPC ID
+: 225
+35
+/
+70
+›
+230
+›
+308
+/
+105
+›
+345
+›
+462
+10
+/
+20
+›
+54
+›
+72
+/
+30
+›
+81
+›
+108
+5
+/
+5
+›
+15
+›
+20
+2
+SC
+Pre-Hardmode:
+5
+SC
+Hardmode:
+12
+SC
+Post-Plantera:
+16
+SC
+❌
+Spawns during
+rain
+.
+Drops 2-5 Gel.
+Larger than most slimes.
+One of the few slimes that can move down from platforms
+a
+Shimmer Slime
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 676
+80
+/
+160
+›
+176
+›
+352
+/
+240
+›
+264
+›
+528
+20
+/
+40
+›
+36
+›
+72
+/
+60
+›
+54
+›
+108
+5
+/
+5
+›
+5
+›
+10
+1
+SC
+50
+CC
+Pre-Hardmode:
+3
+SC
+75
+CC
+Hardmode:
+3
+SC
+Post-Plantera:
+6
+SC
+❌
+Created when most slimes are submerged in
+Shimmer
+.
+Lava Slimes, Dungeon Slimes, King Slime, Spiked Slimes, Gastropods, Queen Slime, Crystal Slimes, Bouncy Slimes, Heavenly Slimes, and Gold Slimes do not transform into a Shimmer Slime, and turn temporarily invisible instead.
+Not needed for the Gelatin World Tour achievement.
+r
+Slime
+(Bunny Slime)
+Internal
+NPC ID
+: 302
+25
+/
+50
+›
+274
+›
+330
+/
+75
+›
+411
+›
+495
+7
+/
+14
+›
+62
+›
+74
+/
+21
+›
+93
+›
+111
+2
+/
+2
+›
+10
+›
+12
+25
+CC
+Pre-Hardmode:
+62
+CC
+Hardmode:
+2
+SC
+50
+CC
+Post-Plantera:
+3
+SC
+❌
+Spawns in
+Forest
+biomes during
+Halloween
+.
+Not needed for the Gelatin World Tour achievement.
+r
+Slime
+(White Present Slime)
+Internal
+NPC ID
+: 333
+25
+/
+50
+›
+274
+›
+330
+/
+75
+›
+411
+›
+495
+7
+/
+14
+›
+62
+›
+74
+/
+21
+›
+93
+›
+111
+2
+/
+2
+›
+10
+›
+12
+25
+CC
+Pre-Hardmode:
+62
+CC
+Hardmode:
+2
+SC
+50
+CC
+Post-Plantera:
+3
+SC
+❌
+Spawns in
+Forest
+biomes during
+Christmas
+.
+Can drop a
+Giant Bow
+.
+Not needed for the Gelatin World Tour achievement.
+r
+Slime
+(Yellow Present Slime)
+Internal
+NPC ID
+: 334
+23
+/
+46
+›
+302
+›
+354
+/
+69
+›
+453
+›
+531
+6
+/
+12
+›
+64
+›
+74
+/
+18
+›
+96
+›
+111
+2
+/
+2
+›
+12
+›
+14
+25
+CC
+Pre-Hardmode:
+62
+CC
+Hardmode:
+3
+SC
+Post-Plantera:
+3
+SC
+50
+CC
+❌
+Spawns in
+Forest
+biomes during Christmas.
+Can drop a Giant Bow.
+Not needed for the Gelatin World Tour achievement.
+r
+Slime
+(Green Present Slime)
+Internal
+NPC ID
+: 335
+29
+/
+58
+›
+254
+›
+318
+/
+87
+›
+381
+›
+477
+8
+/
+16
+›
+56
+›
+72
+/
+24
+›
+84
+›
+108
+3
+/
+3
+›
+12
+›
+15
+25
+CC
+Pre-Hardmode:
+62
+CC
+Hardmode:
+2
+SC
+Post-Plantera:
+2
+SC
+50
+CC
+❌
+Spawns in
+Forest
+biomes during Christmas.
+Can drop a Giant Bow.
+Not needed for the Gelatin World Tour achievement.
+r
+Slime
+(Red Present Slime)
+Internal
+NPC ID
+: 336
+22
+/
+44
+›
+338
+›
+434
+/
+66
+›
+507
+›
+651
+5
+/
+10
+›
+62
+›
+80
+/
+15
+›
+93
+›
+120
+1
+/
+1
+›
+7
+›
+9
+25
+CC
+Pre-Hardmode:
+62
+CC
+Hardmode:
+3
+SC
+50
+CC
+Post-Plantera:
+4
+SC
+50
+CC
+❌
+Spawns in
+Forest
+biomes during Christmas.
+Can drop a Giant Bow.
+Not needed for the Gelatin World Tour achievement.
+Hardmode-only
+[
+edit
+]
+Classic
+Expert
+Master
+2 values: Pre-Hardmode › Hardmode
+3 values: Pre-Hardmode › Hardmode › Post-Plantera
+Type
+Health
+Damage
+Defense
+Coins
+Banner
+Bonus
+Drops
+Additional info
+p
+Toxic Sludge
+Internal
+NPC ID
+: 141
+150
+/
+300
+/
+450
+50
+/
+100
+/
+150
+18
+4
+SC
+10
+SC
+❌
+Spawns in the
+Underground
+and
+Cavern
+layers.
+Has a chance to inflict the
+Poisoned
+debuff.
+Only Slime with a visible face.
+m
+Corrupt Slime
+Internal
+NPC ID
+: 81
+170
+/
+340
+/
+510
+55
+/
+110
+/
+165
+20
+4
+SC
+10
+SC
+❌
+Spawns in
+the Corruption
+and spawns 2-3
+Slimelings
+upon death.
+May inflict the
+Darkness
+debuff
+.
+Drops 2-4 Gel.
+n
+Slimeling
+Internal
+NPC ID
+: -1
+90
+/
+198
+/
+297
+45
+/
+80
+/
+120
+10
+1
+SC
+2
+SC
+❌
+Spawns in groups of 2-3, whenever
+Corrupt Slime
+is defeated.
+May inflict the
+Darkness
+debuff
+.
+o
+Slimer
+Internal
+NPC ID
+: 121
+60
+/
+120
+›
+132
+/
+180
+›
+198
+(first form)
+90
+/
+180
+›
+198
+/
+270
+›
+297
+(second form)
+45
+/
+90
+›
+80
+/
+135
+›
+120
+20
+1
+SC
+Hardmode:
+2
+SC
+50
+CC
+Post-Plantera:
+2
+SC
+n/a
+❌
+Spawns in
+the Corruption
+and
+Underground Corruption
+.
+Uses the Bat AI in its first form.
+Loses its wings upon depleting its health, becoming a regular Slime instead.
+s
+Crimslime
+Internal
+NPC ID
+: 183
+200
+/
+400
+/
+600
+60
+/
+120
+/
+180
+26
+4
+SC
+10
+SC
+❌
+Spawns in
+the Crimson
+, with a semi-random size.
+May inflict the
+Darkness
+debuff
+.
+Drops 2-4 Gel.
+q
+Gastropod
+Internal
+NPC ID
+: 122
+220
+/
+440
+/
+660
+60
+/
+120
+/
+180
+(contact)
+50
+100
+150
+(
+Pink Laser
+)
+22
+6
+SC
+15
+SC
+❌
+Spawns in
+the Hallow
+at
+night
+.
+Shoots laser beams from range.
+Does not follow the Slime AI.
+Drops 5-10 Gel.
+q
+Illuminant Slime
+Internal
+NPC ID
+: 138
+180
+/
+360
+/
+540
+70
+/
+140
+/
+210
+30
+4
+SC
+10
+SC
+❌
+Spawns in the
+Underground Hallow
+.
+Glows and has an afterimage.
+s
+Rainbow Slime
+Internal
+NPC ID
+: 244
+400
+/
+800
+/
+1200
+85
+/
+170
+/
+255
+26
+20
+SC
+50
+SC
+❌
+Spawns during
+rain
+on Hallowed blocks.
+Drops
+Rainbow Bricks
+.
+Drops 1-20 Gel.
+Very large size compared to other slimes.
+t1
+Queen Slime
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 657
+18000
+/
+28800
+/
+36720
+60
+120
+180
+(contact)
+80
+160
+240
+(
+Queenly Smash
+)
+60
+120
+180
+(
+Regal Gel
+)
+26
+❌
+Slime
+boss
+; summoned with the
+Gelatin Crystal
+in the
+Hallow
+.
+Does not follow the Slime AI.
+Does not drop Gel.
+Not needed for the Gelatin World Tour achievement.
+t2
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 658
+150
+/
+225
+/
+287
+40
+/
+80
+/
+120
+(contact)
+30
+68
+120
+(
+Crystal Spike
+)
+35
+n/a
+❌
+Summoned by
+Queen Slime
+.
+Not needed for the Gelatin World Tour achievement.
+t2
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 659
+150
+/
+225
+/
+287
+40
+/
+80
+/
+120
+(contact)
+30
+68
+120
+(
+Bouncy Gel
+)
+35
+n/a
+❌
+Summoned by
+Queen Slime
+.
+Not needed for the Gelatin World Tour achievement.
+t2
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 660
+120
+/
+180
+/
+229
+50
+/
+100
+/
+150
+30
+n/a
+❌
+Summoned by
+Queen Slime
+.
+Not needed for the Gelatin World Tour achievement.
+Bonus drops
+[
+edit
+]
+Certain slimes have a
+1/20 (5%)
+chance of carrying a bonus item when spawning naturally.
+[
+1
+]
+This item can be seen inside the slime's body and will drop upon its death.
+The slimes that can have bonus drops are the following:
+[
+2
+]
+Baby Slime
+Black Slime
+Blue Slime
+Green Slime
+Jungle Slime
+Pinky
+Purple Slime
+Red Slime
+Yellow Slime
+Slimes spawned from
+statues
+can never carry a bonus drop.
+The following items can be dropped:
+[
+3
+]
+[
+4
+]
+Item
+Chance
+Quantity
+Swiftness Potion
+1/28 (3.57%)
+1
+Ironskin Potion
+1/28 (3.57%)
+1
+Spelunker Potion
+1/28 (3.57%)
+1
+Mining Potion
+1/28 (3.57%)
+1
+Recall Potion
+3/56 (5.36%)
+1
+Wormhole Potion
+[
+a
+]
+3/56 (5.36%)
+1
+Torch
+1/16 (6.25%)
+5–10
+Bomb
+1/16 (6.25%)
+2–6
+Rope
+1/16 (6.25%)
+20–45
+Heart
+[
+b
+]
+1/16 (6.25%)
+1
+Copper Ore
+[
+c
+]
+1/32 (3.13%)
+3–13
+Tin Ore
+[
+c
+]
+1/32 (3.13%)
+3–13
+Iron Ore
+[
+c
+]
+1/32 (3.13%)
+3–13
+Lead Ore
+[
+c
+]
+1/32 (3.13%)
+3–13
+Tungsten Ore
+[
+c
+]
+1/32 (3.13%)
+3–13
+Silver Ore
+[
+c
+]
+1/32 (3.13%)
+3–13
+Gold Ore
+[
+c
+]
+1/32 (3.13%)
+3–13
+Platinum Ore
+[
+c
+]
+1/32 (3.13%)
+3–13
+Copper Coin
+[
+d
+]
+1/12 (8.33%)
+50–99
+Silver Coin
+[
+d
+]
+1/12 (8.33%)
+20–99
+Gold Coin
+[
+d
+]
+1/12 (8.33%)
+1–2
+Other bonus drops:
+When
+Remix
+seed is active, slimes occasionally carry a
+Fallen Star
+instead of the other bonus drops listed above.
+The chance for this to occur is
+1/3 (33.33%)
+and is rolled before the other bonus drops, meaning the chance of carrying one of the other bonus drops is reduced to
+1/30 (3.33%)
+in these worlds.
+Dungeon Slimes
+will always have a
+Golden Key
+as a bonus drop.
+If the
+Skyblock tile threshold
+is reached, slimes that spawn above
+Surface
+can sometimes carry
+Acorns
+,
+Grass Seeds
+,
+Jungle Grass Seeds
+and
+Mushroom Grass Seeds
+.
+This is applicable to slimes that can have bonus drops except
+Black Slime
+and
+Pinky
+, and is twice as likely to happen during
+Full Moon
+.
+Slimes that spawn attached to
+Windy Balloons
+can never carry any bonus drops. Instead, they have a chance to carry one of the Windy Balloon's unique items, which will also be visible in the slime's body.
+Special variants
+[
+edit
+]
+A slime containing certain items as its
+bonus drop
+will turn into a special slime variant, granting them new color and behavior. Most of special variants also change the name of the slime, and some of the variants change the base stat of the slime.
+These variants do not have their own
+banners
+and
+Bestiary
+entries. Some of them can only be spawned in worlds with the
+Skyblock
+seed active when the
+Skyblock tile threshold
+is reached.
+None of these variants are needed for the Gelatin World Tour achievement.
+Type
+Health
+Damage
+Defense
+Bonus drops
+(amount)
+[
+5
+]
+Additional info
+[
+1
+]
+[
+6
+]
+Dart Trap Slime
+[
+e
+]
+-
+-
+-
+Dart Trap
+(1)
+Has a
+1/500 (0.2%)
+chance to replace any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Chance increased to
+1/20 (5%)
+when
+No Traps
+seed is active; otherwise, increased to
+1/100 (1%)
+when
+For the Worthy
+seed is active.
+Spawns in the
+Cavern
+layer and below.
+Spawns in the
+Underground
+layer instead when
+Remix
+seed is active.
+Has a
+1/300 (0.33%)
+chance per tick
+[
+7
+]
+to shoot a Dart when targeting a player with clear line of sight.
+Denominator of this chance is reduced by 120 if
+No Traps
+and
+For the Worthy
+seeds are active, respectively (i.e. increased to
+1/60 (1.67%)
+chance per tick if both are active).
+Darts deal 40 /
+80
+/
+120
+damage and inflict
+Poisoned
+for 10 /
+20
+/
+25
+seconds to players.
+[
+8
+]
+Unlike Dart Traps, these Darts do not damage enemies.
+Voice accessory Slime
+Voice accessory Slime
+[
+e
+]
+×3
+-
+-
+Voice accessory
+(1)
+Has a
+1/1000 (0.1%)
+chance to replace any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+when the
+Skyblock tile threshold
+is reached.
+Spawns below
+surface
+.
+Randomly contains one of the 14 voice accessories.
+Plays the sound effect of the respective voice accessory when damaged.
+[
+9
+]
+Dirt Slime
+Dirt Slime
+-
+-
+-
+Dirt Block
+(10–25)
+Applicable to any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Spawns in the
+Underground
+layer.
+Spawns in the
+Cavern
+layer and below instead when
+Remix
+seed is active.
+Intervals between hops are significantly shorter.
+Stone Slime
+-
+-
+-
+Stone Block
+(10–25)
+Applicable to any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Spawns in the
+Underground
+and
+Cavern
+layers.
+Gravity
+increased by 200%.
+Can "dive" up to 10 blocks to hit a player when in water.
+Inflicts
+Stoned
+for 0.5–1 second.
+Cloud Slime
+Cloud Slime
+-
+-
+-
+Cloud
+(10–25)
+Applicable to any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Spawns above
+surface
+.
+Gravity
+reduced by 60%, which makes it jump higher and stay airborne longer.
+Web Slime
+-
+-
+-
+Cobweb
+(10–25)
+Applicable to any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Spawns in the
+Cavern
+layer and below.
+Spawns in the
+Underground
+layer instead when
+Remix
+seed is active.
+Inflicts
+Webbed
+for 0.5–1 second.
+Has a
+1/120 (0.83%)
+chance per tick to place a
+Cobweb
+on a random tile within its hitbox.
+Wood Slime
+-
+-
++16
+Wood
+(10–25)
+Applicable to any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Spawns in the
+Underground
+layer.
+Can also spawn in the
+Cavern
+layer and below if the
+Vampirism
+secret seed
+is active and
+Remix
+seed is not active.
+Spawns in the Cavern layer and below instead when Remix seed is active.
+Granite Slime
+Granite Slime
+-
+-
++16
+Granite Block
+(10–25)
+Applicable to any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Spawns in the
+Cavern
+layer and below.
+Spawns in the
+Underground
+layer instead when
+Remix
+seed is active.
+Immune to knockback.
+Marble Slime
+Marble Slime
+-
+-
++16
+Marble Block
+(10–25)
+Spike Slime
+Spike Slime
+-
+×2
+-
+Spike
+(2–5)
+Applicable to any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+when
+For the Worthy
+seed is active.
+Spawns below
+surface
+.
+Inflicts
+Bleeding
+for 10–20 /
+20–40
+/
+25–40
+seconds.
+Torch Slime
+Torch Slime
+-
+-
+-
+Torch
+(5–10)
+Appears when a slime has Torch as bonus drop and the
+For the Worthy
+seed is active.
+Is inflicted with
+On Fire!
+for 60 minutes.
+Immune to
+Cursed Inferno
+,
+Frostburn
+,
+Hellfire
+, and
+Frostbite
+.
+Inflicts
+On Fire!
+for 3–5 /
+6–10
+/
+7–12
+seconds when
+For the Worthy
+seed is active.
+Poo Slime
+Poo Slime
+-
+-
+-
+Poo
+(10–25)
+Has a
+1/80 (1.25%)
+chance to replace
+Jungle Slimes
+when the
+Not the Bees
+seed is active.
+Occasionally produces small flies just like Poo blocks.
+Inflicts
+Stinky
+for 5–10 /
+10–20
+/
+12–25
+seconds and
+Poisoned
+for half of the duration.
+Hive Slime
+Hive Slime
+-
+-
+-
+Hive
+(2–5)
+Has a
+1/60 (1.67%)
+chance to replace
+Jungle Slimes
+.
+Chance decreased to
+1/80 (1.25%)
+when
+Not the Bees
+seed is active due to it adding the
+Poo Slime
+.
+Has a
+1/60 (1.67%)
+chance per tick
+[
+7
+]
+to spawn a
+Bee
+(either variant) when targeting a player with clear line of sight.
+Honey Slime
+-
+-
+-
+Honey Block
+(2–5)
+Has a
+1/60 (1.67%)
+chance to replace
+Jungle Slimes
+.
+Chance decreased to
+1/80 (1.25%)
+when
+Not the Bees
+seed is active due to it adding the
+Poo Slime
+.
+Inflicts
+Honey buff
+for 30 seconds.
+Herb Slime
+Herb Slime
+-
+-
+-
+Moonglow
+(2–5)
+Has a
+1/60 (1.67%)
+chance to replace
+Jungle Slimes
+.
+Chance decreased to
+1/80 (1.25%)
+when
+Not the Bees
+seed is active due to it adding the
+Poo Slime
+.
+Emits light, and Occasionally emits glowing particles.
+1/180 (0.56%)
+chance per 0.08 seconds to plant an
+herb
+(in its sprout stage) when stationary on
+suitable soil
+(except
+Mowed grass
+and
+Mowed Hallowed grass
+).
+[
+10
+]
+This equates to about 4 herbs a minute, not counting when the slime is jumping.
+A single Herb Slime can only plant a maximum of 5 herbs.
+Balloon Slime
+-
+-
+-
+Silly Balloons
+(2–5)
+1/2 (50%)
+chance to replace all slimes that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Spawns above
+surface
+during naturally-occurring
+Parties
+.
+Only contains and drops one type of Silly Balloon.
+Bounces from solid blocks on collision.
+Confetti Slime
+-
+-
+-
+Confetti
+(2–5)
+1/2 (50%)
+chance to replace all slimes that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Spawns above
+surface
+during naturally-occurring
+Parties
+.
+Occasionally emits confetti and releases a burst of confetti upon death.
+Slush Slime
+Slush Slime
+-
+-
+-
+Slush Block
+(10–25)
+Has a
+1/80 (1.25%)
+chance to replace
+Ice Slimes
+or
+Spiked Ice Slimes
+.
+Chance increased to
+1/40 (2.5%)
+if the
+Skyblock tile threshold
+is reached.
+Spawns below
+surface
+.
+Inflicts
+Frostburn
+for 3–6 /
+6–12
+/
+7–15
+seconds.
+Snow Slime
+Snow Slime
+-
+-
+-
+Snow Block
+(10–25)
+Has a
+1/80 (1.25%)
+chance to replace
+Ice Slimes
+or
+Spiked Ice Slimes
+.
+Chance increased to
+1/40 (2.5%)
+if the
+Skyblock tile threshold
+is reached.
+Spawns below
+surface
+.
+Inflicts
+Frostburn
+for 3–6 /
+6–12
+/
+7–15
+seconds.
+Fossil Slime
+Fossil Slime
+-
++10
+-
+Desert Fossil
+(3–13)
+Has a
+1/5 (20%)
+chance to replace
+Sand Slimes
+if there are no
+Desert Fossil
+tiles placed in the world.
+Intervals between hops are slightly shorter.
+Inflicts
+Cursed
+for 1–5 /
+2–10
+/
+2–12
+seconds.
+Heart Slime
+×2
+-
++4
+Life Crystal
+(1)
+Has a
+1/200 (0.5%)
+chance to replace any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Only one can exist at a time.
+Can spawn in the
+Cavern
+layer and below if there are no
+Life Crystals
+placed in the world, or if
+Skyblock tile threshold
+is reached.
+Spawns in the
+Underground
+layer instead when
+Remix
+seed is active.
+Regenerates 8 health per second.
+[
+11
+]
+Obtaining Life Crystal in this way does not grant the
+Heart Breaker
+achievement.
+Hell Slime
+Hell Slime
+×2
++20
++14
+Hellstone
+(3–13)
+Has a
+1/15 (6.67%)
+chance to replace
+Lava Slimes
+.
+Only spawns after
+Skeletron
+has been defeated and if there are no Hellstones placed in the world.
+Regenerates 16 health per second while in contact with
+lava
+.
+[
+11
+]
+Size increased by 20%.
+Knockback resistance modified by this formula:
+[math]\displaystyle{ 1-\frac{1-\text{KB resistance}}{3} }[/math]
+[math]\displaystyle{ \text{KB resistance} }[/math]
+is the knockback resistance on this wiki, in decimal (e.g. 10% knockback resistance means
+[math]\displaystyle{ \text{KB resistance}=0.1 }[/math]
+.
+Result is also knockback resistance displayed on this wiki, in decimal (e.g. with an original knockback resistance of 10%, the modified knockback resistance is 70%).
+[math]\displaystyle{ 1-\frac{1-0.1}{3}=0.7 }[/math]
+.
+Inflicts
+Burning
+for 1–3 seconds.
+Conveyor Slime
+-
++8
++8
+Conveyor Belt (Clockwise)
+(10–25)
+Has a
+1/10 (10%)
+chance to replace any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+.
+Spawns in the
+Cavern
+layer and below.
+Spawns in the
+Underground
+layer instead when
+Remix
+seed is active.
+Has a constant momentum rightwards, increasing speed when moving right and decreasing speed when moving left.
+Is the pre-Hardmode source for
+Conveyor Belts
+.
+Cobalt Slime
+Cobalt Slime
+×3
+×3
++30
+Cobalt Ore
+(3–13)
+Has a
+1/2 (50%)
+chance to replace any slime that can have bonus drops except
+Baby Slime
+and
+Pinky
+during
+Hardmode
+if
+Skyblock tile threshold
+is reached.
+Spawns in the
+Cavern
+layer and below.
+Spawns in the
+Underground
+layer instead when
+Remix
+seed is active.
+Regenerates 12 health per second.
+[
+11
+]
+No longer immune to
+Poisoned
+and
+Acid Venom
+.
+Immune to
+knockback
+and
+lava
+.
+Size increased by 20%.
+Randomly inflicts one of the following debuffs for 1–5 /
+2–10
+/
+2–12
+seconds:
+Confused
+Silenced
+Cursed
+Slow
+Blackout
+Weak
+Broken Armor
+Palladium Slime
+Palladium Ore
+(3–13)
+Mythril Slime
+Mythril Slime
+Mythril Ore
+(3–13)
+Orichalcum Slime
+Orichalcum Slime
+Orichalcum Ore
+(3–13)
+Adamantite Slime
+Adamantite Slime
+Adamantite Ore
+(3–13)
+Titanium Slime
+Titanium Slime
+Titanium Ore
+(3–13)
+A player encountering a Cloud Slime on the surface.
+Notes
+[
+edit
+]
+Smaller slimes may clip through walls and one block-wide holes.
+Verify
+The
+Royal Gel
+accessory
+(dropped by
+King Slime
+in
+Expert Mode
+) turns all slimes passive (i.e., behaving neutral and not dealing damage), with the exception of King Slime, Queen Slime, and their exclusive minions.
+The following types of slimes change their color when resting on a
+painted
+block
+(with the exception of
+Negative Paint
+and
+coatings
+)
+[
+12
+]
+and when hit by the projectile of the
+Paintball Gun
+:
+[
+13
+]
+Baby Slime
+Black Slime
+Blue Slime
+Green Slime
+Jungle Slime
+Mother Slime
+(Paintball Gun only)
+Pinky
+Purple Slime
+Red Slime
+Yellow Slime
+They take on the color of the block or Paintball projectile, respectively. This is purely a visual change – the slime's type,
+AI
+, and stats are unaffected. It lasts until the slime is hit by another Paintball, comes into contact with another painted block, or dies.
+Achievements
+[
+edit
+]
+Gelatin World Tour
+•
+“Defeat every type of slime there is!”
+Defeat at least one of every type of
+slime
+.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Slippery Shinobi
+•
+“Defeat King Slime, the lord of all things slimy.”
+Defeat
+King Slime
+for the first time.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Pretty in Pink
+•
+“Kill pinky.”
+Defeat
+Pinky
+for the first time.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Just Desserts
+•
+“Defeat Queen Slime, giving the coup-de-grace to the sovereign of all that jiggles.”
+Defeat the
+Queen Slime
+for the first time.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Tips
+[
+edit
+]
+Combat can be avoided by standing close to a slime and waiting for them to jump over, as most Surface slimes are passive during the day.
+Due to the small hitbox of slimes, broadswords or melee weapons attacking in an arc are preferable to projectile weapons. Exceptions to this exist, such as controllable magic weapons like the
+Flamelash
+or
+Magic Missile
+.
+Farming slimes with a
+Slime Statue
+can produce an infinite amount of
+Gel
+. This an easy way to obtain
+ammunition
+for the
+Flamethrower
+and
+Elf Melter
+.
+A
+Slime Statue
+can also be used to farm for a
+Slime Staff
+.
+Trivia
+[
+edit
+]
+Slimes are hinted to be made of a digestive substance by the
+Nurse
+in her dialogue: "
+You look half digested. Have you been chasing slimes again?
+"
+Most of the basic Slimes' Bestiary entries mention Slimes taking a long time to digest anything; this could be the explanation for the bonus drops they sometimes carry.
+The fact that Slimes are usually a player's first enemy encounter is referenced in the painting
+First Encounter
+.
+According to the
+Collector's Edition
+trading card of the Blue Slime, there is a single source where all the slimes originate, and destroying that source will make the slimes vanish from the world. However, no such source exists in the game.
+Grasshoppers
+use the same
+AI
+as slimes, which causes them to float in
+water
+.
+The following types of slimes appear in the video game
+Palworld
+as a part of a crossover:
+Green Slime
+,
+Blue Slime
+,
+Red Slime
+,
+Purple Slime
+,
+Illuminant Slime
+, and
+Rainbow Slime
+.
+Bestiary
+entries
+Bunny Slime:
+"
+Is it a slime in a bunny costume? Or is it a bunny in a slime costume? Halloween can be very confusing sometimes.
+"
+Present Slimes:
+"
+A perfectly gift wrapped bundle of slime. A wonderfully deadly present for any festive occasion.
+"
+See also
+[
+edit
+]
+Slime Mount
+(Desktop, Console, Old-gen console and Mobile versions)
+– a rideable slime
+mount
+.
+Winged Slime Mount
+(Desktop, Console and Mobile versions)
+– a rideable slime
+mount
+with wings.
+Baby Slime Minion
+– a slime
+minion
+which fights enemies.
+Slime
+– a novelty debuff.
+Solidifier
+– a
+crafting station
+for slime-themed
+furniture
+.
+Slime Rain
+– a random
+event
+where Green, Blue, and Purple Slimes rain down from the sky, and
+King Slime
+spawns after killing enough slimes.
+Slimed Zombie
+– zombie variant that shares drops with most slimes.
+Hoppin' Jack
+– a slime-like enemy that spawns in
+Graveyard
+or during
+Halloween
+.
+Town Slimes
+(Desktop, Console and Mobile versions)
+– some slime
+town pets
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Added new variants that can contain more items.
+Certain types of slimes now take on the color of
+painted
+blocks they rest on, as well as the color of
+Paintball Gun
+projectiles they are hit with.
+Desktop 1.4.2.3
+: Golden Slime introduced.
+Desktop 1.4.0.1
+: Queen Slime, Crystal Slime, Bouncy Slime and Heavenly Slime introduced.
+Desktop 1.3.1
+: Slimes should no longer be able to go through 1 block high gaps.
+Desktop 1.3.0.1
+:
+Slimes are guaranteed to spawn in the
+Slime Rain
+event.
+King Slime can now move through
+platforms
+.
+Slimes can now have items visible inside them that will drop when they die.
+Some slimes now drop their unique
+banner
+when they die instead of
+Slime Banner
+.
+Sand Slime and Spiked Slime introduced.
+Desktop 1.2.2
+: Present Slime variants introduced.
+Desktop 1.2.1
+: Bunny Slime introduced.
+Desktop 1.2
+: Umbrella Slime, Rainbow Slime, Crimslime, Spiked Jungle Slime, Ice Slime, Spiked Ice Slime, and Slimed Zombie introduced.
+Desktop 1.1
+: Corrupt Slime, Slimeling, Gastropod, Slimer, Toxic Sludge, and Illuminant Slime introduced.
+Desktop 1.0.6.1
+: Slimes no longer chase the player in water when they are not in aggressive mode.
+Desktop 1.0.6
+: Dungeon Slime introduced.
+Desktop 1.0.5
+:
+Lava Slime
+introduced.
+All slimes now float in liquids (water and, for the Lava Slime,
+lava
+) and do not make a splash sound when hitting water.
+Only one giant slime will appear at a time.
+Desktop 1.0.4
+: King Slime and Jungle Slime introduced.
+Desktop-Release
+: Introduced all the various colored slimes, Pinky, Mother, and Baby Slimes.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+AI_001_Slimes()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+CanDrop()
+in
+Terraria.GameContent.ItemDropRules.SlimeBodyItemDropRule.cs
+. All NPCs that have a base
+NPC ID
+of 1. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI_001_Slimes_GenerateItemInsideBody()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+TryDroppingItem()
+in
+Terraria.GameContent.ItemDropRules.SlimeBodyItemDropRule.cs
+and
+GetDropInfo()
+in
+Terraria.GameContent.ItemDropRules.SlimeBodyItemDropRule.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+GetDropInfo()
+in
+Terraria.GameContent.ItemDropRules.SlimeBodyItemDropRule.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, methods
+Update_NPCCollision()
+in
+Terraria.Player.cs
+and
+StatusFromNPC()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+7.0
+7.1
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+StatusPlayer()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+StrikeNPC()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+PlaceSuitableHerbHere()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+11.0
+11.1
+11.2
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+UpdateNPC_BuffApplyDOTs()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.5
+source code, method
+AI_001_Slimes()
+in
+Terraria.NPC.cs
+. The relevant part is the
+if (type == 1)
+block.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+Kill()
+in
+Terraria.Projectile.cs
+. The relevant part is the
+if (type == 587)
+block. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+When in single player mode, this item will be replaced by
+Recall Potion
+.
+↑
+Not counting the normal Heart drop rate of all enemies.
+↑
+3.0
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+3.7
+Any of these ores may spawn inside of a slime, regardless of whether it was generated in the world or not.
+↑
+4.0
+4.1
+4.2
+Not counting the normal drop rate of coins for different slimes.
+↑
+5.0
+5.1
+No special name. The name will be the same as the original slime.
+View or edit this template
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Pinky
+Golden
+(Desktop, Console and Mobile versions)
+Mother
+Baby
+Umbrella
+Ice
+Spiked
+Jungle
+Spiked
+Sand
+(Desktop, Console and Mobile versions)
+Shimmer
+(Desktop, Console and Mobile versions)
+Dungeon
+Lava
+Toxic Sludge
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Slimeling
+Slimer
+Crimslime
+Rainbow
+Illuminant
+Spiked
+(Desktop, Console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Crystal
+(Desktop, Console and Mobile versions)
+Heavenly
+(Desktop, Console and Mobile versions)
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+King
+Queen
+(Desktop, Console and Mobile versions)
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

@@ -1,0 +1,1751 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:The Twins
+.
+The Twins
+Hardmode exclusive
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+Surface
++
+Night
+Space
++
+Night
+Max Life
+43000
+64500
+82238
+(total)
+Defense
+10
+KB
+Resist
+100%
+Immune to
+Drops
+Coins
+12
+GC
+30
+GC
+Item
+(Quantity)
+Rate
+Soul of Sight
+(25–40)
+100%
+Hallowed Bar
+(15–30)
+100%
+Greater Healing Potion
+(5–15)
+100%
+Twin Mask
+14.29%
+Treasure Bag
+(Desktop, Console and Mobile versions)
+(The Twins)
+100%
+Mechanical Wheel Piece
+(Desktop, Console and Mobile versions)
+100%
+Twin Mask
+14.29%
+Soul of Sight
+(25–40)
+100%
+Hallowed Bar
+(20–35)
+100%
+Gold Coin
+(
+12
+)
+100%
+Pair of Eyeballs
+(Desktop, Console and Mobile versions)
+25%
+Twins Relic
+(Desktop, Console and Mobile versions)
+100%
+Sounds
+Hurt
+Killed
+Spawn
+Hurt
+(mechanical)
+“
+This is going to be a terrible night...
+”
+The Twins
+are a
+Hardmode
+mechanical boss
+which are essentially a more difficult version of the
+Eye of Cthulhu
+. The Twins are two separate flying entities,
+Retinazer
+and
+Spazmatism
+, connected by a tendril, each with its own attack pattern and health. Both must be killed in order to defeat the boss.
+While The Twins are alive, their exclusive music
+The Twins
+will play. When
+Otherworldly music
+(Desktop, Console and Mobile versions)
+is enabled, the track
+Boss 2 (Otherworldly)
+will play instead.
+Contents
+1
+Summoning and spawning
+2
+Eyes
+3
+Behavior
+3.1
+First phase
+3.2
+Second phase
+4
+Notes
+5
+Achievements
+6
+Tips
+7
+Trivia
+7.1
+Bestiary
+entries
+8
+See also
+9
+History
+10
+References
+Summoning and spawning
+[
+edit
+]
+The Twins can be summoned manually using a
+Mechanical Eye
+at
+night
+(from 7:30 PM to 4:30 AM).
+They also have a
+1/10 (10%)
+chance to spawn naturally at dusk (7:30 PM) during Hardmode once a
+Demon or Crimson Altar
+has been destroyed, as long as they have not yet been defeated at least once in the current world. When spawning naturally, their arrival is announced by the
+status message
+"
+This is going to be a terrible night...
+"
+.
+The Twins must be killed before dawn (4:30 AM), otherwise they flee and despawn.
+Eyes
+[
+edit
+]
+There are two eyes: Retinazer and Spazmatism. Retinazer is a laser-shooting eye with a red iris, while Spazmatism is an eye with a green iris that shoots Cursed Flames.
+Retinazer
+First Form
+Map icon
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Retinazer AI
+Damage
+45
+/
+76
+/
+115
+(contact)
+40
+76
+114
+(
+Eye Laser
+)
+[
+3
+]
+Max Life
+20000
+/
+30000
+/
+38250
+Defense
+10
+KB
+Resist
+100%
+Immune to
+Drops
+Coins
+12
+GC
+30
+GC
+Projectile created
+Projectile created
+Projectile created
+Eye Laser
+Sounds
+Hurt
+Killed
+Eye Laser
+Entering second phase
+Internal
+NPC ID
+:
+125
+Internal
+Projectile ID
+:
+83
+Spazmatism
+First Form
+Map icon
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Spazmatism AI
+Damage
+50
+/
+85
+/
+128
+(contact)
+50
+88
+132
+(
+Cursed Flame
+)
+[
+1
+]
+Max Life
+23000
+/
+34500
+/
+43988
+Defense
+10
+KB
+Resist
+100%
+Immune to
+Inflicts
+debuff
+Inflicts
+debuff
+Inflicts
+debuff
+Debuff
+Cursed Inferno
+Debuff tooltip
+Losing life
+Chance
+68.75%
+[
+2
+]
+Duration
+2–3 seconds
+[
+2
+]
+4–6 seconds
+[
+2
+]
+5–7.5 seconds
+[
+2
+]
+Drops
+Coins
+12
+GC
+30
+GC
+Projectile created
+Projectile created
+Projectile created
+Cursed Flame (hostile)
+Sounds
+Hurt
+Killed
+Cursed Flame
+Entering second phase
+Internal
+NPC ID
+:
+126
+Internal
+Buff ID
+:
+39
+Internal
+Projectile ID
+:
+96
+Retinazer
+Second Form
+Map icon
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Retinazer AI
+Damage
+67
+114
+172
+(contact)
+50
+92
+138
+(
+Death Laser
+)
+36
+68
+102
+(
+Death Laser
+rapid fire)
+[
+3
+]
+Max Life
+8000/20000
+12000/30000
+15300/38250
+[
+3
+]
+Defense
+20
+[
+3
+]
+KB
+Resist
+100%
+Immune to
+Drops
+Coins
+12
+GC
+30
+GC
+Item
+(Quantity)
+Rate
+Retinazer Trophy
+10%
+Projectile created
+Projectile created
+Projectile created
+Death Laser
+Sounds
+Hurt
+Killed
+Death Laser
+Internal
+NPC ID
+:
+125
+Internal
+Projectile ID
+:
+100
+Spazmatism
+Second Form
+Map icon
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Spazmatism AI
+Damage
+75
+127
+192
+(contact)
+60
+108
+162
+(
+Eye Fire
+)
+[
+1
+]
+Max Life
+9200/23000
+13800/34500
+17595/43988
+[
+1
+]
+Defense
+28
+[
+1
+]
+KB
+Resist
+100%
+Immune to
+Inflicts
+debuff
+Inflicts
+debuff
+Inflicts
+debuff
+Debuff
+Cursed Inferno
+Debuff tooltip
+Losing life
+Chance
+68.75%
+[
+2
+]
+Duration
+2–3 seconds
+[
+2
+]
+4–6 seconds
+[
+2
+]
+5–7.5 seconds
+[
+2
+]
+Drops
+Coins
+12
+GC
+30
+GC
+Item
+(Quantity)
+Rate
+Spazmatism Trophy
+10%
+Projectile created
+Projectile created
+Projectile created
+Eye Fire
+Sounds
+Hurt
+Killed
+Eye Fire
+Charge
+Internal
+NPC ID
+:
+126
+Internal
+Buff ID
+:
+39
+Internal
+Projectile ID
+:
+101
+Behavior
+[
+edit
+]
+First phase
+[
+edit
+]
+The eyeball with the red iris, Retinazer, fires purple, high-velocity Eye Lasers at low accuracy when close enough to the player. It will usually attempt to remain diagonally above the player, but moves slower compared to Spazmatism.
+The eyeball with the green iris, Spazmatism, fires green balls of Cursed Flames, which have a
+11/16 (68.75%)
+chance of inflicting the
+Cursed Inferno
+debuff
+for 2–3 /
+4–6
+/
+5–7.5
+seconds. It will usually attempt to remain horizontally in line with the player.
+Both eyes alternate between their signature ranged attacks and charging attacks, much like the
+Eye of Cthulhu
+. Retinazer charges four times while traveling much greater distances than Spazmatism at the expense of longer periods in between charges, while Spazmatism charges ten times within quick, high-velocity bursts that cover shorter distances.
+Second phase
+[
+edit
+]
+When one of the eyes' health dips below 40%, it spins before transitioning into its second form, casting off its retina to reveal its true mechanical appearance before beginning to attack the player after a few seconds. Retinazer transforms at 8,000 /
+12,000
+/
+15,300
+health while Spazmatism transforms at 9,200 /
+13,800
+/
+17,595
+health. During their second phase, the defense of each eye is also increased to 20 and 28 for Retinazer and Spazmatism respectively.
+Retinazer becomes a mechanical eye with a laser cannon in its pupil and now only fires red Death Lasers, ceasing its attempts to ram the player (or align with the player diagonally). It fires at a higher rate, with more damage, and at pinpoint accuracy, periodically switching to a quick barrage with considerably less damage. Both normal and burst lasers are fired more quickly as its health is depleted, leading to a near-constant stream of them near the end.
+Retinazer
+will
+, however, align horizontally with the player when firing barrages, though not as tightly as first-phase Spazmatism does. When not barraging, Retinazer will usually align itself vertically with the player from above.
+Spazmatism becomes a mechanical mouth (similar to the Eye of Cthulhu's second phase) that continuously pursues the player. It alternates between charging at the player six times with increased speed and range, and spewing Eye Fire from its mouth in the form of a continuous stream of Cursed Flames while slowly approaching the player for approximately seven seconds, in a manner similar to the
+Flamethrower
+. The stream of Cursed Flames also has a
+11/16 (68.75%)
+chance of inflicting the
+Cursed Inferno
+debuff
+for 2–3 /
+4–6
+/
+5–7.5
+seconds. Spazmatism no longer attempts to align itself horizontally with the player.
+In
+Expert Mode
+(Desktop, Console and Mobile versions)
+, both eyes fire faster and charge greater distances in their first phases as their health is depleted, and their Cursed Flame and Eye Laser projectiles have a 16.67% higher velocity. In their second phases, Retinazer's barrages scale much more aggressively with health and its slower Death Laser barrages have a 17.65% higher velocity, and Spazmatism has a much shorter delay between individual charges.
+Notes
+[
+edit
+]
+This content is transcluded from
+Mechanical bosses § Notes
+.
+When spawning naturally, a mechanical boss spawns exactly 81 in-game minutes (at 8:51 PM) after the status message has appeared. Being in a layer lower than the
+Surface
+at that moment, or, in singleplayer, exiting the world during that timespan, will prevent the boss from spawning naturally.
+With the
+1/10 (10%)
+chance of spawning naturally at dusk, the resulting chance for each mechanical boss is initially
+1/30 (3.33%)
+. Once one of them has been defeated, the remaining two have a resulting
+1/20 (5%)
+chance of spawning naturally, and after defeating the second one, the last one has the full chance of
+1/10 (10%)
+.
+An
+Eye of Cthulhu
+naturally spawning will take precedence over a mechanical boss naturally spawning.
+[
+4
+]
+A
+Lantern Night
+(Desktop, Console and Mobile versions)
+occurring will prevent a mechanical boss from naturally spawning. However, summoning a mechanical boss using one of the summon items will cancel out the Lantern Night, just like any other boss summon.
+In worlds that combine the
+For the Worthy
+(Desktop, Console and Mobile versions)
+and
+Remix
+(Desktop, Console and Mobile versions)
+seeds, the player cannot summon the mechanical bosses separately, they have to summon the
+Mechdusa
+instead.
+It is possible to summon a mechanical boss in
+pre-Hardmode
+if the summoning item is brought in from another world. However, if the Wall of Flesh has not been defeated,
+Plantera's Bulbs
+will not start spawning.
+Killing both eyes is required for the boss to collectively drop all of its loot, including dropped
+Hearts
+. Thus, killing one of the eyes will not drop any Hearts.
+Both eyes can drop their respective
+trophy
+when killed, regardless of which is killed first. It is also possible (
+1/100 (1%)
+chance) for both trophies to drop in one battle.
+Two pairs of The Twins that spawned.
+In single player The Twins can only despawn if both of their despawn timers reach 0 at the same time, which causes them to despawn together. In multiplayer, however, it is possible for them to despawn separately.
+This can be exploited by timing 2 players' deaths such that one twin despawns, then a player respawns, allowing for an easier battle with only one twin.
+Achievements
+[
+edit
+]
+Buckets of Bolts
+•
+“Defeat the three nocturnal mechanical menaces: the Twins, the Destroyer, and Skeletron Prime.”
+Defeat all three
+mechanical bosses
+.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Mecha Mayhem
+•
+“Do battle against the Twins, the Destroyer, and Skeletron Prime simultaneously and emerge victorious.”
+Summon all three
+mechanical bosses
+simultaneously and defeat all of them.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Slayer of Worlds
+•
+“Defeat every boss in Terraria.”
+Defeat every
+boss
+in the game.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Tips
+[
+edit
+]
+For more elaborate strategies on defeating The Twins, including
+weapon
+and
+arena
+recommendations, see
+Guide:The Twins strategies
+.
+Focus on defeating one eye completely first without inflicting too much damage on the other one. Battling The Twins while both are in their second form makes the battle much more difficult, especially in
+Expert Mode
+(Desktop, Console and Mobile versions)
+.
+Spazmatism may be a better choice for defeating first, since its Cursed Flames are difficult to avoid without proper mobility equipment and
+buffs
+in its second phase. Retinazer is less deadly, as it cannot inflict
+debuffs
+and will not charge in its second phase, which helps the player attack it from a safe distance with ranged attacks.
+In its first phase, Retinazer's accuracy is low enough that it will simply miss most shots against a stationary player. If Spazmatism is already defeated, even moderately tanky builds can maximize DPS for less effort by staying put, except to dodge charges.
+The Twins are only immune to
+Confused
+and
+Poisoned
+, so using a weapon that inflicts a debuff may be useful during the fight.
+A good
+arena
+for this boss is simply a long, flat plane. With
+Lightning Boots
+(or better) and a
+ranged
+or
+magic weapon
+, the player can continually outrun The Twins' attacks while firing back at them.
+In its second phase, Retinazer can only attack the player if it has an unobstructed line of sight. Hiding in a box prevents it from dealing any damage.
+A
+Gravitation Potion
+can be an excellent method of keeping distance from the Twins, allowing them to be attacked freely.
+Trivia
+[
+edit
+]
+Retinazer's name is a
+portmanteau
+of
+retina
+, a part of the eye, and
+laser
+. Spazmatism's name is a portmanteau of
+spasm
+, meaning to twitch uncontrollably, and
+astigmatism
+, an eye disorder that creates blurry or distorted vision.
+Spazmatism's second form has visible bolts along either side, whereas Retinazer's second form only has them along one side.
+The Twins seem to have complete
+heterochromia iridum
+(two different eye colors).
+The Twins are the only boss with two trophies, and the only
+mechanical boss
+with more than one phase.
+Despite inflicting it, Spazmatism is not immune to Cursed Inferno.
+The Twins are one of three bosses with a corresponding
+minion
+(
+Optic Staff
+), the others being the
+Martian Saucer
+(Desktop, Console and Mobile versions)
+(
+Xeno Staff
+(Desktop, Console and Mobile versions)
+) and
+Duke Fishron
+(
+Tempest Staff
+).
+– According to the
+Terraria
+lore pages
+, The Twins were one of the three mechanical recreations of Cthulhu's missing organs. They are a recreation of Cthulhu's eyes.
+The Twins seem to be bio-mechanical hybrids since they are not immune to debuffs like
+On Fire!
+,
+Cursed Inferno
+, or
+Acid Venom
+, even when transformed.
+The Twins make an appearance in
+Don't Starve Together
+as the
+Twins of Terror
+, the harder version of the original Eye of Terror. However, unlike in
+Terraria
+, Retinazer is known as "Retinazor," they can both spawn minions, do not fire any projectiles, and can charge towards players in both phases.
+Bestiary
+entries
+Retinazer:
+"
+Belonging to a pair of mechanically recreated Eyes of Cthulhu, this one focuses its energy into firing powerful lasers.
+"
+Spazmatism:
+"
+Belonging to a pair of mechanically recreated Eyes of Cthulhu, this one chases at high speed, exhaling cursed flames.
+"
+See also
+[
+edit
+]
+The Destroyer
+Skeletron Prime
+Mechdusa
+Twins of Terror
+at the Don't Starve Wiki
+History
+[
+edit
+]
+For changes which affect all the mechanical bosses, see
+mechanical bosses history
+.
+Desktop version
+Desktop 1.4.5.0
+: Changed boss track to
+The Twins
+. Previously played
+Boss 2
+.
+Desktop 1.4.1.2
+: Now immune to Poisoned.
+Desktop 1.4.0.1
+:
+The Twins now use their map icons correctly. Before this, Retinazer used both first phase icons while Spazmatism used both second phase icons.
+Decreased Spazmatism's Cursed Inferno duration to compensate for increased Cursed Inferno
+DPS
+. The debuff can now last for 3 /
+6
+/
+7.5
+seconds (chance of
+6/16 (37.5%)
+), 2 /
+4
+/
+5
+seconds (
+5/16 (31.25%)
+), or not be inflicted at all (
+5/16 (31.25%)
+). Previous durations were 8 /
+16
+seconds (chance of
+8/48 (16.67%)
+), 5 /
+10
+seconds (
+10/48 (20.83%)
+), 3 /
+6
+seconds (
+15/48 (31.25%)
+), or not being inflicted at all (
+15/48 (31.25%)
+).
+Added the
+Pair of Eyeballs
+and the
+Twins Relic
+as Master Mode drops.
+Desktop 1.3.5
+: Sprites updated.
+Old sprites for Retinazer were:
+.
+Old sprites for Spazmatism were:
+.
+Desktop 1.3.0.1
+: Added the
+Mechanical Wheel Piece
+as an Expert Mode drop.
+Desktop 1.2.3
+:
+Increased Spazmatism's health to 23,000, decreased damage for both.
+The Twins now transform at 2/5th HP, instead of at half HP.
+Now only drop 15–30
+Hallowed Bars
+instead of 20–35.
+One of The Twins can no longer despawn as long as the other is still active.
+Desktop 1.2
+:
+Now have a chance to spawn naturally at dusk with the message: "
+This is going to be a terrible night...
+".
+Will now drop 20–40
+Souls of Sight
+instead of 20–30.
+Health and damage for both reduced from 24,000 and 50 to 20,000 and 40, respectively.
+Desktop 1.1
+: Introduced.
+Console version
+Console 1.0.933.1
+: Added the Mechanical Wheel Piece as an Expert Mode drop. (
+)
+Console 1.0.750.0
+: Added the Mechanical Wheel Piece as an Expert Mode drop. (
+)
+Console 1.06
+:
+Increased Spazmatism's health to 23,000, decreased damage for both.
+The Twins now transform at 2/5th HP, instead of at half HP.
+Now only drop 15–30 Hallowed Bars instead of 20–35.
+One of The Twins can no longer despawn as long as the other is still active.
+Console 1.02
+:
+Now have a chance to spawn naturally at dusk.
+Will now drop 20–40 Souls of Sight instead of 20–30.
+Health and damage for both reduced from 24,000 and 50 to 20,000 and 40, respectively.
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced with changes up to Desktop 1.3.0.1.
+Mobile version
+Mobile 1.2.11212
+:
+Increased Spazmatism's health to 23,000, decreased damage for both.
+The Twins now transform at 2/5th HP, instead of at half HP.
+Now only drop 15-30 Hallowed Bars instead of 20–35.
+One of The Twins can no longer despawn as long as the other is still active.
+Mobile 1.2.6508
+:
+Now have a chance to spawn naturally at dusk.
+Will now drop 20–40 Souls of Sight instead of 20–30.
+Health and damage for both reduced from 24,000 and 50 to 20,000 and 40, respectively.
+Mobile 1.1.5536
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced with changes up to Desktop 1.2.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+1.2
+1.3
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI()
+in
+Terraria.NPC.cs
+. The relevant part is the
+aiStyle == 31
+block. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+2.0
+2.1
+2.2
+2.3
+2.4
+2.5
+2.6
+2.7
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+StatusPlayer()
+in
+Terraria.Projectile.cs
+. The relevant part is the
+type == 96 || type == 101
+block. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+3.0
+3.1
+3.2
+3.3
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI()
+in
+Terraria.NPC.cs
+. The relevant part is the
+aiStyle == 30
+block. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+UpdateTime()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

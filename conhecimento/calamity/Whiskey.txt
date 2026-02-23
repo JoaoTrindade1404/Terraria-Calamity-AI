@@ -1,0 +1,649 @@
+Whiskey
+Statistics
+Type
+Potion
+–
+Alcohol
+Use time
+17
+Average
+Tooltip
+Provides between -15% and 15% damage to the held weapon's class
+Each class tracks this boost individually
+This boost lowers the longer you hold weapons of the same class, taking 10 seconds to fully decay
+This boost recharges when holding weapons of a different class, taking 5 seconds to fully recharge
+Drinking more than 3 different alcohols might not end well with your liver
+Inflicts
+Debuff
+Whiskey
+Debuff duration
+6 minutes
+Debuff tooltip
+Increased damage when swapping weapons
+Rarity
+Sell
+2
+Research
+20 required
+Whiskey
+is a craftable
+Hardmode
+alcohol
+. Upon consumption, it inflicts the
+Whiskey
+debuff
+, which increases the damage of all classes by 15%, but holding a weapon decreases the held weapon's class damage linearly until it reaches -15% after 10 consecutive seconds of holding the item. Holding a weapon of a different class recovers the damage boost of all other classes, being able to revert linearly from -15% to +15% in 5 seconds.
+While the effects of the Whiskey debuff are mostly beneficial, it is still considered a debuff, and therefore cannot be removed by right-clicking the icon.
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Keg
+Ingredient(s)
+Amount
+Bottle
+10
+Spicy Pepper
+1
+Result
+Whiskey
+10
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Reworked:
+No longer grants 4% damage, 2% critical strike chance, and 20% knockback, but reduces defense by 5%.
+Now increases damage by 15%, but the damage boost slowly exhausts while holding a weapon of a single class, with a minimum of reducing damage by 15%. The damage boost is applied independently for each class and will recover while holding a weapon of a different class.
+Now uses 10 Bottles and 1 Spicy Pepper in its recipe instead of 1 Ale and 5 Starblight Soot, no longer has an alternate Blood Orb recipe, and yields 10 instead of 1.
+Now uses the
+rarity instead of
+.
+Decreased sell price from
+30
+to
+2
+.
+Increased research requirement from 5 to 20.
+Now produces drink particles when consumed.
+2.0.5
+:
+Can now be crafted from 1 Ale and 5 Starblight Soot at a Keg, or 1 Bottled Water, 5 Blood Orbs, and 1 Starblight Soot at an Alchemy Table.
+Removed its flavor tooltip.
+Resprited its buff. Previous sprite was
+2.0.4.001
+: Now mentions the Alcohol Poisoning mechanic in its tooltip.
+2.0.3.003
+: Resprited buff. Previous sprite was
+1.5.1.001
+:
+Now uses the
+rarity instead of
+.
+Resprited. Previous sprite was
+1.5.0.001
+:
+Now decreases defense by 5% instead of by 8 defense.
+Decreased buy price from
+5
+to
+2
+.
+Increased buff duration from 5 minutes to 8.
+1.4.5.002
+: Resprited. Previous sprite was
+1.4.3.002
+: Moved the flavor text to the first line of tooltip.
+1.4.1.001
+: Buffed damage and knockback boosts from 3% to 4%, but nerfed critical strike chance boost from 3% to 2%.
+1.4.0.001
+: Introduced.
+v
+·
+d
+·
+e
+Consumables:
+Potions
+(
+Buff Potions
+) •
+Ammunition
+•
+Materials
+(
+Drops
+•
+Ores
+•
+Bars
+) •
+Miscellaneous
+Potions
+Recovery Potions
+Aureus Cell
+•
+Bloodfin
+•
+Hadal Stew
+•
+Omega Healing
+•
+Supreme Healing
+•
+Supreme Mana
+Food
+Baguette
+•
+Barberry
+•
+Blasphemous Donut
+•
+Cometfruit
+•
+Delicious Meat
+•
+Hadal Stew
+•
+Jackfruit
+•
+Lava Chicken Broth
+•
+Lotus
+•
+Mangosteen
+•
+Salak
+•
+Shroom Bowl
+Alcohols
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fireball
+•
+Grape Beer
+•
+Manhattan
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Purple Haze
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Permanent Power-ups
+Health
+Miracle Fruit
+•
+Sacred Strawberry
+•
+Sanguine Tangerine
+•
+Tainted Cloudberry
+Mana
+Comet Shard
+•
+Enchanted Starfish
+•
+Ethereal Core
+•
+Phantom Heart
+Rage Meter
+Infernal Blood
+•
+Mushroom Plasma Root
+•
+Red Lightning Container
+Adrenaline Meter
+Ectoheart
+•
+Electrolyte Gel Pack
+•
+Starlight Fuel Cell
+Other
+Celestial Onion
+Other
+Hair Dyes
+•
+Odd Mushroom
+Buff Potions
+Offense
+Aureus Cell
+•
+Photosynthesis
+•
+Shadow
+Flasks
+Flask of Brimstone
+•
+Flask of Crumbling
+•
+Flask of Holy Flames
+Detection and Vision
+Anechoic Coating
+•
+Potion of Omniscience
+Movement
+Bounding
+•
+Calcium
+•
+Gravity Normalizer
+•
+Soaring
+Other
+Astral Injection
+•
+Ceaseless Hunger
+•
+Sulphurskin
+•
+Zen
+•
+Zerg
+Ammunition
+Arrows
+Bloodfire
+•
+Cinder
+•
+Elysian
+•
+Icicle
+•
+Sprouting
+•
+Vanquisher
+•
+Verium Bolt
+Bullets
+Bloodfire
+•
+Bubonic Round
+•
+Dryad's Tear
+•
+Flash Round
+•
+God Slayer Slug
+•
+Hailstorm
+•
+Hallow-Point Round
+•
+Holy Fire
+•
+Hyperius
+•
+Marksman Round
+•
+Mortar Round
+•
+Rubber Mortar Round
+Miscellaneous
+Astral Solution
+•
+Blood Rune
+Materials
+Crafted
+Anodized Wulfrum Metal
+•
+Ascendant Spirit Essence
+•
+Bloodstone Core
+•
+Core of Calamity
+•
+Galactica Singularity
+•
+Lab Seeking Mechanism
+•
+Miracle Matter
+•
+Sea Remains
+•
+Unholy Core
+Fished
+Aldebaran Alewife
+•
+Coastal Demonfish
+•
+Crag Bullhead
+•
+Prismatic Guppy
+•
+Procyonid Prawn
+•
+Shadowfish
+•
+Sunken Sailfish
+•
+Twinkling Pollox
+Found
+Dubious Plating
+•
+Mysterious Circuitry
+•
+Prototype Plasma Drive Core
+•
+Suspicious Scrap
+Drops
+Pre-Hardmode
+Ancient Bone Dust
+•
+Blighted Gel
+•
+Blood Orb
+•
+Energy Core
+•
+Pearl Shard
+•
+Prism Shard
+•
+Purified Gel
+•
+Stormlion Mandible
+•
+Sulphuric Scale
+•
+Wulfrum Metal Scrap
+Hardmode
+Ashes of Calamity
+•
+Aureus Cell
+•
+Corroded Fossil
+•
+Depth Cells
+•
+Essence of Eleum
+•
+Essence of Havoc
+•
+Essence of Sunlight
+•
+Grand Scale
+•
+Infected Armor Plating
+•
+Living Shard
+•
+Lumenyl
+•
+Meld Blob
+•
+Mollusk Husk
+•
+Plague Cell Canister
+•
+Solar Veil
+•
+Starblight Soot
+•
+Titan Heart
+Post-
+Moon Lord
+Armored Shell
+•
+Ashes of Annihilation
+•
+Bloodstone
+•
+Dark Plasma
+•
+Darksun Fragment
+•
+Divine Geode
+•
+Effulgent Feather
+•
+Endothermic Energy
+•
+Exo Prism
+•
+Nightmare Fuel
+•
+Necroplasm
+•
+Reaper Tooth
+•
+Ruinous Soul
+•
+Twisting Nether
+•
+Unholy Essence
+•
+Yharon Soul Fragment
+Ores and Bars
+Pre-Hardmode
+Ores
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Bars
+Aerialite Bar
+Hardmode
+Ores
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Bars
+Astral Bar
+•
+Cryonic Bar
+•
+Life Alloy
+•
+Meld Construct
+•
+Perennial Bar
+•
+Scoria Bar
+Post-
+Moon Lord
+Ores
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Bars
+Auric Bar
+•
+Cosmilite Bar
+•
+Miracle Matter
+•
+Shadowspec Bar
+•
+Uelibloom Bar
+Miscellaneous
+Summoning
+Boss
+Abombination
+•
+Ashes of Calamity
+•
+Astral Chunk
+•
+Blessed Phoenix Egg
+•
+Bloody Worm Food
+•
+Ceremonial Urn
+•
+Charred Idol
+•
+Cosmic Worm
+•
+Cryo Key
+•
+Death Whistle
+•
+Decapodita Sprout
+•
+Desert Medallion
+•
+Eidolon Tablet
+•
+Exotic Pheromones
+•
+Eye of Desolation
+•
+Mark of Providence
+•
+Naiad's Warhorn
+•
+Necroplasmic Beacon
+•
+NO
+•
+Overloaded Sludge
+•
+Portabulb
+•
+Profaned Core
+•
+Profaned Shard
+•
+Sandstorm's Core
+•
+Seafood
+•
+Starcore
+•
+Teratoma
+•
+Titan Heart
+Event
+Arid Artifact
+•
+Caustic Tear
+•
+Martian Distress Remote
+•
+Terminus
+•
+Torrential Tear
+Other
+Super Dummy
+Grab bags
+Abyssal Treasure
+•
+Crates
+(
+Astral
+•
+Brimstone
+•
+Eutrophic
+•
+Hydrothermal
+•
+Monolith
+•
+Prism
+•
+Slag
+•
+Sulphurous
+) •
+Fish of Flight
+•
+Fleshy Geode
+•
+Glimmering Gemfish
+•
+Gorecodile
+•
+Necromantic Geode
+•
+Starter Bag
+•
+Stuffed Fish
+•
+Sulphuric Treasure
+•
+Treasure Bag
+Bait
+Arcturus Astroidean
+•
+Baby Ghost Bell
+•
+Bloodworm
+•
+Grand Marquis Bait
+•
+Sea Minnow
+•
+Twinkler
+Fishing Drops
+Charred Lasher
+•
+Greenwave Loach
+Seeds
+Astral Grass Seeds
+•
+Cinder Blossom Seeds
+•
+Small Spine
+Other
+Coldheart Icicle
+•
+Draedon's Logs
+•
+Draedon Power Cell
+•
+Lore items
+•
+Schematics
+•
+Wulfrum Digging Turtle

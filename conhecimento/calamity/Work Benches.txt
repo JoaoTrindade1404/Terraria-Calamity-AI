@@ -1,0 +1,687 @@
+Work Benches
+Statistics
+Type
+Furniture
+–
+Crafting station
+Placeable
+Dimensions
+2 wide × 1 high
+Use time
+15
+Average
+Rarity
+Sell
+30
+Research
+1 required
+Placed Work Benches
+Work Benches
+are
+furniture
+items that function as
+crafting stations
+. The Calamity Mod currently adds eighteen types of Work Benches to the game, each corresponding to specific
+sets of furniture
+.
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Ancient Work Bench
+Brimstone Slag
+(10)
+Ashen Altar
+Ashen Work Bench
+Smooth Brimstone Slag
+(10)
+Acidwood Work Bench
+Acidwood
+(10)
+By Hand
+Ancient Navystone Work Bench
+Ancient Smooth Navystone
+(10)
+Driftwood Work Bench
+Driftwood
+(10)
+Exo Work Bench
+Exo Plating
+(10)
+Marnite Work Bench
+Polished Marnite Block
+(4)
+Monolith Work Bench
+Astral Monolith
+(10)
+Navystone Work Bench
+Smooth Navystone
+(10)
+Otherworldly Work Bench
+Otherworldly Stone
+(10)
+Sacrilegious Work Bench
+Occult Brick
+(10)
+Cosmilite Work Bench
+Cosmilite Brick
+(10)
+Cosmic Anvil
+Silva Work Bench
+Silva Crystal
+(10)
+Glass Kiln
+Anodized Wulfrum Work Bench
+Rounded Anodized Wulfrum Panels
+(10)
+Heavy Work Bench
+Wulfrum Work Bench
+Wulfrum Plating
+(10)
+Botanic Work Bench
+Uelibloom Brick
+(10)
+Living Loom
+Plagued Work Bench
+Plagued Containment Brick
+(10)
+Plague Infuser
+Profaned Work Bench
+Profaned Rock
+(10)
+Profaned Crucible
+Statigel Work Bench
+Statigel Block
+(10)
+Solidifier
+Abyss Work Bench
+Smooth Abyss Gravel
+(10)
+Void Condenser
+Stratus Work Bench
+Stratus Brick
+(10)
+Void Work Bench
+Smooth Voidstone
+(10)
+total: 22 row(s)
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Introduced Anodized Wulfrum Work Bench, Driftwood Work Bench, Marnite Work Bench, and Navystone Work Bench.
+Renamed Eutrophic Work Bench to Ancient Navystone Work Bench.
+Ancient Work Bench now requires an Ashen Altar to craft instead of an Ancient Altar.
+Ancient Navystone Work Bench now uses Ancient Smooth Navystone in its recipe instead of Navystone, and no longer requires a Eutrophic Shelf to craft.
+Botanic Work Bench now requires a Living Loom to craft instead of a Botanic Planter.
+Monolith Work Bench no longer requires a Monolith Amalgam to craft.
+Otherworldly Work Bench no longer requires an Ancient Manipulator to craft.
+Silva Work Bench now requires a Glass Kiln to craft instead of a Silva Basin.
+Statigel Work Bench now requires a Solidifier to craft instead of a Static Refiner.
+Stratus Work Bench now requires a Void Condenser to craft instead of an Ancient Manipulator.
+Wulfrum Work Bench now requires a Heavy Work Bench to craft instead of a Wulfrum Labstation.
+All Work Benches now have a sell price of
+30
+.
+Fixed Exo Work Bench, Monolith Work Bench, and Wulfrum Work Bench still drawing glowmasks while invisible through Echo Coating.
+2.0.3.008
+: Wulfrum Work Bench is now 2 tiles wide instead of 3.
+2.0.3.005
+:
+Plagued Work Bench no longer uses 2 Plague Cell Canisters in its recipe.
+Fixed Abyss Work Bench, Acidwood Work Bench, Ancient Work Bench, Ashen Work Bench, Cosmilite Work Bench, Exo Work Bench, Monolith Work Bench, and Otherworldly Work Bench's item names being overridden in Journey Mode's research tab.
+2.0.3.002
+: Ancient Work Bench, Ashen Work Bench, Exo Work Bench, and Sacrilegious Work Bench now use the
+rarity.
+2.0.2.002
+:
+Renamed "Wulfrum Workbench" to "Wulfrum Work Bench".
+Wulfrum Work Bench now uses 10 Wulfrum Plating in its recipe instead of 10 Wulfrum Metal Scraps.
+Changed the map icon color of Wulfrum Work Bench from
+#475F72 ●
+to
+#649964 ●
+.
+2.0.2.001
+: Introduced Wulfrum Workbench.
+2.0.1.002
+: Introduced Sacrilegious Work Bench.
+1.5.1.001
+:
+Introduced Acidwood Work Bench and Exo Work Bench.
+All Calamity Work Benches now share the same minimap icon names instead of being identical to their item names.
+1.5.0.001
+:
+Otherworldly Work Bench now requires an Ancient Manipulator to craft instead of a Draedon's Forge.
+Cosmilite Work Bench now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Resprited Statigel Work Bench, Stratus Work Bench, and Void Work Bench. Previous sprites were
+1.4.5.001
+: Renamed "Plagued Plate Work Bench" to "Plagued Work Bench".
+1.4.3.001
+: Introduced Monolith Work Bench.
+1.4.2.106
+: Resprited Profaned Work Bench. Previous sprite was
+1.4.2.003
+:
+Introduced Botanic, Eutrophic, Otherworldly, Plagued Plate, Silva, and Stratus Work Benches.
+Renamed "Abyss Workbench" to "Abyss Work Bench".
+Renamed "Ancient Workbench" to "Ancient Work Bench".
+Renamed "Ashen Workbench" to "Ashen Work Bench".
+Renamed "Cosmilite Workbench" to "Cosmilite Work Bench".
+Renamed "Profaned Workbench" to "Profaned Work Bench".
+Renamed "Statigel Workbench" to "Statigel Work Bench".
+Renamed "Void Workbench" to "Void Work Bench".
+1.4.1.002
+:
+Ancient and Ashen Workbenches now use the
+rarity instead of
+.
+Ancient Workbench can no longer be crafted with Ashen Workbench and Essences of Chaos at an Ashen Altar.
+Ashen Workbench can no longer be crafted with Ancient Workbench and Unholy Cores at an Ancient Altar.
+Resprited Cosmilite Workbench. Previous sprite was
+1.3.4.101
+: Introduced Abyss, Ancient, Ashen, Cosmilite, Profaned, Statigel, and Void Workbenches.
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

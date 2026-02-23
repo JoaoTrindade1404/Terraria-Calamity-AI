@@ -1,0 +1,1071 @@
+Paladin
+Hardmode exclusive
+Throwing attack
+Classic
+Expert
+Master
+Statistics
+Type
+Enemy
+Environment
+Dungeon
+AI Type
+Fighter AI
+Damage
+100
+/
+200
+/
+300
+(contact)
+120
+180
+270
+(
+Paladin's Hammer
+)
+Max Life
+5000
+/
+10000
+/
+15000
+Defense
+50
+KB
+Resist
+100%
+Banner
+Paladin Banner
+(Desktop, Console and Mobile versions)
+Immune to
+Drops
+Coins
+5
+GC
+12
+GC
+50
+SC
+Item
+(Quantity)
+Rate
+BBQ Ribs
+(Desktop, Console and Mobile versions)
+14.29%
+Paladin's Hammer
+6.67%
+12.89%
+Paladin's Shield
+10%
+19%
+Projectile created
+Projectile created
+Projectile created
+Paladin's Hammer (hostile)
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+290
+Internal
+Projectile ID
+:
+300
+The
+Paladin
+is a rare, resilient
+Hardmode
+, post-
+Plantera
+enemy
+that spawns in the
+Dungeon
+after Plantera is defeated. It is immune to
+knockback
+and attacks by rapidly throwing hammer projectiles which can pass through
+blocks
+and inflict extreme damage.
+It is one of the few entities that can be detected by the
+Lifeform Analyzer
+(Desktop, Console and Mobile versions)
+or its upgrades. The Paladin requires 25 kills to be awarded completion of its
+Bestiary
+entry and corresponding
+banner
+, as opposed to the usual 50 kills.
+[
+1
+]
+Brick walls
+Faction flags
+in this area:
+Paladins spawn most often in areas of the Dungeon backed by
+brick walls
+. They can also spawn in other areas, but with a significantly reduced chance.
+Contents
+1
+Notes
+2
+Tips
+3
+Trivia
+4
+History
+5
+References
+Notes
+[
+edit
+]
+Paladins are exceptionally tough enemies. Their hammer attack is unusually versatile for a non-
+boss
+enemy and inflicts extreme damage. Paladins also have more
+health
+than
+Skeletron
+, knockback immunity, and have as much
+defense
+as the
+Moon Lord
+(Desktop, Console and Mobile versions)
+and
+Duke Fishron
+(in its first form), making it difficult to kill and dangerous to try to slip past or ignore.
+Although Paladins have a visual height of 4 tiles, they can pass through 3 tile-tall corridors.
+Paladins cannot throw hammers while moving or while being hit.
+Paladins are much less likely to attack players outside their line-of-sight.
+Tips
+[
+edit
+]
+Because a Paladin's attack will be interrupted if it takes damage, quickly firing weapons can stop it from attacking entirely.
+Most
+melee weapons
+are capable of hitting fast enough, although the Paladin's immunity to knockback, as well as other, surrounding enemies, may make this tough to pull off.
+Fast-firing
+ranged weapons
+can also be used, however, other enemies may get in the way, allowing the Paladin to attack. Consider using piercing or exploding shots. A
+Piranha Gun
+is exceptionally effective.
+Magic weapons
+with piercing capabilities can be used to great effect. Notable examples include the
+Heat Ray
+(
+(Old-gen console and 3DS versions)
+),
+Nettle Burst
+,
+Wasp Gun
+or
+Magical Harp
+. Once obtained, a
+Shadowbeam Staff
+or
+Rainbow Gun
+can also be used.
+Summon weapons
+are extremely useful for taking out Paladins.
+(Desktop, Console and Mobile versions)
+If the Paladin is targeted, the minions will almost always hit it fast enough to halt its attacks. The player can then focus on taking out other enemies and staying a safe distance away from them. The
+Desert Tiger Staff
+(Desktop, Console and Mobile versions)
+,
+Terraprisma
+(Desktop, Console and Mobile versions)
+,
+Tempest Staff
+, and
+Raven Staff
+are the best minion weapons available at this point of progression.
+As Paladins usually cease to attack as soon as their line of sight is blocked, closed
+doors
+and walls (which may include openings with a width of one block) are a safe barrier. Weapons that are capable of attacking through blocks (e.g.
+Death Sickle
+) or those that fit through small holes (e.g.
+Scourge of the Corruptor
+or
+Nimbus Rod
+) can be used to defeat Paladins with little risk.
+Fighting it in smaller hallways is not recommended, as this leaves no room for dodging, and often leads to a quick death. It may be possible to defeat a Paladin in a longer, two-way corridor by continuously attacking while backing away, but additional enemies potentially getting in the way still pose a threat.
+Getting hit by a Paladin's body deals less damage than getting hit by one of its hammers, unless in
+Expert Mode
+(Desktop, Console and Mobile versions)
+or
+Master Mode
+(Desktop, Console and Mobile versions)
+.
+In
+Expert Mode
+(Desktop, Console and Mobile versions)
+, Paladins will despawn even if they pick up coins.
+Trivia
+[
+edit
+]
+Out of all Dungeon enemies, the Paladin drops the most
+coins
+upon death.
+It visibly holds the items that it drops: the
+Paladin's Hammer
+and
+Paladin's Shield
+.
+The Paladin drops the third most
+coins
+of any non-
+boss
+enemy, tied with the
+Pirate Captain
+.
+In real life, a
+paladin
+is usually a heroic champion (especially a knightly one) or a defender or advocate of a noble cause. The twelve foremost knights of Emperor
+Charlemagne
+'s court are also called paladins.
+The
+Bestiary
+entry for the Paladin:
+"
+In distant history, these mighty undead knights once guarded a prosperous city before a massive curse befell them.
+"
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.0.3
+: Sprite updated.
+Desktop 1.4.0.1
+:
+Can now drop the
+BBQ Ribs
+.
+Drop rates of items changed due to algorithm changed:
+Paladin's Hammer
+: increased from 6.67% /
+9.78%
+to 6.67% /
+12.89%
+.
+Paladin's Shield
+: increased from 9.33% /
+13.56%
+to 10% /
+19%
+.
+Desktop 1.3.0.1
+: Can now drop its own respective banner.
+Desktop 1.2.3
+: Now immune to
+Confused
+.
+Desktop 1.2.0.3
+: Drop chance of items reduced.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, field
+Sets.KillsToBanner
+in
+Terraria.ID.ItemID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

@@ -1,0 +1,892 @@
+Sepulcher
+Statistics
+Type
+Burrowing Enemy
+Damage
+0 (Contact)
+160 /
+320
+/
+480
+(Brimstone Dart)
+Max Life
+300000 /
+345000
+Defense
+0
+DR
+99.99%
+KB
+Resist
+100%
+Immune to
+All
+debuffs
+except:
+Sounds
+Killed
+Spawn
+Brimstone Dart
+The
+Sepulcher
+is a post-
+Moon Lord
+boss servant
+that is summoned by
+Supreme Witch, Calamitas
+. It spawns twice during the fight: Once after the first bullet hell, and later when Calamitas is at 8% health (shortly after the final bullet hell). 10 Brimstone Hearts will spawn along with it, which are spread across the upper corners of Calamitas' arena. These hearts must be destroyed in order to kill the Sepulcher, as it is basically invulnerable to direct damage.
+The Sepulcher slithers on the background and periodically charges at Calamitas, producing dense rings of accelerating
+Brimstone Darts
+on contact with her. It does not deal contact damage.
+Contents
+1
+Segments
+2
+Summons
+3
+Resistances
+4
+Notes
+5
+Trivia
+6
+History
+Segments
+[
+edit
+]
+Sepulcher Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+300,000 /
+345,000
+Defense
+0
+DR
+99.99%
+KB
+Resist
+100%
+Sepulcher Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+300,000 /
+345,000
+Defense
+0
+DR
+99.99%
+KB
+Resist
+100%
+Sepulcher Body
+Weak
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+300,000 /
+345,000
+Defense
+0
+DR
+99.99%
+KB
+Resist
+100%
+Sepulcher Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+300,000 /
+345,000
+Defense
+0
+DR
+99.99%
+KB
+Resist
+100%
+Summons
+[
+edit
+]
+Brimstone Heart
+Statistics
+Type
+Flying Enemy
+Damage
+0
+Max Life
+15,000 /
+30,000
+/
+45,000
+Defense
+0
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Sounds
+Hurt
+Killed
+Resistances
+[
+edit
+]
+Brimstone Hearts take reduced damage from most non-
+minion
+piercing projectiles
+. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+Brimstone Hearts take:
+70% damage from
+Surge Driver
+'s comet and
+Supernova
+'s stealth strike explosion.
+66% damage from
+Celestus
+' mini scythes.
+Notes
+[
+edit
+]
+The Sepulcher has 53 segments in total.
+During the
+Boss Rush
+, Brimstone Hearts will have 10,000 maximum health regardless of difficulty.
+The Sepulcher can be killed without destroying the Brimstone Hearts. This requires 1,000,000 or more damage to be dealt in a single hit, getting past Sepulcher's 99.9999% damage reduction (without the damage being reduced to 0 due to Calamity's change to damage rounding). The fight will progress normally afterwards.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Sepulcher:
+"An amalgamation of souls and flesh given new form and purpose via necromancy. This twisted perversion of life is inspired by the auric dragons' method of revival, though it is plain to see that any grace the dragons may have had is not present here. The school of magic used to create Sepulcher was forbidden in the Deific Era, yet many still practiced it in secrecy."
+A
+sepulcher
+is a kind of tomb or burial chamber.
+When defeated, several groups of small
+passive souls
+will float out of its remains.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed dart damage from 250 /
+440
+/
+464
+/
+488
+/
+750
+to 160 /
+320
+/
+480
+.
+Now has a black background in the bestiary.
+Sprite no longer flips horizontally.
+Brimstone Heart is now immune to Vulnerability Hex and True Vulnerability Hex.
+Brimstone Heart no longer takes 80% damage from Executioner's Blade's stealth strike.
+Fixed Brimstone Heart dealing contact damage for 1 frame when initially spawned in.
+2.0.5
+: Fixed Brimstone Heart's artery trails not appearing properly.
+2.0.4.005
+: Fixed multiplayer desyncs which caused it to appear as only a head.
+2.0.4.001
+:
+Now always spawns at the bottom of the arena.
+No longer flies slowly towards the player while shooting X-shaped patterns of darts from its segments. It now attempts to charge at Supreme Calamitas every few seconds, creating a dense ring of darts when it contacts her.
+Brimstone Hearts are no longer immune to lifesteal.
+Brimstone Hearts now take 70% damage from Supernova's stealth strike explosion.
+2.0.3.007
+: Fixed its bestiary entry using the wrong apostrophe.
+2.0.3.002
+:
+It and Brimstone Heart are now affected by the
+Boss Health Boost Percentage
+configuration option.
+Changed the words "Auric Dragons" in its bestiary entry to be lower case.
+2.0.2.002
+: Now properly displays vanilla debuff colors and Hunter Potion effects.
+2.0.2.001
+: No longer deletes piercing projectiles.
+2.0.1.003
+:
+Brimstone Hearts no longer take less damage from Seraphim's laser.
+Buffed Brimstone Heart's Boss Rush heath from 10,000 /
+20,000
+/
+30,000
+to 20,000 /
+40,000
+/
+60,000
+.
+2.0.1.002
+: Brimstone Heart no longer has a global grenade resistance.
+2.0.1.001
+: Fixed sprite errors on the alternative body.
+2.0.0.001
+: Nerfed Brimstone Dart damage from 320 /
+480
+/
+504
+/
+532
+to 250 /
+440
+/
+464
+/
+476
+.
+1.5.1.001
+:
+Nerfed Brimstone Dart damage from 350 /
+528
+/
+556
+/
+572
+to 320 /
+480
+/
+504
+/
+532
+.
+Brimstone Heart is now vulnerable to cold debuffs but resistant to heat debuffs.
+1.5.0.001
+:
+Added sound effects for spawn and death.
+Nerfed health from 1,000,000 /
+1,200,000
+/
+2,000,000
+to 300,000 /
+345,000
+.
+Nerfed Brimstone Heart health from 160,000 /
+180,000
+to 25,600 /
+29,440
+.
+Brimstone Hearts now have piercing resistance. Removed all previous damage resistances.
+Brimstone Hearts are now attached to the top of the arena by veins.
+Resprited it and Brimstone Heart. Previous sprites were
+1.4.5.006
+: No longer deletes infinitely piercing projectiles.
+1.4.4.001
+: Now has a glowmask.
+1.4.2.101
+: Now deletes any projectiles that touch it.
+1.4.2.001
+:
+Weak body segments no longer take 0 damage from any attack that would deal over 10,000 /
+25,000
+damage.
+Weak body segments now have 99.9999% damage reduction.
+Weak body segments are no longer invincible for 6 seconds after spawning.
+Can no longer be lifestealed off of.
+Brimstone Hearts now always spawn in the same positions instead of having positions scaling with difficulty.
+Brimstone Hearts can no longer be lifestealed off of.
+Brimstone Hearts now take 66% damage from Celestus' split projectiles instead of 12.5%.
+1.4.1.001
+:
+Buffed Brimstone Heart's health from 100,000 /
+200,000
+/
+240,000
+/
+300,000
+to 160,000 /
+320,000
+/
+360,000
+/
+480,000
+.
+Buffed Brimstone Heart's Boss Rush health from 60,000 /
+120,000
+/
+160,000
+to 90,000 /
+180,000
+/
+240,000
+.
+Removed all previous projectile resistances from Brimstone Hearts, but they now take 12.5% damage from Celestus' split projectiles.
+1.4.0.001
+: Buffed Brimstone Barrage damage from 300 /
+480
+to 400 /
+600
+.
+1.3.4.001
+: Nerfed Brimstone Heart health in Death Mode from
+400,000
+to
+300,000
+.
+1.3.3.002
+: Buffed Brimstone Heart health from 50,000 /
+100,000
+/
+120,000
+/
+200,000
+to 100,000 /
+200,000
+/
+240,000
+/
+400,000
+.
+1.3.3.001
+: Buffed damage reduction from 99.99% to 99.999%.
+1.3.2.001
+: Nerfed projectile damage from 600 /
+700
+/
+1050
+to 300 /
+480
+/
+920
+.
+1.3.1.001
+: Brimstone Hearts now take 20% damage from infinitely piercing projectiles and 40% damage from projectiles which pierce more than once instead of 5% damage from infinitely piercing projectiles and 15% damage from projectiles which pierce more than once.
+1.3.0.001
+:
+Buffed Brimstone Heart's health from 25,000 /
+50,000
+/
+60,000
+/
+100,000
+to 50,000 /
+100,000
+/
+120,000
+/
+200,000
+.
+Brimstone Hearts can now be homed in on.
+1.2.4.204
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

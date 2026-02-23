@@ -1,0 +1,1304 @@
+Extractinator
+Statistics
+Type
+Furniture
+Crafting material
+Placeable
+✔️
+(3 wide × 3 high)
+Use time
+15
+(Very fast)
+Tooltip
+Placing some items into the extractinator turns them into something more useful
+Processes items from adjacent chests when signalled
+Rarity
+00*
+Sell
+2
+GC
+Research
+1 required
+Sounds
+Use
+Internal
+Item ID
+:
+997
+Internal
+Tile ID
+:
+219
+Obtained from
+Classic
+Expert
+Master
+Entity
+Qty.
+Rate
+Frozen Chest
+Frozen Chest
+1
+4.9%
+Gold Chest
+Gold Chest
+1
+1/20 (5%)
+(Underground)
+1/15 (6.67%)
+(Cavern)
+19/300 (6.33%)
+("lava layer")
+Ice Mimic
+(Pre-Hardmode variant)
+Ice Mimic
+(Pre-Hardmode variant)
+1
+5%
+Mimic
+(Pre-Hardmode variant)
+Mimic
+(Pre-Hardmode variant)
+1
+5%
+Wooden Crate
+Wooden Crate
+1
+1.86%
+The
+Extractinator
+(or
+Silt Extractinator
+[
+1
+]
+) is a special
+crafting station
+that converts
+Silt
+,
+Slush
+, and
+Desert Fossils
+into various resources such as
+ores
+,
+coins
+, and
+gems
+. On the
+Desktop version
+,
+Console version
+, and
+Mobile version
+, it can also convert
+Glowing Mosses
+into any other regular
+moss
+, fishing trash into low level bait, and other miscellaneous materials.
+After being placed, suitable blocks must be consumed using the
+⚷
+Open / Activate
+key directly on the Extractinator, and the converted items will be dropped. Extractable blocks are selected automatically from the player's inventory while
+Auto Select
+is activated.
+When an Extractinator receives a signal from Wire, it will attempt to process an Extractable block from a chest from within a 7x7-tile rectangle centered on the bottom right corner of the Extractinator. It can perform this up to once a second, meaning multiple Extractinators working in parallel are required to match the speed of manual Extracting.
+It can be obtained from multiple sources, with a
+4.9%
+chance of spawning in
+Frozen Chests
+, a
+5%
+to
+6.67%
+chance of spawning in
+Gold Chests
+in the
+Underground
+and
+Cavern
+layers, and a
+1.86%
+chance of being dropped by opening
+Wooden Crates
+.
+Underground Cabins
+in the
+Underground Desert
+(Desktop, Console and Mobile versions)
+also have a chance to contain an Extractinator as part of the random decor.
+Feeding blocks to the Extractinator is the only way to obtain
+Amber Mosquitoes
+, and, along with opening
+crates
+, the only reliable way to obtain a world's alternative
+pre-Hardmode
+ores.
+Contents
+1
+Crafting
+1.1
+Used in
+2
+Possible conversions
+2.1
+Special conversions
+3
+Notes
+4
+Tips
+5
+Trivia
+6
+History
+7
+References
+Crafting
+[
+edit
+]
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Chlorophyte Bar
+18
+Extractinator
+Mythril Anvil
+or
+Orichalcum Anvil
+Possible conversions
+[
+edit
+]
+Silt / Slush Blocks
+Desert Fossil
+Glowing Moss
+Junk
+Poo
+With
+Silt Block
+/
+Slush Block
+Item
+Chance
+Quantity
+Average
+Yield/1000
+Platinum Coin
+0.0073%
+1–11
+1.2758
+0.09 (
+9
+GC
+)
+Gold Coin
+0.1017%
+1–100
+10.3346
+10.51 (
+10
+GC
+51
+SC
+)
+Silver Coin
+1.3534%
+1–100
+17.7843
+240.69 (≈
+2
+GC
+41
+SC
+)
+Copper Coin
+64.2145%
+1–100
+35.5588
+22,833.91 (≈
+2
+GC
+28
+SC
+)
+Amber Mosquito
+0.01%
+1
+1
+0.1
+Amethyst
+0.3333%
+1–16
+1.1775
+3.92
+Topaz
+0.3333%
+1–16
+1.1775
+3.92
+Sapphire
+0.3333%
+1–16
+1.1775
+3.92
+Emerald
+0.3333%
+1–16
+1.1775
+3.92
+Ruby
+0.3333%
+1–16
+1.1775
+3.92
+Diamond
+0.3333%
+1–16
+1.1775
+3.92
+Amber
+0.9598%
+1–16
+1.1775
+11.3
+Copper Ore
+3.9192%
+1–16
+1.1775
+46.15
+Tin Ore
+3.9192%
+1–16
+1.1775
+46.15
+Iron Ore
+3.9192%
+1–16
+1.1775
+46.15
+Lead Ore
+3.9192%
+1–16
+1.1775
+46.15
+Silver Ore
+3.9192%
+1–16
+1.1775
+46.15
+Tungsten Ore
+3.9192%
+1–16
+1.1775
+46.15
+Gold Ore
+3.9192%
+1–16
+1.1775
+46.15
+Platinum Ore
+3.9192%
+1–16
+1.1775
+46.15
+With
+Desert Fossil
+(Desktop, Console and Mobile versions)
+Item
+Chance
+Quantity
+Average
+Yield/1000
+Sturdy Fossil
+(Desktop, Console and Mobile versions)
+10%
+1–7
+1.3
+130
+Platinum Coin
+0.0066%
+1–11
+1.2758
+0.08 (
+8
+GC
+)
+Gold Coin
+0.0915%
+1–100
+10.3345
+9.46 (
+9
+GC
+46
+SC
+)
+Silver Coin
+1.2178%
+1–100
+17.7839
+216.57 (
+2
+GC
+17
+SC
+)
+Copper Coin
+57.7876%
+1–100
+26.892
+15,540.24 (
+1
+GC
+55
+SC
+)
+Amber Mosquito
+0.027%
+1
+1
+0.27
+Amethyst
+0.15%
+1–16
+1.1775
+1.77
+Topaz
+0.15%
+1–16
+1.1775
+1.77
+Sapphire
+0.15%
+1–16
+1.1775
+1.77
+Emerald
+0.15%
+1–16
+1.1775
+1.77
+Ruby
+0.15%
+1–16
+1.1775
+1.77
+Diamond
+0.15%
+1–16
+1.1775
+1.77
+Amber
+1.7629%
+1–16
+1.1775
+20.76
+Copper Ore
+3.4892%
+1–16
+1.1775
+41.09
+Tin Ore
+3.4892%
+1–16
+1.1775
+41.09
+Iron Ore
+3.4892%
+1–16
+1.1775
+41.09
+Lead Ore
+3.4892%
+1–16
+1.1775
+41.09
+Silver Ore
+3.4892%
+1–16
+1.1775
+41.09
+Tungsten Ore
+3.4892%
+1–16
+1.1775
+41.09
+Gold Ore
+3.4892%
+1–16
+1.1775
+41.09
+Platinum Ore
+3.4892%
+1–16
+1.1775
+41.09
+(Desktop, Console and Mobile versions)
+With
+Glowing Moss
+Item
+Chance
+Quantity
+Green Moss
+20%
+1
+Brown Moss
+20%
+1
+Red Moss
+20%
+1
+Blue Moss
+20%
+1
+Purple Moss
+20%
+1
+(Desktop, Console and Mobile versions)
+With
+Old Shoe
+/
+Seaweed
+/
+Tin Can
+Item
+Chance
+Quantity
+Snail
+16.67%
+1
+Apprentice Bait
+75%
+1
+Worm
+5.56%
+1
+Journeyman Bait
+2.78%
+1
+With
+Poo
+(Desktop, Console and Mobile versions)
+Item
+Chance
+Quantity
+Dirt
+98%
+1
+Grass Seeds
+0.67%
+1
+Jungle Grass Seeds
+0.67%
+1
+Mushroom Grass Seeds
+0.67%
+1
+Special conversions
+[
+edit
+]
+Below is a list of items that are guaranteed to be exchanged to another item via the Extractinator.
+Input
+Output
+Hive
+Honey Block
+Shell Pile
+(Desktop, Console and Mobile versions)
+Obsidian
+Sand Block
+Notes
+[
+edit
+]
+Despite increasing block placement speed, neither the
+Builder Potion
+,
+Brick Layer
+, nor
+Architect Gizmo Pack
+cause blocks to be processed more quickly. The speed depends solely on the block's
+use time
+.
+[
+2
+]
+The world-generated ores appear with equal chances as their alternatives, e.g., the Extractinator produces an equal chance of
+Gold Ore
+and
+Platinum Ore
+, regardless of which is found underground in that world.
+Unlike
+crates
+, the Extractinator will not provide Hardmode ores even if the world is in Hardmode. It will not produce high-tier pre-Hardmode ores such as
+Demonite
+, either.
+(Desktop, Console and Mobile versions)
+This can be resolved by upgrading the Extractinator into a
+Chlorophyte Extractinator
+.
+999 Silt or Slush Blocks yield a fair collection of loot. The table below breaks down, prorates, and summarizes the sale prices.
+(Desktop, Console and Mobile versions)
+The gems can also be crafted into
+Gemcorns
+, to grow more gems directly.
+(Old-gen console and 3DS versions)
+Most of the gems are much more valuable when crafted into
+Stained Glass
+: Each gem except Diamond makes
+1
+GC
+worth of Stained Glass.
+Diamonds cannot be turned into Stained Glass or anything else with a higher sale price than the gems.
+Amber can be crafted into
+Crate Potions
+, which allow
+fishing
+for crate loot worth far more than the Amber's sale price.
+If processing
+Desert Fossils
+, the resulting
+Sturdy Fossils
+have no sell value themselves, but used in a number of recipes, notably
+Scarab Bombs
+(Desktop, Console and Mobile versions)
+. Any excess can be turned into
+Bone Throwing Knives
+and sold that way.
+Notice how much of the total
+average
+payoff comes from the small chance of obtaining Platinum Coins. The total yields are normally
+8
+GC
+or
+9
+GC
+or so lower, but with a 6%–7% chance per 1000 blocks of a platinum jackpot.
+Average sale prices of Extractinator output per 1000
+Items
+Silt/Slush
+Desert Fossil
+Chance of Platinum Coins
+9
+GC
+8
+GC
+Other Coins
+15
+GC
+20
+SC
+13
+GC
+18
+SC
+Ores
+8
+GC
+65
+SC
+7
+GC
+79
+SC
+Diamonds
+1
+GC
+18
+SC
+53
+SC
+Chance of Amber Mosquito
+75
+SC
+2
+GC
+3
+SC
+Amber
+3
+GC
+39
+SC
+6
+GC
+23
+SC
+Other Gems
+2
+GC
+35
+SC
+1
+GC
+6
+SC
+(Old-gen console and 3DS versions)
+Other Gems as
+Stained Glass
+19
+GC
+60
+SC
+8
+GC
+85
+SC
+Sturdy Fossils as
+Bone Throwing Knife
+n/a
+3
+GC
+25
+SC
+Total without crafting
+40
+GC
+52
+SC
+38
+GC
+82
+SC
+Total with crafting
+54
+GC
+38
+SC
+43
+GC
+63
+SC
+Tips
+[
+edit
+]
+If processing a large quantity of blocks, it may be helpful to clear out inventory space (16 or 17 slots) so the rewarded items are not deposited on the ground.
+Extractinators are most commonly found in houses in the
+Underground Desert
+(Desktop, Console and Mobile versions)
+.
+Due to the dangers of the Underground Desert, the lower chances of getting ores/coins/gems (except Amber) and how common Silt is in other biomes, Desert Fossil is a less viable option for getting ores/coins/gems.
+Trivia
+[
+edit
+]
+The sound that is played when picking up an item
+is played every time an item is processed, even if the result is not picked up.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Extractinators now process items from nearby chests (up to two blocks away) when they receive a
+wire
+signal.
+Desktop 1.4.4
+:
+Stack limit increased from 99 to 9999.
+Now used to craft the
+Chlorophyte Extractinator
+.
+Can now process
+junk
+items and
+Glowing Mosses
+.
+Desktop 1.3.0.4
+: Fixed Extractinator drops appearing weirdly when used in
+reversed gravity
+.
+Desktop 1.3.0.1
+:
+Can now be found in fishing
+crates
+.
+Can now process
+Desert Fossils
+.
+Desktop 1.2.3
+: Now only consumes one
+Silt
+/
+Slush Block
+. Instead of consuming 2 blocks, extractinating has a chance of giving a smaller amount of
+coin
+.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Map Object name
+↑
+Information taken from the
+Desktop
+1.3.5.3
+source code, method
+PlaceThing()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

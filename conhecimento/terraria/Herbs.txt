@@ -1,0 +1,1449 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Herbs
+.
+Herbs
+are
+plants
+used to craft
+potions
+. They can be found all across the world and can be harvested with almost any
+weapon
+or
+tool
+. Each herb starts as a sprout, becomes mature after some time, and will then bloom when certain requirements are met. Harvesting mature herbs will drop 1 herb item of their kind, and herbs harvested while blooming will drop 1 herb item and 1–3
+seeds
+of their kind; the seeds can be replanted to regenerate the supplies of herbs. If blooming herbs are harvested with
+Staff of Regrowth
+or
+Axe of Regrowth
+, the amount of dropped herbs is increased to 1–2, and the amount of dropped seeds is increased to 1–5.
+[
+1
+]
+Herbs appear randomly on their respective
+soil
+but can also be planted in that soil with their kind of seed, as well as in
+Clay Pots
+and
+Planter Boxes
+. The growth rate of an herb is unaffected by the tile it is planted on, and is only affected by certain conditions (see
+below
+for details).
+Herbs can also be found in
+Herb Bags
+. The Daybloom can additionally be dropped from
+Angry Dandelions
+.
+Herbs interact differently with
+liquids
+: only Fireblossom can grow in lava, and only Moonglow and Waterleaf can grow in water. No herb can grow in honey or shimmer.
+[
+2
+]
+Contents
+1
+Types
+2
+Growth
+2.1
+Details
+2.1.1
+Initial generation
+2.1.2
+Growth of existing herbs
+3
+Notes
+4
+Tips
+5
+See also
+6
+History
+7
+References
+Types
+[
+edit
+]
+There are 7 different types of herbs.
+Plant
+Seeds
+Suitable soil
+Blooming condition
+[
+3
+]
+Daybloom
+Internal
+Item ID
+: 313
+Grass
+Mowed grass
+(Desktop, Console and Mobile versions)
+Hallowed grass
+Mowed Hallowed grass
+(Desktop, Console and Mobile versions)
+Daytime
+(4:30 AM to 7:29 PM)
+Moonglow
+Internal
+Item ID
+: 314
+Jungle grass
+Nighttime (7:30 PM to 4:29 AM)
+Blinkroot
+Internal
+Item ID
+: 315
+Dirt Block
+Mud Block
+At random
+Deathweed
+Internal
+Item ID
+: 316
+Corrupt grass
+Corrupt Jungle grass
+(Desktop, Console and Mobile versions)
+Ebonstone Block
+Crimson grass
+Crimson Jungle grass
+(Desktop, Console and Mobile versions)
+Crimstone Block
+Blood Moon
+or
+Full Moon
+at
+nighttime
+(7:30 PM to 4:29 AM)
+Waterleaf
+Internal
+Item ID
+: 317
+Sand Block
+Pearlsand Block
+Rain
+Fireblossom
+Internal
+Item ID
+: 318
+Ash Block
+Ash grass
+(Desktop, Console and Mobile versions)
+Sunset (3:45 PM to 7:30 PM) unless it is
+raining
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2358
+Snow Block
+Ice Block
+Purple Ice Block
+Red Ice Block
+Pink Ice Block
+At random, blooms permanently until harvested
+Growth
+[
+edit
+]
+Herb
+Sprout
+stage
+Mature
+stage
+Blooming
+stage
+Daybloom
+Moonglow
+Blinkroot
+Deathweed
+Waterleaf
+Fireblossom
+Shiverthorn
+Herb growth has three distinct stages:
+Sprout stage
+❌
+•
+❌
+A very small stump or bud of the plant is noticeably growing out of the ground. This stage can be observed at the moment when seeds are just sown. Trying to harvest the plant at this stage will
+yield neither a herb nor seeds
+(not even the seeds that were used to plant it in the first place).
+Mature stage
+•
+❌
+The plant's vegetative parts show reasonable growth, and are quite noticeable. Flowers are absent, however. Directly harvesting at this point will
+yield a herb but no seeds
+. Prior to 1.4.5, using the
+Staff of Regrowth
+or
+Axe of Regrowth
+to harvest herbs planted on
+soil
+in this stage would yield an increased amount of herbs and seeds. This has since been changed to where only an herb tile in the blooming phase can be harvested by these tools (regardless of the tile it is planted on).
+Blooming stage
+•
+This is characterized by the appearance of flowers (possibly with other secondary effects, such as sparks, glows, flashes of light, etc.) and will occur only when the required conditions are met. Weather or
+event
+-dependent blooming will last for the duration of these and the plant will revert to the mature stage afterwards (e.g. Moonglow blooms at night and closes during the day). Generally, this is the best stage at which to harvest plants, as doing so will
+yield both a herb and its seeds
+. Using the
+Staff of Regrowth
+or
+Axe of Regrowth
+to harvest will yield increased amount of herbs and seeds.
+As of
+1.4.5.0
+, only herbs in blooming phase destroyed by the Staff of Regrowth or Axe of Regrowth will have their bonus applied.
+Prior to 1.4.5.0, when harvesting a herb in the mature and blooming stages, the game would check if the player nearest to the herb was holding a Staff of Regrowth or Axe of Regrowth to determine whether the increased amount of drops was applied.
+[
+1
+]
+As a result, as long as these tools were held by the nearest player, destroyed herb tiles would yield increased amount of herbs and seeds, no matter what destroyed them (e.g. directly using
+explosives
+or using
+Actuators
+on tiles beneath herbs) and regardless of whether they could be directly harvested by these tools (e.g. mature stage herbs planted in
+Clay Pots
+and
+Planter Boxes
+cannot be directly harvested by the tools).
+Details
+[
+edit
+]
+Herb growth is divided into two types: the initial generation of a herb plant
+[
+4
+]
+, and the growth of existing herb plant.
+[
+2
+]
+Initial generation
+[
+edit
+]
+Each tick, the game will attempt to generate a sprout stage herb at a random location in the world for multiple times.
+[
+5
+]
+See
+Plants § Growth
+for details.
+When a herb is going to be generated, the game will select a random tile within a certain vertical range.
+[
+4
+]
+In a regular world, there is a
+1/40 (2.5%)
+chance for it to be in and below the lower half of the
+Cavern
+layer,
+1/10 (10%)
+chance at anywhere in the world, and
+7/8 (87.5%)
+chance below surface.
+In a
+Remix
+or a
+Zenith
+world, the tile will always be at anywhere in the world.
+If the selected tile is unoccupied, then select a new tile occupied by a solid block directly below the selected tile.
+Then, attempt to generate the herb plant by checking the currently selected tile:
+First, check if there are too many herbs nearby. Up to 4 herbs are allowed within a square centered on the chosen tile. The length of the sides of the square depends on the
+world size
+:
+Small: 31×31
+Medium: 45×45
+Large: 61×61
+Herbs also cannot generate on half-blocks or sloped blocks.
+Then, if the tile above the selected tile is unoccupied, determine the type of herb by the type of the selected tile. No herb will be planted if the selected tile does not match any of the tile listed below.
+Herb type
+Selected tile type
+Daybloom
+Grass
+or
+Hallowed grass
+Moonglow
+Jungle grass
+Blinkroot
+Dirt Block
+or
+Mud Block
+Deathweed
+Corrupt grass
+,
+Ebonstone Block
+,
+Crimson grass
+,
+Crimstone Block
+,
+Corrupt Jungle grass
+(Desktop, Console and Mobile versions)
+,
+Crimson Jungle grass
+(Desktop, Console and Mobile versions)
+Waterleaf
+Sand Block
+or
+Pearlsand Block
+(Not in
+Ocean
+biome)
+Fireblossom
+Ash Block
+or
+Ash grass
+(Desktop, Console and Mobile versions)
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Snow Block
+,
+Ice Block
+,
+Purple Ice Block
+,
+Red Ice Block
+,
+Pink Ice Block
+Growth of existing herbs
+[
+edit
+]
+A growth check is performed when the random tile update chooses a herb tile.
+[
+2
+]
+First, the game will check if the herb is growing in the appropriate liquid, following the aforementioned rule: only Fireblossom can grow in lava, only Moonglow and Waterleaf can grow in water, and no herb can grow in honey or shimmer. While lava should already destroy other herbs as soon as it touches them, herbs can still exist in the remaining kinds of liquid. If this check detects the herb is growing in an inappropriate type of liquid, it will be destroyed.
+Then, if the selected herb is in sprout stage, try growing it into mature stage. First, there is a
+1/50 (2%)
+chance for the selected herb to grow with a
+1/1 (100%)
+chance, however for Shiverthorns the chance is only
+1/2 (50%)
+. If the
+1/50 (2%)
+chance failed, then there is another
+1/50 (2%)
+chance for some types of herb to grow, but with certain conditions:
+Herb type
+Condition
+Daybloom
+During
+daytime
+Moonglow
+During
+night
+Blinkroot
+Located below
+surface
+Waterleaf
+Raining
+Fireblossom
+Located in
+the Underworld
+Afterwards, the game will determine the update of Blinkroot and Shiverthorn.
+For Blinkroot, there is a
+2/3 (66.67%)
+chance for an update to be performed.
+If it is in mature stage, it has a
+1/2 (50%)
+chance to bloom.
+If it is blooming, it has a
+1/5 (20%)
+chance to be reverted back to mature stage.
+For Shiverthorn, there is a
+1/30 (3.33%)
+chance for an update to be performed. This will always make a mature Shiverthorn bloom.
+Blooming Shiverthorns do not revert back to mature stage.
+Notes
+[
+edit
+]
+Herbs can grow anywhere in the world, as long as their respective soil is present. Since some soil types are more prevalent in certain
+biomes
+, the respective herbs will be found more often there as well. For instance, Snow and Ice Blocks make up the majority of the
+Snow
+/
+Ice biomes
+, hence
+Shiverthorn
+is going to be found there in large quantities.
+A herb will bloom on every occasion which provides its blooming conditions, not just once. For example,
+Moonglow
+will bloom each time it is night, not just once.
+Due to the mechanic of random tile updates, on average, herbs on and above the surface layer will grow faster than herbs below the surface layer.
+Despite there being a
+Planter Box
+for each herb, any Planter Box (and additionally
+Clay Pots
+) can be used to grow any herb, regardless of its type or what biome it is placed in. Using them also avoids the problem of swinging tools breaking nearby herbs.
+Herb seeds are named after their herb, e.g.
+Blinkroot Seeds
+for Blinkroot. There are also plain
+Seeds
+that are
+ammunition
+for the
+Blowpipe
+. These latter Seeds cannot be planted.
+All herbs sell for
+20
+CC
+, while their seeds sell for
+16
+CC
+.
+Tips
+[
+edit
+]
+Herb seeds can be used to create
+herb farms
+. A
+Dart Trap
+can be used to quickly harvest herbs growing on
+soil
+, however herbs growing in
+Clay Pots
+or in
+Planter Boxes
+are harvested with a
+pickaxe
+or, for a better profit, a
+Staff of Regrowth
+.
+See also
+[
+edit
+]
+Guide:Gardening
+Coral
+Mushrooms
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Alchemy herbs now take on the paint and coating of the block they grow on.
+Staff of Regrowth
+/
+Axe of Regrowth
+now automatically replant harvested herbs.
+They now only yields extra seeds and herbs from mature herbs if used to harvest them. Previously, harvesting mature herbs planted on soil (but not on
+Planter Boxes
+) with these tools gave the same drops as if it were blooming.
+Desktop 1.2.4
+: Introduced Shiverthorn.
+Desktop 1.0.5
+: Introduced Blinkroot, Daybloom, Deathweed, Fireblossom, Moonglow, Waterleaf.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+KillTile_GetItemDrops()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+2.0
+2.1
+2.2
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GrowAlch()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+IsAlchemyPlantHarvestable()
+in
+Terraria.GameContent.Drawing.TileDrawing.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+4.0
+4.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+PlantAlch()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+UpdateWorld()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Herbs
+Daybloom
+Moonglow
+Blinkroot
+Deathweed
+Waterleaf
+Fireblossom
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+View or edit this template
+Consumables
+:
+Potions
+(
+Buff potions
+)
+Weapons
+Ammunition
+Seeds
+Materials
+(
+Drops
+Ores
+Bars
+)
+Other
+Potions
+Health
+Lesser Healing
+Healing
+Greater Healing
+Super Healing
+(Desktop, Console and Mobile versions)
+Mushroom
+Bottled Water
+Bottled Honey
+Eggnog
+(Desktop, Console, Old-gen console and Mobile versions)
+Honeyfin
+Jungle Juice
+Restoration
+Strange Brew
+(Desktop, Console and Mobile versions)
+Horn o' plenty
+(3DS version)
+Mana
+Lesser Mana
+Mana
+Greater Mana
+Super Mana
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Gender Change
+(Desktop, Console and Mobile versions)
+Recall
+Teleportation
+Return
+(Desktop, Console and Mobile versions)
+Wormhole
+(Desktop, Console and Mobile versions)
+Lesser Restoration
+Buff Potions
+Attack
+Ammo Reservation
+Archery
+Battle
+Magic Power
+Rage
+Summoning
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Defense
+Calming
+Endurance
+Heartreach
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Mana Regeneration
+Regeneration
+Thorns
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Wiesnbräu
+(3DS version)
+Tipsy
+Ale
+Sake
+(Desktop, Console, Old-gen console and Mobile versions)
+Movement
+Featherfall
+Flipper
+(Desktop, Console, Old-gen console and Mobile versions)
+Gills
+Gravitation
+Obsidian Skin
+Swiftness
+Water Walking
+Detection
+and Vision
+Biome Sight
+(Desktop, Console and Mobile versions)
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Hunter
+Night Owl
+Shine
+Spelunker
+Fishing
+Fishing
+Sonar
+Crate
+Luck
+(Desktop, Console and Mobile versions)
+Greater Luck
+Luck
+Lesser Luck
+Other
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Love
+(Desktop, Console, Old-gen console and Mobile versions)
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Red
+(Desktop, Console and Mobile versions)
+Stink
+Torch God's Flavor
+(Desktop, Console and Mobile versions)
+Food
+Apple Pie
+(Desktop, Console and Mobile versions)
+Bacon
+(Desktop, Console and Mobile versions)
+Banana Split
+(Desktop, Console and Mobile versions)
+BBQ Ribs
+(Desktop, Console and Mobile versions)
+Bowl of Soup
+Bunny Stew
+(Desktop, Console and Mobile versions)
+Burger
+(Desktop, Console and Mobile versions)
+Carton of Milk
+(Desktop, Console and Mobile versions)
+Chicken Nugget
+(Desktop, Console and Mobile versions)
+Chocolate Chip Cookie
+(Desktop, Console and Mobile versions)
+Christmas Pudding
+(Desktop, Console, Old-gen console and Mobile versions)
+Coffee
+(Desktop, Console and Mobile versions)
+Cooked Marshmallow
+Cream Soda
+(Desktop, Console and Mobile versions)
+Escargot
+(Desktop, Console and Mobile versions)
+Fishing foods
+Fried Egg
+(Desktop, Console and Mobile versions)
+Fries
+(Desktop, Console and Mobile versions)
+Froggle Bunwich
+(Desktop, Console and Mobile versions)
+Fruits
+(Desktop, Console and Mobile versions)
+Apple
+Apricot
+Banana
+Blackcurrant
+Blood Orange
+Cherry
+Coconut
+Dragon Fruit
+Elderberry
+Grapefruit
+Lemon
+Mango
+Peach
+Pineapple
+Plum
+Pomegranate
+Rambutan
+Spicy Pepper
+Star Fruit
+Fruit Juice
+Fruit Salad
+Apple Juice
+Bloody Moscato
+Frozen Banana Daiquiri
+Lemonade
+Peach Sangria
+Piña Colada
+Prismatic Punch
+Smoothie of Darkness
+Tropical Smoothie
+Gingerbread Cookie
+(Desktop, Console, Old-gen console and Mobile versions)
+Golden Delight
+(Desktop, Console and Mobile versions)
+Grapes
+(Desktop, Console and Mobile versions)
+Grape Juice
+(Desktop, Console and Mobile versions)
+Grilled Squirrel
+(Desktop, Console and Mobile versions)
+Grub Soup
+(Desktop, Console and Mobile versions)
+Hotdog
+(Desktop, Console and Mobile versions)
+Ice Cream
+(Desktop, Console and Mobile versions)
+Joja Cola
+(Desktop, Console and Mobile versions)
+Milkshake
+(Desktop, Console and Mobile versions)
+Monster Lasagna
+(Desktop, Console and Mobile versions)
+Nachos
+(Desktop, Console and Mobile versions)
+Pad Thai
+(Desktop, Console, Old-gen console and Mobile versions)
+Pizza
+(Desktop, Console and Mobile versions)
+Pho
+(Desktop, Console, Old-gen console and Mobile versions)
+Potato Chips
+(Desktop, Console and Mobile versions)
+Pumpkin Pie
+Roasted Bird
+(Desktop, Console and Mobile versions)
+Roasted Duck
+(Desktop, Console and Mobile versions)
+Rock Candy
+(Desktop, Console and Mobile versions)
+Sauteed Frog Legs
+(Desktop, Console and Mobile versions)
+Shrimp Po' Boy
+(Desktop, Console and Mobile versions)
+Shucked Oyster
+(Desktop, Console and Mobile versions)
+Spaghetti
+(Desktop, Console and Mobile versions)
+Steak
+(Desktop, Console and Mobile versions)
+Sugar Cookie
+(Desktop, Console, Old-gen console and Mobile versions)
+Teacup
+(Desktop, Console and Mobile versions)
+Flasks
+Poison
+Fire
+Venom
+Gold
+Ichor
+Cursed Flames
+Nanites
+Party
+Weapons
+Consumable
+Ranged Weapons
+Paper Airplanes
+(Desktop, Console and Mobile versions)
+Snowball
+Mud Ball
+Rotten Egg
+Shuriken
+Grenade
+Sticky
+(Desktop, Console, Old-gen console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Happy
+(Desktop, Console and Mobile versions)
+Beenade
+Throwing Knife
+Bone
+(Desktop, Console and Mobile versions)
+Poisoned
+Star Anise
+(Desktop, Console, Old-gen console and Mobile versions)
+Spiky Ball
+Frost Daggerfish
+(Desktop, Console and Mobile versions)
+Javelin
+(Desktop, Console and Mobile versions)
+Bone Javelin
+Bone
+Molotov Cocktail
+(Desktop, Console, Old-gen console and Mobile versions)
+Explosives
+Bomb
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Scarab
+(Desktop, Console and Mobile versions)
+Fish
+(Desktop, Console and Mobile versions)
+Power
+(Desktop, Console and Mobile versions)
+Sticky Power
+(Desktop, Console and Mobile versions)
+Dynamite
+Sticky
+(Desktop, Console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Land Mine
+Holy Hand Grenade
+(3DS version)
+Other Consumable
+Weapons
+Holy Water
+Unholy Water
+Blood Water
+(Desktop, Console and Mobile versions)
+Pretty Mirror
+(Desktop, Console and Mobile versions)
+Ammunition
+Arrows
+Normal
+Wooden
+Endless Quiver
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Flaming
+Frostburn
+Unholy
+Jester's
+Hellfire
+Shimmer
+(Desktop, Console and Mobile versions)
+Holy
+Cursed
+Ichor
+Chlorophyte
+Venom
+Luminite
+(Desktop, Console and Mobile versions)
+Spectral
+(Old-gen console and 3DS versions)
+Vulcan Bolt
+(Old-gen console and 3DS versions)
+Heart
+(3DS version)
+Other
+Stake
+Bullets
+Normal
+Musket Ball
+Endless Musket Pouch
+(Desktop, Console and Mobile versions)
+Crystal
+Silver
+Tungsten
+(Desktop, Console and Mobile versions)
+Meteor Shot
+Party
+Golden
+High Velocity
+Nano
+Exploding
+Chlorophyte
+Cursed
+Ichor
+Venom
+Luminite
+(Desktop, Console and Mobile versions)
+Other
+Candy Corn
+Rockets
+Normal
+Rocket I
+Rocket II
+Rocket III
+Rocket IV
+Mini Nuke I
+(Desktop, Console and Mobile versions)
+Mini Nuke II
+(Desktop, Console and Mobile versions)
+Cluster Rocket I
+(Desktop, Console and Mobile versions)
+Cluster Rocket II
+(Desktop, Console and Mobile versions)
+Dry Rocket
+(Desktop, Console and Mobile versions)
+Honey Rocket
+(Desktop, Console and Mobile versions)
+Lava Rocket
+(Desktop, Console and Mobile versions)
+Wet Rocket
+(Desktop, Console and Mobile versions)
+Other
+Stynger Bolt
+Explosive Jack 'O Lantern
+Nail
+(Desktop, Console and Mobile versions)
+Miscellaneous
+Flares
+Red
+Blue
+Spelunker
+(Desktop, Console and Mobile versions)
+Cursed
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Shimmer
+(Desktop, Console and Mobile versions)
+Darts
+Seed
+Crystal
+(Desktop, Console and Mobile versions)
+Cursed
+(Desktop, Console and Mobile versions)
+Ichor
+(Desktop, Console and Mobile versions)
+Poison
+Sand
+Ebonsand
+Crimsand
+Pearlsand
+Solutions
+Green
+Yellow
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Brown
+(Desktop, Console and Mobile versions)
+Blue
+Purple
+Dark Blue
+Red
+Ale
+Gel
+Fallen Star
+Snowball
+Cannonball
+Explosive Bunny
+Coins
+Seeds
+Grass Seeds
+Grass
+Jungle
+Mushroom
+Ash
+(Desktop, Console and Mobile versions)
+Corrupt
+Crimson
+(Desktop, Console, Old-gen console and Mobile versions)
+Hallowed
+Plant Seeds
+Blinkroot
+Daybloom
+Moonglow
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Waterleaf
+Fireblossom
+Deathweed
+Other Seeds
+Acorns
+Gemcorns
+(Desktop, Console and Mobile versions)
+Pumpkin
+Flower
+(Desktop, Console and Mobile versions)
+Sakura Sapling
+(Desktop, Console and Mobile versions)
+Yellow Willow Sapling
+(Desktop, Console and Mobile versions)
+Materials
+Found
+Book
+Cactus
+Cobweb
+Coral
+Crystal Shard
+Fallen Star
+Fish
+Jungle Spores
+Mushroom
+Glowing
+Vicious
+(Desktop, Console and Mobile versions)
+Vile
+Pearls
+(Desktop, Console and Mobile versions)
+Pumpkin
+Wood
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Bought
+Empty Bullet
+Empty Dropper
+(Desktop, Console and Mobile versions)
+Cog
+Confetti
+Explosive Powder
+Gold Dust
+Nanites
+Vial of Venom
+Bell
+Harp
+Dynasty Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Illegal Gun Parts
+Marshmallow
+Spell Tome
+Crafted
+Chain
+Black Thread
+Green
+(Desktop, Console and Mobile versions)
+Pink
+Purple
+(Old-gen console and 3DS versions)
+White
+Leather
+Sturdy Fossil
+(Desktop, Console and Mobile versions)
+Terrarium
+Silk
+Pine Wood
+(Desktop, Console and Mobile versions)
+Feywood
+(Desktop, Console and Mobile versions)
+Gems
+Amber
+Amethyst
+Topaz
+Sapphire
+Emerald
+Ruby
+Diamond
+Herbs
+Blinkroot
+Daybloom
+Moonglow
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Waterleaf
+Fireblossom
+Deathweed
+Dyes
+(Desktop, Console, Old-gen console and Mobile versions)
+Red
+(Desktop, Console, Old-gen console and Mobile versions)
+Orange
+Yellow
+Lime
+Green
+Teal
+Cyan
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Blue
+Blue
+Purple
+(Desktop, Console, Old-gen console and Mobile versions)
+Violet
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+Black
+(Desktop, Console, Old-gen console and Mobile versions)
+Drops
+Pre-Hardmode
+Antlion Mandible
+Bee Wax
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone
+Flinx Fur
+(Desktop, Console and Mobile versions)
+Gel
+Hook
+Lens
+Black
+Rotten Chunk
+Vertebra
+Shadow Scale
+Tissue Sample
+Shark Fin
+Stinger
+Tattered Cloth
+Vine
+Worm Tooth
+Pink Gel
+(Desktop, Console and Mobile versions)
+Hardmode
+Ancient Cloth
+(Desktop, Console and Mobile versions)
+Beetle Husk
+Broken Hero Sword
+Cursed Flame
+Ichor
+Ectoplasm
+Forbidden Fragment
+(Desktop, Console and Mobile versions)
+Frost Core
+(Desktop, Console, Old-gen console and Mobile versions)
+Light Shard
+Dark
+Mechanical Pieces
+(Desktop, Console and Mobile versions)
+Battery
+Wagon
+Wheel
+Pixie Dust
+Spider Fang
+(Desktop, Console, Old-gen console and Mobile versions)
+Solar Tablet Fragment
+(Desktop, Console and Mobile versions)
+Spooky Wood
+Turtle Shell
+Unicorn Horn
+Wings
+Black Fairy Dust
+Broken Bat Wing
+Butterfly Dust
+Feather
+Bone
+Fire
+Giant Harpy
+Ice
+Tattered Bee Wing
+Spooky Twig
+Souls
+Light
+Night
+Flight
+Sight
+Might
+Fright
+Blight
+(Old-gen console and 3DS versions)
+Lunar Fragments
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Ores and Bars
+Ores
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Demonite
+Crimtane
+Meteorite
+Obsidian
+Hellstone
+Hardmode
+Ores
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Luminite
+(Desktop, Console and Mobile versions)
+Bars
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Demonite
+Crimtane
+Meteorite
+Hellstone
+Hardmode Bars
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Hallowed
+Chlorophyte
+Shroomite
+Spectre
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Other
+Summoning
+Boss
+Slime Crown
+Suspicious Looking Eye
+Worm Food
+Bloody Spine
+Abeemination
+Deer Thing
+(Desktop, Console and Mobile versions)
+Gelatin Crystal
+(Desktop, Console and Mobile versions)
+Mechanical
+Eye
+Worm
+Skull
+Ocram's Razor
+(Desktop, Console and Mobile versions)
+Lihzahrd Power Cell
+Celestial Sigil
+(Desktop, Console and Mobile versions)
+Suspicious Looking Skull
+(Old-gen console and 3DS versions)
+Suspicious Looking Egg
+(3DS version)
+Cursed stuffing
+(3DS version)
+Event
+Goblin Battle Standard
+Snow Globe
+Pirate Map
+Pumpkin Moon Medallion
+Naughty Present
+Solar Tablet
+(Desktop, Console and Mobile versions)
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Bloody Tear
+(Desktop, Console and Mobile versions)
+Keys
+Golden
+Shadow
+Temple
+Biome
+Frozen
+Jungle
+Corruption
+Crimson
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Night
+(Desktop, Console and Mobile versions)
+Light
+(Desktop, Console and Mobile versions)
+Grab bags
+Can Of Worms
+(Desktop, Console and Mobile versions)
+Golden Lock Box
+(Desktop, Console and Mobile versions)
+Goodie Bag
+Herb Bag
+(Desktop, Console and Mobile versions)
+Huge Dragon Egg
+(Desktop, Console and Mobile versions)
+Obsidian Lock Box
+(Desktop, Console and Mobile versions)
+Oyster
+(Desktop, Console and Mobile versions)
+Present
+Treasure Bag
+(Desktop, Console and Mobile versions)
+Pre-Hardmode
+Crates
+Wooden
+Iron
+Golden
+Jungle
+(Desktop, Console and Mobile versions)
+Sky
+(Desktop, Console and Mobile versions)
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Dungeon
+(Desktop, Console and Mobile versions)
+Frozen
+(Desktop, Console and Mobile versions)
+Oasis
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console and Mobile versions)
+Ocean
+(Desktop, Console and Mobile versions)
+Hardmode
+Crates
+(Desktop, Console and Mobile versions)
+Pearlwood
+Mythril
+Titanium
+Bramble
+Azure
+Defiled
+Hematic
+Divine
+Stockade
+Boreal
+Mirage
+Hellstone
+Seaside
+Permanent
+Power-Ups
+Life Crystal
+Life Fruit
+Mana Crystal
+Demon Heart
+(Desktop, Console and Mobile versions)
+Peddler's Satchel
+(Desktop, Console and Mobile versions)
+Advanced Combat Techniques
+(Desktop, Console and Mobile versions)
+Advanced Combat Techniques: Volume Two
+(Desktop, Console and Mobile versions)
+Minecart Upgrade Kit
+(Desktop, Console and Mobile versions)
+Artisan Loaf
+(Desktop, Console and Mobile versions)
+Torch God's Favor
+(Desktop, Console and Mobile versions)
+Vital Crystal
+(Desktop, Console and Mobile versions)
+Arcane Crystal
+(Desktop, Console and Mobile versions)
+Aegis Fruit
+(Desktop, Console and Mobile versions)
+Ambrosia
+(Desktop, Console and Mobile versions)
+Galaxy Pearl
+(Desktop, Console and Mobile versions)
+Gummy Worm
+(Desktop, Console and Mobile versions)
+Power-Ups
+Heart
+Candy Apple
+Candy Cane
+Star
+Soul Cake
+Sugar Plum
+Damage Booster
+(Desktop, Console and Mobile versions)
+Life Booster
+(Desktop, Console and Mobile versions)
+Mana Booster
+(Desktop, Console and Mobile versions)
+Miscellaneous
+Coins
+Defender Medal
+(Desktop, Console and Mobile versions)
+Bait
+Etherian Mana
+(Desktop, Console and Mobile versions)
+Paints
+(Desktop, Console, Old-gen console and Mobile versions)
+Hair Dyes
+(Desktop, Console, Old-gen console and Mobile versions)
+Wire
+Ropes
+Chain
+Streamers
+(Desktop, Console and Mobile versions)
+Rope Coils
+Silk
+(Desktop, Console and Mobile versions)
+Vine
+(Desktop, Console and Mobile versions)
+Web
+(Desktop, Console and Mobile versions)
+Marshmallow on a Stick
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Vile Powder
+Vicious Powder
+(Desktop, Console and Mobile versions)
+Purification Powder
+Smoke Bomb
+Sparkle Slime Balloon
+(Desktop, Console and Mobile versions)
+Confetti Gun
+Licenses
+(Desktop, Console and Mobile versions)
+Cat
+Dog
+Bunny
+Chum Bucket
+(Desktop, Console and Mobile versions)
+Fertilizer
+(Desktop, Console and Mobile versions)
+Infused
+(Desktop, Console and Mobile versions)
+Geode
+(Desktop, Console and Mobile versions)
+Chest Lock
+(Desktop, Console and Mobile versions)
+World Globe
+(Desktop, Console and Mobile versions)
+Tree Globe
+(Desktop, Console and Mobile versions)
+Moon Globe
+(Desktop, Console and Mobile versions)
+Gas Trap
+(Desktop, Console and Mobile versions)

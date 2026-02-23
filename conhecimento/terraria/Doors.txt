@@ -1,0 +1,1389 @@
+Doors
+Statistics
+Type
+Furniture
+Mechanism
+Placeable
+✔️
+(2 wide × 3 high)
+Use time
+15
+(Very fast)
+Rarity
+00*
+Sell
+40
+CC
+2
+GC
+(Golden Door)
+Research
+1 required
+Sounds
+Opened
+Closed
+Internal
+Tile ID
+:
+10 (closed), 11 (open)
+“
+Must everyone open and shut doors so incredibly noisily around here?!
+—
+The Tax Collector
+All placed doors, shown here in their open-left, closed, and open-right configurations. Click/tap the image to view a summary of each row.
+Doors
+are
+furniture
+items that prevent
+enemies
+from entering an area when closed. Players can open them by pressing the
+⚷
+Open / Activate
+on them. Doors can be placed in any space so long as it is exactly three blocks high, with ceiling and floor
+blocks
+. Friendly
+NPCs
+will also open and close doors during the day as they wander about.
+Some enemies that follow the
+Fighter AI
+can open doors, and
+Goblin Peons
+can remove them entirely.
+See
+Fighter AI § Opening doors and Tall Gates
+for details.
+Doors can also be opened and closed via
+Wires
+. If wires are placed on the door's hinge, then the wiring will toggle the door's closed/open state upon activation, but if wires are placed on the side tiles, where the door opens, then the wiring will only close the door.
+Graphic of locked Lihzahrd Door.
+The Lihzahrd Door occurs naturally at the entrance to the
+Jungle Temple
+and initially requires a
+Temple Key
+to open. Once unlocked, it can be freed with a
+pickaxe
+or
+drill
+, and placed again by the player like any other door. Lihzahrd Doors can also be crafted, but their
+crafting station
+can only be obtained after opening the initial door, and the ingredients require the
+Picksaw
+(or better) to mine, which is dropped by
+Golem
+. A locked Lihzahrd Door automatically completely prevents itself and the 2 blocks above and below it from breaking by any method.
+Apart from the standard doors listed here, there also exist
+Trap Doors
+and
+Tall Gates
+, which behave similarly. Every block in the game can also be used like a (
+Switch
+-toggled) door via
+Actuators
+.
+There is a total of
+(Desktop, Console and Mobile versions)
+42 /
+(Old-gen console version)
+22 /
+19 craftable and 6 noncraftable types of doors which must be looted from various locations in the world.
+Contents
+1
+Crafting
+1.1
+Recipes
+2
+Noncraftable doors
+3
+Notes
+4
+Trivia
+5
+History
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Nebula Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4197
+Nebula Brick
+(Desktop, Console and Mobile versions)
+6
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Solar Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4155
+Solar Brick
+(Desktop, Console and Mobile versions)
+6
+Stardust Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4218
+Stardust Brick
+(Desktop, Console and Mobile versions)
+6
+Vortex Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4176
+Vortex Brick
+(Desktop, Console and Mobile versions)
+6
+Bone Door
+Internal
+Item ID
+: 820
+Bone
+6
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Gothic Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5747
+Gothic Brick
+(Desktop, Console and Mobile versions)
+6
+Librarian Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6007
+Librarian Block
+(Desktop, Console and Mobile versions)
+6
+Bookcase
+Lesion Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3967
+Lesion Block
+(Desktop, Console and Mobile versions)
+6
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Door
+Internal
+Item ID
+: 817
+Flesh Block
+6
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 1709
+Glass
+6
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Boulder Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6120
+Boulder Block
+(Desktop, Console and Mobile versions)
+6
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Stone Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4415
+Gray Brick
+6
+Honey Door
+Internal
+Item ID
+: 1711
+Honey Block
+6
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Frozen Door
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2044
+Ice Block
+6
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Snow Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5807
+Snow Block
+6
+Iron Door
+Internal
+Item ID
+: 1140
+Iron Bar
+4
+Iron Anvil
+or
+Lead Anvil
+Lead Door
+Internal
+Item ID
+: 1139
+Lead Bar
+4
+Lihzahrd Door
+Internal
+Item ID
+: 1137
+Lihzahrd Brick
+6
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Feywood Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5699
+Feywood
+(Desktop, Console and Mobile versions)
+6
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Wood Door
+Internal
+Item ID
+: 819
+Wood
+6
+Cloud Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5964
+Cloud
+6
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Duskware Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5984
+Moonplate Block
+(Desktop, Console and Mobile versions)
+6
+Harpy Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5941
+Harpy Block
+(Desktop, Console and Mobile versions)
+6
+Skyware Door
+Internal
+Item ID
+: 837
+Sunplate Block
+6
+Slime Door
+Internal
+Item ID
+: 2576
+Slime Block
+6
+Solidifier
+Steampunk Door
+Internal
+Item ID
+: 1712
+Cog
+6
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Aetherium Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5558
+Aetherium Brick
+(Desktop, Console and Mobile versions)
+6
+Work Bench
+Aquarium Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6098
+Aquarium Block
+(Desktop, Console and Mobile versions)
+6
+Ash Wood Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5200
+Ash Wood
+(Desktop, Console and Mobile versions)
+6
+Balloon Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5179
+Any Balloon
+(Desktop, Console and Mobile versions)
+6
+Bamboo Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4576
+Bamboo
+(Desktop, Console and Mobile versions)
+6
+only:
+Bone Door
+Internal
+Item ID
+: 820
+Bone
+6
+Boreal Wood Door
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2561
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+6
+Cactus Door
+Internal
+Item ID
+: 816
+Cactus
+6
+Crimtane Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5786
+Crimtane Brick
+(Desktop, Console and Mobile versions)
+6
+Crystal Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3888
+Crystal Block
+(Desktop, Console and Mobile versions)
+15
+Demonite Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5765
+Demonite Brick
+6
+Dynasty Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2265
+Dynasty Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+6
+Easter Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5867
+Easter Block
+(Desktop, Console and Mobile versions)
+6
+Ebonwood Door
+Internal
+Item ID
+: 650
+Ebonwood
+6
+Fallen Star Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5611
+Fallen Star Block
+(Desktop, Console and Mobile versions)
+6
+Flinx Fur Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5828
+Flinx Fur Block
+(Desktop, Console and Mobile versions)
+6
+Forbidden Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6076
+Forbidden Block
+(Desktop, Console and Mobile versions)
+6
+Granite Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3131
+Smooth Granite Block
+(Desktop, Console and Mobile versions)
+6
+Hallowed Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5722
+Hallowed Brick
+(Desktop, Console and Mobile versions)
+6
+only:
+Honey Door
+Internal
+Item ID
+: 1711
+Crispy Honey Block
+6
+Jellyfish Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5907
+Jellyfish Block
+(Desktop, Console and Mobile versions)
+6
+Marble Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3130
+Smooth Marble Block
+(Desktop, Console and Mobile versions)
+6
+Martian Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2815
+Martian Conduit Plating
+(Desktop, Console and Mobile versions)
+6
+Meteorite Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3129
+Meteorite Brick
+(Desktop, Console and Mobile versions)
+6
+Mushroom Door
+Internal
+Item ID
+: 818
+Glowing Mushroom
+6
+Office Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6053
+Office Block
+(Desktop, Console and Mobile versions)
+6
+Palm Wood Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2528
+Palm Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+6
+Pearlwood Door
+Internal
+Item ID
+: 652
+Pearlwood
+6
+Pine Door
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1924
+Pine Tree Block
+(Desktop, Console, Old-gen console and Mobile versions)
+6
+Pine Wood
+(Desktop, Console and Mobile versions)
+6
+only:
+Pine Door
+Internal
+Item ID
+: 1924
+Pine Tree Block
+(Desktop, Console, Old-gen console and Mobile versions)
+6
+Pumpkin Door
+Internal
+Item ID
+: 1793
+Pumpkin
+6
+Reef Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5158
+Reef Block
+(Desktop, Console and Mobile versions)
+6
+Rich Mahogany Door
+Internal
+Item ID
+: 651
+Rich Mahogany
+6
+Sandstone Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4307
+Smooth Sandstone
+(Desktop, Console and Mobile versions)
+6
+Shadewood Door
+Internal
+Item ID
+: 912
+Shadewood
+6
+Spider Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3941
+Spider Nest Block
+(Desktop, Console and Mobile versions)
+6
+Spike Door
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6030
+Spike Block
+(Desktop, Console and Mobile versions)
+6
+Spooky Door
+Internal
+Item ID
+: 1815
+Spooky Wood
+6
+Wooden Door
+Internal
+Item ID
+: 25
+Wood
+6
+Noncraftable doors
+[
+edit
+]
+Door
+Notes
+Dungeon Door
+Internal
+Item ID
+: 1138
+Furniture
+found in the
+Dungeon
+.
+Blue Dungeon Door
+Internal
+Item ID
+: 1411
+Furniture
+found in the
+Dungeon
+.
+Green Dungeon Door
+Internal
+Item ID
+: 1412
+Furniture
+found in the
+Dungeon
+.
+Pink Dungeon Door
+Internal
+Item ID
+: 1413
+Furniture
+found in the
+Dungeon
+.
+Obsidian Door
+Internal
+Item ID
+: 1458
+Found in
+Ruined Houses
+, is not destroyed in
+lava
+.
+Golden Door
+Internal
+Item ID
+: 1710
+Dropped by
+Pirates
+. Sell for
+2
+GC
+.
+Wooden, Rich Mahogany, Boreal, Sandstone, Skyware, Mushroom, Granite, Marble, Living Wood and Lihzahrd Doors can also be looted from various locations in the world.
+Notes
+[
+edit
+]
+(Desktop, Console, Mobile and 3DS versions)
+Doors open automatically when approached by players.
+(Desktop, Console and Mobile versions)
+This option can be toggled in the
+Settings
+.
+Doors open to the left or right based on which direction the player faces, rather than the direction they are coming from. For example, if a player stands to the left of a door and faces left, the door will open toward the player – to the left. If the player does not move and then turns to the right and opens the door, it will now open to the right.
+If one side of the door has an obstacle that stops the door from opening that way, such as a piece of furniture or background object, the door will automatically open the other, clear way.
+This is useful to keep houses
+safe
+from enemies during some
+events
+like the
+Blood Moon
+, as they will always attempt to open the doors inward. On the
+Desktop version
+,
+Console version
+,
+Mobile version
+, and
+Nintendo
+3DS
+version
+, doors opened by players will attempt to open to the other side when blocked.
+Doors hold back
+liquids
+when closed.
+If exposed to
+lava
+while open, doors (except for Obsidian Doors) will break automatically, but while closed, will hold back lava like they would hold other liquids.
+While opened, all doors take up 2×3 tiles. While closed, the dimensions are 1×3 tiles.
+Thus, it is more economical to
+paint
+doors when they are closed, as it would only require 3 Paint.
+Additionally, if one randomly paints one of the two spots in each row of an open door and close it, opening it again will apply paint to the entire door.
+If a door that a player is
+grappled
+to is opened, the hook will be released and the player will be flung several tiles in the direction the door was opened in.
+Doors cannot be placed on a hammered block.
+Trivia
+[
+edit
+]
+Pine Doors don a wreath very similar to the
+Holly
+item, most likely due to being crafted from
+Pine Tree Blocks
+, which are only obtainable from
+Presents
+dropped during the
+Christmas
+season.
+Even though they are made out of tougher materials, the Lead, Stone and Iron Doors are functionally identical to the other doors.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Added
+Aetherium
+,
+Aquarium
+,
+Boulder
+,
+Cloud
+,
+Crimtane
+,
+Demonite
+,
+Duskware
+,
+Easter
+,
+Fallen Star
+,
+Feywood
+,
+Flinx Fur
+,
+Forbidden
+,
+Hallowed
+,
+Harpy
+,
+Jellyfish
+,
+Librarian
+,
+Office
+,
+Snow
+, and
+Spike
+Doors.
+Pets
+and
+minions
+can now walk through closed doors.
+Desktop 1.4.4
+: Added Ash Wood, Balloon and Reef Doors.
+Desktop 1.4.2.1
+: Fixed an issue where Doors,
+Trap Doors
+, and
+Tall Gates
+could render a
+house
+invalid if they were open.
+Desktop 1.4.0.1
+:
+Spider, Lesion, Stone, Sandstone, Bamboo, Nebula, Solar, Stardust, and Vortex Doors introduced.
+Skyware Door item and placed sprites updated.
+Doors will now automatically open when approached by players. This option can toggled in the
+Settings
+.
+Doors will now attempt to open the other way if forward is blocked by something.
+Doors that have icicles, rubble, or other natural background elements grow in front of them will now break them when opened.
+Desktop 1.3.5
+: Crystal Door introduced.
+Desktop 1.3.0.1
+: Meteorite, Granite, Marble, and Martian Doors added.
+Desktop 1.2.4.1
+: Fixed the bug where the wiring system was not activating doors,
+Music Boxes
+, and
+Water Fountains
+properly.
+Desktop 1.2.4
+: Palm Wood, Boreal Wood and Slime Doors added.
+Desktop 1.2.3
+: Frozen Door introduced, changed crafting station for most doors.
+Desktop 1.2.2
+: Pine Door introduced.
+Desktop 1.2.1.2
+:
+Actuators
+no longer work on doors.
+Desktop 1.2.1
+: Pumpkin Door and Spooky Door introduced.
+Desktop 1.2.0.3
+: Steampunk Door, Glass Door, Honey Door, and Golden Door introduced.
+Desktop 1.2.0.2
+: Opening doors will no longer cause a room to be
+unsuitable
+.
+Desktop 1.2
+: Many new variations introduced.
+Desktop 1.0.6
+: Wooden Door sprite updated. old sprites were
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

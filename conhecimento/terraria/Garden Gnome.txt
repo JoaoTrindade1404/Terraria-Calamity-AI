@@ -1,0 +1,233 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Garden Gnome
+Statistics
+Type
+Furniture
+Miscellaneous
+Placeable
+✔️
+(1 wide × 2 high)
+Use time
+15
+(Very fast)
+Tooltip
+Press Up/Down to cycle through placement styles
+'Said to bring good fortune and keep evil spirits at bay'
+Rarity
+01*
+Sell
+1
+GC
+Research
+1 required
+Internal
+Item ID
+:
+4609
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+:
+567
+The
+Garden Gnome
+is a small
+furniture
+item formed when a
+Gnome
+touches sunlight. A placed Garden Gnome positively influences the player's
+Luck
+stat by 0.2. The buff is applied to any players standing within a rectangular area of 170×125
+[
+1
+]
+tiles centered on the Garden Gnome, similar to the
+Heart Lantern
+. Additional Garden Gnomes do not increase luck further.
+Garden Gnomes have five different sprites when placed (which are functionally identical):
+Facing a direction with their arms akimbo.
+Facing a direction while slouching.
+Facing a direction with their arms on their side.
+Mooning their bottom toward the screen.
+Facing the screen.
+Contents
+1
+Notes
+2
+Achievements
+3
+Tips
+4
+Trivia
+5
+History
+6
+References
+Notes
+[
+edit
+]
+Various conditions. A Garden Gnome will form under conditions 1 and 2 during the day, but not under conditions 3 and 4.
+Sunlight
+is defined by the following conditions:
+It is
+daytime
+(4:30 AM to 7:30 PM), including
+Solar Eclipses
+.
+No
+background wall
+is present, including
+glass
+and natural walls.
+A Garden Gnome will also form if there are solid
+blocks
+above the Gnome. It will not form if the Gnome is under
+water
+.
+Using an
+Actuator
+to break Gnomes will count towards kill count.
+Once converted into a Garden Gnome, it will not turn back into a
+Gnome
+enemy, regardless of time.
+Achievements
+[
+edit
+]
+Heliophobia
+•
+“Trick a gnome into turning into stone!”
+Turn a
+Gnome
+into a
+Garden Gnome
+.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Tips
+[
+edit
+]
+As they are relatively easy to obtain, it can be advantageous to place them wherever Luck comes into play, e.g.
+boss
+arenas and farming locations.
+The way the gnome faces when it is in profile depends on the tile it is placed on; not the direction the player is facing.
+Unlike other buff furniture, the Garden Gnome does not apply a visible
+buff
+to the player to show that its effect is active. One can improvise by placing another area-effect object (such as a
+Campfire
+or
+Sunflower
+) next to the Garden Gnome and looking for that buff icon to estimate whether the luck bonus is being applied.
+Gnome farms are a very good source of money and can be made in
+Pre-Hardmode
+at a
+Living Tree
+.
+Gnomes have a higher chance of spawning behind a natural
+Living Wood Wall
+than a regular wall.
+Trivia
+[
+edit
+]
+The following are the amount of Garden Gnomes needed for making its luck increase available everywhere for each
+world size
+.
+Small world: 237
+Medium world: 542
+Large world: 949
+The Garden Gnome's tooltip is also shared with the
+Lucky Horseshoe
+.
+The Garden Gnome's sprite as an item and tile is a reference to
+Noggin Clontith
+, an internet meme.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Garden Gnomes now use the up/down keys to cycle through placement styles (like the
+Rubblemaker
+).
+Desktop 1.4.4
+: Stack limit increased from 999 to 9999.
+Desktop 1.4.1
+:
+Fixed an odd pixel on one of the frames of the Garden Gnome.
+Fixed a minor tile framing issue with Garden Gnomes.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+ScanTiles()
+in
+Terraria.SceneMetrics.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Placed Buff Items
+Click-For-Buff
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Area Effect
+Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Garden Gnome
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Sunflower
+Touch
+Honey

@@ -1,0 +1,337 @@
+Do you enjoy going through hell?
+Revengeance Mode-Only Content
+: This information applies
+only
+to
+Revengeance Mode
+and Revengeance Mode worlds.
+Adrenaline Meter
+Sounds
+Full Charge
+Activate
+Damage Absorbed
+Adrenaline Mode
+Statistics
+Type
+Buff
+Buffed by
+Adrenaline Meter
+Duration
+5 seconds
+Tooltip
+Total damage multiplied by {0}x
+The
+Adrenaline Meter
+is a mechanic added in
+Revengeance Mode
+, along with the
+Rage Meter
+. In order to fill up the bar, the player must not get hit for a certain amount of time while fighting a boss. Once the meter has filled up completely, the
+Adrenaline Mode
+buff can be activated by pressing the
+Adrenaline Mode
+key. The Adrenaline Meter has a minimum value of 0 and a maximum value of 10,000.
+Contents
+1
+Gaining Adrenaline
+2
+Adrenaline Mode
+3
+Notes
+4
+Trivia
+5
+History
+Gaining Adrenaline
+[
+edit
+]
+The meter will build every second at a rate of 333.34 per second and takes 30 seconds in total to charge. If the player equips the
+Stress Pills
+, which increase the buildup rate by 20%, the Adrenaline Meter will build at a rate of 400 per second and takes 25 seconds in total to charge.
+If the player is hit while the Adrenaline Bar is full, the damage of that hit is halved and the bar will reset and need to be charged again, along with a unique sound effect. This is
+separate
+from normal DR and is affected differently by the
+DR scaling formula
+. This effect does not apply if the player has an energy shield active.
+Adrenaline Mode
+[
+edit
+]
+When the Adrenaline Mode buff is activated, the player receives a damage boost of 150%. This total damage boost is multiplicative and applied after other damage boosts such as those from
+potions
+or
+accessories
+.
+The player can increase the damage of the Adrenaline Mode as well as increase the damage reduction when hit while the meter is full by using these
+permanent power-up
+items:
+Electrolyte Gel Pack
+(dropped by
+The Slime God
+), which increases Adrenaline Mode damage by 20% and increases damage reduction by 5%.
+Starlight Fuel Cell
+(dropped by
+Astrum Aureus
+), which increases Adrenaline Mode damage by 20% and increases damage reduction by 5%.
+Ectoheart
+(dropped by
+Polterghast
+), which increases Adrenaline Mode damage by 20% and increases damage reduction by 5%.
+Using all three upgrades will cause Adrenaline Mode to increase the player's damage by 210% and cause any damage taken while the meter is full to only deal 35% of its damage.
+Notes
+[
+edit
+]
+Once the Adrenaline Meter reaches full capacity, a unique sound effect plays to indicate it.
+Toggling the Adrenaline mechanic or the default location of the bar is possible through the
+Configuration options
+.
+Players can move the Adrenaline Meter around by clicking and dragging it. This can be disabled in Configuration options.
+The Adrenaline Meter won't build while the
+Wall of Flesh
+is alive unless the player is in
+The Underworld
+, even if another boss is alive.
+The damage bonus from Adrenaline is cut in half if the player is wielding a
+true melee
+weapon.
+Equipping
+Draedon's Heart
+will replace the player's Adrenaline Meter.
+Trivia
+[
+edit
+]
+Adrenaline and Rage are a reference to
+Ripper Mode
+from
+Metal Gear Rising: Revengeance
+. Because of this, Adrenaline and Rage are often collectively referred to as "Rippers" by the community.
+Adrenaline and Rage are replacements for a previous mechanic called
+Stress
+.
+Each upgrade to Adrenaline adds a dot to the meter, with each dot colored differently to represent its upgrade.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Damage reduction boost while at full Adrenaline now applies before defense instead of after.
+Removed trail draw layer from Adrenaline Mode.
+Buff no longer shows a duration, and buff tooltip now dynamically changes its stated damage multiplier based on which permanent power-ups the player has consumed.
+2.0.4.002
+:
+Increased minimum Adrenaline loss when taking small amounts of damage from 10% to 25%.
+Fixed Adrenaline Mode's buff tooltip stating outdated damage boost values.
+2.0.4.001
+:
+Nerfed base damage multiplier from 3x to 2.5x.
+Buffed the multiplier boost from Electrolyte Gel Pack, Starlight Fuel Cell, and Ectoheart from 15% to 20%.
+This overall nerfs the damage multipliers from 3x / 3.15x / 3.3x / 3.45x to 2.5x / 2.7x / 2.9x / 3.1x.
+Adrenaline lost on hit now scales down when taking small amounts of damage. This ranges from 10% Adrenaline loss when taking 1 damage, to full Adrenaline loss when taking over 5% of max health in damage. Adrenaline will always be fully lost if at full Adrenaline.
+Adrenaline gain is now paused for 1 second on any hit.
+Shield effects from Lunic Corps armor, Profaned Soul Artifact, Profaned Soul Crystal, Rover Drive, and The Sponge will halve the amount of Adrenaline lost if the shield fully absorbs a hit.
+This does not apply if at full Adrenaline.
+Resprited Adrenaline Mode. Previous sprite was
+2.0.3.005
+: Added new visuals effects when used.
+2.0.3.003
+: Full adrenaline's damage reduction effect no longer applies if the player has any shield active.
+2.0.1.003
+: Now pauses generation between boss spawns during Boss Rush.
+2.0.1.002
+: Added full meter loss sound.
+2.0.0.003
+: Sound effects are now only played client side in multiplayer.
+2.0.0.001
+:
+Now has more pronounced visual effects that surround the player when active.
+Fixed an issue that caused it to overlap the inventory hotbars UI by default.
+1.5.1.001
+:
+Nerfed damage boost from true melee attacks by half.
+Fixed upgrade indicators not scaling with the UI Scale settings.
+1.5.0.002
+: Fixed an exploit that allowed players to charge it while no bosses were present.
+1.5.0.001
+:
+Meter size can now be adjusted with the UI scaling slider in the main menu.
+Meter now has UI indicators for the upgrades.
+Meter no longer disrupts item usage when hovered over with the cursor.
+Resprited the meter and the Adrenaline Mode buff. Previous sprites were
+1.4.5.007
+: Fixed the Adrenaline Mode buff tooltip, it should now reflect the correct damage boost.
+1.4.5.006
+:
+Now increases damage by 100% instead of 50%.
+Now always takes 30 seconds to charge, except during the Supreme Calamitas fight, where it takes 45 seconds.
+Now continues charging while waiting between bosses during Boss Rush.
+1.4.5.005
+: Fixed it not charging during the Providence fight.
+1.4.4.004
+: Fixed it disappearing in dedicated Multiplayer servers.
+1.4.4.002
+:
+Added an electric animation when fully charged and a shake effect when used. The meter now drops smoothly when used instead of abruptly.
+The shake effect can be customized in the configuration options.
+1.4.3.001
+:
+No longer has amplified damage boosts in Death Mode.
+No longer has a burnout mechanic.
+Now reduces damage taken by 50% and resets to zero when getting hit while the meter is full.
+1.4.2.104
+:
+Nerfed base damage boost in Revengeance Mode from 250% to 150%, and burnout damage from 149.5% to 49.5%.
+Nerfed base damage boost in Death Mode from 700% to 500%, and burnout damage from 298% to 165%.
+Resprited. Previous sprite was
+1.4.2.103
+: Description now dynamically changes based on difficulty mode.
+1.4.2.001
+:
+Introduced a burnout sound.
+Now lasts a maximum of 5 seconds instead of 3.
+1.4.1.003
+:
+Now starts burning out after 3 seconds instead of 5.
+No longer despawns projectiles after wearing out.
+Nerfed Adrenaline's base damage boost from
+3.5x
+/
+11x
+to
+2.5x
+/
+7x
+.
+1.4.1.001
+:
+Resprited buff icon. Previous sprite was
+Meter now has a unique border. Previous sprite was
+Now plays a sound when the meter is full.
+1.4.0.001
+:
+Fixed it deleting sentries when activated.
+Fixed it deleting Providence's cocoon flames and large crystal when activated.
+1.3.4.102
+: Now has a burnout mechanic that causes the player to gradually lose adrenaline damage if they do not activate it after 5 seconds.
+1.3.2.001
+: The buff can no longer be manually canceled.
+1.2.4.205
+: Non-minion player projectiles now despawn after Adrenaline Mode wears off.
+1.2.4.201
+: Now resets whenever a boss is killed or spawned.
+1.2.4.101
+: Introduced.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

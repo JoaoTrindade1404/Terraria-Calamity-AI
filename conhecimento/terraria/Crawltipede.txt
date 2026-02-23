@@ -1,0 +1,1046 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Crawltipede
+Hardmode exclusive
+Classic
+Expert
+Master
+Statistics
+Type
+Flying Enemy
+Burrowing Enemy
+Environment
+Lunar Events
+AI Type
+Worm AI
+Max Life
+10000
+/
+20000
+/
+30000
+Banner
+Crawltipede Banner
+(Desktop, Console and Mobile versions)
+Immune to
+Sounds
+Hurt
+Killed
+The
+Crawltipede
+is a
+Hardmode
+, post-
+Lunatic Cultist
+,
+worm
+enemy
+that spawns in the area of the
+Solar Pillar
+during the
+Lunar Events
+. Uniquely, it has no visible health bar, and its tail is the only segment that is vulnerable to attacks, which takes 10× damage. It flies directly at airborne players and deals high damage while ignoring players on the ground. The Crawltipede's primary role seems to be forcing the player to stay near the ground, opening them up to melee attacks from the other Solar Pillar enemies.
+Contents
+1
+Segments
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+History
+6
+References
+Segments
+[
+edit
+]
+Classic
+Expert
+Master
+2 values: Pre-Hardmode › Hardmode
+3 values: Pre-Hardmode › Hardmode › Post-Plantera
+NPC ID
+Type
+Damage
+Defense
+412
+Solar Crawltipede Head
+120
+/
+240
+/
+360
+1000
+413
+Solar Crawltipede Body
+80
+/
+160
+/
+240
+1000
+414
+Solar Crawltipede Tail
+50
+/
+100
+/
+150
+0
+Notes
+[
+edit
+]
+The Crawltipede determines if the player is airborne by checking a rectangle area consisting of 2 tiles from the center of the player to the left and right, and 15 tiles below (a 4×15 or 5×15 rectangle, depending on the position of the center of the player). If there are no "solid tiles" in the area, then the player is considered airborne.
+[
+1
+]
+"Solid tiles" include the following tiles:
+Solid
+blocks
+that are not
+hammered
+.
+All
+platforms
+, except platforms hammered to "bottom"
+position
+.
+Planter Boxes
+.
+Standing on the surface of a
+liquid
+(e.g. with
+Water Walking Boots
+) is not considered to be standing on the ground.
+Tips
+[
+edit
+]
+The Crawltipede will approach flying players quickly and can deal massive damage. It moves swiftly and is able to make quick sharp turns; its mobility is far beyond any other worm-like enemies. It is very hard to dodge even with high-tier
+wings
+. Therefore, players should avoid this enemy as much as possible.
+However, wings combined with the
+Frog Leg
+and/or the
+Soaring Insignia
+are able to outrun the Crawltipede.
+Short jumps into the air are usually possible, but it is important to land again quickly.
+Homing and fast hitting weapons such as the
+Razorblade Typhoon
+,
+Possessed Hatchet
+, or
+Chlorophyte Bullets
+will make fighting a Crawltipede much easier. Likewise,
+minions
+make short work of this enemy as they will target the tail without the need for the player to aim.
+Vampire Knives
+are very effective against Crawltipedes, due to the overall increased damage against them. This in turn rewards increased
+lifesteal
+, and thus players can very swiftly restore up to 40
+HP with just one or two successful attacks.
+If using a powerful magic weapon and wearing
+Spectre armor
+with the Spectre Hood, hitting the tail can heal for 600+ HP, the highest self-heal per hit in the game.
+However, due to how lifesteal works, this will result in no healing for the next few seconds.
+If the Solar Pillar has been defeated before, the
+Solar Eruption
+is somewhat effective against the Crawltipede. Its swinging motion and long length can easily hit Crawltipedes' tails.
+Since Crawltipedes will not target players standing on
+platforms
+, placing a lot of layers of platforms in the area may help fighting Crawltipedes.
+An unusual and perhaps somewhat dangerous method of dealing with the Crawltipede is waiting for it to curl up, then using the
+Cosmic Car Key
+to hover on the inside of its curl. The Crawltipede cannot turn sharply enough to reach the player, instead forming a circle around them. It can then be attacked from within its own "trap". The only issue is that there is not much room to move without touching the Crawltipede's body, which makes the player susceptible to
+Corites
+until the Crawltipede has been killed.
+Trivia
+[
+edit
+]
+It is the only destructible enemy without a visible health bar.
+The Crawltipede may be a reference to
+Moldorm
+from the fantasy action-adventure video game franchise
+The Legend of Zelda
+– more specifically,
+Link's Awakening
+,
+A Link to the Past
+, or
+A Link Between Worlds
+– where Moldorm appears as a giant black or yellow centipede that can only be damaged by striking its tail. It has a habit of attempting to knock Link into the pit surrounding the arena, similar to the Crawltipede's habit of flying directly into an airborne player.
+Its name is a portmanteau of
+crawl
+and
+centipede
+.
+It is the only
+Lunar Events
+enemy with its own
+kite
+.
+The
+Bestiary
+entry for the Crawltipede:
+"
+Wrapped in celestial energy, this worm-like creature seems invincible. Having no eyes, it seeks vibrations throughout the air.
+"
+Although this states that the Crawltipede has no eyes, it has four black eyes on its head.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+: Head damage reduced from 150 to 120, and Body damage reduced from 100 to 80.
+Desktop 1.3.1
+: Fixed Crawltipede Banner not being obtainable.
+Desktop 1.3.0.1
+: Introduced.
+Console version
+Console 1.0.933.1
+: Introduced. (
+)
+Console 1.0.750.0
+: Introduced. (
+)
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+AI_006_Worms()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Worms
+Giant Worm
+Digger
+Devourer
+World Feeder
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Leech
+Bone Serpent
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Eater of Worlds
+The Destroyer
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Blood Eel
+(Desktop, Console and Mobile versions)
+Milkyway Weaver
+(Desktop, Console and Mobile versions)
+Crawltipede
+(Desktop, Console and Mobile versions)
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

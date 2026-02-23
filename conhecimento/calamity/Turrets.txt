@@ -1,0 +1,917 @@
+Turrets
+Statistics
+Type
+Furniture
+–
+Weapon
+Placeable
+Dimensions
+3 wide × 2 high
+Use time
+15
+Average
+Map color
+#434851 ●
+Rarity
+Varies
+Research
+1 required
+Turrets
+are placeable
+furniture
+items that function as
+weapons
+. They will fire at
+enemies
+if they are within their line of sight and within specific ranges. The normal turrets will not attack while a
+boss
+is alive.
+There are also
+unobtainable
+hostile variants of every turret which will attack players instead of enemies. Hostile turrets drop 8
+Dubious Plating
+and
+Mysterious Circuitry
+when broken instead of the turret as an item itself. Hostile Lab Turrets can be naturally found guarding
+Arsenal Labs
+.
+Contents
+1
+Types
+2
+Crafting
+2.1
+Recipes
+3
+Notes
+4
+Tips
+5
+History
+Types
+[
+edit
+]
+Turret
+Tooltip
+Damage
+Target range
+Rarity
+Sell Price
+Function
+Required Schematic
+Sounds
+Lab Turret
+Shoots laser beams at nearby players/enemies
+46 /
+68
+(player)
+40 (enemy)
+37.5 blocks
+1
+Shoots lasers with 60 blocks of range which ignore gravity but cannot go through tiles.
+n/a
+Laser
+Water Turret
+Shoots high-speed water blasts at nearby players/enemies
+40 /
+60
+(player)
+14 (enemy)
+18.75 blocks
+1
+Shoots gravity affected streams of water that hit entities with
+Wet
+for 8 seconds.
+Schematic (Sunken Sea)
+Water Blast
+Onyx Turret
+Shoots a shotgun spread of bullets at nearby players/enemies
+80 /
+120
+(player)
+20 (enemy)
+18.75 blocks
+1
+Shoots spreads of 3
+Onyx Bullets
+.
+Schematic (Sunken Sea)
+Shoot
+Onyx Shot Collision
+Fire Turret
+Roasts nearby players/enemies with a flamethrower at full blast
+64 /
+96
+(player)
+21 (enemy)
+18.75 blocks
+2
+Rapidly shoots flames with 18 blocks of range which inflict hit enemies with
+Hellfire
+for 10 seconds and hit players for 1.67 seconds.
+Encrypted Schematic (Planetoid)
+Flamethrower
+Ice Turret
+Lobs fragile ice mist bombs at nearby players/enemies
+48 /
+72
+(player)
+80 (enemy)
+28.13 blocks
+2
+Shoots gravity affected
+Ice Shots
+which bounce slightly and explode into mist which deals 25% of the shot's damage upon hitting an entity.
+Inflicts hit entities with
+Frostbite
+for 3 seconds, and
+Glacial State
+for half a second.
+Encrypted Schematic (Planetoid)
+Ice Shot
+Ice Shot Explosion
+Laser Turret
+Blasts nearby players/enemies with lightning-fast laser beams
+46 /
+68
+(player)
+60 (enemy)
+62.5 blocks
+2
+Shoots an infinitely piercing
+Laser Beam
+once per second.
+Encrypted Schematic (Planetoid)
+Laser
+Plague Turret
+Ejects homing plague missiles towards nearby players/enemies
+96 /
+144
+(player)
+100 (enemy)
+56.25 blocks
+4
+Shoots homing
+Plague Missiles
+which explode into damaging gas on hit which deal 25% of the missile's damage.
+Inflicts
+Plague
+for 1 second.
+Encrypted Schematic (Jungle)
+Shoot
+Missile Explosion
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Lab Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Iron Anvil
+or
+Lead Anvil
+Onyx Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Onyxplate
+(10)
+Blighted Gel
+(50)
+Water Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Navyplate
+(10)
+Hostile Lab Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Iron Anvil
+or
+Lead Anvil
+and
+Ecto Mist
+Hostile Onyx Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Onyxplate
+(10)
+Blighted Gel
+(50)
+Hostile Water Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Navyplate
+(10)
+Fire Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Havocplate
+(10)
+Essence of Havoc
+(12)
+Mythril Anvil
+or
+Orichalcum Anvil
+Ice Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Elumplate
+(10)
+Essence of Eleum
+(12)
+Laser Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Cinderplate
+(10)
+Essence of Sunlight
+(12)
+Plague Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Plagueplate
+(10)
+Infected Armor Plating
+(12)
+Hostile Fire Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Havocplate
+(10)
+Essence of Havoc
+(12)
+Mythril Anvil and Ecto Mist
+Hostile Ice Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Elumplate
+(10)
+Essence of Eleum
+(12)
+Hostile Laser Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Cinderplate
+(10)
+Essence of Sunlight
+(12)
+Hostile Plague Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Plagueplate
+(10)
+Infected Armor Plating
+(12)
+total: 14 row(s)
+Notes
+[
+edit
+]
+Lab Turrets cannot be destroyed by
+explosives
+.
+Tips
+[
+edit
+]
+In multiplayer, Lab Turrets will only target one player at a time (as long as the target is within its range), allowing other players to break the Lab Turret while it is distracted.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+All hostile Turrets can now be crafted:
+Hostile Fire Turret can be crafted from 14 Mysterious Circuitry, 20 Dubious Plating, 10 Havocplate, and 12 Essences of Havoc at a Hardmode Anvil in Ecto Mist, requiring the Planetoid Schematic decrypted.
+Hostile Ice Turret can be crafted from 14 Mysterious Circuitry, 20 Dubious Plating, 10 Elumplate, and 12 Essences of Eleum at a Hardmode Anvil in Ecto Mist, requiring the Planetoid Schematic decrypted.
+Hostile Lab Turret can be crafted from 14 Mysterious Circuitry and 20 Dubious Plating at an Anvil in Ecto Mist, requiring the Sunken Sea Schematic obtained.
+Hostile Laser Turret can be crafted from 14 Mysterious Circuitry, 20 Dubious Plating, 10 Cinderplate, and 12 Essences of Sunlight at a Hardmode Anvil in Ecto Mist, requiring the Planetoid Schematic decrypted.
+Hostile Onyx Turret can be crafted from 14 Mysterious Circuitry, 20 Dubious Plating, 10 Onyxplate, and 50 Blighted Gel at an Anvil in Ecto Mist, requiring the Sunken Sea Schematic obtained.
+Hostile Plague Turret can be crafted from 14 Mysterious Circuitry, 20 Dubious Plating, 10 Plagueplate, and 12 Infected Armor Plating at a Hardmode Anvil in Ecto Mist, requiring the Jungle Schematic decrypted.
+Hostile Water Turret can be crafted from 14 Mysterious Circuitry, 20 Dubious Plating, and 10 Navyplate at an Anvil in Ecto Mist, requiring the Sunken Sea Schematic obtained.
+Lab Turret no longer uses Suspicious Scrap in its recipe.
+All Hostile Turrets are now highlighted by the Dangersense buff.
+Changed Plague Turret's firing sound.
+Decreased Fire Turret, Hostile Fire Turret, Hostile Ice Turret, Hostile Laser Turret, Ice Turret, and Laser Turret's sell prices from
+2
+to
+50
+.
+Decreased Hostile Lab Turret, Hostile Onyx Turret, Hostile Water Turret, Lab Turret, Onyx Turret, and Water Turret's sell prices from
+1
+to
+50
+.
+Decreased Hostile Plague Turret and Plague Turret's sell prices from
+4
+to
+50
+.
+Fixed all Turrets not being affected by Echo Coating.
+2.0.4.001
+: Plague Turret's missiles now home towards the closest enemy instead of the earliest enemy in the NPC array.
+2.0.3.001
+: Fixed it being able to be broken through block swap, falling blocks, or tile sloping.
+2.0.2.001
+: Now only shoots at the player if it can see them.
+1.5.0.001
+:
+Reduced laser-firing volume by 65%.
+Removed the pickaxe power requirement.
+Fixed an issue that caused the game to crash if the player loaded one in without a dedicated graphics card installed on their PC.
+1.4.5.003
+: Renamed from "Turret" to "Lab Turret".
+1.4.5.002
+: Decreased pickaxe power requirement from 65% to 55%.
+1.4.5.001
+: Introduced.
+v
+·
+d
+·
+e
+Draedon's Arsenal
+Dubious Plating
+•
+Mysterious Circuitry
+•
+Draedon Power Cell
+P-GSS: Auger
+•
+P-TSL: Short Circuit
+•
+P-PLS: Pulse Pistol
+•
+P-PMA: Aqueous Hunter Drone
+•
+P-LSR: Aerial Tracker
+Hydraulic Volt Crasher
+•
+R-PMA: Holofibre Immolator
+•
+R-GSS: Vulcan
+•
+Mounted Scanner
+•
+R-PLS: Pulse Grenade
+Galvanizing Glaive
+•
+B-GSS: Nidhogg
+•
+B-LSR: Countermeasure Mitt
+•
+Pulse Turret Remote
+•
+System Bane
+Pulse Dragon
+•
+W-LSR: Phalanx Surge
+•
+Plasma Caster
+•
+Snake Eyes
+•
+Wave Pounder
+Phaseslayer
+•
+The Anomaly's Nanogun
+•
+A-PLS: Pulse Rifle
+•
+Tesla Cannon
+•
+Pole Warper
+•
+Plasma Grenade
+Turrets
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

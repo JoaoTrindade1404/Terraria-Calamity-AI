@@ -1,0 +1,1100 @@
+Spear Trap
+Statistics
+210%
+(Desktop, Console and Mobile versions)
+Type
+Block
+Mechanism
+Placeable
+✔️
+(1 wide × 1 high)
+Use time
+15
+(Very fast)
+Tooltip
+Activates when signalled
+Rarity
+00*
+Sell
+20
+SC
+Research
+5 required
+Projectile created
+Spear
+Internal
+Item ID
+:
+1149
+Internal
+Tile ID
+:
+137 (4)
+Internal
+Projectile ID
+:
+186
+The
+Spear Trap
+is a
+trap
+found naturally in the
+Jungle Temple
+and, rarely, outside the Temple's door. When activated, it launches a spear in a straight line that can pierce an infinite number of targets and retracts upon hitting a solid
+block
+or reaching its maximum range of 19.5 tiles. It has a cooldown of
+(Desktop, Console and Mobile versions)
+1.5 seconds /
+(Old-gen console and 3DS versions)
+2 seconds between firings. The spear deals 120 /
+240
+/
+360
+damage to players (60 damage to
+NPCs
+,
+enemies
+, and
+critters
+).
+[
+1
+]
+(Desktop, Console and Mobile versions)
+Spear Traps can be rotated 90° with a
+hammer
+.
+(Old-gen console and 3DS versions)
+Unlike
+Lihzahrd Bricks
+, breaking Spear Traps does
+not
+require the
+Picksaw
+.
+Contents
+1
+Crafting
+1.1
+Shimmer transmutation
+2
+Notes
+3
+Tips
+4
+History
+5
+References
+Crafting
+[
+edit
+]
+Shimmer transmutation
+[
+edit
+]
+Shimmer
+(Desktop, Console and Mobile versions)
+Output
+Input
+Spear Trap
+Spiky Ball Trap
+Super Dart Trap
+Spear Trap
+Notes
+[
+edit
+]
+As with all piercing projectiles, spear will inflict
+invincibility frames
+.
+(Old-gen console version)
+In singleplayer, Spear Traps inflict the
+Frostburn
+debuff if the player wears
+Frost armor
+.
+Tips
+[
+edit
+]
+Spear Traps are good for battle arenas.
+When
+actuated
+, Spear Traps can be used as a very efficient way to kill off
+bosses
+, or clear waves in events like
+Pumpkin Moon
+and
+Frost Moon
+, easily.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Jungle Temple traps (Super Dart Trap, Flame Trap, Spiky Ball Trap, Spear Trap) now has a
+Shimmer
+transmutation loop.
+Desktop 1.4.4
+: Stack limit increased from 999 to 9999.
+Desktop 1.4.0.5
+: Spear Traps can no longer be broken with
+Explosives
+before
+Golem
+has been defeated.
+Desktop 1.4.0.1
+: Now requires the
+Picksaw
+or a better pickaxe to mine.
+Desktop 1.3.1
+:
+Sprite updated.
+Can now be hammered to rotate 90 degrees at a time.
+Desktop 1.3.0.4
+: Cooldown reduced from 2s to 1.5s.
+Desktop 1.3.0.3
+: Fixed bug where traps could critically hit.
+Desktop 1.2.3
+: No longer shoots the retracting spear head upwards like a projectile if the trap is in inactive state (by the means of an
+Actuator
+).
+Desktop 1.2.1.1
+: Fixed a graphical bug with Spear Traps.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+HitWireSingle()
+in
+Terraria.Wiring.cs
+and
+Damage()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Traps
+Underground
+and
+Dungeon
+Boulder
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Dart Trap
+Explosives
+Geyser
+(Desktop, Console and Mobile versions)
+Spike
+Cracked Dungeon Bricks
+(Desktop, Console and Mobile versions)
+Dead Man's Chest
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Flame Trap
+Spear Trap
+Spiky Ball Trap
+Super Dart Trap
+Wooden Spike
+Secret world seeds
+Gas Trap
+(Desktop, Console and Mobile versions)
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Bouncy Boulder
+(Desktop, Console and Mobile versions)
+Life Crystal Boulder
+(Desktop, Console and Mobile versions)
+Artificial
+Land Mine
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Venom Dart Trap
+(Desktop, Console and Mobile versions)
+Sharp Spike Block
+(Desktop, Console and Mobile versions)
+Lava Boulder
+(Desktop, Console and Mobile versions)
+Poo Boulder
+(Desktop, Console and Mobile versions)
+Spider Boulder
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+View or edit this template
+Wiring
+Tools
+Wire
+Wrenches
+Wire Cutter
+Multicolor Wrench
+(Desktop, Console and Mobile versions)
+The Grand Design
+(Desktop, Console and Mobile versions)
+Actuation Rod
+(Desktop, Console and Mobile versions)
+Accessories
+Mechanical Lens
+(Desktop, Console and Mobile versions)
+Presserator
+(Desktop, Console and Mobile versions)
+Triggers
+Lever
+Switch
+Pressure Plates
+Pressure Plate Track
+Timers
+Detonator
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Dead Man's Chest
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Logic Sensors
+(Desktop, Console and Mobile versions)
+Golf Cup
+(Desktop, Console and Mobile versions)
+Devices
+Active/Inactive Stone Block
+Actuator
+Announcement Box
+(Desktop, Console and Mobile versions)
+Doors
+Trap Door
+(Desktop, Console and Mobile versions)
+Tall Gate
+(Desktop, Console and Mobile versions)
+Pumps
+Grate
+(Desktop, Console and Mobile versions)
+Teleporter
+Functional Statues
+Light sources
+Gemspark Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large Volcano
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Logic Gates
+(Desktop, Console and Mobile versions)
+Logic Gate Lamps
+(Desktop, Console and Mobile versions)
+Traps
+Dart
+Venom Dart
+(Desktop, Console and Mobile versions)
+Super Dart
+Spear
+Spiky Ball
+Flame
+Explosives
+Geyser
+(Desktop, Console and Mobile versions)
+Land Mine
+View or edit this template
+Tiles:
+Blocks
+(
+Bricks
+)
+Walls
+(
+Brick Walls
+)
+Blocks
+Soils
+Dirt
+Grass
+Stone
+Ebonstone
+Crimstone
+Pearlstone
+Gems
+Moss
+Gemstone
+(Desktop, Console and Mobile versions)
+Clay
+Mud
+Grass
+Silt
+Sand
+Ebonsand
+Crimsand
+Pearlsand
+Hardened Sand
+(Desktop, Console and Mobile versions)
+Hardened Ebonsand
+(Desktop, Console and Mobile versions)
+Hardened Crimsand
+(Desktop, Console and Mobile versions)
+Hardened Pearlsand
+(Desktop, Console and Mobile versions)
+Sandstone
+(Desktop, Console and Mobile versions)
+Ebonsandstone
+(Desktop, Console and Mobile versions)
+Crimsandstone
+(Desktop, Console and Mobile versions)
+Pearlsandstone
+(Desktop, Console and Mobile versions)
+Snow
+Ice
+Purple
+Red
+Pink
+Thin Ice
+Slush
+Ash
+Naturally found
+Wood
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Living Wood
+Leaf
+Living Mahogany
+(Desktop, Console and Mobile versions)
+Mahogany Leaf
+(Desktop, Console and Mobile versions)
+Hay
+Bamboo
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Cactus
+Pumpkin
+Glowing Mushroom
+Granite
+(Desktop, Console and Mobile versions)
+Marble
+(Desktop, Console and Mobile versions)
+Hive
+Honey
+Crispy Honey
+Desert Fossil
+(Desktop, Console and Mobile versions)
+Cloud
+Rain
+Snow
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Star
+(Desktop, Console and Mobile versions)
+Rainbow
+Sunplate
+Aetherium
+(Desktop, Console and Mobile versions)
+Cobweb
+Decorative
+(Desktop, Console and Mobile versions)
+Spike
+Wooden
+Shell Pile
+(Desktop, Console and Mobile versions)
+Craftable
+Wood
+Pine
+(Desktop, Console and Mobile versions)
+Feywood
+(Desktop, Console and Mobile versions)
+Glass
+Waterfall
+(Desktop, Console, Old-gen console and Mobile versions)
+Lavafall
+(Desktop, Console, Old-gen console and Mobile versions)
+Honeyfall
+(Desktop, Console and Mobile versions)
+Sandfall
+(Desktop, Console and Mobile versions)
+Snowfall
+(Desktop, Console and Mobile versions)
+Shimmerfall
+(Desktop, Console and Mobile versions)
+Confetti
+(Desktop, Console, Old-gen console and Mobile versions)
+Midnight Confetti
+(Desktop, Console, Old-gen console and Mobile versions)
+Blue Starry
+(Desktop, Console and Mobile versions)
+Gold Starry
+(Desktop, Console and Mobile versions)
+Gemspark
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Pink
+(Desktop, Console and Mobile versions)
+Frozen
+Fragments
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Nebula
+(Desktop, Console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Solar
+(Desktop, Console and Mobile versions)
+Crystal
+(Desktop, Console and Mobile versions)
+Asphalt
+Bone
+Spider Nest
+(Desktop, Console and Mobile versions)
+Flesh
+Lesion
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Office
+(Desktop, Console and Mobile versions)
+Fallen Star
+(Desktop, Console and Mobile versions)
+Moonplate
+(Desktop, Console and Mobile versions)
+Aquarium
+(Desktop, Console and Mobile versions)
+Boulder
+(Desktop, Console and Mobile versions)
+Spike
+(Desktop, Console and Mobile versions)
+Librarian
+(Desktop, Console and Mobile versions)
+Forbidden
+(Desktop, Console and Mobile versions)
+Coralstone
+Flinx Fur
+(Desktop, Console and Mobile versions)
+Harpy
+(Desktop, Console and Mobile versions)
+Other
+Wood
+Dynasty
+(Desktop, Console, Old-gen console and Mobile versions)
+Spooky
+Red Dynasty Shingles
+(Desktop, Console, Old-gen console and Mobile versions)
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Anti-Portal
+(Desktop, Console and Mobile versions)
+Bubble
+(Desktop, Console and Mobile versions)
+Candy Cane
+Cog
+Easter
+(Desktop, Console and Mobile versions)
+Echo
+(Desktop, Console and Mobile versions)
+Martian Conduit Plating
+(Desktop, Console and Mobile versions)
+Pine Tree
+(Desktop, Console, Old-gen console and Mobile versions)
+Smoke
+(Desktop, Console and Mobile versions)
+Sturdy Fossil
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Silly Balloon
+(Desktop, Console and Mobile versions)
+Smooth Sandstone
+(Desktop, Console and Mobile versions)
+Smooth Marble Block
+(Desktop, Console and Mobile versions)
+Smooth Granite Block
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Jellyfish
+(Desktop, Console and Mobile versions)
+Wiring
+Active Stone Block
+Inactive Stone Block
+Grate
+(Desktop, Console and Mobile versions)
+Dart
+Venom Dart
+(Desktop, Console and Mobile versions)
+Super Dart
+Spear
+Spiky Ball
+Flame
+Golf Cup
+(Desktop, Console and Mobile versions)
+Ore Blocks
+Normal
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Demonite
+Crimtane
+Meteorite
+Obsidian
+Hellstone
+Hardmode
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Luminite
+(Desktop, Console and Mobile versions)
+Bricks
+Normal
+Gray
+Stone Slab
+(Desktop, Console, Old-gen console and Mobile versions)
+Accent
+(Desktop, Console and Mobile versions)
+Red
+Mudstone
+Stucco
+Sandstone
+Slab
+(Desktop, Console, Old-gen console and Mobile versions)
+Snow
+Ice
+Smooth Granite
+(Desktop, Console and Mobile versions)
+Smooth Marble
+(Desktop, Console and Mobile versions)
+Iridescent
+Ebonstone
+Crimstone
+(Desktop, Console and Mobile versions)
+Pearlstone
+Aetherium
+(Desktop, Console and Mobile versions)
+Rainbow
+Dungeon
+Cracked
+(Desktop, Console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Gothic
+(Desktop, Console and Mobile versions)
+Glowing Moss Bricks
+Lava
+(Desktop, Console and Mobile versions)
+Krypton
+(Desktop, Console and Mobile versions)
+Xenon
+(Desktop, Console and Mobile versions)
+Argon
+(Desktop, Console and Mobile versions)
+Neon
+(Desktop, Console and Mobile versions)
+Helium
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Ore
+Copper
+Plating
+(Desktop, Console, Old-gen console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Tin
+Plating
+(Desktop, Console, Old-gen console and Mobile versions)
+Iron
+(Desktop, Console and Mobile versions)
+Lead
+(Desktop, Console and Mobile versions)
+Silver
+Ancient
+(Desktop, Console and Mobile versions)
+Tungsten
+Gold
+Ancient
+(Desktop, Console and Mobile versions)
+Platinum
+Demonite
+Crimtane
+(Desktop, Console and Mobile versions)
+Meteorite
+(Desktop, Console and Mobile versions)
+Obsidian
+Ancient
+(Desktop, Console and Mobile versions)
+Hellstone
+Ancient
+(Desktop, Console and Mobile versions)
+Hardmode Ore
+Cobalt
+Ancient
+(Desktop, Console and Mobile versions)
+Palladium Column
+Mythril
+Ancient
+(Desktop, Console and Mobile versions)
+Bubblegum Block
+Adamantite Beam
+Titanstone Block
+Hallowed
+(Desktop, Console and Mobile versions)
+Chlorophyte
+(Desktop, Console and Mobile versions)
+Shroomite Plating
+(Desktop, Console and Mobile versions)
+Solar
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Nebula
+(Desktop, Console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Heavenforge
+(Desktop, Console and Mobile versions)
+Lunar Rust
+(Desktop, Console and Mobile versions)
+Astra
+(Desktop, Console and Mobile versions)
+Dark Celestial
+(Desktop, Console and Mobile versions)
+Mercury
+(Desktop, Console and Mobile versions)
+Star Royale
+(Desktop, Console and Mobile versions)
+Cryocore
+(Desktop, Console and Mobile versions)
+Cosmic Ember
+(Desktop, Console and Mobile versions)
+Walls
+Natural
+Stone
+Dirt
+Planked
+Natural Dirt
+Layered
+(Desktop, Console and Mobile versions)
+Crumbling
+(Desktop, Console and Mobile versions)
+Cracked
+(Desktop, Console and Mobile versions)
+Wavy
+(Desktop, Console and Mobile versions)
+Cave
+Cave Dirt
+(Desktop, Console and Mobile versions)
+Rough Dirt
+(Desktop, Console and Mobile versions)
+Rocky Dirt
+(Desktop, Console and Mobile versions)
+Old Stone
+(Desktop, Console and Mobile versions)
+Craggy Stone
+(Desktop, Console and Mobile versions)
+Worn Stone
+(Desktop, Console and Mobile versions)
+Stalactite Stone
+(Desktop, Console and Mobile versions)
+Mottled Stone
+(Desktop, Console and Mobile versions)
+Fractured Stone
+(Desktop, Console and Mobile versions)
+Gemstone
+Amethyst
+Topaz
+Sapphire
+Emerald
+Ruby
+Diamond
+Amber
+(Desktop, Console and Mobile versions)
+Mossy
+Green
+Brown
+Red
+Blue
+Purple
+Lava
+Obsidian
+(Desktop, Console and Mobile versions)
+Cinder
+(Desktop, Console and Mobile versions)
+Ember
+(Desktop, Console and Mobile versions)
+Magma
+(Desktop, Console and Mobile versions)
+Smouldering Stone
+(Desktop, Console and Mobile versions)
+Hardened Sand
+(Desktop, Console and Mobile versions)
+Hardened Ebonsand
+(Desktop, Console and Mobile versions)
+Hardened Crimsand
+(Desktop, Console and Mobile versions)
+Hardened Pearlsand
+(Desktop, Console and Mobile versions)
+Treacherous
+(Desktop, Console and Mobile versions)
+Sandstone
+(Desktop, Console and Mobile versions)
+Ebonsandstone
+(Desktop, Console and Mobile versions)
+Crimsandstone
+(Desktop, Console and Mobile versions)
+Pearlsandstone
+(Desktop, Console and Mobile versions)
+Treacherous
+(Desktop, Console and Mobile versions)
+Corrupt
+Growth
+(Desktop, Console and Mobile versions)
+Mass
+(Desktop, Console and Mobile versions)
+Pustule
+(Desktop, Console and Mobile versions)
+Tendril
+(Desktop, Console and Mobile versions)
+Crimson
+Crust
+(Desktop, Console and Mobile versions)
+Scab
+(Desktop, Console and Mobile versions)
+Teeth
+(Desktop, Console and Mobile versions)
+Blister
+(Desktop, Console and Mobile versions)
+Hallowed
+Cavern
+(Desktop, Console and Mobile versions)
+Prism
+(Desktop, Console and Mobile versions)
+Shard
+(Desktop, Console and Mobile versions)
+Crystalline
+(Desktop, Console and Mobile versions)
+Mushroom
+Jungle
+Natural Jungle
+Lichen Stone
+(Desktop, Console and Mobile versions)
+Leafy Jungle
+(Desktop, Console and Mobile versions)
+Ivy Stone
+(Desktop, Console and Mobile versions)
+Jungle Vine
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Marble
+(Desktop, Console and Mobile versions)
+Hive
+Cloud
+Disc
+Craftable
+Bamboo
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Cactus
+Wood
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Spooky
+Living Wood
+Living Leaf
+(Desktop, Console and Mobile versions)
+Pumpkin
+Desert Fossil
+(Desktop, Console and Mobile versions)
+Glass
+Stained
+Waterfall
+(Desktop, Console, Old-gen console and Mobile versions)
+Lavafall
+(Desktop, Console, Old-gen console and Mobile versions)
+Honeyfall
+(Desktop, Console and Mobile versions)
+Sandfall
+(Desktop, Console and Mobile versions)
+Snowfall
+(Desktop, Console and Mobile versions)
+Shimmerfall
+(Desktop, Console and Mobile versions)
+Confetti
+(Desktop, Console, Old-gen console and Mobile versions)
+Midnight Confetti
+(Desktop, Console, Old-gen console and Mobile versions)
+Blue Starry
+(Desktop, Console and Mobile versions)
+Gold Starry
+(Desktop, Console and Mobile versions)
+Gemspark
+(Desktop, Console, Old-gen console and Mobile versions)
+Offline
+(Desktop, Console, Old-gen console and Mobile versions)
+Silly Balloon
+(Desktop, Console and Mobile versions)
+Slime Block
+Crystal
+(Desktop, Console and Mobile versions)
+Bone Block
+Spider Nest
+(Desktop, Console and Mobile versions)
+Flesh
+Lesion
+(Desktop, Console and Mobile versions)
+Cog
+(Desktop, Console and Mobile versions)
+Aetherium
+(Desktop, Console and Mobile versions)
+Hay
+Reef
+(Desktop, Console and Mobile versions)
+Fences
+Candy Cane
+Echo
+(Desktop, Console and Mobile versions)
+Martian Conduit
+(Desktop, Console and Mobile versions)
+Smooth Sandstone
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Office
+Fallen Star
+(Desktop, Console and Mobile versions)
+Easter
+(Desktop, Console and Mobile versions)
+Flinx Fur
+(Desktop, Console and Mobile versions)
+Harpy
+(Desktop, Console and Mobile versions)
+Crescent
+(Desktop, Console and Mobile versions)
+Aquarium
+(Desktop, Console and Mobile versions)
+Boulder
+(Desktop, Console and Mobile versions)
+Spike
+(Desktop, Console and Mobile versions)
+Librarian
+(Desktop, Console and Mobile versions)
+Forbidden
+(Desktop, Console and Mobile versions)
+Jellyfish
+(Desktop, Console and Mobile versions)
+Crafted at Ecto Mist
+(Desktop, Console and Mobile versions)
+/
+Unobtainable
+(Old-gen console and 3DS versions)
+Mud
+Snow
+Natural Dirt
+(Desktop, Console and Mobile versions)
+Cave
+Gem
+Spider
+Infested
+(Desktop, Console and Mobile versions)
+Ice
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Lava
+Purchased
+Arcane Rune
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console, Old-gen console and Mobile versions)
+Flower
+Grass
+Jungle
+Sail
+(Desktop, Console, Old-gen console and Mobile versions)
+Wallpapers
+(Desktop, Console, Old-gen console and Mobile versions)
+Converted
+Corrupt Grass
+Crimson Grass
+Hallowed Grass
+Ebonstone
+Crimstone
+Pearlstone
+Brick Walls
+Normal
+Gray
+Slab
+(Desktop, Console, Old-gen console and Mobile versions)
+Red
+Mudstone
+Stucco
+Sandstone
+Snow
+Ice
+Smooth Granite
+(Desktop, Console and Mobile versions)
+Smooth Marble
+(Desktop, Console and Mobile versions)
+Iridescent
+Ebonstone
+Crimstone
+(Desktop, Console and Mobile versions)
+Pearlstone
+Aetherium
+(Desktop, Console and Mobile versions)
+Rainbow
+Dungeon
+Cursed
+(Desktop, Console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Gothic
+(Desktop, Console and Mobile versions)
+Glowing Moss Brick Walls
+Lava
+(Desktop, Console and Mobile versions)
+Krypton
+(Desktop, Console and Mobile versions)
+Xenon
+(Desktop, Console and Mobile versions)
+Argon
+(Desktop, Console and Mobile versions)
+Neon
+(Desktop, Console and Mobile versions)
+Helium
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Forbidden
+(Desktop, Console and Mobile versions)
+Ore
+Copper
+Plating
+(Desktop, Console, Old-gen console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Tin
+Plating
+(Desktop, Console, Old-gen console and Mobile versions)
+Iron
+(Desktop, Console and Mobile versions)
+Lead
+(Desktop, Console and Mobile versions)
+Silver
+Ancient
+(Desktop, Console and Mobile versions)
+Tungsten
+Gold
+Ancient
+(Desktop, Console and Mobile versions)
+Platinum
+Demonite
+Crimtane
+(Desktop, Console and Mobile versions)
+Meteorite
+(Desktop, Console and Mobile versions)
+Obsidian
+Ancient
+(Desktop, Console and Mobile versions)
+Hellstone
+(Desktop, Console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Hardmode Ore
+Cobalt
+Ancient
+(Desktop, Console and Mobile versions)
+Palladium Column
+Mythril
+Ancient
+(Desktop, Console and Mobile versions)
+Bubblegum Block
+Adamantite Beam
+Titanstone Block
+Hallowed
+(Desktop, Console and Mobile versions)
+Chlorophyte
+(Desktop, Console and Mobile versions)
+Shroomite Plating
+(Desktop, Console and Mobile versions)
+Solar
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Nebula
+(Desktop, Console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Heavenforge
+(Desktop, Console and Mobile versions)
+Lunar Rust
+(Desktop, Console and Mobile versions)
+Astra
+(Desktop, Console and Mobile versions)
+Dark Celestial
+(Desktop, Console and Mobile versions)
+Mercury
+(Desktop, Console and Mobile versions)
+Star Royale
+(Desktop, Console and Mobile versions)
+Cryocore
+(Desktop, Console and Mobile versions)
+Cosmic Ember
+(Desktop, Console and Mobile versions)

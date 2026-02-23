@@ -1,0 +1,962 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Kites
+Statistics
+Type
+Miscellaneous
+Placeable
+✔️
+Use time
+15
+(Very fast)
+Velocity
+8
+Tooltip
+Kites can be flown on windy days
+Reel it in with Right click
+Rarity
+01*
+Sell
+40
+SC
+Research
+1 required
+Grants
+Buff
+Buff
+High Spirits
+(Desktop, Console and Mobile versions)
+Buff tooltip
+Slightly increased movement speed, mining speed, and placement speed
+Internal
+Item ID
+:
+4367–4371, 4379, 4610–4613, 4648–4651, 4669–4671, 4674–4677, 4681, 4683, 4684
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+:
+723
+Internal
+Buff ID
+:
+383
+(Desktop, Console and Mobile versions)
+Kites
+are miscellaneous items that can be held by the player. A kite can be flown during
+Windy Days
+or if the player runs fast enough while holding it. It can be raised higher with
+⚒
+Use / Attack
+and lowered with
+⚷
+Open / Activate
+. Lowering a kite back to the player will make them put it away. As long as the kite is airborne, the player will get the
+High Spirits
+buff
+which will increase in duration until it maxes out at 12 minutes and 1 second. The buff has the following effects:
+[
+1
+]
++25%
+movement speed
++15%
+mining speed
++15%
+placement speed
+when placing
+blocks
+and
+walls
+Up to +0.1
+luck
+, depending on the remaining buff duration:
++0.1 with at least 9 minutes remaining
++0.067 with less than 9 minutes but at least 6 minutes remaining
++0.033 with less than 6 minutes but at least 3 minutes remaining
+0 with less than 3 minutes remaining
+A kite can be placed on the ground from the hotbar with
+⚷
+Open / Activate
+if the player is not currently flying the kite. The kite initially has some upwards momentum that carries it several blocks above the stake into the air, even on a calm day.
+Contents
+1
+Types
+2
+Notes
+3
+Achievements
+4
+Trivia
+5
+Gallery
+6
+History
+7
+References
+Types
+[
+edit
+]
+There are 24 different types of kites, either dropped by certain enemies or purchased from
+NPCs
+. Kites obtained from enemies can only be dropped on
+Windy Days
+, or when the wind speed is over 20 mph.
+Kite
+Held image
+Source
+Blue Kite
+Internal
+Item ID
+: 4367
+Slime
+that spawns
+attached to a
+Windy Balloon
+(
+1.39%
+)
+Blue and Yellow Kite
+Internal
+Item ID
+: 4368
+Slime
+that spawns
+attached to a
+Windy Balloon
+(
+1.39%
+)
+Red Kite
+Internal
+Item ID
+: 4369
+Slime
+that spawns
+attached to a
+Windy Balloon
+(
+1.39%
+)
+Red and Yellow Kite
+Internal
+Item ID
+: 4370
+Slime
+that spawns
+attached to a
+Windy Balloon
+(
+1.39%
+)
+Yellow Kite
+Internal
+Item ID
+: 4371
+Slime
+that spawns
+attached to a
+Windy Balloon
+(
+1.39%
+)
+Goldfish Kite
+Internal
+Item ID
+: 4674
+Slime
+that spawns
+attached to a
+Windy Balloon
+(
+1.39%
+)
+Bunny Kite
+Internal
+Item ID
+: 4612
+Slime
+that spawns
+attached to a
+Windy Balloon
+(
+1.39%
+)
+Corrupt Bunny Kite
+Internal
+Item ID
+: 4670
+Corrupt Bunny
+(
+4%
+)
+Vicious Bunny Kite
+Internal
+Item ID
+: 4671
+Vicious Bunny
+(
+4%
+)
+Man Eater Kite
+Internal
+Item ID
+: 4648
+Man Eater
+(
+4%
+)
+Blue Jellyfish Kite
+Internal
+Item ID
+: 4649
+Blue Jellyfish
+(
+2%
+)
+Pink Jellyfish Kite
+Internal
+Item ID
+: 4650
+Pink Jellyfish
+(
+2%
+)
+Shark Kite
+Internal
+Item ID
+: 4651
+Shark
+(
+4%
+)
+Bone Serpent Kite
+Internal
+Item ID
+: 4610
+Bone Serpent
+(
+6.67%
+)
+Wandering Eye Kite
+Internal
+Item ID
+: 4683
+Wandering Eye
+(
+4%
+)
+Unicorn Kite
+Internal
+Item ID
+: 4684
+Unicorn
+(
+4%
+)
+World Feeder Kite
+Internal
+Item ID
+: 4611
+World Feeder
+(
+4%
+)
+Sand Shark Kite
+Internal
+Item ID
+: 4669
+Sand Sharks
+(
+4%
+)
+Wyvern Kite
+Internal
+Item ID
+: 4379
+Wyvern
+(
+4%
+)
+Pigron Kite
+Internal
+Item ID
+: 4613
+Pigron
+(
+4%
+)
+Angry Trapper Kite
+Internal
+Item ID
+: 4675
+Angry Trapper
+(
+4%
+)
+Koi Kite
+Internal
+Item ID
+: 4676
+Zoologist
+(
+2
+GC
+, after 10%
+Bestiary
+completion)
+Crawltipede Kite
+Internal
+Item ID
+: 4677
+Zoologist
+(
+2
+GC
+, only after
+defeating the
+Solar Pillar
+)
+Spectrum Kite
+Internal
+Item ID
+: 4681
+Party Girl
+(
+2
+GC
+)
+Notes
+[
+edit
+]
+Kites can pass through solid
+blocks
+.
+Kites can be used on non-Windy Days if the user maintains enough speed, but are more difficult to keep afloat.
+Kites can be used while riding a
+mount
+, or while
+flying
+. However, the player will appear backwards while the kite is in use.
+The color of the Pigron Kite is picked randomly each time it is used.
+Kites can be used in
+reversed gravity
+, but will retain their normal orientation.
+If a player is AFK for more than 1 minute and has a kite in their inventory, their character will automatically equip the kite.
+The Koi Kite is normally always available for purchase, since the
+Zoologist
+does not appear before the
+Bestiary
+has been filled to at least 10%. The only exception is the
+secret world seed
+Vampirism
+, where she is the starting
+NPC
+.
+Achievements
+[
+edit
+]
+A Rather Blustery Day
+•
+“Fly a kite on a windy day.”
+Fly a
+kite
+on a
+Windy Day
+.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Trivia
+[
+edit
+]
+The three
+Hardmode
+jellyfish (
+Green Jellyfish
+,
+Blood Jelly
+, and
+Fungo Fish
+) do not have kite variants, unlike the pre-Hardmode
+Blue
+and
+Pink Jellyfish
+.
+Gallery
+[
+edit
+]
+A
+Crawltipede
+Kite being used.
+A
+Wyvern
+Kite being used.
+A
+Pink Jellyfish
+Kite being held up in the air on a
+Slime Mount
+.
+A Pink Jellyfish Kite that is on the ground.
+A
+background object
+that may randomly appear from time to time.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.4
+: Leashed kites no longer break if they lack an anchor.
+Desktop 1.4.5.0
+:
+Can now be placed in the world as persistent background objects.
+Kites are automatically taken out when the player is AFK for more than 3 minutes.
+Kites now give the High Spirits
+buff
+.
+Added a reel sound to kites.
+Renamed "Crimson Bunny Kite" to "Vicious Bunny Kite" to match the NPC.
+Desktop 1.4.1
+:
+Increased drop rates for the Goldfish and Bunny Kites as well as the plain colored kites (kites that drop from slimes that spawn attached to a Windy Balloon) from
+1/260 (0.38%)
+to
+1/72 (1.39%)
+each.
+Increased drop rate for the Bone Serpent Kite from
+1/25 (4%)
+to
+1/15 (6.67%)
+.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+UpdateBuffs()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Status Effects:
+Buffs
+Debuffs
+Buffs
+Regeneration
+Cozy Fire
+Heart Lamp
+Hearty Meal
+(Desktop, Console and Mobile versions)
+Honey
+Life Drain
+(Desktop, Console and Mobile versions)
+Life Nebula
+(Desktop, Console and Mobile versions)
+Mana Nebula
+(Desktop, Console and Mobile versions)
+Mana Regeneration
+Rapid Healing
+Regeneration
+Star in a Bottle
+Attack
+A Nice Buff
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Ammo Reservation
+Archery
+Ballista Panic!
+(Desktop, Console and Mobile versions)
+Banner
+Battle
+Beetle Might
+Bewitched
+(Desktop, Console and Mobile versions)
+Clairvoyance
+Damage Nebula
+(Desktop, Console and Mobile versions)
+Durendal's Blessing
+(Desktop, Console and Mobile versions)
+Harvest Time
+(Desktop, Console and Mobile versions)
+Jungle's Fury
+(Desktop, Console and Mobile versions)
+Leaf Crystal
+Magic Power
+Rage
+Sharpened
+(Desktop, Console and Mobile versions)
+Solar Blaze
+(Desktop, Console and Mobile versions)
+Strategist
+(Desktop, Console and Mobile versions)
+Striking Moment
+(Desktop, Console and Mobile versions)
+Summoning
+Thorns
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Werewolf
+Defense
+Beetle Endurance
+Calm
+Drunk
+Endurance
+Happy!
+(Desktop, Console and Mobile versions)
+Heartreach
+Holy Protection
+(Desktop, Console and Mobile versions)
+Ice Barrier
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Paladin's Shield
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Dodge
+(Old-gen console and 3DS versions)
+Stardust Guardian
+(Desktop, Console and Mobile versions)
+The Bast Defense
+(Desktop, Console and Mobile versions)
+Titanium Barrier
+(Desktop, Console and Mobile versions)
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Exploration
+and Movement
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Featherfall
+Flipper
+Gills
+Gravitation
+Hunter
+Merfolk
+Night Owl
+Obsidian Skin
+Panic!
+Shine
+Spelunker
+Swiftness
+Water Walking
+Flasks
+Confetti
+Cursed Flames
+Fire
+Gold
+Ichor
+Nanites
+Poison
+Venom
+Summoning
+Pets
+Alien Skater
+(Desktop, Console and Mobile versions)
+Baby Dinosaur
+Baby Eater
+Baby Grinch
+Baby Hornet
+Baby Imp
+(Desktop, Console and Mobile versions)
+Baby Ogre
+(Desktop, Console and Mobile versions)
+Baby Penguin
+Baby Red Panda
+(Desktop, Console and Mobile versions)
+Baby Skeletron Head
+Baby Snowman
+Baby Truffle
+Baby Werewolf
+(Desktop, Console and Mobile versions)
+Bernie
+(Desktop, Console and Mobile versions)
+Black Cat
+Caveling Gardener
+(Desktop, Console and Mobile versions)
+Cenaxe
+(Desktop, Console and Mobile versions)
+Chester
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Destroyer-Lite
+(Desktop, Console and Mobile versions)
+Dynamite Kitten
+(Desktop, Console and Mobile versions)
+Eater of Worms
+(Desktop, Console and Mobile versions)
+Estee
+(Desktop, Console and Mobile versions)
+Everscream Sapling
+(Desktop, Console and Mobile versions)
+Eyeball Spring
+Faun
+Fennec Fox
+(Desktop, Console and Mobile versions)
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Glittery Butterfly
+(Desktop, Console and Mobile versions)
+Glommer
+(Desktop, Console and Mobile versions)
+Hoardagron
+(Desktop, Console and Mobile versions)
+Honey Bee
+(Desktop, Console and Mobile versions)
+Ice Queen
+Itsy Betsy
+(Desktop, Console and Mobile versions)
+Junimo
+(Desktop, Console and Mobile versions)
+Lil' Harpy
+(Desktop, Console and Mobile versions)
+Mini Prime
+(Desktop, Console and Mobile versions)
+Moonling
+(Desktop, Console and Mobile versions)
+Pet Bunny
+(Desktop and Mobile versions)
+Pet Lizard
+Pet Parrot
+Pet Sapling
+Pet Spider
+Pet Turtle
+Phantasmal Dragon
+(Desktop, Console and Mobile versions)
+Pig
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Plantero
+(Desktop, Console and Mobile versions)
+Propeller Gato
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Puppy
+(Desktop, Console, Old-gen console and Mobile versions)
+Rez and Spaz
+(Desktop, Console and Mobile versions)
+Shadow Mimic
+Shark Pup
+(Desktop, Console and Mobile versions)
+Skeletron Jr.
+(Desktop, Console and Mobile versions)
+Slime Prince
+(Desktop, Console and Mobile versions)
+Slime Princess
+(Desktop, Console and Mobile versions)
+Slime Royals
+(Desktop, Console and Mobile versions)
+Spider Brain
+(Desktop, Console and Mobile versions)
+Spiffo
+(Desktop, Console and Mobile versions)
+Squashling
+Suspicious Eye
+(Desktop, Console and Mobile versions)
+Swarm Biter
+(Desktop, Console and Mobile versions)
+Tiki Spirit
+Tiny Deerclops
+(Desktop, Console and Mobile versions)
+Tiny Fishron
+(Desktop, Console and Mobile versions)
+Volt Bunny
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+(Old-gen console and 3DS versions)
+Pets
+Pet Bat
+Pet Cupid
+Pet Elfa
+Pet Guinea Pig
+Pet Old Lady
+Pet Slime
+Pet Tiphia
+Pet Turkey
+Pet Werewolf
+Pet Worm
+Pet Zombie
+Light Pets
+Crimson Heart
+Fairy
+(Desktop, Console and Mobile versions)
+Fairy Princess
+(Desktop, Console and Mobile versions)
+Flickerwick
+(Desktop, Console and Mobile versions)
+Jack 'O Lantern
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Shadow Orb
+Suspicious Looking Eye
+Toy Golem
+(Desktop, Console and Mobile versions)
+Wisp
+Mounts
+Basilisk
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console, Old-gen console and Mobile versions)
+Blessing of the Moon
+(Desktop, Console and Mobile versions)
+Book
+(Desktop, Console and Mobile versions)
+Bunny
+(Desktop, Console, Old-gen console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cute Fishron
+(Desktop, Console and Mobile versions)
+Curse of the Bat
+(Desktop, Console and Mobile versions)
+Dark Horse
+(Desktop, Console and Mobile versions)
+Drill
+(Desktop, Console and Mobile versions)
+Flamingo
+(Desktop, Console and Mobile versions)
+Form of the Fae
+(Desktop, Console and Mobile versions)
+Goat
+(Desktop, Console and Mobile versions)
+Golf Cart
+(Desktop, Console and Mobile versions)
+Instinct of the Raptor
+(Desktop, Console and Mobile versions)
+Lava Shark
+(Desktop, Console and Mobile versions)
+Majestic Horse
+(Desktop, Console and Mobile versions)
+Minecart
+Nature of the Rat
+(Desktop, Console and Mobile versions)
+Painted Horse
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Ship
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Roller Skates
+(Desktop, Console and Mobile versions)
+Rudolph
+Tree
+(Desktop, Console and Mobile versions)
+Santank
+(Desktop, Console and Mobile versions)
+Scutlix
+(Desktop, Console and Mobile versions)
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Turtle
+(Desktop, Console, Old-gen console and Mobile versions)
+UFO
+(Desktop, Console and Mobile versions)
+Unicorn
+(Desktop, Console and Mobile versions)
+Winged Slime
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minions
+Baby Finch
+(Desktop, Console and Mobile versions)
+Baby Slime
+Cattiva
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Desert Tiger
+(Desktop, Console and Mobile versions)
+Enchanted Daggers
+(Desktop, Console and Mobile versions)
+Flinx
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet
+Imp
+Pirate
+Pygmies
+Ravens
+Sanguine Bat
+(Desktop, Console and Mobile versions)
+Sharknado
+Spider
+Stardust Cell
+(Desktop, Console and Mobile versions)
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Twins
+UFO
+(Desktop, Console and Mobile versions)
+Vampire Frog
+(Desktop, Console and Mobile versions)
+Other
+Well Fed
+Plenty Satisfied
+(Desktop, Console and Mobile versions)
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
+Alchemic Enhancement
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Crate
+Dryad's Blessing
+(Desktop, Console and Mobile versions)
+Fishing
+Lucky
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Sonar
+Sugar Rush
+(Desktop, Console and Mobile versions)
+Torch Blessing
+(Desktop, Console and Mobile versions)
+Debuffs
+Damaging
+Acid Venom
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Burning
+Cursed Inferno
+Daybroken
+(Desktop, Console and Mobile versions)
+Dryad's Bane
+(Desktop, Console and Mobile versions)
+Electrified
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostburn
+Hellfire
+(Desktop, Console and Mobile versions)
+Hemorrhage
+(Desktop, Console and Mobile versions)
+On Fire!
+Penetrated
+(Desktop, Console and Mobile versions)
+Poisoned
+Shadowflame
+(Desktop, Console and Mobile versions)
+Suffocation
+Combat
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Bleeding
+Broken Armor
+Cerebral Mindtrick
+(Desktop, Console and Mobile versions)
+Ichor
+Mana Sickness
+(Desktop, Console, Old-gen console and Mobile versions)
+Oiled
+(Desktop, Console and Mobile versions)
+Tipsy
+Water Candle
+Weak
+Withered Armor
+(Desktop, Console and Mobile versions)
+Withered Weapon
+(Desktop, Console and Mobile versions)
+Movement
+Chilled
+Confused
+Distorted
+(Desktop, Console and Mobile versions)
+Frozen
+Mighty Wind
+(Desktop, Console and Mobile versions)
+Oozed
+(Desktop, Console and Mobile versions)
+Shimmering
+(Desktop, Console and Mobile versions)
+Slow
+Stoned
+(Desktop, Console and Mobile versions)
+Webbed
+(Desktop, Console and Mobile versions)
+Abilities
+Blackout
+Chaos State
+Creative Shock
+(Desktop, Console and Mobile versions)
+Cursed
+Darkness
+Obstructed
+(Desktop, Console and Mobile versions)
+Potion Sickness
+Silenced
+Visual
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Stinky
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Feral Bite
+(Desktop, Console and Mobile versions)
+Midas
+Moon Bite
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Horrified
+The Tongue
+Cannot be
+Inflicted
+Dazed
+(Desktop, Console and Mobile versions)

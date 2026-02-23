@@ -1,0 +1,664 @@
+Fortune and glory, kid.
+Expert Mode-Only Content
+: This information applies
+only
+to
+Expert Mode
+and Expert Mode worlds.
+Warbanner of the Righteous
+Statistics
+Type
+Accessory
+Tooltip
+Multiplies all damage based on how close you are to enemies
+Maximum damage boost is 15%, minimum damage boost is -15%
+Emit a blazing aura that burns and repels nearby enemies
+Enemies take increasing damage the closer they are to you and the longer they are near you
+Effects are transparent and silent if visibility is disabled
+Rarity
+Sell
+24
+Research
+1 required
+Dropped by
+Entity
+Quantity
+Rate
+Profaned Guardians
+1
+100%
+The
+Warbanner of the Righteous
+is an
+Expert Mode
+-exclusive post-
+Moon Lord
+accessory
+dropped by the
+Profaned Guardians
+. While equipped, it increases melee damage,
+true melee
+damage, and melee speed, depending on how close the player is to an enemy. The maximum boost is +20% to each stat, and this effect only applies while the player is 30 tiles or closer to an enemy.
+Tips
+[
+edit
+]
+True melee builds benefit greatly from this accessory, as it grants +20% general melee
+and
+true melee damage, for a total of +40% true melee damage.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.1
+:
+Decreased how many enemies it can hit simultaneously from 25 to 7, and increased the damage penalty when hitting multiple enemies at once.
+Decreased how much dust it produces when hitting enemies.
+2.1.0
+:
+Renamed from "Warbanner of the Sun" to "Warbanner of the Righteous".
+Reworked:
+No longer increases melee damage, true melee damage, and melee speed based on how close the player is to enemies, up to 20% boosts.
+Now grants a scaling multiplicative damage boost based on how close enemies are, with a minimum of 0.85x and maximum of 1.15x.
+Enemies that are close to the player are constantly damaged and repelled by a blazing aura around the player. This aura's damage gets larger the closer the enemy is and the longer they stay near the player, taking 5 seconds to reach maximum power and dealing up to 3x damage based on distance.
+Now uses the
+rarity instead of
+.
+2.0.4.001
+: Increased sell price from
+22
+to
+24
+.
+2.0.3.001
+: Adjusted its offset and scale in the inventory.
+2.0.1.001
+: Fixed an issue that prevented it from granting the player melee damage and true melee damage boosts.
+1.5.1.001
+:
+Now drops from the main Profaned Guardian at a 10% chance in all difficulties instead of Providence at a
+100%
+chance.
+Now uses the
+rarity instead of
+.
+1.5.0.001
+:
+Renamed from "Samurai Badge" to "Warbanner of the Sun".
+Now has an equipped sprite.
+Now drops from Providence in Malice Mode instead of all difficulties. Increased drop rate from 2.5% to
+100%
+.
+Now has a custom
+- Challenge Item -
+(
+#FF8C00 ●
+) tag instead of using the
+rarity.
+Resprited. Previous sprite was
+Fixed an oversight that allowed players to receive additional boosts when nearby enemy segments.
+Fixed an oversight that caused it to measure its enemy boosts from the center of enemy hitboxes instead of the sides of the hitbox.
+1.4.5.006
+: No longer grants a 20% static true melee damage boost and instead grants a scaling 0-30% boost similar to its other effects.
+1.4.5.004
+:
+No longer grants a static 20% melee damage boost and no longer reduces the player's health by 25% while equipped.
+Melee damage, melee speed, and true melee damage boosts are now dynamic and scale with how close the player is to an enemy, the maximum boost attainable is 30%.
+Still provides a 20% true melee damage boost.
+1.4.5.001
+: Now increases true melee damage by 20%.
+1.4.2.104
+: Resprited. Previous sprite was
+1.4.2.101
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

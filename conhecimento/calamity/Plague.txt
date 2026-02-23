@@ -1,0 +1,939 @@
+Plague
+Statistics
+Type
+Debuff
+Effects
+No health regeneration
+-15 health per second. (if player)
+-50 health per second and -5% contact damage. (if enemy)
+Tooltip
+Rotting from the inside
+If you were looking for something other than the Plague debuff, see
+Plague (disambiguation)
+.
+Plague
+is a
+debuff
+inflicted primarily by "plagued"
+enemies
+in the
+Jungle
+as well as
+weapons
+dropped by
+The Plaguebringer Goliath
+.
+Contents
+1
+Effects
+2
+Resistances
+3
+Causes
+3.1
+From player
+3.2
+From NPCs
+4
+Immune NPCs
+5
+Trivia
+6
+History
+Effects
+[
+edit
+]
+It provides the following effects while inflicted:
+To an enemy:
+-
+50 HP/s
+-5% contact damage
+Upon dying, every enemy within a radius of 25 blocks will be inflicted with the Plague debuff for 5 seconds.
+To the player:
+-
+15 HP/s
+To any target:
+The target emits large green particles.
+Resistances
+[
+edit
+]
+The player can become immune to Plague by equipping the following items:
+Item
+Plague Reaper Vest
+Plaguebringer Carapace
+The player can reduces the damage over time taken from the Plague debuff from -
+15 HP/s
+to -
+7.5 HP/s
+by equipping the
+Alchemical Decanter
+.
+Causes
+[
+edit
+]
+From player
+[
+edit
+]
+From
+Duration
+Chance
+Alchemical Decanter
+0.5 seconds (Plague Bees)
+100%
+Blight Spewer
+20 seconds
+100%
+Bubonic Round
+1 second
+100%
+Epidemic Shredder
+4 seconds (Boomerang)
+3 seconds (Plague Seeker)
+100%
+Fuel Cell Bundle
+3 seconds
+100%
+Infected Remote
+3 seconds (Contact, Missile)
+2 seconds (Baby Plaguebringer)
+1 second (Plague Bee)
+100%
+Malachite
+2 seconds
+4 seconds (Stealth strike hits)
+100%
+Malevolence
+2 seconds (Explosion)
+100%
+Norfleet
+5 seconds (Green Sphere)
+100%
+Pandemic
+4 seconds (Yoyo)
+3 seconds (Seeker)
+100%
+Pestilent Defiler
+3 seconds (Main shot)
+2 seconds (Split shots, Particle)
+100%
+Plague Reaper armor
+2 seconds (Plague Cinder)
+100%
+Plague Staff
+30 seconds
+100%
+Plague Tainted SMG
+1.25 seconds (Plague-Tainted Bullet)
+100%
+Plague Turret
+1 second (Plague Rocket)
+100%
+Plaguebringer armor
+5 seconds (Bees, Wasps)
+2 seconds (On minion hits)
+100%
+Plagued Fuel Pack
+4 seconds (Cloud)
+100%
+Plaguenade
+3 seconds (Plague bees)
+4 seconds (Plaguenade)
+100%
+Soul Harvester
+4 seconds (Contact)
+3 seconds (Soul Scythe)
+100%
+Tactical Plague Engine
+3 seconds (Missile)
+100%
+The Amalgam
+5-8 seconds
+100%
+The Hive
+1.5 seconds (Rocket, Bees)
+1 second (Nuke)
+100%
+The Syringe
+4 seconds (Syringe)
+2 seconds (Glass and Cinders)
+3 seconds (Bees)
+100%
+Toxic Heart
+7 seconds (Pulse)
+100%
+Virulence
+5 seconds (Contact)
+2 seconds (Wave)
+100%
+Wither Blossoms Staff
+3 seconds
+100%
+From NPCs
+[
+edit
+]
+From
+Duration
+Chance
+Melter
+3 seconds
+100%
+Pestilent Slime
+3 seconds
+100%
+Plague Charger
+3 seconds (Large)
+2 second (Normal)
+100%
+Plague Homing Missile
+2 seconds
+100%
+Plague Mine
+3 seconds
+100%
+Plaguebringer
+4 seconds (Contact)
+2 seconds (Plague Rocket)
+1.5 seconds (Plague Stinger)
+100%
+Plagueshell
+3 seconds
+100%
+The Plaguebringer Goliath
+6 seconds (Contact)
+2 seconds (Plague Missile)
+2 seconds (Plague Stinger)
+100%
+Viruling
+3 seconds
+100%
+Immune NPCs
+[
+edit
+]
+NPC
+Ceaseless Void
+Cosmic Guardian
+Cosmic Lantern
+Cosmic Mine
+Dark Energy
+Draedon
+Eidolist
+Emerald Jewel
+Flame Pillar
+Lunatic Cultist
+Melter
+Pestilent Slime
+Phantom
+Plague Charger
+Plague Homing Missile
+Plague Mine
+Plaguebringer
+Plagueshell
+Polterghast
+Polterghast Hook
+Probe
+Rock Pillar
+Ruby Jewel
+Sapphire Jewel
+Sepulcher
+Skeletron
+Spine of XB-∞ Hekate Body
+Spine of XB-∞ Hekate Head
+Spine of XB-∞ Hekate Tail
+The Destroyer
+The Devourer of Gods Body
+The Devourer of Gods Body
+The Devourer of Gods Tail
+The Devourer of Gods Tail
+THE LORDE
+The Plaguebringer Goliath
+Viruling
+XM-05 Thanatos
+XM-05 Thanatos Body
+XM-05 Thanatos Head
+XM-05 Thanatos Tail
+Trivia
+[
+edit
+]
+The debuff's icon depicts a
+biohazard
+symbol (☣).
+According to the
+lore
+for
+The Plaguebringer Goliath
+, the Plague consists of infectious nano-machines.
+The Plague has a
+Draedon's Log
+entry dedicated to it that can be found in the
+Jungle Bio-center Lab
+.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+No longer reduces player damage by 10%.
+Fixed on-kill effect triggering multiple times on worms.
+2.0.4.003
+:
+Decreased its reduced player damage from 15% to 10%, and it no longer darkens vision.
+Increased the range in which it spreads to enemies when a Plague-inflicted enemy dies, and improved the visuals used when it is spread.
+2.0.4.001
+: Resprited. Previous sprite was
+2.0.3.005
+:
+Increased damage against the player from 10 per second to 15.
+Added new visual effects when inflicted.
+2.0.2.001
+:
+No longer reduces the player's movement speed.
+Now decreases the player's damage by 15% instead of 10%.
+2.0.1.002
+: Now spreads onto nearby NPCs on death for 5 seconds.
+1.5.1.001
+:
+No longer decreases defense.
+Now decreases enemy contact damage by 5%, 7.5% if also inflicted with Irradiated.
+Now decreases player damage by 10%.
+1.4.4.001
+: Resprited. Previous sprite was
+1.4.2.106
+: Now reduces defense by 6 instead of 8.
+1.4.1.001
+:
+Death messages now have periods.
+"Plague" is now capitalized in death message.
+1.3.4.001
+: Fixed defense reduction effect on enemies not resetting.
+1.2.2.005
+: Resprited. Previous sprite was
+1.1.7.941
+: Now produces more dust when inflicted on enemies.
+1.1.7.805
+: Resprited. Previous sprite was
+1.1.7.61
+: Now lowers defense by 8 instead of 4, and reduces movement speed by 15% instead of 10%.
+1.1.7.56
+: Increased life regeneration penalty from 10 to 20.
+1.1.6
+: Buffed damage over time on enemies from 25 per second to 100.
+1.1.4.44
+: Introduced.
+v
+·
+d
+·
+e
+Buffs/Debuffs:
+Buffs
+•
+Debuffs
+Buffs
+Potions
+Anechoic Coating
+•
+Astral Injection
+•
+Baguette
+•
+Bloodfin Boost
+•
+Bounding
+•
+Calcium
+•
+Ceaseless Hunger
+•
+Gravity Normalizer
+•
+Omniscience
+•
+Photosynthesis
+•
+Shadow
+•
+Soaring
+•
+Sulphurskin
+•
+Weapon Imbue: Brimstone
+•
+Weapon Imbue: Crumbling
+•
+Weapon Imbue: Holy Flames
+•
+Zen
+•
+Zerg
+Armor
+Abyssal Madness
+•
+Baby Slime God
+•
+Blood Frenzy
+•
+Brimflame Frenzy
+•
+Daedalus Crystal
+•
+Empyrean Wrath
+•
+Hydrothermic Vent
+•
+Lil' Plaguebringer
+•
+Reaver Rage
+•
+Red Devil
+•
+Sea Snail
+•
+Shellfish
+•
+Silva Crystal
+•
+Silva Immunity
+•
+Tarra Life
+•
+Tarragon Cloak
+•
+Tarragon Immunity
+•
+Valkyrie
+Accessories
+Abyssal Diving Suit
+•
+Afflicted
+•
+Anahita
+•
+Archer of Lunamoon
+•
+Baby Boomer
+•
+Brimstone Elemental
+•
+Chi
+•
+Cloud Elemental
+•
+Devotion
+•
+Divine Bless
+•
+Encased
+•
+Fungal Clump
+•
+Gladiator Swords
+•
+Hallowed Defense
+•
+Hallowed Power
+•
+Hallowed Regen
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Ice Shield
+•
+Ocean's Blessing
+•
+Phantomic Empowerment
+•
+Phantomic Regen
+•
+Phantomic Shield
+•
+Popo
+•
+Profaned Crystal Whip Empowerment
+•
+The Profaned Soul
+•
+Rare Sand Elemental
+•
+Sand Elemental
+•
+Spirit Defense
+•
+Spirit Power
+•
+Spirit Regen
+•
+Water Elemental
+Friendly NPCs
+Amidias' Blessing
+•
+Mushy
+Items and Environment
+Adrenaline Mode
+•
+Chaos Candle
+•
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+•
+Limber
+•
+Rage Mode
+•
+Resilience
+•
+Spite
+•
+Tranquility Candle
+•
+Trippy
+•
+Vigor
+Weapons
+Ancient Mineral Shark
+•
+Aquatic Star
+•
+Ares' Cannons
+•
+Astral Jelly
+•
+Astral Probe
+•
+Avertor Bonus
+•
+Baby Blood Crawler
+•
+Baby Stormlion
+•
+Belladonna Spirit
+•
+Black Hawk
+•
+Brimseeker
+•
+Brittle Star
+•
+Calamari
+•
+Caustic Dragon
+•
+Celestial Dragons
+•
+Cinder Blossom
+•
+Concentrated Void
+•
+Coral Symbiosis
+•
+Corroslime
+•
+Cosmic Energy
+•
+Cosmic Freeze
+•
+Cosmic Viper
+•
+Cosmilamp
+•
+Crimslime
+•
+Daedalus Golem
+•
+Dank Creeper
+•
+Dazzling Stabber
+•
+Legion of Celestia
+•
+Endo Cooper
+•
+Endo Hydra
+•
+Entropy's Vigil
+•
+Eye of Night
+•
+Fiery Draconid
+•
+Finality
+•
+Flesh Ball
+•
+Flowers of Mortality
+•
+Frost Blossom
+•
+Gamma Hydra
+•
+Gastric Aberration
+•
+Glacial Embrace
+•
+Grax Boost
+•
+Haste
+•
+Haunted Dishes
+•
+Hermit Crab
+•
+Herring
+•
+Ice Clasper
+•
+Igneous Blade
+•
+Magic Hat
+•
+Mechworm
+•
+Midnight Sun UFO
+•
+Mini Plaguebringer
+•
+Miniature Eye of Cthulhu
+•
+Mirror of Kalandra
+•
+Mounted Scanner
+•
+Perdition
+•
+Phantom
+•
+Plantation
+•
+Pole Warper
+•
+Raven
+•
+Resurrection Butterfly
+•
+Sage Spirit
+•
+Sandnado
+•
+Saros Possession
+•
+Sepulcher
+•
+Shellfish
+•
+Sirius
+•
+Skeletal Dragons
+•
+Small Skeleton
+•
+Snake Eyes
+•
+Solar Spirit
+•
+Soul Seeker
+•
+Star Swallower
+•
+Stellar Torus
+•
+Tactical Plague Engine
+•
+Tundra Flame Blossom
+•
+Vengeful Solar Spirit
+•
+Vile Feeder
+•
+Virid Vanguard
+•
+Virili
+•
+Wither Blossoms
+•
+Wulfrum Droid
+Pets
+Akato
+•
+Astrophage
+•
+Baby Ghost Bell
+•
+Bear
+•
+Blood Bound
+•
+Brimling
+•
+Chibii Devourer
+•
+Danny Devito
+•
+Dreamfog
+•
+Electric Troublemaker
+•
+The Father
+•
+Flak Hermit
+•
+Fox Pet
+•
+Furtastic Duo
+•
+Kendra
+•
+Levi
+•
+Little Light
+•
+Mini Mind
+•
+Ocean Spirit
+•
+Pineapple
+•
+Plaguebringer Bab
+•
+Radiator
+•
+Son of Yharon
+•
+Sparks
+•
+Supreme Calamitas
+•
+Third Sage
+Mounts
+Andromeda
+•
+Andromeda Small
+•
+Brimrose Mount
+•
+Bumbledoge
+•
+The Cart of Gods
+•
+Exo Chair
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator
+•
+Rimehound
+•
+Squishy Bean
+Debuffs
+Enemies
+Armor Crunch
+•
+Astral Infection
+•
+Boss Effects
+•
+Brain Rot
+•
+Brimstone Flames
+•
+Burning Blood
+•
+Clamity
+•
+Crush Depth
+•
+Dragonfire
+•
+Extreme Gravity
+•
+Fish Alert
+•
+Glacial State
+•
+God Slayer Inferno
+•
+Holy Flames
+•
+Holy Inferno
+•
+Icarus' Folly
+•
+Irradiated
+•
+Miracle Blight
+•
+Nightwither
+•
+NO U
+•
+Plague
+•
+Sulphuric Poisoning
+•
+Vulnerability Hex
+•
+Warped
+•
+Weak Petrification
+•
+Whispering Death
+Alcohols
+Alcohol Poisoning
+•
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fab
+•
+Fireball
+•
+Grape Beer
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Items and Environment
+Enraged
+•
+Frozen Lungs
+•
+Mana Burn
+•
+Noseless Popo
+•
+Searing Lava
+•
+Weak Brimstone Flames
+•
+Withered
+Player
+Banishing Fire
+•
+Clammed
+•
+Crumbling
+•
+Elemental Mix
+•
+Eutrophication
+•
+Galvanic Corrosion
+•
+Heavy Bleeding
+•
+Laceration
+•
+Marked for Death
+•
+Pearl Aura
+•
+Profaned Crystal Whip
+•
+Profaned Weakness
+•
+Riptide
+•
+Sage Poison
+•
+Shellfish Claps
+•
+Shred
+•
+Temporal Sadness
+•
+Time Distortion
+•
+Vaporfied
+•
+Wither
+Vanilla Debuffs
+Bleeding
+•
+Burning
+•
+Chilled
+•
+Confused
+•
+Cursed Inferno
+•
+Darkness
+•
+Daybroken
+•
+Electrified
+•
+Frostbite
+•
+Frostburn
+•
+Hellfire
+•
+Ichor
+•
+On Fire!
+•
+Slime
+•
+Slow
+•
+Weak
+•
+Webbed
+•
+Wet
+Calamity Augmented
+Acid Venom
+•
+Betsy's Curse
+•
+Chaos State
+•
+Oiled
+•
+Poisoned
+•
+Shadowflame
+•
+Water Candle

@@ -1,0 +1,852 @@
+Archmage
+Map icon
+Statistics
+Type
+NPC
+Environment
+Valid house
+Max Life
+20,000
+Defense
+15
+KB
+Resist
+20%
+Inflicts
+debuff
+Frostburn
+100% chance
+Debuff duration
+3 seconds (Dark Ice attack)
+Debuff tooltip
+It's either really hot or really cold. Either way it REALLY hurts
+Inflicts
+debuff
+Glacial State
+100% chance
+Debuff duration
+0.5 seconds (Dark Ice attack)
+Debuff tooltip
+Cannot move
+Sounds
+Hurt
+Killed
+Dark Ice
+The
+Archmage
+is a
+Hardmode
+NPC
+vendor that will spawn once the following conditions have been met:
+There is an empty house.
+Cryogen
+has been defeated.
+When threatened by
+enemies
+, he will defend himself with a
+Dark Ice Crystal
+.
+Contents
+1
+Items sold
+1.1
+Inventory
+2
+Living preferences
+3
+Names
+4
+Quotes
+4.1
+Interaction Quotes
+4.2
+Happiness Quotes
+5
+Notes
+6
+Trivia
+7
+History
+Items sold
+[
+edit
+]
+Inventory
+Item
+Cost
+Availability
+Frostbite Blaster
+20
+Always available.
+Icicle Trident
+20
+Always available.
+Ice Star
+20
+Always available.
+Arctic Bear Paw
+35
+After defeating all
+Mechanical Bosses
+.
+Frosty Flare
+35
+After defeating all Mechanical Bosses.
+Cryophobia
+35
+After defeating all Mechanical Bosses.
+Cryogenic Staff
+35
+After defeating all Mechanical Bosses.
+Absolute Zero
+60
+After defeating all the
+Frost Moon
+minibosses
+.
+Eternal Blizzard
+60
+After defeating all the Frost Moon minibosses.
+Winter's Fury
+60
+After defeating all the Frost Moon minibosses.
+Hailstorm Bullet
+80
+After defeating all the Frost Moon minibosses.
+Icicle Arrow
+80
+After defeating all the Frost Moon minibosses.
+Permafrost's Concoction
+20
+Always available.
+Super Mana Potion
+15
+Always available.
+Delicious Meat
+50
+Always available.
+Magic Scarf and Hat
+5
+Always available.
+Frigid Monolith
+25
+Always available.
+Blood Rune
+1
+When the player possesses an
+Ice Barrage
+.
+Any Pylon
+10
+When in a specific
+biome
+and is
+happy
+enough.
+Living preferences
+[
+edit
+]
+Happiness Level
+Biome
+Neighbor
+Love
+n/a
+n/a
+Like
+Snow
+Wizard
+Dislike
+Desert
+Cyborg
+Hate
+n/a
+n/a
+Names
+[
+edit
+]
+The Archmage will always be named Permafrost.
+Quotes
+[
+edit
+]
+Interaction Quotes
+[
+edit
+]
+While homeless:
+"I deeply appreciate you rescuing me from being trapped within my frozen castle.... It's been many, many years..."
+"I have not seen such a sky in decades. Who are you, to so brazenly march against that Tyrant?"
+Anytime:
+"The tundra's unnatural state is not all my doing. Decades ago, I came across it and amplified the climate with my magic."
+"If you have a request, make it quick. I am in the process of weaving a spell, which requires great focus."
+"You have the makings of a gifted mage. Tell me, what do you think of ice magic?"
+"Flowers and the like don't hold a candle to the beauty of intricately formed ice."
+During the daytime while not in the
+Snow biome
+:
+"The sun beats down harshly upon my creations here. If you would allow me to conjure a blizzard every now and then..."
+"I must admit, I'm not quite used to this weather. It's far too warm for my tastes..."
+During the
+night
+or in the snow biome:
+"Nightfall is a good time for practicing magic. We mages often rely on celestial bodies and their fragments to enhance our mana."
+"Necromancy was never a field I found interesting. Why utilize the rotting corpses of people, when you could form far more elegant servants of ice?"
+During a
+Party
+:
+"Sometimes... I feel like all I'm good for during these events is making ice cubes and slushies."
+During a
+Blood Moon
+:
+"If your blood were to thoroughly freeze, it would be quite fatal."
+"The undead which roam tonight are still monsters of blood and guts, but they seem... fresher."
+If
+Moon Lord
+has been defeated:
+"It is shocking, to see you have come so far. I wish you the best of luck on your future endeavours."
+"You, having bested so many beings, even deities, I wonder if I have anything left to offer you."
+Happiness Quotes
+[
+edit
+]
+When homeless:
+"Without a place to rest, my studies cannot proceed. Could you procure me a living space? I no longer like to make my homes using ice magic."
+When far from home:
+"My sense of direction is...subpar. I loathe to admit it, but I have a tendency to not venture outside too often."
+When in a sparse area:
+"Too many people can disrupt the flow of mana. I much prefer the breathing room here."
+When overcrowded:
+"My spells are precise, and cannot be interrupted. I would like some more room to practice with them."
+"I'd hate for one of your associates to be caught up in my magic. Alas, there are too many here to mitigate that risk."
+When in the Snow biome:
+"The temperature here allows me to save my magic power, as my creations can sustain their shape without melting in the cold."
+When in the Desert:
+"The sun here is too unfriendly for my ice! Please, allow me lodgings elsewhere at once!"
+When in an Evil Biome or the Dungeon:
+"Dark forces are strong here. This is not ideal."
+When near the Wizard:
+"<Name of Wizard> the Wizard is well learned, and quite a respectable mage himself!"
+When near the Princess:
+"<Name of Princess> the Princess has some very quaint spells. I'm quite impressed, for someone of her age."
+When near the Cyborg:
+"I dislike <Name of Cyborg> the Cyborg's blatant disregard of magic. I cannot blame his functions, but he is quite ignorant."
+When Happiness is neutral:
+"The weather is cool today."
+Notes
+[
+edit
+]
+When defeated for the first time, Cryogen will drop the Archmage from wherever it is defeated.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Archmage:
+"One of the world's foremost experts on magical theory, he is renowned for his skill with the arcane arts. In his days when he traveled with Yharim's entourage, he acted as the Godseeker's advisor, due to both his status and his distaste for actively participating in battle."
+The Archmage, along with the
+Sea King
+and the
+Brimstone Witch
+, are three Town NPC characters who have large roles in the mod's
+lore
+.
+The Archmage has a
+Draedon's Log
+entry dedicated to him that can be found in the
+Ice Bio-center Lab
+.
+The Archmage drops from Cryogen when it is defeated for the first time, once again referencing the lore.
+Real life
+Permafrost
+is ground that consistently remains at low temperatures below 0°C (32°F) for more than 2 years.
+His self-defense projectile is visually identical to the ice crystal fired by
+Absolute Zero
+; however, the Archmage's ice crystal pierces enemies and does not deal additional damage when it explodes.
+The Archmage has only one possible name, sharing this trait with
+Santa Claus
+, the Brimstone Witch, and the Sea King.
+In the mod's source files, the Archmage is referred to as 'DILF'.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Buffed attack damage from 20 to 150. Nerfed cooldown from 10 to 30, but buffed random extra cooldown from 50 to 15. Icicles now grant ID-static immunity frames instead of global immunity frames.
+Now vulnerable to sickness and heat debuffs, but resistant to cold debuffs.
+Increased buy price for Ice Star from
+5
+to
+20
+, and Frosty Flare from
+8
+to
+35
+.
+Decreased the buy price for Frostbite Blaster, Icicle Trident, and Permafrost's Concoction from
+24
+to
+20
+, Arctic Bear Paw, Cryogenic Staff, and Cryophobia from
+36
+to
+35
+, and Frigid Monolith from
+5
+to
+25
+.
+No longer sells Ice Cream.
+Fixed party hat appearing too far above his head.
+2.0.5
+: Fixed Ice Cream not being sold in the Don't dig up seed.
+2.0.3.007
+: Fixed his bestiary entry using the wrong apostrophe.
+2.0.2.001
+:
+Changed Bestiary entry from "His face shows great age, but also great wisdom. The Archmage once stood against the Jungle Tyrant and paid the price. He sells various frosty wares but of course, keeps the most powerful spells to himself." to "His face shows great age, but also great wisdom. The Archmage once served the Godslayer, but abandoned him later into the war. He sells various frosty wares, but keeps his most powerful spells to himself."
+Will now sell Ice Cream for
+2
+while in the Snow or Ice biome if he is happy enough.
+2.0.1.002
+: Bestiary icon is now animated during interaction.
+1.5.1.001
+: Dark ice shot now inflicts Frostburn for 3 seconds instead of 8, and Glacial State for 0.5 seconds instead of 1.
+1.5.0.001
+:
+Can now sell Warmth Potion for
+2
+.
+No longer sells Cryo Key or Enchanted Metal.
+Rewrote dialogue:
+While homeless:
+"I have not seen such a sky in decades. Who are you, to so brazenly march against that Tyrant?"
+"I... deeply appreciate you rescuing me from being trapped within my frozen castle. It's been many, many years."
+During the Day:
+"The sun beats down harshly upon my creations here. If you would allow me to conjure a blizzard every now and then..."
+"I must admit, I'm not quite used to this weather. It's far too warm for my tastes..."
+During the Night:
+"Nightfall is a good time for practicing magic. We mages often rely on celestial bodies and their fragments to enhance our mana."
+"Necromancy was never a field I found interesting. Why utilize the rotting corpses of people, when you could form far more elegant servants of ice?"
+Anytime:
+"The tundra's unnatural state is not all my doing. Decades ago, I came across it and amplified the climate with my magic."
+"If you have a request, make it quick. I am in the process of weaving a spell, which requires great focus."
+"You have the makings of a gifted mage. Tell me, what do you think of ice magic?"
+"Flowers and the like don't hold a candle to the beauty of intricately formed ice."
+During a Party:
+"Sometimes...I feel like all I'm good for during these events is making ice cubes and slushies."
+During a Blood Moon:
+"If your blood were to thoroughly freeze, it would be quite fatal."
+"The undead which roam tonight are still monsters of blood and guts, but they seem...fresher."
+If the Moon Lord has been defeated:
+"It is shocking, to see you have come so far. I wish you the best of luck on your future endeavours."
+"You, having bested so many beings, even deities, I wonder if I have anything left to offer you."
+1.4.5.001
+: Now only gives his homeless quote if he has never had a home before.
+1.4.3.002
+: Now sells Ice Star.
+1.4.3.001
+: Ice now functions in PvP.
+1.4.2.106
+: Can now be teleported to King Statues.
+1.4.2.102
+: Now immune to Lava.
+1.4.2.101
+:
+Buffed health from 250 to 20,000, and nerfed knockback resistance from 50% to 20%.
+No longer immune to Lovestruck or Stinky.
+1.4.2.002
+: Removed the line, "A shame that the radiation makes the rain and snow damaging...this is my favorite weather event."
+1.4.2.001
+: Now immune to all debuffs except Wet and Slime.
+1.4.0.001
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

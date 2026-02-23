@@ -1,0 +1,1930 @@
+Plantera
+Phase 1
+Map icon
+Statistics
+Type
+Boss
+Environment
+Underground Jungle
+Damage
+50 /
+100
+/
+150
+(Contact)
+44 /
+76
+/
+114
+(Seed)
+54 /
+96
+/
+144
+(Poison Seed)
+62 /
+108
+/
+162
+(Thorn Ball)
+88
+/
+132
+(Thorn Ball Spike, Homing Bulb Spore Gas)
+96
+/
+144
+(Spore Gas)
+108
+/
+162
+(Homing Bulb)
+Max Life
+30,000 /
+42,000
+/
+119,700
+/
+53,550
+/
+152,617
+Defense
+32
+DR
+15%
+KB
+Resist
+100%
+Inflicts
+debuff
+Acid Venom
+100% chance
+Debuff duration
+2 seconds (Thorn Ball, Thorn Ball Spike)
+Debuff tooltip
+Losing life
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+Seed Shot
+Plantera
+Phase 2
+Map icon
+Statistics
+Type
+Boss
+Environment
+Underground Jungle
+Damage
+70 /
+140
+/
+210
+(Contact)
+44 /
+76
+/
+114
+(Seed)
+54 /
+96
+/
+144
+(Poison Seed)
+96
+/
+144
+(Spore Gas)
+Max Life
+15,000 / 30,000
+21,000 / 42,000
+59,850 / 119,700
+26,775 / 53,550
+76,308 / 152,617
+Defense
+10
+DR
+15%
+KB
+Resist
+100%
+Inflicts
+debuff
+Poisoned
+100% chance
+Debuff duration
+8 seconds (Spore Gas)
+Debuff tooltip
+Slowly losing life
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Drops
+Coins
+15
+Item
+(Quantity)
+Rate
+Living Shard
+(30-40 /
+40-50
+)
+100%
+Temple Key
+100%
+Bloom Stone
+25% /
+33.33%
+Spore Sac
+100%
+Thorn Hook
+10%
+Seedling
+5%
+The Axe
+2%
+Blossom Flux
+10%
+Pygmy Staff
+25%
+At least one of the following 7 weapons will always drop:
+Flower Pow
+25% /
+33.33%
+Seedler
+25% /
+33.33%
+Grenade Launcher
++
+Rocket I
+(50–149)
+25% /
+33.33%
+Venus Magnum
+25% /
+33.33%
+Leaf Blower
+25% /
+33.33%
+Nettle Burst
+25% /
+33.33%
+Wasp Gun
+25% /
+33.33%
+Greater Healing Potion
+(5-15)
+100%
+Plantera Mask
+14.29%
+Plantera Trophy
+10%
+Plantera (Lore)
+(Only on first kill)
+100%
+Treasure Bag
+(Plantera)
+100%
+Plantera Seedling
+(In
+Master
+or
+Revengeance Mode
+only)
+25%
+/
+25%
+Plantera Relic
+(In
+Master
+or
+Revengeance Mode
+only)
+100%
+/
+100%
+Thank You
+1%
+Sounds
+Hurt
+Killed
+Seed Shot
+Spore Gas
+If you were looking for Plantera on the vanilla wiki, click
+here
+.
+"This floral aberration is another example of the volatile power of harnessed souls."
+Plantera
+is a
+Hardmode
+boss
+that can be fought in the
+Underground Jungle
+.
+Contents
+1
+Spawn
+2
+Segments
+3
+Behavior
+3.1
+In Revengeance Mode
+3.1.1
+General
+3.1.2
+Phase 1
+3.1.3
+Phase 2
+3.2
+In Death Mode
+3.2.1
+Phase 1
+3.2.2
+Phase 2
+3.3
+During the Boss Rush
+4
+Aftermath
+5
+Terrain Preparation
+6
+Gearing Up
+6.1
+Armor
+6.2
+Accessories
+6.3
+Weapons & Equipment
+6.3.1
+Melee
+6.3.2
+Ranged
+6.3.3
+Magic
+6.3.4
+Summoner
+6.3.5
+Rogue
+7
+Notes
+8
+Tips
+9
+History
+Spawn
+[
+edit
+]
+Plantera is summoned by breaking a
+Plantera's Bulb
+in the Underground Jungle or the
+Giant Plantera Bulb
+in the
+Vernal Pass
+. She can also be summoned by using a
+Portabulb
+anywhere in the Jungle.
+Segments
+[
+edit
+]
+Plantera's Hook
+Statistics
+Type
+Enemy
+Environment
+Underground Jungle
+Damage
+0
+Max Life
+4000 /
+8000
+/
+12,000
+Defense
+24
+KB
+Resist
+0% /
+10%
+/
+20%
+Immune to
+Sounds
+Hurt
+Killed
+Plantera's Tentacle
+Statistics
+Type
+Enemy
+Environment
+Underground Jungle
+Damage
+60 /
+138
+/
+206
+(Contact)
+Max Life
+1000 /
+2000
+/
+1000
+/
+2550
+/
+1275
+Defense
+20
+KB
+Resist
+0% /
+10%
+/
+20%
+Immune to
+Sounds
+Hurt
+Killed
+Behavior
+[
+edit
+]
+Plantera's enrage mechanic receives changes in all modes; she will no longer enrage outside of the Underground Jungle but will enrage at the surface.
+In
+Revengeance Mode
+[
+edit
+]
+Similarly to Expert Mode, Plantera moves through blocks slowly, using long vines to grapple foreground blocks (and background walls in her second phase), similar to multi-hooks. However, the behaviors of Plantera, her tentacles, and most of her projectiles are significantly different.
+General
+[
+edit
+]
+(Poison) Seeds no longer home in on the player.
+Plantera's hooks deal no contact damage.
+Plantera no longer gains damage or defense while enraged. Instead, she regenerates 1,259 health every 0.5 seconds.
+Phase 1
+[
+edit
+]
+Plantera's first phase follows a 20-second cycle that alternates between firing seeds and spores.
+During the first 14 seconds, she fires (Poison) Seeds, with their fire rate drastically ramping up over the last 5 seconds. The fire rate of these seeds also gradually increases as Plantera's health decreases.
+During the last 6 seconds, she fires 2
+Homing Gas Bulbs
+that home in on the player and travel through blocks for 2.5 seconds; after this time, they move in a straight line and dissipate on contact with blocks. The bulbs also leave behind small clouds of
+Homing Gas Bulb Spore Gas
+that travel very slowly in the direction the bulb was moving and last for 15 seconds. The spore gas only starts dealing contact damage 2 seconds after it spawns.
+Below 85% health, while rapidly firing seeds, Plantera also fires 4
+Thorn Balls
+that travel in an arc and stick to the first block or platform they contact. 10 seconds after sticking to a surface, they explode into
+Spikes
+that travel in the cardinal and intercardinal directions and dissipate on contact with blocks.
+Below 75% health, Plantera fires 3 bulbs per cycle instead of 2. Additionally, after she finishes firing seeds, she releases an uneven ring of 30
+Spore Gases
+which slowly float outward and last for 15 seconds. The gases only start dealing contact damage 2 seconds after they spawn.
+Phase 2
+[
+edit
+]
+Immediately upon entering phase 2, Plantera spawns 8
+Plantera's Tentacles
+.
+The range at which Plantera's Tentacles hang away from Plantera increases as their health decreases, starting at ~7 blocks away at 100% health and increasing up to ~42 blocks away at 1% health.
+When the tentacles reach 0% health, instead of dying, they fully heal themselves, detach themselves from Plantera, and start quickly flying towards the player. The detached tentacles move much faster horizontally than vertically, push themselves away from each other, and are immune to movement-impairing status effects, but not knockback.
+Plantera switches from firing a constant stream of seeds at the player to firing spreads of 5 seeds once every two seconds.
+At 47% health, and for every 4% health lost below that point, Plantera spawns a floating spore that drifts toward the player. The spore continuously floats downward and through blocks and cannot be damaged or destroyed.
+20 seconds after entering phase 2, all of Plantera's Tentacles automatically detach themselves and Plantera starts firing seed spreads once every 1.5 seconds instead of 2. Additionally, for every 10 seed spreads fired after this point, she starts emitting green light and loosely moving towards the player before dashing at them and releasing an uneven ring of 12 Spore Gases. After dashing, she regrows 2 Plantera's Tentacles unless there are at least 4 alive or at least 2 are still attached to her.
+Below 35% health, Plantera dashes after firing 7 seed spreads instead of 10, and also releases 8 Spore Gases while dashing that either float in the same or opposite direction Plantera charged.
+Below 28% health, Plantera fires 7 seeds per spread instead of 5.
+Below 20% health, Plantera dashes after every 5 seed spreads instead of 7, and her dashes are faster.
+In
+Death Mode
+[
+edit
+]
+Phase 1
+[
+edit
+]
+Gains increased velocity and acceleration.
+Decreased charge velocity and acceleration, Tentacle velocity and acceleration, and number of Tentacles spawned at the start of phase 2.
+Homing gas bulbs are now spawned less often but increased how often they spawn spore gas.
+Increased hook speed and distance.
+Increased chance to fire poison seeds.
+Fire rate of seeds is increased.
+Thorn balls will split into more spikes
+Fires 3 bulbs per cycle when above 75% health, and 4 bulbs when below 75% health.
+Thorn balls explode after 9 seconds instead of 10.
+Spore Gas burst at the end of her rapid seed fire have 36 gases instead of 30 and are faster.
+Spore Gases that trail behind Plantera have increased speed.
+Now uses a different gatling seed attack variant with the seeds fired in spreads that get wider as the attack progresses.
+Phase 2
+[
+edit
+]
+Spawns 15 tentacles at the start of the phase instead of 8.
+No longer spawns more spore gas in spore gas rings while charging.
+Spawns up to 5 tentacles after charging instead of 2, and the spawn cap for tentacles is increased from 4 to 10 for all tentacles, and from 2 to 5 for attached tentacles.
+Detached tentacles move faster.
+Will spawn Spores during seed bursts.
+Gains faster charge frequency.
+Now has a chance to charge twice in a row when below 35% health and will always charge twice in a row when below 20% health.
+During the
+Boss Rush
+[
+edit
+]
+Max health increased to 1,600,000 /
+2,240,000
+/
+5,152,000
+Aftermath
+[
+edit
+]
+Perennial Ore
+is generated in the
+Cavern
+layer of the world.
+The
+Great Sand Shark
+will begin spawning after killing 10
+Sand Sharks
+.
+Mantis Shrimp
+will begin dropping
+Mantis Claws
+.
+The
+Bandit
+will begin selling
+Glove of Precision
+and
+Glove of Recklessness
+.
+The
+Arms Dealer
+will begin selling the
+Uzi
+.
+Terrain Preparation
+[
+edit
+]
+Due to Plantera's enrage, it is highly recommended to construct its arena in the cavern layer, while in the Jungle biome.
+The player should strive to make a decently sized arena to allow more room to avoid her petal shots and spores, while not enraging her especially on Revengeance Mode or higher difficulties.
+Gearing Up
+[
+edit
+]
+Armor
+[
+edit
+]
+Chlorophyte
+and
+Hallowed armor
+are great balanced choices for melee, ranger and mage players.
+Daedalus armor
+is another balanced pick for all classes.
+Summoners may utilize
+Spider armor
+for bonus damage.
+Fathom Swarmer armor
+can be used alternatively if
+Leviathan and Anahita
+have been defeated.
+Rogue players can use
+Titan Heart armor
+due to its great set bonuses and stats.
+Umbraphile armor
+can be used alternatively if Calamitas Clone was defeated first.
+Accessories
+[
+edit
+]
+Melee players can use the
+Mechanical Glove
+for multiple stat bonuses.
+Rangers can utilize the
+Magic Quiver
+if they are using bows.
+Mages may find
+Permafrost's Concoction
+useful due to the multitude of bonuses it gives as well as its revive ability.
+Using the player's respective class
+emblem
+can be useful.
+Mages can use the
+Celestial Emblem
+with its boost to mana star pickup range.
+Rogue players can use the
+Vampiric Talisman
+as an alternative if Calamitas Clone has been defeated, due to its
+lifesteal
+effect on critical hits.
+Rogue players can benefit from the
+Electrician's Glove
+due to its many effects.
+Weapons & Equipment
+[
+edit
+]
+Melee
+[
+edit
+]
+The
+Pwnagehammer
+is a powerful option for Plantera herself, but it lacks when it comes to going through her tentacles.
+The
+Biome Blade
+has multiple attunements that can aid against Plantera, including Heaven's Might for mid-range fighting and Grovetender's Touch or Pure Clarity for long-range fighting. Arid Grandeur is higher-risk, close-range option with very high damage.
+Ranged
+[
+edit
+]
+The
+Darkecho Greatbow
+'s ricocheting crystal darts and overall high damage put it at a great spot at dealing with Plantera and her tentacles.
+The
+Corroded Caustibow
+can be utilized to make quick work of the tentacles with its debuffs and trail.
+The
+Brimstone Fury
+is another good option for dealing good damage to Plantera.
+The
+Arbalest
+can build up to very high speeds, and if underground works well with
+Chlorophyte Arrows
+.
+Magic
+[
+edit
+]
+Both
+Valkyrie Ray
+and
+Arctic Bear Paw
+are powerful options due to their piercing capabilities that can greatly help with her tentacles.
+The
+Ion Blaster
+is another great option if used at its highest potential.
+The
+Gleaming Magnolia
+is an amazing option against Plantera.
+Summoner
+[
+edit
+]
+The
+Deepsea Staff
+,
+Dormant Brimseeker
+,
+Optic Staff
+,
+Entropy's Vigil
+(if Calamitas Clone was defeated first), and
+Mounted Scanner
+are great picks that can go through the tentacles and attack Plantera together.
+Summoners might also find
+Cryogenic Staff
+,
+Orthocera Shell
+,
+Ballista Cane
+,
+Tundra Flame Blossoms Staff
+and
+Vengeful Sun Staff
+great for bonus damage.
+Rogue
+[
+edit
+]
+The
+Scourge of the Seas
+is an excellent choice due to its lingering clouds that can deal great damage to Plantera and her tentacles.
+The
+Kelvin Catalyst
+can be of use due to its piercing capabilities to attack both Plantera and her tentacles.
+The
+Totality Breakers
+are another excellent crowd control weapon for damaging both Plantera and her tentacles, if Calamitas Clone was defeated first.
+The
+Skyfin Bombers
+are another excellent option for dealing with Plantera and her tentacles, especially on stealth builds and its homing.
+The
+Spent Fuel Container
+is another excellent crowd control weapon for Plantera and her tentacles.
+The
+R-PLS: Pulse Grenade
+does high damage against Plantera herself, although it has trouble clearing out the tentacles at the start of Phase 2.
+Notes
+[
+edit
+]
+Although Plantera is intended to be fought after the three mechanical bosses, Plantera Bulbs start spawning as soon as Hardmode is enabled. This means that it is possible to fight Plantera before the mechanical bosses, although it would be very difficult to do so.
+Tips
+[
+edit
+]
+Unlike Classic/Expert Plantera, the circle method is less effective here due to her lingering spore clouds, and her 3 petal shots in phase 2.
+The player should try to change their direction or path to avoid the petals, spike balls and spore clouds.
+When in smaller arenas or with weaker movement options, especially in Phase 2, it can be very helpful to take out the tentacles first. Piercing weapons work best for this, after which it is best switch back to a higher damage, single target weapon.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed health from 75,000 /
+105,000
+/
+126,000
+/
+133,875
+/
+160,650
+to 30,000 /
+42,000
+/
+119,700
+/
+53,550
+/
+152,617
+.
+Buffed Plantera's Tentacle's health from 500 /
+1000
+/
+1275
+to 1000 /
+2000
+/
+1000
+/
+2550
+/
+1275
+, but it no longer has 10% damage reduction.
+Nerfed contact damage in phase 1 from 70 /
+100
+/
+138
+/
+176
+/
+276
+to 50 /
+100
+/
+150
+, in phase 2 from 70 /
+140
+/
+193
+/
+246
+/
+386
+to 70 /
+140
+/
+210
+, seed damage from 52 /
+96
+/
+128
+/
+160
+/
+240
+to 44 /
+76
+/
+114
+, poison seed damage from 62 /
+116
+/
+144
+/
+172
+/
+258
+to 54 /
+96
+/
+144
+, thorn ball damage from 72 /
+132
+/
+160
+/
+188
+/
+282
+to 62 /
+108
+/
+162
+, thorn spike damage from
+128
+/
+152
+/
+224
+to
+88
+/
+132
+, spore gas damage from
+160
+/
+180
+/
+270
+to
+96
+/
+144
+, homing bulb damage from
+160
+/
+180
+/
+270
+to
+108
+/
+162
+, and homing bulb gas damage from
+128
+/
+144
+/
+216
+to
+88
+/
+132
+.
+Nerfed Tentacle and freed Tentacle damage from 90 /
+138
+/
+161
+/
+184
+/
+276
+to 60 /
+138
+/
+206
+, and Spore damage from 90 /
+140
+/
+160
+/
+180
+/
+270
+to 70 /
+140
+/
+210
+.
+No longer receives AI changes in Classic and Expert Mode.
+Phase 2 contact damage, Tentacles, and freed Tentacles no longer inflict Poisoned.
+Freed Tentacles and spore gas no longer deal defense damage.
+Now always deals contact damage in Revengeance Mode, instead of dealing no contact damage in phase 1, and dealing half contact damage in phase 2 while not charging. Contact damage now increases by 25% while charging.
+Decreased the range at which she backs away from the player in phase 1 from 30 tiles to 15, and decreased her acceleration while backing away.
+Poison seeds are no longer given increased Poisoned duration on hit.
+Thorn balls now inflict Acid Venom for 2 seconds on hit in Revengeance Mode instead of Poisoned for 5 seconds. Increased Acid Venom duration from thorn ball spikes from 1.5 seconds to 2.
+Increased the turn speed of homing gas bulbs, but decreased their velocity. Homing bulb spore gas now immediately deals damage, but lasts 3 seconds instead of 15.
+Tentacles now take 3 seconds to extend outwards after she enters phase 2.
+Decreased freed Tentacle's velocity and acceleration in all difficulties.
+Tentacles now retract into Plantera before she charges, and decreased how often she spawns spore gas while charging.
+Increased velocity and acceleration, increased hook speed and distance, increased seed firing rate, increased chance to fire poison seeds, thorn balls splitting into more spikes, increased spore gas amount after the gatling seed attack, increased tentacle amount in phase 2, increased Spore velocity and acceleration, spawning Spores during seed bursts in phase 2, and faster charge frequency now occur in Death Mode instead of Master Mode.
+Death Mode changes:
+Decreased charge velocity and acceleration, Tentacle velocity and acceleration, and number of Tentacles spawned at the start of phase 2.
+Homing gas bulbs are now spawned less often, but increased how often they spawn spore gas.
+Now uses a different gatling seed attack variant with the seeds fired in spreads that get wider as the attack progresses.
+No longer spawns more spore gas in spore gas rings while charging.
+Now has a chance to charge twice in a row when below 35% health, and will always charge twice in a row when below 20% health.
+Always firing poison seeds, spore gas dealing damage for longer, faster spore gas after gatling seed attack and charges, and increased Tentacle amount now occur in For the worthy instead of Legendary Mode.
+Decreased coin drop value from
+50
+to
+15
+.
+Increased Living Shard drop amount from 25-30 /
+30-35
+to 30-40 /
+40-50
+.
+Spore Sac now only drops in Expert Mode again.
+No longer drops Jungle Key.
+Rewrote its bestiary entry.
+2.0.4.006
+: Fixed thorn ball tile collision in Revengeance Mode desyncing in multiplayer.
+2.0.4.003
+: Now swaps targets after the gatling seed attack in phase 1, and always targets the same player until they die in phase 2.
+2.0.4.002
+:
+Buffed contact damage in Master Mode from
+207
+to
+276
+. Buffed seed damage from
+210
+to
+240
+, poison seed damage from
+222
+to
+258
+, thorn ball damage from
+240
+to
+282
+, and homing bulb and spore gas damage from
+240
+to
+270
+.
+Now fires projectiles from her center instead of from the tip of her mouth if the player is too close to her.
+Thorn balls now pulse between brown and red when about to burst instead of smoothly turning brown.
+Thorn ball spikes are now purple instead of brown, can be fully seen in the dark, and accelerate slightly slower.
+2.0.4.001
+:
+Nerfed Plantera's Tentacle health while attached from 1000 /
+2000
+/
+2550
+to 500 /
+1000
+/
+1275
+, and while detached from 1000 /
+2000
+/
+3000
+to 500 /
+1000
+/
+1125
+. Nerfed health in Boss Rush from 40,000 to 5000.
+Buffed contact damage from 50 /
+100
+/
+138
+/
+161
+/
+207
+to 70 /
+100
+/
+138
+/
+176
+/
+207
+, changed Plantera's Tentacle's damage from 60 /
+138
+/
+161
+/
+207
+/
+276
+to 90 /
+138
+/
+161
+/
+184
+/
+276
+, and buffed Spore's damage from 70 /
+140
+/
+160
+/
+170
+/
+210
+to 90 /
+140
+/
+160
+/
+180
+/
+270
+.
+Buffed seed damage from 44 /
+76
+/
+128
+/
+140
+/
+186
+to 52 /
+96
+/
+128
+/
+160
+/
+210
+, poison seed damage from 54 /
+96
+/
+132
+/
+152
+/
+192
+to 62 /
+116
+/
+136
+/
+152
+/
+222
+, thorn ball damage from 62 /
+108
+/
+160
+/
+176
+/
+234
+to 72 /
+132
+/
+160
+/
+188
+/
+240
+, and spore gas and homing spore bulb damage from 80 /
+140
+/
+160
+/
+176
+/
+234
+to 80 /
+140
+/
+160
+/
+180
+/
+240
+.
+Can now turn the Calamity Boss Health Bar red when enraged, and gray when gaining a temporary defense boost outside of Revengeance Mode.
+No longer uses a global scaling contact damage formula based on boss velocity.
+Poison seeds are now guaranteed to inflict Poisoned for 2 seconds, with a 75% chance to inflict it for 3-5 seconds instead. Decreased thorn ball Poisoned duration from 8 seconds to 5.
+Spores now produce more light.
+Now has a limit of 3 thorn balls in all difficulties.
+Now deals no contact damage and attempts to move away from the player if they get too close in phase 1 in all difficulties.
+Now deals half contact damage while not charging in phase 2 in all difficulties. Decreased Poisoned duration on contact from 10 seconds to 5.
+Revengeance Mode changes:
+Thorn balls now turn dark brown before they burst. Thorn ball spikes now have trailing venom dust, can pass through tiles before reaching maximum velocity, and inflict Acid Venom instead of Poisoned.
+Spore gas bulbs now have afterimages, and produce a small burst of dust every time they spawn a spore gas. Spore gas from bulbs now produce more light.
+Tentacles are now given a random distance when spawned in, instead of their distance increasing as their health lowers.
+Phase 2 seed bursts now start slow and accelerate shortly after spawning.
+Now glows green as a telegraph before phase 2 charges, and charges now have afterimages.
+No longer charges while despawning.
+Now fires thorn balls during phase 2 seed bursts in Death Mode.
+Now has higher speed and acceleration, can move farther away from its hooks, fires seeds faster and seeds accelerate sooner, has a higher chance of shooting poison seeds, and thorn balls have greater speed and less inertia in Master Mode.
+Now has higher speed and acceleration, thorn balls spawn more spikes, spawns more spore gas after the gatling seed attack when below 75% health that have a higher maximum speed, homing bulbs spawn spore gas faster, spawns more Tentacles when entering phase 2, can spawn 1 more Tentacle during phase 2, Tentacles have higher speed and acceleration, spawns Spores when firing seed bursts in phase 2, lines up and charges faster in phase 2, spawns more spore gas when charging, and spore gas from charges have a higher speed in Revengeance Master Mode.
+Plantera's Tentacles and Spores are no longer immune to lifesteal.
+Detached Plantera's Tentacle is now affected by the
+Boss Health Boost Percentage
+config option, and now has 25% less health and 10% less damage in Master Mode.
+Decreased detached Tentacle's max speed and acceleration.
+Decreased Tentacle Poisoned duration from 5 seconds to 2.
+2.0.3.003
+: Nerfed Plantera's Tentacle's speed and acceleration in the Get fixed boi seed.
+2.0.1.001
+:
+Now drops 25-30 Living Shards instead of 12-18.
+Treasure Bag now drops
+30-35
+Living Shards instead of
+16-22
+.
+1.5.1.003
+:
+Now drops
+50
+.
+Can now photosynthesize for 1% health/s at night time while enraged on the surface in Revengeance Mode or above, instead of gaining 99.99% damage reduction.
+Decreased regeneration rate from day time photosynthesis from 4% health/s to 2% health/s.
+1.5.1.001
+:
+Buffed health from 30,000 /
+42,000
+/
+126,000
+to 75,000 /
+105,000
+/
+126,000
+.
+Buffed Pink Seed damage from 44 /
+76
+/
+96
+/
+108
+to 44 /
+76
+/
+128
+/
+140
+.
+Buffed Poison Seed damage from 54 /
+96
+/
+120
+/
+132
+to 54 /
+96
+/
+136
+/
+152
+.
+Buffed Spore Gas damage from 64 /
+104
+/
+140
+/
+152
+to 80 /
+140
+/
+160
+/
+176
+.
+Buffed Thorn Ball damage from 62 /
+108
+/
+136
+/
+148
+to 62 /
+108
+/
+160
+/
+176
+.
+Now vulnerable to cold and heat debuffs but resistant to sickness debuffs.
+Now drops Spore Sac regardless of world difficulty.
+Increased Jungle Key drop rate from 20% to 33%, and it now drops directly from the boss.
+1.5.0.001
+:
+Buffed Revengeance Mode health from
+96,600
+to
+126,000
+.
+Nerfed Boss Rush health from 1,600,000 /
+2,240,000
+/
+5,152,000
+to 160,000 /
+224,000
+/
+515,200
+.
+Nerfed phase 1 defense from 42 to 32.
+Nerfed phase 2 defense in Revengeance Mode from
+21
+to
+10
+.
+Now immune to Venom.
+Tentacles no longer drop Hearts in Revengeance or Malice Mode.
+Revengeance Mode spore projectiles can no longer deal damage for the first 2 seconds after they are spawned in.
+Now only inflicts Poisoned for 5 seconds.
+Tentacles now only inflict Poisoned for 3 seconds.
+1.4.5.007
+: Tentacles no longer have reduced health scaling in multiplayer.
+1.4.5.004
+:
+Spore clouds in Revengeance Mode now glow and now constantly travel at a small speed to hinder the player.
+The number of tentacle hooks that can be summoned at once has been capped in both phases in Revengeance Mode.
+No longer gains a defense boost per tentacle alive in Revengeance Mode.
+1.4.5.003
+:
+Can now fire a single thorn ball in phase 2.
+Velocity and acceleration, maximum hook reach, and the number of tentacles that can spawn increase as its health decreases in Death Mode.
+Tentacles move quicker in Death Mode.
+Reduced potency of the enrage based on nearby tiles.
+1.4.5.001
+:
+All charging speeds have been increased by 33%. Final phase charges are now less aggressive.
+Now spawns tentacle hooks multiple times throughout the fight. All hooks have a 1-second delay before dealing damage when spawned.
+Plantera's hook and projectile spread decreases as its health decreases.
+1.4.4.004
+:
+Buffed damage reduction in Revengeance Mode from 0% to 15%.
+Buffed tentacles' damage reduction in Revengeance Mode from 0% to 10%.
+1.4.3.001
+:
+Nerfed phase 1 contact damage from 50 /
+100
+/
+125
+/
+143
+to 50 /
+100
+/
+114
+/
+124
+.
+Nerfed phase 2 contact damage from 70 /
+140
+/
+175
+/
+201
+to 70 /
+140
+/
+161
+/
+173
+.
+Nerfed tentacle damage from 60 /
+138
+/
+172
+/
+198
+to 60 /
+138
+/
+158
+/
+171
+.
+Nerfed Spore's damage from 70 /
+126
+/
+157
+/
+181
+to 70 /
+126
+/
+144
+/
+156
+.
+Nerfed pink seed damage from 44 /
+76
+/
+96
+/
+110
+to 44 /
+76
+/
+96
+/
+108
+.
+Nerfed poison seed damage from 54 /
+96
+/
+120
+/
+138
+to 54 /
+96
+/
+120
+/
+132
+.
+Nerfed spiky ball damage from 62 /
+108
+/
+136
+/
+156
+to 62 /
+108
+/
+136
+/
+148
+.
+Nerfed spore gas damage from
+140
+/
+161
+to
+140
+/
+152
+.
+Added a status message "The desert sand shifts intensely!" upon defeat.
+Death Mode changes:
+Decreased movement speed and maximum distance from hooks.
+Decreased maximum projectile firing rate for all projectiles.
+Greatly increased movement speed when immediately transitioning into Phase 2, instead of below 25% health.
+Hooks and tentacles move at the highest speed immediately, instead of gradually speeding up as health lowers.
+Fires all projectiles at the highest rate immediately, instead of gradually increasing rate as health lowers.
+Fires Poison Seeds and Thorn Balls immediately, instead of below 90% and 80% health.
+1.4.2.106
+:
+Nerfed Boss Rush health from 2,100,000 to 1,600,000.
+Buffed Hook's Boss Rush health from 90,000 to 400,000.
+No longer enrages during Boss Rush.
+Revengeance Mode spore clouds can no longer hit the player for a short period of time.
+Fixed a vanilla bug where its Expert Mode contact damage was lower than intended.
+1.4.2.105
+:
+Reworked Revengeance Mode AI:
+No longer enrages when taken outside the jungle.
+Can only have 3 thorn balls deployed at a time. She can't fire more unless there are less than 3 currently alive.
+Hooks no longer spawn their own tentacles.
+Hooks are less aggressive and no longer deal contact damage.
+Tentacles no longer stretch out further when they are at low health.
+Becomes faster and more aggressive the less solid tiles are near her.
+Gains defense for each of her tentacles that is alive.
+If taken to the surface, she photosynthesizes and rapidly regenerates health during the day. At night, she hardens and gains a massive defense boost.
+When all tentacles are dead in phase 2, she will charge the player extremely quickly until close to them. She then spits spore clouds, seeds and killable spore pods.
+Thorn Balls now inflict Poisoned for 4 seconds instead of 3.
+1.4.2.103
+:
+Revengeance Mode changes:
+Buffed health modifier from
+1.9x
+/
+2.9x
+to
+2.3x
+/
+3.4x
+.
+Tentacles no longer gain extra health.
+Now starts shooting seeds once all tentacles have been defeated.
+1.4.2.102
+: Tentacles now inflict Bleeding for 3 seconds and Poisoned for 2 seconds instead of 2.5 and 1.5 seconds respectively in Revengeance Mode.
+1.4.2.001
+:
+Buffed health modifier from
+1.65x
+/
+2.681x
+to
+1.9x
+/
+2.9x
+.
+Nerfed Boss Rush health from 5,200,000 to 2,100,000.
+Nerfed tentacle Boss Rush health from 180,000 to 90,000.
+Tentacles and Spores can no longer be lifestealed off of.
+Jungle Key and Living Shards now drop from the Treasure Bag instead of directly from the boss in Expert Mode.
+1.4.1.002
+: Decreased speed and projectile fire rate in Revengeance Mode.
+1.4.1.001
+:
+Buffed Boss Rush health from 4,200,000 to 5,200,000.
+Buffed tentacles' Boss Rush healths from 150,000 to 180,000.
+Buffed Boss Rush damage modifier from 2.5x to 3.5x.
+Tentacles no longer deal extra contact damage in Revengeance Mode.
+Plantera phase 2 and tentacles now inflict Bleeding and Poisoned in Revengeance Mode.
+Thorn balls now inflict Poisoned.
+No longer takes 50% damage from Crystal Bullet shards and Holy Arrow stars.
+1.4.0.002
+: Fixed enraged boss gaining exponential amounts of defense and contact damage.
+1.4.0.001
+: Lowered projectile fire rates in Revengeance Mode.
+1.3.4.101
+:
+Buffed health modifier from
+1.35x
+/
+2.381x
+to
+1.65x
+/
+2.681x
+.
+No longer has 30% damage reduction.
+1.3.4.001
+: Nerfed health modifier from
+2.3x
+/
+6.2x
+to
+1.35x
+/
+2.381x
+.
+1.3.3.001
+: Now removes the early-Hardmode nerf to enemy health and damage when defeated.
+1.3.2.001
+: Now spawns Perennial Ore when defeated.
+1.2.4.101
+: Buffed Death Mode health modifier from
+2.6x
+to
+6.2x
+.
+1.2.4.002
+: Buffed health modifier from
+1.4x
+/
+1.8x
+to
+2.3x
+/
+2.6x
+.
+1.2.3.007
+:
+Nerfed speed when she is enraged to prevent her from despawning.
+Tentacles now fire Spores in Revengeance and Death Mode.
+Now fires thorn balls occasionally in phase 2 in Death Mode.
+Now has a cap of 25 tentacles and 20 Spores at a time.
+1.2.3.002
+:
+Now gains a
+1.8x
+health modifier in Death Mode.
+Now fires petals as fast as her enraged state in Death Mode.
+1.2.2.003
+: Tentacles now gain a
+1.25x
+health and damage modifier in Revengeance Mode.
+1.2.2.001
+:
+Increased speed.
+Now only gains 2x damage and 2x defense when enraged instead of when in her normal state.
+Buffed phase 1's defense from 46 to 52, and contact damage from 87 /
+174
+/
+217
+to 90 /
+180
+/
+225
+.
+Buffed phase 2's defense from 26 to 27.
+1.2.1.002
+: Increased Revengeance Mode contact damage multiplier.
+1.2.1.001
+:
+Can now drop Jungle Key at a 20% chance.
+Leviathan status message now has a period.
+1.2.0.002
+:
+Spore now inflicts Marked for Death for 3 seconds in Revengeance Mode.
+No longer gets more aggressive with high Stress.
+1.2.0.001
+:
+Now gains a
+1.4x
+health modifier in Revengeance Mode.
+Now gets a massive stat boost upon reaching phase 2.
+Now has a
+2%
+chance to drop Laudanum or Stress Pills in Revengeance Mode.
+1.1.7.801
+: The status message "The ocean depths are trembling." now appears when defeated.
+1.1.5.08
+: Increased Living Shard drop amount from 4-6 /
+6-8
+to 6-8 /
+8-10
+.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

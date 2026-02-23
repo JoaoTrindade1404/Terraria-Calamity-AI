@@ -1,0 +1,701 @@
+Ambient objects
+are
+unobtainable
+, naturally generated
+background objects
+that function primarily as visual ambience, and can be broken with any
+pickaxe
+. The Calamity Mod adds various ambient objects throughout most of the Calamity
+biomes
+.
+Ambient objects usually have no effects, aside from the following:
+Small Brain Coral, which randomly generates
+bubbles
+that can be collected, granting the
+Gills
+buff
+for 0.5 seconds.
+Brain Coral, which acts the same as Small Brain Coral, but grants the Gills buff for 1.5 seconds.
+Table Coral, which can be stood on like
+platforms
+.
+Abyss Pearls, which have a 20% chance to drop a
+Pink Pearl
+and an 80% chance to drop a
+White Pearl
+upon being broken.
+Fan Corals, which act as a natural
+Sunken Water Fountain
+, forcing all nearby
+water
+to turn cyan regardless of if any other
+Sunken Sea
+tiles are nearby.
+Bulb Trees, Fan Coral, Pire Coral, and Spider Coral which produce varying amounts of light.
+Contents
+1
+Objects
+1.1
+Summary of each image
+2
+Rubblemaker Support
+3
+Notes
+4
+See also
+5
+History
+Objects
+[
+edit
+]
+Summary of each image
+[
+edit
+]
+First image: Fossils, Columns, Ribs (
+Sulphurous Sea
+)
+Second image: Sulphur Pire Coral, Columns, Sulphur Tube Coral (
+Sulphuric Depths
+)
+Third image: Planty Mush Pile, Giant Abyss Kelp, Massive Rare Pearl (
+Murky Waters
+)
+Fourth image: Spider Coral, Bulb Tree (
+Thermal Vents
+,
+Void
+)
+Fifth image: Fan Coral, Table Coral, Tube Coral, Small Tube Coral, Sea Anemone, Brain Coral, Small Brain Coral (
+Sunken Sea
+)
+Sixth image: Coral Piles (Sunken Sea)
+Seventh image: Stalactites (
+Astral Infection
+, Astral
+Desert
+, Astral
+Snow
+, Sulphurous Sea, Sunken Sea, Brimstone Crag)
+Eighth image: Stalagmites (Astral Infection, Astral Desert, Astral Snow, Sulphurous Sea, Sunken Sea, Brimstone Crag)
+Ninth image: Small Piles (Astral Infection, Astral Desert, Astral Snow)
+Tenth image: Medium Piles (Astral Infection, Astral Desert, Astral Snow)
+Eleventh image: Large Piles (Sulphuric Depths, Murky Waters, Astral Infection, Astral Desert, Astral Snow)
+Rubblemaker Support
+[
+edit
+]
+Most of the Calamity Mod's ambient objects (with the exceptions of small coral piles, stalactites, and stalagmites) are supported by the
+Rubblemaker
+, allowing certain items to be used to place objects. Objects placed by the Rubblemaker are able to drop the item used to place them when broken unlike most naturally generated ambient objects. A full table of items that can be used by the Rubblemaker to place ambient objects are listed below.
+One thing to note is that Massive Rare Pearls placed by the Rubblemaker will always drop White Pearls when broken instead of having a chance to drop a Pink Pearl.
+Item
+Small
+Medium
+Large
+Abyss Gravel
+n/a
+n/a
+Abyss Shell Fossil
+n/a
+n/a
+Astral Dirt
+Astral Sand
+Astral Ice
+Coralstone Block
+n/a
+Corroded Fossil
+Hardened Eutrophic Sand
+n/a
+n/a
+Lilies of Finality
+n/a
+n/a
+Navystone
+Onyx Excavator Key
+n/a
+n/a
+Planty Mush
+n/a
+Power Cell Factory
+n/a
+n/a
+Pyre Mantle
+n/a
+n/a
+Roxcalibur
+n/a
+n/a
+Sea Prism
+n/a
+n/a
+Sulphurous Sand
+n/a
+n/a
+Sulphurous Sandstone
+n/a
+n/a
+Sulphurous Shale
+n/a
+n/a
+Voidstone
+n/a
+n/a
+White Pearl
+n/a
+n/a
+Notes
+[
+edit
+]
+Brain Corals placed by the Rubblemaker will not generate bubbles.
+See also
+[
+edit
+]
+Ambient objects
+on the vanilla wiki.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Introduced Astral Stone ambient objects.
+Fan Coral no longer overrides water color while nearby.
+Changed the items needed to place several tiles using the Rubblemaker:
+Brain Coral, Sea Anemone, Small Brain Coral, Small Tube Coral, and Tube Coral are now placed using Hardened Eutrophic Sand instead of Navystone.
+Fan Coral is now placed using Cyan Coral instead of Sea Prism.
+Large Coral Pile, Medium Coral, and Small Coral are now placed using Eutrophic Sand instead of Coralstone Block.
+Table Coral is now placed using Shellstone instead of Hardened Eutrophic Sand.
+Removed smoothly pulsing light effects from Fan Coral, Medium Coral, Phoviamare Halm, Sea Anemone, and Sulphur Tentacle Coral to improve performance.
+Fixed Spider Coral and Sulphur Pire Coral still drawing glowmasks when invisible through Echo Coating.
+Resprited Astral Vines, Brain Coral, and Fan Coral.
+2.0.4.003
+: Fixed several Abyss and Sunken Sea ambient objects being destroyed when touching water.
+2.0.3.002
+: All Sunken Sea ambient objects no longer have a pickaxe resistance of 3.
+2.0.3.001
+: Added new Sunken Sea coral ambient objects.
+2.0.2.001
+:
+Added stalactites and stalagmites to the Sunken Sea and Brimstone Crag.
+Added various other ambient objects to the Abyss.
+Changed some Sunken Sea Ambient objects' map colors:
+Changed Brain Coral, Small Brain Coral, Small Tube Coral and Tube Coral's map colors from
+#000050 ●
+to
+#243D6F ●
+.
+Changed Fan Coral, Sea Anemone, and Table Coral's map colors from
+#000050 ●
+to
+#364548 ●
+.
+Sunken Sea Brain Coral bubbles now have better dust and only make a noise when the player touches them.
+Sunken Sea Fan Coral now forces the water color to change.
+Resprited Table Coral tile. Previous sprite was
+2.0.1.001
+: Fixed Brain Coral tiles generating bubbles while the game is paused.
+1.4.4.001
+: Introduced Sulphurous Sea ambient objects.
+1.4.2.002
+: Fixed some issues with the bubbles spawned by Brain Corals.
+1.4.2.001
+: Introduced Sunken Sea Ambient objects.
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

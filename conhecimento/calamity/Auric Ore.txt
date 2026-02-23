@@ -1,0 +1,1310 @@
+Auric Ore
+Statistics
+250%
+Type
+Block
+–
+Ore
+–
+Crafting material
+Damage
+300 (If player)
+5% of maximum health (If NPC or Super Dummy)
+Placeable
+Use time
+15
+Average
+Tooltip
+Infused with long lost draconic energies
+Inflicts
+Debuff
+Auric Rebuke
+100% chance
+Debuff duration
+2 seconds (Contact)
+Debuff tooltip
+Your cells are violently bouncing off each other
+Map color
+#FFC800 ●
+Rarity
+Tile value
+1000
+Sell
+60
+Research
+100 required
+Sounds
+Hit
+Flashes on direct contact
+"Ancient draconic power manifests in the caverns, lacing itself through the rock."
+Auric Ore
+is a post-
+Moon Lord
+ore
+that generates in the
+Cavern
+layer after
+Yharon, Dragon of Rebirth
+has been defeated. Its main use is to craft
+Auric Bars
+, which are then used in creating some of the most powerful gear in the mod. It requires at least a
+Blossom Pickaxe
+to mine.
+If the player touches the ore while not equipping either a full set of
+Auric Tesla armor
+or the
+Seraph Tracers
+, they will suffer
+Auric Rejection
+. This causes all Auric Ore on screen to flash bright blue, dealing 300 damage to the player and knocking them backwards at 40 (150 tiles/second) velocity on contact. Wearing a
+knockback
+immunity accessory will halve this value. Auric Ore can also damage and knockback
+NPCs
+and
+Super Dummies
+, dealing 5% of their maximum health as damage. If any target touches the ore, they will be inflicted with the
+Auric Rebuke
+debuff
+.
+Contents
+1
+Crafting
+1.1
+Recipe
+1.2
+Used in
+2
+Notes
+3
+Trivia
+4
+History
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Shimmer
+Ingredient(s)
+Amount
+Yharon Soul Fragment
+1
+Result
+Auric Ore
+10
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Auric Bar
+(5)
+Auric Ore
+(50)
+Yharon Soul Fragment
+Adamantite Forge
+or
+Titanium Forge
+Activated Auric Panel
+(400)
+Any Stone Block
+(400)
+Auric Ore
+Cosmic Anvil
+Auric Absorber
+(400)
+Any Stone Block
+(400)
+Auric Ore
+Endothermic Energy
+Auric Panel
+(400)
+Any Stone Block
+(400)
+Auric Ore
+Auric Dye
+(3)
+Bottled Water
+(3)
+Auric Ore
+(5)
+Dye Vat
+Uelibloom Ore
+Auric Ore
+Shimmer Transmutation
+total: 6 row(s)
+Notes
+[
+edit
+]
+Auric Ore is crafted by standing near a pool of
+shimmer
+with Yharon Soul Fragments in the player's inventory, similarly to
+water
+crafting. It does
+not
+require Yharon Soul Fragments to be submerged in shimmer.
+This ore does not have a
+Slime
+counterpart.
+Auric Ore cannot be destroyed by explosives regardless of whether or not Yharon has been defeated.
+Like
+Cryonic Ore
+, it gives off light.
+Unlike most other ores, Auric Ore spawns in enormous clusters, but its bars require much more ore to craft.
+Auric Ore can launch
+Golf Balls
+that make contact with it.
+Trivia
+[
+edit
+]
+If the player is killed by Auric Ore contact damage, the death message
+"<PlayerName> was not worthy."
+will display.
+The item sprite and chunks of the placed ore are based on the mod's logo.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Auric rejection no longer triggers if Journey Mode's God Mode is enabled.
+Now inflicts Auric Rebuke for 2 seconds when touched instead of Electrified for 5 seconds.
+Electric sound now plays on the player who touched it instead of being audible through the entire world.
+Decreased sell price from
+4
+to
+60
+.
+2.0.7
+: Can now be crafted in stacks of 10 from 1 Yharon Soul Fragment while near shimmer.
+2.0.4.001
+:
+Can now launch and damage Town NPCs and Super Dummies that touch it.
+Can now launch golf balls that touch it.
+2.0.3.006
+: Disabled custom tile merging behavior to prevent performance issues.
+2.0.3.002
+: Decreased pickaxe resistance from 10 to 5.
+2.0.3.001
+: Can now merge with Stone Blocks.
+2.0.2.002
+: Added a period at the end of the death message resulting from contacting it.
+2.0.2.001
+:
+Now damages the player and knocks them away if they are not wearing Auric Tesla armor.
+Changed tooltip from "Laced with the dormant power of a deity" to "Infused with long lost draconic energies".
+Resprited it and tile. Previous sprite was
+2.0.1.002
+: Added tile hit sounds.
+1.5.1.001
+: Increased the amount generated.
+1.5.0.001
+: Decreased pickaxe power requirement from 275% to 250%.
+1.4.5.004
+: Now always immune to explosives, defeating Yharon will no longer allow it to be destroyed with explosives.
+1.4.3.002
+: Now uses the
+rarity instead of
+.
+1.4.2.106
+: Now worth more than everything on the Metal Detector.
+1.4.2.105
+: Increased sell price from
+2
+to
+2
+.
+1.4.2.102
+: Increased pickaxe requirement from 274% to 275%.
+1.4.2.101
+: No longer blocked from spawning in the center of the world.
+1.3.3.001
+: Resprited. Previous sprite was
+1.3.2.001
+: Introduced.
+v
+·
+d
+·
+e
+Auric
+Ore
+•
+Bar
+Activated Panel
+•
+Panel
+•
+Absorber
+•
+Repulser Panel
+•
+Exo-Auric Panel
+•
+Toilet
+•
+Laboratory furniture
+The Oracle
+•
+Kingsbane
+•
+Tyranny's End
+•
+Aetherflux Cannon
+•
+Midnight Sun Beacon
+•
+Dynamic Pursuer
+•
+Seraphim
+Tesla armor
+•
+Seraph Tracers
+•
+Dye
+•
+Quantum Cooling Cell
+v
+·
+d
+·
+e
+Consumables:
+Potions
+(
+Buff Potions
+) •
+Ammunition
+•
+Materials
+(
+Drops
+•
+Ores
+•
+Bars
+) •
+Miscellaneous
+Potions
+Recovery Potions
+Aureus Cell
+•
+Bloodfin
+•
+Hadal Stew
+•
+Omega Healing
+•
+Supreme Healing
+•
+Supreme Mana
+Food
+Baguette
+•
+Barberry
+•
+Blasphemous Donut
+•
+Cometfruit
+•
+Delicious Meat
+•
+Hadal Stew
+•
+Jackfruit
+•
+Lava Chicken Broth
+•
+Lotus
+•
+Mangosteen
+•
+Salak
+•
+Shroom Bowl
+Alcohols
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fireball
+•
+Grape Beer
+•
+Manhattan
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Purple Haze
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Permanent Power-ups
+Health
+Miracle Fruit
+•
+Sacred Strawberry
+•
+Sanguine Tangerine
+•
+Tainted Cloudberry
+Mana
+Comet Shard
+•
+Enchanted Starfish
+•
+Ethereal Core
+•
+Phantom Heart
+Rage Meter
+Infernal Blood
+•
+Mushroom Plasma Root
+•
+Red Lightning Container
+Adrenaline Meter
+Ectoheart
+•
+Electrolyte Gel Pack
+•
+Starlight Fuel Cell
+Other
+Celestial Onion
+Other
+Hair Dyes
+•
+Odd Mushroom
+Buff Potions
+Offense
+Aureus Cell
+•
+Photosynthesis
+•
+Shadow
+Flasks
+Flask of Brimstone
+•
+Flask of Crumbling
+•
+Flask of Holy Flames
+Detection and Vision
+Anechoic Coating
+•
+Potion of Omniscience
+Movement
+Bounding
+•
+Calcium
+•
+Gravity Normalizer
+•
+Soaring
+Other
+Astral Injection
+•
+Ceaseless Hunger
+•
+Sulphurskin
+•
+Zen
+•
+Zerg
+Ammunition
+Arrows
+Bloodfire
+•
+Cinder
+•
+Elysian
+•
+Icicle
+•
+Sprouting
+•
+Vanquisher
+•
+Verium Bolt
+Bullets
+Bloodfire
+•
+Bubonic Round
+•
+Dryad's Tear
+•
+Flash Round
+•
+God Slayer Slug
+•
+Hailstorm
+•
+Hallow-Point Round
+•
+Holy Fire
+•
+Hyperius
+•
+Marksman Round
+•
+Mortar Round
+•
+Rubber Mortar Round
+Miscellaneous
+Astral Solution
+•
+Blood Rune
+Materials
+Crafted
+Anodized Wulfrum Metal
+•
+Ascendant Spirit Essence
+•
+Bloodstone Core
+•
+Core of Calamity
+•
+Galactica Singularity
+•
+Lab Seeking Mechanism
+•
+Miracle Matter
+•
+Sea Remains
+•
+Unholy Core
+Fished
+Aldebaran Alewife
+•
+Coastal Demonfish
+•
+Crag Bullhead
+•
+Prismatic Guppy
+•
+Procyonid Prawn
+•
+Shadowfish
+•
+Sunken Sailfish
+•
+Twinkling Pollox
+Found
+Dubious Plating
+•
+Mysterious Circuitry
+•
+Prototype Plasma Drive Core
+•
+Suspicious Scrap
+Drops
+Pre-Hardmode
+Ancient Bone Dust
+•
+Blighted Gel
+•
+Blood Orb
+•
+Energy Core
+•
+Pearl Shard
+•
+Prism Shard
+•
+Purified Gel
+•
+Stormlion Mandible
+•
+Sulphuric Scale
+•
+Wulfrum Metal Scrap
+Hardmode
+Ashes of Calamity
+•
+Aureus Cell
+•
+Corroded Fossil
+•
+Depth Cells
+•
+Essence of Eleum
+•
+Essence of Havoc
+•
+Essence of Sunlight
+•
+Grand Scale
+•
+Infected Armor Plating
+•
+Living Shard
+•
+Lumenyl
+•
+Meld Blob
+•
+Mollusk Husk
+•
+Plague Cell Canister
+•
+Solar Veil
+•
+Starblight Soot
+•
+Titan Heart
+Post-
+Moon Lord
+Armored Shell
+•
+Ashes of Annihilation
+•
+Bloodstone
+•
+Dark Plasma
+•
+Darksun Fragment
+•
+Divine Geode
+•
+Effulgent Feather
+•
+Endothermic Energy
+•
+Exo Prism
+•
+Nightmare Fuel
+•
+Necroplasm
+•
+Reaper Tooth
+•
+Ruinous Soul
+•
+Twisting Nether
+•
+Unholy Essence
+•
+Yharon Soul Fragment
+Ores and Bars
+Pre-Hardmode
+Ores
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Bars
+Aerialite Bar
+Hardmode
+Ores
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Bars
+Astral Bar
+•
+Cryonic Bar
+•
+Life Alloy
+•
+Meld Construct
+•
+Perennial Bar
+•
+Scoria Bar
+Post-
+Moon Lord
+Ores
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Bars
+Auric Bar
+•
+Cosmilite Bar
+•
+Miracle Matter
+•
+Shadowspec Bar
+•
+Uelibloom Bar
+Miscellaneous
+Summoning
+Boss
+Abombination
+•
+Ashes of Calamity
+•
+Astral Chunk
+•
+Blessed Phoenix Egg
+•
+Bloody Worm Food
+•
+Ceremonial Urn
+•
+Charred Idol
+•
+Cosmic Worm
+•
+Cryo Key
+•
+Death Whistle
+•
+Decapodita Sprout
+•
+Desert Medallion
+•
+Eidolon Tablet
+•
+Exotic Pheromones
+•
+Eye of Desolation
+•
+Mark of Providence
+•
+Naiad's Warhorn
+•
+Necroplasmic Beacon
+•
+NO
+•
+Overloaded Sludge
+•
+Portabulb
+•
+Profaned Core
+•
+Profaned Shard
+•
+Sandstorm's Core
+•
+Seafood
+•
+Starcore
+•
+Teratoma
+•
+Titan Heart
+Event
+Arid Artifact
+•
+Caustic Tear
+•
+Martian Distress Remote
+•
+Terminus
+•
+Torrential Tear
+Other
+Super Dummy
+Grab bags
+Abyssal Treasure
+•
+Crates
+(
+Astral
+•
+Brimstone
+•
+Eutrophic
+•
+Hydrothermal
+•
+Monolith
+•
+Prism
+•
+Slag
+•
+Sulphurous
+) •
+Fish of Flight
+•
+Fleshy Geode
+•
+Glimmering Gemfish
+•
+Gorecodile
+•
+Necromantic Geode
+•
+Starter Bag
+•
+Stuffed Fish
+•
+Sulphuric Treasure
+•
+Treasure Bag
+Bait
+Arcturus Astroidean
+•
+Baby Ghost Bell
+•
+Bloodworm
+•
+Grand Marquis Bait
+•
+Sea Minnow
+•
+Twinkler
+Fishing Drops
+Charred Lasher
+•
+Greenwave Loach
+Seeds
+Astral Grass Seeds
+•
+Cinder Blossom Seeds
+•
+Small Spine
+Other
+Coldheart Icicle
+•
+Draedon's Logs
+•
+Draedon Power Cell
+•
+Lore items
+•
+Schematics
+•
+Wulfrum Digging Turtle
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

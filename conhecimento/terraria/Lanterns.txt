@@ -1,0 +1,1513 @@
+Lanterns
+Statistics
+Type
+Furniture
+Light source
+Placeable
+✔️
+(1 wide × 2 high)
+Use time
+15
+(Very fast)
+Rarity
+00*
+Sell
+30
+CC
+/
+2
+GC
+(Golden Lantern)
+Research
+1 required
+Internal
+Tile ID
+:
+42, 95 (Chinese Lantern), 270 (Firefly in a Bottle), 271 (Lightning Bug in a Bottle), 572 (Souls in a Bottle), 581 (Lavafly in a Bottle), 660 (Faeling in a Bottle)
+For the floating lantern resembling those seen during Lantern Nights, see
+Release Lantern
+.
+Placed lanterns (in their on and off states). Click or tap the image to view a summary of each row.
+Lanterns
+are small
+light sources
+that hang from ceilings (the underside of
+blocks
+). They occupy less room than a
+chandelier
+, making them ideal for smaller spaces. Most lanterns can be toggled on and off via
+wire
+.
+There are two lanterns that provide regeneration buffs, the
+Heart Lantern
+and the
+Star in a Bottle
+, which grant
+health
+and
+mana
+regeneration, respectively. Toggling these lanterns off will only deactivate the light source, but not the buff.
+The
+Skull Lantern
+and
+Jack 'O Lantern
+, while having
+lantern
+in their name, are not like the rest of the lanterns in that they need to be placed on a flat surface. The
+Large Dynasty Lantern
+is considered a chandelier due to its dimensions. The
+Magic Lantern
+light pet is not considered a lantern, as it is not a furniture item and cannot be placed.
+Contents
+1
+Crafting
+1.1
+Recipes
+1.2
+Shimmer transmutation
+1.3
+Noncraftable lanterns
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+History
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Nebula Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4199
+Nebula Brick
+(Desktop, Console and Mobile versions)
+6
+Torch
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Solar Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4157
+Solar Brick
+(Desktop, Console and Mobile versions)
+6
+Torch
+Stardust Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4220
+Stardust Brick
+(Desktop, Console and Mobile versions)
+6
+Torch
+Vortex Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4178
+Vortex Brick
+(Desktop, Console and Mobile versions)
+6
+Torch
+Bone Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2148
+Bone
+6
+Torch
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Gothic Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5749
+Gothic Brick
+(Desktop, Console and Mobile versions)
+6
+Torch
+Librarian Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6010
+Librarian Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Bookcase
+Faeling in a Bottle
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5351
+Bottle
+Faeling
+(Desktop, Console and Mobile versions)
+By Hand
+Firefly in a Bottle
+Internal
+Item ID
+: 1993
+Bottle
+Firefly
+Heart Lantern
+Internal
+Item ID
+: 1859
+Life Crystal
+Chain
+4
+Lavafly in a Bottle
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4848
+Bottle
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug in a Bottle
+Internal
+Item ID
+: 2005
+Bottle
+Lightning Bug
+Soul of Flight in a Bottle
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4697
+Bottle
+Soul of Flight
+Soul of Fright in a Bottle
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4700
+Bottle
+Soul of Fright
+Soul of Light in a Bottle
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4695
+Bottle
+Soul of Light
+Soul of Might in a Bottle
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4699
+Bottle
+Soul of Might
+Soul of Night in a Bottle
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4696
+Bottle
+Soul of Night
+Soul of Sight in a Bottle
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4698
+Bottle
+Soul of Sight
+Star in a Bottle
+Internal
+Item ID
+: 1431
+Bottle
+Fallen Star
+Lesion Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3970
+Lesion Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Lantern
+Internal
+Item ID
+: 2034
+Flesh Block
+6
+Torch
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2037
+Glass
+6
+Torch
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Boulder Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6123
+Boulder Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Stone Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5890
+Gray Brick
+6
+Torch
+Honey Lantern
+Internal
+Item ID
+: 2035
+Honey Block
+6
+Torch
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Frozen Lantern
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2040
+Ice Block
+6
+Ice Torch
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Snow Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5810
+Snow Block
+6
+Torch
+Lihzahrd Lantern
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2041
+Lihzahrd Brick
+6
+Torch
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Feywood Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5701
+Feywood
+(Desktop, Console and Mobile versions)
+6
+Torch
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Wood Lantern
+Internal
+Item ID
+: 2145
+Wood
+6
+Torch
+Cloud Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5967
+Cloud
+6
+Torch
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Duskware Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5987
+Moonplate Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Harpy Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5944
+Harpy Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Skyware Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2042
+Sunplate Block
+6
+Torch
+Slime Lantern
+Internal
+Item ID
+: 2579
+Slime Block
+6
+Torch
+Solidifier
+Steampunk Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2036
+Cog
+6
+Torch
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Aetherium Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5560
+Aetherium Brick
+(Desktop, Console and Mobile versions)
+6
+Torch
+Work Bench
+Aquarium Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6101
+Aquarium Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Ash Wood Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5202
+Ash Wood
+(Desktop, Console and Mobile versions)
+6
+Torch
+Balloon Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5181
+Any Balloon
+(Desktop, Console and Mobile versions)
+6
+Torch
+Bamboo Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4578
+Bamboo
+(Desktop, Console and Mobile versions)
+6
+Torch
+Boreal Wood Lantern
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2564
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+6
+Ice Torch
+Cactus Lantern
+Internal
+Item ID
+: 2032
+Cactus
+6
+Torch
+Chinese Lantern
+Internal
+Item ID
+: 344
+Silk
+5
+Torch
+Crimtane Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5789
+Crimtane Brick
+(Desktop, Console and Mobile versions)
+6
+Torch
+Crystal Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3891
+Crystal Block
+(Desktop, Console and Mobile versions)
+15
+Torch
+Demonite Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5768
+Demonite Brick
+6
+Torch
+Dynasty Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2226
+Dynasty Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+6
+Torch
+Easter Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5870
+Easter Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Ebonwood Lantern
+Internal
+Item ID
+: 2033
+Ebonwood
+6
+Torch
+Fallen Star Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5613
+Fallen Star Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Flinx Fur Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5831
+Flinx Fur Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Forbidden Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6079
+Forbidden Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Granite Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3140
+Smooth Granite Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Hallowed Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5724
+Hallowed Brick
+(Desktop, Console and Mobile versions)
+6
+Torch
+Hanging Jack 'O Lantern
+Internal
+Item ID
+: 1808
+Pumpkin
+4
+Torch
+Jellyfish Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5910
+Jellyfish Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Marble Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3139
+Smooth Marble Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Martian Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2820
+Martian Conduit Plating
+(Desktop, Console and Mobile versions)
+6
+Torch
+Meteorite Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3138
+Meteorite Brick
+(Desktop, Console and Mobile versions)
+6
+Torch
+Mushroom Lantern
+Internal
+Item ID
+: 2546
+Glowing Mushroom
+6
+Torch
+Office Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6056
+Office Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Palm Wood Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2530
+Palm Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+6
+Torch
+Pearlwood Lantern
+Internal
+Item ID
+: 2039
+Pearlwood
+6
+Torch
+Pine Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5850
+Pine Tree Block
+(Desktop, Console, Old-gen console and Mobile versions)
+6
+Torch
+Pine Wood
+(Desktop, Console and Mobile versions)
+6
+Torch
+Pumpkin Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2641
+Pumpkin
+6
+Torch
+Reef Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5160
+Reef Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Rich Mahogany Lantern
+Internal
+Item ID
+: 2038
+Rich Mahogany
+6
+Torch
+Sandstone Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4309
+Smooth Sandstone
+(Desktop, Console and Mobile versions)
+6
+Torch
+Shadewood Lantern
+Internal
+Item ID
+: 2146
+Shadewood
+6
+Torch
+Spider Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3943
+Spider Nest Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Spike Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6033
+Spike Block
+(Desktop, Console and Mobile versions)
+6
+Torch
+Spooky Lantern
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2043
+Spooky Wood
+6
+Torch
+Shimmer transmutation
+[
+edit
+]
+Shimmer
+(Desktop, Console and Mobile versions)
+Output
+Input
+Alchemy Lantern
+Internal
+Item ID
+: 1393
+Carriage Lantern
+Brass Lantern
+Internal
+Item ID
+: 1390
+Chain Lantern
+Caged Lantern
+Internal
+Item ID
+: 1391
+Brass Lantern
+Carriage Lantern
+Internal
+Item ID
+: 1392
+Caged Lantern
+Chain Lantern
+Internal
+Item ID
+: 136
+Oil Rag Sconce
+Diabolist Lamp
+Internal
+Item ID
+: 1394
+Alchemy Lantern
+Oil Rag Sconce
+Internal
+Item ID
+: 1395
+Diabolist Lamp
+Noncraftable lanterns
+[
+edit
+]
+Lantern
+Notes
+Chain Lantern
+Internal
+Item ID
+: 136
+Found in the
+Dungeon
+.
+Brass Lantern
+Internal
+Item ID
+: 1390
+Found in the
+Dungeon
+.
+Caged Lantern
+Internal
+Item ID
+: 1391
+Found in the
+Dungeon
+.
+Carriage Lantern
+Internal
+Item ID
+: 1392
+Found in the
+Dungeon
+.
+Alchemy Lantern
+Internal
+Item ID
+: 1393
+Found in the
+Dungeon
+.
+Diabolist Lamp
+Internal
+Item ID
+: 1394
+Found in the
+Dungeon
+.
+Oil Rag Sconce
+Internal
+Item ID
+: 1395
+Found in the
+Dungeon
+.
+Obsidian Lantern
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2642
+Found in
+Ruined houses
+, does not break from
+lava
+.
+Golden Lantern
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2147
+Dropped by
+Pirates
+.
+Notes
+[
+edit
+]
+The Firefly in a Bottle, Lightning Bug in a Bottle, Lavafly in a Bottle, and all "soul in a bottle" variants cannot be toggled on and off via
+wire
+.
+Unlike the other lanterns, the Chinese Lantern is 2 tiles wide and 2 tiles high, and can be placed
+underwater
+.
+Lanterns cannot be placed on blocks deactivated by
+Actuators
+, and will be destroyed if the block they are hanging off of is toggled by one, except when hanging from
+Platforms
+.
+Each world's
+Dungeon
+contains three of the seven noncraftable Dungeon-exclusive lanterns. Each section of the Dungeon contains a different type of lantern. Which lanterns are present is randomized.
+Tips
+[
+edit
+]
+In
+Multiplayer
+on the
+Nintendo
+3DS
+version
+, it is possible to acquire an infinite number of Fireflies in a Bottle by breaking the bottle first to gain one, then the chain to gain two.
+Trivia
+[
+edit
+]
+The character on the Chinese Lantern (simplified Chinese: 开) means
+open
+and is pronounced
+kāi
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Added
+Aetherium
+,
+Aquarium
+,
+Boulder
+,
+Cloud
+,
+Crimtane
+,
+Demonite
+,
+Duskware
+,
+Easter
+,
+Fallen Star
+,
+Feywood
+,
+Flinx Fur
+,
+Forbidden
+,
+Gothic
+,
+Hallowed
+,
+Harpy
+,
+Jellyfish
+,
+Librarian
+,
+Office
+,
+Pine
+,
+Snow
+,
+Spike
+, and
+Stone
+Lanterns.
+Dungeon lanterns (Chain Lantern, Brass Lantern, Caged Lantern, Carriage Lantern, Alchemy Lantern, Diabolist Lamp, Oil Rag Sconce) now have a
+Shimmer
+loop.
+Desktop 1.4.4
+: Ash Wood, Reef, and Balloon Lanterns and Faeling in a Bottle added.
+Desktop 1.4.0.5
+: Soul Bottles now count as a valid light source.
+Desktop 1.4.0.1
+:
+Spider, Lesion, Sandstone, Bamboo, Nebula, Solar, Stardust, and Vortex Lanterns added.
+Skyware Lantern item and placed sprites updated.
+Lavafly, Souls of Flight, Fright, Light, Might, Night, and Sight in a Bottle added.
+Star in a Bottle and Heart Lantern area of effect increased.
+Desktop 1.3.5
+: Crystal Lantern added.
+Desktop 1.3.2
+: Fixed Bone Lantern's (while off) wrong light display.
+Desktop 1.3.0.1
+:
+Diablost Lamp renamed to Diabolist Lamp.
+Meteorite, Granite, Marble and Martian Lanterns added.
+Star in a Bottle now provides a mana regeneration buff.
+Desktop 1.2.4
+: Palm Wood, Mushroom, Boreal Wood, Slime, Pumpkin, and Obsidian Lanterns added.
+Desktop 1.2.3
+: Craftable Lanterns added. Reduced the effect of
+campfire
+and heart lantern regeneration.
+Desktop 1.2.1.2
+: Heart Lantern added.
+Desktop 1.2.1
+: Hanging Jack 'O Lantern added.
+Desktop 1.2
+: Brass Lantern, Caged Lantern, Carriage Lantern, Alchemy Lantern, Diablost Lamp, Oil Rag Sconce, and Star in a Bottle added.
+Desktop 1.0.6
+: Chinese Lantern added.
+Desktop-Release
+: Introduced the Chain Lantern.
+Console version
+Console 1.08
+: Added Firefly in a Bottle and Lightning Bug in a Bottle.
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

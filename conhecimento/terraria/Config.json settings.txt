@@ -1,0 +1,469 @@
+Desktop
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+and
+Mobile
+versions of
+Terraria
+.
+Config.json
+is a file created by
+Terraria
+that primarily stores settings that were chosen via
+Terraria's
+settings
+menu.
+Config.json resides in one of the following locations by default:
+Windows:
+%USERPROFILE%\Documents\My Games\Terraria
+Mac:
+~/Library/Application support/Terraria
+Linux:
+$HOME/.local/share/Terraria
+Android:
+/sdcard/Android/data/com.and.games505.TerrariaPaid
+or
+/storage/emulated/0/Android/data/com.and.games505.TerrariaPaid
+iOS:
+Browse > On My (device) > Terraria
+Contents
+1
+Hidden settings
+1.1
+Gameplay
+1.2
+Visuals
+1.3
+Other
+2
+History
+Hidden settings
+[
+edit
+]
+This section describes
+experimental
+Terraria
+features
+.
+Features described below may be subject to change or removal in future
+Terraria
+updates, and may not function perfectly. Use with caution.
+It is recommended that you back up your world and player files prior to enabling or using these features.
+In addition to storing the in-game menu settings, config.json allows players to set certain game options that have not yet been added to the menu. In order to set these options, quit
+Terraria
+completely, open the config.json file, edit the desired settings, then save the config.json file and start
+Terraria
+.
+Gameplay
+[
+edit
+]
+Key
+Default value
+Description
+UseExperimentalFeatures
+false
+When this is set to
+true
+,
+experimental features
+will be enabled. There are currently no experimental features.
+UseSmartCursorForCommonBlocks
+false
+When this is set to
+true
+,
+Smart Cursor
+will activate even for common block types (
+1.2.4
+'s smart block placement will be re-enabled).
+SettingsUnlock_WorldEvil
+false
+Defeating the
+Wall of Flesh
+will cause this setting to be set to
+true
+. This setting was used to determine whether the player can choose the world evil in the world creation menu, and got deprecated in
+1.4.0.1
+.
+UnlockMusicSwap
+false
+Entering the
+drunk world
+will cause this setting to be set to
+true
+. Determines whether the player can toggle
+Otherworldly music tracks
+at the
+Party Girl
+.
+Visuals
+[
+edit
+]
+Key
+Default value
+Description
+MultiplayerNPCSmoothingRange
+300
+Smooths NPC movement within a pixel range in
+multiplayer
+.
+TeamNameplateDistance
+2000
+The distance (in pixels) at which team nameplates in multiplayer start rendering. If set to
+0
+or below, they will stop rendering entirely.
+WaterfallDrawLimit
+1000
+The height (in pixels) that a waterfall can draw.
+DisableIntenseVisualEffects
+false
+When this is set to
+true
+, the flashing effect during
+Thunderstorms
+will be disabled.
+SettingDontScaleMainMenuUp
+false
+When this is set to
+true
+, the title screen will not scale based on the vertical resolution (pre-
+1.4.0.1
+behavior).
+FilterLimit
+16
+The amount of filters that can be active at any time.
+FilterPriorityThreshold
+"VeryLow"
+Can be set to
+"VeryLow"
+,
+"Low"
+,
+"Medium"
+,
+"High"
+, or
+"VeryHigh"
+. Filters with a lower priority than the one set will not be rendered.
+Support4K
+true
+(on most devices)
+When this is set to
+true
+, 4K resolution options will be available in the video tab.
+Other
+[
+edit
+]
+Key
+Default value
+Description
+WorldRollbacksToKeep
+2
+When this is set to
+2
+or higher, rolling world backups will be enabled.
+SettingBlockGamepadsEntirely
+false
+When this is set to
+true
+, controller inputs will be ignored.
+TitleMusic
+Current
+Changes the music played on the title screen. Four options are available:
+"Current"
+:
+Journey's Beginning
+"Old"
+:
+Title Screen
+"Console"
+:
+Console Title / Alt Title
+"Random"
+: A random track out of the three other options is chosen
+KeyFavoriteModifier
+"LeftAlt"
+Controls which key needs to be pressed (along with
+⚒
+Use / Attack
+) in order to favorite an item. Must be a valid XNA key code.
+FlashIconForEvents
+"All"
+Causes the game's taskbar icon to flash when minimized under certain conditions:
+"Damage"
+: The player takes damage
+"SpawnOrDeath"
+: The player respawns or dies
+"WorldGen"
+: World generation complete
+"All"
+: Any of the above
+"None"
+:
+n/a
+(disabled)
+CloudSavingDefault
+false
+When this is set to
+true
+, new world and player files will automatically have cloud saving enabled.
+ThrottleWhenInactive
+true
+When this is set to
+true
+, the game will attempt to only update once every 20 milliseconds while the window is inactive.
+UseRazerRGB
+true
+When this is set to
+false
+, lighting support for Razer peripherals will be disabled.
+UseCorsairRGB
+true
+When this is set to
+false
+, lighting support for Corsair peripherals will be disabled.
+UseLogitechRGB
+true
+When this is set to
+false
+, lighting support for Logitech peripherals will be disabled.
+UseSteelSeriesRGB
+true
+When this is set to
+false
+, lighting support for SteelSeries devices will be disabled.
+RGBUpdatesPerSecond
+45.0
+The rate at which lighting effects will update per second.
+QuickLaunch
+false
+When this is set to
+true
+, JIT loading will be skipped on the main menu.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.4
+: Added SecretSeeds
+Desktop 1.4.0.5
+: Added WorldRollbacksToKeep.
+Desktop 1.4.0.3
+: Added DisableIntenseVisualEffects, MultiplayerNPCSmoothingRange and TeamNameplateDistance.
+Desktop 1.4.0.1
+:
+Texture Packs
+and
+World Seeds
+no longer need to be enabled via UseExperimentalFeatures.
+Added UnlockMusicSwap, SettingDontScaleMainMenuUp, SettingBlockGamepadsEntirely, FlashIconForEvents, ThrottleWhenInactive, RGBUpdatesPerSecond, UseRazerRGB, UseCorsairRGB and UseLogitechRGB.
+Removed RunningAchievementEnabled.
+Desktop 1.3.5.3
+: Added RunningAchievementEnabled.
+Desktop 1.3.5
+: Added Support4K.
+Desktop 1.3.4.3
+: Fixed FilterPriorityThreshold resetting in every future update.
+Desktop 1.3.4.2
+: Added Texture Pack support, also enabled via UseExperimentalFeatures.
+Desktop 1.3.4
+: Added UseExperimentalFeatures, which enables World Seeds.
+Desktop 1.3.3
+: Added FilterLimit and FilterPriorityThreshold.
+Desktop 1.3.2
+: Added SettingsUnlock_WorldEvil.
+Desktop 1.3.1
+:
+Most previously hidden config settings are now in the game menus.
+Added QuickLaunch.
+Desktop 1.3.0.8
+: Added KeyFavoriteModifier.
+Desktop 1.3.0.5
+: Added ReverseUpDownForArmorSetBonuses.
+Desktop 1.3.0.4
+: Added UseSmartAxeAfterSmartPickaxe.
+Desktop 1.3.0.3
+: Added UseSmartWallReplacement, UseSmartCursorForCommonBlocks, DisableLeftShiftTrashCan, HidePasswords, ThickMouseEdges.
+Desktop 1.3.0.1
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+: Introduced.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

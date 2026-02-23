@@ -1,0 +1,1164 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+See also:
+Guide:Skyblock
+The spawn island of a typical Skyblock seed.
+Skyblock
+is a
+special world seed
+. It spawns the player on a small sky island, where they must kill
+slimes
+and build out of their island, creating
+artificial biomes
+to gather materials and progress through the game. Some items, such as the
+Water Bucket
+, offer new uses which allow for further progression.
+The following seeds can be used to generate a Skyblock world (case-insensitive):
+skyblock
+sky block
+Contents
+1
+World generation
+2
+Progression changes
+2.1
+Surface
+2.2
+Underground
+2.3
+Boss progression changes
+3
+Other changes
+3.1
+Bosses and events
+3.2
+Spawn rates
+3.3
+Biomes
+3.4
+Enemy drops and item sources
+3.5
+NPCs
+4
+Seed interactions
+5
+World icons
+6
+Trivia
+7
+History
+8
+References
+World generation
+[
+edit
+]
+When no other special or
+secret world seeds
+are enabled, the world generates two islands: the spawn island, and the
+Shimmer
+island.
+The spawn island is a large, flat island, which generates in the center of the world with the starting
+NPC
+and a single
+Solidifier
+. Without
+special seeds
+or
+secret seeds
+enabled, the spawn island generates in the
+Surface
+layer, and consists of
+Cloud Blocks
+,
+Rain Cloud Blocks
+and
+Dirt Blocks
+.
+The
+Shimmer
+island is a small island that generates in the outer third of the world (either side) at the same elevation as the spawn island, with a small pool of
+Shimmer
+at its center that is surrounded by
+Obsidian
+. Due to the island's elevation, and the small amount of Shimmer, it is not considered to be an
+Aether
+biome, instead containing a
+Music Box (Aether)
+and an
+Aether Monolith
+for its effects. This island does not generate if the
+For the Worthy
+seed is active, unless
+Celebration Mk 10
+is also active.
+[
+1
+]
+When
+Remix
+seed is active, these islands instead spawn in
+The Underworld
+, consisting of
+Ash Blocks
+, with
+Flesh Blocks
+or
+Lesion Blocks
+on the islands' undersides, depending on the world's evil biome (effectively creating
+Crimson
+or
+Corruption
+biomes respectively). The spawn island still includes the Solidifier alongside the
+Tax Collector
+, although the Shimmer island does not include the Obsidian, Jukebox, or Monolith.
+The default spawn island.
+The default Shimmer Island.
+The spawn island on a Remix seed, with
+Ash Blocks
+and
+Flesh Blocks
+.
+The Shimmer Island on a Remix seed, with Ash Blocks and
+Lesion Blocks
+.
+Map view of a
+small
+Skyblock seed. The Shimmer Island can generate on either side of the world.
+Progression changes
+[
+edit
+]
+See also
+Slimes § Special variants
+for stats and behavior of special slime variants.
+Many items are available as
+bonus drops
+from various types of
+slimes
+, some of which are exclusive to this seed.
+The slime types added in this seed are variants of regular slimes, and thus don't have their own banners and bestiary entries. Instead, the relevant
+banner
+depends on which type of slime they replaced: for example, a medium Cloud Slime is affected by
+Blue Slime Banners
+, while a large one by
+Purple Slime Banners
+.
+Surface
+[
+edit
+]
+The bonus drop chance for slimes is increased, and they may additionally contain
+Acorns
+,
+Grass Seeds
+,
+Jungle
+, and
+Mushroom Grass Seeds
+.
+Zombies
+now drop
+Sickles
+and
+Wood
+.
+Cloud Slimes
+jump higher and have reduced gravity, and drop
+Clouds
+.
+In the Jungle,
+Hive Slimes
+,
+Honey Slimes
+, and
+Herb Slimes
+can also spawn, and will drop
+Hive
+,
+Honey Blocks
+, and
+Moonglow
+repectively.
+Underground
+[
+edit
+]
+Heart Slimes
+can regenerate health and drop
+Heart Crystals
+.
+Conveyor Slimes
+move extremely fast and drop
+Conveyor Belts
+.
+Granite Slimes
+and
+Marble Slimes
+have increased gravity and drop
+Granite
+and
+Marble Blocks
+respectively.
+Web Slimes
+inflict the
+Webbed
+debuff
+on hit, places
+Cobwebs
+when bouncing, and drop Cobwebs.
+Stone Slimes
+inflict the
+Stoned
+debuff on hit, and drop
+Stone Blocks
+.
+Lava Slimes
+drop more
+lava
+than usual, and even in
+Classic Mode
+.
+Hell Slimes
+are bigger and tougher than normal
+Lava Slimes
+, only spawn after
+Skeletron
+has been defeated, and drop
+Hellstone
+.
+Wood Slimes
+drop
+Wood
+.
+Dirt Slimes
+jump fast and drop
+Dirt
+.
+Mimics
+spawn
+pre-Hardmode
+and drop
+Gold Chest
+loot.
+In
+Hardmode
+, additional slimes spawn containing
+Hardmode ores
+, making breaking
+altars
+unnecessary. They jump very high and can ground-pound.
+In the
+For the Worthy
+seed,
+Spike Slimes
+drop
+Spikes
+.
+Boss progression changes
+[
+edit
+]
+Bosses now drop new items to allow proper progression.
+Note that the item drops are not exclusive to the Skyblock seed. The bosses can drop these items in any world, as long as the conditions are fulfilled.
+Eye of Cthulhu
+Drops a Demon / Crimson
+Altar
+when there is no altar placed in the world.
+[
+2
+]
+The game checks all tiles within the world for placed altars (in other words, tiles with the
+ID
+26) upon entering the world, or occasionally during gameplay.
+[
+a
+]
+If no altars were found, the Eye of Cthulhu will drop an altar upon its defeat and reset the drop condition (i.e. it cannot drop altars again until another check is performed and passed).
+Eater of Worlds
+and
+Brain of Cthulhu
+Drop 500–600
+Dungeon Bricks
+and 400–500
+Cursed Dungeon Brick Walls
+of each type when there are no
+Dungeon Bricks
+or
+Ancient Dungeon Bricks
+placed in the world, allowing an artificial Dungeon to be built.
+[
+3
+]
+The colors of Dungeon Brick and Cursed Dungeon Brick Wall dropped is randomly chosen.
+The game checks all tiles within the world for placed Dungeon Bricks (in other words, tiles with the ID 41, 43, 44, 677, 678, or 679) upon entering the world, or occasionally during gameplay.
+[
+a
+]
+If no Dungeon Bricks were found, the evil bosses will drop Dungeon tiles upon their defeat and reset the drop condition (i.e. they cannot drop Dungeon tiles again until another check is performed and passed).
+Enable random
+Goblin Army
+attacks and allow
+Revolver
+to be sold by
+Traveling Merchant
+for which the player is normally required to break a
+Shadow Orb
+or
+Crimson Heart
+.
+Old Man
+and
+Cultists
+Spawn on
+Dungeon Bricks
+placed anywhere on the
+surface
+.
+Skeletron
+Drops a
+Hellforge
+when there is no Hellforge or
+Hardmode Forge
+placed in the world.
+[
+4
+]
+The game checks all tiles within the world for placed forges (in other words, tiles with the ID 77 or 133) upon entering the world, or occasionally during gameplay.
+[
+a
+]
+If no forges were found, Skeletron will drop a Hellforge upon its defeat and reset the drop condition (i.e. it cannot drop Hellforges again until another check is performed and passed).
+Plantera
+Drops the
+Picksaw
+, a
+Lihzahrd Altar
+, 500–600
+Lihzahrd Bricks
+, and 1200–1500
+Forbidden Lihzahrd Brick Walls
+when there is no Lihzahrd Brick placed in the world.
+[
+5
+]
+The game checks all tiles within the world for Lihzahrd Bricks (in other words, tiles with the ID 226) upon entering the world, or occasionally during gameplay.
+[
+a
+]
+If no Lihzahrd Bricks were found, Plantera will drop these items upon her defeat and reset the drop condition (i.e. she cannot drop these items again until another check is performed and passed).
+Other changes
+[
+edit
+]
+As long as less than 10% of the world is filled with tiles,
+[
+6
+]
+numerous extra changes apply.
+Bosses and events
+[
+edit
+]
+If
+King Slime
+has not yet been defeated, the chance of
+Slime Rain
+is 5 times the normal rate.
+[
+7
+]
+The chance of
+Eye of Cthulhu
+spawning naturally, assuming the usual requirements are met, is decreased to
+1/10 (10%)
+[
+8
+]
+(normally
+1/3 (33.33%)
+).
+It can always spawn naturally as long as there are no altars in the world, even if it was already defeated.
+Mechanical bosses
+can spawn naturally, even if no altars have been smashed.
+[
+9
+]
+Holiday slimes (such as the
+Bunny Slime
+) have
+3/8 (37.5%)
+of the usual spawn chance.
+[
+10
+]
+A
+Pirate Invasion
+can start naturally, even if no altars have been smashed.
+[
+11
+]
+Various bosses are allowed to spawn midair:
+Eye of Cthulhu
+,
+Brain of Cthulhu
+,
+Queen Bee
+,
+Retinazer
+,
+Spazmatism
+,
+Skeletron Prime
+,
+Plantera
+,
+Betsy
+.
+[
+12
+]
+Spawn rates
+[
+edit
+]
+The base
+spawn rate
+is doubled.
+[
+13
+]
+The usual effects on spawn rate of a single
+friendly town NPC
+are ignored.
+[
+13
+]
+Two or more NPCs being present follows the normal rules.
+The base chance of a
+Gnome
+spawning is reduced to 1/20th of the normal chance (1/400th if any gnomes are currently alive).
+[
+14
+]
+Armed zombies
+cannot spawn until a
+pre-Hardmode
+boss
+has been defeated.
+[
+15
+]
+Biomes
+[
+edit
+]
+Snow
+[
+16
+]
+and
+Desert
+[
+17
+]
+biomes only need 300 tiles (instead of the usual 1500).
+Hardmode conversion
+is skipped.
+[
+18
+]
+Enemy drops and item sources
+[
+edit
+]
+Lava Slimes
+(or
+Hellbats
+and
+Lava Bats
+in Remix Skyblock worlds) always leave behind
+lava
+, regardless of
+difficulty
+. There is no randomness in the quantity of lava, which is equal to the slime's size.
+[
+19
+]
+If no altar is placed in the world after
+Eye of Cthulhu
+is defeated, both
+Demon Eyes
+and
+Wandering Eyes
+will have a 2% chance to drop the
+Suspicious Looking Eye
+.
+[
+20
+]
+This is likely intended as a failsafe in the case that players lose their altar after defeating the boss.
+Golem
+drops 5–10 Temple traps of the same type (
+Super Dart Trap
+,
+Flame Trap
+,
+Spiky Ball Trap
+, or
+Spear Trap
+) when defeated.
+[
+21
+]
+The
+Sky Crate
+and
+Azure Crate
+have a
+1/3 (33.33%)
+chance of containing a
+Sky Mill
+.
+[
+22
+]
+NPCs
+[
+edit
+]
+Town NPCs
+have an additional +50% attack damage boost, and their attack speed is up to 33% faster
+[
+23
+]
+(as long as the existing cumulative attack speed bonus is less than 100%).
+[
+24
+]
+Seed interactions
+[
+edit
+]
+Skyblock (
+skyblock
+) worlds have unique interactions with several
+special
+and
+secret world seeds
+. Seeds themed after a single biome will cause other islands with that biome to generate. Some regular loot and structures can generate on these islands, such as
+Pots
+,
+Chests
+,
+Underground Cabins
+, and
+Life Crystals
+.
+Not the bees
+: on the starting island, Dirt Blocks are replaced with
+Mud Blocks
+, Cloud blocks with Hive, and the
+Guide
+with the
+Merchant
+.
+Not the bees +
+Celebration Mk 10
+: the Guide is replaced with the
+Witch Doctor
++ Not the bees generation.
+Drunk
+: the Guide is replaced with the
+Party Girl
+.
+Drunk +
+The Constant
+: the Guide is replaced with the
+Mechanic
+.
+Drunk +
+For the Worthy
+:
+Boulder rain
+occurs.
+Drunk +
+World is infected
+:
+Crimson
+and
+Corruption
+islands generate.
+Celebration Mk 10: paints
+Cloud
+blocks pink.
+Celebration Mk 10 + Not the bees: the Guide is replaced with the Witch doctor + Not the bees generation.
+Celebration Mk 10 + World is infected: the Guide is replaced with a
+shimmered
+Dryad
+named Lilith.
+The Constant: adds hunger and darkness damages the player.
+The Constant + Drunk: the Guide is replaced with the Mechanic.
+The Constant + For the Worthy:
+rain
+forms
+water
+blocks.
+For the Worthy: removes the
+Solidifier
+, removes the
+Aether
+island, the Guide is replaced with the
+Demolitionist
+, gives For the Worthy AI to bosses, kills every NPC on the first night.
+For the Worthy + Remix:
+Mechdusa
+.
+For the Worthy + The Constant:
+rain
+forms
+water
+blocks.
+For the Worthy + Drunk:
+Boulder rain
+occurs.
+No Traps
+: increases the spawn rate of Dart Trap Slimes, allows them to spawn in the Surface layer, and places several (often faulty)
+traps
+if there are more islands.
+Remix
+: moves the starting island to
+The Underworld
+, Dirt Blocks are replaced with
+Ash Blocks
+, Cloud Blocks with
+Lava Cloud
+, and the Guide with the
+Tax Collector
+.
+Zenith
+: the Solidifier and Aether island generates, alongside Remix generation.
+Coat everything Echo (
+invisible plane
+): paints everything in
+Echo Coating
+4 or more seeds causes only
+traps
+to be invisible.
+Paint everything Gray (
+monochrome
+): paints everything in
+Gray Paint
+4 or more seeds causes only
+treasure
+to be gray.
+Paint everything Negative (
+negative infinity
+): paints everything in
+Negative Paint
+4 or more seeds causes only
+Leaf Blocks
+,
+Mahogany Leaf Blocks
+, Cloud Blocks and their varieties,
+Cloud Walls
+,
+Dungeon Bricks
+, and
+Dungeon Brick Walls
+to be negative.
+Coat everything Illuminant (
+xray vision
+): paints everything in
+Illuminant Coating
+.
+Dig Extra Holes (
+jagged rocks
+): does seemingly nothing.
+No surface (
+mole people
+): moves the starting island to
+Underground
+.
+Round landmasses (
+planetoids
+): does seemingly nothing.
+Surface is in Space (
+such great heights
+): moves the starting island to
+Space
+.
+Extra liquid (
+waterpark
+): generates islands with lakes, which can contain
+lava
+if generated in the
+Cavern
+layer.
+No spider nests (
+arachnophobia
+): does seemingly nothing.
+Hallow on the surface (
+does that sparkle
+): generates islands with
+The Hallow
+.
+No infection (
+fish mox
+): generates islands with regular, pure terrain (Dirt Blocks with
+Forests
+when on the
+Surface
+,
+Stone Blocks
+when Underground, or Ash Blocks when in The Underworld).
+World is infected (
+purify this
+): generates islands with the world's respective
+world evil
+.
+Drunk + World is infected: islands of both evils will generate.
+Surface is Desert (
+sandy britches
+): generates
+desert
+islands.
+Surface is mushrooms (
+toadstool
+): generates
+glowing mushroom
+islands.
+World is frozen (
+winter is coming
+): generates
+snow
+and
+ice
+islands.
+Bigger abandoned houses (
+abandoned manors
+): places huge
+Underground Cabins
+on islands.
+Add Teleporters (
+beam me up
+): connects the islands via
+Teleporters
+, but is dependent on chance. Having more islands through other seeds increases the chance of Teleporters generating.
+Actually no traps (
+more traps please
+): removes
+traps
+4 or more seeds causes
+chests
+and
+Life Crystals
+to be surrounded with
+spikes
+.
+Halloween gen (
+pumpkin season
+): does seemingly nothing.
+Rainbow stuff (
+rainbow road
+): turns all
+Clouds
+into
+Rainbow Clouds
+.
+Extra Living Trees (
+save the rainforest
+): generates a giant
+Living Tree
+on the starting island that does not extend below the island.
+Extra Floating Islands (
+the care bears movie
+): generates regular
+Floating Islands
+.
+Poo everywhere (
+truck stop
+):
+Poo
+blocks are placed in big piles.
+Portal Gun in chests (
+we don't even test for that
+): places
+Portal Guns
+in chests with a
+1/7 (14.29%)
+chance.
+Rains for a year (
+bring a towel
+): causes
+rain
+that lasts for a real life year.
+Endless Halloween (
+hocus pocus
+): enables
+Halloween
+.
+Endless Christmas (
+jingle all the way
+): enables
+Christmas
+.
+Random spawn (
+how did i get here
+): moves the starting island to a random spot.
+Team based spawns (
+royale with cheese
+): generates six different islands, with each being the spawn for a different
+team
+.
+Dual Dungeons (
+double daring dangers
+): does seemingly nothing.
+Error world (
+i am error
+): random blocks are spawned.
+Underground Cabins
+can sometimes be extra large and be composed of over 10 rooms, this stacks with Bigger abandoned houses (abandoned manors).
+Graveyard Blood Moon start (
+night of the living dead
+): starts a
+Blood Moon
+.
+Start in Hardmode (
+too easy
+): starts in
+Hardmode
+.
+Vampirism (
+what a horrible night to have a curse
+): moves the island underground and makes
+Zoologist
+the spawning NPC.
+World icons
+[
+edit
+]
+Unlike other worlds, the world icon of a Skyblock world is always a
+tree
+-shaped
+cloud
+.
+World icon.
+Trivia
+[
+edit
+]
+The Skyblock seed is based off of a popular
+Minecraft
+challenge, where players attempt to beat the game from a small dirt island containing a tree, a lava source and a water source.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.4
+: Changes happening when less than 10% of the world is filled with tiles now (retroactively) only apply to worlds that were generated with the Skyblock seed.
+Desktop 1.4.5.0
+: Added special seed
+skyblock
+.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+spawnShimmerPool()
+in
+Terraria.WorldGen.Skyblock.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, field
+noAltars
+in
+Terraria.WorldGen.Skyblock.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, field
+noDungeon
+in
+Terraria.WorldGen.Skyblock.cs
+and method
+NPCLoot_DropDungeonStuff()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, field
+noHellforge
+in
+Terraria.WorldGen.Skyblock.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, field
+noTemple
+in
+Terraria.WorldGen.Skyblock.cs
+and method
+NPCLoot_DropLihzahrdStuff()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, field
+lowTiles
+in
+Terraria.WorldGen.Skyblock.cs
+and method
+Calculate()
+in
+Terraria.WorldGen.Skyblock.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+UpdateTime()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+UpdateTime_StartNight()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+UpdateTime_StartNight()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+GetBasicSlimeToSpawn_ChanceToBeHolidaySlime()
+in
+Terraria.NPC.Spawner.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+UpdateTime_StartDay()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, field
+SpawnOnPlayerCanSpawnInMidairOnSkyblock
+in
+Terraria.ID.NPCID.Sets.cs
+and method
+SpawnOnPlayer()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+13.0
+13.1
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+GetSpawnRate()
+in
+Terraria.NPC.Spawner.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+GetGnomeChance()
+in
+Terraria.NPC.Spawner.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+GetZombieSettings()
+in
+Terraria.NPC.Spawner.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, property
+SnowTileThreshold
+in
+Terraria.SceneMetrics.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, property
+DesertTileThreshold
+in
+Terraria.SceneMetrics.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+GERunner()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+HitEffect()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+RegisterMiscDrops()
+in
+Terraria.GameContent.ItemDropRules.ItemDropDatabase.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.0
+source code, methods
+NPCLoot()
+in
+Terraria.NPC.cs
+and
+NPCLoot_DropTempleTraps()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+OpenFishingCrate()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+The internal base attack rate is 2. After applying bonuses, if the attack rate is still greater than 1 (i.e. attack speed is double), the attack rate is modified by: x = (x + 1)/2. This gives a 33% attack speed bonus in the absence of other bonuses, and gradually diminishes with increasing attack speed bonuses from other sources.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+AI_007_TownEntities()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+1.0
+1.1
+1.2
+1.3
+Intervals depend on
+world size
+: once per 35 / 53.3 / 70 real-life minutes in small world / medium world / large world respectively. Information taken from the
+Desktop
+1.4.5.3
+source code, method
+UpdateWorld()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Special world seeds
+Not the Bees
+Drunk
+Celebration Mk 10
+The Constant
+For the Worthy
+No Traps
+Remix
+Zenith
+Skyblock

@@ -1,0 +1,342 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Lifesteal
+.
+Lifesteal
+is an effect that heals the player for a portion of their damage dealt, and can be prevented by the
+Moon Bite
+debuff
+. There are two items that provide this effect: the
+Vampire Knives
+and the
+Spectre Hood
+.
+Contents
+1
+Details
+2
+Lifesteal items
+3
+Notes
+4
+References
+Details
+[
+edit
+]
+Whether a player can restore health with lifesteal effects depends on the
+lifeSteal
+variable. By default, it has a maximum value of 80 /
+70
+, and recharges by 36 /
+30
+each second.
+[
+1
+]
+lifeSteal
+will reduce when the player deals damage with lifesteal items, and the player will not be able to receive lifesteal effects when
+lifeSteal
+reaches 0 or below. If the damage dealt is high enough,
+lifeSteal
+will be reduced to a negative value, and this will prevent the player from receiving lifesteal effects for some time. For example, if the player restored 100 health in one hit with lifesteal effects in
+Expert Mode
+, they will not be able to restore health with lifesteal effects for 1 second.
+Furthermore, to trigger lifesteal effects, the target's maximum health must be more than 5, and its
+canGhostHeal
+parameter must be set to
+true
+(which is the default setting). Hitting
+Target Dummies
+also does not trigger lifesteal effects.
+[
+2
+]
+These NPCs have the
+canGhostHeal
+parameter set to
+false
+:
+[
+3
+]
+Bubble Shield
+Tesla Turret
+Martian Drone
+Ancient Doom
+Lifesteal items
+[
+edit
+]
+Item
+Effect
+Vampire Knives
+Heals the player and reduces
+lifeSteal
+by 7.5% of the damage dealt, rounded down.
+[
+4
+]
+Spectre armor
+(with Hood)
+Reduces
+lifeSteal
+by 20% of the damage dealt at most when wearing the armor set, rounded down. Only heals the player when the type of damage dealt is
+magic
+.
+[
+5
+]
+Notes
+[
+edit
+]
+Only the projectile's damage will trigger lifesteal effects. The
+debuffs
+caused by the projectile will not be considered.
+Despite acting similar to a lifesteal weapon, the
+Bat Bat
+does not consume
+lifeSteal
+upon healing, and instead always heals the player for 1 health on hit.
+The
+Life Drain
+, despite of its name and effect, provides
+health regeneration
+instead of lifesteal.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Update()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Damage()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SetDefaults()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+vampireHeal()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ghostHeal()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

@@ -1,0 +1,1571 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Stardust Dragon Staff
+Statistics
+Type
+Weapon
+Damage
+40
+(Summon)
+Knockback
+2
+(Very weak)
+Use time
+36
+(Very slow)
+Velocity
+10
+Tooltip
+Summons a stardust dragon to fight for you
+'Who needs a horde of minions when you have a giant dragon?'
+Rarity
+10*
+Sell
+10
+GC
+Research
+1 required
+Grants
+Buff
+Buff
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Buff tooltip
+The stardust dragon will protect you
+Projectiles created
+Stardust Dragon 1
+Stardust Dragon 2
+Stardust Dragon 3
+Stardust Dragon 4
+Sounds
+Use
+Internal
+Item ID
+:
+3531
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+:
+188
+(Desktop, Console and Mobile versions)
+Internal
+Projectile ID
+:
+625, 626, 627, 628
+The Stardust Dragon minion summoned once (top) and twice (bottom).
+The
+Stardust Dragon Staff
+is a
+Hardmode
+, post-
+Lunatic Cultist
+summon weapon
+that summons a
+Stardust Dragon
+minion
+. It flies towards
+enemies
+, dealing contact damage and dashing to catch up with its target. It can move through and target enemies through
+blocks
+.
+When the Stardust Dragon Staff is used more than once, multiple Stardust Dragons do not spawn; instead, the existing Stardust Dragon becomes longer and stronger (+18/+19 damage; 46% of the weapon's listed damage
+[
+1
+]
+) for each additional summon. The initial summon spawns a Stardust Dragon with four segments, and each additional summon adds two segments.
+Its best
+modifier
+is
+Fabled
+.
+Contents
+1
+Crafting
+1.1
+Recipes
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+History
+6
+References
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Stardust Dragon Staff
+(Desktop, Console and Mobile versions)
+Stardust Fragment
+(Desktop, Console and Mobile versions)
+18
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Notes
+[
+edit
+]
+Stardust Dragon damage
+#
+Damage
+1
+67
+2
+86
+3
+104
+4
+122
+5
+141
+6
+159
+7
+178
+8
+196
+...
+Internally, the damage of the Stardust Dragon depends on the number of its segments, with each segment but the last adding 23% of the weapon's listed damage:
+[
+1
+]
+[math]\displaystyle{ \text{damage} = \text{weapon damage} \times \left( 1 + 0.23 \times \left( \text{segments} - 1 \right) \right) }[/math]
+Therefore, the initial summon with four segments deals 67 base damage (40 base damage from the weapon plus the increase of three segments).
+The Stardust Dragon's size slightly increases after each additional summon.
+[
+2
+]
+The Stardust Dragon applies 7 ticks of
+local invincibility frames
+upon hitting an enemy, meaning it can hit up to 8.6 times per second.
+[
+3
+]
+These local invincibility frames are shared between all of the Stardust Dragon's segments, even though they are technically different projectiles. This means that the Stardust Dragon will hit a target at the same rate regardless of how many of its segments are colliding with that target.
+The Stardust Dragon can target enemies up to 62.5 tiles away from the player.
+This range is boosted to 87.5 tiles for enemies that are targeted by the player, and the Stardust Dragon can continue attacking such targets until its head segment is more than 125 tiles away from the player, in which case it automatically teleports to the player's location.
+The Stardust Dragon emits a trail of blue sparkles that provide periodic bursts of light as it moves.
+Tips
+[
+edit
+]
+Compared to the
+Terraprisma
+and the
+Stardust Cell Staff
+, the Stardust Dragon offers higher damage output. However, it is less effective in chaotic situations with large numbers of enemies, such as during the
+Lunar Events
+.
+Due to the Stardust Dragon's high amount of damage with many segments, the
+Firecracker
+'s
+tag
+effect can deal a great amount of damage in one hit when used alongside it. However, this can be risky due to the Firecracker's short range.
+Trivia
+[
+edit
+]
+The Stardust Dragon Staff in use.
+Although impossible to reach during normal gameplay, the Stardust Dragon's segments damage boost is capped at 51 segments (500 base damage).
+[
+1
+]
+The Stardust Dragon buff icon is also used internally as the
+Daybroken
+debuff
+icon. It is merely a placeholder icon, as Daybroken cannot be inflicted upon players, so the icon never actually displays in-game.
+The three summon weapons with this special summoning mechanic are
+Abigail's Flower
+,
+Desert Tiger Staff
+, and Stardust Dragon Staff.
+Its buff tooltip is similar to the buff tooltip for the
+Stardust Guardian
+, being
+"The stardust guardian will protect you"
+and
+"The stardust dragon will protect you"
+respectively.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Removed
+mana
+cost (cost 10 mana previously).
+Desktop 1.4.0.1
+: Changed to use local invincibility frames.
+Desktop 1.3.0.6
+:
+Fixed certain issues with the Stardust Dragon's damage and rebalanced it to be more in line with other minions.
+Damage decreased from 60 to 40.
+Desktop 1.3.0.4
+:
+Fixed size bugs of the Stardust Dragon.
+Changed sell price from
+20
+SC
+to
+10
+GC
+.
+Desktop 1.3.0.1
+: Introduced.
+Console version
+Console 1.0.933.1
+: Introduced. (
+)
+Console 1.0.750.0
+: Introduced. (
+)
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+1.2
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Damage()
+in
+Terraria.Projectiles.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI_121_StardustDragon()
+in
+Terraria.Projectiles.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SetDefaults()
+in
+Terraria.Projectiles.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Summon weapons
+Pre-Hardmode
+Minions
+Finch Staff
+(Desktop, Console and Mobile versions)
+Slime Staff
+Flinx Staff
+(Desktop, Console and Mobile versions)
+Digtoise
+(Desktop, Console and Mobile versions)
+Abigail's Flower
+(Desktop, Console and Mobile versions)
+Mushroom Staff
+(Desktop, Console and Mobile versions)
+Cattiva
+(Desktop, Console and Mobile versions)
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Vampire Frog Staff
+(Desktop, Console and Mobile versions)
+Imp Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Hardmode
+Minions
+Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Blade Staff
+(Desktop, Console and Mobile versions)
+Sanguine Staff
+(Desktop, Console and Mobile versions)
+Optic Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pygmy Staff
+Raven Staff
+Desert Tiger Staff
+(Desktop, Console and Mobile versions)
+Tempest Staff
+Deadly Sphere Staff
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Xeno Staff
+(Desktop, Console and Mobile versions)
+Stardust Cell Staff
+(Desktop, Console and Mobile versions)
+Stardust Dragon Staff
+(Desktop, Console and Mobile versions)
+Sentries
+Houndius Shootius
+(Desktop, Console and Mobile versions)
+Barnacle Staff
+(Desktop, Console and Mobile versions)
+Queen Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Staff of the Frost Hydra
+Rainbow Crystal Staff
+(Desktop, Console and Mobile versions)
+Lunar Portal Staff
+(Desktop, Console and Mobile versions)
+Tavernkeep
+'s
+Sentries
+(Desktop, Console and Mobile versions)
+Tier 1
+Lightning Aura Rod
+Flameburst Rod
+Explosive Trap Rod
+Ballista Rod
+Tier 2
+Lightning Aura Cane
+Flameburst Cane
+Explosive Trap Cane
+Ballista Cane
+Tier 3
+Lightning Aura Staff
+Flameburst Staff
+Explosive Trap Staff
+Ballista Staff
+View or edit this template
+Weapons
+(List)
+:
+Melee weapons
+Ranged weapons
+Magic weapons
+Summon weapons
+Melee Weapons
+Ore
+Swords
+Shortswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Broadswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Light's Bane
+Blood Butcherer
+Volcano
+Hardmode
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Saber
+Claymore
+Pre-Hardmode
+Wooden Sword
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Cactus Sword
+Zombie Arm
+Gladius
+(Desktop, Console and Mobile versions)
+Breathing Reed
+(Desktop, Console and Mobile versions)
+Ruler
+(Desktop, Console and Mobile versions)
+Umbrella
+(Desktop, Console and Mobile versions)
+Tragic Umbrella
+(Desktop, Console and Mobile versions)
+Tentacle Spike
+(Desktop, Console and Mobile versions)
+Mandible Blade
+(Desktop, Console and Mobile versions)
+Bladed Glove
+Stylish Scissors
+(Desktop, Console and Mobile versions)
+Candy Cane Sword
+(Desktop, Console, Old-gen console and Mobile versions)
+Bat Bat
+(Desktop, Console and Mobile versions)
+Bone Sword
+Flymeal
+(Desktop, Console and Mobile versions)
+Katana
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Blade
+Muramasa
+Exotic Scimitar
+(Desktop, Console and Mobile versions)
+Phaseblade
+Starfury
+Purple Clubberfish
+Enchanted Sword
+Bee Keeper
+Blade of Grass
+Falcon Blade
+Night's Edge
+Hardmode
+Pearlwood Sword
+Classy Cane
+(Desktop, Console and Mobile versions)
+Waffle's Iron
+(Desktop, Console and Mobile versions)
+Ham Bat
+(Desktop, Console and Mobile versions)
+Slap Hand
+(Desktop, Console and Mobile versions)
+Breaker Blade
+Phasesaber
+Ice Sickle
+Cutlass
+Frostbrand
+Excalibur
+Seedler
+(Desktop, Console and Mobile versions)
+Beam Sword
+Bladetongue
+(Desktop, Console and Mobile versions)
+Brand of the Inferno
+(Desktop, Console and Mobile versions)
+Death Sickle
+Fetid Baghnakhs
+(Desktop, Console and Mobile versions)
+Keybrand
+Psycho Knife
+(Desktop, Console and Mobile versions)
+Flying Dragon
+(Desktop, Console and Mobile versions)
+The Horseman's Blade
+Christmas Tree Sword
+True Excalibur
+True Night's Edge
+Terra Blade
+Influx Waver
+(Desktop, Console and Mobile versions)
+Starlight
+(Desktop, Console and Mobile versions)
+Star Wrath
+(Desktop, Console and Mobile versions)
+Meowmere
+(Desktop, Console and Mobile versions)
+Tizona
+(Old-gen console and 3DS versions)
+Other Melee Weapons
+Spears
+Ore
+Cobalt Naginata
+Palladium Pike
+Mythril Halberd
+Orichalcum Halberd
+Adamantite Glaive
+Titanium Trident
+Gungnir
+Chlorophyte Partisan
+Other
+Spear
+Trident
+Storm Spear
+(Desktop, Console and Mobile versions)
+The Rotted Fork
+Swordfish
+Dark Lance
+Mushroom Spear
+Ghastly Glaive
+(Desktop, Console and Mobile versions)
+Obsidian Swordfish
+North Pole
+Tonbogiri
+(Old-gen console and 3DS versions)
+Boomerangs
+Wooden
+Enchanted
+Ice
+Shroomerang
+(Desktop, Console and Mobile versions)
+Trimarang
+(Desktop, Console and Mobile versions)
+Fruitcake Chakram
+(Desktop, Console, Old-gen console and Mobile versions)
+Bloody Machete
+Thorn Chakram
+Combat Wrench
+(Desktop, Console and Mobile versions)
+Flamarang
+Flying Knife
+(Desktop, Console and Mobile versions)
+Light Disc
+Bananarang
+Sergeant United Shield
+(Desktop, Console and Mobile versions)
+Paladin's Hammer
+Possessed Hatchet
+Axearang
+(Desktop, Console and Mobile versions)
+Flails
+Chain Knife
+Mace
+(Desktop, Console and Mobile versions)
+Flaming Mace
+(Desktop, Console and Mobile versions)
+Ball O' Hurt
+The Meatball
+Blue Moon
+Anchor
+Sunfury
+KO Cannon
+Chain Guillotines
+(Desktop, Console and Mobile versions)
+Dao of Pow
+Drippler Crippler
+(Desktop, Console and Mobile versions)
+Flower Pow
+Golem Fist
+Flairon
+Yoyos
+(Desktop, Console and Mobile versions)
+Wooden Yoyo
+Rally
+Malaise
+Artery
+Amazon
+Hive-Five
+Code 1
+Valor
+Cascade
+Format:C
+Chik
+Hel-Fire
+Amarok
+Code 2
+Gradient
+Yelets
+Red's Throw
+Valkyrie Yoyo
+Kraken
+The Eye of Cthulhu
+Terrarian
+Other
+Terragrim
+(Desktop, Console and Mobile versions)
+Ale Tosser
+(Desktop, Console and Mobile versions)
+Arkhalis
+(Desktop, Console and Mobile versions)
+Shadowflame Knife
+(Desktop, Console and Mobile versions)
+Flint
+(Desktop, Console and Mobile versions)
+Jousting Lance
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Shadow
+(Desktop, Console and Mobile versions)
+Sleepy Octopod
+(Desktop, Console and Mobile versions)
+Scourge of the Corruptor
+Vampire Knives
+Sky Dragon's Fury
+(Desktop, Console and Mobile versions)
+Daybreak
+(Desktop, Console and Mobile versions)
+Solar Eruption
+(Desktop, Console and Mobile versions)
+Zenith
+(Desktop, Console and Mobile versions)
+True Copper Shortsword
+(Desktop, Console and Mobile versions)
+Removed
+Weapons
+Scythe
+(3DS version)
+Soul Scythe
+Icemourne
+(3DS version)
+Ranged Weapons
+Arrow
+consuming
+Bows
+Wooden
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Pearlwood
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Blood Rain
+(Desktop, Console and Mobile versions)
+Demon
+Tendon
+Hellwing
+(Desktop, Console and Mobile versions)
+The Bee's Knees
+(Desktop, Console and Mobile versions)
+Molten Fury
+Marrow
+Phantom Phoenix
+(Desktop, Console and Mobile versions)
+Daedalus Stormbow
+(Desktop, Console and Mobile versions)
+Ice
+Shadowflame
+(Desktop, Console and Mobile versions)
+Aerial Bane
+(Desktop, Console and Mobile versions)
+Tsunami
+Pulse
+(Desktop, Console, Old-gen console and Mobile versions)
+Eventide
+(Desktop, Console and Mobile versions)
+Phantasm
+(Desktop, Console and Mobile versions)
+Sharanga
+(Old-gen console and 3DS versions)
+Repeaters
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Hallowed
+Chlorophyte Shotbow
+Vulcan
+(Old-gen console and 3DS versions)
+Bullet
+consuming
+Manual
+Guns
+Flintlock Pistol
+Boomstick
+The Undertaker
+Handgun
+Shotgun
+Quad-Barrel Shotgun
+(Desktop, Console and Mobile versions)
+Revolver
+(Desktop, Console, Old-gen console and Mobile versions)
+Phoenix Blaster
+Onyx Blaster
+(Desktop, Console and Mobile versions)
+Venus Magnum
+Sniper Rifle
+Egg Cannon
+(3DS version)
+Automatic
+Guns
+Minishark
+Pew-matic Horn
+(Desktop, Console and Mobile versions)
+Clockwork Assault Rifle
+Red Ryder
+(Desktop, Console, Old-gen console and Mobile versions)
+Gatligator
+(Desktop, Console, Old-gen console and Mobile versions)
+Megashark
+Musket
+Tactical Shotgun
+Uzi
+Chain Gun
+Xenopopper
+(Desktop, Console and Mobile versions)
+Vortex Beater
+(Desktop, Console and Mobile versions)
+S.D.M.G.
+(Desktop, Console and Mobile versions)
+Rocket
+consuming
+Proximity Mine Launcher
+Rocket Launcher
+Grenade Launcher
+Snowman Cannon
+Electrosphere Launcher
+(Desktop, Console and Mobile versions)
+Celebration
+(Desktop, Console and Mobile versions)
+Celebration Mk2
+(Desktop, Console and Mobile versions)
+Other Ranged Weapons
+Alternate
+Ammo
+Arrows
+Stake Launcher
+Bullets
+Candy Corn Rifle
+Rockets
+Stynger
+Jack 'O Lantern Launcher
+Nail Gun
+(Desktop, Console and Mobile versions)
+Special
+Ammo
+Darts
+Blowpipe
+Blowgun
+Dart Pistol
+(Desktop, Console and Mobile versions)
+Dart Rifle
+(Desktop, Console and Mobile versions)
+Gel
+Flamethrower
+Elf Melter
+Fallen Star
+Star Cannon
+Super Star Shooter
+(Desktop, Console and Mobile versions)
+Other
+Sandgun
+Snowball Cannon
+Coin Gun
+Unlimited
+Ammo
+Water Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintball Gun
+(Desktop, Console and Mobile versions)
+Harpoon
+Barrel Launcher
+(Desktop, Console and Mobile versions)
+Toxikarp
+(Desktop, Console and Mobile versions)
+Piranha Gun
+Consumable
+Paper Airplanes
+(Desktop, Console and Mobile versions)
+Snowball
+Mud Ball
+Rotten Egg
+Shuriken
+Throwing Knife
+Bone
+(Desktop, Console and Mobile versions)
+Poisoned
+Star Anise
+(Desktop, Console, Old-gen console and Mobile versions)
+Spiky Ball
+Frost Daggerfish
+(Desktop, Console and Mobile versions)
+Javelin
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Bone
+Molotov Cocktail
+(Desktop, Console, Old-gen console and Mobile versions)
+Beenade
+Grenade
+Sticky
+(Desktop, Console, Old-gen console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Happy
+(Desktop, Console and Mobile versions)
+Magic Weapons
+Direct
+Gem Staves
+Amethyst Staff
+Topaz Staff
+Sapphire Staff
+Emerald Staff
+Amber Staff
+(Desktop, Console and Mobile versions)
+Ruby Staff
+Diamond Staff
+Other
+Wand of Sparking
+(Desktop, Console and Mobile versions)
+Wand of Frosting
+(Desktop, Console and Mobile versions)
+Gray Zapinator
+(Desktop, Console and Mobile versions)
+Aqua Scepter
+Thunder Zapper
+(Desktop, Console and Mobile versions)
+Space Gun
+Ice Rod
+Killing Deck
+(Desktop, Console and Mobile versions)
+Golden Shower
+Demon Scythe
+Laser Rifle
+Magic Dagger
+Orange Zapinator
+(Desktop, Console and Mobile versions)
+Sky Fracture
+(Desktop, Console and Mobile versions)
+Shadowflame Hex Doll
+(Desktop, Console and Mobile versions)
+Crystal Serpent
+(Desktop, Console and Mobile versions)
+Leaf Blower
+Frost Staff
+Poison Staff
+Razorpine
+Heat Ray
+Venom Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Unholy Trident
+Bubble Gun
+Laser Machinegun
+(Desktop, Console and Mobile versions)
+Charged Blaster Cannon
+(Desktop, Console and Mobile versions)
+Last Prism
+(Desktop, Console and Mobile versions)
+Betsy's Wrath
+(Desktop, Console and Mobile versions)
+Zapinator
+(3DS version)
+Area Effect
+Vilethorn
+Nettle Burst
+Crimson Rod
+Nimbus Rod
+Clinger Staff
+(Desktop, Console and Mobile versions)
+Crystal Vile Shard
+(Desktop, Console and Mobile versions)
+Blood Thorn
+(Desktop, Console and Mobile versions)
+Magnet Sphere
+Rainbow Gun
+Inferno Fork
+Toxic Flask
+(Desktop, Console and Mobile versions)
+Tome of Infinite Wisdom
+(Desktop, Console and Mobile versions)
+Resonance Scepter
+(Desktop, Console and Mobile versions)
+Homing
+Bee Gun
+Book of Skulls
+Weather Pain
+(Desktop, Console and Mobile versions)
+Medusa Head
+(Desktop, Console and Mobile versions)
+Spirit Flame
+(Desktop, Console and Mobile versions)
+Wasp Gun
+Bat Scepter
+Razorblade Typhoon
+Nightglow
+(Desktop, Console and Mobile versions)
+Stellar Tune
+(Desktop, Console and Mobile versions)
+Spectre Staff
+Nebula Blaze
+(Desktop, Console and Mobile versions)
+Nebula Arcanum
+(Desktop, Console and Mobile versions)
+Bouncing
+Water Bolt
+Flower of Fire
+Crystal Storm
+Cursed Flames
+Flower of Frost
+Magical Harp
+Staff of Earth
+Shadowbeam Staff
+Controlled
+Magic Missile
+Flamelash
+Meteor Staff
+(Desktop, Console and Mobile versions)
+Rainbow Rod
+Life Drain
+(Desktop, Console and Mobile versions)
+Blizzard Staff
+Lunar Flare
+(Desktop, Console and Mobile versions)
+Summon Weapons
+Minions
+Finch Staff
+(Desktop, Console and Mobile versions)
+Slime Staff
+Flinx Staff
+(Desktop, Console and Mobile versions)
+Digtoise
+(Desktop, Console and Mobile versions)
+Abigail's Flower
+(Desktop, Console and Mobile versions)
+Mushroom Staff
+(Desktop, Console and Mobile versions)
+Cattiva
+(Desktop, Console and Mobile versions)
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Vampire Frog Staff
+(Desktop, Console and Mobile versions)
+Imp Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Blade Staff
+(Desktop, Console and Mobile versions)
+Sanguine Staff
+(Desktop, Console and Mobile versions)
+Optic Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pygmy Staff
+Raven Staff
+Desert Tiger Staff
+(Desktop, Console and Mobile versions)
+Tempest Staff
+Deadly Sphere Staff
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Xeno Staff
+(Desktop, Console and Mobile versions)
+Stardust Cell Staff
+(Desktop, Console and Mobile versions)
+Stardust Dragon Staff
+(Desktop, Console and Mobile versions)
+Sentries
+Houndius Shootius
+(Desktop, Console and Mobile versions)
+Barnacle Staff
+(Desktop, Console and Mobile versions)
+Queen Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Staff of the Frost Hydra
+Rainbow Crystal Staff
+(Desktop, Console and Mobile versions)
+Lunar Portal Staff
+(Desktop, Console and Mobile versions)
+Ballista Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Explosive Trap Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Flameburst Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Lightning Aura Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Whips
+(Desktop, Console and Mobile versions)
+Cobwhip
+Slime Whip
+Leather Whip
+Soulscourge
+Vasculash
+Snapthorn
+Starcrash
+Spinal Tap
+Firecracker
+Cool Whip
+Durendal
+Vulgar Display of Flower
+Morning Star
+Dark Harvest
+Electric Eel
+Kaleidoscope
+Constellation
+Possession
+Other Weapons
+Explosive
+Bomb
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Scarab
+(Desktop, Console and Mobile versions)
+Power
+(Desktop, Console and Mobile versions)
+Sticky Power
+(Desktop, Console and Mobile versions)
+Dynamite
+Sticky
+(Desktop, Console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Bomb Fish
+(Desktop, Console and Mobile versions)
+Holy Hand Grenade
+(3DS version)
+Placeable
+Snowball Launcher
+Cannon
+Bunny Cannon
+Land Mine
+(
+Traps
+)
+(
+Lava
+)
+Thrown
+Holy Water
+Unholy
+Blood
+(Desktop, Console and Mobile versions)
+Pretty Mirror
+(Desktop, Console and Mobile versions)
+Tool Weapon
+Acorn Slingshot
+(Desktop, Console and Mobile versions)
+Flare Gun
+View or edit this template
+Status Effects:
+Buffs
+Debuffs
+Buffs
+Regeneration
+Cozy Fire
+Heart Lamp
+Hearty Meal
+(Desktop, Console and Mobile versions)
+Honey
+Life Drain
+(Desktop, Console and Mobile versions)
+Life Nebula
+(Desktop, Console and Mobile versions)
+Mana Nebula
+(Desktop, Console and Mobile versions)
+Mana Regeneration
+Rapid Healing
+Regeneration
+Star in a Bottle
+Attack
+A Nice Buff
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Ammo Reservation
+Archery
+Ballista Panic!
+(Desktop, Console and Mobile versions)
+Banner
+Battle
+Beetle Might
+Bewitched
+(Desktop, Console and Mobile versions)
+Clairvoyance
+Damage Nebula
+(Desktop, Console and Mobile versions)
+Durendal's Blessing
+(Desktop, Console and Mobile versions)
+Harvest Time
+(Desktop, Console and Mobile versions)
+Jungle's Fury
+(Desktop, Console and Mobile versions)
+Leaf Crystal
+Magic Power
+Rage
+Sharpened
+(Desktop, Console and Mobile versions)
+Solar Blaze
+(Desktop, Console and Mobile versions)
+Strategist
+(Desktop, Console and Mobile versions)
+Striking Moment
+(Desktop, Console and Mobile versions)
+Summoning
+Thorns
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Werewolf
+Defense
+Beetle Endurance
+Calm
+Drunk
+Endurance
+Happy!
+(Desktop, Console and Mobile versions)
+Heartreach
+Holy Protection
+(Desktop, Console and Mobile versions)
+Ice Barrier
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Paladin's Shield
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Dodge
+(Old-gen console and 3DS versions)
+Stardust Guardian
+(Desktop, Console and Mobile versions)
+The Bast Defense
+(Desktop, Console and Mobile versions)
+Titanium Barrier
+(Desktop, Console and Mobile versions)
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Exploration
+and Movement
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Featherfall
+Flipper
+Gills
+Gravitation
+Hunter
+Merfolk
+Night Owl
+Obsidian Skin
+Panic!
+Shine
+Spelunker
+Swiftness
+Water Walking
+Flasks
+Confetti
+Cursed Flames
+Fire
+Gold
+Ichor
+Nanites
+Poison
+Venom
+Summoning
+Pets
+Alien Skater
+(Desktop, Console and Mobile versions)
+Baby Dinosaur
+Baby Eater
+Baby Grinch
+Baby Hornet
+Baby Imp
+(Desktop, Console and Mobile versions)
+Baby Ogre
+(Desktop, Console and Mobile versions)
+Baby Penguin
+Baby Red Panda
+(Desktop, Console and Mobile versions)
+Baby Skeletron Head
+Baby Snowman
+Baby Truffle
+Baby Werewolf
+(Desktop, Console and Mobile versions)
+Bernie
+(Desktop, Console and Mobile versions)
+Black Cat
+Caveling Gardener
+(Desktop, Console and Mobile versions)
+Cenaxe
+(Desktop, Console and Mobile versions)
+Chester
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Destroyer-Lite
+(Desktop, Console and Mobile versions)
+Dynamite Kitten
+(Desktop, Console and Mobile versions)
+Eater of Worms
+(Desktop, Console and Mobile versions)
+Estee
+(Desktop, Console and Mobile versions)
+Everscream Sapling
+(Desktop, Console and Mobile versions)
+Eyeball Spring
+Faun
+Fennec Fox
+(Desktop, Console and Mobile versions)
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Glittery Butterfly
+(Desktop, Console and Mobile versions)
+Glommer
+(Desktop, Console and Mobile versions)
+Hoardagron
+(Desktop, Console and Mobile versions)
+Honey Bee
+(Desktop, Console and Mobile versions)
+Ice Queen
+Itsy Betsy
+(Desktop, Console and Mobile versions)
+Junimo
+(Desktop, Console and Mobile versions)
+Lil' Harpy
+(Desktop, Console and Mobile versions)
+Mini Prime
+(Desktop, Console and Mobile versions)
+Moonling
+(Desktop, Console and Mobile versions)
+Pet Bunny
+(Desktop and Mobile versions)
+Pet Lizard
+Pet Parrot
+Pet Sapling
+Pet Spider
+Pet Turtle
+Phantasmal Dragon
+(Desktop, Console and Mobile versions)
+Pig
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Plantero
+(Desktop, Console and Mobile versions)
+Propeller Gato
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Puppy
+(Desktop, Console, Old-gen console and Mobile versions)
+Rez and Spaz
+(Desktop, Console and Mobile versions)
+Shadow Mimic
+Shark Pup
+(Desktop, Console and Mobile versions)
+Skeletron Jr.
+(Desktop, Console and Mobile versions)
+Slime Prince
+(Desktop, Console and Mobile versions)
+Slime Princess
+(Desktop, Console and Mobile versions)
+Slime Royals
+(Desktop, Console and Mobile versions)
+Spider Brain
+(Desktop, Console and Mobile versions)
+Spiffo
+(Desktop, Console and Mobile versions)
+Squashling
+Suspicious Eye
+(Desktop, Console and Mobile versions)
+Swarm Biter
+(Desktop, Console and Mobile versions)
+Tiki Spirit
+Tiny Deerclops
+(Desktop, Console and Mobile versions)
+Tiny Fishron
+(Desktop, Console and Mobile versions)
+Volt Bunny
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+(Old-gen console and 3DS versions)
+Pets
+Pet Bat
+Pet Cupid
+Pet Elfa
+Pet Guinea Pig
+Pet Old Lady
+Pet Slime
+Pet Tiphia
+Pet Turkey
+Pet Werewolf
+Pet Worm
+Pet Zombie
+Light Pets
+Crimson Heart
+Fairy
+(Desktop, Console and Mobile versions)
+Fairy Princess
+(Desktop, Console and Mobile versions)
+Flickerwick
+(Desktop, Console and Mobile versions)
+Jack 'O Lantern
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Shadow Orb
+Suspicious Looking Eye
+Toy Golem
+(Desktop, Console and Mobile versions)
+Wisp
+Mounts
+Basilisk
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console, Old-gen console and Mobile versions)
+Blessing of the Moon
+(Desktop, Console and Mobile versions)
+Book
+(Desktop, Console and Mobile versions)
+Bunny
+(Desktop, Console, Old-gen console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cute Fishron
+(Desktop, Console and Mobile versions)
+Curse of the Bat
+(Desktop, Console and Mobile versions)
+Dark Horse
+(Desktop, Console and Mobile versions)
+Drill
+(Desktop, Console and Mobile versions)
+Flamingo
+(Desktop, Console and Mobile versions)
+Form of the Fae
+(Desktop, Console and Mobile versions)
+Goat
+(Desktop, Console and Mobile versions)
+Golf Cart
+(Desktop, Console and Mobile versions)
+Instinct of the Raptor
+(Desktop, Console and Mobile versions)
+Lava Shark
+(Desktop, Console and Mobile versions)
+Majestic Horse
+(Desktop, Console and Mobile versions)
+Minecart
+Nature of the Rat
+(Desktop, Console and Mobile versions)
+Painted Horse
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Ship
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Roller Skates
+(Desktop, Console and Mobile versions)
+Rudolph
+Tree
+(Desktop, Console and Mobile versions)
+Santank
+(Desktop, Console and Mobile versions)
+Scutlix
+(Desktop, Console and Mobile versions)
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Turtle
+(Desktop, Console, Old-gen console and Mobile versions)
+UFO
+(Desktop, Console and Mobile versions)
+Unicorn
+(Desktop, Console and Mobile versions)
+Winged Slime
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minions
+Baby Finch
+(Desktop, Console and Mobile versions)
+Baby Slime
+Cattiva
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Desert Tiger
+(Desktop, Console and Mobile versions)
+Enchanted Daggers
+(Desktop, Console and Mobile versions)
+Flinx
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet
+Imp
+Pirate
+Pygmies
+Ravens
+Sanguine Bat
+(Desktop, Console and Mobile versions)
+Sharknado
+Spider
+Stardust Cell
+(Desktop, Console and Mobile versions)
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Twins
+UFO
+(Desktop, Console and Mobile versions)
+Vampire Frog
+(Desktop, Console and Mobile versions)
+Other
+Well Fed
+Plenty Satisfied
+(Desktop, Console and Mobile versions)
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
+Alchemic Enhancement
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Crate
+Dryad's Blessing
+(Desktop, Console and Mobile versions)
+Fishing
+Lucky
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Sonar
+Sugar Rush
+(Desktop, Console and Mobile versions)
+Torch Blessing
+(Desktop, Console and Mobile versions)
+Debuffs
+Damaging
+Acid Venom
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Burning
+Cursed Inferno
+Daybroken
+(Desktop, Console and Mobile versions)
+Dryad's Bane
+(Desktop, Console and Mobile versions)
+Electrified
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostburn
+Hellfire
+(Desktop, Console and Mobile versions)
+Hemorrhage
+(Desktop, Console and Mobile versions)
+On Fire!
+Penetrated
+(Desktop, Console and Mobile versions)
+Poisoned
+Shadowflame
+(Desktop, Console and Mobile versions)
+Suffocation
+Combat
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Bleeding
+Broken Armor
+Cerebral Mindtrick
+(Desktop, Console and Mobile versions)
+Ichor
+Mana Sickness
+(Desktop, Console, Old-gen console and Mobile versions)
+Oiled
+(Desktop, Console and Mobile versions)
+Tipsy
+Water Candle
+Weak
+Withered Armor
+(Desktop, Console and Mobile versions)
+Withered Weapon
+(Desktop, Console and Mobile versions)
+Movement
+Chilled
+Confused
+Distorted
+(Desktop, Console and Mobile versions)
+Frozen
+Mighty Wind
+(Desktop, Console and Mobile versions)
+Oozed
+(Desktop, Console and Mobile versions)
+Shimmering
+(Desktop, Console and Mobile versions)
+Slow
+Stoned
+(Desktop, Console and Mobile versions)
+Webbed
+(Desktop, Console and Mobile versions)
+Abilities
+Blackout
+Chaos State
+Creative Shock
+(Desktop, Console and Mobile versions)
+Cursed
+Darkness
+Obstructed
+(Desktop, Console and Mobile versions)
+Potion Sickness
+Silenced
+Visual
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Stinky
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Feral Bite
+(Desktop, Console and Mobile versions)
+Midas
+Moon Bite
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Horrified
+The Tongue
+Cannot be
+Inflicted
+Dazed
+(Desktop, Console and Mobile versions)

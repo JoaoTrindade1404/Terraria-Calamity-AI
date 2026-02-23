@@ -1,0 +1,923 @@
+This is a Guide page.
+This means the page will walk you through a specific task, strategy, or
+enemy
+/
+boss
+fight.
+This guide was last updated for version
+2.0.1.001
+.
+This guide is not updated for the current version of the mod. Some or all of its advice may not be applicable to the current patch.
+Yharon, Dragon of Rebirth
+Map icon
+Statistics
+Type
+Boss
+Damage
+0 (Contact)
+210 /
+420
+/
+630
+(Charge)
+132 /
+264
+/
+396
+(Flare Bomb, Flare Dust, Splitting Fireball)
+170 /
+340
+/
+510
+(Flarenado, Infernado)
+250 /
+500
+/
+750
+(Border Pillar)
+Max Life
+1,000,000 /
+1,600,000
+/
+2,496,000
+/
+2,040,000
+/
+3,182,400
+Defense
+90
+KB
+Resist
+100%
+Inflicts
+debuff
+Dragonfire
+100% chance
+Debuff duration
+1 second (All projectiles except Infernado)
+3 seconds (Infernado)
+Debuff tooltip
+Engulfed by roaring flames
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+Resistant
+Drops
+Coins
+2
+50
+Item
+(Quantity)
+Rate
+Yharon Soul Fragment
+(35-40 /
+40-50
+)
+100%
+Wings of Rebirth
+100%
+Forgotten Dragon Egg
+10%
+McNuggets
+10%
+Yharim's Crystal
+10%
+At least one of the following 8 weapons will always drop:
+Dragon Rage
+25% /
+33.33%
+The Burning Sky
+25% /
+33.33%
+Chicken Cannon
+25% /
+33.33%
+Dragon's Breath
+25% /
+33.33%
+Phoenix Flame Barrage
+25% /
+33.33%
+Yharon's Kindle Staff
+25% /
+33.33%
+The Final Dawn
+25% /
+33.33%
+Wrathwing
+25% /
+33.33%
+Omega Healing Potion
+(5-15)
+100%
+Yharon Mask
+14.29%
+Yharon Trophy
+10%
+Yharon, Resplendent Phoenix (Lore)
+(Always on first kill)
+100%
+Treasure Cache
+(Yharon)
+•
+Yharim's Gift
+•
+Fox Drive
+(In
+Revengeance Mode
+only)
+100%
+Yharon Relic
+(In
+Master
+or
+Revengeance Mode
+only)
+100%
+/
+100%
+Thank You
+1%
+Sounds
+Hurt
+Killed
+Roar
+Short Roar
+Fire Breath
+Flare Dust Bullet Hell
+Flare Dust Explosion
+Fireball Split
+Flarenado or Infernado Spawn
+Yharon, Dragon of Rebirth
+is typically the third to last Calamity boss that you will face in your playthrough, fought after
+The Devourer of Gods
+. Yharon is summoned by using a
+Blessed Phoenix Egg
+at any time.
+This guide will mention items exclusive to
+Expert
+and
+Revengeance Mode
+with no special formatting and will follow the intended progression.
+Contents
+1
+Terrain Preparation
+2
+Gearing Up
+2.1
+Armor
+2.2
+Accessories
+2.2.1
+Movement
+2.2.2
+Defensive
+2.2.3
+Offensive
+2.3
+Weapons
+2.3.1
+Melee
+2.3.2
+Ranged
+2.3.3
+Mage
+2.3.4
+Summoner
+2.3.5
+Rogue
+2.4
+Miscellaneous
+3
+The Fight
+3.1
+Attacks
+3.1.1
+Charges
+3.1.2
+Fireballs
+3.1.3
+Flare rings
+3.1.4
+Flarenado
+3.1.5
+Infernado
+3.1.6
+Bullet hells
+3.1.7
+Big flare rings
+3.1.8
+Fire charge
+3.2
+In Combat
+3.2.1
+Phase 1
+3.2.2
+Phase 2
+3.3
+Tips
+3.4
+Attack Pattern
+3.4.1
+Subphase 1
+3.4.2
+Subphase 2
+3.4.3
+Subphase 3
+3.4.4
+Subphase 4
+3.4.5
+Subphase 5
+3.4.6
+Subphase 6
+3.4.7
+Subphase 7
+Terrain Preparation
+[
+edit
+]
+Yharon summons two massive stationary flame pillars 218.75 /
+187.5
+blocks to the left and right of you from the block you use the Blessed Phoenix Egg. Going outside of these flame pillars will render Yharon nearly invincible and his attacks much faster and more lethal.
+Build walls before where the border flame pillars are placed. These will function as a barrier to prevent you from accidentally touching the border pillars, which also do massive damage.
+Generally, rails should be used instead of platforms, as you will want to stay in the air at all times. Platforms also have the added disadvantage of lowering your fall speed, as you must land on them before falling through. These rails should be spaced around 30-35 blocks apart. Great vertical and horizontal mobility is a must for this fight, considering the high mobility of the boss itself.
+Campfires
+,
+Heart Lanterns
+and
+Star in a Bottles
+for mages can be placed throughout the arena for their stat boosts.
+If you are annoyed at hopping on a minecart instead of entering your mount when pressing the quick mount key near rails, you can try putting the mount item in your hotbar and hotkeying to it. Alternatively, platforms hammered into stairs will allow free fall through them like rails as long as you are holding the down key.
+Gearing Up
+[
+edit
+]
+Armor
+[
+edit
+]
+God Slayer armor
+is the preferred choice for Ranged, Melee, and Rogue.
+Silva armor
+is the highest-tier choice for Mages and Summoners.
+Omega Blue armor
+has higher damage than God Slayer armor for Melee, Ranger, and Rogue without stealth. It additionally provides a third ripper with its set ability. However, your survivability is severely impacted by the lack of positive life regen.
+Fearmonger armor
+is a good option for a hybrid summoner loadout, focusing on minion damage.
+Bloodflare armor
+is a lower-tier option, however it can still perform well if used correctly.
+Accessories
+[
+edit
+]
+Movement
+[
+edit
+]
+As you want to be in the air for nearly the entire fight, using
+Silva Wings
+is generally the best option due to their superior flight time and greater airspeed compared to the
+Void Striders
+.
+The Community
+is a very good option, providing both offensive and defensive bonuses, as well as additional flight time.
+The
+Asgardian Aegis
+is generally preferred over
+Statis' Void Sash
+for this fight. The utility of the Aegis' ram benefits survivability much more than the Sash's dodge, as it allows you to negate Yharon's contact damage on every dash rather than every 90 seconds.
+A more detailed paragraph on the utility of ramming is located in the fight section.
+Defensive
+[
+edit
+]
+The
+Nebulous Core
+should be used for this fight, as many of Yharon's attacks hit hard.
+The
+Chalice of the Blood God
+can provide increased max HP, as well as reducing direct damage to a maximum of 5. However, the bleed effect may prove lethal if the player lacks sufficient life regen to mitigate its effects.
+Using a
+healing potion
+can help with managing the bleed effect.
+The Sponge
+can absorb a lot of damage during the fight, and there are frequent opportunities to recharge the shield while Yharon is off-screen.
+The
+Affliction
+also provides decent all around boosts to survivability and defense.
+The
+Deific Amulet
+, while a lower-tier option, can still prove useful by providing increased
+immunity frames
+.
+The
+Dynamo Stem Cells
+are useful for the 50% resistance to the highly damaging
+Dragonfire
+debuff, which Yharon inflicts with all attacks. In addition, they provide 10% more move speed, and some damage buffs for Ranged players.
+Offensive
+[
+edit
+]
+Depending on your class, you should make these post-Devourer of Gods accessories:
+The
+Elemental Gauntlet
+for Melee players.
+The
+Planebreaker's Pouch
+for Ranged players.
+The
+Ethereal Talisman
+for Mage players.
+Nucleogenesis
+for Summoner players.
+The
+Nanotech
+and
+Eclipse Mirror
+for Rogue players.
+Melee players using Yoyos should equip a
+Yoyo Bag
+to increase the range and effectiveness of the yoyo.
+Summoner players should use the
+Profaned Soul Artifact
+as it summons Profaned Guardian minions that provide defensive and offensive bonuses as well as an excellent additional source of damage.
+If playing a hybrid class with summoner, the
+Eldritch Soul Artifact
+is a good option, especially for Mage or Rogue, providing boosts for all classes.
+Should you know Yharon's attack patterns very well, the
+Dimensional Soul Artifact
+is an excellent choice for boosting your DPS with high damage bonuses at the cost of increasing the damage you take by 15%.
+The
+Reaper Tooth Necklace
+can improve DPS if you are using weapons that have a low use time or ignore
+immunity frames
+.
+Weapons
+[
+edit
+]
+Weapons dropped from
+The Devourer of Gods
+or crafted with
+Cosmilite Bars
+should suffice in most situations.
+Melee
+[
+edit
+]
+The
+Maw of Infinity
+is an amazing weapon, especially with high melee speed, that consistently deals great damage to the boss. Striking the boss with true melee also provides some extra DPS.
+The
+Terrarian
+, despite being from a much lower tier, still deals very high DPS, especially with a Yoyo Bag. However, it has limited range.
+The
+Murasama
+is a very powerful true melee option, with high damage and respectable range for a true melee weapon.
+The
+Essence Flayer
+offers a great amount of damage, as well as homing into Yharon.
+Although it should be noted that its healing capabilities do not come into effect when damaging Yharon.
+Galaxia
+is versatile but risky, with its highest-damage attunements requiring close range.
+Devil's Devastation
+is a powerful option when landing the sky shots.
+Galaxy Smasher
+is an extremely strong option at the cost of very low range.
+Empyrean Knives
+are a powerful option, improving survivability with their lifestealing capabilities.
+Building a border around the arena to take advantage of their bouncing can be a good strategy.
+The
+Stream Gouge
+can be a very powerful weapon, but requires keeping Yharon on screen for most of the fight, which can be difficult due to his movement.
+Ranged
+[
+edit
+]
+The
+Riftburst
+, when paired with the
+Quiver of Nihility
+and
+Vanquisher Arrows
+, deals extremely high damage to the boss.
+The
+Anti-materiel Rifle
+is an extremely powerful option that deals massive damage, especially when paired with
+God Slayer Slugs
+.
+The
+Daawnlight Spirit Origin
+should be paired with this weapon to achieve its maximum potential.
+The
+Scorched Earth
+is another good option that homes.
+The
+Alluvion
+is a bow that deals high damage with its typhoon arrows and monsoons. It requires
+Wooden Arrows
+in order to be used effectively.
+The
+SDFMG
+is a good gun and is very easy to land hits with when using
+Holy Fire Bullets
+.
+The
+Starmada
+is an additional option that has more expensive ammunition, but does high amounts of damage when fully charged up.
+The
+Norfleet
+has very high DPS, but a slow fire rate.
+The
+Anomaly's Nanogun
+has a very powerful right-click attack that can be a blessing and a curse, as its kickback can help the player dodge Yharon's charges, but can also knock them into the edge of the arena or into projectiles. The weapon also requires some aiming compared to other options.
+The
+Starmageddon
+can do a lot of damage and does not require aiming, which makes it easier to concentrate on dodging.
+Mage
+[
+edit
+]
+The
+Event Horizon
+is the best choice for this fight, providing stellar damage and not requiring the need to aim.
+The
+Light God's Brilliance
+is a great choice that deals extremely high damage.
+The
+Primordial Ancient
+is a decent choice, but causes some visual clutter.
+The
+Voltaic Climax
+is another option that does decent damage and homes. However, it has a limited range. Use it when Yharon is spinning or stationary for the most damage.
+Recitation of the Beast
+is another amazing weapon that homes in and deals high damage. It should be noted that this weapon's projectiles, like its downgrade, the Demon Scythe, take a short time to fire after being cast.
+The
+Tesla Cannon
+has excellent DPS. However, it decreases in strength as its charge runs out. This can be mitigated by bringing a backup to switch out to.
+The
+Ice Barrage
+, although having a somewhat short range, is very easy to use and deals excellent damage. The weapon does require a special type of ammunition, but it is cheap.
+Summoner
+[
+edit
+]
+The
+Mirror of Kalandra
+is an incredibly powerful summon, and is very powerful against Yharon and the next bosses after it.
+The
+Cosmic Viper Engine
+is fairly accurate and does high damage, especially with
+Holy Fire Bullets
+.
+The
+Void Eater Marionette
+is another good weapon. However, it is more effective on a stationary target, resulting in it struggling to catch up to Yharon in some subphases.
+The
+Saros Possession
+is accurate long-range and doesn't clutter the screen. It can work well in tandem with other summons, although it costs 8 minion slots.
+The
+Corvid Harbinger Staff
+and the
+Endo Hydra Staff
+are great options, as they are fast and deal high DPS.
+The
+Kaleidoscope
+, though being from a much lower tier, is still the best whip currently available, and is great at providing additional DPS.
+The
+Cadaverous Carrion
+can be used to deal extra DPS. Frequent resummoning is required in order for maximum potential.
+Rogue
+[
+edit
+]
+Gods' Paranoia
+is extremely powerful against Yharon, outclassing most other rogue weapons of the tier. Both stealth and spam result in similar amounts of DPS.
+Penumbra
+and
+Hypothermia
+are also great options but require aim.
+The
+Executioner's Blade
+is another fast-attacking homing weapon that can do significant damage.
+The
+Dimension-Tearing Disk
+can also work well, particularly when Yharon is spinning or stationary.
+The Old Reaper
+, despite coming from a lower tier, does very high damage, especially paired with
+Nanotech
+.
+Miscellaneous
+[
+edit
+]
+The
+Rod of Discord
+is very useful for escaping unfavorable situations, especially if you can reliably hotkey to it fast.
+The Normality Relocator is more of a sidegrade than a direct upgrade to the Rod of Discord. While it has the advantage of being bound to a hotkey and can be used even when using a weapon with slow use time, it has a cooldown that is 33% longer than the Rod of Discord's (20 seconds instead of 15). The increased fall speed is also generally unfavorable in this fight.
+The
+Pogo Stick
+mount provides the same fall speed as the
+Gelatinous Pillion
+. Importantly, it will not bounce on targets, a trait of the slime mounts that can result in taking high damage or even death making it a potentially better option depending on your play style.
+While the Pogo Stick has greater horizontal speed, it does not have as much horizontal control, so it is not a complete upgrade from the various slime mounts.
+The
+Shrimpy Truffle
+can be a useful mount if you get surrounded, as the infinite flight can stop you from falling.
+The
+Bobbit Hook
+is very useful for propelling the player upwards/to the side, as well as for resetting flight time.
+The
+Portal Gun
+might be of great use in avoiding certain attacks, at the cost of having to place blocks around the area.
+The Fight
+[
+edit
+]
+This fight rundown will assume you built your arena according to the Terrain Preparation section in this guide.
+Attacks
+[
+edit
+]
+Charges
+[
+edit
+]
+Yharon can do two types of charges aimed directly at the player's position. One is a slow charge which does not cover that much distance. The other is a fast charge, telegraphed by a roar, that covers a significantly further distance. Make liberal usage of dashes or fast upward/downward movement to dodge these.
+Ramming charges is also an excellent way to dodge them. To ram, dash with the Asgardian Aegis and make contact with Yharon. If done correctly (hit him midway through the dash), you will get 12
+immunity frames
+. This may not seem like a lot, but it is more than enough to dash through Yharon and avoid contact damage. For the best results, dash towards Yharon when he charges at you. This is also easier with fast charges, as the increased speed makes it easier to go through Yharon during the immunity frames. In fact, fast charges are fast enough that you can also perform a ram by dashing in the same direction as Yharon. This is harder to pull off, but can grant a greater positioning advantage. The ability to ram consistently is a great asset, as it provides another surefire way to avoid contact damage. It also allows for a wider range of movement, as you can move in directions that you otherwise could not. This means you can more easily avoid other things in the fight such as projectiles. Note that ramming and avoiding contact damage will still give you the
+Dragonfire
+debuff, which can take a significant toll on your health if you ram recklessly.
+In later subphases, Yharon can teleport at set points in the pattern before doing a fast charge. He will always teleport to a random diagonal direction around you. Avoid flying or falling into Yharon by anticipating the teleport charge and either hovering in place or moving straight up/down. Focus on where Yharon's map icon is to get his position. Ramming is also quite useful here.
+Fireballs
+[
+edit
+]
+Yharon breathes fireballs that weakly home onto the player. Stay on the move.
+Flare rings
+[
+edit
+]
+Yharon spins in place, spawning fireballs which move outwards from Yharon as they are spawned. Try to keep your distance.
+Flarenado
+[
+edit
+]
+Yharon pauses, then summons two projectiles which fall until they contact a block, then spawn stationary flarenadoes. These are small and aren't too much of a threat. Try to avoid having them in the middle of the arena.
+Infernado
+[
+edit
+]
+Yharon pauses, then spawns a homing projectile which spawns a massive Infernado when it contacts the player. Lead them to the edge of the arena to make them significantly easier to manage. They have a generous grace period before starting to deal damage once they spawn, but do not risk a hit and get out fast.
+Bullet hells
+[
+edit
+]
+Yharon teleports above the player, disappears in a flaming circle, and becomes invulnerable while spawning compact rings of fireballs. Depending on his current subphase, these will either be slower rings that move slightly horizontally outwards, or faster projectiles which form star shapes. To dodge the slow bullet hells, get a sufficient distance away from Yharon. The fireballs should form loose "tunnels" that you can pass through (this is less apparent when further away, and more apparent when Yharon shoots the fireball rings faster at lower health percentages). These tunnels are much more obvious when you are directly horizontal with Yharon rather than above or below him. For the fast bullet hells, just get away and dodge the fireballs. The fast bullet hells are easier to manage due to the lack of lingering projectiles getting in the way of other attacks.
+Big flare rings
+[
+edit
+]
+This attack is exclusive to Expert Mode and above. It occurs at the start of the patterns for subphases 4, 5, and 6. Yharon moves in and remains stationary at a position close to the player. He then spawns three massive rings of fireballs which home into the player's current position after a delay. Move away from Yharon when he starts moving again, then cause the ring shots to miss by changing direction. Do not go back to the area where the rings were spawned until after they miss you.
+Fire charge
+[
+edit
+]
+In phase 2, Yharon can perform one of two attacks at set points in his pattern:
+Yharon pauses in place, then dashes straight at the player's position while leaving a trail of stationary fireballs. Try to make him charge out of the arena so the projectiles will not get in your way later.
+Yharon aligns himself above the player diagonally, then flies over them, spawning a carpet bomb of gravity-affected Yharon Fireballs which split into more Yharon Fireballs upon hitting blocks or after a few seconds. These are very good at area denial, so move opposite of where he charges and do not revisit the area immediately after. Like the flare charge, try to make him charge out of the arena so the projectiles will not bother you later on. If you are caught in the carpet bomb, fall downward instead of trying to move above the fireballs, or they will split and still hit you.
+In Combat
+[
+edit
+]
+Phase 1
+[
+edit
+]
+Yharon will spawn offscreen, meaning you should be prepared to dodge him as he approaches you. At the start of the fight, two flame pillars will appear on each side 218.75 /
+187.5
+blocks away from where you use the Blessed Phoenix Egg. The walls you should have built (see Terrain Preparation) will prevent them from instantly killing you. Do not even bother trying to escape the arena, as Yharon will enrage, massively increasing his speed and quintupling his damage.
+In Phase 1, (subphases 1, 2, and 3), Yharon will start at a random position in his pattern. This does not mean that the pattern itself is random, merely wherever Yharon starts in it. Due to this, try not to stay too close to Yharon during phase transitions to prevent being hit by unpredictable attacks. It is important to have a good knowledge of Yharon's patterns for each of these subphases, so you know where in the pattern he started and can adjust more easily. The complete pattern of all of Yharon's subphases is located at the bottom of the fight section for reference.
+Subphase 1 is relatively simple with no notably dangerous attacks. Keep moving and you should be fine.
+Subphase 2 starts at 75% /
+85%
+/
+90%
+/
+100%
+health (subphase 1 is skipped in Death Mode). Starting in subphase 2, Yharon will do bullet hells. In subphase 2, after the bullet hell and a brief waiting period ends, Yharon will do two small dashes at you before doing a spiral attack, where he flies in tight circles and shoots fireballs outward from him. The dashes can easily catch unprepared players who are focused on evading projectiles off guard.
+To avoid this sequence of attacks, lead Yharon to the edge of the area when he starts the bullet hell and move to the other side. Fly up and dash to avoid his slow charges. Now, the fireballs should form loose horizontal "tunnels" that you can pass through. Dodging the slow bullet hells in phase 1 this way is generally more consistent than flying up or falling down.
+Subphase 3 starts at 62.5% /
+70%
+/
+75%
+/
+80%
+health. Subphase 3's pattern includes more fast charges and a new bullet hell variant: the fast bullet hell. Fittingly, the fireballs here are faster and are in a star pattern. Fast bullet hells are generally easier to dodge due to fewer lingering projectiles, but make sure you have room to fall or fly above Yharon when he does one.
+Phase 2
+[
+edit
+]
+Upon reaching 55% health, Yharon will transition into phase 2. While transitioning, Yharon will change color, and the background music will change. Yharon will start subphase 4 as soon as the transition to phase 2 starts. Note that Yharon is not invulnerable here, just like during all phase transitions, so keep your fire up.
+At the end of the transition, Yharon will continue subphase 4 starting at the second fire charge (except in Death Mode, where Yharon will go immediately to subphase 5). Notably, subphase 4 contains no fast charges and does not have charges immediately after the slow bullet hell (except in
+Classic Mode
+, where there are no big flare rings in his pattern). Around now, the slow bullet hell's fireballs will be more clumped up due to being fired faster at lower health, making traversing through the rings easier.
+Subphase 5 starts at 27.5% /
+38.5%
+/
+44%
+/
+55%
+health. This subphase has a greater amount of bullet hell attacks, and includes fast charges again. Notably, a spot at the front of the pattern contains a fast dash immediately followed by a short dash, which can easily catch unsuspecting players off guard. Try using a falling mount to avoid the charge sequence.
+Subphase 6 starts at 13.8% /
+22%
+/
+27.5%
+/
+35.8%
+health. Here, all charges are fast, and teleports precede some charges. Know when these teleports occur so you do not get caught off guard and hit for massive damage. The bullet hell in the pattern can be randomly a slow or fast bullet hell.
+In Revengeance Mode or above, Yharon gains a new subphase, subphase 7, that starts at
+11%
+/
+16.5%
+health. This subphase's pattern contains only three attacks before looping: a teleport fast dash, another fast dash, and a bullet hell (which can randomly be slow or fast). While simple, this subphase is very difficult, and the nonstop charges combined with the many lingering projectiles from frequent bullet hells can easily spell doom to an attempt. Worse, it can be hard to get damage in due to Yharon being invulnerable much of the time because of the bullet hells. It is highly recommended to save Adrenaline or Rage for this phase to bring a swift end to the fight. If you do not have access to any sort of ripper, then it is not the end of the world. Subphase 7 can be made significantly easier if you keep a level head and have good movement.
+Start all bullet hells at the edge of your arena. If you get a slow bullet hell, maneuver your way to the other side of the arena, dodge the teleport dash by dashing away from the fireballs, then move through a horizontal tunnel of fireballs back to the first side, which should give you room to dodge Yharon's second charge and put you in a good position for the next bullet hell. If you get a fast bullet hell, try to maneuver inside of all the rings of fireballs to Yharon before he starts the teleport dash to prevent them from getting in your way. As with before, end the second charge on the edge of the arena.
+Tips
+[
+edit
+]
+Disabling backgrounds can help you focus more on the fight.
+Having the overlay map open can greatly assist in getting the exact location of Yharon even when he is off screen. The overlay can be made more transparent with the PgDn (Page Down) key should you find that it causes too much visual clutter. A zoomed out minimap also works well if you are used to using that instead.
+If you have been attempting to beat this boss for a while with no avail, take a break. A frustrated player only plays worse, and coming back to the fight with a fresh mindset can be just the thing you need to win once and for all.
+Attack Pattern
+[
+edit
+]
+Yharon has many different attack patterns that change depending on what subphase he is in. Attack patterns will loop until Yharon transitions to the next subphase. Knowing Yharon's attack pattern is very helpful to avoid being caught off guard by dangerous attacks by having knowledge of them in advance, significantly increasing your chance of victory.
+Note that the big flare rings attack is omitted in Classic Mode.
+Subphase 1
+[
+edit
+]
+Slow charge
+Slow charge
+Fireballs
+Slow charge
+Fast charge
+Flarenadoes
+Subphase 2
+[
+edit
+]
+(75% /
+85%
+/
+90%
+/
+100%
+health)
+Slow charge
+Slow charge
+Fast charge
+Bullet hell (slow)
+Slow charge
+Slow charge
+Flare ring
+Infernado
+Subphase 3
+[
+edit
+]
+(62.5% /
+70%
+/
+75%
+/
+80%
+health)
+Slow charge
+Fast charge
+Fast charge
+Flare ring
+Fireballs
+Slow charge
+Fast charge
+Infernado
+Bullet hell (fast)
+Subphase 4
+[
+edit
+]
+(55%)
+Big flare rings
+Slow charge
+Slow charge
+Fire charge
+Fast charge
+Fast charge
+Fire charge
+Slow charge
+Slow charge
+Bullet hell (slow)
+Subphase 5
+[
+edit
+]
+(27.5% /
+38.5%
+/
+44%
+/
+55%
+health)
+Big flare rings
+Fast charge
+Slow charge
+Bullet hell (slow)
+Fire charge
+Fast charge
+Slow charge
+Fire charge
+Fast charge
+Slow charge
+Bullet hell (slow)
+Subphase 6
+[
+edit
+]
+(13.8% /
+22%
+/
+27.5%
+/
+35.8%
+health)
+Big flare rings
+Fast charge
+Teleport fast charge
+Bullet hell (slow or fast)
+Fire charge
+Fast charge
+Teleport fast charge
+Fire charge
+Subphase 7
+[
+edit
+]
+(
+11%
+/
+16.5%
+health)
+Teleport fast charge
+Fast charge
+Bullet hell (slow or fast)
+v
+·
+d
+·
+e
+Guides
+:
+Boss Guides •
+Progression Guides
+Boss Guides
+Pre-Hardmode Bosses
+King Slime
+•
+Desert Scourge
+•
+Eye of Cthulhu
+•
+Crabulon
+•
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+•
+The Perforators
+•
+Queen Bee
+•
+Skeletron
+•
+The Slime God
+•
+Wall of Flesh
+Hardmode Bosses
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+Brimstone Elemental
+•
+Calamitas Clone
+•
+Leviathan and Anahita
+•
+Astrum Aureus
+•
+The Plaguebringer Goliath
+•
+Ravager
+•
+Astrum Deus
+Post-Moon Lord Bosses
+Profaned Guardians
+•
+Dragonfolly
+•
+Providence, the Profaned Goddess
+•
+Storm Weaver
+•
+Ceaseless Void
+•
+Signus, Envoy of the Devourer
+•
+Polterghast
+•
+The Old Duke
+•
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+•
+Supreme Witch, Calamitas
+Hidden Bosses
+Primordial Wyrm
+Progression Guides
+General
+Armor progression
+•
+Assembling the Codebreaker
+•
+Class setups
+•
+Mod progression
+Crafting
+Trees
+Accessories
+Eclipse Mirror
+•
+Ethereal Talisman
+•
+Nanotech
+•
+Nucleogenesis
+•
+Planebreaker's Pouch
+•
+Rampart of Deities
+Weapons
+Ark of the Cosmos
+•
+Celestus
+•
+Cosmic Immaterializer
+•
+Devil's Devastation
+•
+Exoblade
+•
+Galaxia
+•
+Heavenly Gale
+•
+Magnomaly Cannon
+•
+Photoviscerator
+•
+Rebounding Rainbow
+•
+Supernova
+•
+Vivid Clarity
+Armor
+Auric Tesla Armor
+Crafting Materials
+Core of Calamity
+•
+Life Alloy
+•
+Miracle Matter
+Challenges
+Skipping Wall of Flesh

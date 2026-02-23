@@ -1,0 +1,693 @@
+Wulfrum Acrobatics Pack
+Statistics
+Type
+Accessory
+Tooltip
+Provides a wulfrum slingshot grappling hook
+This slingshot's stats scale with your equipped hook
+If the hook has special effects, the slingshot also benefits from them
+The slingshot allows for advanced rope-swinging physics
+Hold
+▲ Up
+or
+▼ Down
+to retract or extend the slingshot's rope
+Automatically grapples nearby walls if a lethal fall is detected
+This safety feature won't activate if
+▼ Down
+is held
+8% increased movement speed
+Rarity
+Sell
+20
+Research
+1 required
+Projectile created
+Wulfrum Hook
+Sounds
+Hook Shot
+Hook Grapple
+Hook Release
+The
+Wulfrum Acrobatics Pack
+is a craftable
+Pre-Hardmode
+accessory
+. It grants the following effects while equipped:
++8% movement speed
+Transforms equipped
+hooks
+or hooks used from the inventory into a Wulfrum Hook
+The Wulfrum Hook causes the player to swing with momentum from the gravity, instead of pulling the player towards the point of contact.
+If the player is vulnerable to fall damage and is not holding
+▼ Down
+, the hook will automatically deploy if the player is about to take fall damage and a nearby wall to grapple is available.
+The player emits a moderate amount of light that shifts between blue and green.
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Notes
+3
+History
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Wulfrum Metal Scrap
+5
+Energy Core
+1
+Chain
+2
+Result
+Wulfrum Acrobatics Pack
+1
+Notes
+[
+edit
+]
+The accessory's effects will still work even if the player currently has no hook equipped or in their inventory.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Now increases max fall speed by 25%.
+Hook now properly conserves vertical momentum when releasing.
+Pressing UP or DOWN now allows for extending and retracting the hook.
+Hook length, launch speed, and reelback speed now scale based on the stats of the grappling hook the player has equipped.
+Now has special synergies with hooks that have special effects. This also changes the color of the hook.
+Anti-Gravity Hook disables gravity and increases the hook's swing speed.
+Static Hook increases the hook's extending and retracting speed.
+Squirrel Hook allows for grappling to trees.
+Hook of Dissonance teleports the player to a point slightly past the hook when grappling.
+Now uses 5 Wulfrum Metal Scraps in its recipe instead of 6. Moved Chain to the bottom of its recipe.
+Fixed desync issues with its hook in multiplayer.
+2.0.1.002
+:
+Added a 0.25-0.5 second cooldown to its hook spawn, increasing as the hook is aimed downwards.
+The player no longer gains a velocity boost by jumping out of the hook unless the player is below the hook.
+2.0.1.001
+: Introduced.
+v
+·
+d
+·
+e
+Wulfrum
+Metal Scrap
+•
+Energy Core
+Plating
+•
+Plating Wall
+•
+Lure
+•
+Furniture
+Drill
+•
+Digging Turtle
+•
+Fishing Pole
+•
+Scaffold Kit
+•
+Treasure Pinger
+Screwdriver
+•
+Blunderbuss
+•
+Prosthesis
+•
+Controller
+•
+Knife
+Armor
+•
+Acrobatics Pack
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

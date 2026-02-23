@@ -1,0 +1,741 @@
+Fortune and glory, kid.
+Expert Mode-Only Content
+: This information applies
+only
+to
+Expert Mode
+and Expert Mode worlds.
+The Amalgam
+Statistics
+Type
+Accessory
+Tooltip
+All attacks inflict a variety of debuffs, 300% increased elemental debuff damage
+Most buffs last twice as long, and persist after dying
+Taking damage confuses nearby enemies and spawns a dank creeper
+The dank creeper flies above you, exploding into several shaderain clouds
+Grants or improves the ability to dodge attacks
+After dodging, summon damage and crit chance are boosted by 10%
+'You have no idea how it's staying together'
+Expert
+Rarity
+Sell
+40
+Research
+1 required
+Projectile created
+Shade Rain
+Cooldown used
+Dodge Cooldown
+90 seconds at 50% health and 15 seconds at 5% health (When hit)
+The Amalgam
+is a craftable post-
+Moon Lord
+accessory
+and the direct upgrade to the
+Amalgamated Brain
+. It grants the following effects while equipped:
+All attacks inflict the following debuffs:
+Daybroken
+.
+Nightwither
+.
+Plague
+.
+Vermillion Flux
+.
+Crush Depth
+.
+Increased elemental debuff damage by 300%.
++100%
+potion
+buff duration and potion buffs remain active even after death.
+When the player takes damage, nearby enemies are inflicted with
+Confused
+and a
+Dank Creeper
+spawns and bursts into five shaderain clouds above the player. The resulting raindrops deal 200 /
+400
+/
+600
+damage, can pass through tiles, and do not pierce.
+Ability to
+dodge
+attacks.
+After dodging, the player is inflicted with the
+Cerebral Mindtrick
+debuff, which increases critical strike chance and summon damage by 10%.
+Dodges do not trigger if an attack deals less than 5% of the player's maximum health. Dodge cooldown depends on how much damage was dodged, ranging from 15 seconds at 5% maximum health to 90 seconds at 50% maximum health. This cooldown is shared with all other regular dodges and reflects.
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Amalgamated Brain
+1
+Ascendant Spirit Essence
+4
+Luminite Bar
+10
+Solar Fragment
+10
+Plague Cell Canister
+15
+Depth Cells
+15
+Effulgent Feather
+8
+Result
+The Amalgam
+1
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+No longer grants 15% damage, but changed shaderain base damage from 300 to 200 /
+400
+/
+600
+. Best-class scaling damage now excludes damage from rogue stealth when determining the best class.
+Now makes attacks inflict Daybroken, Nightwither, Plague, Vermillion Flux, and Crush Depth, and increases all elemental debuff damage by 300%.
+Taking damage now spawns a dank creeper that flies above the player and bursts into 5 shaderain clouds instead of randomly raining shaderain around the player, but no longer inflicts nearby enemies with Acid Venom, Astral Infection, Plague, Sulphuric Poisoning, and Irradiated. Shaderain effect no longer triggers from non-enemy damage sources such as spikes or lava.
+Now uses 10 Luminite Bars, 10 Solar Fragments, 15 Depth Cells, and 8 Effulgent Feathers in its recipe instead of 5 Cosmilite Bars, 5 Unholy Cores, 10 Mollusk Husks, and 15 Corroded Fossils. Moved Ascendant Spirit Essence below Amalgamated Brain in its recipe.
+Now uses the
+rarity instead of
+.
+Tooltip can now be expanded by holding Shift.
+2.0.4.006
+: Fixed it showing flickering buff durations when using infinite buff features from other mods.
+2.0.4.001
+:
+Dodge no longer triggers if an attack deals less than 5% of the player's max health, and now has a varying cooldown based on how much damage was dodged, ranging from 15 seconds at 5% max health to 90 seconds at 50% max health.
+Now uses Corroded Fossils in its recipe instead of Sulphuric Scales.
+Increased sell price from
+28
+to
+40
+.
+2.0.2.001
+: Now inflicts Acid Venom, Plague and Astral Infection but no longer inflicts Brimstone Flames and God Slayer Inferno to nearby enemies when damaged.
+2.0.1.002
+: Now inherits Brain of Confusion's dodge effect.
+2.0.1.001
+: Buff duration effect now affects the Plenty Satisfied, Exquisitely Stuffed, and Lucky buffs.
+1.5.1.001
+:
+Now uses 10 Mollusk Husks in its recipe.
+Now uses the
+rarity instead of
+.
+1.5.0.001
+:
+No longer inherits the effects of Fungal Clump, Leviathan Ambergris, or Void of Extinction.
+Buffed debuff duration from 1.5-5 seconds to 5-8.
+Now uses 4 Ascendant Spirit Essences, 15 Plague Cell Canisters, 15 Sulphuric Scales, and 5 Unholy Cores in its recipe instead of 1 Ascendant Spirit Essence, Fungal Clump, Leviathan Ambergris, and Void of Extinction.
+Now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+1.4.5.004
+:
+Projectile rains are now on set timers and no longer spawn randomly.
+Projectiles no longer pierce enemies.
+1.4.5.002
+: Now uses 1 Ascendant Spirit Essence in its recipe instead of 5 Phantoplasm.
+1.4.5.001
+:
+Now has a damaging aura at all times instead of only when underwater. Nerfed aura damage from 320 to 300 but it now hits twice as frequently.
+Enemies that hit the player are now inflicted with Brimstone Flames, God Slayer Inferno, Irradiated, and Sulphuric Poisoning.
+Massively increased Fungal Clump's speed, range, and aggression, and it now possesses the seawater trail instead of the player. The player can now gain underwater boosts by standing in the Fungal Clump's seawater trail.
+Brimstone fireballs are now dropped every 8 seconds instead of 10.
+1.4.3.002
+: Now has a tooltip stating it provides heat immunity in Death Mode.
+1.4.3.001
+: Fixed Fungal Clump minion not benefitting from increased all-class damage.
+1.4.2.106
+: Resprited. Previous sprite was
+1.4.2.102
+:
+Now has an internal rarity of
+.
+Buffed Fungal Clump damage from 250 to 1000, poisonous seawater damage from 500 to 2000, rain damage from 500 to 2000, and aura damage from 80 to 320.
+Increased aura size by 50%.
+Poisonous seawater no longer has any knockback, and reduced rain knockback from 3 to 1.
+Fungal Clump minion's orbs now travel further if the player is holding a summoner weapon.
+Fireballs now inflict Brimstone Flames for 2 seconds instead of 2.67.
+1.4.2.101
+: Poisonous seawater now lasts shorter and produces less dust.
+1.4.2.004
+: Fungal Clump can no longer heal off of enemies with the canGhostHeal tag set to false.
+1.4.2.001
+:
+Lava immunity is now temporary, but it now also reduces lava damage.
+Fungal Clump minion now scales with the player's summon damage.
+Rain projectiles now produce less dust.
+1.4.1.001
+: Buffed damage boost from 10% to 12%, but it no longer grants a critical strike chance boost.
+1.4.0.001
+: Nerfed damage and critical strike chance boosts from 12% to 10%.
+1.3.4.103
+:
+Now makes the player immune to Lava.
+Adjusted animation speed.
+1.3.0.001
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

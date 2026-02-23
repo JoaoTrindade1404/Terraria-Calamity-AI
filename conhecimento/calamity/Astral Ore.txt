@@ -1,0 +1,1285 @@
+Astral Ore
+Statistics
+110%
+Type
+Block
+–
+Ore
+–
+Crafting material
+Placeable
+Use time
+15
+Average
+Inflicts
+Debuff
+Astral Infection
+100% chance
+Debuff duration
+Infinite (Contact)
+Debuff tooltip
+Your flesh is melting off
+Map color
+#FF99FF ●
+Rarity
+Tile value
+900
+Sell
+36
+Research
+100 required
+Dropped by
+Entity
+Quantity
+Rate
+Astral Slime
+(Post-
+)
+8-12 /
+11-16
+100%
+Novae Slag
+(Post-
+)
+1
+11.47%
+Celestial Remains
+(Post-
+)
+1
+10.74%
+"The seal of the stars has been broken!"
+Astral Ore
+is a
+Hardmode
+ore
+that generates in the
+Astral Infection
+after the
+Wall of Flesh
+or
+Astrum Aureus
+have been defeated. However, destroying it before
+Astrum Deus
+has been defeated results in a 50% chance to drop 1
+Starblight Soot
+, and it requires a
+pickaxe
+with a pickaxe power of 110% or greater to mine. Additionally, after Astrum Deus' defeat,
+Astral Slimes
+will begin to drop Astral Ore.
+Similarly to how
+Meteorite
+inflicts
+Burning
+, Astral Ore inflicts the
+Astral Infection
+debuff
+on contact. Up to 60-70 bars can be crafted from one astral meteorite.
+Contents
+1
+Crafting
+1.1
+Used in
+2
+Notes
+3
+History
+Crafting
+[
+edit
+]
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Astral Bar
+Starblight Soot
+(3)
+Astral Ore
+(2)
+Ancient Manipulator
+Meteorite
+Astral Ore
+Chlorophyte Extractinator
+Astral Blue Dye
+(2)
+Bottled Water
+(2)
+Astral Ore
+Dye Vat
+Astral Orange Dye
+(2)
+Bottled Water
+(2)
+Astral Ore
+Astral Brick
+(10)
+Astral Ore
+Astral Stone
+Furnace
+Scoria Ore
+Astral Ore
+Shimmer Transmutation
+total: 6 row(s)
+Notes
+[
+edit
+]
+Astral Ore is immune to explosives even after Astrum Deus has been defeated.
+The
+Crystyl Crusher
+'s beam can destroy Astral Ore before Astrum Deus has been defeated.
+Prevents Meteorites from falling nearby.
+Converts nearby Meteorite Ore into Astral Ore.
+Only the initial astral meteorite impact will convert existing ore into Astral Ore, and subsequent meteor drops,
+Star Struck Water
+, and
+Astral Solution
+will not convert Pre-Hardmode ores into Astral Ore.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Decreased pickaxe power requirement from 210% to 110%.
+Now prevents Meteorites from falling nearby.
+Can now convert nearby Meteorite into Astral Ore.
+Can now be blockswapped and blown up.
+Can now be destroyed at all times instead of only after defeating Astrum Deus. Destroying it before defeating Astrum Deus has a 50% chance to drop 1 Starblight Soot.
+Can now be converted to Meteorite at the Chlorophyte Extractinator.
+2.0.5
+: Fixed an out-of-bounds error from being placed in the top-left corner of the world.
+2.0.3.006
+:
+Lighting no longer changes in brightness.
+Disabled custom tile merging behavior to prevent performance issues.
+2.0.3.002
+: Decreased pickaxe resistance from 5 to 3.
+2.0.2.001
+: Resprited it and tile. Previous sprite was
+2.0.0.003
+: Can no longer be block swapped.
+2.0.0.001
+: Fixed an issue that caused it to not receive proper shaders in Color and White lighting.
+1.4.5.004
+: Now always immune to explosives, defeating Astrum Deus will no longer allow it to be destroyed with explosives.
+1.4.3.001
+: Increased pickaxe power requirement from 200% to 210%.
+1.4.2.107
+: Should now appear above Life Crystals on the Metal Detector.
+1.4.2.105
+: Increased sell price from
+2
+to
+36
+.
+1.4.2.102
+:
+Now uses the
+rarity instead of
+.
+Increased pickaxe power requirement from 199% to 200%.
+1.4.0.002
+: Can now only be mined or blown up after defeating Astrum Deus.
+1.4.0.001
+: Resprited item. Previous sprite was
+1.3.4.101
+: Resprited item. Previous sprite was
+1.3.3.011
+: Resprited tile. Previous sprite was
+1.3.3.001
+: Resprited tile. Previous sprite was
+1.3.2.001
+:
+Now uses the
+rarity instead of
+.
+Decreased the amount of Astral Ore tiles that need to exist in the world in order to stop an astral meteor from falling by half (400 to 200 for small worlds, 600 to 300 for medium, 800 to 400 for large).
+Now emits light.
+1.2.0.002
+: Can now be placed.
+1.1.7.943
+: No longer inflicts nearby players with God Slayer Inferno.
+1.1.7.941
+: Now unable to be mined until after defeating Astrum Deus, instead of having a pickaxe requirement of 500% until after defeating Astrum Deus.
+1.1.7.901
+: Introduced.
+v
+·
+d
+·
+e
+Astral
+Ore
+•
+Bar
+Brick
+•
+Brick Wall
+•
+Pickaxe
+•
+Hamaxe
+•
+Starcore
+Blade
+•
+Pike
+•
+Blaster
+•
+Bow
+•
+Staff
+•
+Radiant Star
+Armor
+•
+Blue Dye
+•
+Flesh Dye
+•
+Orange Dye
+•
+Swirl Dye
+v
+·
+d
+·
+e
+Consumables:
+Potions
+(
+Buff Potions
+) •
+Ammunition
+•
+Materials
+(
+Drops
+•
+Ores
+•
+Bars
+) •
+Miscellaneous
+Potions
+Recovery Potions
+Aureus Cell
+•
+Bloodfin
+•
+Hadal Stew
+•
+Omega Healing
+•
+Supreme Healing
+•
+Supreme Mana
+Food
+Baguette
+•
+Barberry
+•
+Blasphemous Donut
+•
+Cometfruit
+•
+Delicious Meat
+•
+Hadal Stew
+•
+Jackfruit
+•
+Lava Chicken Broth
+•
+Lotus
+•
+Mangosteen
+•
+Salak
+•
+Shroom Bowl
+Alcohols
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fireball
+•
+Grape Beer
+•
+Manhattan
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Purple Haze
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Permanent Power-ups
+Health
+Miracle Fruit
+•
+Sacred Strawberry
+•
+Sanguine Tangerine
+•
+Tainted Cloudberry
+Mana
+Comet Shard
+•
+Enchanted Starfish
+•
+Ethereal Core
+•
+Phantom Heart
+Rage Meter
+Infernal Blood
+•
+Mushroom Plasma Root
+•
+Red Lightning Container
+Adrenaline Meter
+Ectoheart
+•
+Electrolyte Gel Pack
+•
+Starlight Fuel Cell
+Other
+Celestial Onion
+Other
+Hair Dyes
+•
+Odd Mushroom
+Buff Potions
+Offense
+Aureus Cell
+•
+Photosynthesis
+•
+Shadow
+Flasks
+Flask of Brimstone
+•
+Flask of Crumbling
+•
+Flask of Holy Flames
+Detection and Vision
+Anechoic Coating
+•
+Potion of Omniscience
+Movement
+Bounding
+•
+Calcium
+•
+Gravity Normalizer
+•
+Soaring
+Other
+Astral Injection
+•
+Ceaseless Hunger
+•
+Sulphurskin
+•
+Zen
+•
+Zerg
+Ammunition
+Arrows
+Bloodfire
+•
+Cinder
+•
+Elysian
+•
+Icicle
+•
+Sprouting
+•
+Vanquisher
+•
+Verium Bolt
+Bullets
+Bloodfire
+•
+Bubonic Round
+•
+Dryad's Tear
+•
+Flash Round
+•
+God Slayer Slug
+•
+Hailstorm
+•
+Hallow-Point Round
+•
+Holy Fire
+•
+Hyperius
+•
+Marksman Round
+•
+Mortar Round
+•
+Rubber Mortar Round
+Miscellaneous
+Astral Solution
+•
+Blood Rune
+Materials
+Crafted
+Anodized Wulfrum Metal
+•
+Ascendant Spirit Essence
+•
+Bloodstone Core
+•
+Core of Calamity
+•
+Galactica Singularity
+•
+Lab Seeking Mechanism
+•
+Miracle Matter
+•
+Sea Remains
+•
+Unholy Core
+Fished
+Aldebaran Alewife
+•
+Coastal Demonfish
+•
+Crag Bullhead
+•
+Prismatic Guppy
+•
+Procyonid Prawn
+•
+Shadowfish
+•
+Sunken Sailfish
+•
+Twinkling Pollox
+Found
+Dubious Plating
+•
+Mysterious Circuitry
+•
+Prototype Plasma Drive Core
+•
+Suspicious Scrap
+Drops
+Pre-Hardmode
+Ancient Bone Dust
+•
+Blighted Gel
+•
+Blood Orb
+•
+Energy Core
+•
+Pearl Shard
+•
+Prism Shard
+•
+Purified Gel
+•
+Stormlion Mandible
+•
+Sulphuric Scale
+•
+Wulfrum Metal Scrap
+Hardmode
+Ashes of Calamity
+•
+Aureus Cell
+•
+Corroded Fossil
+•
+Depth Cells
+•
+Essence of Eleum
+•
+Essence of Havoc
+•
+Essence of Sunlight
+•
+Grand Scale
+•
+Infected Armor Plating
+•
+Living Shard
+•
+Lumenyl
+•
+Meld Blob
+•
+Mollusk Husk
+•
+Plague Cell Canister
+•
+Solar Veil
+•
+Starblight Soot
+•
+Titan Heart
+Post-
+Moon Lord
+Armored Shell
+•
+Ashes of Annihilation
+•
+Bloodstone
+•
+Dark Plasma
+•
+Darksun Fragment
+•
+Divine Geode
+•
+Effulgent Feather
+•
+Endothermic Energy
+•
+Exo Prism
+•
+Nightmare Fuel
+•
+Necroplasm
+•
+Reaper Tooth
+•
+Ruinous Soul
+•
+Twisting Nether
+•
+Unholy Essence
+•
+Yharon Soul Fragment
+Ores and Bars
+Pre-Hardmode
+Ores
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Bars
+Aerialite Bar
+Hardmode
+Ores
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Bars
+Astral Bar
+•
+Cryonic Bar
+•
+Life Alloy
+•
+Meld Construct
+•
+Perennial Bar
+•
+Scoria Bar
+Post-
+Moon Lord
+Ores
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Bars
+Auric Bar
+•
+Cosmilite Bar
+•
+Miracle Matter
+•
+Shadowspec Bar
+•
+Uelibloom Bar
+Miscellaneous
+Summoning
+Boss
+Abombination
+•
+Ashes of Calamity
+•
+Astral Chunk
+•
+Blessed Phoenix Egg
+•
+Bloody Worm Food
+•
+Ceremonial Urn
+•
+Charred Idol
+•
+Cosmic Worm
+•
+Cryo Key
+•
+Death Whistle
+•
+Decapodita Sprout
+•
+Desert Medallion
+•
+Eidolon Tablet
+•
+Exotic Pheromones
+•
+Eye of Desolation
+•
+Mark of Providence
+•
+Naiad's Warhorn
+•
+Necroplasmic Beacon
+•
+NO
+•
+Overloaded Sludge
+•
+Portabulb
+•
+Profaned Core
+•
+Profaned Shard
+•
+Sandstorm's Core
+•
+Seafood
+•
+Starcore
+•
+Teratoma
+•
+Titan Heart
+Event
+Arid Artifact
+•
+Caustic Tear
+•
+Martian Distress Remote
+•
+Terminus
+•
+Torrential Tear
+Other
+Super Dummy
+Grab bags
+Abyssal Treasure
+•
+Crates
+(
+Astral
+•
+Brimstone
+•
+Eutrophic
+•
+Hydrothermal
+•
+Monolith
+•
+Prism
+•
+Slag
+•
+Sulphurous
+) •
+Fish of Flight
+•
+Fleshy Geode
+•
+Glimmering Gemfish
+•
+Gorecodile
+•
+Necromantic Geode
+•
+Starter Bag
+•
+Stuffed Fish
+•
+Sulphuric Treasure
+•
+Treasure Bag
+Bait
+Arcturus Astroidean
+•
+Baby Ghost Bell
+•
+Bloodworm
+•
+Grand Marquis Bait
+•
+Sea Minnow
+•
+Twinkler
+Fishing Drops
+Charred Lasher
+•
+Greenwave Loach
+Seeds
+Astral Grass Seeds
+•
+Cinder Blossom Seeds
+•
+Small Spine
+Other
+Coldheart Icicle
+•
+Draedon's Logs
+•
+Draedon Power Cell
+•
+Lore items
+•
+Schematics
+•
+Wulfrum Digging Turtle
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

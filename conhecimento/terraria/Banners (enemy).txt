@@ -1,0 +1,3300 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Banners (enemy)
+.
+Banners
+Statistics
+Type
+Furniture
+Placeable
+✔️
+(1 wide × 3 high)
+Use time
+15
+(Very fast)
+Tooltip
+Nearby players get a bonus against:
+<enemy name>
+Rarity
+01*
+Sell
+2
+SC
+Research
+1 required
+Grants
+Buff
+Buff
+Banner
+Buff tooltip
+Increased damage and defense from the following:
+<enemy name(s)>
+Duration
+Infinite while in vicinity
+Internal
+Tile ID
+:
+91
+Internal
+Buff ID
+:
+147
+This article is about functional enemy-dropped banners. For decorative banners, see
+Banners (decorative)
+.
+Enemy banners
+are functional
+furniture
+items that can be placed on the underside of
+blocks
+and
+platforms
+. They are dropped by most
+enemies
+and a few
+critters
+.
+When placed, enemy banners provide a
+Banner
+buff
+to any players standing within a rectangular area of 170×125
+[
+1
+]
+tiles centered on the banner. The buff grants players +50%/
++100%
+damage inflicted with all damage to the corresponding enemy and −25%/
+−50%
+damage taken from attacks by the enemy. The banners of
+Old One's Army
+enemies will apply a weaker banner buff to the respective enemy, granting the players +10%/
++20%
+damage inflicted and −8.33% /
+−16.67%
+damage taken.
+[
+2
+]
+Multiple banners of the same type will not grant stacked buffs. Multiple different banner types in the vicinity will, however, all take effect and consolidate into a single buff icon.
+An enemy banner will automatically appear in the player's banners window upon reaching a certain kill count (50 by default) of that enemy in a given world. After a banner has appeared in the player's banners window, it can be taken out of it, but cannot be placed back inside, similarly to how items cannot be placed inside the crafting window. Additionally, a status message saying
+"
+<Player name> has defeated the n-th <enemy name>!
+"
+appears, with
+n
+being the respective multiple of 50 by default. Not all enemy banners require 50 kills to obtain;
+see
+below
+for a list of exceptions.
+There are a total of 283 obtainable enemy banners: 113 in
+pre-Hardmode
+, 170 in
+Hardmode
+. Out of these, 118 belong to
+event
+enemies (28 in pre-Hardmode and 90 in Hardmode). In addition, there are 6
+unobtainable
+enemy banners.
+Contents
+1
+Slimes
+2
+Environments
+2.1
+Surface
+2.2
+Cavern
+2.3
+Granite Cave
+2.4
+Marble Cave
+2.5
+Spider Nest
+2.6
+Glowing Mushroom biome
+2.7
+Snow biome
+2.8
+Jungle
+2.9
+Desert
+2.10
+Underworld
+2.11
+Dungeon
+2.12
+Corruption
+2.13
+Crimson
+2.14
+Hallow
+2.15
+Meteorite
+3
+Events
+3.1
+Rain/Blizzard
+3.2
+Windy Day
+3.3
+Blood Moon
+3.4
+Goblin Army
+3.5
+Sandstorm
+3.6
+Halloween
+3.7
+Pirate Invasion
+3.8
+Solar Eclipse
+3.9
+Frost Legion
+3.10
+Pumpkin Moon
+3.11
+Frost Moon
+3.12
+Martian Madness
+3.13
+Lunar Events
+3.14
+Old One's Army
+4
+Banners with non-default kill count
+5
+Unobtainable
+6
+Crafting
+6.1
+Recipes
+7
+Banner effect calculation
+8
+Notes
+9
+Trivia
+10
+History
+11
+References
+Slimes
+[
+edit
+]
+Blue Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 1683
+Green Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2928
+Purple Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2964
+Pinky Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2960
+Umbrella Slime Banner
+Internal
+Item ID
+: 1690
+Red Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2968
+Yellow Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2992
+Black Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2899
+Mother Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2955
+Jungle Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2940
+Spiked Jungle Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2981
+Ice Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2935
+Spiked Ice Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2980
+Sand Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3593
+Lava Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2944
+Dungeon Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2916
+Shimmer Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5352
+Hardmode
+Toxic Sludge Banner
+Internal
+Item ID
+: 1689
+Corrupt Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2908
+Slimer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2976
+Crimslime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2910
+Gastropod Banner
+Internal
+Item ID
+: 1651
+Illuminant Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2938
+Rainbow Slime Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2966
+Environments
+[
+edit
+]
+Surface
+[
+edit
+]
+Bird Banner
+Internal
+Item ID
+: 1622
+Bunny Banner
+Internal
+Item ID
+: 1628
+Goldfish Banner
+Internal
+Item ID
+: 1657
+Zombie Banner
+Internal
+Item ID
+: 1701
+Demon Eye Banner
+Internal
+Item ID
+: 1639
+Goblin Scout Banner
+Internal
+Item ID
+: 1655
+Gnome Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4688
+Harpy Banner
+Internal
+Item ID
+: 1658
+Ocean
+Crab Banner
+Internal
+Item ID
+: 1634
+Pink Jellyfish Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3447
+Shark Banner
+Internal
+Item ID
+: 1680
+Sea Snail Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3594
+Squid Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2983
+Hardmode
+Wraith Banner
+Internal
+Item ID
+: 1699
+Possessed Armor Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2962
+Wandering Eye Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4977
+Werewolf Banner
+Internal
+Item ID
+: 1695
+Wyvern Banner
+Internal
+Item ID
+: 1700
+Orca Banner
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 5651
+Cavern
+[
+edit
+]
+Skeleton Banner
+Internal
+Item ID
+: 1681
+Cave Bat Banner
+Internal
+Item ID
+: 1621
+Blue Jellyfish Banner
+Internal
+Item ID
+: 1665
+Worm Banner
+Internal
+Item ID
+: 1698
+Cochineal Beetle Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2906
+Crawdad Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3393
+Giant Shelly Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3392
+Salamander Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3391
+Undead Miner Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2987
+Nymph Banner
+Internal
+Item ID
+: 1694
+Tim Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2986
+Hardmode
+Armored Skeleton Banner
+Internal
+Item ID
+: 1620
+Giant Bat Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2923
+Green Jellyfish Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3448
+Skeleton Archer Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2973
+Angler Fish Banner
+Internal
+Item ID
+: 1615
+Mimic Banner
+Internal
+Item ID
+: 1630
+Rock Golem Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4965
+Rune Wizard Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2969
+Granite Cave
+[
+edit
+]
+Granite Elemental Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3407
+Granite Golem Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3408
+Marble Cave
+[
+edit
+]
+Hoplite Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3406
+Hardmode
+Medusa Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3405
+Spider Nest
+[
+edit
+]
+Wall Creeper Banner
+Internal
+Item ID
+: 1685
+Hardmode
+Black Recluse Banner
+Internal
+Item ID
+: 1623
+Glowing Mushroom biome
+[
+edit
+]
+Spore Bat Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4968
+Spore Skeleton Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4967
+Spore Zombie Banner
+Internal
+Item ID
+: 1686
+Anomura Fungus Banner
+Internal
+Item ID
+: 1617
+Mushi Ladybug Banner
+Internal
+Item ID
+: 1672
+Fungi Bulb Banner
+Internal
+Item ID
+: 1649
+Hardmode
+Fungo Fish Banner
+Internal
+Item ID
+: 1650
+Snow biome
+[
+edit
+]
+Penguin Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2959
+Frozen Zombie Banner
+Internal
+Item ID
+: 1643
+Ice Bat Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2933
+Snow Flinx Banner
+Internal
+Item ID
+: 1684
+Undead Viking Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2988
+Cyan Beetle Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2912
+Hardmode
+Wolf Banner
+Internal
+Item ID
+: 1696
+Ice Elemental Banner
+Internal
+Item ID
+: 1662
+Ice Tortoise Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3452
+Icy Merman Banner
+Internal
+Item ID
+: 1663
+Armored Viking Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2898
+Pigron Banner
+Internal
+Item ID
+: 1674
+Jungle
+[
+edit
+]
+Jungle Bat Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2939
+Snatcher Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2977
+Piranha Banner
+Internal
+Item ID
+: 1675
+Hornet Banner
+Internal
+Item ID
+: 1661
+Man Eater Banner
+Internal
+Item ID
+: 1668
+Lac Beetle Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2942
+Doctor Bones Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2915
+Hardmode
+Derpling Banner
+Internal
+Item ID
+: 1640
+Giant Flying Fox Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2925
+Giant Tortoise Banner
+Internal
+Item ID
+: 1688
+Angry Trapper Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2897
+Arapaima Banner
+Internal
+Item ID
+: 1619
+Moss Hornet Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4976
+Jungle Creeper Banner
+Internal
+Item ID
+: 1666
+Moth Banner
+Internal
+Item ID
+: 1670
+Temple
+Lihzahrd Banner
+Internal
+Item ID
+: 1667
+Flying Snake Banner
+Internal
+Item ID
+: 1647
+Desert
+[
+edit
+]
+Vulture Banner
+Internal
+Item ID
+: 1693
+Antlion Banner
+Internal
+Item ID
+: 1618
+Antlion Larva Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4969
+Antlion Charger Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3414
+Antlion Swarmer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3413
+Tomb Crawler Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3411
+Hardmode
+Mummy Banner
+Internal
+Item ID
+: 1671
+Basilisk Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3418
+Ghoul Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3415
+Lamia Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3416
+Sand Poacher Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3419
+Dune Splicer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3412
+Desert Spirit Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3417
+Underworld
+[
+edit
+]
+Hellbat Banner
+Internal
+Item ID
+: 1659
+Fire Imp Banner
+Internal
+Item ID
+: 1664
+Demon Banner
+Internal
+Item ID
+: 1638
+Bone Serpent Banner
+Internal
+Item ID
+: 1627
+Hardmode
+Lava Bat Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2943
+Red Devil Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3446
+Dungeon
+[
+edit
+]
+Angry Bones Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3451
+Dark Caster Banner
+Internal
+Item ID
+: 1682
+Librarian Skeleton Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5672
+Cursed Skull Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2911
+Water Bolt Mimic Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5673
+Hardmode
+Blue Armored Bones Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2900
+Rusty Armored Bones Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2970
+Hell Armored Bones Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2930
+Necromancer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2956
+Ragged Caster Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2965
+Diabolist Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2914
+Skeleton Commando Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2974
+Skeleton Sniper Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2975
+Tactical Skeleton Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2984
+Bone Lee Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2904
+Dungeon Spirit Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2917
+Giant Cursed Skull Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2924
+Paladin Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2958
+Corruption
+[
+edit
+]
+Eater of Souls Banner
+Internal
+Item ID
+: 1641
+Devourer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2913
+Hardmode
+Corruptor Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2909
+Clinger Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2905
+World Feeder Banner
+Internal
+Item ID
+: 1697
+Cursed Hammer Banner
+Internal
+Item ID
+: 1637
+Corrupt Mimic Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4973
+Dark Mummy Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3449
+Crimson
+[
+edit
+]
+Crimera Banner
+Internal
+Item ID
+: 1635
+Face Monster Banner
+Internal
+Item ID
+: 1644
+Blood Crawler Banner
+Internal
+Item ID
+: 1626
+Hardmode
+Herpling Banner
+Internal
+Item ID
+: 1660
+Blood Feeder Banner
+Internal
+Item ID
+: 1624
+Blood Jelly Banner
+Internal
+Item ID
+: 1625
+Floaty Gross Banner
+Internal
+Item ID
+: 1645
+Ichor Sticker Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2936
+Crimson Axe Banner
+Internal
+Item ID
+: 1636
+Crimson Mimic Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4974
+Blood Mummy Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4966
+Hallow
+[
+edit
+]
+Pixie Banner
+Internal
+Item ID
+: 1677
+Unicorn Banner
+Internal
+Item ID
+: 1691
+Illuminant Bat Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2937
+Chaos Elemental Banner
+Internal
+Item ID
+: 1629
+Enchanted Sword Banner
+Internal
+Item ID
+: 1642
+Hallowed Mimic Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4975
+Light Mummy Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3450
+Meteorite
+[
+edit
+]
+Meteor Head Banner
+Internal
+Item ID
+: 1669
+Events
+[
+edit
+]
+Rain/Blizzard
+[
+edit
+]
+Flying Fish Banner
+Internal
+Item ID
+: 1646
+Raincoat Zombie Banner
+Internal
+Item ID
+: 1678
+Hardmode
+Angry Nimbus Banner
+Internal
+Item ID
+: 1616
+Ice Golem Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2934
+Windy Day
+[
+edit
+]
+Angry Dandelion Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4687
+Blood Moon
+[
+edit
+]
+Blood Zombie Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3409
+Drippler Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3410
+Corrupt Bunny Banner
+Internal
+Item ID
+: 1632
+Corrupt Goldfish Banner
+Internal
+Item ID
+: 1633
+Corrupt Penguin Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2907
+Vicious Bunny Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4970
+Vicious Goldfish Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4971
+Vicious Penguin Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4972
+The Groom Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2985
+The Bride Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4541
+Wandering Eye Fish Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4543
+Zombie Merman Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4542
+Hardmode
+Clown Banner
+Internal
+Item ID
+: 1631
+Blood Eel Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4545
+Hemogoblin Shark Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4546
+Blood Squid Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4544
+Dreadnautilus Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4602
+Goblin Army
+[
+edit
+]
+Goblin Peon Banner
+Internal
+Item ID
+: 1654
+Goblin Thief Banner
+Internal
+Item ID
+: 1652
+Goblin Warrior Banner
+Internal
+Item ID
+: 1656
+Goblin Archer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2927
+Goblin Sorcerer Banner
+Internal
+Item ID
+: 1653
+Hardmode
+Goblin Warlock Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3390
+Sandstorm
+[
+edit
+]
+Angry Tumbler Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3793
+Hardmode
+Sand Shark Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3789
+Bone Biter Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3790
+Flesh Reaver Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3791
+Crystal Thresher Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3792
+Sand Elemental Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3780
+Halloween
+[
+edit
+]
+Raven Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2967
+Ghost Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2922
+Hardmode
+Hoppin' Jack Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2932
+Pirate Invasion
+[
+edit
+]
+Parrot Banner
+Internal
+Item ID
+: 1673
+Pirate Deckhand Banner
+Internal
+Item ID
+: 1676
+Pirate Corsair Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 3443
+Pirate Deadeye Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 3442
+Pirate Crossbower Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 3444
+Pirate Captain Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 3441
+Solar Eclipse
+[
+edit
+]
+Frankenstein Banner
+Internal
+Item ID
+: 1648
+Swamp Thing Banner
+Internal
+Item ID
+: 1687
+The Possessed Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3399
+Creature from the Deep Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3395
+Fritz Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3394
+Vampire Banner
+Internal
+Item ID
+: 1692
+Eyezor Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2920
+Reaper Banner
+Internal
+Item ID
+: 1679
+Butcher Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3400
+Deadly Sphere Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3402
+Dr. Man Fly Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3396
+Psycho Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3401
+Nailhead Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3403
+Mothron Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3397
+Frost Legion
+[
+edit
+]
+Mister Stabby Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2954
+Snow Balla Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2978
+Snowman Gangsta Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2979
+Pumpkin Moon
+[
+edit
+]
+Scarecrow Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2971
+Splinterling Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2982
+Hellhound Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2931
+Poltergeist Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2961
+Headless Horseman Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2929
+Frost Moon
+[
+edit
+]
+Zombie Elf Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2994
+Gingerbread Man Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2926
+Elf Archer Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2918
+Nutcracker Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2957
+Flocko Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2921
+Elf Copter Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2919
+Krampus Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2941
+Yeti Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2993
+Present Mimic Banner
+(Desktop, Console, Mobile and 3DS versions)
+Internal
+Item ID
+: 2963
+Martian Madness
+[
+edit
+]
+Martian Gray Grunt Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2949
+Martian Ray Gunner Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2951
+Martian Brain Scrambler Banner
+Internal
+Item ID
+: 2945
+Martian Scutlix Gunner Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2952
+Scutlix Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2972
+Martian Gigazapper Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2948
+Martian Officer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2950
+Martian Engineer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2947
+Martian Tesla Turret Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2953
+Martian Drone Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2946
+Martian Walker Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3445
+Lunar Events
+[
+edit
+]
+Blue Cultist Archer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2901
+Lunatic Devotee Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2902
+Corite Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3426
+Crawltipede Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3428
+Drakomire Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3430
+Drakomire Rider Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3429
+Selenian Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3431
+Sroller Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3427
+Alien Larva Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3436
+Alien Hornet Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3438
+Alien Queen Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3437
+Storm Diver Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3440
+Vortexian Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3439
+Brain Suckler Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3433
+Evolution Beast Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3435
+Nebula Floater Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3434
+Predictor Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3432
+Flow Invader Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3422
+Milkyway Weaver Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3421
+Mini Star Cell Banner
+Internal
+Item ID
+: 3424
+Star Cell Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3425
+Stargazer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3420
+Twinkle Popper Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3423
+Old One's Army
+[
+edit
+]
+Etherian Goblin Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3838
+Etherian Goblin Bomber Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3837
+Etherian Javelin Thrower Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3845
+Etherian Wyvern Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3844
+Old One's Skeleton Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3839
+Hardmode
+Kobold Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3842
+Drakin Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3840
+Kobold Glider Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3841
+Wither Beast Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3843
+Etherian Lightning Bug Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3846
+Banners with non-default kill count
+[
+edit
+]
+By default, a banner is obtained upon defeating a specific enemy 50 times (or for every 50 afterward). For the following banners, this kill count requirement is different:
+[
+3
+]
+Banner
+Kill count
+Blood Eel Banner
+25
+Blue Cultist Archer Banner
+25
+Clown Banner
+25
+Corrupt Mimic Banner
+25
+Crimson Mimic Banner
+25
+Devourer Banner
+25
+Doctor Bones Banner
+10
+Drakin Banner
+100
+Dreadnautilus Banner
+10
+Etherian Goblin Banner
+1000
+Etherian Goblin Bomber Banner
+500
+Etherian Javelin Thrower Banner
+200
+Etherian Wyvern Banner
+200
+Gnome Banner
+25
+Goblin Warlock Banner
+25
+Hallowed Mimic Banner
+25
+Hellhound Banner
+100
+Hemogoblin Shark Banner
+25
+Ice Golem Banner
+25
+Kobold Banner
+200
+Kobold Glider Banner
+100
+Lunatic Devotee Banner
+25
+Moth Banner
+25
+Mothron Banner
+25
+Nailhead Banner
+25
+Nymph Banner
+25
+Old One's Skeleton Banner
+150
+Paladin Banner
+25
+Pinky Banner
+25
+Pirate Captain Banner
+25
+Poltergeist Banner
+100
+Rune Wizard Banner
+10
+Sand Elemental Banner
+25
+Scarecrow Banner
+150
+Splinterling Banner
+150
+The Bride Banner
+10
+The Groom Banner
+10
+Tim Banner
+10
+Wandering Eye Fish Banner
+25
+Zombie Elf Banner
+100
+Zombie Merman Banner
+25
+Unobtainable
+[
+edit
+]
+Unobtainable
+The item(s) or effects described
+in this section
+exist as functional game items, but cannot be acquired through normal gameplay.
+Blue Cultist Fighter Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2903
+White Cultist Archer Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2989
+White Cultist Caster Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2990
+White Cultist Fighter Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2991
+Poisonous Spore Banner
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3404
+Severed Hand Banner
+Internal
+Item ID
+: 3398
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Crawdad Banner
+(Desktop, Console and Mobile versions)
+Salamander Banner
+(Desktop, Console and Mobile versions)
+Giant Shelly Banner
+(Desktop, Console and Mobile versions)
+Loom
+and
+Ecto Mist
+(Desktop, Console and Mobile versions)
+Giant Shelly Banner
+(Desktop, Console and Mobile versions)
+Salamander Banner
+(Desktop, Console and Mobile versions)
+Crawdad Banner
+(Desktop, Console and Mobile versions)
+Salamander Banner
+(Desktop, Console and Mobile versions)
+Giant Shelly Banner
+(Desktop, Console and Mobile versions)
+Crawdad Banner
+(Desktop, Console and Mobile versions)
+Banner effect calculation
+[
+edit
+]
+Main article:
+Damage § Calculation
+When dealing damage to enemies, banners apply their damage increase on base damage,
+before
+being reduced by
+defense
+and doubled by critical strike.
+[
+4
+]
+When taking damage from enemies, banners also apply their damage reduce on base damage
+before
+being reduced by defense and
+damage reduction
+effects.
+[
+5
+]
+As a result, the effect of banners is usually more significant than other damage increase/decrease effects, especially in Expert Mode where banners are more effective.
+The following table shows some examples about banner effect.
+Damage dealt by player
+Weapon
+Target
+Without banner
+With banner
+Classic
+Expert
+Gold Broadsword
+15 damage
+Zombie
+6 defense
+12
+⌊15 − 6 ÷ 2⌋
+19
+⌊15 × 1.5 − 6 ÷ 2⌋
+27
+⌊15 × 2 − 6 ÷ 2⌋
+Chaos Elemental
+30 defense
+1
+(0)
+⌊15 − 30 ÷ 2⌋
+7
+⌊15 × 1.5 − 30 ÷ 2⌋
+15
+⌊15 × 2 − 30 ÷ 2⌋
+Etherian Lightning Bug
+36 defense
+1
+(−3)
+⌊15 − 36 ÷ 2⌋
+1
+(−2)
+⌊15 × 1.1 − 36 ÷ 2⌋
+1
+(0)
+⌊15 × 1.2 − 36 ÷ 2⌋
+Meowmere
+200 damage
+Zombie
+6 defense
+197
+⌊200 − 6 ÷ 2⌋
+297
+⌊200 × 1.5 − 6 ÷ 2⌋
+397
+⌊200 × 2 − 6 ÷ 2⌋
+Chaos Elemental
+30 defense
+185
+⌊200 − 30 ÷ 2⌋
+285
+⌊200 × 1.5 − 30 ÷ 2⌋
+385
+⌊200 × 2 − 30 ÷ 2⌋
+Etherian Lightning Bug
+36 defense
+182
+⌊200 − 36 ÷ 2⌋
+202
+⌊200 × 1.1 − 36 ÷ 2⌋
+222
+⌊200 × 1.2 − 36 ÷ 2⌋
+Damage taken by player
+Player defense
+Enemy
+Without banner
+With banner
+Classic
+Expert
+Master
+Classic
+Expert
+Master
+25
+Angry Trapper
+100
+/
+200
+/
+300
+damage
+87
+⌊100 − 25 × 0.5⌋
+181
+⌊200 − 25 × 0.75⌋
+275
+⌊300 − 25 × 1⌋
+62
+⌊100× 0.75 − 25 × 0.5⌋
+81
+⌊200× 0.5 − 25 × 0.75⌋
+125
+⌊300× 0.5 − 25 × 1⌋
+Etherian Wyvern (T2)
+75
+/
+150
+/
+225
+damage
+62
+⌊75 − 25 × 0.5⌋
+131
+⌊150 − 25 × 0.75⌋
+200
+⌊225 − 25 × 1⌋
+56
+⌊75× 11/12 − 25 × 0.5⌋
+106
+⌊150× 5/6 − 25 × 0.75⌋
+162
+⌊225× 5/6 − 25 × 1⌋
+100
+Angry Trapper
+100
+/
+200
+/
+300
+damage
+50
+⌊100 − 100 × 0.5⌋
+125
+⌊200 − 100 × 0.75⌋
+200
+⌊300 − 100 × 1⌋
+25
+⌊100× 0.75 − 100 × 0.5⌋
+25
+⌊200× 0.5 − 100 × 0.75⌋
+50
+⌊300× 0.5 − 100 × 1⌋
+Etherian Wyvern (T2)
+75
+/
+150
+/
+225
+damage
+25
+⌊75 − 100 × 0.5⌋
+75
+⌊150 − 100 × 0.75⌋
+125
+⌊225 − 100 × 1⌋
+18
+⌊75× 11/12 − 100 × 0.5⌋
+50
+⌊150× 5/6 − 100 × 0.75⌋
+87
+⌊225× 5/6 − 100 × 1⌋
+Notes
+[
+edit
+]
+Bosses
+do not have banners, but
+trophies
+instead. These do
+not
+grant any buffs, however.
+If an
+NPC
+lands the killing blow on an enemy that would have dropped a banner, the last player to hit the enemy receives the banner.
+The effective range of the buffs from banners is based on the center of the player's view, not where the player is positioned. This can be proven by using
+Binoculars
+or a
+gun
+equipped with the
+Sniper Scope
+or its upgrades.
+Trivia
+[
+edit
+]
+Each banner may be placed in a right- or left-facing orientation, but this is decided by which tile column in the world the banner is placed. Placing it one block to the left or right will flip the orientation.
+The left half of the Nymph Banner depicts the
+Lost Girl
+, while the right half is the actual
+Nymph
+enemy.
+The Nymph Banner's internal name is misspelled as
+NypmhBanner
+.
+[
+6
+]
+Diggers
+share the same banner and kill count with their pre-Hardmode counterparts, the
+Giant Worms
+.
+The
+Tortured Soul
+does not have a banner.
+The
+Maggot Zombie
+does not have its own banner; however, the
+Zombie
+Banner does offer a buff against it.
+The Hoplite and Medusa Banners are the only banners that do not show a picture of the enemy. Instead, each resembles dark green banners with golden Greek patterns, with the Hoplite and Medusa Banners having a picture of a helm and snake on them respectively.
+The
+Bunny
+,
+Bird
+,
+Goldfish
+, and
+Penguin
+are the only four
+critters
+that have banners of themselves. The four banners still give a buff on attack and defense against the aforementioned critters, even though they cannot actually harm the player.
+While the
+player
+has no banner, the
+Nurse
+will muse about a hypothetical "player banner" if spoken to while the player has died at least 25 and less than 100 times (outside of
+PvP
+): "
+The monsters of <world name> have slain you <number of non-PvP deaths> times already? I wonder which one picked up your banner...
+"
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Added a special Banner Menu. Whenever you gain a banner it is no longer placed directly into your
+inventory
+but stored in this menu, where you can retrieve it at will. This does not affect any previously earned banners.
+Added banners for Librarian Skeleton, Orca, and Water Bolt Mimic.
+Resprited many banners.
+Renamed Martian Brainscrambler Banner to Martian Brain Scrambler Banner to match the NPC.
+Desktop 1.4.4.6
+: Goblin Summoner Banner renamed to Goblin Warlock Banner.
+Desktop 1.4.4
+:
+Added banner for Shimmer Slime.
+Reduced the required kill count for the Old One's Skeleton Banner from 200 to 150.
+Increased the required kill count for the Splinterling Banner from 100 to 150.
+Changed the required kill count for the following enemies' banners from the default 50: Hellhound (100), Poltergeist (100), The Groom (10), The Bride (10), Rune Wizard (10), Tim (10), Doctor Bones (10), Dreadnautilus (10), Zombie Merman (25), Wandering Eye Fish (25), Hemogoblin Shark (25), Blood Eel (25), Blue Cultist Archer (25), Lunatic Devotee (25), Clown (25), Devourer (25), Gnome (25), Goblin Warlock (25), Corrupt Mimic (25), Crimson Mimic (25), Hallowed Mimic (25), Ice Golem (25), Moth (25), Nymph (25), Paladin (25), Pinky (25), Pirate Captain (25), Sand Elemental (25), Mothron (25), Nailhead (25).
+Old One's Army banners now apply the Banner buff to their respective enemies, though it is much weaker than the normal Banner buff. Previously, they were purely decorative.
+Made Mini Star Cell Banner obtainable.
+Any 2 of Salamander/Shelly/Crawdad trio's banners can be used to craft the banner of the missing member of the trio.
+Desktop 1.4.2
+: Now give increased protection against enemy projectiles; previously, they only applied to contact damage.
+Desktop 1.4.0.4
+: Fixed a bug where the Lunatic Devotee Banner did not have a
+research value
+.
+Desktop 1.4.0.1
+:
+Increased the required kill count for the following enemies' banners from the default 50: Scarecrow (200), Splinterling (100), Zombie Elf (100).
+Renamed the Blue Cultist Caster banner to Lunatic Devotee and made it obtainable.
+Added banners for The Bride, Moss Hornet, Wandering Eye, Vicious Bunny, Vicious Goldfish, Vicious Penguin, Corrupt Mimic, Crimson Mimic, and Hallowed Mimic.
+Thirteen new banners added for new enemies.
+Desktop 1.3.5
+:
+Updated sprites for Ice Bat, Lava Bat, and Giant Flying Fox banners. Previous sprites were
+,
+, and
+respectively.
+Fixed inconsistent naming for Sand Poacher and Granite Golem banners.
+Desktop 1.3.4
+: Ten new banners added with the
+Old One's Army
+event.
+Desktop 1.3.3
+: Added six new banners with the
+Sandstorm
+event.
+Desktop 1.3.1
+: Fixed Crawltipede Banner not being obtainable.
+Desktop 1.3.0.5
+: Renamed the following banners: Bat to Cave Bat, Jellyfish to Blue Jellyfish, Pirate to Pirate Deckhand, Tortoise to Giant Tortoise, Martian Raygunner to Martian Ray Gunner, Stardust Soldier to Stargazer, Solar Solenian to Selenian, Nebula Soldier to Predictor, Nebula Headcrab to Brain Suckler, Nebula Beast to Evolution Beast, Vortex Soldier to Vortexian, and Vortex Rifleman to Storm Diver.
+Desktop 1.3.0.4
+:
+Banners are now given to the player landing the last hit on the enemy instead of the nearest player.
+Skeleton Mage Banner and Spider Banner have been renamed to accurately reflect against which enemies they will buff players in combat. (Now named Dark Caster Banner and Wall Creeper Banner.)
+Enemies should no longer count towards tally counters / banners if no player has touched them before they died (i.e. random enemy deaths by lava pool no longer count).
+Fixed banners not applying to melee hits (swords, flails, axes, pickaxes, etc)
+Fixed certain banners turning into other banners when placed in multiplayer.
+Fixed the Goblin Archer and a large multitude of variation NPCs not dropping their banners / counting tally.
+Desktop 1.3.0.1
+:
+Banners are no longer dropped with a 0.5% chance, but instead drop every 50th kill of an enemy. The banner is then placed into the inventory of the player that killed it without the need to pick it up. (Unless the player's inventory is full, in which case it drops the banner on the floor.)
+Enemy Banners now empower players nearby when facing the same enemy displayed on the banner. Players get increased damage and defense.
+Added many new banners including
+Lava Bat Banner
+,
+Jungle Bat Banner
+,
+Lava Slime Banner
+and many more.
+Desktop 1.2.0.3
+: Introduced 87 new banners, each dropped by enemies.
+Console version
+Console 1.02
+: Added 10 new banners, each dropped by console/mobile-exclusive enemies.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+ScanTiles()
+in
+Terraria.SceneMetrics.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, struct
+BannerEffect
+in
+Terraria.ID.ItemID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, field
+Sets.KillsToBanner
+in
+Terraria.ID.ItemID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+ApplyDamageToNPC()
+in
+Terraria.Player.cs
+,
+ProcessHitAgainstNPC()
+in
+Terraria.Player.cs
+, and
+Damage()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+Update_NPCCollision()
+in
+Terraria.Player.cs
+and
+Damage()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, constant
+NypmhBanner
+in
+Terraria.ID.ItemID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Placed Buff Items
+Click-For-Buff
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Area Effect
+Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Garden Gnome
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Sunflower
+Touch
+Honey
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other
+View or edit this template
+Status Effects:
+Buffs
+Debuffs
+Buffs
+Regeneration
+Cozy Fire
+Heart Lamp
+Hearty Meal
+(Desktop, Console and Mobile versions)
+Honey
+Life Drain
+(Desktop, Console and Mobile versions)
+Life Nebula
+(Desktop, Console and Mobile versions)
+Mana Nebula
+(Desktop, Console and Mobile versions)
+Mana Regeneration
+Rapid Healing
+Regeneration
+Star in a Bottle
+Attack
+A Nice Buff
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Ammo Reservation
+Archery
+Ballista Panic!
+(Desktop, Console and Mobile versions)
+Banner
+Battle
+Beetle Might
+Bewitched
+(Desktop, Console and Mobile versions)
+Clairvoyance
+Damage Nebula
+(Desktop, Console and Mobile versions)
+Durendal's Blessing
+(Desktop, Console and Mobile versions)
+Harvest Time
+(Desktop, Console and Mobile versions)
+Jungle's Fury
+(Desktop, Console and Mobile versions)
+Leaf Crystal
+Magic Power
+Rage
+Sharpened
+(Desktop, Console and Mobile versions)
+Solar Blaze
+(Desktop, Console and Mobile versions)
+Strategist
+(Desktop, Console and Mobile versions)
+Striking Moment
+(Desktop, Console and Mobile versions)
+Summoning
+Thorns
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Werewolf
+Defense
+Beetle Endurance
+Calm
+Drunk
+Endurance
+Happy!
+(Desktop, Console and Mobile versions)
+Heartreach
+Holy Protection
+(Desktop, Console and Mobile versions)
+Ice Barrier
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Paladin's Shield
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Dodge
+(Old-gen console and 3DS versions)
+Stardust Guardian
+(Desktop, Console and Mobile versions)
+The Bast Defense
+(Desktop, Console and Mobile versions)
+Titanium Barrier
+(Desktop, Console and Mobile versions)
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Exploration
+and Movement
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Featherfall
+Flipper
+Gills
+Gravitation
+Hunter
+Merfolk
+Night Owl
+Obsidian Skin
+Panic!
+Shine
+Spelunker
+Swiftness
+Water Walking
+Flasks
+Confetti
+Cursed Flames
+Fire
+Gold
+Ichor
+Nanites
+Poison
+Venom
+Summoning
+Pets
+Alien Skater
+(Desktop, Console and Mobile versions)
+Baby Dinosaur
+Baby Eater
+Baby Grinch
+Baby Hornet
+Baby Imp
+(Desktop, Console and Mobile versions)
+Baby Ogre
+(Desktop, Console and Mobile versions)
+Baby Penguin
+Baby Red Panda
+(Desktop, Console and Mobile versions)
+Baby Skeletron Head
+Baby Snowman
+Baby Truffle
+Baby Werewolf
+(Desktop, Console and Mobile versions)
+Bernie
+(Desktop, Console and Mobile versions)
+Black Cat
+Caveling Gardener
+(Desktop, Console and Mobile versions)
+Cenaxe
+(Desktop, Console and Mobile versions)
+Chester
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Destroyer-Lite
+(Desktop, Console and Mobile versions)
+Dynamite Kitten
+(Desktop, Console and Mobile versions)
+Eater of Worms
+(Desktop, Console and Mobile versions)
+Estee
+(Desktop, Console and Mobile versions)
+Everscream Sapling
+(Desktop, Console and Mobile versions)
+Eyeball Spring
+Faun
+Fennec Fox
+(Desktop, Console and Mobile versions)
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Glittery Butterfly
+(Desktop, Console and Mobile versions)
+Glommer
+(Desktop, Console and Mobile versions)
+Hoardagron
+(Desktop, Console and Mobile versions)
+Honey Bee
+(Desktop, Console and Mobile versions)
+Ice Queen
+Itsy Betsy
+(Desktop, Console and Mobile versions)
+Junimo
+(Desktop, Console and Mobile versions)
+Lil' Harpy
+(Desktop, Console and Mobile versions)
+Mini Prime
+(Desktop, Console and Mobile versions)
+Moonling
+(Desktop, Console and Mobile versions)
+Pet Bunny
+(Desktop and Mobile versions)
+Pet Lizard
+Pet Parrot
+Pet Sapling
+Pet Spider
+Pet Turtle
+Phantasmal Dragon
+(Desktop, Console and Mobile versions)
+Pig
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Plantero
+(Desktop, Console and Mobile versions)
+Propeller Gato
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Puppy
+(Desktop, Console, Old-gen console and Mobile versions)
+Rez and Spaz
+(Desktop, Console and Mobile versions)
+Shadow Mimic
+Shark Pup
+(Desktop, Console and Mobile versions)
+Skeletron Jr.
+(Desktop, Console and Mobile versions)
+Slime Prince
+(Desktop, Console and Mobile versions)
+Slime Princess
+(Desktop, Console and Mobile versions)
+Slime Royals
+(Desktop, Console and Mobile versions)
+Spider Brain
+(Desktop, Console and Mobile versions)
+Spiffo
+(Desktop, Console and Mobile versions)
+Squashling
+Suspicious Eye
+(Desktop, Console and Mobile versions)
+Swarm Biter
+(Desktop, Console and Mobile versions)
+Tiki Spirit
+Tiny Deerclops
+(Desktop, Console and Mobile versions)
+Tiny Fishron
+(Desktop, Console and Mobile versions)
+Volt Bunny
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+(Old-gen console and 3DS versions)
+Pets
+Pet Bat
+Pet Cupid
+Pet Elfa
+Pet Guinea Pig
+Pet Old Lady
+Pet Slime
+Pet Tiphia
+Pet Turkey
+Pet Werewolf
+Pet Worm
+Pet Zombie
+Light Pets
+Crimson Heart
+Fairy
+(Desktop, Console and Mobile versions)
+Fairy Princess
+(Desktop, Console and Mobile versions)
+Flickerwick
+(Desktop, Console and Mobile versions)
+Jack 'O Lantern
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Shadow Orb
+Suspicious Looking Eye
+Toy Golem
+(Desktop, Console and Mobile versions)
+Wisp
+Mounts
+Basilisk
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console, Old-gen console and Mobile versions)
+Blessing of the Moon
+(Desktop, Console and Mobile versions)
+Book
+(Desktop, Console and Mobile versions)
+Bunny
+(Desktop, Console, Old-gen console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cute Fishron
+(Desktop, Console and Mobile versions)
+Curse of the Bat
+(Desktop, Console and Mobile versions)
+Dark Horse
+(Desktop, Console and Mobile versions)
+Drill
+(Desktop, Console and Mobile versions)
+Flamingo
+(Desktop, Console and Mobile versions)
+Form of the Fae
+(Desktop, Console and Mobile versions)
+Goat
+(Desktop, Console and Mobile versions)
+Golf Cart
+(Desktop, Console and Mobile versions)
+Instinct of the Raptor
+(Desktop, Console and Mobile versions)
+Lava Shark
+(Desktop, Console and Mobile versions)
+Majestic Horse
+(Desktop, Console and Mobile versions)
+Minecart
+Nature of the Rat
+(Desktop, Console and Mobile versions)
+Painted Horse
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Ship
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Roller Skates
+(Desktop, Console and Mobile versions)
+Rudolph
+Tree
+(Desktop, Console and Mobile versions)
+Santank
+(Desktop, Console and Mobile versions)
+Scutlix
+(Desktop, Console and Mobile versions)
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Turtle
+(Desktop, Console, Old-gen console and Mobile versions)
+UFO
+(Desktop, Console and Mobile versions)
+Unicorn
+(Desktop, Console and Mobile versions)
+Winged Slime
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minions
+Baby Finch
+(Desktop, Console and Mobile versions)
+Baby Slime
+Cattiva
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Desert Tiger
+(Desktop, Console and Mobile versions)
+Enchanted Daggers
+(Desktop, Console and Mobile versions)
+Flinx
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet
+Imp
+Pirate
+Pygmies
+Ravens
+Sanguine Bat
+(Desktop, Console and Mobile versions)
+Sharknado
+Spider
+Stardust Cell
+(Desktop, Console and Mobile versions)
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Twins
+UFO
+(Desktop, Console and Mobile versions)
+Vampire Frog
+(Desktop, Console and Mobile versions)
+Other
+Well Fed
+Plenty Satisfied
+(Desktop, Console and Mobile versions)
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
+Alchemic Enhancement
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Crate
+Dryad's Blessing
+(Desktop, Console and Mobile versions)
+Fishing
+Lucky
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Sonar
+Sugar Rush
+(Desktop, Console and Mobile versions)
+Torch Blessing
+(Desktop, Console and Mobile versions)
+Debuffs
+Damaging
+Acid Venom
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Burning
+Cursed Inferno
+Daybroken
+(Desktop, Console and Mobile versions)
+Dryad's Bane
+(Desktop, Console and Mobile versions)
+Electrified
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostburn
+Hellfire
+(Desktop, Console and Mobile versions)
+Hemorrhage
+(Desktop, Console and Mobile versions)
+On Fire!
+Penetrated
+(Desktop, Console and Mobile versions)
+Poisoned
+Shadowflame
+(Desktop, Console and Mobile versions)
+Suffocation
+Combat
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Bleeding
+Broken Armor
+Cerebral Mindtrick
+(Desktop, Console and Mobile versions)
+Ichor
+Mana Sickness
+(Desktop, Console, Old-gen console and Mobile versions)
+Oiled
+(Desktop, Console and Mobile versions)
+Tipsy
+Water Candle
+Weak
+Withered Armor
+(Desktop, Console and Mobile versions)
+Withered Weapon
+(Desktop, Console and Mobile versions)
+Movement
+Chilled
+Confused
+Distorted
+(Desktop, Console and Mobile versions)
+Frozen
+Mighty Wind
+(Desktop, Console and Mobile versions)
+Oozed
+(Desktop, Console and Mobile versions)
+Shimmering
+(Desktop, Console and Mobile versions)
+Slow
+Stoned
+(Desktop, Console and Mobile versions)
+Webbed
+(Desktop, Console and Mobile versions)
+Abilities
+Blackout
+Chaos State
+Creative Shock
+(Desktop, Console and Mobile versions)
+Cursed
+Darkness
+Obstructed
+(Desktop, Console and Mobile versions)
+Potion Sickness
+Silenced
+Visual
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Stinky
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Feral Bite
+(Desktop, Console and Mobile versions)
+Midas
+Moon Bite
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Horrified
+The Tongue
+Cannot be
+Inflicted
+Dazed
+(Desktop, Console and Mobile versions)

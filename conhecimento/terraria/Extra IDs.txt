@@ -1,0 +1,1481 @@
+Contents
+1
+References
+Main article:
+Data IDs
+This page lists the IDs of all
+"extra" files
+in
+Terraria
+.
+A number of files following the naming scheme
+Extra_#
+can be found in
+Terraria's
+game files. The associated internal names are defined in the source code.
+[
+1
+]
+ID
+Image
+Internal name
+Used by
+0
+BrainScrambler
+Brain Scrambler
+'s weapon
+1
+Raygun
+Ray Gunner
+'s weapon
+2
+LaserRuler
+Mechanical Ruler
+grid
+3
+AntiGravityHookChain
+Anti-Gravity Hook
+4
+SaucerDeathrayCap
+Martian Saucer
+Beam attack
+5
+BGMartianUFOSmall
+Background element
+(Small UFO)
+6
+BGMartianUFOBig
+Background element
+(Large UFO)
+7
+EventIconSnowLegion
+Frost Legion
+Event Icon
+8
+EventIconFrostMoon
+Frost Moon
+Event Icon
+9
+EventIconGoblinArmy
+Goblin Army
+Event Icon
+10
+EventIconMartianMadness
+Martian Invasion
+Event Icon
+11
+EventIconPirateInvasion
+Pirate Invasion
+Event Icon
+12
+EventIconPumpkinMoon
+Pumpkin Moon
+Event Icon
+13
+MoonLordRibs
+Moon Lord
+Torso
+14
+MoonLordBackarm
+Moon Lord
+Arm
+15
+MoonLordForearm
+Moon Lord
+Forearm
+16
+MoonLordCoreMoss
+Moon Lord
+Core
+17
+MoonLordEyeWhiteHand
+Moon Lord
+Sclera
+(Hand Eyes)
+18
+MoonLordEyeWhiteHead
+Moon Lord
+Sclera
+(Forehead Eye)
+19
+MoonLordEye
+Moon Lord
+Eyeball
+20
+MartianProbeDiode
+Martian Probe
+21 22
+PhantasmalDeathrayBody
+PhantasmalDeathrayEnd
+Moon Lord
+'s Phantasmal Deathray
+23 24
+MoonLeechBody
+MoonLeechTail
+(Darkened Part)
+Moon Lord
+Tongue
+25
+MoonLordMouth
+Moon Lord
+'s Mouth
+26
+MoonLordHandMouth
+Moon Lord
+'s Empty Eyesockets
+27
+MartianProbeScanWave
+Martian Probe
+'s detection beam
+28
+TEMPORARYChestOpen
+Unused
+29
+MoonLordEyeMouth
+Moon Lord
+Forehead Eyesocket
+30
+CultistBossShadow
+Lunatic Cultist
+teleporting
+31
+WebbedFloor
+Webbed
+debuff while the player is immune to
+knockback
+and is stationary
+[
+2
+]
+32
+WebbedAir
+Webbed
+debuff while the conditions above are not met
+[
+3
+]
+33
+CultistLightingArc
+Lunatic Cultist
+Lightning Orb Arc,
+Vortex Pillar
+Vortex Lightning,
+Golf prediction line
+34
+CultistRitual
+Lunatic Cultist
+Lightning Ritual
+35
+CultistIceshard
+Lunatic Cultist
+Ice Mist
+36
+StarWrath
+Star Wrath
+projectile
+37
+PlayerStoned
+Stoned
+debuff
+38
+BejeweledValkyrieWing
+Lazure's Barrier Platform
+39
+KingSlimeCrown
+King Slime
+'s crown
+40
+PirateShipFlag
+Flying Dutchman
+flag
+41
+PirateShipOar
+Flying Dutchman
+oars
+42
+PirateShipSail1
+Flying Dutchman
+sail
+(Large)
+43
+PirateShipSail2
+Flying Dutchman
+sail
+(Small)
+44
+PirateShipSail3
+Flying Dutchman
+sail
+(Medium)
+45
+PirateShipSail4
+Flying Dutchman
+sail
+(Flat)
+46
+StardustJellyfishSmall
+Flow Invader
+,
+Stardust Guardian
+punching
+47
+StardustTowerMark
+Stardust Pillar
+Starmark projectile
+48
+EmoteBubble
+Emotes
+49
+ScreenObfuscation
+Obstructed
+debuff
+50
+VortexBlack
+Vortex Pillar
+Vortex Lightning, Vortex,
+Lunar Portal Staff
+,
+Dreadnautilus
+Blood Tears,
+Nebula Arcanum
+51
+MagicAura
+Town NPC
+magic attacks
+52
+GuideFrontal
+Guide
+'s arm when attacking
+53
+TravellingMerchantFrontal
+Traveling Merchant
+'s arm when attacking
+54
+EquipIcons
+Helmet Slot
+Hat Slot
+Chest Slot
+Shirt Slot
+Greaves Slot
+Pants Slot
+Dye Slot
+Grappling Hook Slot
+Pet Slot
+Minecart Slot
+Mount Slot
+Unused
+Vanity Accessory Slot
+Unused
+Unused
+Accessory Slot
+Unused
+Light Pet Slot
+55
+MeteorHeadFlame
+Corite
+56
+MartianWalkerCannon
+Martian Walker
+57
+AncientLight
+Lunatic Cultist
+Ancient Light
+58
+DefenseShield
+Defense
+UI element
+59
+PortalGateHalo
+Dreadnautilus
+,
+Dark Mage
+Dark Sigil
+,
+Portal Gun
+Portal Gate
+60
+PortalGateHalo2
+Dark Mage
+Dark Sigil
+,
+Portal Gun
+Portal Gate
+61
+SolarBlaze
+Solar Flare armor
+set bonus
+(One charge)
+62
+SolarBlaze2
+Solar Flare armor
+set bonus
+(Two charges)
+63
+SolarBlaze3
+Solar Flare armor
+] set bonus
+(Three charges)
+64
+NebulaArcanumItemHold
+Held
+Nebula Arcanum
+65
+PhantasmMuzzle
+Phantasm
+Firing effect
+66
+SuspiciousTentacle
+Eye from
+Suspicious Looking Tentacle
+67
+Yoraiz0rDarkness
+Yoraiz0r's Scowl
+68
+LaserGrid2
+Ruler
+69
+PartyBalloonsSmall
+Background element
+(Small Balloons)
+70
+PartyBalloonsBig
+Background element
+(Large Balloons)
+71
+PartyBalloonsTriplet
+Background element
+(Bundled Balloons)
+72
+TownNPCHats
+NPC
+Hats
+73
+DjinnsCurse
+(Airborn)
+Djinn's Curse
+(Grounded)
+74
+ForbiddenSign
+Forbidden armor
+set bonus
+75
+BlackBolt
+Onyx Blaster
+76
+Tumbleweed
+Angry Tumbler
+77
+ElfEars
+Huntress's Wig
+78
+DD2ElderEye
+Old One's Army
+79
+EventIconOldOnesArmy
+Old One's Army
+Event Icon
+80
+DD2SkeletonFlame
+Old One's Army
+81
+DD2BetsyWingFront
+Betsy
+(Right wing)
+82
+DD2BetsyWingBack
+Betsy
+(Left wing)
+83
+DD2BallistraTowerT1
+Ballista Rod
+(Base)
+84
+DD2BallistraTowerT2
+Ballista Cane
+(Base)
+85
+DD2BallistraTowerT3
+Ballista Staff
+(Base)
+86
+DD2LightningAuraT1
+Lightning Aura Rod
+(Base)
+87
+DD2LightningAuraT2
+Lightning Aura Cane
+(Base)
+88
+DD2LightningAuraT3
+Lightning Aura Staff
+(Base)
+89
+ThePerfectGlow
+Eternia Crystal
+,
+Wither Beast
+(Both tiers)
+90
+ArkhalisMask
+Arkhalis' Hood
+91
+FallingStar
+Falling Star
+,
+Star Cannon
+,
+Super Star Shooter
+,
+Star Cloak
+Star,
+Star Veil
+Star,
+Bee Cloak
+Star,
+Mana Cloak
+Star
+92
+LawnMower
+Lawn Mower
+93
+VoidLensOutline
+Used
+Void Bag
+outline
+94
+MoneyTroughOutline
+Used
+Money Trough
+outline
+95
+AmberHookChain
+Amber Hook
+96
+GolfCartBody
+Golf Cart Mount
+Golf Cart Mount
+Glow Mask
+97
+GolfCartWheels
+Golf Cart Mount
+wheels
+98
+SharpTears
+Keybrand
+particles, Shimmering Town NPCs particles,
+Shimmer Arrow
+particles,
+Terra Blade
+particles,
+Excalibur
+particles,
+True Excalibur
+particles,
+Ash Tree
+shaking particles,
+Chlorophyte armor
+set bonus particles,
+Night's Edge
+particles,
+True Night's Edge
+particles,
+Silver Bullet
+particles,
+Paladin's Hammer
+particles,
+Resonance Scepter
+particles,
+Stardust Guardian
+punch particles,
+Rainbow Rod
+hit particles,
+Stellar Tune
+particles,
+Empress of Light
+Prismatic Bolt,
+Nightglow
+,
+Blood Thorn
+,
+Deerclops
+Ice Spike,
+Gungnir
+,
+Dark Lance
+,
+The Rotted Fork
+.
+99
+DripplerFlail
+Drippler Crippler
+chain
+100
+BirdNestHead
+Finch
+nest
+101
+TombstoneGlow
+Unused
+102
+PortableStool
+Step Stool
+103
+KiteRibbons
+Kites
+104
+KiteRibbonsWyvern
+Wyvern Kite
+105
+FloatingTube
+Inner Tube
+106
+GolemLights4
+Detached
+Golem Head
+107
+GolemLights5
+Golem Head
+Glow Mask
+108
+BeeMinecart
+Bee Minecart
+109
+LadybugMinecart
+Ladybug Minecart
+110
+PigronMinecart
+Pigron Minecart
+111
+SunflowerMinecart
+Sunflower Minecart
+112
+HellMinecart
+Demonic Hellcart
+113
+WitchBroom
+Witch's Broom
+114
+WitchBroomTrinket
+Witch's Broom
+(Lamp)
+115
+ShroomMinecart
+Shroom Minecart
+116
+ShroomMinecartGlow
+Shroom Minecart
+Glow Mask
+117
+AmethystMinecart
+Amethyst Minecart
+118
+TopazMinecart
+Topaz Minecart
+119
+SapphireMinecart
+Sapphire Minecart
+120
+EmeraldMinecart
+Emerald Minecart
+121
+RubyMinecart
+Ruby Minecart
+122
+DiamondMinecart
+Diamond Minecart
+123
+AmberMinecart
+Amber Minecart
+124
+BeetleMinecart
+Beetle Minecart
+125
+MeowmereMinecart
+Meowmere Minecart
+126
+PartyMinecart
+Party Wagon
+127
+PirateMinecart
+The Dutchman
+128
+SteampunkMinecart
+Steampunk Minecart
+129
+BloodNautilusMouth
+Dreadnautilus
+tentacles
+130
+MapBiomeIcons
+Camera Mode
+biome icons for water color
+131
+BloodNautilusCallForHelp
+Dreadnautilus
+Blood Tears
+132
+KiteRibbonsBoneSerpent
+Bone Serpent Kite
+133
+KiteRibbonsWorldFeeder
+World Feeder Kite
+134
+LanternSkyLanterns
+Background elements of a
+Lantern Night
+135
+KiteRibbonsManEater
+Man Eater Kite
+136
+KiteRibbonsJellyfishBlue
+Blue Jellyfish Kite
+137
+KiteRibbonsJellyfishPink
+Pink Jellyfish Kite
+138
+KiteRibbonsShark
+Shark Kite
+139
+KiteRibbonsSandShark
+Sand Shark Kite
+140
+KiteRibbonsGoldfish
+Goldfish Kite
+141
+PartyCartBalloons
+Party Wagon
+Balloon decoration
+142
+PirateMinecartFlag
+The Dutchman
+Flag decoration
+143
+PlayerUnicornHorn
+Fake Unicorn Horn
+144
+KiteRibbonsAngryTrapper
+Angry Trapper Kite
+145
+KiteRibbonsKoi
+Koi Kite
+146
+KiteRibbonsCrawltipede
+Crawltipede Kite
+147
+KiteRibbonsSpectrum
+Spectrum Kite
+148
+KiteRibbonsEyeball
+Wandering Eye Kite
+149
+FlamingoMount
+Flamingo Mount
+150
+CoffinMinecart
+Coffin Minecart
+151
+CoffinMinecartLid
+Coffin Minecart
+decoration
+152
+SafemanSun
+Safeman's Sunny Day
+153
+JimCloak
+Jim's Leggings
+154
+SquirrelHookChain
+Squirrel Hook
+155
+DiggingMoleMinecart
+Digging Molecart
+156
+HallowBossGradient
+Empress of Light
+rainbow shader
+[
+4
+]
+, unused credits cutscene
+(PlaySegment_GuideEmotingAtRainbowPanel)
+Verify
+157
+HallowBossWings
+Empress of Light
+wings overlay
+158
+HallowBossArmsLeft
+Empress of Light
+left arm
+159
+HallowBossWingsBack
+Empress of Light
+wings background
+160
+HallowBossArmsRight
+Empress of Light
+right arm
+161
+PaintedHorseMount
+Dusty Rawhide Saddle
+162
+MajesticHorseMount
+Royal Gilded Saddle
+163
+DarkHorseMount
+Black Studded Saddle
+164
+PogoStickMount
+Pogo Stick
+165
+DiggingMoleMinecartArm
+Digging Molecart
+arm
+166
+PirateShipMount
+Pirate Ship Mount
+167
+SpookyWoodMount
+Tree Mount
+168
+SantankMount
+Santank Mount
+169
+WallOfFleshGoatMount
+Goat Mount
+170
+DarkMageBookMount
+Book Mount
+171
+PlayerRainbowWings
+Empress Wings
+172
+LavaSharkMount
+Lava Shark Mount
+173
+PotionOfReturnMinimapIcon
+Potion of Return
+Exit portal
+(Map icon)
+174
+KeybrandRing
+Keybrand
+particles
+175
+PotionOfReturnMinimapHome
+Potion of Return
+Entrance portal
+(Map icon)
+176
+GolfBallMinimapOutline
+Golf Ball
+minimap outline
+177
+QueenSlimeCrown
+Queen Slime
+'s Crown
+178
+FairyQueenLance
+Empress of Light
+Ethereal Lance
+179
+Voronoi
+Queen Slime
+shader
+[
+4
+]
+180
+QueenSlimeGradient
+Queen Slime
+shader
+[
+4
+]
+181
+PylonCrystals
+Pylons
+182
+PylonMapIcons
+Pylon
+map icons
+183
+PotionOfReturnGateIn
+Potion of Return
+Entrance portal
+184
+PotionOfReturnGateOut
+Potion of Return
+Exit portal
+185
+QueenSlimeWing
+Queen Slime
+wings
+186
+QueenSlimeCrystalCore
+Queen Slime
+'s central crystal
+187
+HallowBossTentacles
+Empress of Light
+'s tentacles
+188
+HallowBossSkirt
+Empress of Light
+189
+FlameLashTrailShape
+Flamelash
+[
+5
+]
+190
+FlameLashTrailErosion
+Flamelash
+[
+5
+]
+191
+FlameLashTrailColorGradient
+Flamelash
+shader
+[
+5
+]
+192
+MagicMissileTrailColorGradient
+Magic Missile
+shader
+[
+5
+]
+193
+MagicMissileTrailErosion
+Magic Missile
+[
+5
+]
+194
+MagicMissileTrailShape
+Magic Missile
+[
+5
+]
+195
+RainbowRodTrailColorGradient
+Rainbow Rod
+shader
+[
+5
+]
+196
+RainbowRodTrailErosion
+Rainbow Rod
+[
+5
+]
+197
+RainbowRodTrailShape
+Rainbow Rod
+[
+5
+]
+198
+MasterTrophyHeads
+Relics
+199
+WhipMarkers
+Summon weapons
+' targeting graphic
+200
+IceWhipSlicerBody
+Unused
+Verify
+201
+FinalFractal
+Zenith
+trail shader
+Verify
+202
+EmpressButterflyJar
+Prismatic Lacewing Jar
+203
+SlimeQueenHookChain
+Visually resembles the
+Squirrel Hook
+but goes unused
+Verify
+204
+QueenSlimeMount
+Winged Slime Mount
+205
+QueenSlimeSaddle
+Winged Slime Mount
+seat
+206
+QueenSlimeWingFront
+Winged Slime Mount
+right wing
+207
+QueenSlimeWingBack
+Winged Slime Mount
+left wing
+208
+QueenSlimeHookRope
+Hook of Dissonance
+209
+EmpressBladeTrail
+Terraprisma
+trail shader
+[
+5
+]
+210
+EmpressBladeErosion
+Terraprisma
+[
+5
+]
+211
+BiomeTorchIconUI
+Biome Torch Swap
+toggle UI element
+212
+PlaguebringerFlame
+Plaguebringer's set
+(When all set pieces are eqiupped)
+213
+TimelessTravelerFlame
+Timeless Traveler's set
+(When all set pieces are eqiupped)
+214
+FloretProtectorFrontTube
+Floret Protector Helmet
+215
+CreditsRollNPC_DryadTurningToTree
+Dryad
+in the
+credits
+216
+CreditsRollScene_Mask
+Background mask of the
+credits
+cutscene
+(The blacker the color, the less transparent the image will be)
+217
+CreditsRollScene_DryadInForest
+Background of the cutscene involving the
+Dryad
+in the
+credits
+218
+CreditsRollScene_GuideDoorClosed
+Background of the cutscene involving the
+Guide
+in the
+credits
+(Door closed)
+219
+CreditsRollScene_GuideDoorOpened
+Background of the cutscene involving the
+Guide
+in the
+credits
+(Door open)
+220
+CreditsRollScene_SkeletonMerchantCave
+Background of the cutscene involving the
+Skeleton Merchant
+in the
+credits
+221
+CreditsRollScene_Hallow
+Background of the cutscene involving the
+Painter
+,
+Wizard
+,
+Dye Trader
+and
+Party Girl
+in the
+credits
+222
+CreditsRollScene_CampfireBeach
+Background of the cutscene involving the
+Angler
+and
+Pirate
+in the
+credits
+223
+CreditsRollScene_MerchantsGuild
+Background of the cutscene involving the
+Merchant
+and
+Traveling Merchant
+in the
+credits
+224
+CreditsRollScene_GolfCourse
+Background of the cutscene involving the
+Zoologist
+and
+Golfer
+in the
+credits
+225
+CreditsRollScene_TruffleHouse
+Background of the cutscene involving the
+Truffle
+and the
+Clothier
+in the
+credits
+226
+CreditsRollObject_Campfire
+The
+Campfire
+seen in the cutscene involving the
+Angler
+and
+Pirate
+in the
+credits
+227
+CreditsRollObject_BonePile
+The bone pile seen the cutscene involving the
+Skeleton Merchant
+in the
+credits
+228
+CreditsRollNPC_SkeletonMerchantScavenging
+Skeleton Merchant
+in the
+credits
+229
+CreditsRollNPC_CyborgUnderRepair
+Cyborg
+in the
+credits
+230
+CreditsRollNPC_SteampunkerRepairing
+Steampunker
+in the
+credits
+231
+CreditsRollScene_Jungle
+Background of the cutscene involving the
+Princess
+and
+Witch Doctor
+in the
+credits
+232
+CreditsRollScene_SteampunkerWorkshop
+Background of the cutscene involving the
+Steampunker
+and
+Cyborg
+in the
+credits
+(After the Steampunker is electrocuted)
+233
+CreditsRollScene_SteampunkerWorkshop2
+Background of the cutscene involving the
+Steampunker
+and
+Cyborg
+in the
+credits
+(Before the Steampunker is electrocuted)
+234
+CreditsRollScene_ForestBar
+Background of the cutscene involving the
+Demolitionist
+,
+Arms Dealer
+and the
+Nurse
+in the
+credits
+235
+CreditsRollScene_TavernkeepTavern
+Background of the cutscene involving the
+Tavernkeep
+and
+Dryad
+in the
+credits
+236
+CreditsRollScene_ChristmasTree
+Background of the cutscene involving
+Santa Claus
+and the
+Tax Collector
+in the
+credits
+237
+CreditsRollScene_TinkererWorkshop
+Background of the cutscene involving the
+Goblin Tinkerer
+and the
+Mechanic
+in the
+credits
+238
+CreditsRollObject_Balloons
+Balloons seen in the cutscene involving the
+Painter
+,
+Wizard
+,
+Dye Trader
+and
+Party Girl
+in the
+credits
+239
+CreditsRollObject_Fireplace
+The
+Fireplace
+seen in various cutscenes in the
+credits
+240
+CreditsRollObject_MiniPortal
+The portal seen in the cutscene involving the
+Tavernkeep
+and
+Dryad
+in the
+credits
+241
+CreditsRollObject_FinaleScene
+The background of the final cutscene with all
+Town NPCs
+in the
+credits
+242
+PotionOfReturnGateInOutline
+Potion of Return
+portal outline
+243
+WorkshopIcon
+Steam icon in the workshop menu
+244
+ChesterOutline
+Chester
+pet outline
+245
+DeerclopsEye
+Deerclops
+eye overlay when invulnerable
+246
+FartMinecart
+Fart Kart
+247
+StardewValleyPortal
+Stardew valley background of the
+Dryad
+'s Purify animation
+248
+StardewValleyPortalMask
+Background mask of the
+Dryad
+'s Purify animation
+(The blacker the color, the less transparent the image will be)
+249
+StardewValleyPortalAnimation
+Outline for the above image
+250
+TownSlimeRainbowOverlay
+Diva Slime
+overlay
+251
+TerraFartMinecart
+Terra Fart Kart
+252
+LightDisc
+Light Disc
+[
+5
+]
+253
+WolfMountBody
+Wolf mount
+Body
+254
+WolfMountHead
+Wolf mount
+Head
+255
+SuperCartEnabled
+Minecart Upgrade Kit
+UI element
+(On)
+256
+SuperCartDisabled
+Minecart Upgrade Kit
+UI element
+(Off)
+257
+RubbleMakerIndicator
+Rubblemaker
+rubble size UI element
+258
+UnsafeIndicator
+The skull icon on "unsafe items" for unsafe wall variants,
+Dead Man's Chest
+, and
+Life Crystal Boulder
+259
+Loadouts
+Loadouts
+UI element
+260
+ShimmerflyinaBottle
+Faeling in a Bottle
+261
+JimsDroneRadio
+Held
+Kwad Racer Drone
+(While drone is active)
+262
+RoamingFly
+Fly particle on
+Poo
+blocks.
+263
+ShimmeredMechanicWrench
+Mechanic
+'s wrench when Shimmered
+264
+GuideShimmerFrontal
+Guide
+'s arm when attacking when Shimmered
+265
+TravellingMerchantShimmerFrontal
+Traveling Merchant
+'s arm when attacking when Shimmered
+266
+DeadCellsBeheadedHead
+The Beheaded's Head
+267
+GenericCircle
+Mushroom Boi explosion
+268
+ShockIcon
+Mushroom Boi finding a target
+269
+File:Extra 269.png
+DeadCellsBarrelExplosion
+Mushroom Boi explosion,
+Barrel Launcher
+explosion
+270
+MoonlordWhipEye
+Possession
+271
+File:Extra 271.png
+VelociraptorMountBody
+Velociraptor mount
+272
+File:Extra 272.png
+VelociraptorMountArm
+Velociraptor mount
+273
+File:Extra 273.png
+RatMountBody
+Rat mount
+274
+File:Extra 274.png
+BatMountBody
+Bat mount
+275
+File:Extra 275.png
+JimCloakShoulder
+Jim's Breastplate
+(cape shoulders)
+276
+File:Extra 276.png
+JimsHelmetMetal
+Jim's Helmet
+277
+File:Extra 277.png
+JimsBreastplateMetal
+Jim's Breastplate
+278
+File:Extra 278.png
+JimsLeggingsMetal
+Jim's Leggings
+279
+File:Extra 279.png
+ChippysHeadbandTassels
+Chippy's Headband
+280
+SunSunglasses
+Sun
+'s
+Sunglasses
+281
+File:Extra 281.png
+FakeButterfly
+Ambient butterfly particles
+282
+TeamBasedSpawnMapIcons
+Team based spawns
+map
+icon
+283
+RainbowBoulderPetAura
+Rainbow Boulder
+and
+Friendly Rainbow Boulder
+284
+File:Extra 284.png
+HeroicisHeadMount
+Heroicis' Hat
+with
+Velociraptor mount
+285
+AcornSlingshotHeldItem
+Acorn Slingshot
+held item
+286
+AuroraNoise
+Aurora Sky
+287
+AuroraShape
+Aurora Sky
+288
+LightningShape
+Lightning
+289
+LibrarianSkeletonCircle
+Librarian Skeleton
+290
+File:Extra 290.png
+PixieMountBackLayer
+Pixie mount
+291
+File:Extra 291.png
+PixieMountFrontLayer
+Pixie mount
+292
+HouseCheckBlock
+Housing
+check solid block marker
+293
+HouseCheckDot
+Housing
+check air block marker
+294
+HouseCheckMarkerLight
+Housing
+check light source marker
+295
+HouseCheckMarkerChair
+Housing
+check chair marker
+296
+HouseCheckMarkerDoor
+Housing
+check door marker
+297
+HouseCheckMarkerTable
+Housing
+check table marker
+298
+HouseCheckHammer
+Housing
+check unsafe wall
+299
+PylonOffscreenIndicator
+Pylon
+offscreen arror indicator
+300
+File:Extra 300.png
+LunaHeadEars
+Luna's Runic Pixie Hood
+ears
+301
+File:Extra 301.png
+Chillet
+Chillet mount
+302
+File:Extra 302.png
+ChilletIgnis
+Chillet Ignis mount
+303
+File:Extra 303.png
+FoxsparksHeld
+Foxparks
+being held
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, class
+ExtrasID
+in
+Terraria.ID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DrawPlayer_33_FrozenOrWebbedDebuff()
+in
+Terraria.DataStructures.PlayerDrawLayers.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DrawPlayer_06_WebbedDebuffBack()
+in
+Terraria.DataStructures.PlayerDrawLayers.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+4.0
+4.1
+4.2
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+LoadMisc()
+in
+Terraria.Initializers.DyeInitializer.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+5.00
+5.01
+5.02
+5.03
+5.04
+5.05
+5.06
+5.07
+5.08
+5.09
+5.10
+5.11
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+LoadMiscVertexShaders()
+in
+Terraria.Initializers.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.

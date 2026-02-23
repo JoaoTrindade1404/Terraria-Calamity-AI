@@ -1,0 +1,1652 @@
+Several features of the Calamity Mod can be toggled though the usage of either tModLoader's in-game configuration menu or the external
+CalamityMod_CalamityClientConfig.json
+and
+CalamityMod_CalamityServerConfig.json
+files.
+CalamityMod_CalamityConfig.json
+resides in one of the following locations by default:
+Windows:
+"C:\Users\
+username
+\Documents\My Games\Terraria\tModLoader\ModConfigs"
+Mac:
+"~/Library/Application support/Terraria/ModLoader/Mod Configs"
+Linux:
+"Home/.local/share/Terraria/Modloader/Mod Configs"
+If editing
+CalamityMod_CalamityConfig.json
+or
+CalamityMod_CalamityServerConfig.json
+manually, the player must quit
+Terraria
+completely, edit the settings in the file, and then start
+Terraria
+again in order for them to take effect.
+Calamity Main mod
+[
+edit
+]
+Client Config
+[
+edit
+]
+The following settings are listed in the first page of Calamity Mod's in-game configuration menu and in the
+CalamityMod_CalamityClientConfig.json
+file.
+Type
+Icon
+Configuration
+Options
+Tooltip
+Graphics Changes
+Disable Gravity Screen Flip
+(
+DisableGravityScreenSwap
+)
+true
+or
+false
+(Default: false)
+Disables vanilla's screen-flipping from changing gravity, flipping the player instead.
+Enable this if the screen-flipping is distracting or induces motion sickness.
+Extra Text Effects
+(
+TextEffects
+)
+true
+or
+false
+(Default: true)
+When enabled, certain Calamity rarities will display extra visual effects within item names.
+Disable if reduced visual clutter is desired.
+Afterimages
+(
+Afterimages
+)
+true
+or
+false
+(Default: true)
+Enables rendering afterimages for Calamity
+NPCs
+, projectiles, etc.
+Disable to improve performance.
+Photosensitivity Mode
+(
+Photosensitivity
+)
+true
+or
+false
+(Default: false)
+Reduces or disables the brightness and/or flashiness of certain visual effects.
+Also disables all screenshake effects.
+Highly recommended if you are photosensitive.
+Enable Vanilla Texture Edits
+(
+EnableVanillaTextureEdits
+)
+true
+or
+false
+(Default: true)
+Enables slight edits to vanilla boss textures to improve attack telegraphs.
+Disable this for compatibility with texture packs.
+Sunken Sea Background Distortion
+(
+SunkenSeaBackgroundDistortion
+)
+true
+or
+false
+(Default: true)
+Whether or not the Sunken Sea's custom backgrounds should have an additional distortion shader applied to them.
+This will give the illusion of underwater distortion.
+Note that this will ONLY work if your "Wave Quality" setting is turned off.
+Toggle Fancy Background Visuals
+(
+FancyBackgroundVisuals
+)
+true
+or
+false
+(Default: true)
+Controls whether or not fancy background visuals will be displayed during certain parts of the game, such as boss fights.
+When disabled, a simplified version of the main visual will be displayed in certain cases.
+Recommended to have disabled if you struggle with visibility issues or low performance.
+Max Particle Limit
+(
+ParticleLimit
+)
+500
+to
+10,000
+(Default: 5000)
+Sets the maximum of particle effects that can exist at once.
+Particles are separate from dust and gores.
+Turn down to improve performance.
+Turning this below 1000 may cause some things to not display correctly.
+Screenshake Power
+(
+ScreenshakePower
+)
+0
+to
+10
+(Default: 1)
+How intense screen-shaking effects are.
+Set to zero to disable screen-shaking entirely.
+All screen-shake visuals are balanced around a value of 1.
+Higher values may be nauseating or otherwise bad for some.
+Stealth Invisibility
+(
+StealthInvisbility
+)
+true
+or
+false
+(Default: true)
+Enables players gradually turning invisible as their
+Rogue
+Stealth
+increases.
+This effect is visually similar to
+Shroomite armor
+'s stealth.
+Energy Shield Opacity
+(
+EnergyShieldOpacity
+)
+0
+to
+1
+(Default: 1)
+Set the opacity of energy shields rendered over the player.
+Setting this to 0 disables energy shield visuals entirely.
+Tile Merge Soft Blending
+(
+TileTextureBlendingQuality
+)
+Disabled
+,
+Enabled
+, or
+Enabled + Slices
+(Default: Enabled)
+Changes the quality of the soft-blending renderer used when different types of tiles merge together.
+UI Changes
+Wiki Status Message
+(
+WikiStatusMessage
+)
+true
+or
+false
+(Default: true)
+Enable or disable the status message promoting the Official Calamity Wiki that plays on world entry.
+VCMM Status Message
+(
+VCMMStatusMessage
+)
+true
+or
+false
+(Default: true)
+Enable or disable the status message promoting the Vanilla Calamity Music Mod that plays on world entry.
+New Shop Inventory Alerts
+(
+ShopNewAlert
+)
+true
+or
+false
+(Default: true)
+Adds an icon that appears over Town NPCs when they have new items in their shops.
+Boss Health Bar Extra Info
+(
+BossHealthBarExtraInfo
+)
+true
+or
+false
+(Default: true)
+Adds extra info to Calamity's
+boss health bar
+.
+This displays either the boss's exact health or number of remaining parts or segments.
+Display Enemy Debuffs
+(
+DebuffDisplay
+)
+true
+or
+false
+(Default: true)
+Adds an array of
+debuff
+icons above all bosses and minibosses.
+Cooldown Rack Display Mode
+(
+CooldownDisplay
+)
+Full
+,
+Compact
+, or
+Hidden
+(Default: Full)
+Adds the Cooldown Rack which displays all important cooldowns right underneath buffs and debuffs.
+Display Vanilla Cooldowns
+(
+VanillaCooldownDisplay
+)
+true
+or
+false
+(Default: true)
+Adds the vanilla debuffs
+Potion Sickness
+and
+Chaos State
+to the Cooldown Rack.
+The debuffs will still appear in the buffs array, but this may help make them more visible.
+Lock Meter Positions
+(
+MeterPosLock
+)
+true
+or
+false
+(Default: true)
+Prevents clicking on Calamity's various Meters on the screen.
+This stops them from being dragged around with the mouse.
+Display Stealth Meter
+(
+StealthMeter
+)
+true
+or
+false
+(Default: true)
+Enables the
+Stealth Meter
+UI, which shows the player's current stealth level.
+The Stealth Meter is always hidden if not wearing Rogue
+armor
+.
+Display Charge Meter
+(
+ChargeMeter
+)
+true
+or
+false
+(Default: true)
+Enables the
+Charge Meter
+UI, which displays the current charge of the player's held weapon.
+The Charge Meter is always hidden if not holding a weapon which requires charge.
+Rage and Adrenaline Meter Shake
+(
+RipperMeterShake
+)
+0
+to
+4
+(Default: 2)
+How much the
+Rage
+and
+Adrenaline Meters
+shake while in use.
+Set to zero to disable the shaking entirely.
+Display Speedrun Timer
+(
+SpeedrunTimer
+)
+true
+or
+false
+(Default: false)
+Enables an in-game
+speedrun timer
+which shows in-game time down to the millisecond.
+A second line displays the time of your most recent boss kill.
+The time is tracked per player and only counts time while loaded into a world.
+Display Flight Bar
+(
+FlightBar
+)
+true
+or
+false
+(Default: true)
+Enables the
+Flight Bar
+UI, which shows the player's remaining wing flight time.
+This bar will also indicate if maximum flight time is decreased by a debuff.
+It glows bright blue if the player's maximum flight time is currently unlimited.
+Meter Positions
+Stealth Meter X Position
+(
+StealthMeterPosX
+)
+0
+to
+100
+(Default: 50.104603)
+The X position of the Stealth Meter, measured as a % of your screen width.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Stealth Meter Y Position
+(
+StealthMeterPosY
+)
+0
+to
+100
+(Default: 55.765408)
+The Y position of the Stealth Meter, measured as a % of your screen height.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Sulphuric Water Poison Meter X Position
+(
+SulphuricWaterMeterPosX
+)
+0
+to
+100
+(Default: 50.104603)
+The X position of the
+Sulphuric Water Poison Meter
+, measured as a % of your screen width.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Sulphuric Water Poison Meter Y Position
+(
+SulphuricWaterMeterPosY
+)
+0
+to
+100
+(Default: 58.05169)
+The Y position of the Sulphuric Water Poison Meter, measured as a % of your screen height.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Charge Meter X Position
+(
+ChargeMeterPosX
+)
+0
+to
+100
+(Default: 50.104603)
+The X position of the Charge Meter, measured as a % of your screen width.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Charge Meter Y Position
+(
+ChargeMeterPosY
+)
+0
+to
+100
+(Default: 58.05169)
+The Y position of the Charge Meter, measured as a % of your screen height.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Rage Meter X Position
+(
+RageMeterPosX
+)
+0
+to
+100
+(Default: 35.77406)
+The X position of the Rage Meter, measured as a % of your screen width.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Rage Meter Y Position
+(
+RageMeterPosY
+)
+0
+to
+100
+(Default: 4.5761433)
+The Y position of the Rage Meter, measured as a % of your screen height.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Adrenaline Meter X Position
+(
+AdrenalineMeterPosX
+)
+0
+to
+100
+(Default: 35.77406)
+The X position of the Adrenaline Meter, measured as a % of your screen width.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Adrenaline Meter Y Position
+(
+AdrenalineMeterPosY
+)
+0
+to
+100
+(Default: 8.846918)
+The Y position of the Adrenaline Meter, measured as a % of your screen height.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Speedrun Timer X Position
+(
+SpeedrunTimerPosX
+)
+0
+to
+100
+(Default: 46)
+The X position of the Speedrun Timer, measured as a % of your screen width.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Speedrun Timer Y Position
+(
+SpeedrunTimerPosY
+)
+0
+to
+100
+(Default: 1.481)
+The Y position of the Speedrun Timer, measured as a % of your screen height.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Flight Bar X Position
+(
+FlightBarPosX
+)
+0
+to
+100
+(Default: 40.9375)
+The X position of the Flight Bar, measured as a % of your screen height.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Flight Bar Y Position
+(
+FlightBarPosY
+)
+0
+to
+100
+(Default: 7.2222223)
+The Y position of the Flight Bar, measured as a % of your screen height.
+The meter can be dragged with the mouse if Lock Meter Positions is disabled.
+Music Events
+Interludes
+(
+Interludes
+)
+true
+or
+false
+(Default: true)
+Enables the playing of three interlude tracks in-game:
+Plays Calamity Mod OST - "Silence before the storms", after
+Calamitas Clone
+has been defeated.
+Plays Calamity Mod OST - "Storms before the catastrophes", after the
+Moon Lord
+has been defeated.
+Plays Calamity Mod OST - "Catastrophes before the calamity", after
+Yharon
+has been defeated.
+Eulogy for the Ego
+(
+DevourerofGodsEulogy
+)
+true
+or
+false
+(Default: true)
+Plays Calamity Mod OST - "Scourge of The Universe (Eulogy for The Ego)", after
+The Devourer of Gods
+has been defeated.
+Abyss Layer 3 Alt
+(
+AbyssLayer3Alt
+)
+true
+or
+false
+(Default: true)
+Plays Calamity Mod OST - "R'lyehian Depths", while in the Thermal Vents layer of the Abyss.
+General Gameplay
+Changes
+Enable Fast Falling
+(
+FasterFallHotkey
+)
+true
+or
+false
+(Default: true)
+When enabled, you can hold the DOWN key while in the air to accelerate downwards faster.
+This config does not increase your maximum falling speed, just how quickly you accelerate to it.
+Calamity is balanced around this setting being enabled.
+Allow Double Tap for Armor Set Bonuses
+(
+SetBonusDoubleTap
+)
+Always On
+,
+Auto
+, or
+Always Off
+(Default: Auto)
+Allows all armor set bonuses to be triggered by the vanilla double-tap DOWN hotkey (or UP depending on your settings).
+Enable Stutter Fix
+(
+StutterFix
+)
+true
+or
+false
+(Default: false)
+When enabled, upon entering a world, the entire world will be loaded at once.
+This config causes Terraria to stop responding while the world is being loaded, do NOT close the game while this is occurring.
+Once the game starts responding again, you will enter the world and be able to play without random stutters.
+This config option is only recommended for players who can't stand random stutters while playing.
+Server Config
+[
+edit
+]
+The following settings are listed in the second page of Calamity Mod's in-game configuration menu and in the
+CalamityMod_CalamityServerConfig.json
+file.
+Type
+Icon
+Configuration
+Options
+Tooltip
+General Gameplay
+Changes
+Simplify Accessory Reforging
+(
+SimplifyAccessoryReforge
+)
+true
+or
+false
+(Default: true)
+Makes accessory reforging simpler by restricting options to the following prefixes:
+- Warding, Menacing, Lucky, Quick, Violent, Arcane, Silent, Invigorating, Dauntless
+Remove Reforge RNG
+(
+RemoveReforgeRNG
+)
+true
+or
+false
+(Default: true)
+Removes randomness from the
+Goblin Tinkerer
+'s reforges for both
+weapons
+and
+accessories
+.
+Disable this if using mods that change reforging on their own to prevent conflicts.
+Early Hardmode Progression Rework
+(
+EarlyHardmodeProgressionRework
+)
+true
+or
+false
+(Default: true)
+Demon Altars
+no longer spawn
+ores
+and
+crimson
+/
+corruption
+blocks
+when broken.
+Wall of Flesh
+spawns
+Cobalt
+and
+Palladium ore
+on first kill.
+The first
+mech boss
+you fight has 20% (10% in
+Expert
+and
+Master
+) less HP and damage and spawns
+Mythril
+and
+Orichalcum ore
+on first kill.
+The second mech boss you fight has 10% (5% in Expert and Master) less HP and damage and spawns
+Adamantite
+and
+Titanium ore
+on first kill.
+The third mech boss spawns
+Hallowed Ore
+on first kill.
+Bosses Drastically Reduce Spawn Rates
+(
+BossZen
+)
+true
+or
+false
+(Default: true)
+All living bosses will drastically reduce the spawn rates of regular
+enemies
+.
+This also prevents
+Slime Rain
+from occurring while a boss is alive.
+Calamity is balanced around this setting being enabled.
+Town NPCs Spawn at Night
+(
+TownNPCsSpawnAtNight
+)
+true
+or
+false
+(Default: true)
+When enabled, town NPCs can spawn and respawn at
+night
+.
+This includes the
+Old Man
+.
+Town NPC Spawn Rate Multiplier
+(
+TownNPCSpawnRateMultiplier
+)
+1
+to
+10
+(Default: 1)
+Directly multiply the rate at which town NPCs spawn and respawn.
+This reduces waiting times if a boss or event wipes your whole town.
+Boss Fight Player Respawn Time
+(
+PlayerRespawnTime_BossAlive
+)
+15
+to
+60
+(Default: 15)
+Sets the respawn time for players when a boss is alive, in seconds. This applies equally in single player and multiplayer.
+When no boss is alive, players will respawn in 3 seconds in both single player and multiplayer.
+Boss Health Boost Percentage
+(
+BossHealthBoost
+)
+0
+to
+900
+(Default: 0)
+Globally boosts the health of all bosses by the specified percentage.
+This stacks with multiplayer boss health boosts.
+Does not affect bosses that are already spawned.
+Bosses Stop Weather
+(
+BossesStopWeather
+)
+true
+or
+false
+(Default: true)
+When enabled, many late game
+bosses
+will stop all
+rain
+and related weather when spawned.
+Enable if you have performance issues during late game boss fights.
+Base Stat Boosts
+Default Dash
+(
+DefaultDash
+)
+true
+or
+false
+(Default: true)
+Gives the player a very weak dash by default that requires no equipment or items to use.
+This dash will be replaced by any other available dash, including those from other mods.
+Increase Base Movement Speed
+(
+FasterBaseSpeed
+)
+true
+or
+false
+(Default: true)
+Increases the player's base movement speed substantially by always giving them +50% movement speed.
+This setting does not nothing if the mod Terraria Overhaul is loaded.
+Calamity is balanced around this setting being enabled.
+Increase Rope Climb Speed
+(
+FasterRopeClimbSpeed
+)
+true
+or
+false
+(Default: true)
+Increases the player's rope climb speed substantially by increasing acceleration and deceleration while on a rope.
+Calamity is balanced around this setting being enabled.
+Increase Base Jump Speed
+(
+FasterJumpSpeed
+)
+true
+or
+false
+(Default: true)
+Slightly increases the player's base jump speed.
+Calamity is balanced around this setting being enabled.
+Increase Base Building Speed
+(
+FasterTilePlacement
+)
+true
+or
+false
+(Default: true)
+Substantially increases how rapidly the player can place tiles and
+walls
+.
+This config stacks with the
+Brick Layer
+,
+Portable Cement Mixer
+and other accessories.
+Expert
+and
+Master
+Changes
+Remove Increased Debuff Duration
+(
+NerfExpertDebuffs
+)
+true
+or
+false
+(Default: true)
+Disables Expert Mode doubling (and Master Mode tripling) the duration of debuffs on the player.
+Calamity is balanced around this setting being enabled.
+Chilled Water Rework
+(
+ChilledWaterRework
+)
+true
+or
+false
+(Default: true)
+When enabled,
+water
+in the
+Snow
+and
+Ice biomes
+will
+rapidly drain the player's breath
+instead of inflicting
+Chilled
+.
+Remove Lava Drops From Lava Slimes
+(
+RemoveLavaDropsFromLavaSlimes
+)
+true
+or
+false
+(Default: true)
+When enabled,
+Lava Slimes
+will be prevented from dropping lava in Expert Mode.
+Force Town Safety
+(
+ForceTownSafety
+)
+true
+or
+false
+(Default: false)
+Counteracts Expert and Master Mode allowing enemies to spawn near towns by vastly decreasing spawn rates.
+This can have unintended side effects such as making critters difficult to find.
+Vanilla Calamity Mod Music
+[
+edit
+]
+Music Config
+[
+edit
+]
+The following settings are listed in the first page of Vanilla Calamity Mod Music's in-game configuration menu and in the
+UnCalamityModMusic_MusicConfig.json
+file.
+Type
+Icon
+Configuration
+Options
+Tooltip
+Music Toggles
+Workshop Range
+(
+WorkshopRange
+)
+10
+to
+50
+(Default: 30)
+Adjusts the range at which the
+Workshop
+themes play, from 10 to 50 blocks.
+Workshop Themes
+(
+WorkshopThemes
+)
+true
+or
+false
+(Default: true)
+Toggles the Workshop themes that play when near certain
+crafting stations
+.
+If you're looking to disable the
+Town
+themes, use the separate
+No Town Music
+mod or use
+Shadow Candles
+.
+Hardmode Interlude
+(
+HardmodeInterlude
+)
+true
+or
+false
+(Default: true)
+Toggles a
+music
+event that plays when entering
+Hardmode
+.
+If you're looking to disable the
+Credits
+, use the separate
+No In-game Credits
+mod.
+Condition Changes
+Override Otherworldly Music
+(
+OverrideOtherworldlyMusic
+)
+true
+or
+false
+(Default: false)
+Toggles whether VCMM music will play over
+Otherworldly music
+.
+This option only works if the Party Girl's music toggle is enabled.
+Override Anahita's Lure
+(
+OverrideAnahitasLureTheme
+)
+true
+or
+false
+(Default: false)
+Toggles whether the
+Anahita's Lure
+theme will override the
+Ocean
+themes.
+Prioritize Music From Other Mods
+(
+PrioritizeMusicFromOtherMods
+)
+true
+or
+false
+(Default: false)
+Toggles whether other vanilla-replacing music should play over VCMM music.
+Any further music customization should be found in other mod configs.
+Other Config
+[
+edit
+]
+The following settings are listed in the second page of Vanilla Calamity Mod Music's in-game configuration menu and in the
+UnCalamityModMusic_OtherConfig.json
+file.
+Type
+Icon
+Configuration
+Options
+Tooltip
+Ambience Mode
+Ambience Frequency
+(
+AmbienceFrequency
+)
+0
+to
+100
+(Default: 0)
+Adjusts the frequency at which ambience will replace normal music, from 0% to 100%.
+If at 100%, all music except boss and event music will be disabled.
+Disable Bee Hive Ambience
+(
+DisableBeeHiveAmbience
+)
+true
+or
+false
+(Default: false)
+Toggles ambience in
+Bee Hives
+if ambience is enabled.
+Disable Spider Cave Ambience
+(
+DisableSpiderCaveAmbience
+)
+true
+or
+false
+(Default: false)
+Toggles ambience in
+Spider Caves
+if ambience is enabled.
+Other Changes
+Empty Music Box Resprite
+(
+MusicBoxResprite
+)
+true
+or
+false
+(Default: false)
+Toggles a resprite of the empty, unrecorded music box.
+Notes
+[
+edit
+]
+The in-game configuration option menu features red background (
+#312024 ●
+) and buttons (
+#C03640 ●
+).
+There are several configuration options with sliders that are adjusted in increments.
+Boss Health Boost Percentage has an increment of 25.
+Rage and Adrenaline Meter Shake has an increment of 1.
+Trivia
+[
+edit
+]
+The Disable Bee Hive Ambience and Disable Spider Cave Ambience options were added because one of the past developers for Vanilla Calamity Mod Music had a fear of the sounds.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.1
+: Fixed
+Disable Gravity Screen Flip
+not having an item texture in the configuration menu.
+2.1.0
+:
+Introduced
+Abyss Layer 3 Alt
+,
+Allow Double Tap for Armor Set Bonuses
+,
+Disable Gravity Screen Flip
+,
+Enable Stutter Fix
+,
+Energy Shield Opacity
+,
+Extra Text Effects
+,
+Increase Rope Climbing Speed
+,
+Photosensitivity Mode
+,
+Simplify Accessory Reforging
+,
+Sunken Sea Background Distortion
+,
+Tile Blending Quality
+, and
+Toggle Fancy Background Visuals
+.
+Buffed
+Increase Base Jump Speed
+'s jump speed boost from 10% to 14%.
+Increase Base Movement Speed
+now multiplies the player's max run speed by 1.5x instead of increasing movement speed by 50%. Its effects no longer apply if the Remnants mod is enabled.
+Cooldown Rack Display Mode
+now uses direct mode names and descriptions on its slider instead of using an integer slider.
+Changed the description of
+Eulogy for the Ego
+for consistency.
+Renamed
+New Vanilla Textures
+to
+Enable Vanilla Texture Edits
+, and rewrote its description for clarity.
+Town NPCs Spawn at Night
+is now enabled by default.
+Fixed Altars not awarding the "Begone, Evil!" achievement when broken with
+Early Hardmode Progression Rework
+enabled.
+Fixed
+Early Hardmode Progression Rework
+'s description mentioning an outdated vanilla feature of breaking Altars.
+Fixed
+Remove Lava Drops From Lava Slimes
+not working properly.
+Fixed all screenshake effects remaining "stored" on the player when
+Screenshake Power
+is set to 0, causing it to spontaneously activate when enabled.
+Fixed several outdated Town NPC shop alerts from
+New Shop Inventory Alerts
+.
+Removed
+Increase Base Jump Height
+and
+Town NPC Potion Selling
+.
+2.0.7.1
+: Fixed
+VCMM Status Message
+'s status message appearing in the chat on every frame.
+2.0.7
+:
+Introduced
+VCMM Status Message
+.
+Split Calamity's configuration option menu into client and server configuration options. The following configs are now server-side:
+Remove Reforge RNG
+,
+Early Hardmode Progression Rework
+,
+Bosses Drastically Reduce Spawn Rates
+,
+Town NPC Potion Selling
+,
+Town NPCs Spawn at Night
+,
+Town NPC Spawn Rate Multiplier
+,
+Boss Fight Player Respawn Time
+,
+Boss Health Boost Percentage
+,
+Bosses Stop Weather
+,
+Default Dash
+,
+Increase Base Movement Speed
+,
+Increase Base Jump Height
+,
+Increase Base Jump Speed
+,
+Increase Base Building Speed
+,
+Remove Increased Debuff Duration
+,
+Chilled Water Rework
+,
+Remove Lava Drops From Lava Slimes
+, and
+Force Town Safety
+.
+Renamed
+Interlude 1
+to
+Interludes
+, and it now controls the toggling of all three interlude tracks.
+Removed
+Interlude 2
+and
+Interlude 3
+.
+2.0.6.1
+:
+Fixed the
+Display Flight Bar
+configuration option using an item icon in the configuration menu that no longer exists.
+Fixed the
+Remove Lava Drops From Lava Slimes
+configuration option not working properly.
+2.0.4.003
+:
+Introduced
+Interlude 1
+,
+Interlude 2
+,
+Interlude 3
+, and
+Eulogy for the Ego
+.
+Fixed melee prefix rolling breaking with weapons that cannot get Legendary with the
+Remove Remove RNG
+configuration option enabled.
+2.0.4.002
+:
+Fixed Death's Ascension and Sahara Slicers not being able to receive the Legendary modifier if the
+Remove Reforge RNG
+configuration option is enabled.
+Fixed vanilla's Lava Slime enemy still spawning even when the
+Remove Lava Drops from Lava Slimes
+configuration option is enabled.
+2.0.4.001
+:
+Introduced
+Remove Lava Drops From Lava Slimes
+and
+New Vanilla Textures
+.
+Introduced new buff icons for Betsy's Curse, Celled, Daybroken, Dryad's Bane, Frostbite, Hellfire, and Oiled on the NPC debuff display.
+Renamed
+Screenshake
+to
+Screenshake Power
+, and it is now a slider from 0 to 10x screenshake instead of a toggle.
+Increased the
+Max Particle Limit
+config option's minimum value from 100 to 500, maximum value from 2000 to 10,000, and default value from 500 to 5000.
+Fixed The Burning Sky not being able to receive the Legendary modifier if the
+Remove Reforge RNG
+config option is enabled.
+Fixed projectiles from the mechanical bosses not dealing less damage with the
+Early Hardmode Progression Rework
+config option enabled.
+Removed
+Music Mod Reminder Message
+.
+2.0.3.008
+: Introduced
+Boss Fight Player Respawn Time
+.
+2.0.3.007
+: Increased the
+Max Particle Limit
+configuration option's maximum value from 1000 to 2000. It now has a minimum value of 100, and now has a warning stating that some effects may not display properly if the value is too low.
+2.0.2.001
+:
+Introduced
+Bosses Stop Weather
+and
+Town NPC Potion Selling
+.
+Renamed
+Faster Base Tile Placement Speed
+config to
+Increase Base Building Speed
+.
+Renamed
+Faster Fall Acceleration Hotkey
+config to
+Enable Fast Falling
+.
+Renamed
+Higher Base Speed
+config to
+Increase Base Movement Speed
+.
+Renamed
+Higher Jump Height
+config to
+Increase Base Jump Height
+.
+Renamed
+Higher Jump Speed
+config to
+Increase Base Jump Speed
+.
+2.0.1.002
+:
+Introduced
+Remove Reforge RNG
+.
+Fixed debuff duration being decreased in Expert and Master Mode regardless of whether the
+Remove Increased Debuff Durations
+was enabled or not.
+Removed
+Proficiency
+.
+2.0.1.001
+: Introduced the "Default Player Stat Boosts" group, which includes
+Faster Base Speed
+,
+Higher Jump Height
+,
+Faster Jump Speed
+,
+Faster Fall Hotkey
+, and
+Faster Tile Placement
+.
+1.5.1.001
+:
+Introduced
+Maximum Particles
+,
+Cooldown Display
+, and
+Vanilla Cooldowns Display
+.
+All configuration options now have item icons:
+Afterimages - Steampunk Goggles
+Maximum Particles - Stardust Fragment
+Disable Screenshake - Wave Pounder
+Stealth Invisibility - Stealth Hair Dye
+New Shop Inventory Alert - Gold Chest
+Boss Health Bars - Blood Orange
+Boss Health Bar Extra Info - Encrypted Schematic
+Boss and Miniboss Debuff Display - Flask of Ichor
+Cooldown Display - Nebulous Core
+Vanilla Cooldowns Display - Healing Potion
+Lock Meter Positions - Topaz Gem Lock
+Stealth Meter - Eclipse Mirror
+Stealth Meter X Position - Mechanical Ruler
+Stealth Meter Y Position - Mechanical Ruler
+Charge Meter - Power Cell
+Charge Meter X Position - Mechanical Ruler
+Charge Meter Y Position - Mechanical Ruler
+Speedrun Timer - Stopwatch
+Speedrun Timer X Position - Mechanical Ruler
+Speedrun Timer Y Position - Mechanical Ruler
+Early Hardmode Progression Rework - Pwnhammer
+Proficiency - Magic Level Meter
+Boss Zen - Zen Potion
+Let Town NPCs spawn at night - Clothier Voodoo Doll
+Town NPC Spawn Rate Multiplier - Guide Voodoo Doll
+Boss Health Percentage Boost - Life Crystal
+Reduce Expert Debuff Durations - Ankh Charm
+Rework Chilled Water - Arctic Diving Gear
+Disable Expert Enemy Spawns in Towns - Sunflower
+Rage and Adrenaline Meter Shake - Revengeance
+Rage Meter X Position - Mechanical Ruler
+Rage Meter Y Position - Mechanical Ruler
+Adrenaline Meter X Position - Mechanical Ruler
+Adrenaline Meter Y Position - Mechanical Ruler
+Accessory Curse - Shackle
+Health Curse - Shackle
+Dash Curse - Shackle
+Immunity Frame Curse - Shackle
+Removed
+Lethal Lava
+and
+Weather Hazard Delay Multiplier
+.
+1.5.0.001
+:
+Introduced
+Disable Screenshakes
+,
+Early Hardmode Progression Rework
+,
+Speedrun Timer
+,
+Speedrun Timer X Position
+, and
+Speedrun Timer Y Position
+.
+Removed
+Boost Mining Speed
+,
+Never Weaken Reactive Boss DR
+,
+Rage and Adrenaline
+,
+Reduce Celestial Pillar Kill Count
+,
+Sell Vanilla Boss Summons
+, and
+Xeroc Curse
+.
+1.4.5.006
+: Introduced
+Let Town NPCs spawn at night
+and
+Town NPC Spawn Rate Multiplier
+.
+1.4.5.004
+: Removed
+Buff Thorium Bosses
+and all support associated with it.
+1.4.5.001
+:
+Introduced
+Boss Zen
+.
+Added a red background to the in-game menu.
+Added an increment system to several configurations.
+Renamed several internal variables within the json file.
+Reorganized many configurations into new groups.
+Rewritten several option tooltips.
+Renamed
+Town NPC New Shop Inventory Alert Display
+to
+New Shop Inventory Alert
+.
+Renamed
+Stealth Bar
+to
+Stealth Meter
+.
+Renamed
+Stealth Meter Position X
+to
+Stealth Meter X Position
+.
+Renamed
+Stealth Meter Position Y
+to
+Stealth Meter Y Position
+.
+Renamed
+Boss Health Bar
+to
+Boss Health Bars
+.
+Renamed
+Boss Health Bar Small Text
+to
+Boss Health Bar Extra Info
+.
+Renamed
+Selling Vanilla Boss Summons
+to
+Sell Vanilla Boss Summons
+.
+Renamed
+Mining Speed Boost
+to
+Boost Mining Speed
+.
+Renamed
+Extra Damage Reduction for Bosses
+to
+Never Weaken Reactive Boss DR
+.
+Renamed
+Expert Debuff Duration Reduction
+to
+Reduced Expert Debuff Durations
+.
+Renamed
+Expert Chilled Water Removal
+to
+Rework Chilled Water
+.
+Renamed
+Expert Pillar Enemy Kill Count Reduction
+to
+Reduce Celestial Pillar Kill Count
+.
+Renamed
+Expert Enemy Spawns in Villages Reduction
+to
+Disable Expert Enemy Spawns in Towns
+.
+Renamed
+Revengeance and Death Thorium Boss buff
+to
+Buff Thorium Bosses
+.
+Renamed
+Adrenaline and Rage
+to
+Rage and Adrenaline
+.
+Renamed
+Adrenaline and Rage Meter Shake
+to
+Rage and Adrenaline Meter Shake
+.
+Renamed
+Rage Meter Position X
+to
+Rage Meter X Position
+.
+Renamed
+Rage Meter Position Y
+to
+Rage Meter Y Position
+.
+Renamed
+Adrenaline Meter Position X
+to
+Adrenaline Meter X Position
+.
+Renamed
+Adrenaline Meter Position Y
+to
+Adrenaline Meter Y Position
+.
+Renamed
+Weather Effect Rate Multiplier
+to
+Weather Hazard Delay Multiplier
+.
+Renamed
+Boss Rush Accessory Curse
+to
+Accessory Curse
+.
+Renamed
+Boss Rush Health Curse
+to
+Health Curse
+.
+Renamed
+Boss Rush Dash Curse
+to
+Dash Curse
+.
+Renamed
+Boss Rush Xeroc Curse
+to
+Xeroc Curse
+.
+Renamed
+Boss Rush Immunity Frame Curse
+to
+Immunity Frame Curse
+.
+The
+Meter Position Lock
+configuration option is now true by default.
+1.4.4.002
+: Introduced
+Afterimages
+,
+Town NPC New Shop Inventory Alert Display
+, and
+Adrenaline and Rage Meter Shake
+.
+1.4.4.001
+:
+Introduced
+Boss and Miniboss Debuff Display
+and
+Stealth Invisibility
+.
+Moved "Other" configuration section to the top and renamed it to "General".
+Fixed an oversight where Truffle Worms were still sold despite disabling the
+Selling Vanilla Boss Summons
+configuration option.
+1.4.3.001
+:
+Introduced
+Boss Health Bar
+,
+Boss Health Bar Small Text
+,
+Meter Position Lock
+, and
+Selling Vanilla Boss Summons
+.
+Split Rage and Adrenaline Meter Positions into X and Y directions for each meter.
+1.4.2.102
+: Introduced
+Revengeance and Death Thorium Boss buff
+.
+1.4.2.101
+: Introduced
+Boss Health Percentage Boost
+,
+Boss Rush Accessory Curse
+,
+Boss Rush Health Curse
+,
+Boss Rush Dash Curse
+,
+Boss Rush Xeroc Curse
+, and
+Boss Rush Immunity Frame Curse
+.
+1.4.2.004
+: Introduced
+Lethal Lava
+.
+1.4.2.003
+: Introduced
+Adrenaline and Rage
+,
+Adrenaline Meter Position X
+,
+Adrenaline Meter Position Y
+,
+Rage Meter Position X
+,
+Rage Meter Position Y
+,
+Expert Chilled Water Removal
+,
+Expert Debuff Duration Reduction
+,
+Proficiency
+,
+Expert Pillar Enemy Kill Count Reduction
+,
+Disable Expert Enemy Spawns Near House
+, and
+Mining Speed Boost
+.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

@@ -1,0 +1,822 @@
+Cragmaw Mire
+Map icon
+Statistics
+Type
+Miniboss
+Environment
+Acid Rain
+Damage
+Contact:
+66 /
+112
+/
+168
+(Tier 2)
+160 /
+272
+/
+408
+(Tier 3)
+Beam:
+40 /
+64
+/
+81
+(Tier 2)
+120 /
+192
+/
+243
+(Tier 3)
+Acid Droplet:
+22 /
+36
+/
+45
+(Tier 2)
+43 /
+69
+/
+88
+(Tier 3)
+Explosion:
+38 /
+60
+/
+75
+(Tier 2)
+72 /
+116
+/
+147
+(Tier 3)
+Spike:
+33 /
+52
+/
+66
+(Tier 2)
+52 /
+84
+/
+105
+(Tier 3)
+0 (Tether)
+Max Life
+4000 /
+6400
+/
+9600
+(Tier 2)
+80630 /
+129008
+/
+193512
+(Tier 3)
+Defense
+25 (Tier 2)
+80 (Tier 3)
+KB
+Resist
+100%
+Inflicts
+debuff
+Irradiated
+100% chance
+Debuff duration
+5 seconds (Contact, Beam, Explosion)
+2 seconds (Spike)
+1 second (Droplet)
+Debuff tooltip
+Your skin is burning off
+Immune to
+Resistances
+Cold
+-
+Water
+Resistant
+Sickness
+Resistant
+Electricity
+Vulnerable
+Heat
+Resistant
+Drops
+Coins
+3
+60
+Item
+(Quantity)
+Rate
+Spent Fuel Container
+100% (Tier 2)
+10% (Tier 3)
+Nuclear Fuel Rod
+100% (Tier 2)
+10% (Tier 3)
+Cragmaw Mire Trophy
+10%
+Cragmaw Mire Relic
+(In
+Master
+or
+Revengeance Mode
+only)
+100%
+/
+100%
+Sounds
+Killed
+Hurt
+Phase transition and slam
+Spike burst
+Beam
+The
+Cragmaw Mire
+is a
+Hardmode
+mini boss
+that spawns during Tiers 2 and 3 of the
+Acid Rain
+event
+. It will always spawn underwater on the
+Sulphurous Sea
+'s ocean floor.
+Contents
+1
+Behavior
+1.1
+Tier 3
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+History
+Behavior
+[
+edit
+]
+The Cragmaw Mire is a gravity-affected and mostly stationary enemy. It cycles randomly between 3 attacks:
+Fires an even ring of 5
+spikes
+around itself twice in quick succession. It switches to another attack after 4 seconds have passed.
+Teleports above the player and attempts to drop directly onto them. On impact with a surface, an
+explosion
+is created alongside a burst of 12 homing
+Acid Droplets
+. It switches to another attack after performing 2 slams.
+Teleports underneath the player and charges up a
+laser beam
+for 1 second. The laser beam lasts for 2 seconds and periodically releases homing laser beams in random directions. It switches to another attack after the acid droplets fully dissipates.
+Tier 3
+[
+edit
+]
+Teleports faster in the laser beam attack and takes 25% less time to charge the laser.
+Teleports faster in the slam attack and falls 26.32% faster.
+Fires 3 more spikes per ring with increased projectile speed and takes 21.74% less time to fire, allowing it to fire 3 rings instead of 2.
+Transforms into its second phase at 70% /
+85%
+health, changing its appearance.
+Gains the ability to fire a
+tether
+that attempts to grab the player, reeling them into itself if it lands. The tether has a lifetime of 6 seconds regardless of whether it hits or not.
+Fires 1 additional spike per ring and takes 13.89% less time to fire.
+Teleports even faster in the slam attack and falls 6.25% faster.
+Teleports even faster in the laser beam attack.
+Notes
+[
+edit
+]
+In the
+Get fixed boi
+seed, if the player gets latched by its tether, a floating piece of text will appear above them saying "Vibe Check!".
+Tips
+[
+edit
+]
+The Cragmaw Mire spawns under the water, so it is recommended that the player dives into the water to lessen the chance of missing potential spawns.
+Bringing accessories that aid with underwater combat can be very helpful.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Cragmaw Mire:
+"A mostly immobile creature that dwells in the depths of the radioactive wasteland, it boasts an exoskeleton harder than titanium to defend its core. To compensate for its lack of movement, it has formed a symbiotic relationship with a worm that reels in prey in exchange for protection."
+The Cragmaw Mire's appearance was inspired by a submission for a sulphurous sea design contest that was held on the Calamity art server. The
+original artwork
+, made by Ox, used the name "Azufre Piercer".
+The tether is referred to as 'CragmawVibeCheckChain' in the mod's source files.
+The jaw of the Cragmaw Mire was inspired by a
+bear trap
+.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The Cragmaw Mire buries itself within the sand."
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Can now collide with liquids on its slam attack.
+Decreased base coin drop value from
+3
+60
+to
+2
+. Its coin drop value now increases to
+20
+after defeating Polterghast.
+2.0.4.001
+:
+Nerfed spike damage pre-Polterghast from 33 /
+66
+/
+99
+to 33 /
+52
+/
+66
+, and post-Polterghast from 52 /
+104
+/
+156
+to 52 /
+84
+/
+105
+.
+Nerfed explosion damage pre-Polterghast from 38 /
+76
+/
+114
+to 38 /
+60
+/
+75
+, and post-Polterghast from 72 /
+144
+/
+216
+to 72 /
+116
+/
+147
+.
+Nerfed droplet damage pre-Polterghast from 22 /
+45
+/
+68
+to 22 /
+36
+/
+45
+, and post-Polterghast from 43 /
+86
+/
+129
+to 43 /
+69
+/
+88
+.
+Nerfed laser damage pre-Polterghast from 40 /
+80
+/
+120
+to 40 /
+64
+/
+81
+, and post-Polterghast from 120 /
+240
+/
+360
+to 120 /
+192
+/
+243
+.
+2.0.2.002
+: Now properly displays vanilla debuff colors and Hunter Potion effects.
+2.0.2.001
+:
+Added a map icon.
+Now drops its Relic at a 100% chance instead of 25%.
+Added it to Boss Checklist.
+1.5.1.001
+:
+Reworked AI:
+Now randomly selects a range of three base attacks: dropping below the player and firing a laser beam, dropping onto the player and creating an explosion and homing acid droplets on impact, and firing a ring of spikes.
+Spikes are no longer affected by gravity and can now travel through tiles.
+The laser beam now releases homing acid droplets.
+Decreased tether lifespan from 7 seconds to 6 and it pulls the player more slowly.
+No longer spawns enemies and no longer has damage reduction.
+Now vulnerable to electricity debuffs, but resistant to water, sickness, and heat debuffs.
+1.5.0.001
+:
+Nerfed tier 3 health from 146,600 /
+234,560
+to 80,630 /
+129,008
+.
+Nerfed damage reduction from 60% to 50%, 40% to 30% when the player is submerged.
+1.4.5.001
+: Nerfed tier 2 health from 6000 /
+9600
+to 4000 /
+6400
+.
+1.4.4.001
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

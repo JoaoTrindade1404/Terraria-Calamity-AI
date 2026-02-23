@@ -1,0 +1,1414 @@
+Confused
+Statistics
+Type
+Debuff
+Effects
+Player's controls are reversed
+Tooltip
+Movement is reversed
+Items to prevent
+Trifold Map
+The Plan
+Ankh Charm
+Ankh Shield
+Internal IDs
+Buff ID
+31
+Internal name
+Confused
+Question mark displayed above Confused enemies.
+Confused
+is a
+debuff
+that causes the player's
+controls
+to reverse. When applied to the player,
+◀ Left
+acts as
+▲ Up
+and
+▶ Right
+;
+▶ Right
+acts as
+◀ Left
+;
+▲ Up
+acts as
+▼ Down
+, and
+▼ Down
+has no effect.
+[
+1
+]
+See
+Notes
+for more detailed control behavior. When applied to enemies, a purple question mark appears above them, and causes them to move away from the player rather than towards them. Enemies with ranged attacks will be unable to use those attacks.
+Around 60% of enemies (including all
+bosses
+) in
+Terraria
+are immune to the Confused debuff. Many of the vulnerable enemies include
+slimes
+,
+bats
+, and most
+fighters
+.
+The debuff can be negated by equipping the
+Trifold Map
+or its derivatives.
+Contents
+1
+Causes
+1.1
+From player
+1.2
+From enemy
+1.3
+From debuff
+1.4
+Other
+2
+Immune NPCs
+3
+Vulnerable NPCs
+4
+Notes
+5
+History
+6
+Reference
+Causes
+[
+edit
+]
+From player
+[
+edit
+]
+From
+Duration
+Chance
+Brain of Confusion
+(Desktop, Console and Mobile versions)
+1.5 seconds at minimum;
+depends on damage taken, see
+notes
+60%–100%
+Dao of Pow
+2–4 seconds
+80%
+Bee Keeper
+2 seconds
+100%
+Purple Clubberfish
+2 seconds
+50%
+Ale Tosser
+(Desktop, Console and Mobile versions)
+2–5 seconds
+5%
+Anchor
+1-2 seconds
+33%
+Golem Fist
+2 seconds
+33%
+Nano Bullet
+1–3 seconds
+100%
+Flask of Nanites
+1–3 seconds
+100%
+From enemy
+[
+edit
+]
+From
+Duration
+Chance
+Giant Bat
+5 /
+10
+/
+12.5
+seconds
+1/14 (7.14%)
+Light Mummy
+5 /
+10
+/
+12.5
+seconds
+1/14 (7.14%)
+Clown
+5 /
+10
+/
+12.5
+seconds
+1/14 (7.14%)
+Brain Scrambler
+(Desktop, Console and Mobile versions)
+(ranged attack)
+5 /
+10
+/
+12.5
+seconds
+3/5 (60%)
+Brain of Cthulhu
+1.5–3
+/
+1.87–3.75
+seconds
+2/243 (0.82%)
+Creeper
+1.5–3
+/
+1.87–3.75
+2/81 (2.47%)
+Dreamer Ghoul
+(Desktop, Console and Mobile versions)
+14 /
+28
+/
+35
+seconds
+1/1 (100%)
+From debuff
+[
+edit
+]
+From
+Duration
+Chance
+Feral Bite
+(Desktop, Console and Mobile versions)
+0.9–1.5 /
+1.8–3
+/
+2.25–3.75
+seconds
+1/6 (16.67%)
+,
+1/20 (5%)
+every second
+Other
+[
+edit
+]
+From
+Duration
+Chance
+Red Potion
+(Desktop, Console and Mobile versions)
+(except
+For the Worthy
+and
+Zenith
+worlds)
+1 /
+2
+/
+3
+hours
+1/1 (100%)
+Immune NPCs
+[
+edit
+]
+Enemies immune to Confused
+Alien Larva
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Angler Fish
+Angry Dandelion
+(Desktop, Console and Mobile versions)
+Angry Nimbus
+Angry Trapper
+Angry Tumbler
+(Desktop, Console and Mobile versions)
+Antlion
+Arapaima
+Baby Mothron
+(Desktop, Console and Mobile versions)
+Bee
+Betsy
+(Desktop, Console and Mobile versions)
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Feeder
+Blood Jelly
+Blood Squid
+(Desktop, Console and Mobile versions)
+Blue Jellyfish
+Bone Biter
+(Desktop, Console and Mobile versions)
+Bone Serpent
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Brain of Cthulhu
+Brain Scrambler
+(Desktop, Console and Mobile versions)
+Brain Suckler
+(Desktop, Console and Mobile versions)
+Bubble Shield
+(Desktop, Console and Mobile versions)
+Burning Sphere
+Chaos Ball
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Clinger
+Clown
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Cochineal Beetle
+Corite
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Corrupt Goldfish
+Corrupt Mimic
+(Desktop, Console and Mobile versions)
+Corruptor
+Crab
+Crawdad
+(Desktop, Console and Mobile versions)
+Crawltipede
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Creeper
+Crimera
+Crimson Axe
+Crimson Mimic
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Crystal Thresher
+(Desktop, Console and Mobile versions)
+Cultist Archer
+Cursed Hammer
+Cursed Skull
+Cyan Beetle
+Dark Caster
+Dark Mage
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Deerclops
+(Desktop, Console and Mobile versions)
+Demon
+Derpling
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Detonating Bubble
+Devourer
+Diabolist
+Digger
+Drakanian
+(Desktop, Console and Mobile versions)
+Drakin
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Dungeon Guardian
+Dungeon Spirit
+Dutchman Cannon
+(Desktop, Console and Mobile versions)
+Eater of Souls
+Eater of Worlds
+Elf Copter
+Empress of Light
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Etherian Goblin
+(Desktop, Console and Mobile versions)
+Etherian Goblin Bomber
+(Desktop, Console and Mobile versions)
+Etherian Javelin Thrower
+(Desktop, Console and Mobile versions)
+Etherian Lightning Bug
+(Desktop, Console and Mobile versions)
+Etherian Wyvern
+(Desktop, Console and Mobile versions)
+Everscream
+Eye of Cthulhu
+Fire Imp
+Flesh Reaver
+(Desktop, Console and Mobile versions)
+Floaty Gross
+Flocko
+Flow Invader
+(Desktop, Console and Mobile versions)
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Fungi Bulb
+Fungi Spore
+Fungo Fish
+Gastropod
+Ghost
+Giant Cursed Skull
+Giant Fungi Bulb
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Giant Worm
+Gnome
+(Desktop, Console and Mobile versions)
+Goblin Sorcerer
+Goblin Warlock
+(Desktop, Console and Mobile versions)
+Golem
+Golem Fist
+Golem Head
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Green Jellyfish
+Hallowed Mimic
+(Desktop, Console and Mobile versions)
+Harpy
+Headless Horseman
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+Herpling
+Hornet
+Ice Elemental
+Ice Golem
+Ice Mimic
+Ice Queen
+Jungle Mimic
+(Desktop, Console and Mobile versions)
+King Slime
+Kobold
+(Desktop, Console and Mobile versions)
+Kobold Glider
+(Desktop, Console and Mobile versions)
+Lac Beetle
+Leech
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Lost Girl
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Lunatic Devotee
+Man Eater
+Martian Drone
+(Desktop, Console and Mobile versions)
+Martian Probe
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Martian Saucer Cannon
+(Desktop, Console and Mobile versions)
+Martian Saucer Turret
+(Desktop, Console and Mobile versions)
+Martian Walker
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Meteor Head
+Milkyway Weaver
+(Desktop, Console and Mobile versions)
+Mimic
+Mini Star Cell
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+Moon Lord's Core
+(Desktop, Console and Mobile versions)
+Moon Lord's Hand
+(Desktop, Console and Mobile versions)
+Moss Hornet
+Moth
+Mothron
+(Desktop, Console and Mobile versions)
+Mothron Egg
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Nebula Floater
+(Desktop, Console and Mobile versions)
+Nebula Pillar
+(Desktop, Console and Mobile versions)
+Necromancer
+Ogre
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Orca
+Paladin
+Parrot
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Pink Jellyfish
+Piranha
+Pirate Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Plantera
+Plantera's Tentacle
+Poltergeist
+Present Mimic
+Prime Cannon
+Prime Laser
+Prime Saw
+Prime Vice
+Probe
+Pumpking
+Queen Bee
+Queen Slime
+(Desktop, Console and Mobile versions)
+Ragged Caster
+Raven
+Reaper
+Red Devil
+Retinazer
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+Sand Elemental
+(Desktop, Console and Mobile versions)
+Sand Shark
+(Desktop, Console and Mobile versions)
+Santa-NK1
+Sea Snail
+Servant of Cthulhu
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Shark
+Sharkron
+Skeletron
+Skeletron Prime
+Snatcher
+Solar Flare
+(Desktop, Console and Mobile versions)
+Solar Fragment
+(Desktop, Console and Mobile versions)
+Solar Pillar
+(Desktop, Console and Mobile versions)
+Spazmatism
+Spore
+Squid
+Star Cell
+(Desktop, Console and Mobile versions)
+Stardust Pillar
+(Desktop, Console and Mobile versions)
+Statue
+(Desktop, Console and Mobile versions)
+Target Dummy
+(Desktop, Console and Mobile versions)
+Tesla Turret
+(Desktop, Console and Mobile versions)
+The Destroyer
+The Hungry
+Tim
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Vicious Goldfish
+(Desktop, Console and Mobile versions)
+Vile Spit
+Voodoo Demon
+Vortex Pillar
+(Desktop, Console and Mobile versions)
+Vulture
+Wall of Flesh
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Water Sphere
+Windy Balloon
+(Desktop, Console and Mobile versions)
+Wither Beast
+(Desktop, Console and Mobile versions)
+Wolf
+World Feeder
+Wraith
+Wyvern
+Vulnerable NPCs
+[
+edit
+]
+Enemies vulnerable to Confused
+Alien Hornet
+(Desktop, Console and Mobile versions)
+Alien Queen
+(Desktop, Console and Mobile versions)
+Angry Bones
+Anomura Fungus
+Antlion Charger
+(Desktop, Console and Mobile versions)
+Antlion Larva
+(Desktop, Console and Mobile versions)
+Antlion Swarmer
+(Desktop, Console and Mobile versions)
+Armored Skeleton
+Armored Viking
+Baby Slime
+Basilisk
+(Desktop, Console and Mobile versions)
+Black Recluse
+Black Slime
+Blood Crawler
+Blood Mummy
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Blue Armored Bones
+Blue Slime
+Bone Lee
+Butcher
+(Desktop, Console and Mobile versions)
+Cave Bat
+Chaos Elemental
+Corrupt Penguin
+Corrupt Slime
+Crimslime
+Dark Mummy
+Demon Eye
+Doctor Bones
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Drakomire
+(Desktop, Console and Mobile versions)
+Drakomire Rider
+(Desktop, Console and Mobile versions)
+Dreamer Ghoul
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Dungeon Slime
+Elf Archer
+Evolution Beast
+(Desktop, Console and Mobile versions)
+Eyezor
+Face Monster
+Flying Fish
+Flying Snake
+Frankenstein
+Fritz
+(Desktop, Console and Mobile versions)
+Frozen Zombie
+Ghoul
+(Desktop, Console and Mobile versions)
+Giant Antlion Charger
+(Desktop, Console and Mobile versions)
+Giant Antlion Swarmer
+(Desktop, Console and Mobile versions)
+Giant Bat
+Giant Flying Fox
+Giant Tortoise
+Gigazapper
+(Desktop, Console and Mobile versions)
+Gingerbread Man
+Goblin Archer
+Goblin Peon
+Goblin Scout
+Goblin Thief
+Goblin Warrior
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gray Grunt
+(Desktop, Console and Mobile versions)
+Green Slime
+Hell Armored Bones
+Hellbat
+Hellhound
+Hoplite
+(Desktop, Console and Mobile versions)
+Hoppin' Jack
+Ice Bat
+Ice Slime
+Ice Tortoise
+Ichor Sticker
+Icy Merman
+Illuminant Bat
+Illuminant Slime
+Jungle Bat
+Jungle Creeper
+Jungle Slime
+Krampus
+Lamia
+(Desktop, Console and Mobile versions)
+Lava Bat
+Lava Slime
+Light Mummy
+Lihzahrd
+Maggot Zombie
+(Desktop, Console and Mobile versions)
+Martian Engineer
+(Desktop, Console and Mobile versions)
+Martian Officer
+(Desktop, Console and Mobile versions)
+Mister Stabby
+Moss Zombie
+(Desktop, Console and Mobile versions)
+Mother Slime
+Mummy
+Mushi Ladybug
+Mythical Wyvern Head
+Nailhead
+(Desktop, Console and Mobile versions)
+Nutcracker
+Nymph
+Pigron
+Pinky
+Pirate Corsair
+Pirate Crossbower
+Pirate Deadeye
+Pirate Deckhand
+Pixie
+Possessed Armor
+Predictor
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Purple Slime
+Rainbow Slime
+Raincoat Zombie
+Ray Gunner
+(Desktop, Console and Mobile versions)
+Red Slime
+Rusty Armored Bones
+Salamander
+(Desktop, Console and Mobile versions)
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Sand Slime
+(Desktop, Console and Mobile versions)
+Scarecrow
+Scutlix
+(Desktop, Console and Mobile versions)
+Scutlix Gunner
+(Desktop, Console and Mobile versions)
+Selenian
+(Desktop, Console and Mobile versions)
+Shadow Hammer
+(Old-gen console and 3DS versions)
+Shimmer Slime
+(Desktop, Console and Mobile versions)
+Skeleton
+Skeleton Archer
+Skeleton Commando
+Skeleton Sniper
+Slime
+Slimeling
+Slimer
+Snow Balla
+Snow Flinx
+Snowman Gangsta
+Spiked Ice Slime
+Spiked Jungle Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Splinterling
+Spore Bat
+(Desktop, Console and Mobile versions)
+Spore Skeleton
+(Desktop, Console and Mobile versions)
+Spore Zombie
+Sroller
+(Desktop, Console and Mobile versions)
+Stargazer
+(Desktop, Console and Mobile versions)
+Storm Diver
+(Desktop, Console and Mobile versions)
+Swamp Thing
+Tactical Skeleton
+Tainted Ghoul
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+The Possessed
+(Desktop, Console and Mobile versions)
+The Torch God
+(Desktop, Console and Mobile versions)
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Toxic Sludge
+Twinkle
+(Desktop, Console and Mobile versions)
+Twinkle Popper
+(Desktop, Console and Mobile versions)
+Umbrella Slime
+Undead Miner
+Undead Viking
+Unicorn
+Vampire
+Vicious Bunny
+(Desktop, Console and Mobile versions)
+Vicious Penguin
+(Desktop, Console and Mobile versions)
+Vile Ghoul
+(Desktop, Console and Mobile versions)
+Vortexian
+(Desktop, Console and Mobile versions)
+Wall Creeper
+Wandering Eye
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Werewolf
+Yellow Slime
+Yeti
+Zombie
+Zombie Elf
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Notes
+[
+edit
+]
+When the player is inflicted with Confused, the control behaviors are as follows:
+↷
+Jump
+controls are unaffected.
+When the player is walking, riding a
+Minecart
+, or using a ground
+mount
+:
+◀ Left
+makes the player go right, and
+▶ Right
+makes the player go left.
+▲ Up
+makes the player jump down surfaces. This includes
+platforms
+,
+Planter Boxes
+(Desktop, Console and Mobile versions)
+,
+furniture
+,
+liquid
+surfaces when
+Water Walking
+, etc.
+Interacting with
+Ropes
+:
+▼ Down
+makes the player grab onto the Rope, but will not make them ascend along the Rope;
+▲ Up
+makes the player descend along the Rope.
+Using
+Featherfall Potion
+or similar effects:
+▲ Up
+makes the player fall faster.
+Using the
+Inner Tube
+(Desktop, Console and Mobile versions)
+or the
+Flamingo Mount
+(Desktop, Console and Mobile versions)
+: holding
+▲ Up
+makes the player descend in liquids.
+Using the
+Anti-Gravity Hook
+(Desktop, Console and Mobile versions)
+or the
+Static Hook
+(Desktop, Console and Mobile versions)
+:
+▲ Up
+,
+◀ Left
+, and
+▶ Right
+make the player move in the opposite direction, respectively.
+▼ Down
+has no effect.
+Using regular
+wings
+: the player can fly normally, but with inverted horizontal controls.
+Using wings with vertical boost (e.g.
+Jetpack
+): the boost can be activated by holding
+◀ Left
+and
+↷
+Jump
+at the same time.
+Using wings with hover ability (e.g.
+Hoverboard
+): the hover can be activated by holding/clicking
+▲ Up
+while flying, depending on the
+Hover Controls
+setting.
+Using flying mounts (e.g.
+UFO
+(Desktop, Console and Mobile versions)
+, and
+Lava Shark
+(Desktop, Console and Mobile versions)
+in liquids):
+◀ Left
+makes the player ascend to upper-right;
+▶ Right
+makes the player go left;
+▲ Up
+makes the player descend;
+↷
+Jump
+makes the player ascend;
+▼ Down
+has no effect.
+Activating set bonuses
+: when set to "Down", double tap
+▲ Up
+to activate; when set to "Up", double tap
+◀ Left
+to activate.
+On the
+Console version
+, players inflicted with Confused have reversed movement, but not reversed aiming.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Purple Clubberfish
+,
+Ale Tosser
+,
+Anchor
+and
+Golem Fist
+now have a chance to inflict Confused.
+Bee Keeper
+'s Confused debuff chance increased from 90% to 100%.
+Desktop 1.1
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+Reference
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+Update()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Status Effects:
+Buffs
+Debuffs
+Buffs
+Regeneration
+Cozy Fire
+Heart Lamp
+Hearty Meal
+(Desktop, Console and Mobile versions)
+Honey
+Life Drain
+(Desktop, Console and Mobile versions)
+Life Nebula
+(Desktop, Console and Mobile versions)
+Mana Nebula
+(Desktop, Console and Mobile versions)
+Mana Regeneration
+Rapid Healing
+Regeneration
+Star in a Bottle
+Attack
+A Nice Buff
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Ammo Reservation
+Archery
+Ballista Panic!
+(Desktop, Console and Mobile versions)
+Banner
+Battle
+Beetle Might
+Bewitched
+(Desktop, Console and Mobile versions)
+Clairvoyance
+Damage Nebula
+(Desktop, Console and Mobile versions)
+Durendal's Blessing
+(Desktop, Console and Mobile versions)
+Harvest Time
+(Desktop, Console and Mobile versions)
+Jungle's Fury
+(Desktop, Console and Mobile versions)
+Leaf Crystal
+Magic Power
+Rage
+Sharpened
+(Desktop, Console and Mobile versions)
+Solar Blaze
+(Desktop, Console and Mobile versions)
+Strategist
+(Desktop, Console and Mobile versions)
+Striking Moment
+(Desktop, Console and Mobile versions)
+Summoning
+Thorns
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Werewolf
+Defense
+Beetle Endurance
+Calm
+Drunk
+Endurance
+Happy!
+(Desktop, Console and Mobile versions)
+Heartreach
+Holy Protection
+(Desktop, Console and Mobile versions)
+Ice Barrier
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Paladin's Shield
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Dodge
+(Old-gen console and 3DS versions)
+Stardust Guardian
+(Desktop, Console and Mobile versions)
+The Bast Defense
+(Desktop, Console and Mobile versions)
+Titanium Barrier
+(Desktop, Console and Mobile versions)
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Exploration
+and Movement
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Featherfall
+Flipper
+Gills
+Gravitation
+Hunter
+Merfolk
+Night Owl
+Obsidian Skin
+Panic!
+Shine
+Spelunker
+Swiftness
+Water Walking
+Flasks
+Confetti
+Cursed Flames
+Fire
+Gold
+Ichor
+Nanites
+Poison
+Venom
+Summoning
+Pets
+Alien Skater
+(Desktop, Console and Mobile versions)
+Baby Dinosaur
+Baby Eater
+Baby Grinch
+Baby Hornet
+Baby Imp
+(Desktop, Console and Mobile versions)
+Baby Ogre
+(Desktop, Console and Mobile versions)
+Baby Penguin
+Baby Red Panda
+(Desktop, Console and Mobile versions)
+Baby Skeletron Head
+Baby Snowman
+Baby Truffle
+Baby Werewolf
+(Desktop, Console and Mobile versions)
+Bernie
+(Desktop, Console and Mobile versions)
+Black Cat
+Caveling Gardener
+(Desktop, Console and Mobile versions)
+Cenaxe
+(Desktop, Console and Mobile versions)
+Chester
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Destroyer-Lite
+(Desktop, Console and Mobile versions)
+Dynamite Kitten
+(Desktop, Console and Mobile versions)
+Eater of Worms
+(Desktop, Console and Mobile versions)
+Estee
+(Desktop, Console and Mobile versions)
+Everscream Sapling
+(Desktop, Console and Mobile versions)
+Eyeball Spring
+Faun
+Fennec Fox
+(Desktop, Console and Mobile versions)
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Glittery Butterfly
+(Desktop, Console and Mobile versions)
+Glommer
+(Desktop, Console and Mobile versions)
+Hoardagron
+(Desktop, Console and Mobile versions)
+Honey Bee
+(Desktop, Console and Mobile versions)
+Ice Queen
+Itsy Betsy
+(Desktop, Console and Mobile versions)
+Junimo
+(Desktop, Console and Mobile versions)
+Lil' Harpy
+(Desktop, Console and Mobile versions)
+Mini Prime
+(Desktop, Console and Mobile versions)
+Moonling
+(Desktop, Console and Mobile versions)
+Pet Bunny
+(Desktop and Mobile versions)
+Pet Lizard
+Pet Parrot
+Pet Sapling
+Pet Spider
+Pet Turtle
+Phantasmal Dragon
+(Desktop, Console and Mobile versions)
+Pig
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Plantero
+(Desktop, Console and Mobile versions)
+Propeller Gato
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Puppy
+(Desktop, Console, Old-gen console and Mobile versions)
+Rez and Spaz
+(Desktop, Console and Mobile versions)
+Shadow Mimic
+Shark Pup
+(Desktop, Console and Mobile versions)
+Skeletron Jr.
+(Desktop, Console and Mobile versions)
+Slime Prince
+(Desktop, Console and Mobile versions)
+Slime Princess
+(Desktop, Console and Mobile versions)
+Slime Royals
+(Desktop, Console and Mobile versions)
+Spider Brain
+(Desktop, Console and Mobile versions)
+Spiffo
+(Desktop, Console and Mobile versions)
+Squashling
+Suspicious Eye
+(Desktop, Console and Mobile versions)
+Swarm Biter
+(Desktop, Console and Mobile versions)
+Tiki Spirit
+Tiny Deerclops
+(Desktop, Console and Mobile versions)
+Tiny Fishron
+(Desktop, Console and Mobile versions)
+Volt Bunny
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+(Old-gen console and 3DS versions)
+Pets
+Pet Bat
+Pet Cupid
+Pet Elfa
+Pet Guinea Pig
+Pet Old Lady
+Pet Slime
+Pet Tiphia
+Pet Turkey
+Pet Werewolf
+Pet Worm
+Pet Zombie
+Light Pets
+Crimson Heart
+Fairy
+(Desktop, Console and Mobile versions)
+Fairy Princess
+(Desktop, Console and Mobile versions)
+Flickerwick
+(Desktop, Console and Mobile versions)
+Jack 'O Lantern
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Shadow Orb
+Suspicious Looking Eye
+Toy Golem
+(Desktop, Console and Mobile versions)
+Wisp
+Mounts
+Basilisk
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console, Old-gen console and Mobile versions)
+Blessing of the Moon
+(Desktop, Console and Mobile versions)
+Book
+(Desktop, Console and Mobile versions)
+Bunny
+(Desktop, Console, Old-gen console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cute Fishron
+(Desktop, Console and Mobile versions)
+Curse of the Bat
+(Desktop, Console and Mobile versions)
+Dark Horse
+(Desktop, Console and Mobile versions)
+Drill
+(Desktop, Console and Mobile versions)
+Flamingo
+(Desktop, Console and Mobile versions)
+Form of the Fae
+(Desktop, Console and Mobile versions)
+Goat
+(Desktop, Console and Mobile versions)
+Golf Cart
+(Desktop, Console and Mobile versions)
+Instinct of the Raptor
+(Desktop, Console and Mobile versions)
+Lava Shark
+(Desktop, Console and Mobile versions)
+Majestic Horse
+(Desktop, Console and Mobile versions)
+Minecart
+Nature of the Rat
+(Desktop, Console and Mobile versions)
+Painted Horse
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Ship
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Roller Skates
+(Desktop, Console and Mobile versions)
+Rudolph
+Tree
+(Desktop, Console and Mobile versions)
+Santank
+(Desktop, Console and Mobile versions)
+Scutlix
+(Desktop, Console and Mobile versions)
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Turtle
+(Desktop, Console, Old-gen console and Mobile versions)
+UFO
+(Desktop, Console and Mobile versions)
+Unicorn
+(Desktop, Console and Mobile versions)
+Winged Slime
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minions
+Baby Finch
+(Desktop, Console and Mobile versions)
+Baby Slime
+Cattiva
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Desert Tiger
+(Desktop, Console and Mobile versions)
+Enchanted Daggers
+(Desktop, Console and Mobile versions)
+Flinx
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet
+Imp
+Pirate
+Pygmies
+Ravens
+Sanguine Bat
+(Desktop, Console and Mobile versions)
+Sharknado
+Spider
+Stardust Cell
+(Desktop, Console and Mobile versions)
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Twins
+UFO
+(Desktop, Console and Mobile versions)
+Vampire Frog
+(Desktop, Console and Mobile versions)
+Other
+Well Fed
+Plenty Satisfied
+(Desktop, Console and Mobile versions)
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
+Alchemic Enhancement
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Crate
+Dryad's Blessing
+(Desktop, Console and Mobile versions)
+Fishing
+Lucky
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Sonar
+Sugar Rush
+(Desktop, Console and Mobile versions)
+Torch Blessing
+(Desktop, Console and Mobile versions)
+Debuffs
+Damaging
+Acid Venom
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Burning
+Cursed Inferno
+Daybroken
+(Desktop, Console and Mobile versions)
+Dryad's Bane
+(Desktop, Console and Mobile versions)
+Electrified
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostburn
+Hellfire
+(Desktop, Console and Mobile versions)
+Hemorrhage
+(Desktop, Console and Mobile versions)
+On Fire!
+Penetrated
+(Desktop, Console and Mobile versions)
+Poisoned
+Shadowflame
+(Desktop, Console and Mobile versions)
+Suffocation
+Combat
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Bleeding
+Broken Armor
+Cerebral Mindtrick
+(Desktop, Console and Mobile versions)
+Ichor
+Mana Sickness
+(Desktop, Console, Old-gen console and Mobile versions)
+Oiled
+(Desktop, Console and Mobile versions)
+Tipsy
+Water Candle
+Weak
+Withered Armor
+(Desktop, Console and Mobile versions)
+Withered Weapon
+(Desktop, Console and Mobile versions)
+Movement
+Chilled
+Confused
+Distorted
+(Desktop, Console and Mobile versions)
+Frozen
+Mighty Wind
+(Desktop, Console and Mobile versions)
+Oozed
+(Desktop, Console and Mobile versions)
+Shimmering
+(Desktop, Console and Mobile versions)
+Slow
+Stoned
+(Desktop, Console and Mobile versions)
+Webbed
+(Desktop, Console and Mobile versions)
+Abilities
+Blackout
+Chaos State
+Creative Shock
+(Desktop, Console and Mobile versions)
+Cursed
+Darkness
+Obstructed
+(Desktop, Console and Mobile versions)
+Potion Sickness
+Silenced
+Visual
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Stinky
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Feral Bite
+(Desktop, Console and Mobile versions)
+Midas
+Moon Bite
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Horrified
+The Tongue
+Cannot be
+Inflicted
+Dazed
+(Desktop, Console and Mobile versions)

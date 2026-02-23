@@ -1,0 +1,1221 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Frost Legion
+.
+Christmas-Only Content
+The content described on this page will only appear during the
+Christmas
+event.
+Not to be confused with the
+Frost Moon
+, an
+event
+with a similar theme.
+“
+Worry not, concerned citizen! I am well aware of the organized crime problem among snowfolk.
+—
+The
+Princess
+“
+The Frost Legion has arrived!
+”
+The Frost Legion attacking the player in a
+Snow biome
+.
+Progress bar icon
+The
+Frost Legion
+is a
+Hardmode
+invasion
+event
+that causes unique snowman
+enemies
+to spawn in place of regular enemies. The Frost Legion does not occur naturally, and is summoned manually by the
+Snow Globe
+.
+After the event is initiated, the Frost Legion starts from a random side of the world (informed by one of these two
+status messages
+:
+"
+The Frost Legion is approaching from the west!
+"
+/
+"
+The Frost Legion is approaching from the east!
+"
+) and moves to the
+world spawn point
+. When the Frost Legion reaches the world spawn point, the status message
+"
+The Frost Legion has arrived!
+"
+will be displayed. Event enemies can only be spawned near the location of the Frost Legion, or near town
+NPCs
+.
+See
+Notes
+for details.
+The Frost Legion is completed after killing enough enemies from it. A progress bar will be displayed to show the progression of the event.
+Defeating the Frost Legion at least once fulfills the condition for the
+Santa Claus
+NPC
+to move in.
+Contents
+1
+Summoning
+2
+Completing
+3
+Contents
+4
+Notes
+5
+Achievements
+6
+Tips
+7
+Trivia
+8
+History
+9
+References
+Summoning
+[
+edit
+]
+A
+Snow Globe
+can be used to manually summon the Frost Legion if at least one
+player
+in the world has at least 200 maximum
+health
+.
+[
+1
+]
+If no player fulfills this condition or an invasion event is already active, the Snow Globe will have no effect and will not be consumed.
+Despite the fact that the Snow Globe can only be obtained in
+Hardmode
+during
+Christmas
+, it can be used at anytime in any world, including
+pre-Hardmode
+worlds.
+Completing
+[
+edit
+]
+The Frost Legion event is completed after killing enough enemies from the event. The status message
+"
+The Frost Legion has been defeated!
+"
+is displayed when completing the event.
+The required kill count is proportional to the number of players that has at least 200 maximum health in the world when the event is initiated, which can be calculated with the following formula:
+[math]\displaystyle{ \text{Kill count}=80+40\times\text{Player count} }[/math]
+For example:
+In singleplayer, the required kill count is
+[math]\displaystyle{ 80+40\times1=120 }[/math]
+.
+In
+multiplayer
+, with 8 players that fulfill the condition, the required kill count is
+[math]\displaystyle{ 80+40\times8=400 }[/math]
+The maximum kill count in an invasion is 10,280 (255 players).
+All enemies from the Frost Legion count as 1 kill.
+Contents
+[
+edit
+]
+Characters
+Enemies:
+Mister Stabby
+Snowman Gangsta
+Snow Balla
+Unique Drops
+From all enemies:
+Snow Block
+Music
+Boss 3
+Invasion (Otherworldly)
+Notes
+[
+edit
+]
+Once the Frost Legion is defeated, the
+Santa Claus
+NPC
+will be available. The
+Clothier
+starts selling the
+Balla Hat
+and the
+Gangsta Hat
+, and the
+Traveling Merchant
+starts selling the paintings
+Acorns
+,
+Cold Snap
+,
+Cursed Saint
+,
+The Season
+, and
+Snowfellas
+.
+On average 1/7th of the snowmen spawned during the event are Snow Balla, 2/7th are Snowman Gangsta and 4/7th are Mister Stabby.
+[
+2
+]
+The Frost Legion has the following features like other
+invasion
+events:
+The status message informing the initiating of the invasion (
+"
+The Frost Legion is approaching from the west!
+"
+/
+"
+The Frost Legion is approaching from the east!
+"
+) is displayed once in
+small or medium
+worlds, or twice in
+large
+worlds.
+Dying
+or quitting the world will not end the invasion, nor will they affect the progress of the invasion.
+The type, progress, and required kill count of the current invasion are saved upon quitting the world.
+As a result, there is no way to prevent an invasion when it occurs.
+Town
+NPCs
+cannot respawn when Frost Legion is active.
+Invasions start from left or right
+world border
+and move to the world
+spawn point
+at a speed of 1 tile per tick
+[
+3
+]
+(or 60 tiles per second; this speed is affected by time speed, e.g. time slider in
+Journey Mode
+,
+Enchanted Sundial
+,
+sleeping
+).
+[
+4
+]
+Assuming the world spawn point is at the horizontal center of the world, invasions take 35, 53, and 70 seconds to reach spawn point in
+small, medium, and large size
+worlds, respectively.
+The player must be no deeper than 67.5 tiles below the surface and be within 187.5 tiles horizontally of the location of the invasion for invasion enemies to spawn. In this case, enemies from Frost Legion will completely override other
+enemy spawns
+in the current environment.
+[
+5
+]
+If the invasion has reached no more than 5 tiles from the horizontal center of the world, then the horizontal check can also be satisfied by the player being within 187.5 tiles horizontally of any town NPC. The town NPC's vertical position is not checked. In this case, enemies from Frost Legion only has a
+2/3 (66.67%)
+chance to override other enemy spawns.
+An invasion will not prevent most other events from happening, like
+Blood Moon
+,
+Solar Eclipse
+, or random
+Boss
+spawns at night. Non-boss enemy spawns can still be overridden by invasion enemy spawns, however.
+Achievements
+[
+edit
+]
+Do You Want to Slay a Snowman?
+•
+“Triumph over the frost legion, a festive family of maniacal snowman mobsters.”
+Defeat the
+Frost Legion
+for the first time.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Tips
+[
+edit
+]
+The Snowmen are incapable of jumping down through simple
+platforms
+.
+While the snowmen are individually much tougher than goblins, they have no casters or flyers. With suitable equipment and/or a secure base, defeating them is trivial. On the flip side, this is not a lucrative event; its big draw is Santa Claus. That said, they make an excellent target for money farming with a
+Coin Ring
+and
+Slime Staff
+.
+The Frost Legion tends to leave placed
+Snow Blocks
+everywhere. It may be preferable to fight them some distance from the player's base, to avoid having to "clean up" afterward.
+The Snowmen are considered cold-themed enemies, so a
+Warmth Potion
+can help decrease damage taken during the event.
+The natural deposits of Snow Blocks are limited in a world. However, the Snowmen dropping them makes them a renewable resource. A singleplayer Frost Legion will drop an average of 900 blocks (another 450 for each additional player) plus whatever they threw during the fight.
+If fighting them during
+Christmas
+, there is a better than even chance for a (single) player to get a replacement
+Snow Globe
+from the
+Presents
+the snowmen drop.
+It is possible to obtain Presents (and thereby a Snow Globe) outside of the usual time limits of the Christmas by altering the date and time settings of the player's device.
+Reaching wave 15 of the
+Frost Moon
+will unlock one in-game day of Christmas, regardless of date, which in turn allows the player to farm Presents for Snow Globe drops.
+Trivia
+[
+edit
+]
+Exploding Snowman sprite
+The Frost Legion has the least amount of item drops in the game, only dropping Snow Blocks.
+A fourth Snowman sprite is seen within the game resources with dynamite lodged in its head, but it is not used in the game.
+The changelog of
+1.2
+stated that the Frost Legion is back, now with another member, so it may have been considered for addition at the time.
+Additionally, along with many other enemies, the still unused Exploding Snowman was resprited for the
+1.3.5
+update.
+The "
+Do You Want to Slay a Snowman?
+" achievement is a joke on the famous song
+Do You Want to Build a Snowman?
+from the 2013 Disney animated film
+Frozen
+.
+"Snowman" is slang for a gangster, hence the theme of the Frost Legion's enemies.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.3.5
+: All enemy sprites updated.
+Desktop 1.3.0.1
+: Mister Stabby, Snow Balla, and Snowman Gangsta now all drop their own respective banners.
+Desktop 1.1.1
+: Introduced.
+Console version
+Console 1.0.933.1
+: Mister Stabby, Snow Balla, and Snowman Gangsta now all drop their own respective banners. (
+)
+Console 1.0.750.0
+: Mister Stabby, Snow Balla, and Snowman Gangsta now all drop their own respective banners. (
+)
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.1096.2
+: Enemy sprites updated to match Desktop 1.3.5.
+Switch 1.0.711.6
+: Introduced with changes up to Desktop 1.3.0.1.
+Mobile version
+Mobile 1.3.0.7
+: Mister Stabby, Snow Balla, and Snowman Gangsta now all drop their own respective banners.
+Mobile 1.2.10061
+:
+Santa
+now requires the Frost Legion to be defeated before he'll spawn.
+Mobile 1.1.5536
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ItemCheck_UseEventItems()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SpawnNPC()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+UpdateInvasion()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SpawnNPC()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Events
+Random Events
+Starfall
+(Desktop, Console and Mobile versions)
+Rain
+Sandstorm
+(Desktop, Console and Mobile versions)
+Slime Rain
+(Desktop, Console and Mobile versions)
+Meteor Shower
+Coin rain
+(Desktop, Console and Mobile versions)
+Boulder rain
+Meteor rain
+Thunderstorm
+(Desktop, Console and Mobile versions)
+Windy Day
+(Desktop, Console and Mobile versions)
+Summonable Events
+Blood Moon
+Goblin Army
+Frost Legion
+Pirate Invasion
+Solar Eclipse
+Pumpkin Moon
+Frost Moon
+Martian Madness
+(Desktop, Console and Mobile versions)
+Lunar Events
+(Desktop, Console and Mobile versions)
+Party
+(Desktop, Console and Mobile versions)
+Old One's Army
+(Desktop, Console and Mobile versions)
+The Torch God
+(Desktop, Console and Mobile versions)
+Set Events
+Lantern Night
+(Desktop, Console and Mobile versions)
+Seasonal Events
+Valentine's Day
+(3DS version)
+Easter
+(3DS version)
+Oktoberfest
+(3DS version)
+Thanksgiving
+(3DS version)
+Halloween
+Christmas
+Removed
+Events
+Chinese New Year
+St. Patrick's Day
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

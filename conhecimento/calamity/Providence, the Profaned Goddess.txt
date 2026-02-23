@@ -1,0 +1,3029 @@
+Providence, the Profaned Goddess
+Map icon
+Statistics
+Type
+Boss
+Environment
+The Underworld
+–
+The Hallow
+Damage
+0 (Contact)
+80 /
+160
+/
+240
+(Holy Fire)
+108 /
+216
+/
+324
+(Holy Bomb, Molten Blast)
+96 /
+192
+/
+288
+(Holy Crystal Shard)
+72 /
+144
+/
+216
+(Holy Flare, Molten Blob)
+84 /
+168
+/
+252
+(Holy Spear)
+108 /
+216
+/
+324
+(Cocoon Star)
+-35 /
+-50
+/
+0
+(Cocoon Healing Star)
+120 /
+240
+/
+360
+(Holy Blast)
+200 /
+400
+/
+600
+(Holy Ray)
+All damage ×2 (At night)
+Max Life
+250,000 /
+400,000
+/
+600,000
+/
+510,000
+/
+765,000
+Defense
+50
+DR
+30%
+KB
+Resist
+100%
+Inflicts
+debuff
+Holy Flames
+100% chance
+Debuff duration
+4 seconds (Day Holy Ray)
+3 seconds (Day Holy Blast)
+2 seconds (Day Holy Bomb, Day Holy Flame, Day Holy Flare, Day Holy Spear, Day Molten Blast, Day Molten Blob)
+Debuff tooltip
+Dissolving from holy light
+Inflicts
+debuff
+Holy Inferno
+100% chance
+Debuff duration
+Infinite (Too far away)
+Debuff tooltip
+You've gone too far from the Profaned Goddess!
+Inflicts
+debuff
+Icarus' Folly
+100% chance
+Debuff duration
+50 seconds
+Debuff tooltip
+33% decreased wing time
+Infinite flight is disabled
+Inflicts
+debuff
+Nightwither
+100% chance
+Debuff duration
+4 seconds (Night Holy Ray)
+3 seconds (Night Holy Blast)
+2 seconds (Night Holy Bomb, Night Holy Flame, Night Holy Flare, Night Holy Spear, Night Molten Blast, Night Molten Blob)
+Debuff tooltip
+Incinerated by lunar rays
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+Resistant
+Electricity
+-
+Heat
+Resistant
+Drops
+Coins
+1
+50
+Item
+(Quantity)
+Rate
+Mark of Providence
+(Always on first kill)
+100%
+Divine Geode
+(50-60 /
+60-70
+)
+(+75-90 when summoned and defeated at night)
+100%
+Unholy Essence
+(30-40 /
+40-50
+)
+100%
+Elysian Aegis
+100%
+Elysian Wings
+100%
+Profaned Moonlight Dye
+(When summoned and defeated at night)
+(4)
+100%
+Profaned Soul Crystal
+(When defeated only using the
+Profaned Soul Artifact
+in singleplayer)
+100%
+Pristine Fury
+10%
+At least one of the following 7 weapons will always drop:
+Burning Revelation
+25% /
+33.33%
+Holy Collider
+25% /
+33.33%
+Blissful Bombardier
+25% /
+33.33%
+Telluric Glare
+25% /
+33.33%
+Purge Guzzler
+25% /
+33.33%
+Dazzling Stabber Staff
+25% /
+33.33%
+Molten Amputator
+25% /
+33.33%
+Supreme Healing Potion
+(5-15)
+100%
+Providence Mask
+14.29%
+Providence Trophy
+10%
+Providence, the Profaned Goddess (Lore)
+(Always on first kill)
+100%
+Treasure Bag
+(Providence, the Profaned Goddess)
+•
+Blazing Core
+100%
+Providence Relic
+(In
+Master
+or
+Revengeance Mode
+only)
+100%
+/
+100%
+Thank You
+1%
+Sounds
+Hurt
+Killed
+Spawn
+Cast
+Holy Ray
+Holy Blast Shot
+Holy Blast Impact
+Cocoon Star Shot
+Cocoon Star Impact
+Spear Burst
+Holy Inferno Sizzle
+Holy Inferno Burn
+Guardian Spawn
+Guardian Aura Burst
+Guardian Heal
+Death animation
+"There was silence, until Providence spoke once more. 'Let us go forth, and light the world anew.' And it was so."
+Providence, the Profaned Goddess
+is a post-
+Moon Lord
+boss
+that is fought in either
+The Hallow
+or
+The Underworld
+.
+Defeating Providence will provide the player with
+Divine Geodes
+, as well as the
+Mark of Providence
+used to summon three bosses (
+Storm Weaver
+,
+Ceaseless Void
+and
+Signus
+). Additionally,
+Uelibloom Ore
+will generate in the world, and the
+Ravager
+and
+Brimstone Crag
+enemies
+will be buffed and begin to drop
+Bloodstone
+.
+Contents
+1
+Spawn
+2
+Behavior
+2.1
+In all Phases
+2.2
+Phases
+2.2.1
+Blast Phase
+2.2.2
+Flame Phase
+2.2.3
+Cocoon Phase
+2.2.4
+Bomb Phase
+2.2.5
+Molten Phase
+2.2.6
+Holy Ray Phase
+2.3
+In Expert Mode
+2.4
+In Revengeance Mode
+2.5
+In Death Mode
+2.6
+When enraged
+2.7
+On the For the worthy seed
+2.8
+During the Boss Rush
+3
+Summons
+4
+Resistances
+5
+Aftermath
+6
+Notes
+7
+Tips
+8
+Trivia
+9
+History
+Spawn
+[
+edit
+]
+Providence does not spawn on her own and requires the player to summon her with the
+Profaned Core
+while in the Hallow or the Underworld. When summoned, a brief animation plays where light and fire converges above the player before Providence appears in an explosion of flame.
+If the Profaned Core is used again while Providence is at 95% health or higher, she will perform a short animation, fully restore her health, and then become enraged, turning her flames bright cyan. All of her previous projectiles will disappear during the enrage animation.
+Behavior
+[
+edit
+]
+Providence herself deals no contact damage, instead utilizing her wide array of projectiles to deal damage. Providence's attacks and behavior vary depending on which phase and health she is currently in. She switches through these multiple phases pseudo-randomly, spending several seconds in one before choosing another. Most of her projectiles inflict the
+Holy Flames
+debuff
+.
+In all Phases
+[
+edit
+]
+Providence and her attacks become more aggressive as her health decreases.
+Straying more than 175 tiles away from Providence will inflict the
+Holy Inferno
+debuff
+onto the player, causing them to visually burst into flames and take damage over time which exponentially increases in severity. This effect ends once the player returns to Providence's proximity. On higher difficulties, the maximum distance is temporarily decreased during cocoon phases.
+The distance beyond which the player will start burning is represented by a flaming border that fades into view if the player approaches it.
+When at 75% health, Providence can now use an attack depending on the biome she was summoned in.
+In the Underworld, Providence can summon a
+Holy Crystal
+at certain points in her attack pattern that follows directly above the player.
+The giant crystal periodically rains down 10 smaller
+Holy Crystal Shards
+, which deal damage to the player if touched.
+The crystal will disappear after 60 /
+35
+seconds.
+In the Hallow, Providence is capable of entering her holy ray phase.
+When at 34% health, Providence will spawn the
+Profaned Guardians
+. These Guardians do not attack or deal damage, and passively orbit around Providence while providing her buffs to her stats while alive.
+While the Offense Guardian is alive, Providence will deal 25% increased damage, indicated by a blazing light within her core.
+While the Defense Guardian is alive, Providence's defense will be doubled to 100, indicated by a flaming shield around her body.
+While the Healer Guardian is alive, Providence will recover 0.5% of her maximum health (1,563 /
+2,500
+/
+3,000
+health) every 1.5 /
+1
+seconds.
+Providence's delay between attacks will increase by 15% for every Profaned Guardian alive.
+When at 15% health, Providence attacks more aggressively and uses every possible attack towards the player.
+Phases
+[
+edit
+]
+Blast Phase
+[
+edit
+]
+Providence flies back and forth above the player and fires massive
+Holy Blasts
+that erupt into
+Holy Fire
+on impact. The holy fire spreads out in all directions before briefly homing in on the player.
+Flame Phase
+[
+edit
+]
+Providence flies directly above the player and drops
+Holy Fire
+that stop in the air, then split into more holy fire which travel either horizontally or vertically.
+Cocoon Phase
+[
+edit
+]
+Providence hides in her cocoon, increasing her damage reduction to 90%, and reducing the distance needed to trigger the
+Holy Inferno
+debuff
+if the Profaned Guardians are not alive.
+While hiding in her cocoon she can do 1 of 2 attacks.
+She emits waves of damaging cocoon stars in all directions, with additional stars fired directly at the player. The number of stars increases as her health decreases.
+She also fires cocoon healing stars, which have a 25% /
+16.67%
+/
+12.5%
+/
+0%
+chance to spawn and will heal the player for 35 /
+50
+/
+0
+health on contact. These stars do not take away adrenaline, are more vibrant, and are interspersed with the damaging stars.
+The maximum safe distance the player can be from the boss is reduced to
+162.5
+/
+150
+/
+137.5
+tiles.
+She fires barrages of
+Holy Spears
+from herself in a pattern; one barrage is directed towards the player, is slower and has a different color.
+The maximum safe distance the player can be from the boss is reduced to
+156.25
+/
+134.375
+/
+112.5
+tiles.
+After the cocoon star attack ends, a
+status message
+stating "Holy flames burn at your wings..." appears in the chat and the
+Icarus' Folly
+debuff
+is applied to all players near the boss for 50 seconds. Icarus' Folly will reduce mobility by decreasing wing flight time by 33% and disabling infinite flight. It can be avoided if the player is submerged in liquids while she is inflicting the debuff.
+Bomb Phase
+[
+edit
+]
+Providence flies directly above the player and drops
+Holy Bombs
+that linger in place. Holy bombs continually emit
+Holy Flares
+that drift towards the player.
+Molten Phase
+[
+edit
+]
+Providence flies back and forth above the player and fires
+Molten Blasts
+that explode on impact into several
+Molten Globs
+. The molten globs stay on the ground for some time and deal damage if touched.
+Holy Ray Phase
+[
+edit
+]
+Occurs when at 75% health if she was summoned in the Hallow.
+Providence's damage reduction increases to 90%.
+Providence's movement speed will slow, and she will begin to charge up energy. Shortly afterwards, she fires a continuous
+Holy Ray
+from her core which is aimed near the player. The ray sweeps across the area in an arc and deals massive damage on contact.
+In
+Expert Mode
+[
+edit
+]
+Providence moves slightly faster and has a slightly higher fire rate.
+The cocoon healing stars heal the player for 50 health instead of 35.
+In
+Revengeance Mode
+[
+edit
+]
+During her holy ray phase, Providence now fires 2 holy rays instead of 1, which converge inward towards each other and leave a small gap in between.
+Providence's movement and firing methods during the blast, molten, and bomb phases are modified.
+Providence continuously increases in speed when flying in the same direction for longer than 2.5 seconds, up to a maximum of roughly doubled speed, making running and kiting strategies more difficult.
+She returns to normal speed upon changing direction.
+The Healer Guardian heals Providence every 1 seconds instead of 1.5.
+In
+Death Mode
+[
+edit
+]
+Providence has a new, different attack pattern which is significantly more difficult and harder to predict.
+She has decreased attack delay as her health decreases.
+She will no longer summon cocoon healing stars while hiding in her cocoon.
+The crystal will disappear after 35 seconds instead of a minute.
+When enraged
+[
+edit
+]
+Providence's flames and projectiles are cyan instead of orange.
+All of Providence's attacks have their base damage doubled.
+Providence gains
+reactive damage reduction
+.
+All difficulty mode changes, regardless of the world's difficulty mode.
+Providence always acts as if she is in the Hallow and the Underworld and is therefore able to both summon the crystal and enter her holy ray phase.
+Providence can use her crystal and
+Holy Ray
+attacks regardless of health.
+The holy ray fires 4 converging lasers instead of 2 when at 50% health.
+The crystal will disappear after 3.5 seconds, firing small shards every 0.5 seconds, 10 times faster than during the day.
+She moves even faster and has an even higher fire rate.
+She takes one less second to switch between each phase.
+Her attacks will inflict
+Nightwither
+instead of Holy Flames.
+She loses the ability to summon Profaned Guardians.
+On the
+For the worthy
+seed
+[
+edit
+]
+She is 75% smaller.
+Has greatly increased speed.
+During the
+Boss Rush
+[
+edit
+]
+All difficulty mode changes, regardless of the world's difficulty mode.
+Providence always acts as if she is in both the Hallow and the Underworld, and is therefore able to summon the crystal and enter her holy ray phase.
+She moves even faster and has an even higher fire rate.
+Summons
+[
+edit
+]
+Providence Offense
+Map icon
+Statistics
+Type
+Flying Enemy
+Environment
+The Hallow
+–
+The Underworld
+Damage
+0
+Max Life
+31,875 /
+63,750
+/
+71,718
+Defense
+40
+DR
+30%
+KB
+Resist
+100%
+Immune to
+Sounds
+Hurt
+Killed
+Providence Defender
+Map icon
+Statistics
+Type
+Flying Enemy
+Environment
+The Hallow
+–
+The Underworld
+Damage
+0
+Max Life
+18,750 /
+37,500
+/
+42,186
+Defense
+50
+DR
+40%
+KB
+Resist
+100%
+Immune to
+Sounds
+Hurt
+Killed
+Providence Healer
+Map icon
+Statistics
+Type
+Flying Enemy
+Environment
+The Hallow
+–
+The Underworld
+Damage
+0
+Max Life
+15,000 /
+30,000
+/
+33,750
+Defense
+30
+DR
+20%
+KB
+Resist
+100%
+Immune to
+Sounds
+Hurt
+Killed
+Resistances
+[
+edit
+]
+Providence takes:
+65% damage from
+Vanishing Point
+.
+Aftermath
+[
+edit
+]
+Uelibloom Ore
+will be generated in
+Mud Blocks
+throughout the world.
+Enemies
+within the
+Brimstone Crag
+are buffed and begin dropping
+Bloodstone
+.
+Scryllars
+will begin dropping the
+Guidelight of Oblivion
+.
+The Ravager is also buffed and begins dropping
+Necromantic Geodes
+instead of
+Fleshy Geodes
+, alongside the
+Bloodflare Core
+.
+Bloodfins
+can now be caught when fishing in the Brimstone Crag.
+Notes
+[
+edit
+]
+Providence has a unique death animation where she releases a large shockwave as her core shatters, becomes engulfed in harsh flames, and promptly explodes into a blinding flash of light and multicolored sparkles.
+As the Healer Guardian restores her health, her attacks reduce in aggressiveness.
+If she is brought back above 75% health, the giant crystal will disappear shortly after and she will no longer enter her holy ray phase until she is brought back below 75% health.
+During her spawn animation, she will have significant amounts of damage reduction to prevent players from taking advantage of it.
+If Providence takes any damage during the day, her night-exclusive items will not drop.
+When Providence has been defeated, the remaining Profaned Guardians will immediately vanish.
+Tips
+[
+edit
+]
+For more elaborate strategies on defeating Providence, the Profaned Goddess, including
+weapon
+and
+arena
+recommendations, see
+Guide:Providence, the Profaned Goddess strategies
+.
+Pay close attention to your surroundings. This fight can potentially be very chaotic and hard to manage, so extra care must be taken to keeping track of and dodging projectiles, even those not currently on the screen.
+When Providence enters her Cocoon Phase, she will hide in her cocoon and emanate waves of stars or spears. Try not to stray too far away from her during this phase, as the projectiles speed up over time and can become very hard to dodge, in addition to the Holy Inferno debuff potentially dealing massive damage if the player strays too far. However, take care not to stay too close, as the projectiles will be too close together to dodge.
+If the player is confident in their dodging abilities, they can try to weave between the projectiles and run into the green healing stars to restore some HP. Note that in Death Mode the healing green stars are not present.
+The healing stars will still appear in Master and Master Revengenance modes, but will not heal or deal damage to the player. They can, however, disorient the players trying to catch them, potentially leading them into getting hit by damaging stars.
+When Providence is in her Holy Ray Phase, her movement speed will drastically decrease, the player should use this to their advantage to easily dodge it.
+Dodging the ray should be the player's primary objective during this phase due to the fact that the ray can quickly deplete the player's health, and during this phase, Providence will take minimal damage from the player due to her increased defensive stats.
+Similar to the small Phantasmal Deathrays used by
+True Eyes of Cthulhu
+, Providence's Holy Rays cannot pass through blocks, making blocks useful for dodging.
+The
+Rod of Discord
+or the
+Normality Relocator
+can be used to dodge the rays if needed.
+Having a multi-layered arena can make the fight much easier as the player can land on platforms to reset their flight time.
+This is especially valuable when the player is afflicted with the Icarus' Folly debuff as it offsets the hampered mobility and helps avoid the molten globs.
+Attacks will have little effect on Providence and summons will not attack her while she is firing her Holy Rays or in her Cocoon Phase, so it is better to wait to use
+Rage
+and
+Adrenaline
+until immediately afterwards.
+Running slowly in a horizontal straight line can help dodge the crystal at night.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for  Providence, the Profaned Goddess:
+"In a time lost to memory, there were four visionaries. With righteous fury, they slew a dragon, and their leader gorged Herself upon its auric soul of Flame. "The world is without guidance, and its people are filled with darkness." She said. There was silence, until Providence spoke once more. "Let us go forth, and light the world anew." And it was so."
+Providence's
+theme
+is
+Unholy Insurgency
+, which was made by the artist
+DM DOKURO
+.
+The definition of insurgency is "an active revolt or uprising," so the name of the song could refer to the player rising up to strike down Providence or Providence rising up to cleanse the world of all sin.
+The old theme for Providence used to be the track
+Adventure's End
+from the game
+Mario & Luigi: Dream Team
+. This was changed due to copyright-related reasons.
+A few weeks before Unholy Insurgency was introduced, Providence's theme was changed to
+Siren's Call (Seafoam Mix)
+, which was also composed by DM DOKURO.
+If a music box is played while Providence is alive, the two played songs will play together. Her theme will stop playing when the game is paused, allowing the music box to play alone.
+The word "Providence" is often used as a name synonymous with God, particularly the
+Christian God
+.
+The name of the debuff "Icarus' Folly" references Icarus from Greek mythology, who used wings created with wax to achieve flight. However, he tested his limits and flew too close to the sun, melting his wings and causing him to fall back to Earth to his death.
+She was previously named "Providence, the Profaned
+God"
+. This was changed due to Providence being referred to as female in
+lore
+entries and by the developers, and "goddess" is the feminine word for "god".
+If the
+Boss Checklist Mod
+is installed, her unique despawn message will be "The Profaned Goddess veils herself in purifying flame, leaving only ashes behind..."
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed health from 312,500 /
+500,000
+/
+600,000
+/
+637,500
+/
+765,000
+to 250,000 /
+400,000
+/
+600,000
+/
+510,000
+/
+765,000
+.
+Nerfed holy ray damage from 200 /
+400
+/
+440
+/
+480
+/
+600
+to 200 /
+400
+/
+600
+, holy blast damage from 150 /
+264
+/
+288
+/
+312
+/
+450
+to 120 /
+240
+/
+360
+, holy bomb and molten blast damage from 140 /
+228
+/
+252
+/
+276
+/
+420
+to 108 /
+216
+/
+324
+, crystal shard damage from 140 /
+228
+/
+252
+/
+276
+/
+420
+to 96 /
+192
+/
+288
+, spear damage from 140 /
+220
+/
+244
+/
+268
+/
+420
+to 84 /
+168
+/
+252
+, cocoon star damage from 140 /
+220
+/
+244
+/
+268
+/
+420
+to 108 /
+216
+/
+324
+, holy fire damage from 120 /
+192
+/
+220
+/
+248
+/
+360
+to 80 /
+160
+/
+240
+, and holy flare and molten blob damage from 105 /
+171
+/
+189
+/
+207
+/
+315
+to 72 /
+144
+/
+216
+.
+Now has new spawn and death animations.
+Music now fades out during the spawn animation, then immediately cuts to her theme when she begins attacking.
+Now enrages when the Profaned Core is used again while above 95% health instead of at nighttime. This is accompanied by a new enrage animation. During the enrage animation, existing Providence projectiles are despawned and she will heal back to full health.
+Her and her Guardians are now immune to Daybroken, but no longer immune to Nightwither.
+Smoothened all sprite animations.
+Added new visual effects to all projectiles in the fight.
+Decreased Holy Flames duration from holy ray from 6.67 seconds to 4, from holy blasts from 5.33 seconds to 3, and from holy bombs and molten blasts from 2.67 seconds to 2. Increased Holy Flames duration from holy fires and molten blobs from 1.33 seconds to 2.
+Holy blasts and molten blasts now start off slow and accelerate over time. They now have predictive aim if she is flying ahead of the player and moving in the same direction as them.
+Slightly increased holy blast velocity in Expert Mode and Revengeance Mode.
+Holy fire split fireballs now have faster maximum velocity in higher difficulties.
+Holy ray is now larger, but rotates a slightly smaller distance.
+Molten blobs and crystal shards no longer deal defense damage.
+Holy blasts splitting into twice as many holy fires, splitting holy fires having random speed, increased molten blob speed when spawned, cocoon spear attack firing extra spears in the opposite direction, and cocoon stars having oscillating speed now occur in For the worthy instead of Legendary Mode.
+Decreased coin drop value from
+3
+to
+1
+50
+.
+Item drops now float in the air, with a fiery visual effect. No longer spawns a loot box when fought in the Underworld.
+Now always drops Elysian Aegis and Elysian Wings instead of being dependent on the biome she is spawned in.
+Increased Unholy Essence drop amount from 20-30 /
+25-35
+to 30-40 /
+40-50
+.
+Increased standard Divine Geode drop amount from 25-30 /
+30-40
+to 50-60 /
+60-70
+, and extra amount dropped when enraged from 30-40 to 75-90.
+Blazing Core now only drops in Expert Mode.
+No longer takes 20% damage from Hell's Sun.
+Fixed Guardians having contact damage from 1 frame when initially spawned in.
+Fixed several desync issues in multiplayer.
+Fixed glowmask missing several pixels and being misaligned.
+Fixed rainbow coloring and negative healing in the Get fixed boi seed not working properly.
+Fixed shield overlay breaking when inflicted with Miracle Blight.
+2.0.4.003
+: Fixed her always being enraged in the Don't dig up seed instead of never enraging.
+2.0.4.001
+:
+Now properly scales health in Master Mode. This should result in lower health overall.
+Buffed holy blast damage from 150 /
+264
+/
+288
+/
+300
+/
+432
+to 150 /
+264
+/
+288
+/
+312
+/
+450
+, holy bomb, molten blast, and crystal damage from 140 /
+228
+/
+252
+/
+264
+/
+378
+to 140 /
+228
+/
+252
+/
+276
+/
+420
+, holy fire damage from 120 /
+192
+/
+220
+/
+236
+/
+330
+to 120 /
+192
+/
+220
+/
+248
+/
+360
+, holy spear and cocoon star damage from 140 /
+220
+/
+244
+/
+256
+/
+366
+to 140 /
+220
+/
+244
+/
+268
+/
+420
+, and holy flare and molten blob damage from 105 /
+171
+/
+189
+/
+198
+/
+284
+to 105 /
+171
+/
+189
+/
+207
+/
+315
+. Changed holy ray damage from 200 /
+400
+/
+440
+/
+464
+/
+660
+to 200 /
+400
+/
+440
+/
+480
+/
+600
+.
+No longer enrages based on time in the Don't dig up seed.
+Increased the brightness of holy spears.
+Guardians now have 25% less health and 10% less damage in Master Mode.
+Now takes 65% damage from Elemental Lance.
+Fixed a crash caused by her fire border drawing when she does not exist.
+Fixed Holy Crystal sometimes not spawning during the night.
+2.0.3.007
+:
+Added a visual flaming border around her to show when Holy Inferno will be inflicted. This border fades in as the player gets closer to it.
+Holy Inferno border now smoothly expands back to normal size after a cocoon phase instead of instantly snapping back to normal.
+The player now only receives the flaming visuals while inflicted with Holy Inferno instead of when they get close to being inflicted.
+Removed her sky shader.
+Now drops an extra 30-40 Divine Geodes when defeated at nighttime.
+Fixed her bestiary entry using the wrong apostrophe.
+2.0.3.005
+:
+Decreased holy ray Holy Flames or Nightwither duration from 10 seconds to 6.67.
+Decreased holy blast Holy Flames or Nightwither duration from 8 seconds to 5.33.
+Decreased holy bomb and molten blast Holy Flames or Nightwither duration from 4 seconds to 2.67.
+Decreased cocoon star, holy flare, and holy spear Holy Flames or Nightwither duration from 3 seconds to 2.
+Decreased holy fire and molten blob Holy Flames or Nightwither duration from 2 seconds to 1.33.
+Now forces net syncs, even if the net spam counter is too high.
+Added new visuals effects for Holy Inferno and Icarus' Folly.
+2.0.3.003
+:
+Improved the visuals of her shield while the Defense Guardian is alive.
+Guardians now orbit slightly farther away from her.
+2.0.3.001
+:
+No longer enrages outside the Hallow or Underworld.
+Guardians are no longer trackable by the vanilla boss health bar.
+Now drops Elysian Aegis or Elysian Wings per player in multiplayer.
+2.0.2.002
+:
+Decreased Boss Checklist Mod difficulty value from 19.01 to 19.
+Changed Boss Checklist Mod despawn message from "The Profaned Goddess vanishes in a burning blaze." to "The Profaned Goddess veils herself in purifying flame, leaving only ashes behind…"
+Her and all Profaned Guardians now properly display vanilla debuff colors and Hunter Potion effects.
+Fixed crystal attacks not functioning properly in multiplayer.
+2.0.2.001
+:
+Cocoon attacks no longer prevent homing projectiles from targeting the boss.
+Molten Blasts and Holy Blasts travel through tiles until they intersect with the player's original position when the projectile was fired.
+Molten Blasts and Holy Blasts no longer die immediately upon touching water/lava.
+Molten Blobs float to the top of water/lava.
+Added outlines to all fire projectiles.
+Now has a visual shield around her while the defender is alive and a pulsating star in her center while the attacker is alive, showing that her defense and attack are being buffed respectively.
+The Underworld biome now takes priority over the Hallow biome for her behavior and drops.
+Holy Inferno no longer reduces the player's movement speed.
+Changed Bestiary entry from "A deity of stone and fire. Her flame burns for one reason alone— to cleanse the world of its sinful existence, and to purify those who live upon it." to "A deity of stone and fire. Her flame burns for one reason alone— to cleanse the world of life, so that all may suffer no longer."
+2.0.1.002
+:
+Holy Blasts now explode into an even spread of fire. Decreased fire count from 8 to 6 during the day, 10 to 8 during the night.
+No longer inflicts Holy Inferno during her death animation.
+Now drops 4 Profaned Moonlight Dye at night instead of 3-4.
+Changed the status message from "The air is burning..." to "Holy flames burn away at your wings...".
+Changed the death animation sound.
+Now takes 20% damage from Hell's Sun.
+2.0.1.001
+:
+Now spawns her Holy Fire projectiles slightly higher up to prevent cheap hits.
+Now drops 20-30 Unholy Essences in Normal Mode as intended, and now drops 25-30 Divine Geodes instead of 15-20.
+Treasure Bag now drops
+30-40
+Divine Geodes instead of
+20-30
+.
+Increased the spread of gores by 75%.
+2.0.0.003
+: Fixed her not dropping Divine Geodes in Classic Mode.
+1.5.1.003
+:
+Now drops
+3
+.
+No longer becomes invulnerable if the player leaves the Hallow or Underworld for 5 seconds. Instead, she will now become more aggressive.
+Renamed the Profaned Guardians in the fight to 'Providence Offense", "Providence Defender" and "Providence Healer".
+Fixed an issue that caused her to not drop loot in multiplayer.
+1.5.1.001
+:
+Nerfed health from 330,000 /
+528,000
+/
+600,000
+to 312,500 /
+500,000
+/
+600,000
+.
+Buffed Holy Blast damage from 130 /
+208
+/
+228
+/
+240
+to 150 /
+264
+/
+288
+/
+300
+.
+Buffed Molten Blast damage from 110 /
+168
+/
+196
+/
+208
+to 140 /
+228
+/
+252
+/
+264
+.
+Changed Molten Blob damage from 110 /
+168
+/
+196
+/
+208
+to 105 /
+171
+/
+189
+/
+198
+.
+Buffed Holy Bomb damage from 120 /
+192
+/
+220
+/
+236
+to 140 /
+228
+/
+252
+/
+264
+.
+Nerfed Holy Flare damage from 120 /
+192
+/
+220
+/
+236
+to 105 /
+171
+/
+189
+/
+198
+.
+Buffed Holy Spear damage from 130 /
+208
+/
+228
+/
+240
+to 140 /
+220
+/
+244
+/
+256
+.
+No longer reduces the effectiveness of Cursed Inferno's damage reduction loss.
+The defensive Profaned Guardian now orbits around Providence instead of attacking the player. It no longer deals contact damage. While the defensive guardian is alive, Providence's defense is multiplied by 2.
+Changed the healer Profaned Guardian's health from 30,000 to 15,000 /
+30,000
+. It now orbits around Providence in a fixed circular path. The time taken to heal Providence no longer changes with the amount of Profaned Guardians alive. Decrease time taken to heal from 2 /
+1.5
+seconds to 1.5 /
+1
+.
+The offensive Profaned Guardian now orbits around Providence instead of aggressively attacking the player. It no longer deals contact damage or spawns flare dust. While the offensive guardian is alive, Providence's damage is multiplied by 1.25.
+Decreased Providence's attack delay while Profaned Guardians are alive from 1.25, 1.5, and 2 to 1.15, 1.3, and 1.45 while 1, 2, and 3 Profaned Guardians are alive respectively.
+No longer moves at half speed while firing the Holy Ray when the Profaned Guardians are alive. Decreased Holy Ray velocity reduction per amount of Profaned Guardian alive.
+Can now aim Cocoon Stars at the player while Profaned Guardians are alive.
+Cocoon Star attack now deals 140 /
+220
+/
+244
+/
+256
+damage instead of 100 /
+150
+/
+180
+/
+200
+. It no longer ignores player defensive stats or immunity frames. Increased Holy Flames or Nightwither duration from 1 second to 3.
+Healing stars no longer heal the player while the player has immunity frames.
+Molten Blobs now inflict defense damage and share a similar immunity frame system to other projectiles in the fight.
+Now vulnerable to cold and water debuffs, but resistant to sickness and heat debuffs.
+Now has a death animation.
+Now drops Blazing Core regardless of world difficulty.
+Added Profaned Moonlight Dye to her
+Boss Checklist
+loot list.
+1.5.0.001
+:
+Nerfed health from 440,000 /
+704,000
+/
+800,000
+to 330,000 /
+528,000
+/
+600,000
+.
+Nerfed Boss Rush health from 12,500,000 /
+20,000,000
+to 1,250,000 /
+2,000,000
+.
+Nerfed damage reduction from 35% to 30%.
+Nerfed Offensive Guardian health from 42,500 /
+85,000
+to 31,875 /
+63,750
+.
+Nerfed Defensive Guardian health from 25,000 /
+50,000
+to 18,750 /
+37,500
+.
+Nerfed Healer Guardian health from 40,000 to 30,000, and defense from 35 to 30. Buffed damage reduction from 15% to 20%.
+No longer immune to any debuffs except Confused, Pearl Aura, Holy Flames, and Nightwither.
+Day and Night Cocoon stars now reset the Adrenaline Meter if they contact the player. This change does not affect the Healing Cocoon stars.
+Healing Cocoon stars now have a 25% /
+16.67%
+/
+12.5%
+/
+0%
+chance to spawn during the cocoon phase instead of a static 25% chance in Normal, Expert, and Revengeance Mode.
+Healing Cocoon stars are now more vibrant.
+Non-healing Cocoon stars are now rotated by 45 degrees.
+Holy Bomb and Flare projectiles now use a circular hitbox.
+All Guardians now have map icons.
+Loot will now only spawn in a box in the Underworld biome. Decreased box size by 67%.
+When afflicted by Holy Inferno, the player is marked with a flaming icon instead of reducing vision.
+No longer takes 50% more damage from Elemental Axe minions.
+Hit sound now has a slight delay.
+Projectiles now inflict Holy Flames for 3 seconds instead of 2-5. Holy Ray beam now inflicts Holy Flames for 7 seconds instead of 5.
+In multiplayer, she can now target and fire projectiles at multiple players at once. This is capped at 5 players.
+Holy Inferno now decreased player movement speed by 25% when inflicted.
+Nerfed Icarus' Folly flight time penalty from 75% to 33%.
+Now drops Supreme Healing Potions.
+Projectiles now create less dust.
+Fixed several desync issues.
+1.4.5.006
+:
+Shader darkness effect now acts as if it's at max distance during all attacks while any Profaned Guardian is alive.
+Fixed a bug with the shader darkness where Holy Inferno would be inflicted before the shader became fully dark.
+1.4.5.005
+: Increased the distance the player needs to be before the screen shader becomes black during fight.
+1.4.5.004
+:
+Molten Blobs now last 15 seconds on the ground instead of 20.
+Holy Spears can no longer slightly home in on the player.
+Death Mode no longer multiplies the rate at which holy spears are fired by 2.
+Screen shader now gradually grows brighter when the player gets within 20 tiles of her Holy Inferno debuff distance. The screen shader is at max brightness while the player is too far away and will be inflicted with Holy Inferno.
+Providence at nighttime now fires 4 lasers during her scissor laser attack.
+Fixed a bug that prevented nighttime form from spawning the crystal rock.
+Fixed a bug that prevented her from correctly executing her scissor laser attack.
+1.4.5.003
+:
+Attack delay now decreases as her health decreases in Death Mode.
+Buffed Offense Profaned Guardian Flare Dust damage from 140 /
+220
+/
+242
+/
+255
+to 140 /
+220
+/
+244
+/
+256
+.
+Nerfed Defense Profaned Guardian contact damage from 100 /
+200
+/
+229
+/
+248
+to 100 /
+200
+/
+220
+/
+232
+.
+Nerfed Holy Fire damage from 120 /
+192
+/
+220
+/
+238
+to 120 /
+192
+/
+220
+/
+236
+.
+Buffed Molten Blast damage from 110 /
+168
+/
+193
+/
+208
+to 110 /
+168
+/
+196
+/
+208
+.
+Buffed Molten Glob damage from 110 /
+168
+/
+193
+/
+208
+to 110 /
+168
+/
+196
+/
+208
+.
+Nerfed Holy Bomb damage from 120 /
+192
+/
+220
+/
+238
+to 120 /
+192
+/
+220
+/
+236
+.
+Nerfed Holy Blast damage from 130 /
+208
+/
+228
+/
+241
+to 130 /
+208
+/
+228
+/
+240
+.
+Nerfed Holy Spear damage from 130 /
+208
+/
+228
+/
+241
+to 130 /
+208
+/
+228
+/
+240
+.
+Changed Cocoon Star damage from 100 /
+150
+/
+200
+to 100 /
+150
+/
+180
+/
+200
+.
+Buffed Crystal Shard damage from 140 /
+228
+/
+250
+/
+264
+to 140 /
+228
+/
+252
+/
+264
+.
+1.4.5.002
+:
+Now immune to Nightwither.
+Now drops both Elysian Aegis and Elysian Wings when defeated entirely at nighttime, regardless of the biome the player is in.
+Updated various aurora visuals.
+Resprited Icarus' Folly. Previous sprite was
+Fixed a bug that caused the game to crash when summoned in the Underworld.
+Fixed an oversight that allowed her to drop Profaned Moonlight Dye regardless if damage was dealt at daytime.
+1.4.5.001
+:
+Added the ability to fight Providence at night. During the night, Providence has a modified and more intense AI.
+There is now a 2-second delay before she can use another attack after finishing a cocoon phase.
+The cocoon flame and spear attacks are now more pattern-based.
+Molten Phase no longer occurs in Normal Mode.
+Now has a unique summoning animation that plays when the Profaned Core is used.
+Guardians now inflict Holy Flames for 5 seconds on contact instead of On Fire! for 10 seconds.
+No longer immune to Ichor or War Cleave.
+Now drops Profaned Moonlight Dye when defeated entirely at nighttime.
+Increased Divine Geode drop amount from 10-15 /
+15-25
+to 15-20 /
+20-30
+.
+1.4.4.003
+: Resprited Holy Inferno. Previous sprite was
+1.4.4.002
+: Now takes 50% more damage from Elemental Axe.
+1.4.4.001
+: Now has a glowmask.
+1.4.3.002
+:
+Buffed base damage reduction from 25% to 35%.
+Reordered attack pattern.
+Cocoon flames now move inwards if the player is too close to Providence.
+Holy Flares now last 14 seconds instead of 10.
+Now despawns her Holy Flares and Holy Fire projectiles when she goes into a cocoon phase.
+Attack rates now scale with active guardians at
+20%
+health instead of
+25%
+.
+Her and offensive guardian are no longer immune to Astral Infection, Betsy's Curse, or Celled.
+Healer and defender guardians are no longer immune to Astral Infection, Betsy's Curse, Celled, or Oiled.
+1.4.3.001
+:
+Nerfed defensive Profaned Guardian's contact damage from 100 /
+200
+/
+250
+/
+287
+to 100 /
+200
+/
+220
+/
+232
+.
+Nerfed offensive Profaned Guardian's contact damage from 120 /
+240
+/
+300
+/
+345
+to 120 /
+240
+/
+264
+/
+278
+.
+Nerfed holy bomb and holy fire damage from 120 /
+192
+/
+240
+/
+276
+to 120 /
+192
+/
+220
+/
+238
+.
+Nerfed molten blast and molten blob damage from 110 /
+168
+/
+210
+/
+241
+to 110 /
+168
+/
+193
+/
+208
+.
+Nerfed holy blast and holy spear damage from 130 /
+208
+/
+260
+/
+299
+to 130 /
+208
+/
+228
+/
+241
+.
+Nerfed crystal shard damage from 140 /
+228
+/
+285
+/
+327
+to 140 /
+228
+/
+250
+/
+264
+.
+Nerfed holy ray damage from 200 /
+400
+/
+500
+/
+575
+to 200 /
+400
+/
+440
+/
+464
+.
+Now only drops Rune of Kos on the first kill.
+Death Mode changes:
+Attack rate stops decreasing proportional to the amount of guardians when below 25% health instead of 15%.
+Can use the Holy Ray or Crystal immediately instead of below 75% health.
+Decreased healing rate on Healer Guardian by 50%.
+Moves at the highest speed immediately, instead of gradually speeding up as health lowers.
+Fires all projectiles at the highest rate and speed immediately, instead of gradually increasing rate and speed as health lowers.
+1.4.2.108
+:
+Now has unique spawn, hit, laser, and death sound effects.
+Now forcibly classified as organic for the purposes of finite use weaponry.
+1.4.2.106
+:
+Buffed Holy Blast damage from 126 /
+184
+to 130 /
+208
+, Holy Fire damage from 118 /
+160
+to 120 /
+192
+, Molten Blast damage from
+156
+to
+168
+, Holy Bomb damage from
+176
+to
+192
+, Holy Shot damage from
+192
+to
+208
+, and crystal's damage from
+208
+to
+228
+.
+Buffed the offensive guardian's contact damage from 100 /
+200
+to 120 /
+240
+, and defense from 30 to 40.
+Buffed the defensive guardian's contact damage from 80 /
+160
+to 100 /
+200
+, and defense from 40 to 50.
+Buffed the healer guardian's defense from 30 to 35.
+1.4.2.105
+:
+Nerfed Cocoon Flame damage in Death Mode from 300 to 200.
+Speed and projectile fire rates are now reduced for each Profaned Guardian alive.
+Crystal and Holy Ray attacks are now exclusive to the Underworld and the Hallow respectively. Both attacks can still occur at once in Boss Rush.
+In Revengeance Mode, she now shoots two Holy Rays that rotate towards each other until leaving a small space.
+If she is inside of tiles, the Holy Rays can go through tiles.
+Now moves further horizontally while she is firing Molten Blasts and Holy Bombs. However, she cannot fire them while directly over the player.
+Now moves slower during her Holy Ray, and will move even slower for each Profaned Guardian alive.
+Cocoon flames now last 4 seconds instead of 5.
+Increased spread of crystal shards, and each wave of shards now has 14 shards instead of 10.
+Crystal shards now ignore tiles for 5 seconds instead of 8, and fall faster in Revengeance Mode.
+Cocoon flames are now instantly opaque instead of fading in.
+Holy Fire, Holy Flare, and Holy Spear projectiles now pierce through the player.
+Holy Shot are now slightly transparent to differentiate them from the aimed spears.
+The offensive and defense guardians no longer shoot spears.
+The offensive guardian's Flare Dusts no longer produce dust and have a significantly smaller explosion.
+Reduced screen shader intensity.
+Icarus' Folly no longer multiplies the player's horizontal speed by 0.99 every frame, now sets the player's flight time to 400 instead of 100 if they have over 400 flight time, and now reduces flight time by 50% instead of 66%. The debuff can now also be cancelled out by water.
+Resprited Holy Inferno. Previous sprite was
+Fixed Holy Laser offset on her.
+1.4.2.104
+:
+Can now be lifestealed off of while not in either of her cocoon phases.
+Can now drop Elysian Aegis and Elysian Wings in Normal Mode.
+1.4.2.103
+:
+Now drops biome exclusive drops for all players in multiplayer.
+Spears now have afterimages.
+1.4.2.102
+:
+Now immune to Coldheart Icicle.
+All three guardians now become completely invincible when enraged instead of setting their defense values to 99,999.
+Tweaked sky shader color.
+1.4.2.101
+:
+Now heals more quickly the more guardians there are alive.
+Molten Blobs are now larger.
+Fixed offensive guardian latching onto the player and stun locking them.
+1.4.2.003
+:
+Buffed Boss Rush health from 10,000,000 /
+16,000,000
+/
+19,200,000
+to 12,500,000 /
+20,000,000
+/
+24,000,000
+.
+Can no longer be targeted while firing Holy Ray.
+1.4.2.002
+: Fixed an error where the internal value for it wasn't resetting.
+1.4.2.001
+:
+Buffed health from 264,500 /
+423,300
+/
+478,400
+/
+644,000
+to 440,000 /
+704,000
+/
+800,000
+/
+1,144,000
+.
+Buffed Boss Rush health from
+17,600,000
+to
+19,200,000
+.
+Buffed offensive guardian's health from 37,500 /
+75,000
+to 42,500 /
+85,000
+, contact damage from 80 /
+160
+to 100 /
+200
+, spear damage from 96 /
+132
+to 118 /
+160
+, and flare dust damage from 112 /
+152
+to 118 /
+160
+.
+Buffed defensive guardian's health from 21,875 /
+43,750
+to 25,000 /
+50,000
+, and spear damage from 96 /
+132
+to 118 /
+160
+.
+Buffed healer guardian's health from 37,500 /
+75,000
+to 40,000 /
+80,000
+.
+Now starts attacking more often below 15% health instead of 25%.
+Guardians are now only spawned once during the fight.
+No longer becomes invincible during the guardian phase.
+Now moves vertically towards the player quicker while firing her Holy Ray.
+Projectiles no longer gain extra damage once she starts attacking more often.
+Projectiles are now shot more rapidly once she's at or below 10% health instead of just below 10% health.
+Increased distance before attack pattern is reset.
+Crystal now lasts for 60 /
+35
+seconds instead of 65.
+Molten Blobs now have an immunity frame cooldown slot of 0 instead of 1.
+Projectiles now have more descriptive names.
+Can no longer be lifestealed off of.
+Offensive guardian now has afterimages.
+The offensive guardian now gains increased contact damage depending on which attack it's performing.
+Decreased minimum coin drop count from
+1
+to
+50
+.
+Guardians now have gores.
+Fixed negative healing flames not killing the player in Armageddon.
+1.4.1.003
+:
+Decreased minimum coin drop amount from
+3
+to
+1
+.
+All of her Guardians no longer drop money.
+Now starts attacking more frequently at 25% health instead of 50%, and smoothened movement during laser attack.
+1.4.1.001
+:
+Buffed Boss Rush health from 9,000,000 /
+14,400,000
+/
+15,840,000
+to 10,000,000 /
+16,000,000
+/
+17,600,000
+.
+Buffed offensive guardian's Boss Rush health from 200,000 /
+400,000
+/
+500,000
+to 400,000 /
+800,000
+/
+1,000,000
+.
+Buffed defensive guardian's Boss Rush health from 150,000 /
+300,000
+/
+360,000
+to 300,000 /
+600,000
+/
+720,000
+.
+Buffed healer guardian's Boss Rush health from 200,000 /
+400,000
+/
+500,000
+to 400,000 /
+800,000
+/
+1,000,000
+.
+No longer takes 12.5% damage from Crystal Bullet shards, Holy Arrow stars, split Terra Arrows, and split Terra Bullets.
+No longer takes 50% damage from ranged projectiles while Vortex armor's stealth ability is active.
+Increased Holy Flames duration from Holy Blasts from 2 seconds to 4.
+Increased Holy Flames duration from Holy Bombs and Molten Blasts from 2 seconds to 3.
+Decreased Holy Flames duration from Molten Blobs from 2 seconds to 1.5.
+Holy Spears and laser now inflict Holy Flames.
+Icarus' Folly is now applied to all players in multiplayer instead of just the player that Providence is targeting.
+The defensive and offensive guardians' spears now inflict Holy Flames.
+The offensive guardian's flares no longer inflict Holy Flames.
+Holy Inferno's death messages now have periods.
+Fixed Holy Inferno calling her by her old name.
+1.4.0.002
+: Can now slowly glide while firing Holy Laser.
+1.4.0.001
+:
+Nerfed offensive Guardian damage reduction from 45% to 30%, defensive Guardian damage reduction from 60% to 40%, and healer Guardian damage reduction from 30% to 15%.
+Tweaked projectile fire rates.
+1.3.4.103
+: Resprited gores.
+1.3.4.101
+:
+Buffed health from 230,000 /
+368,000
+/
+416,000
+/
+560,000
+to 264,500 /
+423,200
+/
+478,400
+/
+644,000
+.
+Nerfed damage reduction from 40% (33% while inflicted with Cursed Inferno or Ichor), to 25% (20% while inflicted with Cursed Inferno or Ichor).
+Buffed damage reduction in cocoon phase while inflicted with Cursed Inferno or Ichor from 83% to 85%.
+Box spawned after being defeated is now made of Profaned Rock instead of Lihzahrd Brick.
+1.3.4.001
+:
+Renamed from "Providence, the Profaned God" to "Providence, the Profaned Goddess".
+Nerfed Death Mode health from
+800,000
+to
+560,000
+.
+Nerfed offensive guardian's health from 40,000 /
+80,000
+to 37,500 /
+75,000
+.
+Buffed defensive guardian's health from 20,000 /
+40,000
+to 21,875 /
+43,750
+.
+Buffed healer guardian's health from 30,000 /
+60,000
+to 37,500 /
+75,000
+.
+Increased offensive guardian's speed.
+Increased minimum distance required for the player to be inflicted with Holy Inferno.
+Her and her guardians are longer immune to Cursed Inferno.
+Now takes 12.5% damage from Crystal Bullet shards, Holy Arrow stars, split Terra Arrows, and split Terra Bullets instead of 25%.
+No longer takes 70% damage from Galactus Blade's comets.
+Tweaked damage resistance formula.
+1.3.3.011
+:
+Added two new attacks:
+Providence will stop in place and fire a sweeping Holy Ray.
+Providence will spawn a crystal above the player that shoots spreads of gravity-affected crystals.
+Changed the positions in which the Profaned Guardians spawn.
+Tweaked how fast she moves vertically when despawning.
+Now takes 25% damage from Crystal Bullet shards, Holy Arrow stars, split Terra Arrows, and split Terra Bullets.
+Now takes 70% damage from Galactus Blade's comets.
+1.3.3.002
+: Tweaked holy blasts' dust.
+1.3.3.001
+:
+Buffed health from 200,000 /
+320,000
+/
+352,000
+/
+720,000
+to 230,000 /
+368,000
+/
+416,000
+/
+800,000
+.
+Buffed offensive guardian's health from 35,000 /
+70,000
+to 40,000 /
+80,000
+.
+Buffed defender guardian's health from 17,000 /
+34,000
+to 20,000 /
+40,000
+.
+Can now drop Divine Geodes in Normal Mode.
+Her and her three guardians are no longer immune to Abyssal Flames, Armor Crunch, Demon Flames, God Slayer Inferno, Nightwither, Shred, or Whispering Death.
+Swapped the sprites for the offensive and defender guardians.
+No longer disables wiring.
+Resprited map icon. Previous sprite was
+1.3.2.001
+:
+Nerfed holy flame damage from 200 /
+260
+/
+273
+/
+390
+to 118 /
+160
+/
+168
+/
+240
+.
+Nerfed holy blast damage from 220 /
+288
+/
+302
+/
+432
+to 126 /
+184
+/
+193
+/
+276
+.
+Nerfed molten blast damage from 210 /
+280
+/
+294
+/
+420
+to 110 /
+156
+/
+163
+/
+234
+.
+Nerfed holy bomb damage from 200 /
+260
+/
+273
+/
+390
+to 120 /
+176
+/
+184
+/
+264
+.
+Nerfed cocoon spear damage from 220 /
+288
+/
+302
+/
+432
+to 130 /
+192
+/
+201
+/
+288
+.
+Nerfed Offensive Guardian contact damage from 120 /
+240
+to 80 /
+160
+, and flare damage from 220 /
+280
+/
+294
+/
+420
+to 112 /
+152
+/
+159
+/
+228
+.
+Nerfed Defender Guardian contact damage from 100 /
+200
+to 80 /
+160
+.
+Nerfed Profaned Guardian spear damage from 200 /
+240
+/
+252
+/
+360
+to 96 /
+132
+/
+138
+/
+198
+.
+Reduced screen shader effect.
+Now spawns Uelibloom Ore when defeated.
+Resprited her and her Holy Blasts, Holy Bombs, Holy Fires, Holy Flares, Holy Spears, Molten Blasts, and Molten Blobs. Previous sprites were
+Fixed a size scaling bug.
+1.3.1.001
+:
+Now hovers back and forth during all non-cocoon phases instead of hovering directly above the player in some of them.
+Now takes 6 seconds to become invulnerable to damage when out of the Hallow or Underworld instead of instantly becoming invincible.
+Optimized the code for most of her projectiles.
+Holy Bombs now last 4.17 seconds instead of 8.
+Holy Bombs now shoot flares twice as often.
+Holy Fire projectiles now briefly home in on the player.
+Tweaked Holy Flare projectile's velocity.
+Holy Flare projectiles now last 10 seconds instead of 5 and now have an added extra update.
+Increased the spread of the Molten Blobs created by Molten Blasts.
+Increased the y velocity of Molten Blobs.
+Buffed healer guardian's health from 15,000 /
+30,000
+to 30,000 /
+60,000
+.
+Healer guardian no longer deals contact damage.
+1.3.0.001
+:
+Cut the distance it takes for players to be inflicted with the Holy Inferno debuff in half.
+Decreased offensive guardian's speed, attack, and general aggressiveness.
+Increased defensive guardian's speed.
+1.2.4.204
+: Reduced the strength of Icarus' Folly's horizontal velocity.
+1.2.4.201
+:
+Nerfed offensive guardian's health from 50,000 /
+70,000
+to 35,000 /
+70,000
+, and changed contact damage from 140 /
+196
+to 120 /
+240
+.
+Nerfed defensive guardian's health from 25,000 /
+35,000
+to 17,000 /
+34,000
+, but buffed contact damage from 100 /
+140
+to 100 /
+200
+.
+Changed healer guardian's health from 20,000 /
+28,000
+to 15,000 /
+30,000
+, and buffed contact damage from 95 /
+133
+to 100 /
+200
+.
+1.2.4.101
+:
+Buffed Death Mode health from
+518,400
+to
+1,160,000
+.
+Nerfed holy blast damage from 260 /
+328
+/
+410
+/
+492
+to 220 /
+288
+/
+360
+/
+432
+.
+Nerfed holy bomb damage from 240 /
+280
+/
+350
+/
+420
+to 200 /
+260
+/
+325
+/
+390
+.
+Nerfed holy fire damage from 250 /
+300
+/
+375
+/
+450
+to 200 /
+260
+/
+325
+/
+390
+.
+Nerfed holy spear damage from 300 /
+328
+/
+410
+/
+492
+to 220 /
+288
+/
+360
+/
+432
+.
+Nerfed molten blast damage from 250 /
+312
+/
+390
+/
+468
+to 210 /
+280
+/
+350
+/
+420
+.
+Buffed guardian's spear damage from 160 /
+260
+/
+325
+/
+390
+to 200 /
+240
+/
+300
+/
+360
+.
+Buffed guardian's flare dust damage in Normal Mode from 170 to 220.
+1.2.4.002
+: Buffed health from 205,000 /
+220,000
+/
+265,000
+to 285,000 /
+300,000
+/
+324,000
+.
+1.2.4.001
+:
+Renamed A Dunkin' Donut to A Profaned Guardian.
+Defensive guardian spears now spawn at 10 second intervals instead of 7 second intervals.
+Removed the Healer guardian's negative healing projectiles.
+Offensive guardian flares now spawn at 7 second intervals instead of 10 second intervals.
+Increased vertical acceleration speed.
+Icarus' Folly now cuts horizontal wing speed.
+Now disables wiring.
+1.2.3.008
+:
+Buffed the defensive variant of A Dunkin' Donut's health from 20,000 /
+28,000
+to 25,000 /
+35,000
+.
+Buffed A Dunkin' Donut's spear damage from 108 /
+200
+/
+250
+/
+300
+to 160 /
+260
+/
+325
+/
+390
+.
+1.2.3.007
+:
+Renamed each guardian from "A Profaned Guardian" to "A Dunkin' Donut".
+Now summons all 3 of her guardians at once for every 30% of her health lost.
+Now stops attacking as much when her guardians are alive.
+Now switches between phases twice as often in Death Mode.
+Now becomes invincible if any guardian is alive.
+Buffed offensive variant of A Dunkin' Donut's health from 40,000 /
+56,000
+to 50,000 /
+70,000
+.
+Nerfed defensive variant of A Dunkin' Donut's health from 30,000 /
+42,000
+to 20,000 /
+28,000
+.
+The defensive variant of A Dunkin' Donut can now fire a barrage of spears going in multiple directions.
+The healer variant of A Dunkin' Donut can now fire a cluster of homing orbs which negatively heal the player upon contact.
+1.2.3.005
+: Now has a different order of attacks in Death Mode.
+1.2.3.004
+:
+Nerfed offensive guardian's health from 50,000 /
+70,000
+to 40,000 /
+65,000
+.
+Nerfed defensive guardian's health from 40,000 /
+56,000
+to 30,000 /
+42,000
+.
+Fixed desync bugs with guardians in multiplayer.
+1.2.3.002
+:
+Now gets
+424,000
+health in Death Mode.
+Now more aggressive in Death Mode.
+1.2.3.001
+:
+Buffed holy blast damage from 184 /
+312
+/
+390
+to 260 /
+328
+/
+410
+, holy bomb damage from 168 /
+264
+/
+330
+to 240 /
+280
+/
+350
+, holy fire damage from 150 /
+240
+/
+300
+to 250 /
+480
+/
+600
+, holy spear damage from 168 /
+264
+/
+330
+to 300 /
+328
+/
+410
+, and molten blast damage in Normal Mode from 184 to 250.
+No longer deals contact damage.
+Holy fire is now shot in quicker succession.
+Holy flames from holy blasts now take a moment to gain speed, then rapidly accelerate.
+Molten blasts now last for less time.
+Now has a set pattern of attacks instead of choosing between them randomly.
+Molten blobs can now sit on platforms.
+Icarus' Folly is now inflicted for 25 seconds instead of 15.
+1.2.2.001
+:
+Now cancels Rain if it is currently occurring.
+Healing flames and negative healing flames now last 5 seconds instead of 8.
+Resprited spears. Previous sprite was
+1.2.1.006
+:
+Nerfed health from 215,000 /
+344,000
+/
+368,000
+to 205,000 /
+323,000
+/
+352,000
+.
+Massively decreased the time it takes for her to despawn after all players have been killed.
+1.2.1.004
+:
+Nerfed health from 235,000 /
+376,000
+/
+400,000
+to 215,000 /
+344,000
+/
+368,000
+.
+Nerfed the Offense Profaned Guardian's overall velocity.
+Fixed her not despawning when the player dies.
+1.2.1.002
+:
+Buffed Holy Blast damage from 140 /
+260
+to 184 /
+312
+, Holy Fire damage from 108 /
+200
+to 150 /
+240
+, Molten Blast damage from 144 /
+260
+to 184 /
+312
+, Holy Bomb damage from 122 /
+220
+to 168 /
+264
+, and Holy Spear damage from 122 /
+220
+to 168 /
+264
+.
+Resprited Holy Inferno. Previous sprite was
+1.2.1.001
+:
+Introduced Holy Inferno.
+Nerfed health from 270,000 /
+432,000
+/
+480,000
+to 235,000 /
+376,000
+/
+400,000
+, and defense from 120 to 50.
+Added a new phase where Providence enters her cocoon stage and will shoot out Holy Spears towards the player while more Holy Spears spawn nearby and move horizontally.
+Decreased contact damage boosts based on guardians alive.
+Now inflicts Holy Inferno onto players far enough away from her.
+Now takes up 35 NPC slots instead of 20.
+Tweaked specialized damage resistance formula.
+Removed DPS cap.
+Nerfed offensive guardian's health from 70,000 /
+98,000
+to 50,000 /
+70,000
+, and defense from 58 to 30.
+Nerfed defense guardian's health from 50,000 /
+70,000
+to 40,000 /
+56,000
+, and defense from 88 to 40.
+Nerfed healer guardian's health from 30,000 /
+42,000
+to 20,000 /
+28,000
+, and defense from 38 to 30.
+Guardian negative healing orbs now last 5 seconds instead of 10.
+Guardians now despawn if Providence is defeated or despawns.
+Reduced the coin drop amounts for each guardian from
+10
+each to
+5
+each.
+Buffed Dungeon status message now has a period.
+Fixed her being unable to despawn properly.
+1.2.0.004
+:
+Buffed offensive guardian's damage reduction from 33% to 45%, and healer guardian's damage reduction from 25% to 33%.
+Tweaked specialized damage resistance formula.
+1.2.0.002
+:
+Attack pattern is now modified if any Profaned Guardian is alive.
+Offensive Guardian now inflicts Marked for Death for 3 seconds in Revengeance Mode.
+Now uses Unholy Insurgency as her theme.
+1.2.0.001
+:
+Now gets
+440,000
+health in Revengeance Mode.
+Nerfed contact damage from 130 /
+208
+to 120 /
+192
+.
+Offensive Guardian now has 33% damage reduction.
+Defensive Guardian now has 66% damage reduction.
+Healer Guardian now has 25% damage reduction.
+Profaned Guardians now give Providence boosts which scale with difficulty:
+If an offensive guardian is alive, she gets an attack boost.
+If a defense guardian is alive, she gets a defense boost.
+If a healer guardian is alive, she will slowly regenerate health.
+No longer gains 99,999 defense during her cocoon phases.
+No longer gets 120 defense during her holy fire, holy bomb, and molten blast phases.
+Now has a smaller chance of spawning negative healing flames.
+Increased both healing flame sizes.
+Negative healing flames now take 150 health from the player instead of 130.
+Now inflicts Icarus' Folly for 15 seconds instead of 10.
+Slightly decreased the offensive and healer guardian's speeds.
+Now despawns if the player gets too far away from her.
+No longer immune to Ichor.
+Now has a
+2%
+chance to drop Laudanum or Stress Pills in Revengeance Mode.
+1.1.7.971
+: Now uses Siren's Call (Seafoam Mix) as her theme instead of Adventure's End.
+1.1.7.941
+: Can now only be fought at day, and will flee and despawn at night.
+1.1.7.921
+:
+Defeating her now causes Dungeon enemies to gain buffed stats and have a 10% /
+16.67%
+chance to spawn a Phantom Spirit on death.
+Now broadcasts a status message to chat when defeated for the first time informing the player of new enemies dropping Bloodstone.
+1.1.7.901
+:
+Nerfed health from 360,000 to 270,000, changed contact damage from 140 /
+182
+to 130 /
+208
+, and nerfed base defense from 150 to 120.
+Nerfed Holy Blast damage from 180 to 140, Holy Fire damage from 125 to 108, Molten Blast damage from 190 to 144, and Holy Bomb damage from 170 to 122.
+Changed offensive guardian's health from 80,000 /
+96,000
+to 70,000 /
+98,000
+, nerfed contact damage from 150 /
+230
+to 140 /
+196
+, buffed spear damage from 100 /
+140
+to 108 /
+200
+, and buffed flare dust's damage from 100 /
+160
+to 108 /
+200
+.
+Nerfed defense guardian's health from 60,000 /
+72,000
+to 50,000 /
+70,000
+, contact damage from 125 /
+150
+to 100 /
+140
+, and buffed spear damage from 100 /
+140
+to 108 /
+200
+.
+Nerfed healer guardian's health from 35,000 to 30,000, and buffed contact damage from
+114
+to
+133
+.
+1.1.7.864
+:
+Guardians are now immune to all debuffs.
+Lowered DPS cap.
+1.1.7.863
+:
+Negative healing flares now instantly kill the player if they are below 0 health.
+Holy Fires are now faster, and Molten Blobs now last 20 seconds instead of 5.
+1.1.7.861
+:
+All projectiles now produce less or no dust.
+All projectiles except Holy Spears now inflict Holy Flames for 2 seconds instead of 1.
+1.1.7.859
+:
+Buffed contact damage from 110 /
+132
+to 140 /
+182
+.
+Now has an increased DPS cap after she has been defeated previously.
+1.1.7.852
+: Now has gores.
+1.1.7.851
+: Holy Blasts, Molten Blasts, and Molten Blobs now collide with liquids.
+1.1.7.809
+: Buffed offensive guardian's contact damage from
+180
+to
+230
+.
+1.1.7.802
+: Now has a DPS cap.
+1.1.7.801
+:
+Providence, her projectiles, and her guardians now use an immunity frame cooldown slot of 1 instead of the default 0.
+Now takes 50% damage from Vehemence and ranged projectiles while Vortex armor's stealth effect is active.
+1.1.7.701
+:
+Buffed defense from 100 to 150.
+Nerfed Holy Blast damage from
+320
+to
+260
+, Holy Fire damage from
+260
+to
+200
+, Molten Blast's damage from
+320
+to
+260
+, and Holy Bomb damage from
+280
+to
+220
+.
+Nerfed the offense and defense guardians' spear damage from 160 /
+260
+to 100 /
+140
+.
+Nerfed the offensive guardian's Flare Dust damage from 160 /
+240
+to 100 /
+160
+.
+All three guardians now take up 1 NPC slot each instead of 10.
+No longer despawns if the player leaves the Hallow or the Underworld.
+1.1.7.61
+: Decreased the size of flare dust explosions from the main Profaned Guardian.
+1.1.7.56
+:
+Now despawns if brought out of the Hallow or the Underworld for too long.
+Fixed looping on Adventure's End.
+1.1.7.55
+:
+Now spawns a box made of Lihzahrd Bricks after being defeated, containing her loot.
+Increased the drop chances for all weapons from 16.67% /
+25%
+to 25% /
+33%
+.
+Reduced the intensity of her screen shader.
+1.1.7.5
+:
+Buffed health from 350,000 /
+420,000
+to 360,000 /
+432,000
+, and contact damage from 90 /
+108
+to 110 /
+132
+.
+Buffed offensive guardian's health from 50,000 /
+60,000
+to 80,000 /
+96,000
+, contact damage from 100 /
+120
+to 150 /
+180
+, spear damage from
+180
+to
+260
+, and Flare Dust damage from
+200
+to
+240
+.
+Buffed defender guardian's health from 40,000 /
+48,000
+to 60,000 /
+72,000
+, contact damage from 100 /
+120
+to 125 /
+150
+, and spear damage from
+180
+to
+260
+.
+Buffed healer guardian's health from 25,000 /
+30,000
+to 35,000 /
+42,000
+, contact damage from 75 /
+90
+to 95 /
+114
+, and negative healing orb damage from 20 to 32.
+Buffed Holy Blast damage from
+280
+to
+320
+, Holy Fire damage from
+200
+to
+260
+, Molten Blast damage from
+260
+to
+320
+, Holy Bomb damage from
+220
+to
+280
+, and negative healing flame damage from 70 /
+100
+to 100 /
+260
+.
+Holy Blasts now last 2 seconds instead of 3.
+Icarus' Folly is now inflicted for 10 seconds instead of 8.
+Now cycles through phases about 50% quicker.
+Decreased size by 25%.
+The offensive guardian now takes up 1 NPC slot instead of 10.
+1.1.7
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

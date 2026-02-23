@@ -1,0 +1,315 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Map view of a
+small
+Dual Dungeons world.
+Dual Dungeons
+, known internally as
+dualDungeons
+, is a
+secret world seed
+that generates two dungeons with the major biomes.
+The following seed can be used to generate a Dual Dungeons world (casing, spaces, and non-alphanumeric characters are ignored):
+double daring dangers
+Contents
+1
+World generation
+2
+Gameplay
+3
+Notes
+4
+Tips
+5
+Trivia
+6
+References
+World generation
+[
+edit
+]
+The world generates with two
+Dungeons
+, one on either side of the world. Every major biome is split between these two Dungeons.
+The
+biomes
+in each Dungeon are grouped and consistent between worlds.
+One side of the world will have a "Stone Brick"
+Cavern
+Dungeon, a Dungeon of the world
+evil biome
+,
+Jungle
+, then the regular
+Dungeon
+.
+The Cavern Dungeon will contain
+Aether
+,
+Spider Nest
+, and
+Living Tree
+mini-biomes
+.
+The Jungle Dungeon will contain
+Bee Hive
+and
+Living Mahogany Tree
+mini-biomes.
+The other side of the world will have the
+Snow biome
+,
+Desert
+,
+Hallow
+, and then the
+Jungle Temple
+.
+The Hallow Dungeon will contain Crystal mini-biomes.
+Most surface biomes do not generate. Only the
+Forest
+,
+Desert
+, and
+Ocean
+biomes will generate on the surface.
+Neither main Dungeon entrance requires defeating
+Skeletron
+to enter.
+Entering the regular
+Dungeon
+layer without defeating Skeletron will still cause the
+Dungeon Guardian
+to spawn.
+Entering
+Hardmode
+does not trigger the regular
+"V" pattern generation
+of
+the Hallow
+and
+the Corruption
+or
+Crimson
+.
+The number of
+Demon / Crimson Altars
+is half that of a normal world.
+[
+1
+]
+Due to some reasons,
+Verify
+this number may become a single digit even in a
+large world
+.
+Gameplay
+[
+edit
+]
+Vision obstruction in a Dual Dungeons
+Hallow
+biome.
+Dual Dungeons introduces the trespassing mechanic, which can make exploring difficult.
+A player is considered trespassing a layer if they have not met the safety requirement. However, the player can skip layer requirements by doing a future layer requirement.
+Spawn rates increase by 60% and the max amount of spawn increases by 130%.
+[
+2
+]
+Ghosts
+or
+Wraiths
+will spawn depending on progression.
+The player's vision will be obscured if they go to the next layer while trespassing the previous layer.
+[
+3
+]
+After the first layer, each subsequent layer cannot be entered through methods other than entering the corresponding door or submerging in
+Shimmer
+until the relevant safety requirement is met.
+The outside of layers with unmet safety requirements are prevented from being mined by
+Unbreakable Walls
+. Unbreakable Walls replace themselves with each layer's normal walls upon clearing the requirement.
+Layers with unmet safety requirements cannot be teleported into via the
+Rod of Discord
+or
+Rod of Harmony
+.
+Layer
+Safety Requirement
+[
+4
+]
+Cavern
+,
+Snow biome
+, and
+Desert
+n/a
+Evil biome
+Eater of Worlds
+or
+Brain of Cthulhu
+defeated
+Jungle
+Queen Bee
+defeated
+Dungeon
+Skeletron
+defeated or be in Hardmode
+Hallow
+Any of the
+mechanical bosses
+or
+Queen Slime
+defeated
+Temple
+n/a
+Notes
+[
+edit
+]
+Each biome layer has a chance to spawn relevant surface enemies.
+Entering the Hallow biome
+pre-Hardmode
+will only spawn pre-Hardmode
+Cavern
+Dungeon enemies.
+It is recommended to explore the Hallow biome before Hardmode, as once the player has defeated
+Skeletron
+, these enemies become significantly easier to fight.
+On medium and large worlds, the
+Alchemy Table
+is (almost) guaranteed to spawn near the entrance to one of the dungeons. On small worlds however it may not spawn. Rarely it might be joined by the
+Bewitching Table
+.
+Tips
+[
+edit
+]
+Each layer has multiple areas with safe walls that can be used to build housing for
+NPCs
+.
+Setting up the houses so that the Pylons are close to the entrance of the next layer can make exploring the Dungeon much more bearable.
+It may be beneficial to wait to kill a boss, as the high spawn rate makes farming easier.
+Trivia
+[
+edit
+]
+There is code for styling Glowing Mushroom mini-biomes for the Jungle Dungeon, however it is not actually implemented into the generation.
+[
+5
+]
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+AddGenerationPass()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+GetSpawnRate()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+Update()
+in
+Terraria.GameContent.Events.ScreenObstruction.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+GetProgressPlayerCanSafelyMatch()
+in
+Terraria.GameContent.Events.DangerousDungeonCurse.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, class
+DungeonGenerationStyles
+in
+Terraria.GameContent.Generation.Dungeon.DungeonGenerationStyles.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Secret world seeds
+World paint
+Invisible plane
+Monochrome
+Negative infinity
+X-ray vision
+World generation
+Jagged rocks
+Mole people
+Planetoids
+Such great heights
+Waterpark
+Biome generation
+Arachnophobia
+Does that sparkle
+Fish Mox
+Purify this
+Sandy britches
+Toadstool
+Winter is coming
+Structure generation
+Abandoned manors
+Beam me up
+More traps please
+Pumpkin season
+Rainbow road
+Save the rainforest
+The Care Bears Movie
+Truck stop
+We don't even test for that
+Passive effects
+Bring a towel
+Hocus pocus
+Jingle all the way
+Spawn points
+How did I get here
+Royale with cheese
+Other seeds
+Dual Dungeons
+I am error
+Night of the Living Dead
+Too easy
+Vampirism

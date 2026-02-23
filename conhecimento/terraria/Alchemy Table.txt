@@ -1,0 +1,757 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Alchemy Table
+Statistics
+Type
+Furniture
+Crafting station
+Placeable
+✔️
+(3 wide × 3 high)
+Use time
+15
+(Very fast)
+Tooltip
+33% chance to not consume potion crafting ingredients
+Rarity
+01*
+Sell
+2
+GC
+Research
+1 required
+Internal
+Item ID
+:
+3000
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+:
+355
+The
+Alchemy Table
+is a post-
+Skeletron
+crafting station
+used to craft
+potions
+. It works almost identically to
+Placed Bottles
+when crafting potions, except that it has a
+1/3 (33.33%)
+chance of not consuming ingredients. It can be found randomly in the
+Dungeon
+and can also be obtained by
+fishing
+in the Dungeon. They also count as a
+flat surface item
+, which is one of the required elements in order to make a
+house
+.
+When a potion is crafted with the Alchemy Table, there is a
+1/3 (33.33%)
+chance for each ingredient not to be consumed. There is a separate probability check for each of the ingredients used in making the potion, including each of those in a stack.
+[
+1
+]
+This is effective for gaining more value out of alchemy ingredients, especially of those that are hard to obtain.
+Contents
+1
+Crafting
+1.1
+Shimmer transmutation
+1.2
+Used to craft
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+History
+6
+References
+Crafting
+[
+edit
+]
+Shimmer transmutation
+[
+edit
+]
+Shimmer
+(Desktop, Console and Mobile versions)
+Output
+Input
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Used to craft
+[
+edit
+]
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Notes
+[
+edit
+]
+As long as the Alchemy Table is within
+crafting station reach
+, the ingredient-saving effect will be active, regardless of whether there are other
+Placed Bottles
+nearby.
+On average, using the Alchemy Table for bulk production can produce up to about 50% more
+potions
+than a
+Placed Bottle
+with the same quantity of ingredients. However, this is very random, and if one ingredient is in short supply (e.g.,
+pearls
+for
+Luck Potions
+), the results will be dominated by how often that ingredient happens to not be consumed. Similarly, if two or more ingredients are in short supply, either (any) of them can run out "early" (not making their
+1/3 (33.33%)
+chance as often) and limit production.
+Unlike the Placed Bottle, the Alchemy Table can be placed on any block rather than just flat
+furniture
+items.
+All items that can be crafted at an Alchemy Table or Placed Bottle are
+decrafted
+into a random subset of their ingredients when thrown into
+Shimmer
+.
+Tips
+[
+edit
+]
+The Alchemy Table combined with harvesting plants with the
+Staff of Regrowth
+can yield significantly more potions for the same amount of work.
+Trivia
+[
+edit
+]
+The Alchemy Table's sprite appears to depict a
+Lesser Restoration Potion
+, or a
+Lesser Healing Potion
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Item and tile sprites updated.
+Now has
+Shimmer
+transmutation loop with
+Alchemy Flask
+and
+Bewitching Table
+.
+Desktop 1.4.4
+:
+Stack limit increased from 999 to 9999.
+Now used to craft the Bewitching Table via shimmer.
+Fixed players being able to fish up Dungeon items before Skeletron is defeated.
+Desktop 1.4.0.1
+: Can now be obtained by fishing in the Dungeon.
+Desktop 1.3.0.1
+: Introduced.
+Console version
+Console 1.0.933.1
+: Introduced. (
+)
+Console 1.0.750.0
+: Introduced. (
+)
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Can now be obtained by fishing in the Dungeon.
+Mobile 1.3.0.7
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Create()
+in
+Terraria.Recipe.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

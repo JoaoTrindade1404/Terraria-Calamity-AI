@@ -1,0 +1,683 @@
+Blunder Booster
+Statistics
+Type
+Accessory
+Tooltip
+12% increased rogue damage and 15% increased rogue projectile velocity
+Stealth generates 10% faster
+Summons a red lightning aura around the player that electrifies nearby enemies
+The aura has reduced opacity if visibility is disabled
+Press
+Booster Dash
+to consume 25% of your maximum stealth to perform a swift upwards diagonal dash
+This dash leaves a trail of red lightning bolts
+This effect has a 1 second cooldown before it can be used again
+Inflicts
+Debuff
+Electrified
+100% chance
+Debuff duration
+3 seconds
+Debuff tooltip
+Moving hurts!
+Rarity
+Sell
+24
+Research
+1 required
+Projectiles created
+Blunder Bolts
+Red Lightning Aura
+Cooldown used
+Rogue Booster Cooldown
+1 second (After usage)
+Sounds
+Dash
+Dash
+Bolt Hit
+The Blunder Booster's red lightning aura.
+The
+Blunder Booster
+is a craftable post-
+Moon Lord
+accessory
+and the direct upgrade to the
+Plagued Fuel Pack
+. It grants the following effects while equipped:
++12% rogue damage
++15% rogue projectile velocity
++10%
+stealth
+regeneration rate
+Summons a red lightning aura around the player that deals damage and inflicts the
+Electrified
+debuff
+.
+Pressing the
+Booster Dash
+key causes the player to
+dash
+diagonally upwards at the cost of 25% of their maximum stealth, leaving a trail of homing red lightning bolts. The bolts pierce twice, can travel through blocks, and inflict the Electrified debuff. The dash has a 1-second cooldown.
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Notes
+3
+History
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Plagued Fuel Pack
+1
+Effulgent Feather
+8
+Result
+Blunder Booster
+1
+Notes
+[
+edit
+]
+The Blunder Booster and the Plagued Fuel Pack cannot be equipped together.
+The dash performed by the Blunder Booster will not be disabled if the player has the
+Ball and Chain
+favorited in their inventory.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Dash now retains part of its momentum after it ends.
+Buffed lightning feather base damage from 30 to 35, but dash now spawns 60 lightning feathers instead of 75-90. Lightning feathers no longer pierce, but now have 2 extra updates and an innate 15 armor penetration.
+Aura is now exempt from pierce resist.
+Aura now inflicts Vermillion Flux instead of Electrified, and lightning feathers now inflict Vermillion Flux for 1.5 seconds instead of Electrified for 3 seconds.
+Now requires a Hardmode Anvil to craft instead of an Ancient Manipulator.
+Miniature follies now have extra frames in their animation.
+Aura now draws with reduced opacity if visibility is disabled.
+2.0.4.001
+: Increased sell price from
+22
+to
+24
+.
+2.0.3.006
+: Dash now spawns 75-90 lightning feathers instead of 30-90.
+2.0.3.002
+: Fixed its aura causing crashes or instantly despawning enemies which can receive knockback.
+1.5.1.001
+: Aura now inflicts Electrified for 3 seconds instead of 5.
+1.5.0.001
+:
+Decreased internal cooldown from 1.5 seconds to 1.
+Now increases stealth generation by 10%.
+Fixed it having an outdated tooltip.
+1.4.5.002
+: Fixed aura not showing up for other players in multiplayer.
+1.4.5.001
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

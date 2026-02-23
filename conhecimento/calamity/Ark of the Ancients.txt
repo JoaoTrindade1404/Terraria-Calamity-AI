@@ -1,0 +1,1810 @@
+Ark of the Ancients
+Statistics
+Type
+Weapon
+–
+Crafting material
+Damage
+130
+Melee
+Knockback
+6.5
+(Strong)
+Critical chance
+4%
+Use time
+25
+Slow
+Velocity
+12
+Tooltip
+Right Click
+to extend the Ark out in front of you
+Hitting an enemy with it will parry them, granting you brief invulnerability
+You can also parry projectiles to make them deal 80 less damage for a short period
+Parrying empowers the next 10 swings of the sword, letting them throw stronger projectiles
+A heavenly blade forged to vanquish all evil
+Rarity
+Sell
+12
+Research
+1 required
+Projectiles created
+True Ancient Beam
+Ancient Star
+Sounds
+Use
+Use (charged)
+Parry attack
+Parry
+Parry
+Recharge
+Star
+Laser
+Not to be confused with
+Wrath of the Ancients
+, a removed
+Hardmode
+spell tome
+.
+The
+Ark of the Ancients
+is a craftable
+Hardmode
+melee weapon
+that is a direct upgrade to the
+Fractured Ark
+. It uses a custom swing animation and performs a simple combo of a downwards slash followed by an upwards one that shoots an arc of three homing ancient stars, which deal 100% of the weapon's base damage and pass through tiles.
+Right-clicking with the weapon performs a parry attack that grants the player brief invincibility frames on direct hits and reduce the damage of projectiles. Successful parries will also fill up the weapon's charge.
+Its best
+modifier
+is
+Godly
+. It cannot get modifiers that affect size.
+Contents
+1
+Parry and Charge System
+2
+Crafting
+2.1
+Recipe
+2.2
+Used in
+3
+Notes
+4
+Tips
+5
+Trivia
+6
+History
+Parry and Charge System
+[
+edit
+]
+Right-clicking performs a parry, where the Ark will get rapidly extended in front of the player. If an enemy is hit by the sword during the parry, the owner will gain a little more than half a second worth of invincibility. If a projectile is hit by the sword, the projectile's damage will be lowered by a maximum of 80 damage for one second. In both cases a sound effect will play, and a line of text will pop up above the player to indicate the parry was successful. After the parry finishes, successful or not, it will go on a cooldown, indicated by a rainbow bar above the player's head.
+The Ark of the Ancients possesses a unique charge system, being able to hold up to 10 charges indicated by a small rainbow bar over the sword's inventory sprite. Swinging the sword will consume one charge per swing, and landing a parry, be it on an enemy or a projectile will entirely refill the Ark's charges. When the ark holds any amount of charges, its damage will be multiplied by 1.25, the sword will get bigger, and each swing will fire a medium-ranged True Ancient Beam projectile which deals 100% of the weapon's damage (functionally 125% of the weapon's base damage, when accounting for the 1.25 damage multiplier from the Ark being charged up). The ancient beam will replace the central star in the upwards swing part of the combo.
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Fractured Ark
+1
+Starfury
+1
+Broken Hero Sword
+1
+Result
+Ark of the Ancients
+1
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Ark of the Elements
+Ark of the Ancients
+Luminite Bar
+(5)
+Life Alloy
+(5)
+Solar Fragment
+(5)
+Mythril Anvil
+or
+Orichalcum Anvil
+total: 1 row(s)
+Notes
+[
+edit
+]
+Due to the Ark's unique swing animation, it is entirely unaffected by the player's attack speed.
+The parry doesn't work on harmless or static projectiles, or if the projectile is too large.
+The parry lasts for 5.66 seconds, with the actual parry lasting a quarter of a second, and the remaining time being taken up by the cooldown.
+The parry cooldown applies to all of the Fractured Ark's upgrades.
+The blast attack can still be performed even if the parry is on cooldown.
+Parrying a projectile that deals less than 80 damage will make it completely harmless for one second, but it can still work on projectiles that deal more than 80 damage, although the player will still be hit by the projectile for the remaining amount of damage.
+This can make it dangerous to parry strong projectiles that inflict debuffs, since the player will be inflicted by them even when successfully parrying.
+The paragraph describing the parry function is colored in a cornflower blue color (
+#6495ED ●
+)
+Tips
+[
+edit
+]
+While parrying a projectile makes it harmless for a second, it may at times be preferable to directly hit an enemy with the parry to receive the 0.58 seconds of invincibility, due to the latter providing immunity to every source of damage, while the former only reduces the damage of a single projectile.
+The blast attack is best used in situations where landing all of your shots is not guaranteed, as it can be used to deal a huge burst of damage in one time, alongside having piercing capabilities. If you're confident that you can land all of the charged shots and if piercing is not needed, it may be wise to refrain from using it, since the damage scaling on the blast makes it deal a bit more half of the damage one would have gotten if they landed every shot with the ancient beams.
+While the blast has infinite piercing, it has damage falloff, meaning the more enemies it hits, the less damage it will deal.
+Trivia
+[
+edit
+]
+The Ark of the Ancients was formerly known as the
+True Ark of the Ancients
+and is still referred as such in the files. Its current name was formerly used by its predecessor, the
+Fractured Ark
+.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed damage from 194 to 130.
+Stars now deal 100% base damage instead of 60% and can always pass through tiles.
+Parry holdout now grants ID-static immunity frames instead of global immunity frames.
+Removed its blast attack.
+2.0.4.001
+:
+Buffed damage from 188 to 194, but nerfed parry damage multiplier from 1.45x to 1.25x.
+Slightly decreased how fast the sword swings, but increased its size, and increased the size boost given while it has parry charges.
+Stars now deal 60% base damage instead of 40%, increased homing range from 12.5 tiles to 16, and stars now home towards the closest enemy instead of the earliest enemy in the NPC array.
+Beams now deal 100% base damage instead of 80%, and have twice as much range.
+Parry now grants 60 immunity frames instead of 35, and is now affected by Cross Necklace.
+2.0.3.006
+: Fixed parry bar being offset.
+2.0.3.003
+: Fixed parry meter being offset.
+2.0.2.001
+:
+Now uses a Broken Hero Sword and Starfury in its recipe instead of True Excalibur, a Core of Calamity, and 15 Living Shards.
+Decreased sell price from
+16
+to
+12
+.
+2.0.1.001
+: Now uses 15 Living Shards in its recipe instead of 3.
+1.5.1.005
+: Fixed a tooltip error that caused the game to crash when using a translation mod.
+1.5.1.003
+: Fixed an issue that could lead to corrupted data.
+1.5.1.001
+:
+Renamed from "True Ark of the Ancients" to "Ark of the Ancients".
+Reworked:
+Buffed damage from 98 to 188.
+Now has a custom swing animation and no longer summons projectiles on each swing. Instead, stars are fired every other swing.
+The player can right click to parry an enemy or projectile, granting the player immunity frames, reducing damage taken from said attack, and causing the sword to be temporarily empowered and fire beams.
+The player can also fire a laser beam by using up all the charges gained from a parry.
+Projectiles no longer inflict debuffs.
+Now uses True Excalibur in its recipe instead of a Broken Hero Sword.
+Resprited. Previous sprite was
+1.5.0.001
+:
+Sword beam projectiles now grant enemies 10 local immunity frames instead of 6-3.
+Main beam projectile no longer inflicts Glacial State and now inflicts Frostburn for 2 seconds.
+Fixed an oversight that allowed Eon Beam projectiles to pierce infinitely.
+1.4.5.001
+: Terra Stars no longer inflict Cursed Inferno.
+1.4.4.004
+: Nerfed beam damage from 100% base damage to 75%.
+1.4.3.002
+:
+Nerfed damage from 100 to 98.
+Beams now pierce once instead of twice.
+True melee hits and beams no longer inflict Brimstone Flames, Glacial State, Holy Flames, and Plague.
+Beams now grant enemies 12 local immunity frames.
+Green stars now inflict Cursed Inferno for 3 seconds instead of 5.
+Gave it a 50% chance to fire two stars instead of three.
+1.4.3.001
+: Swing now functions in PvP.
+1.4.2.107
+:
+Projectiles are now briefly invisible upon spawning.
+Green balls now use actual sprites instead of dust.
+1.4.2.105
+:
+Buffed damage from 60 to 100.
+Stars now deal 33% base damage instead of 100%.
+1.4.2.102
+:
+Decreased Holy Flames duration from true melee hits from 8.33 seconds to 5.
+Beams now inflict Brimstone Flames, Glacial State, Holy Flames, and Plague instead of just Holy Flames, and decreased Cursed Inferno duration from green balls from 6.67 seconds to 5.
+1.4.2.101
+: Nerfed damage from 85 to 60.
+1.4.1.001
+: Buffed damage from 82 to 85, and it now shoots more stars and in a larger spread.
+1.3.4.101
+: Stars now deal melee damage instead of ranged damage.
+1.3.3.001
+: Buffed damage from 77 to 82.
+1.3.1.001
+: Now uses the
+rarity instead of
+.
+1.2.0.004
+:
+Adjusted Eon Beam dusts.
+Slightly increased the maximum damage of the ball projectiles.
+Resprited. Previous sprite was
+1.2.0.001
+: Nerfed damage from 89 to 77.
+1.1.7.855
+: Blue beams now hit every 5 frames, and pink beams hit every 4.
+1.1.7
+: Buffed damage from 73 to 89.
+1.1.6.13
+: Now has use turn.
+1.1.5.093
+: Resprited. Previous sprite was
+1.1.5.06
+: Nerfed damage to 73.
+1.1.5.05
+: Fixed terra balls interacting strangely with tiles.
+1.1.5
+: Introduced.
+v
+·
+d
+·
+e
+Weapons
+:
+Melee Weapons
+•
+Ranged Weapons
+•
+Magic Weapons
+•
+Summon Weapons
+•
+Rogue Weapons
+•
+Classless Weapons
+Melee Weapons
+Swords
+Broad
+Absolute Zero
+•
+Acidwood Sword
+•
+Aegis Blade
+•
+Anarchy Blade
+•
+Astral Scythe
+•
+Ataraxia
+•
+Avalanche
+•
+Axe of Purity
+•
+Biome Blade
+•
+Blighted Cleaver
+•
+Brimlash
+•
+Brimstone Sword
+•
+Briny Baron
+•
+Broken Biome Blade
+•
+Burnt Sienna
+•
+Carnage
+•
+Caustic Edge
+•
+Celestial Claymore
+•
+The Dark Master
+•
+Darklight Greatsword
+•
+Death's Ascension
+•
+Defiled Greatsword
+•
+Draconic Destruction
+•
+Driftwood Sword
+•
+Entropic Claymore
+•
+Essence Flayer
+•
+Evil Smasher
+•
+Exoblade
+•
+Feller of Evergreens
+•
+Feralthorn Claymore
+•
+Flarefrost Blade
+•
+Floodtide
+•
+Forsaken Saber
+•
+Gael's Greatsword
+•
+Galactus Blade
+•
+Gelitic Blade
+•
+Grax
+•
+Greatsword of Judgement
+•
+Greentide
+•
+Hellfire Flamberge
+•
+Inferna Cutter
+•
+The Last Mourning
+•
+Lifehunt Scythe
+•
+Lion Heart
+•
+Monolith Sword
+•
+Mycelial Claws
+•
+Orderbringer
+•
+Perfect Dark
+•
+P-GSS: Auger
+•
+Prismatic Breaker
+•
+Red Sun
+•
+Roxcalibur
+•
+Seashine Sword
+•
+Solstice Claymore
+•
+Soul Harvester
+•
+Storm Ruler
+•
+Storm Saber
+•
+Swordsplosion
+•
+Tainted Blade
+•
+Teardrop Cleaver
+•
+Terratomere
+•
+Terror Blade
+•
+Titan Arm
+•
+True Biome Blade
+•
+Ultimus Cleaver
+•
+Vein Burster
+•
+Virulence
+•
+Void Edge
+•
+Wind Blade
+Short
+Cosmic Shiv
+•
+Lightspeed
+•
+Sahara Slicers
+•
+Submarine Shocker
+Special
+Baleful Harvester
+•
+Basher
+•
+Biome Blade
+•
+Broken Biome Blade
+•
+Comet Quasher
+•
+Devil's Devastation
+•
+Earth
+•
+Exalted Oathblade
+•
+Forbidden Oathblade
+•
+Galileo Gladius
+•
+Grand Dad
+•
+Grand Guardian
+•
+Hellkite
+•
+Holy Collider
+•
+Lucrecia
+•
+Majestic Guard
+•
+Mantis Claws
+•
+Maw of Infinity
+•
+Mirror Blade
+•
+The Mutilator
+•
+Old Lord Claymore
+•
+Stellar Striker
+Yoyos
+Air Spinner
+•
+Aorta
+•
+Burning Revelation
+•
+Fault Line
+•
+The God's Gambit
+•
+Lacerator
+•
+The Microwave
+•
+The Obliterator
+•
+Oblivion
+•
+The Oracle
+•
+Ozzathoth
+•
+Pandemic
+•
+Quagmire
+•
+Riptide
+•
+Shimmerspark
+•
+Smoking Comet
+•
+Sulphurous Grabber
+•
+Yin-Yo
+Spears
+Amidias' Trident
+•
+Astral Pike
+•
+Banshee Hook
+•
+Botanic Piercer
+•
+Brimlance
+•
+Earthen Pike
+•
+Galvanizing Glaive
+•
+Gilded Proboscis
+•
+Goldplume Spear
+•
+Hellion Flower Spear
+•
+Nadir
+•
+Sausage Maker
+•
+Starnight Lance
+•
+Tenebreus Tides
+•
+Vanishing Point
+•
+Vulcanite Lance
+•
+Yateveo Bloom
+Flails
+Ball O' Fugu
+•
+Clam Crusher
+•
+Cosmic Discharge
+•
+Crescent Moon
+•
+Dragon Pow
+•
+Mourningstar
+•
+Nebulash
+•
+Pulse Dragon
+•
+Rem's Revenge
+•
+Spine of Thanatos
+•
+Tumbleweed
+•
+Urchin Mace
+•
+Yateveo Bloom
+Thrown
+Abyss Blade
+•
+Bladecrest Oathsword
+•
+Bonebreaker
+•
+Brimstone Sword
+•
+Depth Crusher
+•
+Empyrean Knives
+•
+Exalted Oathblade
+•
+Fallen Paladin's Hammer
+•
+Forbidden Oathblade
+•
+Galaxy Smasher
+•
+Illustrious Knives
+•
+Insidious Impaler
+•
+Monstrous Knives
+•
+Neptune's Bounty
+•
+Pwnagehammer
+•
+Scourge of the Cosmos
+•
+Seeking Scorcher
+•
+Stellar Contempt
+•
+Triactis' True Paladinian Mage-Hammer of Might
+•
+Violence
+Other
+Ark of the Ancients
+•
+Ark of the Cosmos
+•
+Ark of the Elements
+•
+Biome Blade
+•
+Broken Biome Blade
+•
+The Burning Sky
+•
+Death's Ascension
+•
+Devil's Sunrise
+•
+Dragon Rage
+•
+Fractured Ark
+•
+Galaxia
+•
+Murasama
+•
+Omniblade
+•
+Phaseslayer
+•
+Phosphorescent Gauntlet
+•
+Photon Ripper
+•
+Respiteblock
+•
+Stream Gouge
+•
+Stygian Shield
+•
+True Biome Blade
+•
+Typhon's Greed
+•
+Wulfrum Screwdriver
+•
+Violence
+Ranged Weapons
+Bows
+Acidwood Bow
+•
+Alluvion
+•
+Arterial Assault
+•
+Astreal Defeat
+•
+The Ballista
+•
+Barinade
+•
+Barinautical
+•
+Blossom Flux
+•
+Brimstone Fury
+•
+Clockwork Bow
+•
+Contagion
+•
+Continental Greatbow
+•
+Corroded Caustibow
+•
+Daemon's Flame
+•
+Darkecho Greatbow
+•
+Drataliornus
+•
+Driftwood Bow
+•
+Flarewing Bow
+•
+Galeforce
+•
+Goobow
+•
+Heavenly Gale
+•
+Hoarfrost Bow
+•
+Lunarian Bow
+•
+Malevolence
+•
+The Maelstrom
+•
+Marksman Bow
+•
+Monolith Bow
+•
+Monsoon
+•
+Nettlevine Greatbow
+•
+Planetary Annihilation
+•
+Riftburst
+•
+Shellshooter
+•
+The Storm
+•
+Telluric Glare
+•
+Thread of Eradication
+•
+Toxibow
+•
+Ultima
+•
+Vernal Bolter
+Repeaters
+Arbalest
+•
+Bladedge Railbow
+•
+Condemnation
+•
+Eternal Blizzard
+Guns
+Ace's High
+•
+Angelic Shotgun
+•
+Animosity
+•
+Anti-materiel Rifle
+•
+Aquashard Shotgun
+•
+Archerfish
+•
+Arietes 41
+•
+Astral Blaster
+•
+Auralis
+•
+Bullet-Filled Shotgun
+•
+Clamor Rifle
+•
+Conference Call
+•
+Corinth Prime
+•
+Crackshot Colt
+•
+Deepcore GK2
+•
+Eviscerator
+•
+Fetid Emesis
+•
+Frostbite Blaster
+•
+Fungicide
+•
+Golden Eagle
+•
+Gunk Shot
+•
+Halibut Cannon
+•
+Hellborn
+•
+Helstorm
+•
+Hydra
+•
+Infinity
+•
+The Jailor
+•
+Karasawa
+•
+Kingsbane
+•
+Leviatitan
+•
+M1 Garand
+•
+Megalodon
+•
+Midas Prime
+•
+Needler
+•
+Nitro Express Rifle
+•
+Onyx Chain Blaster
+•
+Onyxia
+•
+P90
+•
+Pearl God
+•
+Pestilent Defiler
+•
+Plague Tainted SMG
+•
+Prideful Hunter's Planar Ripper
+•
+Realm Ravager
+•
+Rubico Prime
+•
+SDFMG
+•
+Seadragon
+•
+Shredder
+•
+Shroomer
+•
+Skytide Dragoon
+•
+Slag Magnum
+•
+Soma Prime
+•
+Spyker
+•
+Surge Driver
+•
+Svantechnical
+•
+Thermocline Blaster
+•
+Tyranny's End
+•
+Universal Genesis
+•
+Voidragon
+•
+Vortexpopper
+Launchers
+Blissful Bombardier
+•
+Chicken Cannon
+•
+Flak Kraken
+•
+Flak Toxicannon
+•
+Handheld Tank
+•
+The Hive
+•
+Magnomaly Cannon
+•
+Mineral Mortar
+•
+The Pack
+•
+Scorched Earth
+•
+Scorpio
+Flamethrowers
+Aurora Blazer
+•
+Blight Spewer
+•
+Blood Boiler
+•
+Chromatic Eruption
+•
+Cleansing Blaze
+•
+Dead Sun's Wind
+•
+Dragon's Breath
+•
+Dragoon Drizzlefish
+•
+Halley's Inferno
+•
+Havoc's Breath
+•
+Meowthrower
+•
+Overloaded Blaster
+•
+Photoviscerator
+•
+Pristine Fury
+•
+Shadethrower
+•
+Spark Spreader
+•
+Wildfire Bloom
+Other
+Adamantite Particle Accelerator
+•
+The Anomaly's Nanogun
+•
+A-PLS: Pulse Rifle
+•
+Arc Nova Diffuser
+•
+Barracuda Gun
+•
+B-GSS: Nidhogg
+•
+Buzzkill
+•
+Firestorm Cannon
+•
+Flurrystorm Cannon
+•
+Freedom Star
+•
+Magna Cannon
+•
+Norfleet
+•
+Nullification Pistol
+•
+Ontological Despoiler
+•
+Opal Striker
+•
+Polaris Parrotfish
+•
+Prismatic Breaker
+•
+P-TSL: Short Circuit
+•
+Pumpler
+•
+Reed Blowgun
+•
+R-PMA: Holofibre Immolator
+•
+Sandblaster
+•
+Sea's Searing
+•
+Septic Skewer
+•
+The Sevens Striker
+•
+Slagfire Douser
+•
+Spectralstorm Cannon
+•
+Speed Blaster
+•
+Star Sputter
+•
+Starfleet
+•
+Starmada
+•
+Starmageddon
+•
+Stellar Cannon
+•
+Storm Surge
+•
+Sulphuric Acid Cannon
+•
+Superradiant Slaughterer
+•
+Tau Cannon
+•
+Titanium Railgun
+•
+W-LSR: Phalanx Surge
+•
+Wulfrum Blunderbuss
+Magic Weapons
+Wands
+Alpha Draconis
+•
+Alula Australis
+•
+Aquamarine Staff
+•
+Arch Amaryllis
+•
+Art Attack
+•
+Astral Staff
+•
+Astralachnea Staff
+•
+Atlantis
+•
+Blood Bath
+•
+Brimrose Staff
+•
+Downpour
+•
+Eidolon Staff
+•
+Fate's Reveal
+•
+Gleaming Magnolia
+•
+Glorious End
+•
+Helium Flash
+•
+Hellwing Staff
+•
+Hematemesis
+•
+Hyperdeath Rift Scepter
+•
+Hyphae Rod
+•
+Ice Barrage
+•
+Icicle Staff
+•
+Icicle Trident
+•
+Infernal Rift
+•
+Keelhaul
+•
+Magnetic Meltdown
+•
+Mana Rose
+•
+Miasma
+•
+Mistlestorm
+•
+Nebulous Cataclysm
+•
+Night's Ray
+•
+Nucleosynthesis
+•
+Parasitic Scepter
+•
+Phantasmal Fury
+•
+Phoenix Flame Barrage
+•
+Photosynthesis
+•
+Plague Staff
+•
+Plasma Rod
+•
+The Prince
+•
+Sandstream Scepter
+•
+Sanguine Flare
+•
+Shaderain Staff
+•
+Shadowbolt Staff
+•
+Shifting Sands
+•
+Sky Glaze
+•
+Snowstorm Staff
+•
+Soul Piercer
+•
+Staff of Blushie
+•
+Sylvestaff
+•
+Teslastaff
+•
+Thorn Blossom
+•
+Ultra Liquidator
+•
+Undine's Retribution
+•
+Valkyrie Ray
+•
+Vehemence
+•
+Venusian Trident
+•
+Vesuvius
+•
+Viscera
+•
+Vitriolic Viper
+•
+Vivid Clarity
+•
+Void Vortex
+•
+Voltaic Climax
+•
+The Wand
+•
+Wyvern's Call
+Magic guns
+Abyss Shocker
+•
+Acid Gun
+•
+Aetherflux Cannon
+•
+Aether's Whisper
+•
+Apoctosis Array
+•
+B-LSR: Countermeasure Mitt
+•
+Cryophobia
+•
+Effervescence
+•
+Eidolic Wail
+•
+Genesis
+•
+Ion Blaster
+•
+Nano Purge
+•
+Omicron
+•
+Plasma Caster
+•
+Plasma Rifle
+•
+P-PLS: Pulse Pistol
+•
+Purge Guzzler
+•
+Rainbow Party Cannon
+•
+R-GSS: Vulcan
+•
+SHPC
+•
+The Swarmer
+•
+Tesla Cannon
+•
+Volterion
+•
+Wingman
+Spell tomes
+Abyssal Tome
+•
+Apathanull
+•
+Apotheosis
+•
+Augur of the Elements
+•
+Biofusillade
+•
+Burning Sea
+•
+Coral Spout
+•
+The Dance of Light
+•
+Death Valley Duster
+•
+Eldritch Tome
+•
+Eternity
+•
+Event Horizon
+•
+Everglade Spray
+•
+Flare Bolt
+•
+Forbidden Sun
+•
+Frigidflash Bolt
+•
+Frost Bolt
+•
+Heresy
+•
+Lashes of Chaos
+•
+Light God's Brilliance
+•
+Nuclear Fury
+•
+Poseidon
+•
+Primordial Ancient
+•
+Primordial Earth
+•
+Rancor
+•
+Recitation of the Beast
+•
+Relic of Ruin
+•
+Rouge Slash
+•
+Seething Discharge
+•
+Serpentine
+•
+Shadecrystal Barrage
+•
+Slithering Eels
+•
+Star Shower
+•
+Subsuming Vortex
+•
+Tears of Heaven
+•
+Tradewinds
+•
+Veering Wind
+•
+Waywasher
+•
+Winter's Fury
+Other
+Anahita's Arpeggio
+•
+Arctic Bear Paw
+•
+Belching Saxophone
+•
+Black Anurian
+•
+The Cauldron
+•
+Chronomancer's Scythe
+•
+Clothier's Wrath
+•
+Cosmic Rainbow
+•
+Dark Spark
+•
+Face Melter
+•
+Ghastly Visage
+•
+Gruesome Eminence
+•
+Hadal Urn
+•
+Mad Alchemist's Cocktail Glove
+•
+Sparkling Empress
+•
+Tactician's Trump Card
+•
+Unstable Caster's Gauntlet
+•
+Wulfrum Prosthesis
+•
+Yharim's Crystal
+Summoning Weapons
+Minions
+Abandoned Slime Staff
+•
+Amphibian's Guitar
+•
+Ancient Ice Chunk
+•
+Ares' Exoskeleton
+•
+Belladonna Spirit Staff
+•
+Black Hawk Remote
+•
+Brittle Star Staff
+•
+Calamari's Lament
+•
+Caustic Staff
+•
+Cinder Blossom Staff
+•
+Corroslime Staff
+•
+Corvid Harbinger Staff
+•
+Cosmic Immaterializer
+•
+Cosmic Viper Engine
+•
+Cosmilamp
+•
+Crimslime Staff
+•
+Daedalus Golem Staff
+•
+Dank Staff
+•
+Dazzling Stabber Staff
+•
+Deathstare Rod
+•
+Deepsea Staff
+•
+Dormant Brimseeker
+•
+Dragonblood Disgorger
+•
+Enchanted Conch
+•
+Enchanted Knife Staff
+•
+Endo Hydra Staff
+•
+Endogenesis
+•
+Entropy's Vigil
+•
+Ethereal Subjugator
+•
+Eye of Night
+•
+Flesh of Infidelity
+•
+Flowers of Mortality
+•
+Forgotten Apex Wand
+•
+Frost Blossom Staff
+•
+Fuel Cell Bundle
+•
+Gamma Heart
+•
+Gastric Belcher Staff
+•
+Glacial Embrace
+•
+Haunted Scroll
+•
+Herring Staff
+•
+Igneous Exaltation
+•
+Infected Remote
+•
+King of Constellations, Tenryū
+•
+Legion of Celestia
+•
+Lilies of Finality
+•
+Metastasis
+•
+Midnight Sun Beacon
+•
+Mirror of Kalandra
+•
+Mounted Scanner
+•
+Mutated Truffle
+•
+Perdition
+•
+Plantation Staff
+•
+Pole Warper
+•
+P-PMA: Aqueous Hunter Drone
+•
+Puff Shroom
+•
+Resurrection Butterfly
+•
+Sand Sharknado Staff
+•
+Saros Possession
+•
+Scab Ripper
+•
+Shellfish Staff
+•
+Sirius
+•
+Snake Eyes
+•
+Staff of Necrosteocytes
+•
+Starspawn Helix Staff
+•
+Stellar Torus Staff
+•
+Stormjaw Staff
+•
+Sun Spirit Staff
+•
+Tactical Plague Engine
+•
+Temporal Umbrella
+•
+Tundra Flame Blossoms Staff
+•
+Vengeful Sun Staff
+•
+Vigilance
+•
+Vile Feeder
+•
+Viral Sprout
+•
+Virid Vanguard
+•
+Void Concentration Staff
+•
+Void Eater Marionette
+•
+Warloks' Moon Fist
+•
+Wither Blossoms Staff
+•
+Wulfrum Controller
+•
+Yharon's Kindle Staff
+Sentries
+Aqua's Scepter
+•
+Atlas Munitions Beacon
+•
+Cadaverous Carrion
+•
+Caustic Croaker Staff
+•
+Cryogenic Staff
+•
+Dreadmine Staff
+•
+Guidelight of Oblivion
+•
+Harvest Staff
+•
+Hive Pod
+•
+Orthocera Shell
+•
+Polyp Launcher
+•
+Pulse Turret Remote
+•
+Rusty Beacon Prototype
+•
+Sanctified Spark
+•
+Spikecrag Staff
+•
+Squirrel Squire Staff
+Other
+Borealis Bomber
+•
+Cinders of Lament
+•
+Cnidarian
+•
+Flamsteed Ring
+•
+Slime Puppet Staff
+•
+Universe Splitter
+Rogue Weapons
+Bombs
+Ballistic Poison Bomb
+•
+Blast Barrel
+•
+Consecrated Water
+•
+Contaminated Bile
+•
+Cranium Smasher
+•
+Desecrated Water
+•
+Doomsday Device
+•
+Duststorm in a Bottle
+•
+Exorcism
+•
+Meteor Fist
+•
+Penumbra
+•
+Plaguenade
+•
+Plasma Grenade
+•
+Pumpkaboom
+•
+Seafoam Bomb
+•
+Sealed Singularity
+•
+Skyfin Bombers
+•
+Spent Fuel Container
+•
+Star of Destruction
+•
+Supernova
+•
+Totality Breakers
+•
+Wave Pounder
+•
+Whitewater
+Boomerangs
+Blazing Star
+•
+Brimblade
+•
+Celestus
+•
+Defective Sphere
+•
+Dimension-Tearing Disk
+•
+Dynamic Pursuer
+•
+Enchanted Axe
+•
+Epidemic Shredder
+•
+Equanimity
+•
+Fishbone Boomerang
+•
+Frostcrush Valari
+•
+Ghoulish Gouger
+•
+Glaive
+•
+Icebreaker
+•
+Infested Clawmerang
+•
+Kelvin Catalyst
+•
+Kylie
+•
+Mangrove Chakram
+•
+Molten Amputator
+•
+Nanoblack Reaper
+•
+P-LSR: Aerial Tracker
+•
+Rebounding Rainbow
+•
+Refraction Rotor
+•
+Samsara Slicer
+•
+Sand Dollar
+•
+Subduction Slicer
+•
+Toxicant Twister
+•
+Valediction
+Daggers
+Ashen Stalactite
+•
+Cinquedea
+•
+Cobalt Kunai
+•
+Corpus Avertor
+•
+Cosmic Kunai
+•
+Crystalline
+•
+Cursed Dagger
+•
+Feather Knife
+•
+Gel Dart
+•
+Gilded Dagger
+•
+Gleaming Dagger
+•
+Infernal Kris
+•
+Jaws of Oblivion
+•
+Leviathan Teeth
+•
+Lunar Kunai
+•
+Malachite
+•
+Mycoroot
+•
+Mythril Knife
+•
+Orichalcum Spiked Gemstone
+•
+Prismalline
+•
+Radiant Star
+•
+Sacrifice
+•
+Seraphim
+•
+Shattered Dawn
+•
+Shinobi Blade
+•
+Spore Knife
+•
+Stellar Knife
+•
+Stormfront Razor
+•
+Tarragon Throwing Dart
+•
+Time Bolt
+•
+Twisting Thunder
+•
+Utensil Poker
+•
+Wulfrum Knife
+Javelins
+Antlion Skewer
+•
+The Atom Splitter
+•
+Crystal Piercer
+•
+Eclipse's Fall
+•
+Ichor Spear
+•
+Palladium Javelin
+•
+Phantasmal Ruin
+•
+Profaned Partisan
+•
+Reality Rupture
+•
+R-PLS: Pulse Grenade
+•
+Scarlet Devil
+•
+Scourge of the Desert
+•
+Scourge of the Seas
+•
+Shard of Antumbra
+•
+Spear of Destiny
+•
+Spear of Paleolith
+•
+Turbulance
+•
+Vega
+•
+Wave Skipper
+•
+Wrathwing
+Spiky balls
+Burning Strife
+•
+Gods' Paranoia
+•
+Metal Monstrosity
+•
+Nasty Cholla
+•
+System Bane
+•
+Web Ball
+Others
+Apoctolith
+•
+Auroradical Throw
+•
+Bloodsoaked Crasher
+•
+Bouncing Eyeball
+•
+Celestial Reaper
+•
+Crushsaw Crasher
+•
+Deep Sea Dumbbell
+•
+Deep Wounder
+•
+Duke's Decapitator
+•
+Executioner's Blade
+•
+The Final Dawn
+•
+Gacruxian Mollusk
+•
+Grave Grimreaver
+•
+Heavenfallen Stardisk
+•
+Hypothermia
+•
+Leonid Progenitor
+•
+Lionfish
+•
+The Old Reaper
+•
+Regulus Riot
+•
+Slick Cane
+•
+Snap Clam
+•
+The Syringe
+•
+Terror Talons
+Consumables
+Adamantite Throwing Axe
+•
+Fantasy Talisman
+•
+Frosty Flare
+•
+Hardened Honeycomb
+•
+Ice Star
+•
+Iron Francisca
+•
+Lead Tomahawk
+•
+Rot Ball
+•
+Sludge Splotch
+•
+Throwing Brick
+•
+Titanium Shuriken
+•
+Tooth Ball
+•
+Urchin Stinger
+Classless Weapons
+Debuff
+Aestheticus
+•
+Eye of Magnus
+•
+Lunic Eye
+Other
+Claret Cannon
+•
+Relic of Deliverance
+•
+Skynamite
+•
+Star Struck Water
+•
+Stratus Sphere

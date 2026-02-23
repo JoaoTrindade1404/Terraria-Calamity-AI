@@ -1,0 +1,875 @@
+Fighter AI
+is an
+AI
+type used by a variety of
+enemies
+. Some Fighter AI enemies are able to open
+doors
+and
+Tall Gates
+(Desktop, Console and Mobile versions)
+.
+Contents
+1
+Behavior
+2
+Opening doors and Tall Gates
+2.1
+Number of hits
+2.2
+Notes
+3
+Tips
+4
+List of NPCs with Fighter AI
+5
+History
+6
+References
+Behavior
+[
+edit
+]
+An NPC with the Fighter AI exhibits the following behavior:
+Directly chases the player.
+Jumps when necessary or if player is above them enough.
+Navigates through
+platforms
+.
+Opening doors and Tall Gates
+[
+edit
+]
+Some fighters are capable of opening doors and Tall Gates that are in their way to reach the player. When in front of one, they "hit" it (
+) every second and open it after a certain
+number of hits
+.
+Most fighters can open doors and Tall Gates at any time, while others can only do so during a
+Blood Moon
+. They are listed below.
+[
+1
+]
+Always
+Big Boned
+Internal
+NPC ID
+: -14
+Short Bones
+Internal
+NPC ID
+: -13
+Goblin Peon
+Internal
+NPC ID
+: 26
+Goblin Thief
+Internal
+NPC ID
+: 27
+Goblin Warrior
+Internal
+NPC ID
+: 28
+Angry Bones
+Internal
+NPC ID
+: 31
+Doctor Bones
+Internal
+NPC ID
+: 52
+The Groom
+Internal
+NPC ID
+: 53
+Goblin Scout
+Internal
+NPC ID
+: 73
+Mummy
+Internal
+NPC ID
+: 78
+Dark Mummy
+Internal
+NPC ID
+: 79
+Light Mummy
+Internal
+NPC ID
+: 80
+Werewolf
+Internal
+NPC ID
+: 104
+Possessed Armor
+Internal
+NPC ID
+: 140
+Vampire
+Internal
+NPC ID
+: 159
+Frankenstein
+Internal
+NPC ID
+: 162
+Face Monster
+Internal
+NPC ID
+: 181
+Lihzahrd
+Internal
+NPC ID
+: 198
+Pirate Deckhand
+Internal
+NPC ID
+: 212
+Pirate Corsair
+Internal
+NPC ID
+: 213
+Mushroom Zombie
+Internal
+NPC ID
+: 254
+Hat Mushroom Zombie
+Internal
+NPC ID
+: 255
+Axe Rusty Armored Bones
+Internal
+NPC ID
+: 269
+Flail Rusty Armored Bones
+Internal
+NPC ID
+: 270
+Sword Rusty Armored Bones
+Internal
+NPC ID
+: 271
+Sword No Armor Rusty Armored Bones
+Internal
+NPC ID
+: 272
+Blue Armored Bones
+Internal
+NPC ID
+: 273
+Mace Blue Armored Bones
+Internal
+NPC ID
+: 274
+No Pants Blue Armored Bones
+Internal
+NPC ID
+: 275
+Sword Blue Armored Bones
+Internal
+NPC ID
+: 276
+Hell Armored Bones
+Internal
+NPC ID
+: 277
+Spike Shield Hell Armored Bones
+Internal
+NPC ID
+: 278
+Mace Hell Armored Bones
+Internal
+NPC ID
+: 279
+Sword Hell Armored Bones
+Internal
+NPC ID
+: 280
+Bone Lee
+Internal
+NPC ID
+: 287
+Big Angry Bones
+Internal
+NPC ID
+: 294
+Big Muscle Angry Bones
+Internal
+NPC ID
+: 295
+Big Helmet Angry Bones
+Internal
+NPC ID
+: 296
+Scarecrow
+(Variant 6)
+Internal
+NPC ID
+: 310
+Scarecrow
+(Variant 7)
+Internal
+NPC ID
+: 311
+Scarecrow
+(Variant 8)
+Internal
+NPC ID
+: 312
+Scarecrow
+(Variant 9)
+Internal
+NPC ID
+: 313
+Scarecrow
+(Variant 10)
+Internal
+NPC ID
+: 314
+Splinterling
+Internal
+NPC ID
+: 326
+Zombie Elf
+Internal
+NPC ID
+: 338
+Beard Zombie Elf
+Internal
+NPC ID
+: 339
+Girl Zombie Elf
+Internal
+NPC ID
+: 340
+Gingerbread Man
+Internal
+NPC ID
+: 342
+Gray Grunt
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 385
+Gigazapper
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 389
+Vortexian
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 429
+Butcher
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 460
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 461
+Fritz
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 462
+Nailhead
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 463
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 489
+Drakanian
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 518
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 534
+The Bride
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 536
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 586
+Blood Mummy
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 630
+Maggot Zombie
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 632
+Moss Zombie
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 691
+Only during a Blood Moon
+Big Raincoat Zombie
+Internal
+NPC ID
+: -55
+Small Raincoat Zombie
+Internal
+NPC ID
+: -54
+Big Pantless Skeleton
+Internal
+NPC ID
+: -53
+Small Pantless Skeleton
+Internal
+NPC ID
+: -52
+Big Misassembled Skeleton
+Internal
+NPC ID
+: -51
+Small Misassembled Skeleton
+Internal
+NPC ID
+: -50
+Big Headache Skeleton
+Internal
+NPC ID
+: -49
+Small Headache Skeleton
+Internal
+NPC ID
+: -48
+Big Skeleton
+Internal
+NPC ID
+: -47
+Small Skeleton
+Internal
+NPC ID
+: -46
+Big Female Zombie
+Internal
+NPC ID
+: -45
+Small Female Zombie
+Internal
+NPC ID
+: -44
+Big Twiggy Zombie
+Internal
+NPC ID
+: -37
+Small Twiggy Zombie
+Internal
+NPC ID
+: -36
+Big Swamp Zombie
+Internal
+NPC ID
+: -35
+Small Swamp Zombie
+Internal
+NPC ID
+: -34
+Big Slimed Zombie
+Internal
+NPC ID
+: -33
+Small Slimed Zombie
+Internal
+NPC ID
+: -32
+Big Pincushion Zombie
+Internal
+NPC ID
+: -31
+Small Pincushion Zombie
+Internal
+NPC ID
+: -30
+Big Bald Zombie
+Internal
+NPC ID
+: -29
+Small Bald Zombie
+Internal
+NPC ID
+: -28
+Big Zombie
+Internal
+NPC ID
+: -27
+Small Zombie
+Internal
+NPC ID
+: -26
+Heavy Skeleton
+Internal
+NPC ID
+: -15
+Zombie
+Internal
+NPC ID
+: 3
+Skeleton
+Internal
+NPC ID
+: 21
+Undead Miner
+Internal
+NPC ID
+: 44
+Armored Skeleton
+Internal
+NPC ID
+: 77
+Bald Zombie
+Internal
+NPC ID
+: 132
+Frozen Zombie
+Internal
+NPC ID
+: 161
+Undead Viking
+Internal
+NPC ID
+: 167
+Pincushion Zombie
+Internal
+NPC ID
+: 186
+Slimed Zombie
+Internal
+NPC ID
+: 187
+Swamp Zombie
+Internal
+NPC ID
+: 188
+Twiggy Zombie
+Internal
+NPC ID
+: 189
+Nymph
+Internal
+NPC ID
+: 196
+Armored Viking
+Internal
+NPC ID
+: 197
+Female Zombie
+Internal
+NPC ID
+: 200
+Headache Skeleton
+Internal
+NPC ID
+: 201
+Misassembled Skeleton
+Internal
+NPC ID
+: 202
+Pantless Skeleton
+Internal
+NPC ID
+: 203
+Raincoat Zombie
+Internal
+NPC ID
+: 223
+Doctor Zombie
+(
+Halloween
+Variant 1)
+Internal
+NPC ID
+: 319
+Superman Zombie
+(
+Halloween
+Variant 2)
+Internal
+NPC ID
+: 320
+Pixie Zombie
+(
+Halloween
+Variant 3)
+Internal
+NPC ID
+: 321
+Top Hat Skeleton
+(
+Halloween
+Variant 1)
+Internal
+NPC ID
+: 322
+Astronaut Skeleton
+(
+Halloween
+Variant 2)
+Internal
+NPC ID
+: 323
+Alien Skeleton
+(
+Halloween
+Variant 3)
+Internal
+NPC ID
+: 324
+Xmas Zombie
+(
+Christmas
+Variant 1)
+Internal
+NPC ID
+: 331
+Sweater Zombie
+(
+Christmas
+Variant 2)
+Internal
+NPC ID
+: 332
+Torch Zombie
+Internal
+NPC ID
+: 590
+Spore Skeleton
+(Desktop, Console and Mobile versions)
+Internal
+NPC ID
+: 635
+When the player is in a
+Graveyard
+(Desktop, Console and Mobile versions)
+, these enemies have a
+1/60 (1.67%)
+chance to open a door/Tall Gate upon hitting it even outside of a Blood Moon. In
+For the Worthy
+(Desktop, Console and Mobile versions)
+worlds, these enemies can never open doors/Tall Gates, not even during a Blood Moon.
+Number of hits
+[
+edit
+]
+Generally, fighters will open a door on the second hit (i.e. after 2 seconds) and a Tall Gate on the fifth hit (i.e. after 5 seconds). However, there are a few exceptions:
+[
+2
+]
+Butchers
+(Desktop, Console and Mobile versions)
+will open doors and Tall Gates on the first hit (i.e. after 1 second).
+Angry Bones
+(all variants) will open doors on the first hit (i.e. after 1 second) and Tall Gates on the second hit (i.e. after 2 seconds).
+Goblin Thieves
+will open Tall Gates on the fourth hit (i.e. after 4 seconds).
+The number of hits is reset if the enemy walks away from the door/Tall Gate before opening it. For example, if a fighter hits a Tall Gate three times and then walks away, it will need to hit it five times anew in order to open it.
+Notes
+[
+edit
+]
+The
+Goblin Peon
+is unique in that it always destroys doors (but not Tall Gates) instead of opening them.
+Doors can only be opened in the direction the enemy is facing. If the other side is obstructed, e.g. by a
+block
+or background object like a
+Work Bench
+, then they cannot be opened. Goblin Peons can still destroy doors in this case, however.
+A door can only be opened if the following conditions are fullfilled when an enemy is trying to open it:
+The enemy does not have any vertical momentum.
+The tile directly above the enemy does not obstruct movement (i.e. not an
+unactuated
+solid block).
+The tile directly below the enemy has flat top surface (i.e. can be regular block,
+slope (ceiling)
+, regular
+platforms
+,
+flat-surface items
+on which other items can be placed; cannot be
+half-block
+,
+slope (floor)
+, stair or bottom platform, or empty tile).
+As a result, enemies can also open doors that is 1 tile higher or lower than the ground.
+Tips
+[
+edit
+]
+A level piece of land is ideal for battling fighters. A fast attacking or heavy
+knockback
+-inducing weapon is recommended. A
+magic weapon
+which can pierce through enemies multiple times (or indefinitely) is most effective when the player has all fighters lined up.
+As Fighter AI enemies always try to maintain the same height as their target, creating a large pit with a bridge of platforms (and then standing lower than this bridge) will cause Fighter AI enemies to fall right through it.
+Many Fighter AI enemies are exceptionally vulnerable to the
+Confused
+debuff, making them walk away from the player.
+List of NPCs with Fighter AI
+[
+edit
+]
+Alien Hornet
+(Desktop, Console and Mobile versions)
+Alien Larva
+(Desktop, Console and Mobile versions)
+Alien Queen
+(Desktop, Console and Mobile versions)
+Angry Bones
+Anomura Fungus
+Antlion Charger
+(Desktop, Console and Mobile versions)
+Antlion Larva
+(Desktop, Console and Mobile versions)
+Armored Skeleton
+Armored Viking
+Basilisk
+(Desktop, Console and Mobile versions)
+Black Recluse
+Blood Crawler
+Blood Mummy
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Blue Armored Bones
+Bone Lee
+Brain Scrambler
+(Desktop, Console and Mobile versions)
+Butcher
+(Desktop, Console and Mobile versions)
+Chaos Elemental
+Clown
+Cochineal Beetle
+Corrupt Bunny
+Corrupt Penguin
+Crab
+Crawdad
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Cultist Archer
+Cyan Beetle
+Dark Mummy
+Doctor Bones
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Drakanian
+(Desktop, Console and Mobile versions)
+Drakomire
+(Desktop, Console and Mobile versions)
+Dreamer Ghoul
+(Desktop, Console and Mobile versions)
+Elf Archer
+Eyezor
+Face Monster
+Frankenstein
+Fritz
+(Desktop, Console and Mobile versions)
+Frozen Zombie
+Ghoul
+(Desktop, Console and Mobile versions)
+Giant Antlion Charger
+(Desktop, Console and Mobile versions)
+Gigazapper
+(Desktop, Console and Mobile versions)
+Gingerbread Man
+Gnome
+(Desktop, Console and Mobile versions)
+Goblin Archer
+Goblin Peon
+Goblin Scout
+Goblin Thief
+Goblin Warlock
+(Desktop, Console and Mobile versions)
+Goblin Warrior
+Granite Golem
+(Desktop, Console and Mobile versions)
+Gray Grunt
+(Desktop, Console and Mobile versions)
+Hell Armored Bones
+Hoplite
+(Desktop, Console and Mobile versions)
+Ice Golem
+Icy Merman
+Jungle Creeper
+Krampus
+Lac Beetle
+Lamia
+(Desktop, Console and Mobile versions)
+Light Mummy
+Lihzahrd
+Maggot Zombie
+(Desktop, Console and Mobile versions)
+Martian Engineer
+(Desktop, Console and Mobile versions)
+Martian Officer
+(Desktop, Console and Mobile versions)
+Martian Walker
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Moss Zombie
+(Desktop, Console and Mobile versions)
+Mummy
+Mushi Ladybug
+Nailhead
+(Desktop, Console and Mobile versions)
+Nutcracker
+Nymph
+Paladin
+Pirate Captain
+Pirate Corsair
+Pirate Crossbower
+Pirate Deadeye
+Pirate Deckhand
+Possessed Armor
+Predictor
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Raincoat Zombie
+Ray Gunner
+(Desktop, Console and Mobile versions)
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rusty Armored Bones
+Salamander
+(Desktop, Console and Mobile versions)
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Scarecrow
+Scutlix
+(Desktop, Console and Mobile versions)
+Sea Snail
+Selenian
+(Desktop, Console and Mobile versions)
+Skeleton
+Skeleton Archer
+Skeleton Commando
+Skeleton Sniper
+Snow Flinx
+Splinterling
+Spore Skeleton
+(Desktop, Console and Mobile versions)
+Spore Zombie
+Stargazer
+(Desktop, Console and Mobile versions)
+Storm Diver
+(Desktop, Console and Mobile versions)
+Swamp Thing
+Tactical Skeleton
+Tainted Ghoul
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+The Possessed
+(Desktop, Console and Mobile versions)
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Twinkle Popper
+(Desktop, Console and Mobile versions)
+Undead Miner
+Undead Viking
+Vampire
+Vicious Bunny
+(Desktop, Console and Mobile versions)
+Vicious Penguin
+(Desktop, Console and Mobile versions)
+Vile Ghoul
+(Desktop, Console and Mobile versions)
+Vortexian
+(Desktop, Console and Mobile versions)
+Wall Creeper
+Werewolf
+Yeti
+Zombie
+Zombie Elf
+Zombie Merman
+(Desktop, Console and Mobile versions)
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.0.1
+: The following enemies can no longer open
+doors
+and
+Tall Gates
+except during a
+Blood Moon
+and rarely randomly in a
+Graveyard
+:
+Skeleton
+(and all of its variants),
+Undead Miner
+,
+Armored Skeleton
+, and
+Armored Viking
+.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI_003_Fighters()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI_003_Fighters()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.

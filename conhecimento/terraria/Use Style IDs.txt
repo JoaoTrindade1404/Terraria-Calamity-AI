@@ -1,0 +1,158 @@
+Main article:
+Data IDs
+This page lists the IDs of all item
+use styles
+and
+hold styles
+in
+Terraria
+. Both are internal variables that determine how an item is held by the player when it is used or selected in the inventory.
+Use styles
+[
+edit
+]
+ID
+Internal name
+Used by
+Example
+0
+None
+Any item that does not have a
+useStyle
+defined
+n/a
+1
+Swing
+Most usable items, including
+blocks
+,
+background walls
+and
+broadswords
+2
+EatFood
+Food
+3
+Thrust
+Umbrella
+,
+Tragic Umbrella
+4
+HoldUp
+Permanent boosters
+,
+summoning items
+,
+Magic Mirrors
+5
+Shoot
+Most
+ranged
+and
+magic weapons
+,
+yoyos
+,
+spears
+,
+launched flails
+6
+DrinkLong
+Recall Potion
+,
+Potion of Return
+7
+DrinkOld
+n/a
+(unused)
+8
+GolfPlay
+Golf Clubs
+9
+DrinkLiquid
+Potions
+,
+drinks
+,
+flasks
+,
+Hair Dyes
+10
+HiddenAnimation
+Whoopie Cushion
+n/a
+11
+MowTheLawn
+Lawn Mower
+12
+Guitar
+Stellar Tune
+,
+Ivy
+,
+Rain Song
+13
+Rapier
+Shortswords
+,
+Starlight
+14
+RaiseLamp
+Nightglow
+Hold styles
+[
+edit
+]
+ID
+Internal name
+Used by
+Example
+0
+None
+Any item that does not have a
+holdStyle
+defined
+n/a
+1
+HoldFront
+Torches
+,
+Candles
+,
+Glowsticks
+,
+Flare Gun
+,
+Food
+,
+Unicorn on a Stick
+,
+Nebula Arcanum
+,
+Lawn Mower
+2
+HoldUp
+Breathing Reed
+,
+Umbrella
+,
+Tragic Umbrella
+3
+HoldHeavy
+Magical Harp
+4
+HoldGolfClub
+Golf Clubs
+5
+HoldGuitar
+Stellar Tune
+,
+Ivy
+,
+Rain Song
+6
+HoldLamp
+Nightglow
+7
+HoldRadio
+Kwad Racer Drone

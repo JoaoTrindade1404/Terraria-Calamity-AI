@@ -1,0 +1,681 @@
+Dressers
+Statistics
+Type
+Furniture
+–
+Storage
+Placeable
+Dimensions
+3 wide × 2 high
+Use time
+15
+Average
+Rarity
+Sell
+1
+Research
+1 required
+Placed Dressers
+Dressers
+are
+furniture
+items that allow the player to change their character's appearance. They additionally can be used as storage, similar to
+Chests
+. The Calamity Mod currently adds eighteen types of dressers to the game, each corresponding to specific
+sets of furniture
+.
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Sacrilegious Dresser
+Occult Brick
+(16)
+Altar of the Accursed
+Ancient Dresser
+Brimstone Slag
+(16)
+Ashen Altar
+Ashen Dresser
+Smooth Brimstone Slag
+(16)
+Cosmilite Dresser
+Cosmilite Brick
+(16)
+Cosmic Anvil
+Exo Dresser
+Exo Plating
+(16)
+Draedon's Forge
+Silva Dresser
+Silva Crystal
+(16)
+Glass Kiln
+Anodized Wulfrum Dresser
+Rounded Anodized Wulfrum Panels
+(16)
+Heavy Work Bench
+Wulfrum Dresser
+Wulfrum Plating
+(16)
+Botanic Dresser
+Uelibloom Brick
+(16)
+Living Loom
+Plagued Dresser
+Plagued Containment Brick
+(16)
+Plague Infuser
+Profaned Dresser
+Profaned Rock
+(16)
+Profaned Crucible
+Acidwood Dresser
+Acidwood
+(16)
+Sawmill
+Ancient Navystone Dresser
+Ancient Smooth Navystone
+(16)
+Driftwood Dresser
+Driftwood
+(16)
+Marnite Dresser
+Polished Marnite Block
+(4)
+Monolith Dresser
+Astral Monolith
+(16)
+Navystone Dresser
+Smooth Navystone
+(16)
+Otherworldly Dresser
+Otherworldly Stone
+(16)
+Statigel Dresser
+Statigel Block
+(16)
+Solidifier
+Abyss Dresser
+Smooth Abyss Gravel
+(16)
+Void Condenser
+Stratus Dresser
+Stratus Brick
+(16)
+Void Dresser
+Smooth Voidstone
+(16)
+total: 22 row(s)
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Introduced Anodized Wulfrum Dresser, Driftwood Dresser, Marnite Dresser, and Navystone Dresser.
+Renamed Eutrophic Dresser to Ancient Navystone Dresser.
+Ancient Dresser now requires an Ashen Altar to craft instead of an Ancient Altar.
+Ancient Navystone Dresser now uses Ancient Smooth Navystone in its recipe instead of Navystone, and now requires a Sawmill to craft instead of a Eutrophic Shelf.
+Botanic Dresser now requires a Living Loom to craft instead of a Botanic Planter.
+Monolith Dresser now requires a Sawmill to craft instead of a Monolith Amalgam.
+Otherworldly Dresser now requires a Sawmill to craft instead of an Ancient Manipulator.
+Silva Dresser now requires a Glass Kiln to craft instead of a Silva Basin.
+Statigel Dresser now requires a Solidifier to craft instead of a Static Refiner.
+Stratus Dresser now requires a Void Condenser to craft instead of an Ancient Manipulator.
+Wulfrum Dresser now requires a Heavy Work Bench to craft instead of a Wulfrum Labstation.
+All Dressers now have a sell price of
+1
+.
+Fixed Exo Dresser, Monolith Dresser, and Wulfrum Dresser still drawing glowmasks while invisible through Echo Coating.
+2.0.3.005
+:
+Plagued Dresser no longer uses 2 Plague Cell Canisters in its recipe.
+Fixed Acidwood Dresser, Exo Dresser, Monolith Dresser, and Otherworldly Dresser's item names being overridden in Journey Mode's research tab.
+2.0.3.002
+: Ancient Dresser, Ashen Dresser, Exo Dresser, and Sacrilegious Dresser now use the
+rarity.
+2.0.2.002
+:
+Wulfrum Dresser now uses 16 Wulfrum Plating in its recipe instead of 10 Wulfrum Metal Scraps.
+Changed the map icon color of Wulfrum Dresser from
+#475F72 ●
+to
+#649964 ●
+.
+2.0.2.001
+: Introduced Wulfrum Dresser.
+2.0.1.002
+: Introduced Sacrilegious Dresser.
+1.5.1.001
+: Introduced Acidwood Dresser and Exo Dresser.
+1.5.0.001
+:
+Otherworldly Dresser now requires an Ancient Manipulator to craft instead of a Draedon's Forge.
+Cosmilite Dresser now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Resprited Statigel Dresser, Stratus Dresser, and Void Dresser. Previous sprites were
+Fixed Abyss Dresser and Profaned Dresser having incorrectly cropped highlights.
+Fixed Profaned Dresser having an inconsistent and outdated highlight.
+1.4.5.001
+: Renamed "Plagued Plate Dresser" to "Plagued Dresser".
+1.4.3.001
+: Introduced Monolith Dresser.
+1.4.2.106
+: Resprited Profaned Dresser.
+1.4.2.003
+:
+Introduced Botanic, Eutrophic, Otherworldly, Plagued Plate, Silva, and Stratus Dressers.
+Resprited Profaned Dresser. Previous sprite was
+Fixed Calamity dressers having their map entry names displaying in camelcase instead of with a space.
+1.4.1.002
+:
+Ancient Dresser and Ashen Dresser now use the
+rarity instead of
+.
+Ancient Dresser can no longer be crafted with Ashen Dresser and Essences of Chaos at an Ashen Altar.
+Ashen Dresser can no longer be crafted with Ancient Dresser and Unholy Cores at an Ancient Altar.
+Resprited Cosmilite Dresser. Previous sprite was
+1.3.4.101
+: Introduced Abyss, Ancient, Ashen, Cosmilite, Profaned, Statigel, and Void Dressers.
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

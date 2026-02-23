@@ -1,0 +1,325 @@
+Relic of Resilience
+Statistics
+Type
+Tool
+Use time
+28
+Slow
+Tooltip
+Summons an artifact at the mouse position
+The artifact is damaged by enemies and all projectiles
+When destroyed, the artifact explodes into a rotating burst of shards
+If an enemy is in the area of the shards, its next attack will be 45% weaker
+This effect has a cooldown
+After 5 seconds, the shards come together to reform the original artifact
+This reformation can happen 3 times before needing to be re-summoned
+You gain a 5 second cooldown when summoning a new artifact
+If an artifact already exists, using this item again will relocate it to the cursor
+Inflicts
+Debuff
+Profaned Weakness
+Debuff duration
+3 seconds
+Debuff tooltip
+You take more damage
+Rarity
+Sell
+24
+Research
+1 required
+Projectiles created
+Artifact of Resilience
+Artifact of Resilience Shards
+Cooldown used
+Relic of Resilience Cooldown
+5 seconds (After placing the bulwark)
+Sounds
+Use
+Hit
+Break
+Dropped by
+Entity
+Quantity
+Rate
+Guardian Defender
+1
+25%
+The
+Relic of Resilience
+is a post-
+Moon Lord
+tool
+that is dropped by the
+Guardian Defender
+. When used, it summons a spinning circular Artifact of Resilience at the mouse cursor. After taking enough damage, it will break apart into eight intangible shards that orbit around the breaking area, then slowly converge and reform back into the Artifact over the course of five seconds. Enemies near the shards will be inflicted with
+Profaned Weakness
+, which reduces their next attack's damage by 45%. After the Artifact reforms three times, the next time it is damaged it will instead shatter and despawn.
+Using this item again while an Artifact is already deployed will cause the Artifact to move to the new location of the mouse cursor.
+Notes
+[
+edit
+]
+Both
+enemies
+and the player can destroy the Artifact.
+Using this item while the Artifact is currently broken into pieces will not instantly reform the Artifact, it will simply move the location that the pieces orbit around and later reform to.
+Trivia
+[
+edit
+]
+In previous versions of the mod, the Relic of Resilience was able to delete any projectiles on contact. However, this was replaced with the Artifact only weakening projectiles and enemies.
+The projectile deletion effect could instantly remove parts of
+Yharon
+'s Flarenados,
+Supreme Witch, Calamitas
+' Brimstone Monsters and even minions.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Reworked:
+No longer summons a bulwark at the cursor which is broken by hostile attacks and reforms, inflicting Profaned Weakness on nearby enemies while broken.
+Now summons an orbit of rocks around the player while held. While the rocks are orbiting, the player is given a defense floor of 150 and damage reduction floor of 10%.
+Getting hit or right-clicking briefly pulls in the shards before blasting them out, dealing damage and inflicting Profaned Weakness on all nearby enemies. Profaned Weakness reduces enemy damage reduction by 50%. Triggering the blast prevents the relic from being used for 10 seconds.
+While in use, summon weapons have their damage heavily reduced.
+2.0.4.001
+: Increased sell price from
+22
+to
+24
+.
+2.0.1.002
+: Can now be placed on Weapon Racks.
+1.5.1.003
+: Fixed an issue that caused player positions to desync while using it in multiplayer.
+1.5.1.001
+: Removed Resilience Cooldown debuff; it now appears on the cooldown rack.
+1.4.5.004
+: Now has a 5 second cooldown before another Artifact of Resilience can be summoned after the previous one shatters.
+1.4.5.001
+: Fixed grammar issues in its tooltip.
+1.4.4.004
+: No longer has health and instantly breaks from any damage. In return, any enemy near the shards are inflicted with the Profaned Weakness debuff.
+1.4.4.003
+: Introduced.
+v
+·
+d
+·
+e
+Tools
+:
+Usual Tools •
+Summoning Tools •
+Other Tools
+Usual Tools
+Pickaxes
+Astral Pickaxe
+•
+Beastial Pickaxe
+•
+Blossom Pickaxe
+•
+Crystyl Crusher
+•
+Gelpick
+•
+Genesis Pickaxe
+•
+Greatbay Pickaxe
+•
+Shardlight Pickaxe
+•
+Skyfringe Pickaxe
+•
+Spadefish
+Drills
+Marnite Obliterator
+•
+Wulfrum Drill
+Axes
+Axe of Purity
+•
+Berserker Waraxe
+•
+Feller of Evergreens
+•
+Inferna Cutter
+•
+Tectonic Truncator
+Chainsaws
+Photon Ripper
+•
+Respiteblock
+Hammers
+Abyssal Warhammer
+•
+Acidwood Hammer
+•
+Driftwood Hammer
+•
+Hydraulic Volt Crasher
+•
+Marnite Deconstructor
+•
+Monolith Hammer
+Multi-use Tools
+Hammer and Axe
+Aerial Hamaxe
+•
+Astral Hamaxe
+•
+Grax
+•
+Reefclaw Hamaxe
+Pickaxe and Hammer
+Seismic Hampick
+Fishing Poles
+The Devourer of Cods
+•
+Early Bloom Rod
+•
+Feral Double Rod
+•
+Heron Rod
+•
+Navy Fishing Rod
+•
+Rift Reeler
+•
+Slurper Pole
+•
+Verstaltite Fishing Rod
+•
+Wulfrum Fishing Pole
+Hooks
+Bobbit Hook
+•
+Serpent's Bite
+Summoning Tools
+Pets
+Abyss Shell Fossil
+•
+Astrophage
+•
+Bear's Eye
+•
+Bloody Vein
+•
+Brimstone Jewel
+•
+Charred Relic
+•
+Cosmic Plushie
+•
+The Etomer
+•
+Forgotten Dragon Egg
+•
+Fox Drive
+•
+Geyser Shell
+•
+Hermit's Box of One Hundred Medicines
+•
+Joyful Heart
+•
+Levi
+•
+McNuggets
+•
+Pineapple
+•
+Plague Caller
+•
+Primrose Keepsake
+•
+Romajeda Orchid
+•
+Rotting Eyeball
+•
+Trash Can
+Light Pets
+Burrower Beacon
+•
+Chromatic Orb
+•
+Enchanted Butterfly
+•
+Frosty Bat Bottle
+•
+Little Light
+•
+Radiating Crystal
+•
+Rusted Jingle Bell
+•
+Strange Orb
+•
+Suspicious Looking NO U
+•
+Thief's Dime
+•
+Toasty Bat Bottle
+Mounts
+Brimrose
+•
+The Cart of Gods
+•
+Exo Armaments Kit
+•
+Exo Box
+•
+Folly Feed
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator Key
+•
+Suspicious Looking Jelly Bean
+•
+Tundra Leash
+Other Tools
+Combat
+Ball and Chain
+•
+Relic of Convergence
+•
+Relic of Resilience
+Informative
+Brimstone Locus
+•
+Seeking Mechanisms
+•
+Wulfrum Treasure Pinger
+Spawn Blockers
+Anti-Cyst Ointment
+•
+Anti-Tumor Ointment
+•
+Bleach Ball
+•
+Broken Water Filter
+•
+Sirenproof Earmuffs
+•
+Voodoo Demon Voodoo Doll
+Movement
+Momentum Capacitor
+•
+Normality Relocator
+Miscellaneous
+Androomba
+•
+Bakidon
+•
+Cosmolight
+•
+Disgusting Meat
+•
+Wulfrum Digging Turtle
+•
+Wulfrum Scaffold Kit

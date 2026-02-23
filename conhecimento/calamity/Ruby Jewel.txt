@@ -1,0 +1,672 @@
+Do you enjoy going through hell?
+Revengeance Mode-Only Content
+: This information applies
+only
+to
+Revengeance Mode
+and Revengeance Mode worlds.
+If you were looking for the accessory, see
+Crown Jewel
+.
+Ruby Jewel
+Statistics
+Type
+Flying Enemy
+Damage
+0 (Contact)
+44
+/
+48
+/
+66
+(Ruby Bolt)
+Max Life
+240
+/
+360
+Defense
+10
+DR
+10%
+KB
+Resist
+20%
+Immune to
+All
+debuffs
+except:
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Ruby Bolt
+The
+Ruby Jewel
+is a
+boss servant
+summoned by the
+King Slime
+in
+Revengeance Mode
+or during the
+Boss Rush
+at 50% health. It attempts to hover above the player and pursues them, firing
+red bolts
+at them. In
+Death Mode
+, it will fire four bolts in a spread instead of one, and it fires five in Death Master Mode.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.1
+: Ruby Jewel charges in Death Mode are now faster, but are no longer predictive. It now slows down more before charging, and has afterimages while charging.
+2.1.0
+:
+Added new Ruby Jewel firing and death sounds.
+Nerfed Ruby Jewel's ruby bolt damage from
+44
+/
+52
+/
+84
+to
+40
+/
+60
+, and contact damage from
+60
+/
+76
+/
+114
+to
+48
+/
+72
+.
+Ruby Jewel in Death Mode is now immune to damage. It now turns green and starts performing predictive charges every 2 seconds when below 55% health, and will alternate between firing ruby bolts and performing predictive charges every 4 seconds when below 35% health.
+Increased the size of Ruby Jewel's hitbox.
+Decreased how high the Ruby Jewel hovers above the player.
+Ruby Jewel now glows brighter as a telegraph before its attacks, and added new particle effects to its attacks.
+Ruby Jewel now shatters into floating pieces when killed.
+Fixed Ruby Jewel having contact damage for 1 frame when initially spawned in.
+Removed Emerald Jewel and Sapphire Jewel.
+2.0.4.006
+: Fixed Emerald Jewel, Ruby Jewel, and Sapphire Jewel displaying incorrect names.
+2.0.4.003
+:
+Nerfed Ruby Jewel and Sapphire Jewel's health from
+280
+/
+420
+to
+240
+/
+360
+, and Emerald Jewel's health from
+560
+/
+840
+to
+480
+/
+720
+.
+Ruby Jewel now fires 4 ruby bolts in Death Mode instead of 5, and increased the spread of the ruby bolts. It still fires 5 ruby bolts in Death Master Mode.
+Sapphire Jewel now hovers above King Slime instead of the player, and teleports with King Slime.
+2.0.4.002
+: Buffed Emerald Jewel's damage in Master Mode from
+90
+to
+114
+.
+2.0.4.001
+:
+Introduced Sapphire Jewel and Emerald Jewel.
+Renamed "Crown Jewel" to "Ruby Jewel".
+Buffed ruby bolt damage from 26 /
+36
+/
+44
+/
+48
+/
+66
+to 26 /
+36
+/
+44
+/
+52
+/
+84
+.
+Nerfed knockback resistance from 100% to 20%.
+No longer immune to lifesteal.
+Now gets 21,000 health in Boss Rush, is affected by the
+Boss Health Boost Percentage
+config option, and has a 30 second global cooldown on slowing debuffs.
+Now has a higher maximum velocity, floats higher above the player, and emits light.
+Increased ruby bolt fire rate.
+Now fires slower but fires a spread of 5 ruby bolts in Death Mode.
+Ruby bolts are now faster in Revengeance Master Mode.
+Fixed ruby bolts not receiving damage values in Classic and Expert Mode.
+2.0.2.002
+: Now properly displays vanilla debuff colors and Hunter Potion effects.
+2.0.1.001
+: Increased bolt projectile velocity by 11.11%, and significantly increased the brightness of it on all modes.
+1.5.1.001
+:
+Can now be damaged.
+Nerfed health from 999 to 280, buffed damage reduction from 0% to 10% and defense from 0 to 10.
+Now vulnerable to cold, water, and sickness debuffs.
+1.4.5.004
+: Now fires a spread of 3 projectiles in Death Mode.
+1.4.3.001
+: Nerfed ruby bolt damage from
+44
+/
+50
+to
+44
+/
+48
+.
+1.4.2.105
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

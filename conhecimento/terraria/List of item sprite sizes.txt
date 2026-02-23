@@ -1,0 +1,24473 @@
+This page lists the
+sprite sizes
+in pixels of all items in their "
+dropped
+" form. These are different from the item sizes when
+placed
+and when in the
+inventory
+.
+This information is relevant in the following contexts:
+Whether the item is destroyed in
+lava
+.
+Whether the item is transmuted/decrafted in
+shimmer
+.
+Calculating the distance from a player as part of the
+pickup process
+.
+Calculating the distance from an enemy (only in the case of
+coins being picked up in Expert Mode
+).
+Calculating the distance from other items when potentially merging with them.
+List
+[
+edit
+]
+ID
+Item
+W
+H
+1
+Iron Pickaxe
+24
+28
+2
+Dirt Block
+12
+12
+3
+Stone Block
+12
+12
+4
+Iron Broadsword
+24
+28
+5
+Mushroom
+16
+18
+6
+Iron Shortsword
+50
+18
+7
+Iron Hammer
+24
+28
+8
+Torch
+10
+12
+9
+Wood
+8
+10
+10
+Iron Axe
+24
+28
+11
+Iron Ore
+12
+12
+12
+Copper Ore
+12
+12
+13
+Gold Ore
+12
+12
+14
+Silver Ore
+12
+12
+15
+Copper Watch
+24
+28
+16
+Silver Watch
+24
+28
+17
+Gold Watch
+24
+28
+18
+Depth Meter
+24
+18
+19
+Gold Bar
+20
+20
+20
+Copper Bar
+20
+20
+21
+Silver Bar
+20
+20
+22
+Iron Bar
+20
+20
+23
+Gel
+10
+12
+24
+Wooden Sword
+24
+28
+25
+Wooden Door
+14
+28
+26
+Stone Wall
+12
+12
+27
+Acorn
+18
+18
+28
+Lesser Healing Potion
+14
+24
+29
+Life Crystal
+18
+18
+30
+Dirt Wall
+12
+12
+31
+Bottle
+16
+24
+32
+Wooden Table
+26
+20
+33
+Furnace
+26
+24
+34
+Wooden Chair
+12
+30
+35
+Iron Anvil
+28
+14
+36
+Work Bench
+28
+14
+37
+Goggles
+28
+12
+38
+Lens
+12
+20
+39
+Wooden Bow
+12
+28
+40
+Wooden Arrow
+10
+28
+41
+Flaming Arrow
+10
+28
+42
+Shuriken
+18
+20
+43
+Suspicious Looking Eye
+22
+14
+44
+Demon Bow
+12
+28
+45
+War Axe of the Night
+24
+28
+46
+Light's Bane
+24
+28
+47
+Unholy Arrow
+10
+28
+48
+Chest
+26
+22
+49
+Band of Regeneration
+22
+22
+50
+Magic Mirror
+20
+20
+51
+Jester's Arrow
+10
+28
+52
+Angel Statue
+20
+20
+53
+Cloud in a Bottle
+16
+24
+54
+Hermes Boots
+28
+24
+55
+Enchanted Boomerang
+14
+28
+56
+Demonite Ore
+12
+12
+57
+Demonite Bar
+20
+20
+58
+Heart
+12
+12
+59
+Corrupt Seeds
+14
+14
+60
+Vile Mushroom
+16
+18
+61
+Ebonstone Block
+12
+12
+62
+Grass Seeds
+14
+14
+63
+Sunflower
+26
+26
+64
+Vilethorn
+26
+28
+65
+Starfury
+14
+28
+66
+Purification Powder
+16
+24
+67
+Vile Powder
+16
+24
+68
+Rotten Chunk
+18
+20
+69
+Worm Tooth
+8
+20
+70
+Worm Food
+28
+28
+71
+Copper Coin
+10
+10
+72
+Silver Coin
+10
+12
+73
+Gold Coin
+10
+14
+74
+Platinum Coin
+12
+14
+75
+Fallen Star
+18
+18
+76
+Copper Greaves
+18
+18
+77
+Iron Greaves
+18
+18
+78
+Silver Greaves
+18
+18
+79
+Gold Greaves
+18
+18
+80
+Copper Chainmail
+18
+18
+81
+Iron Chainmail
+18
+18
+82
+Silver Chainmail
+18
+18
+83
+Gold Chainmail
+18
+18
+84
+Grappling Hook
+18
+28
+85
+Chain
+12
+12
+86
+Shadow Scale
+14
+18
+87
+Piggy Bank
+20
+12
+88
+Mining Helmet
+22
+16
+89
+Copper Helmet
+18
+18
+90
+Iron Helmet
+18
+18
+91
+Silver Helmet
+18
+18
+92
+Gold Helmet
+18
+18
+93
+Wood Wall
+12
+12
+94
+Wood Platform
+8
+10
+95
+Flintlock Pistol
+24
+28
+96
+Musket
+44
+14
+97
+Musket Ball
+8
+8
+98
+Minishark
+50
+18
+99
+Iron Bow
+12
+28
+100
+Shadow Greaves
+18
+18
+101
+Shadow Scalemail
+18
+18
+102
+Shadow Helmet
+18
+18
+103
+Nightmare Pickaxe
+24
+28
+104
+The Breaker
+24
+28
+105
+Candle
+8
+18
+106
+Copper Chandelier
+26
+26
+107
+Silver Chandelier
+26
+26
+108
+Gold Chandelier
+26
+26
+109
+Mana Crystal
+18
+18
+110
+Lesser Mana Potion
+14
+24
+111
+Band of Starpower
+22
+22
+112
+Flower of Fire
+26
+28
+113
+Magic Missile
+26
+28
+114
+Dirt Rod
+26
+28
+115
+Shadow Orb
+24
+24
+116
+Meteorite
+12
+12
+117
+Meteorite Bar
+20
+20
+118
+Hook
+18
+18
+119
+Flamarang
+14
+28
+120
+Molten Fury
+14
+32
+121
+Volcano
+24
+28
+122
+Molten Pickaxe
+24
+28
+123
+Meteor Helmet
+18
+18
+124
+Meteor Suit
+18
+18
+125
+Meteor Leggings
+18
+18
+126
+Bottled Water
+14
+24
+127
+Space Gun
+24
+28
+128
+Rocket Boots
+28
+24
+129
+Gray Brick
+12
+12
+130
+Gray Brick Wall
+12
+12
+131
+Red Brick
+12
+12
+132
+Red Brick Wall
+12
+12
+133
+Clay Block
+12
+12
+134
+Blue Brick
+12
+12
+135
+Blue Brick Wall
+12
+12
+136
+Chain Lantern
+12
+28
+137
+Green Brick
+12
+12
+138
+Green Brick Wall
+12
+12
+139
+Pink Brick
+12
+12
+140
+Pink Brick Wall
+12
+12
+141
+Gold Brick
+12
+12
+142
+Gold Brick Wall
+12
+12
+143
+Silver Brick
+12
+12
+144
+Silver Brick Wall
+12
+12
+145
+Copper Brick
+12
+12
+146
+Copper Brick Wall
+12
+12
+147
+Spike
+12
+12
+148
+Water Candle
+8
+18
+149
+Book
+24
+28
+150
+Cobweb
+20
+24
+151
+Necro Helmet
+18
+18
+152
+Necro Breastplate
+18
+18
+153
+Necro Greaves
+18
+18
+154
+Bone
+12
+14
+155
+Muramasa
+40
+40
+156
+Cobalt Shield
+24
+28
+157
+Aqua Scepter
+38
+10
+158
+Lucky Horseshoe
+20
+22
+159
+Shiny Red Balloon
+14
+28
+160
+Harpoon
+30
+10
+161
+Spiky Ball
+10
+10
+162
+Ball O' Hurt
+30
+10
+163
+Blue Moon
+30
+10
+164
+Handgun
+24
+24
+165
+Water Bolt
+24
+28
+166
+Bomb
+20
+20
+167
+Dynamite
+8
+28
+168
+Grenade
+20
+20
+169
+Sand Block
+12
+12
+170
+Glass
+12
+12
+171
+Sign
+28
+28
+172
+Ash Block
+12
+12
+173
+Obsidian
+12
+12
+174
+Hellstone
+12
+12
+175
+Hellstone Bar
+20
+20
+176
+Mud Block
+12
+12
+177
+Sapphire
+10
+14
+178
+Ruby
+10
+14
+179
+Emerald
+10
+14
+180
+Topaz
+10
+14
+181
+Amethyst
+10
+14
+182
+Diamond
+10
+14
+183
+Glowing Mushroom
+16
+18
+184
+Star
+12
+12
+185
+Ivy Whip
+18
+28
+186
+Breathing Reed
+44
+44
+187
+Flipper
+28
+28
+188
+Healing Potion
+14
+24
+189
+Mana Potion
+14
+24
+190
+Blade of Grass
+40
+40
+191
+Thorn Chakram
+14
+28
+192
+Obsidian Brick
+12
+12
+193
+Obsidian Skull
+20
+22
+194
+Mushroom Grass Seeds
+14
+14
+195
+Jungle Grass Seeds
+14
+14
+196
+Wooden Hammer
+24
+28
+197
+Star Cannon
+50
+18
+198
+Blue Phaseblade
+40
+40
+199
+Red Phaseblade
+40
+40
+200
+Green Phaseblade
+40
+40
+201
+Purple Phaseblade
+40
+40
+202
+White Phaseblade
+40
+40
+203
+Yellow Phaseblade
+40
+40
+204
+Meteor Hamaxe
+24
+28
+205
+Empty Bucket
+20
+20
+206
+Water Bucket
+20
+20
+207
+Lava Bucket
+20
+20
+208
+Jungle Rose
+20
+20
+209
+Stinger
+16
+18
+210
+Vine
+14
+20
+211
+Feral Claws
+20
+20
+212
+Anklet of the Wind
+20
+20
+213
+Staff of Regrowth
+24
+28
+214
+Hellstone Brick
+12
+12
+215
+Whoopie Cushion
+18
+18
+216
+Shackle
+20
+20
+217
+Molten Hamaxe
+24
+28
+218
+Flamelash
+26
+28
+219
+Phoenix Blaster
+24
+22
+220
+Sunfury
+30
+10
+221
+Hellforge
+26
+24
+222
+Clay Pot
+14
+14
+223
+Nature's Gift
+20
+22
+224
+Bed
+28
+20
+225
+Silk
+22
+22
+227
+Restoration Potion
+14
+24
+228
+Jungle Hat
+18
+18
+229
+Jungle Shirt
+18
+18
+230
+Jungle Pants
+18
+18
+231
+Molten Helmet
+18
+18
+232
+Molten Breastplate
+18
+18
+233
+Molten Greaves
+18
+18
+234
+Meteor Shot
+8
+8
+235
+Sticky Bomb
+20
+20
+236
+Black Lens
+12
+20
+237
+Sunglasses
+28
+12
+238
+Wizard Hat
+28
+20
+239
+Top Hat
+18
+18
+240
+Tuxedo Shirt
+18
+18
+241
+Tuxedo Pants
+18
+18
+242
+Summer Hat
+18
+18
+243
+Bunny Hood
+18
+18
+244
+Plumber's Hat
+18
+12
+245
+Plumber's Shirt
+18
+18
+246
+Plumber's Pants
+18
+18
+247
+Hero's Hat
+18
+12
+248
+Hero's Shirt
+18
+18
+249
+Hero's Pants
+18
+18
+250
+Fish Bowl
+12
+12
+251
+Archaeologist's Hat
+18
+12
+252
+Archaeologist's Jacket
+18
+18
+253
+Archaeologist's Pants
+18
+18
+254
+Black Thread
+12
+20
+255
+Green Thread
+12
+20
+256
+Ninja Hood
+18
+12
+257
+Ninja Shirt
+18
+18
+258
+Ninja Pants
+18
+18
+259
+Leather
+18
+20
+260
+Red Hat
+18
+14
+261
+Goldfish
+12
+12
+262
+Robe
+18
+14
+263
+Robot Hat
+18
+18
+264
+Gold Crown
+18
+18
+265
+Hellfire Arrow
+10
+28
+266
+Sandgun
+40
+20
+267
+Guide Voodoo Doll
+14
+26
+268
+Diving Helmet
+20
+20
+269
+Familiar Shirt
+20
+20
+270
+Familiar Pants
+20
+20
+271
+Familiar Wig
+20
+20
+272
+Demon Scythe
+26
+28
+273
+Night's Edge
+40
+40
+274
+Dark Lance
+40
+40
+275
+Coral
+20
+22
+276
+Cactus
+12
+12
+277
+Trident
+40
+40
+278
+Silver Bullet
+8
+8
+279
+Throwing Knife
+18
+20
+280
+Spear
+32
+32
+281
+Blowpipe
+38
+6
+282
+Glowstick
+12
+12
+283
+Seed
+8
+8
+284
+Wooden Boomerang
+14
+28
+285
+Aglet
+24
+8
+286
+Sticky Glowstick
+12
+12
+287
+Poisoned Knife
+18
+20
+288
+Obsidian Skin Potion
+14
+24
+289
+Regeneration Potion
+14
+24
+290
+Swiftness Potion
+14
+24
+291
+Gills Potion
+14
+24
+292
+Ironskin Potion
+14
+24
+293
+Mana Regeneration Potion
+14
+24
+294
+Magic Power Potion
+14
+24
+295
+Featherfall Potion
+14
+24
+296
+Spelunker Potion
+14
+24
+297
+Invisibility Potion
+14
+24
+298
+Shine Potion
+14
+24
+299
+Night Owl Potion
+14
+24
+300
+Battle Potion
+14
+24
+301
+Thorns Potion
+14
+24
+302
+Water Walking Potion
+14
+24
+303
+Archery Potion
+14
+24
+304
+Hunter Potion
+14
+24
+305
+Gravitation Potion
+14
+24
+306
+Gold Chest
+26
+22
+307
+Daybloom Seeds
+12
+14
+308
+Moonglow Seeds
+12
+14
+309
+Blinkroot Seeds
+12
+14
+310
+Deathweed Seeds
+12
+14
+311
+Waterleaf Seeds
+12
+14
+312
+Fireblossom Seeds
+12
+14
+313
+Daybloom
+12
+14
+314
+Moonglow
+12
+14
+315
+Blinkroot
+12
+14
+316
+Deathweed
+12
+14
+317
+Waterleaf
+12
+14
+318
+Fireblossom
+12
+14
+319
+Shark Fin
+16
+14
+320
+Feather
+16
+14
+321
+Tombstone
+20
+20
+322
+Mime Mask
+20
+20
+323
+Antlion Mandible
+10
+20
+324
+Illegal Gun Parts
+10
+20
+325
+The Doctor's Shirt
+18
+18
+326
+The Doctor's Pants
+18
+18
+327
+Golden Key
+14
+20
+328
+Shadow Chest
+26
+22
+329
+Shadow Key
+14
+20
+330
+Obsidian Brick Wall
+12
+12
+331
+Jungle Spores
+18
+16
+332
+Loom
+20
+20
+333
+Piano
+20
+20
+334
+Dresser
+20
+20
+335
+Bench
+20
+20
+336
+Bathtub
+20
+20
+337
+Red Banner
+10
+24
+338
+Green Banner
+10
+24
+339
+Blue Banner
+10
+24
+340
+Yellow Banner
+10
+24
+341
+Lamp Post
+10
+24
+342
+Tiki Torch
+10
+24
+343
+Barrel
+20
+20
+344
+Chinese Lantern
+20
+20
+345
+Cooking Pot
+20
+20
+346
+Safe
+20
+20
+347
+Skull Lantern
+20
+20
+348
+Trash Can
+20
+20
+349
+Candelabra
+20
+20
+350
+Pink Vase
+16
+24
+351
+Mug
+16
+24
+352
+Keg
+24
+24
+353
+Ale
+22
+22
+354
+Bookcase
+20
+20
+355
+Throne
+20
+20
+356
+Bowl
+16
+24
+357
+Bowl of Soup
+22
+22
+358
+Toilet
+12
+30
+359
+Grandfather Clock
+20
+20
+360
+Armor Statue
+20
+20
+361
+Goblin Battle Standard
+28
+28
+362
+Tattered Cloth
+24
+24
+363
+Sawmill
+20
+20
+364
+Cobalt Ore
+12
+12
+365
+Mythril Ore
+12
+12
+366
+Adamantite Ore
+12
+12
+367
+Pwnhammer
+24
+28
+368
+Excalibur
+40
+40
+369
+Hallowed Seeds
+14
+14
+370
+Ebonsand Block
+12
+12
+371
+Cobalt Hat
+18
+18
+372
+Cobalt Helmet
+18
+18
+373
+Cobalt Mask
+18
+18
+374
+Cobalt Breastplate
+18
+18
+375
+Cobalt Leggings
+18
+18
+376
+Mythril Hood
+18
+18
+377
+Mythril Helmet
+18
+18
+378
+Mythril Hat
+18
+18
+379
+Mythril Chainmail
+18
+18
+380
+Mythril Greaves
+18
+18
+381
+Cobalt Bar
+20
+20
+382
+Mythril Bar
+20
+20
+383
+Cobalt Chainsaw
+20
+12
+384
+Mythril Chainsaw
+20
+12
+385
+Cobalt Drill
+20
+12
+386
+Mythril Drill
+20
+12
+387
+Adamantite Chainsaw
+20
+12
+388
+Adamantite Drill
+20
+12
+389
+Dao of Pow
+30
+10
+390
+Mythril Halberd
+40
+40
+391
+Adamantite Bar
+20
+20
+392
+Glass Wall
+12
+12
+393
+Compass
+24
+28
+394
+Diving Gear
+24
+28
+395
+GPS
+24
+28
+396
+Obsidian Horseshoe
+24
+28
+397
+Obsidian Shield
+24
+28
+398
+Tinkerer's Workshop
+26
+20
+399
+Cloud in a Balloon
+14
+28
+400
+Adamantite Headgear
+18
+18
+401
+Adamantite Helmet
+18
+18
+402
+Adamantite Mask
+18
+18
+403
+Adamantite Breastplate
+18
+18
+404
+Adamantite Leggings
+18
+18
+405
+Spectre Boots
+28
+24
+406
+Adamantite Glaive
+40
+40
+407
+Toolbelt
+28
+24
+408
+Pearlsand Block
+12
+12
+409
+Pearlstone Block
+12
+12
+410
+Mining Shirt
+18
+18
+411
+Mining Pants
+18
+18
+412
+Pearlstone Brick
+12
+12
+413
+Iridescent Brick
+12
+12
+414
+Mudstone Brick
+12
+12
+415
+Cobalt Brick
+12
+12
+416
+Mythril Brick
+12
+12
+417
+Pearlstone Brick Wall
+12
+12
+418
+Iridescent Brick Wall
+12
+12
+419
+Mudstone Brick Wall
+12
+12
+420
+Cobalt Brick Wall
+12
+12
+421
+Mythril Brick Wall
+12
+12
+422
+Holy Water
+18
+20
+423
+Unholy Water
+18
+20
+424
+Silt Block
+12
+12
+425
+Fairy Bell
+24
+24
+426
+Breaker Blade
+60
+70
+427
+Blue Torch
+10
+12
+428
+Red Torch
+10
+12
+429
+Green Torch
+10
+12
+430
+Purple Torch
+10
+12
+431
+White Torch
+10
+12
+432
+Yellow Torch
+10
+12
+433
+Demon Torch
+10
+12
+434
+Clockwork Assault Rifle
+50
+18
+435
+Cobalt Repeater
+50
+18
+436
+Mythril Repeater
+50
+18
+437
+Dual Hook
+18
+28
+438
+Star Statue
+20
+20
+439
+Sword Statue
+20
+20
+440
+Slime Statue
+20
+20
+441
+Goblin Statue
+20
+20
+442
+Shield Statue
+20
+20
+443
+Bat Statue
+20
+20
+444
+Fish Statue
+20
+20
+445
+Bunny Statue
+20
+20
+446
+Skeleton Statue
+20
+20
+447
+Reaper Statue
+20
+20
+448
+Woman Statue
+20
+20
+449
+Imp Statue
+20
+20
+450
+Gargoyle Statue
+20
+20
+451
+Gloom Statue
+20
+20
+452
+Hornet Statue
+20
+20
+453
+Bomb Statue
+20
+20
+454
+Crab Statue
+20
+20
+455
+Hammer Statue
+20
+20
+456
+Potion Statue
+20
+20
+457
+Spear Statue
+20
+20
+458
+Cross Statue
+20
+20
+459
+Jellyfish Statue
+20
+20
+460
+Bow Statue
+20
+20
+461
+Boomerang Statue
+20
+20
+462
+Boot Statue
+20
+20
+463
+Chest Statue
+20
+20
+464
+Bird Statue
+20
+20
+465
+Axe Statue
+20
+20
+466
+Corrupt Statue
+20
+20
+467
+Tree Statue
+20
+20
+468
+Anvil Statue
+20
+20
+469
+Pickaxe Statue
+20
+20
+470
+Mushroom Statue
+20
+20
+471
+Eyeball Statue
+20
+20
+472
+Pillar Statue
+20
+20
+473
+Heart Statue
+20
+20
+474
+Pot Statue
+20
+20
+475
+Sunflower Statue
+20
+20
+476
+King Statue
+20
+20
+477
+Queen Statue
+20
+20
+478
+Piranha Statue
+20
+20
+479
+Planked Wall
+12
+12
+480
+Wooden Beam
+12
+12
+481
+Adamantite Repeater
+50
+18
+482
+Adamantite Sword
+40
+40
+483
+Cobalt Sword
+40
+40
+484
+Mythril Sword
+40
+40
+485
+Moon Charm
+24
+28
+486
+Ruler
+40
+18
+487
+Crystal Ball
+22
+22
+488
+Disco Ball
+22
+26
+489
+Sorcerer Emblem
+24
+24
+490
+Warrior Emblem
+24
+24
+491
+Ranger Emblem
+24
+24
+492
+Demon Wings
+24
+8
+493
+Angel Wings
+24
+8
+494
+Magical Harp
+12
+28
+495
+Rainbow Rod
+26
+28
+496
+Ice Rod
+26
+28
+497
+Neptune's Shell
+24
+28
+498
+Mannequin
+12
+12
+499
+Greater Healing Potion
+14
+24
+500
+Greater Mana Potion
+14
+24
+501
+Pixie Dust
+16
+14
+502
+Crystal Shard
+24
+24
+503
+Clown Hat
+18
+18
+504
+Clown Shirt
+18
+18
+505
+Clown Pants
+18
+18
+506
+Flamethrower
+50
+18
+507
+Bell
+12
+28
+508
+Harp
+12
+28
+509
+Red Wrench
+24
+28
+510
+Wire Cutter
+24
+28
+511
+Active Stone Block
+12
+12
+512
+Inactive Stone Block
+12
+12
+513
+Lever
+24
+24
+514
+Laser Rifle
+36
+22
+515
+Crystal Bullet
+8
+8
+516
+Holy Arrow
+10
+28
+517
+Magic Dagger
+18
+20
+518
+Crystal Storm
+24
+28
+519
+Cursed Flames
+24
+28
+520
+Soul of Light
+18
+18
+521
+Soul of Night
+18
+18
+522
+Cursed Flame
+12
+14
+523
+Cursed Torch
+10
+12
+524
+Adamantite Forge
+44
+30
+525
+Mythril Anvil
+28
+14
+526
+Unicorn Horn
+14
+14
+527
+Dark Shard
+14
+14
+528
+Light Shard
+14
+14
+529
+Red Pressure Plate
+12
+12
+530
+Wire
+12
+18
+531
+Spell Tome
+12
+18
+532
+Star Cloak
+20
+24
+533
+Megashark
+50
+18
+534
+Shotgun
+50
+14
+535
+Philosopher's Stone
+12
+18
+536
+Titan Glove
+12
+18
+537
+Cobalt Naginata
+40
+40
+538
+Switch
+12
+12
+539
+Dart Trap
+12
+12
+540
+Boulder
+12
+12
+541
+Green Pressure Plate
+12
+12
+542
+Gray Pressure Plate
+12
+12
+543
+Brown Pressure Plate
+12
+12
+544
+Mechanical Eye
+22
+14
+545
+Cursed Arrow
+10
+28
+546
+Cursed Bullet
+8
+8
+547
+Soul of Fright
+18
+18
+548
+Soul of Might
+18
+18
+549
+Soul of Sight
+18
+18
+550
+Gungnir
+40
+40
+551
+Hallowed Plate Mail
+18
+18
+552
+Hallowed Greaves
+18
+18
+553
+Hallowed Helmet
+18
+18
+554
+Cross Necklace
+20
+24
+555
+Mana Flower
+20
+24
+556
+Mechanical Worm
+22
+14
+557
+Mechanical Skull
+22
+14
+558
+Hallowed Headgear
+18
+18
+559
+Hallowed Mask
+18
+18
+560
+Slime Crown
+22
+14
+561
+Light Disc
+24
+24
+562
+Music Box (Overworld Day)
+24
+24
+563
+Music Box (Eerie)
+24
+24
+564
+Music Box (Night)
+24
+24
+565
+Music Box (Title)
+24
+24
+566
+Music Box (Underground)
+24
+24
+567
+Music Box (Boss 1)
+24
+24
+568
+Music Box (Jungle)
+24
+24
+569
+Music Box (Corruption)
+24
+24
+570
+Music Box (Underground Corruption)
+24
+24
+571
+Music Box (The Hallow)
+24
+24
+572
+Music Box (Boss 2)
+24
+24
+573
+Music Box (Underground Hallow)
+24
+24
+574
+Music Box (Boss 3)
+24
+24
+575
+Soul of Flight
+18
+18
+576
+Music Box
+24
+24
+577
+Demonite Brick
+12
+12
+578
+Hallowed Repeater
+50
+18
+579
+Drax
+20
+12
+580
+Explosives
+12
+12
+581
+Inlet Pump
+12
+12
+582
+Outlet Pump
+12
+12
+583
+1 Second Timer
+10
+12
+584
+3 Second Timer
+10
+12
+585
+5 Second Timer
+10
+12
+586
+Candy Cane Block
+12
+12
+587
+Candy Cane Wall
+12
+12
+588
+Santa Hat
+18
+12
+589
+Santa Shirt
+18
+18
+590
+Santa Pants
+18
+18
+591
+Green Candy Cane Block
+12
+12
+592
+Green Candy Cane Wall
+12
+12
+593
+Snow Block
+12
+12
+594
+Snow Brick
+12
+12
+595
+Snow Brick Wall
+12
+12
+596
+Blue Light
+12
+12
+597
+Red Light
+12
+12
+598
+Green Light
+12
+12
+602
+Snow Globe
+28
+28
+603
+Carrot
+16
+30
+604
+Adamantite Beam
+12
+12
+605
+Adamantite Beam Wall
+12
+12
+606
+Demonite Brick Wall
+12
+12
+607
+Sandstone Brick
+12
+12
+608
+Sandstone Brick Wall
+12
+12
+609
+Ebonstone Brick
+12
+12
+610
+Ebonstone Brick Wall
+12
+12
+611
+Red Stucco
+12
+12
+612
+Yellow Stucco
+12
+12
+613
+Green Stucco
+12
+12
+614
+Gray Stucco
+12
+12
+615
+Red Stucco Wall
+12
+12
+616
+Yellow Stucco Wall
+12
+12
+617
+Green Stucco Wall
+12
+12
+618
+Gray Stucco Wall
+12
+12
+619
+Ebonwood
+8
+10
+620
+Rich Mahogany
+8
+10
+621
+Pearlwood
+8
+10
+622
+Ebonwood Wall
+12
+12
+623
+Rich Mahogany Wall
+12
+12
+624
+Pearlwood Wall
+12
+12
+625
+Ebonwood Chest
+26
+22
+626
+Rich Mahogany Chest
+26
+22
+627
+Pearlwood Chest
+26
+22
+628
+Ebonwood Chair
+12
+30
+629
+Rich Mahogany Chair
+12
+30
+630
+Pearlwood Chair
+12
+30
+631
+Ebonwood Platform
+8
+10
+632
+Rich Mahogany Platform
+8
+10
+633
+Pearlwood Platform
+8
+10
+634
+Bone Platform
+8
+10
+635
+Ebonwood Work Bench
+28
+14
+636
+Rich Mahogany Work Bench
+28
+14
+637
+Pearlwood Work Bench
+28
+14
+638
+Ebonwood Table
+26
+20
+639
+Rich Mahogany Table
+26
+20
+640
+Pearlwood Table
+26
+20
+641
+Ebonwood Piano
+20
+20
+642
+Rich Mahogany Piano
+20
+20
+643
+Pearlwood Piano
+20
+20
+644
+Ebonwood Bed
+28
+20
+645
+Rich Mahogany Bed
+28
+20
+646
+Pearlwood Bed
+28
+20
+647
+Ebonwood Dresser
+20
+20
+648
+Rich Mahogany Dresser
+20
+20
+649
+Pearlwood Dresser
+20
+20
+650
+Ebonwood Door
+14
+28
+651
+Rich Mahogany Door
+14
+28
+652
+Pearlwood Door
+14
+28
+653
+Ebonwood Sword
+24
+28
+654
+Ebonwood Hammer
+24
+28
+655
+Ebonwood Bow
+12
+28
+656
+Rich Mahogany Sword
+24
+28
+657
+Rich Mahogany Hammer
+24
+28
+658
+Rich Mahogany Bow
+12
+28
+659
+Pearlwood Sword
+24
+28
+660
+Pearlwood Hammer
+24
+28
+661
+Pearlwood Bow
+12
+28
+662
+Rainbow Brick
+12
+12
+663
+Rainbow Brick Wall
+12
+12
+664
+Ice Block
+12
+12
+665
+Red's Wings
+24
+8
+666
+Red's Helmet
+18
+18
+667
+Red's Breastplate
+18
+18
+668
+Red's Leggings
+18
+18
+669
+Fish
+16
+30
+670
+Ice Boomerang
+14
+28
+671
+Keybrand
+40
+40
+672
+Cutlass
+24
+28
+673
+Boreal Wood Work Bench
+28
+14
+674
+True Excalibur
+40
+40
+675
+True Night's Edge
+40
+40
+676
+Frostbrand
+24
+28
+677
+Boreal Wood Table
+26
+20
+678
+Red Potion
+14
+24
+679
+Tactical Shotgun
+50
+14
+680
+Ivy Chest
+26
+22
+681
+Frozen Chest
+26
+22
+682
+Marrow
+14
+32
+683
+Unholy Trident
+30
+30
+684
+Frost Helmet
+18
+18
+685
+Frost Breastplate
+18
+18
+686
+Frost Leggings
+18
+18
+687
+Tin Helmet
+18
+18
+688
+Tin Chainmail
+18
+18
+689
+Tin Greaves
+18
+18
+690
+Lead Helmet
+18
+18
+691
+Lead Chainmail
+18
+18
+692
+Lead Greaves
+18
+18
+693
+Tungsten Helmet
+18
+18
+694
+Tungsten Chainmail
+18
+18
+695
+Tungsten Greaves
+18
+18
+696
+Platinum Helmet
+18
+18
+697
+Platinum Chainmail
+18
+18
+698
+Platinum Greaves
+18
+18
+699
+Tin Ore
+12
+12
+700
+Lead Ore
+12
+12
+701
+Tungsten Ore
+12
+12
+702
+Platinum Ore
+12
+12
+703
+Tin Bar
+20
+20
+704
+Lead Bar
+20
+20
+705
+Tungsten Bar
+20
+20
+706
+Platinum Bar
+20
+20
+707
+Tin Watch
+24
+28
+708
+Tungsten Watch
+24
+28
+709
+Platinum Watch
+24
+28
+710
+Tin Chandelier
+26
+26
+711
+Tungsten Chandelier
+26
+26
+712
+Platinum Chandelier
+26
+26
+713
+Platinum Candle
+8
+18
+714
+Platinum Candelabra
+20
+20
+715
+Platinum Crown
+18
+18
+716
+Lead Anvil
+28
+14
+717
+Tin Brick
+12
+12
+718
+Tungsten Brick
+12
+12
+719
+Platinum Brick
+12
+12
+720
+Tin Brick Wall
+12
+12
+721
+Tungsten Brick Wall
+12
+12
+722
+Platinum Brick Wall
+12
+12
+723
+Beam Sword
+30
+30
+724
+Ice Blade
+30
+30
+725
+Ice Bow
+12
+28
+726
+Frost Staff
+30
+30
+727
+Wood Helmet
+18
+18
+728
+Wood Breastplate
+18
+18
+729
+Wood Greaves
+18
+18
+730
+Ebonwood Helmet
+18
+18
+731
+Ebonwood Breastplate
+18
+18
+732
+Ebonwood Greaves
+18
+18
+733
+Rich Mahogany Helmet
+18
+18
+734
+Rich Mahogany Breastplate
+18
+18
+735
+Rich Mahogany Greaves
+18
+18
+736
+Pearlwood Helmet
+18
+18
+737
+Pearlwood Breastplate
+18
+18
+738
+Pearlwood Greaves
+18
+18
+739
+Amethyst Staff
+40
+40
+740
+Topaz Staff
+40
+40
+741
+Sapphire Staff
+40
+40
+742
+Emerald Staff
+40
+40
+743
+Ruby Staff
+40
+40
+744
+Diamond Staff
+40
+40
+745
+Grass Wall
+12
+12
+746
+Jungle Wall
+12
+12
+747
+Flower Wall
+12
+12
+748
+Jetpack
+24
+8
+749
+Butterfly Wings
+24
+8
+750
+Cactus Wall
+12
+12
+751
+Cloud
+12
+12
+752
+Cloud Wall
+12
+12
+753
+Seaweed
+16
+30
+754
+Rune Hat
+28
+20
+755
+Rune Robe
+18
+14
+756
+Mushroom Spear
+32
+32
+757
+Terra Blade
+30
+30
+758
+Grenade Launcher
+50
+20
+759
+Rocket Launcher
+50
+20
+760
+Proximity Mine Launcher
+50
+20
+761
+Fairy Wings
+24
+8
+762
+Slime Block
+12
+12
+763
+Flesh Block
+12
+12
+764
+Mushroom Wall
+12
+12
+765
+Rain Cloud
+12
+12
+766
+Bone Block
+12
+12
+767
+Frozen Slime Block
+12
+12
+768
+Bone Block Wall
+12
+12
+769
+Slime Block Wall
+12
+12
+770
+Flesh Block Wall
+12
+12
+771
+Rocket I
+20
+14
+772
+Rocket II
+20
+14
+773
+Rocket III
+20
+14
+774
+Rocket IV
+20
+14
+775
+Asphalt Block
+12
+12
+776
+Cobalt Pickaxe
+20
+12
+777
+Mythril Pickaxe
+20
+12
+778
+Adamantite Pickaxe
+20
+12
+779
+Clentaminator
+50
+18
+780
+Green Solution
+10
+12
+781
+Blue Solution
+10
+12
+782
+Purple Solution
+10
+12
+783
+Dark Blue Solution
+10
+12
+784
+Red Solution
+10
+12
+785
+Harpy Wings
+24
+8
+786
+Bone Wings
+24
+8
+787
+Hammush
+24
+28
+788
+Nettle Burst
+26
+28
+789
+Ankh Banner
+10
+24
+790
+Snake Banner
+10
+24
+791
+Omega Banner
+10
+24
+792
+Crimson Helmet
+18
+18
+793
+Crimson Scalemail
+18
+18
+794
+Crimson Greaves
+18
+18
+795
+Blood Butcherer
+24
+28
+796
+Tendon Bow
+12
+28
+797
+Flesh Grinder
+24
+28
+798
+Deathbringer Pickaxe
+24
+28
+799
+Blood Lust Cluster
+24
+28
+800
+The Undertaker
+24
+28
+801
+The Meatball
+30
+10
+802
+The Rotted Fork
+40
+40
+803
+Snow Hood
+18
+18
+804
+Snow Coat
+18
+18
+805
+Snow Pants
+18
+18
+806
+Living Wood Chair
+12
+30
+807
+Cactus Chair
+12
+30
+808
+Bone Chair
+12
+30
+809
+Flesh Chair
+12
+30
+810
+Mushroom Chair
+12
+30
+811
+Bone Work Bench
+28
+14
+812
+Cactus Work Bench
+28
+14
+813
+Flesh Work Bench
+28
+14
+814
+Mushroom Work Bench
+28
+14
+815
+Slime Work Bench
+28
+14
+816
+Cactus Door
+14
+28
+817
+Flesh Door
+14
+28
+818
+Mushroom Door
+14
+28
+819
+Living Wood Door
+14
+28
+820
+Bone Door
+14
+28
+821
+Flame Wings
+24
+8
+822
+Frozen Wings
+24
+8
+823
+Spectre Wings
+24
+8
+824
+Sunplate Block
+12
+12
+825
+Disc Wall
+12
+12
+826
+Skyware Chair
+12
+30
+827
+Bone Table
+26
+20
+828
+Flesh Table
+26
+20
+829
+Living Wood Table
+26
+20
+830
+Skyware Table
+26
+20
+831
+Living Wood Chest
+26
+22
+832
+Living Wood Wand
+8
+10
+833
+Purple Ice Block
+12
+12
+834
+Pink Ice Block
+12
+12
+835
+Red Ice Block
+12
+12
+836
+Crimstone Block
+12
+12
+837
+Skyware Door
+14
+28
+838
+Skyware Chest
+26
+22
+839
+Steampunk Hat
+28
+20
+840
+Steampunk Shirt
+18
+14
+841
+Steampunk Pants
+18
+14
+842
+Bee Hat
+28
+20
+843
+Bee Shirt
+18
+14
+844
+Bee Pants
+18
+14
+845
+World Banner
+10
+24
+846
+Sun Banner
+10
+24
+847
+Gravity Banner
+10
+24
+848
+Pharaoh's Mask
+28
+20
+849
+Actuator
+24
+28
+850
+Blue Wrench
+24
+28
+851
+Green Wrench
+24
+28
+852
+Blue Pressure Plate
+12
+12
+853
+Yellow Pressure Plate
+12
+12
+854
+Discount Card
+16
+24
+855
+Lucky Coin
+16
+24
+856
+Unicorn on a Stick
+30
+30
+857
+Sandstorm in a Bottle
+16
+24
+858
+Boreal Wood Sofa
+20
+20
+859
+Beach Ball
+44
+44
+860
+Charm of Myths
+16
+24
+861
+Moon Shell
+16
+24
+862
+Star Veil
+16
+24
+863
+Water Walking Boots
+16
+24
+864
+Tiara
+28
+20
+865
+Princess Dress
+18
+14
+866
+Pharaoh's Robe
+18
+14
+867
+Green Cap
+28
+20
+868
+Mushroom Cap
+28
+20
+869
+Tam O' Shanter
+28
+20
+870
+Mummy Mask
+28
+20
+871
+Mummy Shirt
+28
+20
+872
+Mummy Pants
+28
+20
+873
+Cowboy Hat
+28
+20
+874
+Cowboy Jacket
+28
+20
+875
+Cowboy Pants
+28
+20
+876
+Pirate Hat
+28
+20
+877
+Pirate Shirt
+28
+20
+878
+Pirate Pants
+28
+20
+879
+Viking Helmet
+28
+20
+880
+Crimtane Ore
+12
+12
+881
+Cactus Sword
+24
+28
+882
+Cactus Pickaxe
+24
+28
+883
+Ice Brick
+12
+12
+884
+Ice Brick Wall
+12
+12
+885
+Adhesive Bandage
+16
+24
+886
+Armor Polish
+16
+24
+887
+Bezoar
+16
+24
+888
+Blindfold
+16
+24
+889
+Fast Clock
+16
+24
+890
+Megaphone
+16
+24
+891
+Nazar
+16
+24
+892
+Vitamins
+16
+24
+893
+Trifold Map
+16
+24
+894
+Cactus Helmet
+18
+18
+895
+Cactus Breastplate
+18
+18
+896
+Cactus Leggings
+18
+18
+897
+Power Glove
+16
+24
+898
+Lightning Boots
+16
+24
+899
+Sun Stone
+16
+24
+900
+Moon Stone
+16
+24
+901
+Armor Bracing
+16
+24
+902
+Medicated Bandage
+16
+24
+903
+The Plan
+16
+24
+904
+Countercurse Mantra
+16
+24
+905
+Coin Gun
+50
+18
+906
+Lava Charm
+16
+24
+907
+Obsidian Water Walking Boots
+16
+24
+908
+Lava Waders
+16
+24
+909
+Pure Water Fountain
+26
+36
+910
+Desert Water Fountain
+26
+36
+911
+Shadewood
+8
+10
+912
+Shadewood Door
+14
+28
+913
+Shadewood Platform
+8
+10
+914
+Shadewood Chest
+26
+22
+915
+Shadewood Chair
+12
+30
+916
+Shadewood Work Bench
+28
+14
+917
+Shadewood Table
+26
+20
+918
+Shadewood Dresser
+20
+20
+919
+Shadewood Piano
+20
+20
+920
+Shadewood Bed
+28
+20
+921
+Shadewood Sword
+24
+28
+922
+Shadewood Hammer
+24
+28
+923
+Shadewood Bow
+12
+28
+924
+Shadewood Helmet
+18
+18
+925
+Shadewood Breastplate
+18
+18
+926
+Shadewood Greaves
+18
+18
+927
+Shadewood Wall
+12
+12
+928
+Cannon
+12
+12
+929
+Cannonball
+12
+12
+930
+Flare Gun
+24
+28
+931
+Flare
+12
+12
+932
+Bone Wand
+8
+10
+933
+Leaf Wand
+8
+10
+934
+Flying Carpet
+34
+12
+935
+Avenger Emblem
+24
+24
+936
+Mechanical Glove
+24
+24
+937
+Land Mine
+12
+12
+938
+Paladin's Shield
+24
+24
+939
+Web Slinger
+18
+28
+940
+Jungle Water Fountain
+26
+36
+941
+Icy Water Fountain
+26
+36
+942
+Corrupt Water Fountain
+26
+36
+943
+Crimson Water Fountain
+26
+36
+944
+Hallowed Water Fountain
+26
+36
+945
+Blood Water Fountain
+26
+36
+946
+Umbrella
+44
+44
+947
+Chlorophyte Ore
+12
+12
+948
+Steampunk Wings
+24
+8
+949
+Snowball
+18
+20
+950
+Ice Skates
+16
+24
+951
+Snowball Launcher
+20
+20
+952
+Web Covered Chest
+26
+22
+953
+Climbing Claws
+16
+24
+954
+Ancient Iron Helmet
+18
+18
+955
+Ancient Gold Helmet
+18
+18
+956
+Ancient Shadow Helmet
+18
+18
+957
+Ancient Shadow Scalemail
+18
+18
+958
+Ancient Shadow Greaves
+18
+18
+959
+Ancient Necro Helmet
+18
+18
+960
+Ancient Cobalt Helmet
+18
+18
+961
+Ancient Cobalt Breastplate
+18
+18
+962
+Ancient Cobalt Leggings
+18
+18
+963
+Black Belt
+16
+24
+964
+Boomstick
+50
+14
+965
+Rope
+12
+12
+966
+Campfire
+12
+12
+967
+Marshmallow
+12
+12
+968
+Marshmallow on a Stick
+12
+12
+969
+Cooked Marshmallow
+12
+12
+970
+Red Rocket
+12
+30
+971
+Green Rocket
+12
+30
+972
+Blue Rocket
+12
+30
+973
+Yellow Rocket
+12
+30
+974
+Ice Torch
+10
+12
+975
+Shoe Spikes
+16
+24
+976
+Tiger Climbing Gear
+16
+24
+977
+Tabi
+16
+24
+978
+Pink Snow Hood
+18
+18
+979
+Pink Snow Coat
+18
+18
+980
+Pink Snow Pants
+18
+18
+981
+Pink Thread
+12
+20
+982
+Mana Regeneration Band
+22
+22
+983
+Sandstorm in a Balloon
+14
+28
+984
+Master Ninja Gear
+16
+24
+985
+Rope Coil
+18
+20
+986
+Blowgun
+38
+6
+987
+Blizzard in a Bottle
+16
+24
+988
+Frostburn Arrow
+10
+28
+989
+Enchanted Sword
+30
+30
+990
+Pickaxe Axe
+20
+12
+991
+Cobalt Waraxe
+20
+12
+992
+Mythril Waraxe
+20
+12
+993
+Adamantite Waraxe
+20
+12
+994
+Eater's Bone
+16
+30
+995
+Blend-O-Matic
+26
+20
+996
+Meat Grinder
+26
+20
+997
+Extractinator
+26
+20
+998
+Solidifier
+26
+20
+999
+Amber
+10
+14
+1000
+Confetti Gun
+18
+20
+1001
+Chlorophyte Mask
+18
+18
+1002
+Chlorophyte Helmet
+18
+18
+1003
+Chlorophyte Headgear
+18
+18
+1004
+Chlorophyte Plate Mail
+18
+18
+1005
+Chlorophyte Greaves
+18
+18
+1006
+Chlorophyte Bar
+20
+20
+1007
+Red Dye
+20
+20
+1008
+Orange Dye
+20
+20
+1009
+Yellow Dye
+20
+20
+1010
+Lime Dye
+20
+20
+1011
+Green Dye
+20
+20
+1012
+Teal Dye
+20
+20
+1013
+Cyan Dye
+20
+20
+1014
+Sky Blue Dye
+20
+20
+1015
+Blue Dye
+20
+20
+1016
+Purple Dye
+20
+20
+1017
+Violet Dye
+20
+20
+1018
+Pink Dye
+20
+20
+1019
+Red and Black Dye
+20
+20
+1020
+Orange and Black Dye
+20
+20
+1021
+Yellow and Black Dye
+20
+20
+1022
+Lime and Black Dye
+20
+20
+1023
+Green and Black Dye
+20
+20
+1024
+Teal and Black Dye
+20
+20
+1025
+Cyan and Black Dye
+20
+20
+1026
+Sky Blue and Black Dye
+20
+20
+1027
+Blue and Black Dye
+20
+20
+1028
+Purple and Black Dye
+20
+20
+1029
+Violet and Black Dye
+20
+20
+1030
+Pink and Black Dye
+20
+20
+1031
+Flame Dye
+20
+20
+1032
+Flame and Black Dye
+20
+20
+1033
+Green Flame Dye
+20
+20
+1034
+Green Flame and Black Dye
+20
+20
+1035
+Blue Flame Dye
+20
+20
+1036
+Blue Flame and Black Dye
+20
+20
+1037
+Silver Dye
+20
+20
+1038
+Bright Red Dye
+20
+20
+1039
+Bright Orange Dye
+20
+20
+1040
+Bright Yellow Dye
+20
+20
+1041
+Bright Lime Dye
+20
+20
+1042
+Bright Green Dye
+20
+20
+1043
+Bright Teal Dye
+20
+20
+1044
+Bright Cyan Dye
+20
+20
+1045
+Bright Sky Blue Dye
+20
+20
+1046
+Bright Blue Dye
+20
+20
+1047
+Bright Purple Dye
+20
+20
+1048
+Bright Violet Dye
+20
+20
+1049
+Bright Pink Dye
+20
+20
+1050
+Black Dye
+20
+20
+1051
+Red and Silver Dye
+20
+20
+1052
+Orange and Silver Dye
+20
+20
+1053
+Yellow and Silver Dye
+20
+20
+1054
+Lime and Silver Dye
+20
+20
+1055
+Green and Silver Dye
+20
+20
+1056
+Teal and Silver Dye
+20
+20
+1057
+Cyan and Silver Dye
+20
+20
+1058
+Sky Blue and Silver Dye
+20
+20
+1059
+Blue and Silver Dye
+20
+20
+1060
+Purple and Silver Dye
+20
+20
+1061
+Violet and Silver Dye
+20
+20
+1062
+Pink and Silver Dye
+20
+20
+1063
+Intense Flame Dye
+20
+20
+1064
+Intense Green Flame Dye
+20
+20
+1065
+Intense Blue Flame Dye
+20
+20
+1066
+Rainbow Dye
+20
+20
+1067
+Intense Rainbow Dye
+20
+20
+1068
+Yellow Gradient Dye
+20
+20
+1069
+Cyan Gradient Dye
+20
+20
+1070
+Violet Gradient Dye
+20
+20
+1071
+Paintbrush
+24
+24
+1072
+Paint Roller
+24
+24
+1073
+Red Paint
+24
+24
+1074
+Orange Paint
+24
+24
+1075
+Yellow Paint
+24
+24
+1076
+Lime Paint
+24
+24
+1077
+Green Paint
+24
+24
+1078
+Teal Paint
+24
+24
+1079
+Cyan Paint
+24
+24
+1080
+Sky Blue Paint
+24
+24
+1081
+Blue Paint
+24
+24
+1082
+Purple Paint
+24
+24
+1083
+Violet Paint
+24
+24
+1084
+Pink Paint
+24
+24
+1085
+Deep Red Paint
+24
+24
+1086
+Deep Orange Paint
+24
+24
+1087
+Deep Yellow Paint
+24
+24
+1088
+Deep Lime Paint
+24
+24
+1089
+Deep Green Paint
+24
+24
+1090
+Deep Teal Paint
+24
+24
+1091
+Deep Cyan Paint
+24
+24
+1092
+Deep Sky Blue Paint
+24
+24
+1093
+Deep Blue Paint
+24
+24
+1094
+Deep Purple Paint
+24
+24
+1095
+Deep Violet Paint
+24
+24
+1096
+Deep Pink Paint
+24
+24
+1097
+Black Paint
+24
+24
+1098
+White Paint
+24
+24
+1099
+Gray Paint
+24
+24
+1100
+Paint Scraper
+24
+24
+1101
+Lihzahrd Brick
+12
+12
+1102
+Lihzahrd Brick Wall
+12
+12
+1103
+Slush Block
+12
+12
+1104
+Palladium Ore
+12
+12
+1105
+Orichalcum Ore
+12
+12
+1106
+Titanium Ore
+12
+12
+1107
+Teal Mushroom
+20
+20
+1108
+Green Mushroom
+20
+20
+1109
+Sky Blue Flower
+20
+20
+1110
+Yellow Marigold
+20
+20
+1111
+Blue Berries
+20
+20
+1112
+Lime Kelp
+20
+20
+1113
+Pink Prickly Pear
+20
+20
+1114
+Orange Bloodroot
+20
+20
+1115
+Red Husk
+20
+20
+1116
+Cyan Husk
+20
+20
+1117
+Violet Husk
+20
+20
+1118
+Purple Mucus
+20
+20
+1119
+Black Ink
+20
+20
+1120
+Dye Vat
+26
+20
+1121
+Bee Gun
+50
+18
+1122
+Possessed Hatchet
+18
+20
+1123
+Bee Keeper
+40
+40
+1124
+Hive
+12
+12
+1125
+Honey Block
+12
+12
+1126
+Hive Wall
+12
+12
+1127
+Crispy Honey Block
+12
+12
+1128
+Honey Bucket
+20
+20
+1129
+Hive Wand
+8
+10
+1130
+Beenade
+10
+10
+1131
+Gravity Globe
+22
+22
+1132
+Honey Comb
+22
+22
+1133
+Abeemination
+28
+28
+1134
+Bottled Honey
+14
+24
+1135
+Rain Hat
+18
+18
+1136
+Rain Coat
+18
+18
+1137
+Lihzahrd Door
+14
+28
+1138
+Dungeon Door
+14
+28
+1139
+Lead Door
+14
+28
+1140
+Iron Door
+14
+28
+1141
+Temple Key
+14
+20
+1142
+Lihzahrd Chest
+26
+22
+1143
+Lihzahrd Chair
+12
+30
+1144
+Lihzahrd Table
+26
+20
+1145
+Lihzahrd Work Bench
+28
+14
+1146
+Super Dart Trap
+12
+12
+1147
+Flame Trap
+12
+12
+1148
+Spiky Ball Trap
+12
+12
+1149
+Spear Trap
+12
+12
+1150
+Wooden Spike
+12
+12
+1151
+Lihzahrd Pressure Plate
+12
+12
+1152
+Lihzahrd Statue
+20
+20
+1153
+Lihzahrd Watcher Statue
+20
+20
+1154
+Lihzahrd Guardian Statue
+20
+20
+1155
+Wasp Gun
+50
+18
+1156
+Piranha Gun
+30
+10
+1157
+Pygmy Staff
+26
+28
+1158
+Pygmy Necklace
+24
+28
+1159
+Tiki Mask
+18
+18
+1160
+Tiki Shirt
+18
+18
+1161
+Tiki Pants
+18
+18
+1162
+Leaf Wings
+24
+8
+1163
+Blizzard in a Balloon
+14
+28
+1164
+Bundle of Balloons
+14
+28
+1165
+Bat Wings
+24
+8
+1166
+Bone Sword
+24
+28
+1167
+Hercules Beetle
+24
+28
+1168
+Smoke Bomb
+18
+20
+1169
+Bone Key
+16
+30
+1170
+Nectar
+16
+30
+1171
+Tiki Totem
+16
+30
+1172
+Lizard Egg
+16
+30
+1173
+Grave Marker
+20
+20
+1174
+Cross Grave Marker
+20
+20
+1175
+Headstone
+20
+20
+1176
+Gravestone
+20
+20
+1177
+Obelisk
+20
+20
+1178
+Leaf Blower
+24
+18
+1179
+Chlorophyte Bullet
+8
+8
+1180
+Parrot Cracker
+16
+30
+1181
+Strange Glowing Mushroom
+16
+30
+1182
+Seedling
+16
+30
+1183
+Wisp in a Bottle
+16
+30
+1184
+Palladium Bar
+20
+20
+1185
+Palladium Sword
+40
+40
+1186
+Palladium Pike
+40
+40
+1187
+Palladium Repeater
+50
+18
+1188
+Palladium Pickaxe
+20
+12
+1189
+Palladium Drill
+20
+12
+1190
+Palladium Chainsaw
+20
+12
+1191
+Orichalcum Bar
+20
+20
+1192
+Orichalcum Sword
+40
+40
+1193
+Orichalcum Halberd
+40
+40
+1194
+Orichalcum Repeater
+50
+18
+1195
+Orichalcum Pickaxe
+20
+12
+1196
+Orichalcum Drill
+20
+12
+1197
+Orichalcum Chainsaw
+20
+12
+1198
+Titanium Bar
+20
+20
+1199
+Titanium Sword
+40
+40
+1200
+Titanium Trident
+40
+40
+1201
+Titanium Repeater
+50
+18
+1202
+Titanium Pickaxe
+20
+12
+1203
+Titanium Drill
+20
+12
+1204
+Titanium Chainsaw
+20
+12
+1205
+Palladium Mask
+18
+18
+1206
+Palladium Helmet
+18
+18
+1207
+Palladium Headgear
+18
+18
+1208
+Palladium Breastplate
+18
+18
+1209
+Palladium Leggings
+18
+18
+1210
+Orichalcum Mask
+18
+18
+1211
+Orichalcum Helmet
+18
+18
+1212
+Orichalcum Headgear
+18
+18
+1213
+Orichalcum Breastplate
+18
+18
+1214
+Orichalcum Leggings
+18
+18
+1215
+Titanium Mask
+18
+18
+1216
+Titanium Helmet
+18
+18
+1217
+Titanium Headgear
+18
+18
+1218
+Titanium Breastplate
+18
+18
+1219
+Titanium Leggings
+18
+18
+1220
+Orichalcum Anvil
+28
+14
+1221
+Titanium Forge
+44
+30
+1222
+Palladium Waraxe
+20
+12
+1223
+Orichalcum Waraxe
+20
+12
+1224
+Titanium Waraxe
+20
+12
+1225
+Hallowed Bar
+20
+20
+1226
+Chlorophyte Claymore
+40
+40
+1227
+Chlorophyte Saber
+40
+40
+1228
+Chlorophyte Partisan
+40
+40
+1229
+Chlorophyte Shotbow
+50
+18
+1230
+Chlorophyte Pickaxe
+20
+12
+1231
+Chlorophyte Drill
+20
+12
+1232
+Chlorophyte Chainsaw
+20
+12
+1233
+Chlorophyte Greataxe
+20
+12
+1234
+Chlorophyte Warhammer
+24
+28
+1235
+Chlorophyte Arrow
+10
+28
+1236
+Amethyst Hook
+18
+28
+1237
+Topaz Hook
+18
+28
+1238
+Sapphire Hook
+18
+28
+1239
+Emerald Hook
+18
+28
+1240
+Ruby Hook
+18
+28
+1241
+Diamond Hook
+18
+28
+1242
+Amber Mosquito
+16
+30
+1243
+Umbrella Hat
+28
+20
+1244
+Nimbus Rod
+26
+28
+1245
+Orange Torch
+10
+12
+1246
+Crimsand Block
+12
+12
+1247
+Bee Cloak
+20
+24
+1248
+Eye of the Golem
+24
+24
+1249
+Honey Balloon
+14
+28
+1250
+Blue Horseshoe Balloon
+20
+22
+1251
+White Horseshoe Balloon
+20
+22
+1252
+Yellow Horseshoe Balloon
+20
+22
+1253
+Frozen Turtle Shell
+20
+24
+1254
+Sniper Rifle
+44
+14
+1255
+Venus Magnum
+24
+22
+1256
+Crimson Rod
+26
+28
+1257
+Crimtane Bar
+20
+20
+1258
+Stynger
+50
+18
+1259
+Flower Pow
+30
+10
+1260
+Rainbow Gun
+50
+18
+1261
+Stynger Bolt
+10
+28
+1262
+Chlorophyte Jackhammer
+20
+12
+1263
+Teleporter
+12
+12
+1264
+Flower of Frost
+26
+28
+1265
+Uzi
+24
+22
+1266
+Magnet Sphere
+24
+28
+1267
+Purple Stained Glass
+12
+12
+1268
+Yellow Stained Glass
+12
+12
+1269
+Blue Stained Glass
+12
+12
+1270
+Green Stained Glass
+12
+12
+1271
+Red Stained Glass
+12
+12
+1272
+Multicolored Stained Glass
+12
+12
+1273
+Skeletron Hand
+30
+10
+1274
+Skull
+28
+20
+1275
+Balla Hat
+28
+20
+1276
+Gangsta Hat
+28
+20
+1277
+Sailor Hat
+28
+20
+1278
+Eye Patch
+28
+20
+1279
+Sailor Shirt
+28
+20
+1280
+Sailor Pants
+28
+20
+1281
+Skeletron Mask
+28
+20
+1282
+Amethyst Robe
+18
+14
+1283
+Topaz Robe
+18
+14
+1284
+Sapphire Robe
+18
+14
+1285
+Emerald Robe
+18
+14
+1286
+Ruby Robe
+18
+14
+1287
+Diamond Robe
+18
+14
+1288
+White Tuxedo Shirt
+28
+20
+1289
+White Tuxedo Pants
+28
+20
+1290
+Panic Necklace
+22
+22
+1291
+Life Fruit
+18
+18
+1292
+Lihzahrd Altar
+26
+20
+1293
+Lihzahrd Power Cell
+22
+10
+1294
+Picksaw
+20
+12
+1295
+Heat Ray
+24
+18
+1296
+Staff of Earth
+26
+28
+1297
+Golem Fist
+30
+10
+1298
+Water Chest
+26
+22
+1299
+Binoculars
+14
+28
+1300
+Rifle Scope
+14
+28
+1301
+Destroyer Emblem
+24
+24
+1302
+High Velocity Bullet
+8
+8
+1303
+Jellyfish Necklace
+24
+24
+1304
+Zombie Arm
+24
+28
+1305
+The Axe
+24
+28
+1306
+Ice Sickle
+24
+28
+1307
+Clothier Voodoo Doll
+14
+26
+1308
+Poison Staff
+40
+40
+1309
+Slime Staff
+26
+28
+1310
+Poison Dart
+8
+8
+1311
+Eye Spring
+16
+30
+1312
+Toy Sled
+16
+30
+1313
+Book of Skulls
+24
+28
+1314
+KO Cannon
+30
+10
+1315
+Pirate Map
+28
+28
+1316
+Turtle Helmet
+18
+18
+1317
+Turtle Scale Mail
+18
+18
+1318
+Turtle Leggings
+18
+18
+1319
+Snowball Cannon
+44
+14
+1320
+Bone Pickaxe
+24
+28
+1321
+Magic Quiver
+24
+28
+1322
+Magma Stone
+24
+28
+1323
+Obsidian Rose
+24
+28
+1324
+Bananarang
+14
+28
+1325
+Chain Knife
+30
+10
+1326
+Rod of Discord
+20
+20
+1327
+Death Sickle
+24
+28
+1328
+Turtle Shell
+14
+18
+1329
+Tissue Sample
+14
+18
+1330
+Vertebra
+18
+20
+1331
+Bloody Spine
+28
+28
+1332
+Ichor
+12
+14
+1333
+Ichor Torch
+10
+12
+1334
+Ichor Arrow
+10
+28
+1335
+Ichor Bullet
+8
+8
+1336
+Golden Shower
+38
+10
+1337
+Bunny Cannon
+12
+12
+1338
+Explosive Bunny
+12
+12
+1339
+Vial of Venom
+12
+20
+1340
+Flask of Venom
+14
+24
+1341
+Venom Arrow
+10
+28
+1342
+Venom Bullet
+8
+8
+1343
+Fire Gauntlet
+16
+24
+1344
+Cog
+12
+12
+1345
+Confetti
+12
+20
+1346
+Nanites
+12
+20
+1347
+Explosive Powder
+12
+20
+1348
+Gold Dust
+12
+20
+1349
+Party Bullet
+8
+8
+1350
+Nano Bullet
+8
+8
+1351
+Exploding Bullet
+8
+8
+1352
+Golden Bullet
+8
+8
+1353
+Flask of Cursed Flames
+14
+24
+1354
+Flask of Fire
+14
+24
+1355
+Flask of Gold
+14
+24
+1356
+Flask of Ichor
+14
+24
+1357
+Flask of Nanites
+14
+24
+1358
+Flask of Party
+14
+24
+1359
+Flask of Poison
+14
+24
+1360
+Eye of Cthulhu Trophy
+30
+30
+1361
+Eater of Worlds Trophy
+30
+30
+1362
+Brain of Cthulhu Trophy
+30
+30
+1363
+Skeletron Trophy
+30
+30
+1364
+Queen Bee Trophy
+30
+30
+1365
+Wall of Flesh Trophy
+30
+30
+1366
+Destroyer Trophy
+30
+30
+1367
+Skeletron Prime Trophy
+30
+30
+1368
+Retinazer Trophy
+30
+30
+1369
+Spazmatism Trophy
+30
+30
+1370
+Plantera Trophy
+30
+30
+1371
+Golem Trophy
+30
+30
+1372
+Blood Moon Rising
+30
+30
+1373
+The Hanged Man
+30
+30
+1374
+Glory of the Fire
+30
+30
+1375
+Bone Warp
+30
+30
+1376
+Wall Skeleton
+30
+30
+1377
+Hanging Skeleton
+30
+30
+1378
+Blue Slab Wall
+12
+12
+1379
+Blue Tiled Wall
+12
+12
+1380
+Pink Slab Wall
+12
+12
+1381
+Pink Tiled Wall
+12
+12
+1382
+Green Slab Wall
+12
+12
+1383
+Green Tiled Wall
+12
+12
+1384
+Blue Brick Platform
+8
+10
+1385
+Pink Brick Platform
+8
+10
+1386
+Green Brick Platform
+8
+10
+1387
+Metal Shelf
+8
+10
+1388
+Brass Shelf
+8
+10
+1389
+Wood Shelf
+8
+10
+1390
+Brass Lantern
+12
+28
+1391
+Caged Lantern
+12
+28
+1392
+Carriage Lantern
+12
+28
+1393
+Alchemy Lantern
+12
+28
+1394
+Diabolist Lamp
+12
+28
+1395
+Oil Rag Sconce
+12
+28
+1396
+Blue Dungeon Chair
+12
+30
+1397
+Blue Dungeon Table
+26
+20
+1398
+Blue Dungeon Work Bench
+28
+14
+1399
+Green Dungeon Chair
+12
+30
+1400
+Green Dungeon Table
+26
+20
+1401
+Green Dungeon Work Bench
+28
+14
+1402
+Pink Dungeon Chair
+12
+30
+1403
+Pink Dungeon Table
+26
+20
+1404
+Pink Dungeon Work Bench
+28
+14
+1405
+Blue Dungeon Candle
+8
+18
+1406
+Green Dungeon Candle
+8
+18
+1407
+Pink Dungeon Candle
+8
+18
+1408
+Blue Dungeon Vase
+20
+20
+1409
+Green Dungeon Vase
+20
+20
+1410
+Pink Dungeon Vase
+20
+20
+1411
+Blue Dungeon Door
+14
+28
+1412
+Green Dungeon Door
+14
+28
+1413
+Pink Dungeon Door
+14
+28
+1414
+Blue Dungeon Bookcase
+20
+20
+1415
+Green Dungeon Bookcase
+20
+20
+1416
+Pink Dungeon Bookcase
+20
+20
+1417
+Catacomb
+30
+30
+1418
+Dungeon Shelf
+8
+10
+1419
+Skellington J Skellingsworth
+30
+30
+1420
+The Cursed Man
+30
+30
+1421
+The Eye Sees the End
+30
+30
+1422
+Something Evil is Watching You
+30
+30
+1423
+The Twins Have Awoken
+30
+30
+1424
+The Screamer
+30
+30
+1425
+Goblins Playing Poker
+30
+30
+1426
+Dryadisque
+30
+30
+1427
+Sunflowers
+30
+30
+1428
+Terrarian Gothic
+30
+30
+1429
+Beanie
+18
+18
+1430
+Imbuing Station
+26
+20
+1431
+Star in a Bottle
+12
+28
+1432
+Empty Bullet
+12
+20
+1433
+Impact
+30
+30
+1434
+Powered by Birds
+30
+30
+1435
+The Destroyer
+30
+30
+1436
+The Persistency of Eyes
+30
+30
+1437
+Unicorn Crossing the Hallows
+30
+30
+1438
+Great Wave
+30
+30
+1439
+Starry Night
+30
+30
+1440
+Guide Picasso
+30
+30
+1441
+The Guardian's Gaze
+30
+30
+1442
+Father of Someone
+30
+30
+1443
+Nurse Lisa
+30
+30
+1444
+Shadowbeam Staff
+40
+40
+1445
+Inferno Fork
+40
+40
+1446
+Spectre Staff
+40
+40
+1447
+Wooden Fence
+12
+12
+1448
+Lead Fence
+12
+12
+1449
+Bubble Machine
+26
+20
+1450
+Bubble Wand
+24
+28
+1451
+Marching Bones Banner
+10
+24
+1452
+Necromantic Sign
+10
+24
+1453
+Rusted Company Standard
+10
+24
+1454
+Ragged Brotherhood Sigil
+10
+24
+1455
+Molten Legion Flag
+10
+24
+1456
+Diabolic Sigil
+10
+24
+1457
+Obsidian Platform
+8
+10
+1458
+Obsidian Door
+14
+28
+1459
+Obsidian Chair
+12
+30
+1460
+Obsidian Table
+26
+20
+1461
+Obsidian Work Bench
+28
+14
+1462
+Obsidian Vase
+20
+20
+1463
+Obsidian Bookcase
+20
+20
+1464
+Hellbound Banner
+10
+24
+1465
+Hell Hammer Banner
+10
+24
+1466
+Helltower Banner
+10
+24
+1467
+Lost Hopes of Man Banner
+10
+24
+1468
+Obsidian Watcher Banner
+10
+24
+1469
+Lava Erupts Banner
+10
+24
+1470
+Blue Dungeon Bed
+28
+20
+1471
+Green Dungeon Bed
+28
+20
+1472
+Pink Dungeon Bed
+28
+20
+1473
+Obsidian Bed
+28
+20
+1474
+Waldo
+30
+30
+1475
+Darkness
+30
+30
+1476
+Dark Soul Reaper
+30
+30
+1477
+Land
+30
+30
+1478
+Trapped Ghost
+30
+30
+1479
+Demon's Eye
+30
+30
+1480
+Finding Gold
+30
+30
+1481
+First Encounter
+30
+30
+1482
+Good Morning
+30
+30
+1483
+Underground Reward
+30
+30
+1484
+Through the Window
+30
+30
+1485
+Place Above the Clouds
+30
+30
+1486
+Do Not Step on the Grass
+30
+30
+1487
+Cold Waters in the White Land
+30
+30
+1488
+Lightless Chasms
+30
+30
+1489
+The Land of Deceiving Looks
+30
+30
+1490
+Daylight
+30
+30
+1491
+Secret of the Sands
+30
+30
+1492
+Deadland Comes Alive
+30
+30
+1493
+Evil Presence
+30
+30
+1494
+Sky Guardian
+30
+30
+1495
+American Explosive
+30
+30
+1496
+Discover
+30
+30
+1497
+Hand Earth
+30
+30
+1498
+Old Miner
+30
+30
+1499
+Skelehead
+30
+30
+1500
+Facing the Cerebral Mastermind
+30
+30
+1501
+Lake of Fire
+30
+30
+1502
+Trio Super Heroes
+30
+30
+1503
+Spectre Hood
+18
+18
+1504
+Spectre Robe
+18
+18
+1505
+Spectre Pants
+18
+18
+1506
+Spectre Pickaxe
+20
+12
+1507
+Spectre Hamaxe
+20
+12
+1508
+Ectoplasm
+16
+14
+1509
+Gothic Chair
+12
+30
+1510
+Gothic Table
+26
+20
+1511
+Gothic Work Bench
+28
+14
+1512
+Gothic Bookcase
+20
+20
+1513
+Paladin's Hammer
+14
+28
+1514
+SWAT Helmet
+18
+18
+1515
+Bee Wings
+24
+8
+1516
+Giant Harpy Feather
+16
+14
+1517
+Bone Feather
+16
+14
+1518
+Fire Feather
+16
+14
+1519
+Ice Feather
+16
+14
+1520
+Broken Bat Wing
+16
+14
+1521
+Tattered Bee Wing
+16
+14
+1522
+Large Amethyst
+20
+20
+1523
+Large Topaz
+20
+20
+1524
+Large Sapphire
+20
+20
+1525
+Large Emerald
+20
+20
+1526
+Large Ruby
+20
+20
+1527
+Large Diamond
+20
+20
+1528
+Jungle Chest
+26
+22
+1529
+Corruption Chest
+26
+22
+1530
+Crimson Chest
+26
+22
+1531
+Hallowed Chest
+26
+22
+1532
+Ice Chest
+26
+22
+1533
+Jungle Key
+14
+20
+1534
+Corruption Key
+14
+20
+1535
+Crimson Key
+14
+20
+1536
+Hallowed Key
+14
+20
+1537
+Frozen Key
+14
+20
+1538
+Imp Face
+30
+30
+1539
+Ominous Presence
+30
+30
+1540
+Shining Moon
+30
+30
+1541
+Living Gore
+30
+30
+1542
+Flowing Magma
+30
+30
+1543
+Spectre Paintbrush
+24
+24
+1544
+Spectre Paint Roller
+24
+24
+1545
+Spectre Paint Scraper
+24
+24
+1546
+Shroomite Headgear
+18
+18
+1547
+Shroomite Mask
+18
+18
+1548
+Shroomite Helmet
+18
+18
+1549
+Shroomite Breastplate
+18
+18
+1550
+Shroomite Leggings
+18
+18
+1551
+Autohammer
+26
+24
+1552
+Shroomite Bar
+20
+20
+1553
+S.D.M.G.
+60
+26
+1554
+Cenx's Tiara
+18
+18
+1555
+Cenx's Breastplate
+18
+18
+1556
+Cenx's Leggings
+18
+18
+1557
+Crowno's Mask
+18
+18
+1558
+Crowno's Breastplate
+18
+18
+1559
+Crowno's Leggings
+18
+18
+1560
+Will's Helmet
+18
+18
+1561
+Will's Breastplate
+18
+18
+1562
+Will's Leggings
+18
+18
+1563
+Jim's Helmet
+18
+18
+1564
+Jim's Breastplate
+18
+18
+1565
+Jim's Leggings
+18
+18
+1566
+Aaron's Helmet
+18
+18
+1567
+Aaron's Breastplate
+18
+18
+1568
+Aaron's Leggings
+18
+18
+1569
+Vampire Knives
+18
+20
+1570
+Broken Hero Sword
+14
+18
+1571
+Scourge of the Corruptor
+18
+20
+1572
+Staff of the Frost Hydra
+18
+20
+1573
+The Creation of the Guide
+30
+30
+1574
+The Merchant
+30
+30
+1575
+Crowno Devours His Lunch
+30
+30
+1576
+Rare Enchantment
+30
+30
+1577
+Glorious Night
+30
+30
+1578
+Sweetheart Necklace
+22
+22
+1579
+Flurry Boots
+28
+24
+1580
+D-Town's Helmet
+18
+18
+1581
+D-Town's Breastplate
+18
+18
+1582
+D-Town's Leggings
+18
+18
+1583
+D-Town's Wings
+24
+8
+1584
+Will's Wings
+24
+8
+1585
+Crowno's Wings
+24
+8
+1586
+Cenx's Wings
+24
+8
+1587
+Cenx's Dress
+18
+18
+1588
+Cenx's Dress Pants
+18
+18
+1589
+Palladium Column
+12
+12
+1590
+Palladium Column Wall
+12
+12
+1591
+Bubblegum Block
+12
+12
+1592
+Bubblegum Block Wall
+12
+12
+1593
+Titanstone Block
+12
+12
+1594
+Titanstone Block Wall
+12
+12
+1595
+Magic Cuffs
+22
+22
+1596
+Music Box (Snow)
+24
+24
+1597
+Music Box (Space Night)
+24
+24
+1598
+Music Box (Crimson)
+24
+24
+1599
+Music Box (Boss 4)
+24
+24
+1600
+Music Box (Alt Overworld Day)
+24
+24
+1601
+Music Box (Rain)
+24
+24
+1602
+Music Box (Ice)
+24
+24
+1603
+Music Box (Desert)
+24
+24
+1604
+Music Box (Ocean Day)
+24
+24
+1605
+Music Box (Dungeon)
+24
+24
+1606
+Music Box (Plantera)
+24
+24
+1607
+Music Box (Boss 5)
+24
+24
+1608
+Music Box (Temple)
+24
+24
+1609
+Music Box (Eclipse)
+24
+24
+1610
+Music Box (Mushrooms)
+24
+24
+1611
+Butterfly Dust
+16
+14
+1612
+Ankh Charm
+16
+24
+1613
+Ankh Shield
+24
+28
+1614
+Blue Flare
+12
+12
+1615
+Angler Fish Banner
+10
+24
+1616
+Angry Nimbus Banner
+10
+24
+1617
+Anomura Fungus Banner
+10
+24
+1618
+Antlion Banner
+10
+24
+1619
+Arapaima Banner
+10
+24
+1620
+Armored Skeleton Banner
+10
+24
+1621
+Cave Bat Banner
+10
+24
+1622
+Bird Banner
+10
+24
+1623
+Black Recluse Banner
+10
+24
+1624
+Blood Feeder Banner
+10
+24
+1625
+Blood Jelly Banner
+10
+24
+1626
+Blood Crawler Banner
+10
+24
+1627
+Bone Serpent Banner
+10
+24
+1628
+Bunny Banner
+10
+24
+1629
+Chaos Elemental Banner
+10
+24
+1630
+Mimic Banner
+10
+24
+1631
+Clown Banner
+10
+24
+1632
+Corrupt Bunny Banner
+10
+24
+1633
+Corrupt Goldfish Banner
+10
+24
+1634
+Crab Banner
+10
+24
+1635
+Crimera Banner
+10
+24
+1636
+Crimson Axe Banner
+10
+24
+1637
+Cursed Hammer Banner
+10
+24
+1638
+Demon Banner
+10
+24
+1639
+Demon Eye Banner
+10
+24
+1640
+Derpling Banner
+10
+24
+1641
+Eater of Souls Banner
+10
+24
+1642
+Enchanted Sword Banner
+10
+24
+1643
+Frozen Zombie Banner
+10
+24
+1644
+Face Monster Banner
+10
+24
+1645
+Floaty Gross Banner
+10
+24
+1646
+Flying Fish Banner
+10
+24
+1647
+Flying Snake Banner
+10
+24
+1648
+Frankenstein Banner
+10
+24
+1649
+Fungi Bulb Banner
+10
+24
+1650
+Fungo Fish Banner
+10
+24
+1651
+Gastropod Banner
+10
+24
+1652
+Goblin Thief Banner
+10
+24
+1653
+Goblin Sorcerer Banner
+10
+24
+1654
+Goblin Peon Banner
+10
+24
+1655
+Goblin Scout Banner
+10
+24
+1656
+Goblin Warrior Banner
+10
+24
+1657
+Goldfish Banner
+10
+24
+1658
+Harpy Banner
+10
+24
+1659
+Hellbat Banner
+10
+24
+1660
+Herpling Banner
+10
+24
+1661
+Hornet Banner
+10
+24
+1662
+Ice Elemental Banner
+10
+24
+1663
+Icy Merman Banner
+10
+24
+1664
+Fire Imp Banner
+10
+24
+1665
+Blue Jellyfish Banner
+10
+24
+1666
+Jungle Creeper Banner
+10
+24
+1667
+Lihzahrd Banner
+10
+24
+1668
+Man Eater Banner
+10
+24
+1669
+Meteor Head Banner
+10
+24
+1670
+Moth Banner
+10
+24
+1671
+Mummy Banner
+10
+24
+1672
+Mushi Ladybug Banner
+10
+24
+1673
+Parrot Banner
+10
+24
+1674
+Pigron Banner
+10
+24
+1675
+Piranha Banner
+10
+24
+1676
+Pirate Deckhand Banner
+10
+24
+1677
+Pixie Banner
+10
+24
+1678
+Raincoat Zombie Banner
+10
+24
+1679
+Reaper Banner
+10
+24
+1680
+Shark Banner
+10
+24
+1681
+Skeleton Banner
+10
+24
+1682
+Dark Caster Banner
+10
+24
+1683
+Blue Slime Banner
+10
+24
+1684
+Snow Flinx Banner
+10
+24
+1685
+Wall Creeper Banner
+10
+24
+1686
+Spore Zombie Banner
+10
+24
+1687
+Swamp Thing Banner
+10
+24
+1688
+Giant Tortoise Banner
+10
+24
+1689
+Toxic Sludge Banner
+10
+24
+1690
+Umbrella Slime Banner
+10
+24
+1691
+Unicorn Banner
+10
+24
+1692
+Vampire Banner
+10
+24
+1693
+Vulture Banner
+10
+24
+1694
+Nymph Banner
+10
+24
+1695
+Werewolf Banner
+10
+24
+1696
+Wolf Banner
+10
+24
+1697
+World Feeder Banner
+10
+24
+1698
+Worm Banner
+10
+24
+1699
+Wraith Banner
+10
+24
+1700
+Wyvern Banner
+10
+24
+1701
+Zombie Banner
+10
+24
+1702
+Glass Platform
+8
+10
+1703
+Glass Chair
+12
+30
+1704
+Golden Chair
+12
+30
+1705
+Golden Toilet
+12
+30
+1706
+Bar Stool
+12
+30
+1707
+Honey Chair
+12
+30
+1708
+Steampunk Chair
+12
+30
+1709
+Glass Door
+14
+28
+1710
+Golden Door
+14
+28
+1711
+Honey Door
+14
+28
+1712
+Steampunk Door
+14
+28
+1713
+Glass Table
+26
+20
+1714
+Banquet Table
+26
+20
+1715
+Bar
+26
+20
+1716
+Golden Table
+26
+20
+1717
+Honey Table
+26
+20
+1718
+Steampunk Table
+26
+20
+1719
+Glass Bed
+28
+20
+1720
+Golden Bed
+28
+20
+1721
+Honey Bed
+28
+20
+1722
+Steampunk Bed
+28
+20
+1723
+Living Wood Wall
+12
+12
+1724
+Fart in a Jar
+16
+24
+1725
+Pumpkin
+8
+10
+1726
+Pumpkin Wall
+12
+12
+1727
+Hay
+8
+10
+1728
+Hay Wall
+12
+12
+1729
+Spooky Wood
+8
+10
+1730
+Spooky Wood Wall
+12
+12
+1731
+Pumpkin Helmet
+18
+18
+1732
+Pumpkin Breastplate
+18
+18
+1733
+Pumpkin Leggings
+18
+18
+1734
+Candy Apple
+12
+12
+1735
+Soul Cake
+12
+12
+1736
+Nurse Hat
+18
+18
+1737
+Nurse Shirt
+18
+18
+1738
+Nurse Pants
+18
+18
+1739
+Wizard's Hat
+18
+18
+1740
+Guy Fawkes Mask
+18
+18
+1741
+Dye Trader Robe
+18
+18
+1742
+Steampunk Goggles
+18
+18
+1743
+Cyborg Helmet
+18
+18
+1744
+Cyborg Shirt
+18
+18
+1745
+Cyborg Pants
+18
+18
+1746
+Creeper Mask
+18
+18
+1747
+Creeper Shirt
+18
+18
+1748
+Creeper Pants
+18
+18
+1749
+Cat Mask
+18
+18
+1750
+Cat Shirt
+18
+18
+1751
+Cat Pants
+18
+18
+1752
+Ghost Mask
+18
+18
+1753
+Ghost Shirt
+18
+18
+1754
+Pumpkin Mask
+18
+18
+1755
+Pumpkin Shirt
+18
+18
+1756
+Pumpkin Pants
+18
+18
+1757
+Robot Mask
+18
+18
+1758
+Robot Shirt
+18
+18
+1759
+Robot Pants
+18
+18
+1760
+Unicorn Mask
+18
+18
+1761
+Unicorn Shirt
+18
+18
+1762
+Unicorn Pants
+18
+18
+1763
+Vampire Mask
+18
+18
+1764
+Vampire Shirt
+18
+18
+1765
+Vampire Pants
+18
+18
+1766
+Witch Hat
+18
+18
+1767
+Leprechaun Hat
+18
+18
+1768
+Leprechaun Shirt
+18
+18
+1769
+Leprechaun Pants
+18
+18
+1770
+Pixie Shirt
+18
+18
+1771
+Pixie Pants
+18
+18
+1772
+Princess Hat
+18
+18
+1773
+Princess Dress
+18
+18
+1774
+Goodie Bag
+12
+12
+1775
+Witch Dress
+18
+18
+1776
+Witch Boots
+18
+18
+1777
+Bride of Frankenstein Mask
+18
+18
+1778
+Bride of Frankenstein Dress
+18
+18
+1779
+Karate Tortoise Mask
+18
+18
+1780
+Karate Tortoise Shirt
+18
+18
+1781
+Karate Tortoise Pants
+18
+18
+1782
+Candy Corn Rifle
+60
+26
+1783
+Candy Corn
+8
+8
+1784
+Jack 'O Lantern Launcher
+60
+26
+1785
+Explosive Jack 'O Lantern
+8
+8
+1786
+Sickle
+24
+28
+1787
+Pumpkin Pie
+22
+22
+1788
+Scarecrow Hat
+18
+18
+1789
+Scarecrow Shirt
+18
+18
+1790
+Scarecrow Pants
+18
+18
+1791
+Cauldron
+20
+20
+1792
+Pumpkin Chair
+12
+30
+1793
+Pumpkin Door
+14
+28
+1794
+Pumpkin Table
+26
+20
+1795
+Pumpkin Work Bench
+28
+14
+1796
+Pumpkin Platform
+8
+10
+1797
+Tattered Fairy Wings
+24
+8
+1798
+Spider Egg
+16
+30
+1799
+Magical Pumpkin Seed
+16
+30
+1800
+Bat Hook
+18
+28
+1801
+Bat Scepter
+50
+18
+1802
+Raven Staff
+26
+28
+1803
+Jungle Key Mold
+14
+20
+1804
+Corruption Key Mold
+14
+20
+1805
+Crimson Key Mold
+14
+20
+1806
+Hallowed Key Mold
+14
+20
+1807
+Frozen Key Mold
+14
+20
+1808
+Hanging Jack 'O Lantern
+12
+28
+1809
+Rotten Egg
+18
+20
+1810
+Unlucky Yarn
+16
+30
+1811
+Black Fairy Dust
+16
+14
+1812
+Jackelier
+26
+26
+1813
+Jack 'O Lantern
+26
+26
+1814
+Spooky Chair
+12
+30
+1815
+Spooky Door
+14
+28
+1816
+Spooky Table
+26
+20
+1817
+Spooky Work Bench
+28
+14
+1818
+Spooky Wood Platform
+8
+10
+1819
+Reaper Hood
+18
+18
+1820
+Reaper Robe
+18
+18
+1821
+Fox Mask
+18
+18
+1822
+Fox Shirt
+18
+18
+1823
+Fox Pants
+18
+18
+1824
+Cat Ears
+18
+18
+1825
+Bloody Machete
+34
+34
+1826
+The Horseman's Blade
+40
+40
+1827
+Bladed Glove
+24
+28
+1828
+Pumpkin Seed
+8
+10
+1829
+Spooky Hook
+18
+28
+1830
+Spooky Wings
+24
+8
+1831
+Spooky Twig
+16
+14
+1832
+Spooky Helmet
+18
+18
+1833
+Spooky Breastplate
+18
+18
+1834
+Spooky Leggings
+18
+18
+1835
+Stake Launcher
+40
+26
+1836
+Stake
+20
+14
+1837
+Cursed Sapling
+16
+30
+1838
+Space Creature Mask
+18
+18
+1839
+Space Creature Shirt
+18
+18
+1840
+Space Creature Pants
+18
+18
+1841
+Wolf Mask
+18
+18
+1842
+Wolf Shirt
+18
+18
+1843
+Wolf Pants
+18
+18
+1844
+Pumpkin Moon Medallion
+22
+14
+1845
+Necromantic Scroll
+24
+28
+1846
+Jacking Skeletron
+30
+30
+1847
+Bitter Harvest
+30
+30
+1848
+Blood Moon Countess
+30
+30
+1849
+Hallow's Eve
+30
+30
+1850
+Morbid Curiosity
+30
+30
+1851
+Treasure Hunter Shirt
+18
+18
+1852
+Treasure Hunter Pants
+18
+18
+1853
+Dryad Coverings
+18
+18
+1854
+Dryad Loincloth
+18
+18
+1855
+Mourning Wood Trophy
+30
+30
+1856
+Pumpking Trophy
+30
+30
+1857
+Jack 'O Lantern Mask
+18
+18
+1858
+Sniper Scope
+14
+28
+1859
+Heart Lantern
+12
+28
+1860
+Jellyfish Diving Gear
+24
+28
+1861
+Arctic Diving Gear
+24
+28
+1862
+Frostspark Boots
+16
+24
+1863
+Fart in a Balloon
+14
+28
+1864
+Papyrus Scarab
+24
+28
+1865
+Celestial Stone
+16
+24
+1866
+Hoverboard
+24
+8
+1867
+Candy Cane
+12
+12
+1868
+Sugar Plum
+12
+12
+1869
+Present
+12
+28
+1870
+Red Ryder
+44
+14
+1871
+Festive Wings
+24
+8
+1872
+Pine Tree Block
+12
+12
+1873
+Christmas Tree
+12
+12
+1874
+Star Topper 1
+12
+12
+1875
+Star Topper 2
+12
+12
+1876
+Star Topper 3
+12
+12
+1877
+Bow Topper
+12
+12
+1878
+White Garland
+12
+12
+1879
+White and Red Garland
+12
+12
+1880
+Red Garland
+12
+12
+1881
+Red and Green Garland
+12
+12
+1882
+Green Garland
+12
+12
+1883
+Green and White Garland
+12
+12
+1884
+Multicolored Bulb
+12
+12
+1885
+Red Bulb
+12
+12
+1886
+Yellow Bulb
+12
+12
+1887
+Green Bulb
+12
+12
+1888
+Red and Green Bulb
+12
+12
+1889
+Yellow and Green Bulb
+12
+12
+1890
+Red and Yellow Bulb
+12
+12
+1891
+White Bulb
+12
+12
+1892
+White and Red Bulb
+12
+12
+1893
+White and Yellow Bulb
+12
+12
+1894
+White and Green Bulb
+12
+12
+1895
+Multicolored Lights
+12
+12
+1896
+Red Lights
+12
+12
+1897
+Green Lights
+12
+12
+1898
+Blue Lights
+12
+12
+1899
+Yellow Lights
+12
+12
+1900
+Red and Yellow Lights
+12
+12
+1901
+Red and Green Lights
+12
+12
+1902
+Yellow and Green Lights
+12
+12
+1903
+Blue and Green Lights
+12
+12
+1904
+Red and Blue Lights
+12
+12
+1905
+Blue and Yellow Lights
+12
+12
+1906
+Giant Bow
+18
+18
+1907
+Reindeer Antlers
+18
+18
+1908
+Holly
+30
+30
+1909
+Candy Cane Sword
+24
+28
+1910
+Elf Melter
+50
+18
+1911
+Christmas Pudding
+22
+22
+1912
+Eggnog
+22
+22
+1913
+Star Anise
+18
+20
+1914
+Reindeer Bells
+16
+30
+1915
+Candy Cane Hook
+18
+28
+1916
+Christmas Hook
+18
+28
+1917
+Candy Cane Pickaxe
+24
+28
+1918
+Fruitcake Chakram
+14
+28
+1919
+Sugar Cookie
+22
+22
+1920
+Gingerbread Cookie
+22
+22
+1921
+Hand Warmer
+16
+24
+1922
+Coal
+16
+24
+1923
+Toolbox
+16
+24
+1924
+Pine Door
+14
+28
+1925
+Pine Chair
+12
+30
+1926
+Pine Table
+26
+20
+1927
+Dog Whistle
+16
+30
+1928
+Christmas Tree Sword
+40
+40
+1929
+Chain Gun
+50
+18
+1930
+Razorpine
+40
+40
+1931
+Blizzard Staff
+40
+40
+1932
+Mrs. Claus Hat
+18
+18
+1933
+Mrs. Claus Shirt
+18
+18
+1934
+Mrs. Claus Heels
+18
+18
+1935
+Parka Hood
+18
+18
+1936
+Parka Coat
+18
+18
+1937
+Parka Pants
+18
+18
+1938
+Snow Hat
+18
+18
+1939
+Ugly Sweater
+18
+18
+1940
+Tree Mask
+18
+18
+1941
+Tree Shirt
+18
+18
+1942
+Tree Trunks
+18
+18
+1943
+Elf Hat
+18
+18
+1944
+Elf Shirt
+18
+18
+1945
+Elf Pants
+18
+18
+1946
+Snowman Cannon
+50
+20
+1947
+North Pole
+40
+40
+1948
+Christmas Tree Wallpaper
+12
+12
+1949
+Ornament Wallpaper
+12
+12
+1950
+Candy Cane Wallpaper
+12
+12
+1951
+Festive Wallpaper
+12
+12
+1952
+Stars Wallpaper
+12
+12
+1953
+Squiggles Wallpaper
+12
+12
+1954
+Snowflake Wallpaper
+12
+12
+1955
+Krampus Horn Wallpaper
+12
+12
+1956
+Bluegreen Wallpaper
+12
+12
+1957
+Grinch Finger Wallpaper
+12
+12
+1958
+Naughty Present
+22
+14
+1959
+Baby Grinch's Mischief Whistle
+16
+30
+1960
+Ice Queen Trophy
+30
+30
+1961
+Santa-NK1 Trophy
+30
+30
+1962
+Everscream Trophy
+30
+30
+1963
+Music Box (Pumpkin Moon)
+24
+24
+1964
+Music Box (Alt Underground)
+24
+24
+1965
+Music Box (Frost Moon)
+24
+24
+1966
+Brown Paint
+24
+24
+1967
+Shadow Paint
+24
+24
+1968
+Negative Paint
+24
+24
+1969
+Team Dye
+20
+20
+1970
+Amethyst Gemspark Block
+12
+12
+1971
+Topaz Gemspark Block
+12
+12
+1972
+Sapphire Gemspark Block
+12
+12
+1973
+Emerald Gemspark Block
+12
+12
+1974
+Ruby Gemspark Block
+12
+12
+1975
+Diamond Gemspark Block
+12
+12
+1976
+Amber Gemspark Block
+12
+12
+1977
+Life Hair Dye
+20
+26
+1978
+Mana Hair Dye
+20
+26
+1979
+Depth Hair Dye
+20
+26
+1980
+Money Hair Dye
+20
+26
+1981
+Time Hair Dye
+20
+26
+1982
+Team Hair Dye
+20
+26
+1983
+Biome Hair Dye
+20
+26
+1984
+Party Hair Dye
+20
+26
+1985
+Rainbow Hair Dye
+20
+26
+1986
+Speed Hair Dye
+20
+26
+1987
+Angel Halo
+18
+12
+1988
+Fez
+20
+14
+1989
+Womannequin
+22
+32
+1990
+Hair Dye Remover
+20
+26
+1991
+Bug Net
+24
+28
+1992
+Firefly
+12
+12
+1993
+Firefly in a Bottle
+12
+28
+1994
+Monarch Butterfly
+12
+12
+1995
+Purple Emperor Butterfly
+12
+12
+1996
+Red Admiral Butterfly
+12
+12
+1997
+Ulysses Butterfly
+12
+12
+1998
+Sulphur Butterfly
+12
+12
+1999
+Tree Nymph Butterfly
+12
+12
+2000
+Zebra Swallowtail Butterfly
+12
+12
+2001
+Julia Butterfly
+12
+12
+2002
+Worm
+12
+12
+2003
+Mouse
+12
+12
+2004
+Lightning Bug
+12
+12
+2005
+Lightning Bug in a Bottle
+12
+28
+2006
+Snail
+12
+12
+2007
+Glowing Snail
+12
+12
+2008
+Fancy Gray Wallpaper
+12
+12
+2009
+Ice Floe Wallpaper
+12
+12
+2010
+Music Wallpaper
+12
+12
+2011
+Purple Rain Wallpaper
+12
+12
+2012
+Rainbow Wallpaper
+12
+12
+2013
+Sparkle Stone Wallpaper
+12
+12
+2014
+Starlit Heaven Wallpaper
+12
+12
+2015
+Bird
+12
+12
+2016
+Blue Jay
+12
+12
+2017
+Cardinal
+12
+12
+2018
+Squirrel
+12
+12
+2019
+Bunny
+12
+12
+2020
+Cactus Bookcase
+20
+20
+2021
+Ebonwood Bookcase
+20
+20
+2022
+Flesh Bookcase
+20
+20
+2023
+Honey Bookcase
+20
+20
+2024
+Steampunk Bookcase
+20
+20
+2025
+Glass Bookcase
+20
+20
+2026
+Rich Mahogany Bookcase
+20
+20
+2027
+Pearlwood Bookcase
+20
+20
+2028
+Spooky Bookcase
+20
+20
+2029
+Skyware Bookcase
+20
+20
+2030
+Lihzahrd Bookcase
+20
+20
+2031
+Frozen Bookcase
+20
+20
+2032
+Cactus Lantern
+12
+28
+2033
+Ebonwood Lantern
+12
+28
+2034
+Flesh Lantern
+12
+28
+2035
+Honey Lantern
+12
+28
+2036
+Steampunk Lantern
+12
+28
+2037
+Glass Lantern
+12
+28
+2038
+Rich Mahogany Lantern
+12
+28
+2039
+Pearlwood Lantern
+12
+28
+2040
+Frozen Lantern
+12
+28
+2041
+Lihzahrd Lantern
+12
+28
+2042
+Skyware Lantern
+12
+28
+2043
+Spooky Lantern
+12
+28
+2044
+Frozen Door
+14
+28
+2045
+Cactus Candle
+8
+18
+2046
+Ebonwood Candle
+8
+18
+2047
+Flesh Candle
+8
+18
+2048
+Glass Candle
+8
+18
+2049
+Frozen Candle
+8
+18
+2050
+Rich Mahogany Candle
+8
+18
+2051
+Pearlwood Candle
+8
+18
+2052
+Lihzahrd Candle
+8
+18
+2053
+Skyware Candle
+8
+18
+2054
+Pumpkin Candle
+8
+18
+2055
+Cactus Chandelier
+26
+26
+2056
+Ebonwood Chandelier
+26
+26
+2057
+Flesh Chandelier
+26
+26
+2058
+Honey Chandelier
+26
+26
+2059
+Frozen Chandelier
+26
+26
+2060
+Rich Mahogany Chandelier
+26
+26
+2061
+Pearlwood Chandelier
+26
+26
+2062
+Lihzahrd Chandelier
+26
+26
+2063
+Skyware Chandelier
+26
+26
+2064
+Spooky Chandelier
+26
+26
+2065
+Glass Chandelier
+26
+26
+2066
+Cactus Bed
+28
+20
+2067
+Flesh Bed
+28
+20
+2068
+Frozen Bed
+28
+20
+2069
+Lihzahrd Bed
+28
+20
+2070
+Skyware Bed
+28
+20
+2071
+Spooky Bed
+28
+20
+2072
+Cactus Bathtub
+20
+20
+2073
+Ebonwood Bathtub
+20
+20
+2074
+Flesh Bathtub
+20
+20
+2075
+Glass Bathtub
+20
+20
+2076
+Frozen Bathtub
+20
+20
+2077
+Rich Mahogany Bathtub
+20
+20
+2078
+Pearlwood Bathtub
+20
+20
+2079
+Lihzahrd Bathtub
+20
+20
+2080
+Skyware Bathtub
+20
+20
+2081
+Spooky Bathtub
+20
+20
+2082
+Cactus Lamp
+10
+24
+2083
+Ebonwood Lamp
+10
+24
+2084
+Flesh Lamp
+10
+24
+2085
+Glass Lamp
+10
+24
+2086
+Frozen Lamp
+10
+24
+2087
+Rich Mahogany Lamp
+10
+24
+2088
+Pearlwood Lamp
+10
+24
+2089
+Lihzahrd Lamp
+10
+24
+2090
+Skyware Lamp
+10
+24
+2091
+Spooky Lamp
+10
+24
+2092
+Cactus Candelabra
+20
+20
+2093
+Ebonwood Candelabra
+20
+20
+2094
+Flesh Candelabra
+20
+20
+2095
+Honey Candelabra
+20
+20
+2096
+Steampunk Candelabra
+20
+20
+2097
+Glass Candelabra
+20
+20
+2098
+Rich Mahogany Candelabra
+20
+20
+2099
+Pearlwood Candelabra
+20
+20
+2100
+Frozen Candelabra
+20
+20
+2101
+Lihzahrd Candelabra
+20
+20
+2102
+Skyware Candelabra
+20
+20
+2103
+Spooky Candelabra
+20
+20
+2104
+Brain of Cthulhu Mask
+28
+20
+2105
+Wall of Flesh Mask
+28
+20
+2106
+Twin Mask
+28
+20
+2107
+Skeletron Prime Mask
+28
+20
+2108
+Queen Bee Mask
+28
+20
+2109
+Plantera Mask
+28
+20
+2110
+Golem Mask
+28
+20
+2111
+Eater of Worlds Mask
+28
+20
+2112
+Eye of Cthulhu Mask
+28
+20
+2113
+Destroyer Mask
+28
+20
+2114
+Blacksmith Rack
+30
+30
+2115
+Carpentry Rack
+30
+30
+2116
+Helmet Rack
+30
+30
+2117
+Spear Rack
+30
+30
+2118
+Sword Rack
+30
+30
+2119
+Stone Slab
+12
+12
+2120
+Sandstone Slab
+12
+12
+2121
+Frog
+12
+12
+2122
+Mallard Duck
+12
+12
+2123
+Duck
+12
+12
+2124
+Honey Bathtub
+20
+20
+2125
+Steampunk Bathtub
+20
+20
+2126
+Living Wood Bathtub
+20
+20
+2127
+Shadewood Bathtub
+20
+20
+2128
+Bone Bathtub
+20
+20
+2129
+Honey Lamp
+10
+24
+2130
+Steampunk Lamp
+10
+24
+2131
+Living Wood Lamp
+10
+24
+2132
+Shadewood Lamp
+10
+24
+2133
+Golden Lamp
+10
+24
+2134
+Bone Lamp
+10
+24
+2135
+Living Wood Bookcase
+20
+20
+2136
+Shadewood Bookcase
+20
+20
+2137
+Golden Bookcase
+20
+20
+2138
+Bone Bookcase
+20
+20
+2139
+Living Wood Bed
+28
+20
+2140
+Bone Bed
+28
+20
+2141
+Living Wood Chandelier
+26
+26
+2142
+Shadewood Chandelier
+26
+26
+2143
+Golden Chandelier
+26
+26
+2144
+Bone Chandelier
+26
+26
+2145
+Living Wood Lantern
+12
+28
+2146
+Shadewood Lantern
+12
+28
+2147
+Golden Lantern
+12
+28
+2148
+Bone Lantern
+12
+28
+2149
+Living Wood Candelabra
+20
+20
+2150
+Shadewood Candelabra
+20
+20
+2151
+Golden Candelabra
+20
+20
+2152
+Bone Candelabra
+20
+20
+2153
+Living Wood Candle
+8
+18
+2154
+Shadewood Candle
+8
+18
+2155
+Golden Candle
+8
+18
+2156
+Black Scorpion
+12
+12
+2157
+Scorpion
+12
+12
+2158
+Bubble Wallpaper
+12
+12
+2159
+Copper Pipe Wallpaper
+12
+12
+2160
+Ducky Wallpaper
+12
+12
+2161
+Frost Core
+18
+18
+2162
+Bunny Cage
+12
+12
+2163
+Squirrel Cage
+12
+12
+2164
+Mallard Duck Cage
+12
+12
+2165
+Duck Cage
+12
+12
+2166
+Bird Cage
+12
+12
+2167
+Blue Jay Cage
+12
+12
+2168
+Cardinal Cage
+12
+12
+2169
+Waterfall Wall
+12
+12
+2170
+Lavafall Wall
+12
+12
+2171
+Crimson Seeds
+14
+14
+2172
+Heavy Assembler
+28
+14
+2173
+Copper Plating
+12
+12
+2174
+Snail Cage
+12
+12
+2175
+Glowing Snail Cage
+12
+12
+2176
+Shroomite Digging Claw
+20
+12
+2177
+Ammo Box
+22
+22
+2178
+Monarch Butterfly Jar
+12
+12
+2179
+Purple Emperor Butterfly Jar
+12
+12
+2180
+Red Admiral Butterfly Jar
+12
+12
+2181
+Ulysses Butterfly Jar
+12
+12
+2182
+Sulphur Butterfly Jar
+12
+12
+2183
+Tree Nymph Butterfly Jar
+12
+12
+2184
+Zebra Swallowtail Butterfly Jar
+12
+12
+2185
+Julia Butterfly Jar
+12
+12
+2186
+Scorpion Cage
+12
+12
+2187
+Black Scorpion Cage
+12
+12
+2188
+Venom Staff
+40
+40
+2189
+Spectre Mask
+18
+18
+2190
+Frog Cage
+12
+12
+2191
+Mouse Cage
+12
+12
+2192
+Bone Welder
+12
+12
+2193
+Flesh Cloning Vat
+12
+12
+2194
+Glass Kiln
+12
+12
+2195
+Lihzahrd Furnace
+12
+12
+2196
+Living Loom
+12
+12
+2197
+Sky Mill
+12
+12
+2198
+Ice Machine
+12
+12
+2199
+Beetle Helmet
+18
+18
+2200
+Beetle Scale Mail
+18
+18
+2201
+Beetle Shell
+18
+18
+2202
+Beetle Leggings
+18
+18
+2203
+Steampunk Boiler
+12
+12
+2204
+Honey Dispenser
+12
+12
+2205
+Penguin
+12
+12
+2206
+Penguin Cage
+12
+12
+2207
+Worm Cage
+12
+12
+2208
+Terrarium
+18
+20
+2209
+Super Mana Potion
+14
+24
+2210
+Ebonwood Fence
+12
+12
+2211
+Rich Mahogany Fence
+12
+12
+2212
+Pearlwood Fence
+12
+12
+2213
+Shadewood Fence
+12
+12
+2214
+Brick Layer
+30
+30
+2215
+Extendo Grip
+30
+30
+2216
+Paint Sprayer
+30
+30
+2217
+Portable Cement Mixer
+30
+30
+2218
+Beetle Husk
+14
+18
+2219
+Celestial Magnet
+24
+24
+2220
+Celestial Emblem
+24
+24
+2221
+Celestial Cuffs
+24
+24
+2222
+Peddler's Hat
+18
+18
+2223
+Pulse Bow
+50
+18
+2224
+Large Dynasty Lantern
+26
+26
+2225
+Dynasty Lamp
+10
+24
+2226
+Dynasty Lantern
+12
+28
+2227
+Large Dynasty Candle
+20
+20
+2228
+Dynasty Chair
+12
+30
+2229
+Dynasty Work Bench
+28
+14
+2230
+Dynasty Chest
+26
+22
+2231
+Dynasty Bed
+28
+20
+2232
+Dynasty Bathtub
+20
+20
+2233
+Dynasty Bookcase
+20
+20
+2234
+Dynasty Cup
+16
+24
+2235
+Dynasty Bowl
+16
+24
+2236
+Dynasty Candle
+8
+18
+2237
+Dynasty Clock
+20
+20
+2238
+Golden Clock
+20
+20
+2239
+Glass Clock
+20
+20
+2240
+Honey Clock
+20
+20
+2241
+Steampunk Clock
+20
+20
+2242
+Fancy Dishes
+16
+24
+2243
+Glass Bowl
+16
+24
+2244
+Wine Glass
+16
+24
+2245
+Living Wood Piano
+20
+20
+2246
+Flesh Piano
+20
+20
+2247
+Frozen Piano
+20
+20
+2248
+Frozen Table
+26
+20
+2249
+Honey Chest
+26
+22
+2250
+Steampunk Chest
+26
+22
+2251
+Honey Work Bench
+28
+14
+2252
+Frozen Work Bench
+28
+14
+2253
+Steampunk Work Bench
+28
+14
+2254
+Glass Piano
+20
+20
+2255
+Honey Piano
+20
+20
+2256
+Steampunk Piano
+20
+20
+2257
+Honey Cup
+16
+24
+2258
+Chalice
+16
+24
+2259
+Dynasty Table
+26
+20
+2260
+Dynasty Wood
+12
+12
+2261
+Red Dynasty Shingles
+12
+12
+2262
+Blue Dynasty Shingles
+12
+12
+2263
+White Dynasty Wall
+12
+12
+2264
+Blue Dynasty Wall
+12
+12
+2265
+Dynasty Door
+14
+28
+2266
+Sake
+22
+22
+2267
+Pad Thai
+22
+22
+2268
+Pho
+22
+22
+2269
+Revolver
+24
+24
+2270
+Gatligator
+50
+18
+2271
+Arcane Rune Wall
+12
+12
+2272
+Water Gun
+38
+10
+2273
+Katana
+34
+34
+2274
+Ultrabright Torch
+10
+12
+2275
+Magic Hat
+18
+18
+2276
+Diamond Ring
+24
+24
+2277
+Gi
+18
+14
+2278
+Kimono
+18
+14
+2279
+Mystic Robe
+18
+14
+2280
+Beetle Wings
+22
+20
+2281
+Tiger Skin
+30
+30
+2282
+Leopard Skin
+30
+30
+2283
+Zebra Skin
+30
+30
+2284
+Crimson Cloak
+26
+30
+2285
+Mysterious Cape
+26
+30
+2286
+Red Cape
+26
+30
+2287
+Winter Cape
+26
+30
+2288
+Frozen Chair
+12
+30
+2289
+Wood Fishing Pole
+24
+28
+2290
+Bass
+26
+26
+2291
+Reinforced Fishing Pole
+24
+28
+2292
+Fiberglass Fishing Pole
+24
+28
+2293
+Fisher of Souls
+24
+28
+2294
+Golden Fishing Rod
+24
+28
+2295
+Mechanic's Rod
+24
+28
+2296
+Sitting Duck's Fishing Pole
+24
+28
+2297
+Trout
+26
+26
+2298
+Salmon
+26
+26
+2299
+Atlantic Cod
+26
+26
+2300
+Tuna
+26
+26
+2301
+Red Snapper
+26
+26
+2302
+Neon Tetra
+26
+26
+2303
+Armored Cavefish
+26
+26
+2304
+Damselfish
+26
+26
+2305
+Crimson Tigerfish
+26
+26
+2306
+Frost Minnow
+26
+26
+2307
+Princess Fish
+26
+26
+2308
+Golden Carp
+26
+26
+2309
+Specular Fish
+26
+26
+2310
+Prismite
+26
+26
+2311
+Variegated Lardfish
+26
+26
+2312
+Flarefin Koi
+26
+26
+2313
+Double Cod
+26
+26
+2314
+Honeyfin
+26
+26
+2315
+Obsidifish
+26
+26
+2316
+Shrimp
+26
+26
+2317
+Chaos Fish
+26
+26
+2318
+Ebonkoi
+26
+26
+2319
+Hemopiranha
+26
+26
+2320
+Rockfish
+26
+26
+2321
+Stinkfish
+26
+26
+2322
+Mining Potion
+14
+24
+2323
+Heartreach Potion
+14
+24
+2324
+Calming Potion
+14
+24
+2325
+Builder Potion
+14
+24
+2326
+Titan Potion
+14
+24
+2327
+Flipper Potion
+14
+24
+2328
+Summoning Potion
+14
+24
+2329
+Dangersense Potion
+14
+24
+2330
+Purple Clubberfish
+24
+28
+2331
+Obsidian Swordfish
+40
+40
+2332
+Swordfish
+40
+40
+2333
+Iron Fence
+12
+12
+2334
+Wooden Crate
+12
+12
+2335
+Iron Crate
+12
+12
+2336
+Golden Crate
+12
+12
+2337
+Old Shoe
+12
+12
+2338
+Seaweed
+12
+12
+2339
+Tin Can
+12
+12
+2340
+Minecart Track
+16
+16
+2341
+Reaver Shark
+24
+28
+2342
+Sawtooth Shark
+20
+12
+2343
+Minecart
+48
+28
+2344
+Ammo Reservation Potion
+14
+24
+2345
+Lifeforce Potion
+14
+24
+2346
+Endurance Potion
+14
+24
+2347
+Rage Potion
+14
+24
+2348
+Inferno Potion
+14
+24
+2349
+Wrath Potion
+14
+24
+2350
+Recall Potion
+14
+24
+2351
+Teleportation Potion
+14
+24
+2352
+Love Potion
+18
+20
+2353
+Stink Potion
+18
+20
+2354
+Fishing Potion
+14
+24
+2355
+Sonar Potion
+14
+24
+2356
+Crate Potion
+14
+24
+2357
+Shiverthorn Seeds
+12
+14
+2358
+Shiverthorn
+12
+14
+2359
+Warmth Potion
+14
+24
+2360
+Fish Hook
+18
+28
+2361
+Bee Headgear
+18
+18
+2362
+Bee Breastplate
+18
+18
+2363
+Bee Greaves
+18
+18
+2364
+Hornet Staff
+26
+28
+2365
+Imp Staff
+26
+28
+2366
+Queen Spider Staff
+18
+20
+2367
+Angler Hat
+18
+18
+2368
+Angler Vest
+18
+18
+2369
+Angler Pants
+18
+18
+2370
+Spider Mask
+18
+18
+2371
+Spider Breastplate
+18
+18
+2372
+Spider Greaves
+18
+18
+2373
+High Test Fishing Line
+26
+30
+2374
+Angler Earring
+26
+30
+2375
+Tackle Box
+26
+30
+2376
+Blue Dungeon Piano
+20
+20
+2377
+Green Dungeon Piano
+20
+20
+2378
+Pink Dungeon Piano
+20
+20
+2379
+Golden Piano
+20
+20
+2380
+Obsidian Piano
+20
+20
+2381
+Bone Piano
+20
+20
+2382
+Cactus Piano
+20
+20
+2383
+Spooky Piano
+20
+20
+2384
+Skyware Piano
+20
+20
+2385
+Lihzahrd Piano
+20
+20
+2386
+Blue Dungeon Dresser
+20
+20
+2387
+Green Dungeon Dresser
+20
+20
+2388
+Pink Dungeon Dresser
+20
+20
+2389
+Golden Dresser
+20
+20
+2390
+Obsidian Dresser
+20
+20
+2391
+Bone Dresser
+20
+20
+2392
+Cactus Dresser
+20
+20
+2393
+Spooky Dresser
+20
+20
+2394
+Skyware Dresser
+20
+20
+2395
+Honey Dresser
+20
+20
+2396
+Lihzahrd Dresser
+20
+20
+2397
+Sofa
+20
+20
+2398
+Ebonwood Sofa
+20
+20
+2399
+Rich Mahogany Sofa
+20
+20
+2400
+Pearlwood Sofa
+20
+20
+2401
+Shadewood Sofa
+20
+20
+2402
+Blue Dungeon Sofa
+20
+20
+2403
+Green Dungeon Sofa
+20
+20
+2404
+Pink Dungeon Sofa
+20
+20
+2405
+Golden Sofa
+20
+20
+2406
+Obsidian Sofa
+20
+20
+2407
+Bone Sofa
+20
+20
+2408
+Cactus Sofa
+20
+20
+2409
+Spooky Sofa
+20
+20
+2410
+Skyware Sofa
+20
+20
+2411
+Honey Sofa
+20
+20
+2412
+Steampunk Sofa
+20
+20
+2413
+Mushroom Sofa
+20
+20
+2414
+Glass Sofa
+20
+20
+2415
+Pumpkin Sofa
+20
+20
+2416
+Lihzahrd Sofa
+20
+20
+2417
+Seashell Hairpin
+18
+18
+2418
+Mermaid Adornment
+18
+18
+2419
+Mermaid Tail
+18
+18
+2420
+Zephyr Fish
+16
+30
+2421
+Fleshcatcher
+24
+28
+2422
+Hotline Fishing Hook
+24
+28
+2423
+Frog Leg
+16
+24
+2424
+Anchor
+34
+34
+2425
+Cooked Fish
+22
+22
+2426
+Cooked Shrimp
+22
+22
+2427
+Sashimi
+22
+22
+2428
+Fuzzy Carrot
+16
+30
+2429
+Scaly Truffle
+16
+30
+2430
+Slimy Saddle
+16
+30
+2431
+Bee Wax
+18
+16
+2432
+Copper Plating Wall
+12
+12
+2433
+Stone Slab Wall
+12
+12
+2434
+Sail
+12
+12
+2435
+Coralstone Block
+12
+12
+2436
+Blue Jellyfish
+12
+12
+2437
+Green Jellyfish
+12
+12
+2438
+Pink Jellyfish
+12
+12
+2439
+Blue Jellyfish Jar
+12
+12
+2440
+Green Jellyfish Jar
+12
+12
+2441
+Pink Jellyfish Jar
+12
+12
+2442
+Life Preserver
+30
+30
+2443
+Ship's Wheel
+30
+30
+2444
+Compass Rose
+30
+30
+2445
+Wall Anchor
+30
+30
+2446
+Goldfish Trophy
+30
+30
+2447
+Bunnyfish Trophy
+30
+30
+2448
+Swordfish Trophy
+30
+30
+2449
+Sharkteeth Trophy
+30
+30
+2450
+Batfish
+26
+26
+2451
+Bumblebee Tuna
+26
+26
+2452
+Catfish
+26
+26
+2453
+Cloudfish
+26
+26
+2454
+Cursedfish
+26
+26
+2455
+Dirtfish
+26
+26
+2456
+Dynamite Fish
+26
+26
+2457
+Eater of Plankton
+26
+26
+2458
+Fallen Starfish
+26
+26
+2459
+The Fish of Cthulhu
+26
+26
+2460
+Fishotron
+26
+26
+2461
+Harpyfish
+26
+26
+2462
+Hungerfish
+26
+26
+2463
+Ichorfish
+26
+26
+2464
+Jewelfish
+26
+26
+2465
+Mirage Fish
+26
+26
+2466
+Mutant Flinxfin
+26
+26
+2467
+Pengfish
+26
+26
+2468
+Pixiefish
+26
+26
+2469
+Spiderfish
+26
+26
+2470
+Tundra Trout
+26
+26
+2471
+Unicorn Fish
+26
+26
+2472
+Guide Voodoo Fish
+26
+26
+2473
+Wyverntail
+26
+26
+2474
+Zombie Fish
+26
+26
+2475
+Amanita Fungifin
+26
+26
+2476
+Angelfish
+26
+26
+2477
+Bloody Manowar
+26
+26
+2478
+Bonefish
+26
+26
+2479
+Bunnyfish
+26
+26
+2480
+Cap'n Tunabeard
+26
+26
+2481
+Clownfish
+26
+26
+2482
+Demonic Hellfish
+26
+26
+2483
+Derpfish
+26
+26
+2484
+Fishron
+26
+26
+2485
+Infected Scabbardfish
+26
+26
+2486
+Mudfish
+26
+26
+2487
+Slimefish
+26
+26
+2488
+Tropical Barracuda
+26
+26
+2489
+King Slime Trophy
+30
+30
+2490
+Ship in a Bottle
+12
+12
+2491
+Hardy Saddle
+16
+30
+2492
+Pressure Plate Track
+16
+16
+2493
+King Slime Mask
+28
+20
+2494
+Fin Wings
+22
+20
+2495
+Treasure Map
+30
+30
+2496
+Seaweed Planter
+22
+30
+2497
+Pillagin' Me Pixels
+30
+30
+2498
+Fish Costume Mask
+18
+18
+2499
+Fish Costume Shirt
+18
+18
+2500
+Fish Costume Finskirt
+18
+18
+2501
+Ginger Beard
+18
+12
+2502
+Honeyed Goggles
+16
+30
+2503
+Boreal Wood
+8
+10
+2504
+Palm Wood
+8
+10
+2505
+Boreal Wood Wall
+12
+12
+2506
+Palm Wood Wall
+12
+12
+2507
+Boreal Wood Fence
+12
+12
+2508
+Palm Wood Fence
+12
+12
+2509
+Boreal Wood Helmet
+18
+18
+2510
+Boreal Wood Breastplate
+18
+18
+2511
+Boreal Wood Greaves
+18
+18
+2512
+Palm Wood Helmet
+18
+18
+2513
+Palm Wood Breastplate
+18
+18
+2514
+Palm Wood Greaves
+18
+18
+2515
+Palm Wood Bow
+12
+28
+2516
+Palm Wood Hammer
+24
+28
+2517
+Palm Wood Sword
+24
+28
+2518
+Palm Wood Platform
+8
+10
+2519
+Palm Wood Bathtub
+20
+20
+2520
+Palm Wood Bed
+28
+20
+2521
+Palm Wood Bench
+20
+20
+2522
+Palm Wood Candelabra
+20
+20
+2523
+Palm Wood Candle
+8
+18
+2524
+Palm Wood Chair
+12
+30
+2525
+Palm Wood Chandelier
+26
+26
+2526
+Palm Wood Chest
+26
+22
+2527
+Palm Wood Sofa
+20
+20
+2528
+Palm Wood Door
+14
+28
+2529
+Palm Wood Dresser
+20
+20
+2530
+Palm Wood Lantern
+12
+28
+2531
+Palm Wood Piano
+20
+20
+2532
+Palm Wood Table
+26
+20
+2533
+Palm Wood Lamp
+10
+24
+2534
+Palm Wood Work Bench
+28
+14
+2535
+Optic Staff
+26
+28
+2536
+Palm Wood Bookcase
+20
+20
+2537
+Mushroom Bathtub
+20
+20
+2538
+Mushroom Bed
+28
+20
+2539
+Mushroom Bench
+20
+20
+2540
+Mushroom Bookcase
+20
+20
+2541
+Mushroom Candelabra
+20
+20
+2542
+Mushroom Candle
+8
+18
+2543
+Mushroom Chandelier
+26
+26
+2544
+Mushroom Chest
+26
+22
+2545
+Mushroom Dresser
+20
+20
+2546
+Mushroom Lantern
+12
+28
+2547
+Mushroom Lamp
+10
+24
+2548
+Mushroom Piano
+20
+20
+2549
+Mushroom Platform
+8
+10
+2550
+Mushroom Table
+26
+20
+2551
+Spider Staff
+26
+28
+2552
+Boreal Wood Bathtub
+20
+20
+2553
+Boreal Wood Bed
+28
+20
+2554
+Boreal Wood Bookcase
+20
+20
+2555
+Boreal Wood Candelabra
+20
+20
+2556
+Boreal Wood Candle
+8
+18
+2557
+Boreal Wood Chair
+12
+30
+2558
+Boreal Wood Chandelier
+26
+26
+2559
+Boreal Wood Chest
+26
+22
+2560
+Boreal Wood Clock
+20
+20
+2561
+Boreal Wood Door
+14
+28
+2562
+Boreal Wood Dresser
+20
+20
+2563
+Boreal Wood Lamp
+10
+24
+2564
+Boreal Wood Lantern
+12
+28
+2565
+Boreal Wood Piano
+20
+20
+2566
+Boreal Wood Platform
+8
+10
+2567
+Slime Bathtub
+20
+20
+2568
+Slime Bed
+28
+20
+2569
+Slime Bookcase
+20
+20
+2570
+Slime Candelabra
+20
+20
+2571
+Slime Candle
+8
+18
+2572
+Slime Chair
+12
+30
+2573
+Slime Chandelier
+26
+26
+2574
+Slime Chest
+26
+22
+2575
+Slime Clock
+20
+20
+2576
+Slime Door
+14
+28
+2577
+Slime Dresser
+20
+20
+2578
+Slime Lamp
+10
+24
+2579
+Slime Lantern
+12
+28
+2580
+Slime Piano
+20
+20
+2581
+Slime Platform
+8
+10
+2582
+Slime Sofa
+20
+20
+2583
+Slime Table
+26
+20
+2584
+Pirate Staff
+26
+28
+2585
+Slime Hook
+18
+28
+2586
+Sticky Grenade
+20
+20
+2587
+Beguiling Lyre
+16
+30
+2588
+Duke Fishron Mask
+28
+20
+2589
+Duke Fishron Trophy
+30
+30
+2590
+Molotov Cocktail
+20
+20
+2591
+Bone Clock
+20
+20
+2592
+Cactus Clock
+20
+20
+2593
+Ebonwood Clock
+20
+20
+2594
+Frozen Clock
+20
+20
+2595
+Lihzahrd Clock
+20
+20
+2596
+Living Wood Clock
+20
+20
+2597
+Rich Mahogany Clock
+20
+20
+2598
+Flesh Clock
+20
+20
+2599
+Mushroom Clock
+20
+20
+2600
+Obsidian Clock
+20
+20
+2601
+Palm Wood Clock
+20
+20
+2602
+Pearlwood Clock
+20
+20
+2603
+Pumpkin Clock
+20
+20
+2604
+Shadewood Clock
+20
+20
+2605
+Spooky Clock
+20
+20
+2606
+Skyware Clock
+20
+20
+2607
+Spider Fang
+12
+12
+2608
+Falcon Blade
+24
+28
+2609
+Fishron Wings
+22
+20
+2610
+Slime Gun
+38
+10
+2611
+Flairoon
+30
+10
+2612
+Green Dungeon Chest
+26
+22
+2613
+Pink Dungeon Chest
+26
+22
+2614
+Blue Dungeon Chest
+26
+22
+2615
+Bone Chest
+26
+22
+2616
+Cactus Chest
+26
+22
+2617
+Flesh Chest
+26
+22
+2618
+Obsidian Chest
+26
+22
+2619
+Pumpkin Chest
+26
+22
+2620
+Spooky Chest
+26
+22
+2621
+Tempest Staff
+26
+28
+2622
+Razorblade Typhoon
+26
+28
+2623
+Bubble Gun
+40
+40
+2624
+Tsunami
+50
+18
+2625
+Seashell
+22
+22
+2626
+Starfish
+22
+22
+2627
+Steampunk Platform
+8
+10
+2628
+Skyware Platform
+8
+10
+2629
+Living Wood Platform
+8
+10
+2630
+Honey Platform
+8
+10
+2631
+Skyware Work Bench
+28
+14
+2632
+Glass Work Bench
+28
+14
+2633
+Living Wood Work Bench
+28
+14
+2634
+Flesh Sofa
+20
+20
+2635
+Frozen Sofa
+20
+20
+2636
+Living Wood Sofa
+20
+20
+2637
+Pumpkin Dresser
+20
+20
+2638
+Steampunk Dresser
+20
+20
+2639
+Glass Dresser
+20
+20
+2640
+Flesh Dresser
+20
+20
+2641
+Pumpkin Lantern
+12
+28
+2642
+Obsidian Lantern
+12
+28
+2643
+Pumpkin Lamp
+10
+24
+2644
+Obsidian Lamp
+10
+24
+2645
+Blue Dungeon Lamp
+10
+24
+2646
+Green Dungeon Lamp
+10
+24
+2647
+Pink Dungeon Lamp
+10
+24
+2648
+Honey Candle
+8
+18
+2649
+Steampunk Candle
+8
+18
+2650
+Spooky Candle
+8
+18
+2651
+Obsidian Candle
+8
+18
+2652
+Blue Dungeon Chandelier
+26
+26
+2653
+Green Dungeon Chandelier
+26
+26
+2654
+Pink Dungeon Chandelier
+26
+26
+2655
+Steampunk Chandelier
+26
+26
+2656
+Pumpkin Chandelier
+26
+26
+2657
+Obsidian Chandelier
+26
+26
+2658
+Blue Dungeon Bathtub
+20
+20
+2659
+Green Dungeon Bathtub
+20
+20
+2660
+Pink Dungeon Bathtub
+20
+20
+2661
+Pumpkin Bathtub
+20
+20
+2662
+Obsidian Bathtub
+20
+20
+2663
+Golden Bathtub
+20
+20
+2664
+Blue Dungeon Candelabra
+20
+20
+2665
+Green Dungeon Candelabra
+20
+20
+2666
+Pink Dungeon Candelabra
+20
+20
+2667
+Obsidian Candelabra
+20
+20
+2668
+Pumpkin Candelabra
+20
+20
+2669
+Pumpkin Bed
+28
+20
+2670
+Pumpkin Bookcase
+20
+20
+2671
+Pumpkin Piano
+20
+20
+2672
+Shark Statue
+20
+20
+2673
+Truffle Worm
+12
+12
+2674
+Apprentice Bait
+12
+12
+2675
+Journeyman Bait
+12
+12
+2676
+Master Bait
+12
+12
+2677
+Amber Gemspark Wall
+12
+12
+2678
+Offline Amber Gemspark Wall
+12
+12
+2679
+Amethyst Gemspark Wall
+12
+12
+2680
+Offline Amethyst Gemspark Wall
+12
+12
+2681
+Diamond Gemspark Wall
+12
+12
+2682
+Offline Diamond Gemspark Wall
+12
+12
+2683
+Emerald Gemspark Wall
+12
+12
+2684
+Offline Emerald Gemspark Wall
+12
+12
+2685
+Ruby Gemspark Wall
+12
+12
+2686
+Offline Ruby Gemspark Wall
+12
+12
+2687
+Sapphire Gemspark Wall
+12
+12
+2688
+Offline Sapphire Gemspark Wall
+12
+12
+2689
+Topaz Gemspark Wall
+12
+12
+2690
+Offline Topaz Gemspark Wall
+12
+12
+2691
+Tin Plating Wall
+12
+12
+2692
+Tin Plating
+12
+12
+2693
+Waterfall Block
+12
+12
+2694
+Lavafall Block
+12
+12
+2695
+Confetti Block
+12
+12
+2696
+Confetti Wall
+12
+12
+2697
+Midnight Confetti Block
+12
+12
+2698
+Midnight Confetti Wall
+12
+12
+2699
+Weapon Rack
+30
+30
+2700
+Fireworks Box
+26
+22
+2701
+Living Fire Block
+12
+12
+2702
+'0' Statue
+20
+20
+2703
+'1' Statue
+20
+20
+2704
+'2' Statue
+20
+20
+2705
+'3' Statue
+20
+20
+2706
+'4' Statue
+20
+20
+2707
+'5' Statue
+20
+20
+2708
+'6' Statue
+20
+20
+2709
+'7' Statue
+20
+20
+2710
+'8' Statue
+20
+20
+2711
+'9' Statue
+20
+20
+2712
+'A' Statue
+20
+20
+2713
+'B' Statue
+20
+20
+2714
+'C' Statue
+20
+20
+2715
+'D' Statue
+20
+20
+2716
+'E' Statue
+20
+20
+2717
+'F' Statue
+20
+20
+2718
+'G' Statue
+20
+20
+2719
+'H' Statue
+20
+20
+2720
+'I' Statue
+20
+20
+2721
+'J' Statue
+20
+20
+2722
+'K' Statue
+20
+20
+2723
+'L' Statue
+20
+20
+2724
+'M' Statue
+20
+20
+2725
+'N' Statue
+20
+20
+2726
+'O' Statue
+20
+20
+2727
+'P' Statue
+20
+20
+2728
+'Q' Statue
+20
+20
+2729
+'R' Statue
+20
+20
+2730
+'S' Statue
+20
+20
+2731
+'T' Statue
+20
+20
+2732
+'U' Statue
+20
+20
+2733
+'V' Statue
+20
+20
+2734
+'W' Statue
+20
+20
+2735
+'X' Statue
+20
+20
+2736
+'Y' Statue
+20
+20
+2737
+'Z' Statue
+20
+20
+2738
+Firework Fountain
+12
+30
+2739
+Booster Track
+16
+16
+2740
+Grasshopper
+12
+12
+2741
+Grasshopper Cage
+12
+12
+2742
+Music Box (Underground Crimson)
+24
+24
+2743
+Cactus Table
+26
+20
+2744
+Cactus Platform
+8
+10
+2745
+Boreal Wood Sword
+24
+28
+2746
+Boreal Wood Hammer
+24
+28
+2747
+Boreal Wood Bow
+12
+28
+2748
+Glass Chest
+26
+22
+2749
+Xeno Staff
+26
+28
+2750
+Meteor Staff
+40
+40
+2751
+Living Cursed Fire Block
+12
+12
+2752
+Living Demon Fire Block
+12
+12
+2753
+Living Frost Fire Block
+12
+12
+2754
+Living Ichor Block
+12
+12
+2755
+Living Ultrabright Fire Block
+12
+12
+2756
+Gender Change Potion
+14
+24
+2757
+Vortex Helmet
+18
+18
+2758
+Vortex Breastplate
+18
+18
+2759
+Vortex Leggings
+18
+18
+2760
+Nebula Helmet
+18
+18
+2761
+Nebula Breastplate
+18
+18
+2762
+Nebula Leggings
+18
+18
+2763
+Solar Flare Helmet
+18
+18
+2764
+Solar Flare Breastplate
+18
+18
+2765
+Solar Flare Leggings
+18
+18
+2766
+Solar Tablet Fragment
+22
+14
+2767
+Solar Tablet
+22
+14
+2768
+Drill Containment Unit
+32
+30
+2769
+Cosmic Car Key
+32
+30
+2770
+Mothron Wings
+22
+20
+2771
+Brain Scrambler
+34
+34
+2774
+Vortex Drill
+54
+26
+2776
+Vortex Pickaxe
+36
+36
+2779
+Nebula Drill
+54
+26
+2781
+Nebula Pickaxe
+36
+36
+2784
+Solar Flare Drill
+54
+26
+2786
+Solar Flare Pickaxe
+36
+36
+2787
+Honeyfall Block
+12
+12
+2788
+Honeyfall Wall
+12
+12
+2789
+Chlorophyte Brick Wall
+12
+12
+2790
+Crimtane Brick Wall
+12
+12
+2791
+Shroomite Plating Wall
+12
+12
+2792
+Chlorophyte Brick
+12
+12
+2793
+Crimtane Brick
+12
+12
+2794
+Shroomite Plating
+12
+12
+2795
+Laser Machinegun
+20
+12
+2796
+Electrosphere Launcher
+50
+18
+2797
+Xenopopper
+50
+18
+2798
+Laser Drill
+20
+12
+2799
+Mechanical Ruler
+10
+26
+2800
+Anti-Gravity Hook
+18
+28
+2801
+Moon Mask
+28
+20
+2802
+Sun Mask
+28
+20
+2803
+Martian Costume Mask
+18
+18
+2804
+Martian Costume Shirt
+18
+18
+2805
+Martian Costume Pants
+18
+18
+2806
+Martian Uniform Helmet
+18
+18
+2807
+Martian Uniform Torso
+18
+18
+2808
+Martian Uniform Pants
+18
+18
+2809
+Martian Astro Clock
+20
+20
+2810
+Martian Bathtub
+20
+20
+2811
+Martian Bed
+28
+20
+2812
+Martian Hover Chair
+12
+30
+2813
+Martian Chandelier
+26
+26
+2814
+Martian Chest
+26
+22
+2815
+Martian Door
+14
+28
+2816
+Martian Dresser
+20
+20
+2817
+Martian Holobookcase
+20
+20
+2818
+Martian Hover Candle
+8
+18
+2819
+Martian Lamppost
+10
+24
+2820
+Martian Lantern
+12
+28
+2821
+Martian Piano
+20
+20
+2822
+Martian Platform
+8
+10
+2823
+Martian Sofa
+20
+20
+2824
+Martian Table
+26
+20
+2825
+Martian Table Lamp
+20
+20
+2826
+Martian Work Bench
+28
+14
+2827
+Wooden Sink
+20
+20
+2828
+Ebonwood Sink
+20
+20
+2829
+Rich Mahogany Sink
+20
+20
+2830
+Pearlwood Sink
+20
+20
+2831
+Bone Sink
+20
+20
+2832
+Flesh Sink
+20
+20
+2833
+Living Wood Sink
+20
+20
+2834
+Skyware Sink
+20
+20
+2835
+Shadewood Sink
+20
+20
+2836
+Lihzahrd Sink
+20
+20
+2837
+Blue Dungeon Sink
+20
+20
+2838
+Green Dungeon Sink
+20
+20
+2839
+Pink Dungeon Sink
+20
+20
+2840
+Obsidian Sink
+20
+20
+2841
+Metal Sink
+20
+20
+2842
+Glass Sink
+20
+20
+2843
+Golden Sink
+20
+20
+2844
+Honey Sink
+20
+20
+2845
+Steampunk Sink
+20
+20
+2846
+Pumpkin Sink
+20
+20
+2847
+Spooky Sink
+20
+20
+2848
+Frozen Sink
+20
+20
+2849
+Dynasty Sink
+20
+20
+2850
+Palm Wood Sink
+20
+20
+2851
+Mushroom Sink
+20
+20
+2852
+Boreal Wood Sink
+20
+20
+2853
+Slime Sink
+20
+20
+2854
+Cactus Sink
+20
+20
+2855
+Martian Sink
+20
+20
+2856
+Solar Cultist Hood
+28
+20
+2857
+Lunar Cultist Hood
+28
+20
+2858
+Solar Cultist Robe
+18
+14
+2859
+Lunar Cultist Robe
+18
+14
+2860
+Martian Conduit Plating
+12
+12
+2861
+Martian Conduit Wall
+12
+12
+2862
+HiTek Sunglasses
+28
+12
+2863
+Martian Hair Dye
+20
+26
+2864
+Martian Dye
+20
+20
+2865
+Castle Marsberg
+30
+30
+2866
+Martia Lisa
+30
+30
+2867
+The Truth Is Up There
+30
+30
+2868
+Smoke Block
+12
+12
+2869
+Living Flame Dye
+20
+20
+2870
+Living Rainbow Dye
+20
+20
+2871
+Shadow Dye
+20
+20
+2872
+Negative Dye
+20
+20
+2873
+Living Ocean Dye
+20
+20
+2874
+Brown Dye
+20
+20
+2875
+Brown and Black Dye
+20
+20
+2876
+Bright Brown Dye
+20
+20
+2877
+Brown and Silver Dye
+20
+20
+2878
+Wisp Dye
+20
+20
+2879
+Pixie Dye
+20
+20
+2880
+Influx Waver
+40
+40
+2882
+Charged Blaster Cannon
+16
+16
+2883
+Chlorophyte Dye
+20
+20
+2884
+Unicorn Wisp Dye
+20
+20
+2885
+Infernal Wisp Dye
+20
+20
+2886
+Vicious Powder
+16
+24
+2887
+Vicious Mushroom
+16
+18
+2888
+The Bee's Knees
+12
+28
+2889
+Gold Bird
+12
+12
+2890
+Gold Bunny
+12
+12
+2891
+Gold Butterfly
+12
+12
+2892
+Gold Frog
+12
+12
+2893
+Gold Grasshopper
+12
+12
+2894
+Gold Mouse
+12
+12
+2895
+Gold Worm
+12
+12
+2896
+Sticky Dynamite
+8
+28
+2897
+Angry Trapper Banner
+10
+24
+2898
+Armored Viking Banner
+10
+24
+2899
+Black Slime Banner
+10
+24
+2900
+Blue Armored Bones Banner
+10
+24
+2901
+Blue Cultist Archer Banner
+10
+24
+2902
+Lunatic Devotee Banner
+10
+24
+2903
+Blue Cultist Fighter Banner
+10
+24
+2904
+Bone Lee Banner
+10
+24
+2905
+Clinger Banner
+10
+24
+2906
+Cochineal Beetle Banner
+10
+24
+2907
+Corrupt Penguin Banner
+10
+24
+2908
+Corrupt Slime Banner
+10
+24
+2909
+Corruptor Banner
+10
+24
+2910
+Crimslime Banner
+10
+24
+2911
+Cursed Skull Banner
+10
+24
+2912
+Cyan Beetle Banner
+10
+24
+2913
+Devourer Banner
+10
+24
+2914
+Diabolist Banner
+10
+24
+2915
+Doctor Bones Banner
+10
+24
+2916
+Dungeon Slime Banner
+10
+24
+2917
+Dungeon Spirit Banner
+10
+24
+2918
+Elf Archer Banner
+10
+24
+2919
+Elf Copter Banner
+10
+24
+2920
+Eyezor Banner
+10
+24
+2921
+Flocko Banner
+10
+24
+2922
+Ghost Banner
+10
+24
+2923
+Giant Bat Banner
+10
+24
+2924
+Giant Cursed Skull Banner
+10
+24
+2925
+Giant Flying Fox Banner
+10
+24
+2926
+Gingerbread Man Banner
+10
+24
+2927
+Goblin Archer Banner
+10
+24
+2928
+Green Slime Banner
+10
+24
+2929
+Headless Horseman Banner
+10
+24
+2930
+Hell Armored Bones Banner
+10
+24
+2931
+Hellhound Banner
+10
+24
+2932
+Hoppin' Jack Banner
+10
+24
+2933
+Ice Bat Banner
+10
+24
+2934
+Ice Golem Banner
+10
+24
+2935
+Ice Slime Banner
+10
+24
+2936
+Ichor Sticker Banner
+10
+24
+2937
+Illuminant Bat Banner
+10
+24
+2938
+Illuminant Slime Banner
+10
+24
+2939
+Jungle Bat Banner
+10
+24
+2940
+Jungle Slime Banner
+10
+24
+2941
+Krampus Banner
+10
+24
+2942
+Lac Beetle Banner
+10
+24
+2943
+Lava Bat Banner
+10
+24
+2944
+Lava Slime Banner
+10
+24
+2945
+Martian Brain Scrambler Banner
+10
+24
+2946
+Martian Drone Banner
+10
+24
+2947
+Martian Engineer Banner
+10
+24
+2948
+Martian Gigazapper Banner
+10
+24
+2949
+Martian Gray Grunt Banner
+10
+24
+2950
+Martian Officer Banner
+10
+24
+2951
+Martian Ray Gunner Banner
+10
+24
+2952
+Martian Scutlix Gunner Banner
+10
+24
+2953
+Martian Tesla Turret Banner
+10
+24
+2954
+Mister Stabby Banner
+10
+24
+2955
+Mother Slime Banner
+10
+24
+2956
+Necromancer Banner
+10
+24
+2957
+Nutcracker Banner
+10
+24
+2958
+Paladin Banner
+10
+24
+2959
+Penguin Banner
+10
+24
+2960
+Pinky Banner
+10
+24
+2961
+Poltergeist Banner
+10
+24
+2962
+Possessed Armor Banner
+10
+24
+2963
+Present Mimic Banner
+10
+24
+2964
+Purple Slime Banner
+10
+24
+2965
+Ragged Caster Banner
+10
+24
+2966
+Rainbow Slime Banner
+10
+24
+2967
+Raven Banner
+10
+24
+2968
+Red Slime Banner
+10
+24
+2969
+Rune Wizard Banner
+10
+24
+2970
+Rusty Armored Bones Banner
+10
+24
+2971
+Scarecrow Banner
+10
+24
+2972
+Scutlix Banner
+10
+24
+2973
+Skeleton Archer Banner
+10
+24
+2974
+Skeleton Commando Banner
+10
+24
+2975
+Skeleton Sniper Banner
+10
+24
+2976
+Slimer Banner
+10
+24
+2977
+Snatcher Banner
+10
+24
+2978
+Snow Balla Banner
+10
+24
+2979
+Snowman Gangsta Banner
+10
+24
+2980
+Spiked Ice Slime Banner
+10
+24
+2981
+Spiked Jungle Slime Banner
+10
+24
+2982
+Splinterling Banner
+10
+24
+2983
+Squid Banner
+10
+24
+2984
+Tactical Skeleton Banner
+10
+24
+2985
+The Groom Banner
+10
+24
+2986
+Tim Banner
+10
+24
+2987
+Undead Miner Banner
+10
+24
+2988
+Undead Viking Banner
+10
+24
+2989
+White Cultist Archer Banner
+10
+24
+2990
+White Cultist Caster Banner
+10
+24
+2991
+White Cultist Fighter Banner
+10
+24
+2992
+Yellow Slime Banner
+10
+24
+2993
+Yeti Banner
+10
+24
+2994
+Zombie Elf Banner
+10
+24
+2995
+Sparky
+30
+30
+2996
+Vine Rope
+12
+12
+2997
+Wormhole Potion
+14
+24
+2998
+Summoner Emblem
+24
+24
+2999
+Bewitching Table
+12
+12
+3000
+Alchemy Table
+12
+12
+3001
+Strange Brew
+14
+24
+3002
+Spelunker Glowstick
+12
+12
+3003
+Bone Arrow
+10
+28
+3004
+Bone Torch
+10
+12
+3005
+Vine Rope Coil
+18
+20
+3006
+Life Drain
+26
+28
+3007
+Dart Pistol
+38
+6
+3008
+Dart Rifle
+38
+6
+3009
+Crystal Dart
+8
+8
+3010
+Cursed Dart
+8
+8
+3011
+Ichor Dart
+8
+8
+3012
+Chain Guillotines
+30
+10
+3013
+Fetid Baghnakhs
+24
+28
+3014
+Clinger Staff
+26
+28
+3015
+Putrid Scent
+24
+24
+3016
+Flesh Knuckles
+24
+24
+3017
+Flower Boots
+16
+24
+3018
+Seedler
+50
+20
+3019
+Hellwing Bow
+18
+46
+3020
+Tendon Hook
+18
+28
+3021
+Thorn Hook
+18
+28
+3022
+Illuminant Hook
+18
+28
+3023
+Worm Hook
+18
+28
+3024
+Skiphs' Blood
+20
+20
+3025
+Purple Ooze Dye
+20
+20
+3026
+Reflective Silver Dye
+20
+20
+3027
+Reflective Gold Dye
+20
+20
+3028
+Blue Acid Dye
+20
+20
+3029
+Daedalus Stormbow
+28
+60
+3030
+Flying Knife
+26
+28
+3031
+Bottomless Water Bucket
+20
+20
+3032
+Super Absorbant Sponge
+20
+20
+3033
+Gold Ring
+16
+24
+3034
+Coin Ring
+16
+24
+3035
+Greedy Ring
+16
+24
+3036
+Fish Finder
+24
+28
+3037
+Weather Radio
+24
+28
+3038
+Hades Dye
+20
+20
+3039
+Twilight Dye
+20
+20
+3040
+Acid Dye
+20
+20
+3041
+Glowing Mushroom Dye
+20
+20
+3042
+Phase Dye
+20
+20
+3043
+Magic Lantern
+16
+30
+3044
+Music Box (Lunar Boss)
+24
+24
+3045
+Rainbow Torch
+10
+12
+3046
+Cursed Campfire
+12
+12
+3047
+Demon Campfire
+12
+12
+3048
+Frozen Campfire
+12
+12
+3049
+Ichor Campfire
+12
+12
+3050
+Rainbow Campfire
+12
+12
+3051
+Crystal Vile Shard
+26
+28
+3052
+Shadowflame Bow
+14
+32
+3053
+Shadowflame Hex Doll
+24
+28
+3054
+Shadowflame Knife
+18
+20
+3055
+Acorns
+30
+30
+3056
+Cold Snap
+30
+30
+3057
+Cursed Saint
+30
+30
+3058
+Snowfellas
+30
+30
+3059
+The Season
+30
+30
+3060
+Bone Rattle
+16
+30
+3061
+Architect Gizmo Pack
+30
+30
+3062
+Crimson Heart
+24
+24
+3063
+Meowmere
+30
+30
+3064
+Enchanted Sundial
+18
+34
+3065
+Star Wrath
+30
+30
+3066
+Smooth Marble Block
+12
+12
+3067
+Hellstone Brick Wall
+12
+12
+3068
+Guide to Plant Fiber Cordage
+16
+24
+3069
+Wand of Sparking
+26
+28
+3070
+Gold Bird Cage
+12
+12
+3071
+Gold Bunny Cage
+12
+12
+3072
+Gold Butterfly Jar
+12
+12
+3073
+Gold Frog Cage
+12
+12
+3074
+Gold Grasshopper Cage
+12
+12
+3075
+Gold Mouse Cage
+12
+12
+3076
+Gold Worm Cage
+12
+12
+3077
+Silk Rope
+12
+12
+3078
+Web Rope
+12
+12
+3079
+Silk Rope Coil
+18
+20
+3080
+Web Rope Coil
+18
+20
+3081
+Marble Block
+12
+12
+3082
+Marble Wall
+12
+12
+3083
+Smooth Marble Wall
+12
+12
+3084
+Radar
+24
+18
+3085
+Golden Lock Box
+12
+12
+3086
+Granite Block
+12
+12
+3087
+Smooth Granite Block
+12
+12
+3088
+Granite Wall
+12
+12
+3089
+Smooth Granite Wall
+12
+12
+3090
+Royal Gel
+16
+24
+3091
+Key of Night
+14
+20
+3092
+Key of Light
+14
+20
+3093
+Herb Bag
+12
+12
+3094
+Javelin
+30
+30
+3095
+Tally Counter
+24
+18
+3096
+Sextant
+24
+18
+3097
+Shield of Cthulhu
+24
+28
+3098
+Butcher's Chainsaw
+54
+20
+3099
+Stopwatch
+24
+18
+3100
+Meteorite Brick
+12
+12
+3101
+Meteorite Brick Wall
+12
+12
+3102
+Metal Detector
+24
+18
+3103
+Endless Quiver
+26
+26
+3104
+Endless Musket Pouch
+26
+26
+3105
+Toxic Flask
+18
+20
+3106
+Psycho Knife
+30
+30
+3107
+Nail Gun
+50
+18
+3108
+Nail
+8
+8
+3109
+Night Vision Helmet
+22
+22
+3110
+Celestial Shell
+16
+24
+3111
+Pink Gel
+10
+12
+3112
+Bouncy Glowstick
+12
+12
+3113
+Pink Slime Block
+12
+12
+3114
+Pink Torch
+10
+12
+3115
+Bouncy Bomb
+20
+20
+3116
+Bouncy Grenade
+20
+20
+3117
+Peace Candle
+8
+18
+3118
+Lifeform Analyzer
+24
+18
+3119
+DPS Meter
+24
+18
+3120
+Fisherman's Pocket Guide
+24
+28
+3121
+Goblin Tech
+24
+28
+3122
+R.E.K. 3000
+24
+28
+3123
+PDA
+24
+28
+3124
+Cell Phone
+24
+28
+3125
+Granite Chest
+26
+22
+3126
+Meteorite Clock
+20
+20
+3127
+Marble Clock
+20
+20
+3128
+Granite Clock
+20
+20
+3129
+Meteorite Door
+14
+28
+3130
+Marble Door
+14
+28
+3131
+Granite Door
+14
+28
+3132
+Meteorite Dresser
+20
+20
+3133
+Marble Dresser
+20
+20
+3134
+Granite Dresser
+20
+20
+3135
+Meteorite Lamp
+10
+24
+3136
+Marble Lamp
+10
+24
+3137
+Granite Lamp
+10
+24
+3138
+Meteorite Lantern
+12
+28
+3139
+Marble Lantern
+12
+28
+3140
+Granite Lantern
+12
+28
+3141
+Meteorite Piano
+20
+20
+3142
+Marble Piano
+20
+20
+3143
+Granite Piano
+20
+20
+3144
+Meteorite Platform
+8
+10
+3145
+Marble Platform
+8
+10
+3146
+Granite Platform
+8
+10
+3147
+Meteorite Sink
+20
+20
+3148
+Marble Sink
+20
+20
+3149
+Granite Sink
+20
+20
+3150
+Meteorite Sofa
+20
+20
+3151
+Marble Sofa
+20
+20
+3152
+Granite Sofa
+20
+20
+3153
+Meteorite Table
+26
+20
+3154
+Marble Table
+26
+20
+3155
+Granite Table
+26
+20
+3156
+Meteorite Work Bench
+28
+14
+3157
+Marble Work Bench
+28
+14
+3158
+Granite Work Bench
+28
+14
+3159
+Meteorite Bathtub
+20
+20
+3160
+Marble Bathtub
+20
+20
+3161
+Granite Bathtub
+20
+20
+3162
+Meteorite Bed
+28
+20
+3163
+Marble Bed
+28
+20
+3164
+Granite Bed
+28
+20
+3165
+Meteorite Bookcase
+20
+20
+3166
+Marble Bookcase
+20
+20
+3167
+Granite Bookcase
+20
+20
+3168
+Meteorite Candelabra
+20
+20
+3169
+Marble Candelabra
+20
+20
+3170
+Granite Candelabra
+20
+20
+3171
+Meteorite Candle
+8
+18
+3172
+Marble Candle
+8
+18
+3173
+Granite Candle
+8
+18
+3174
+Meteorite Chair
+12
+30
+3175
+Marble Chair
+12
+30
+3176
+Granite Chair
+12
+30
+3177
+Meteorite Chandelier
+26
+26
+3178
+Marble Chandelier
+26
+26
+3179
+Granite Chandelier
+26
+26
+3180
+Meteorite Chest
+26
+22
+3181
+Marble Chest
+26
+22
+3182
+Magic Water Dropper
+24
+24
+3183
+Golden Bug Net
+24
+28
+3184
+Magic Lava Dropper
+24
+24
+3185
+Magic Honey Dropper
+24
+24
+3186
+Empty Dropper
+24
+24
+3187
+Gladiator Helmet
+18
+18
+3188
+Gladiator Breastplate
+18
+18
+3189
+Gladiator Leggings
+18
+18
+3190
+Reflective Dye
+20
+20
+3191
+Enchanted Nightcrawler
+12
+12
+3192
+Grubby
+12
+12
+3193
+Sluggy
+12
+12
+3194
+Buggy
+12
+12
+3195
+Grub Soup
+22
+22
+3196
+Bomb Fish
+26
+26
+3197
+Frost Daggerfish
+28
+28
+3198
+Sharpening Station
+28
+22
+3199
+Ice Mirror
+20
+20
+3200
+Sailfish Boots
+28
+24
+3201
+Tsunami in a Bottle
+16
+24
+3202
+Target Dummy
+20
+30
+3203
+Corrupt Crate
+12
+12
+3204
+Crimson Crate
+12
+12
+3205
+Dungeon Crate
+12
+12
+3206
+Sky Crate
+12
+12
+3207
+Hallowed Crate
+12
+12
+3208
+Jungle Crate
+12
+12
+3209
+Crystal Serpent
+36
+40
+3210
+Toxikarp
+30
+28
+3211
+Bladetongue
+40
+40
+3212
+Shark Tooth Necklace
+22
+22
+3213
+Money Trough
+26
+24
+3214
+Bubble
+12
+12
+3215
+Daybloom Planter Box
+24
+20
+3216
+Moonglow Planter Box
+24
+20
+3217
+Deathweed Planter Box
+24
+20
+3218
+Deathweed Planter Box
+24
+20
+3219
+Blinkroot Planter Box
+24
+20
+3220
+Waterleaf Planter Box
+24
+20
+3221
+Shiverthorn Planter Box
+24
+20
+3222
+Fireblossom Planter Box
+24
+20
+3223
+Brain of Confusion
+22
+22
+3224
+Worm Scarf
+22
+22
+3225
+Balloon Pufferfish
+14
+28
+3226
+Lazure's Valkyrie Circlet
+28
+20
+3227
+Lazure's Valkyrie Cloak
+18
+14
+3228
+Lazure's Barrier Platform
+24
+8
+3229
+Golden Cross Grave Marker
+20
+20
+3230
+Golden Tombstone
+20
+20
+3231
+Golden Grave Marker
+20
+20
+3232
+Golden Gravestone
+20
+20
+3233
+Golden Headstone
+20
+20
+3234
+Crystal Block
+12
+12
+3235
+Music Box (Martian Madness)
+24
+24
+3236
+Music Box (Pirate Invasion)
+24
+24
+3237
+Music Box (Hell)
+24
+24
+3238
+Crystal Block Wall
+12
+12
+3239
+Trap Door
+20
+12
+3240
+Tall Gate
+18
+26
+3241
+Sharkron Balloon
+14
+28
+3242
+Tax Collector's Hat
+18
+18
+3243
+Tax Collector's Suit
+18
+18
+3244
+Tax Collector's Pants
+18
+18
+3245
+Bone Glove
+16
+16
+3246
+Clothier's Jacket
+18
+18
+3247
+Clothier's Pants
+18
+18
+3248
+Dye Trader's Turban
+18
+18
+3249
+Deadly Sphere Staff
+26
+28
+3250
+Green Horseshoe Balloon
+20
+22
+3251
+Amber Horseshoe Balloon
+20
+22
+3252
+Pink Horseshoe Balloon
+20
+22
+3253
+Lava Lamp
+12
+30
+3254
+Enchanted Nightcrawler Cage
+12
+12
+3255
+Buggy Cage
+12
+12
+3256
+Grubby Cage
+12
+12
+3257
+Sluggy Cage
+12
+12
+3258
+Slap Hand
+36
+36
+3259
+Twilight Hair Dye
+20
+26
+3260
+Blessed Apple
+34
+34
+3261
+Spectre Bar
+20
+20
+3262
+Code 1
+24
+24
+3263
+Buccaneer Bandana
+18
+18
+3264
+Buccaneer Tunic
+18
+18
+3265
+Buccaneer Pantaloons
+18
+18
+3266
+Obsidian Outlaw Hat
+18
+18
+3267
+Obsidian Longcoat
+18
+18
+3268
+Obsidian Pants
+18
+18
+3269
+Medusa Head
+16
+16
+3270
+Item Frame
+28
+28
+3271
+Sandstone Block
+12
+12
+3272
+Hardened Sand Block
+12
+12
+3273
+Sandstone Wall
+12
+12
+3274
+Hardened Ebonsand Block
+12
+12
+3275
+Hardened Crimsand Block
+12
+12
+3276
+Ebonsandstone Block
+12
+12
+3277
+Crimsandstone Block
+12
+12
+3278
+Wooden Yoyo
+24
+24
+3279
+Malaise
+24
+24
+3280
+Artery
+24
+24
+3281
+Amazon
+24
+24
+3282
+Cascade
+24
+24
+3283
+Chik
+24
+24
+3284
+Code 2
+24
+24
+3285
+Rally
+24
+24
+3286
+Yelets
+24
+24
+3287
+Red's Throw
+24
+24
+3288
+Valkyrie Yoyo
+24
+24
+3289
+Amarok
+24
+24
+3290
+Hel-Fire
+24
+24
+3291
+Kraken
+24
+24
+3292
+The Eye of Cthulhu
+24
+24
+3293
+Red String
+24
+24
+3294
+Orange String
+24
+24
+3295
+Yellow String
+24
+24
+3296
+Lime String
+24
+24
+3297
+Green String
+24
+24
+3298
+Teal String
+24
+24
+3299
+Cyan String
+24
+24
+3300
+Sky Blue String
+24
+24
+3301
+Blue String
+24
+24
+3302
+Purple String
+24
+24
+3303
+Violet String
+24
+24
+3304
+Pink String
+24
+24
+3305
+Brown String
+24
+24
+3306
+White String
+24
+24
+3307
+Rainbow String
+24
+24
+3308
+Black String
+24
+24
+3309
+Black Counterweight
+24
+24
+3310
+Blue Counterweight
+24
+24
+3311
+Green Counterweight
+24
+24
+3312
+Purple Counterweight
+24
+24
+3313
+Red Counterweight
+24
+24
+3314
+Yellow Counterweight
+24
+24
+3315
+Format:C
+24
+24
+3316
+Gradient
+24
+24
+3317
+Valor
+24
+24
+3318
+Treasure Bag (King Slime)
+24
+24
+3319
+Treasure Bag (Eye of Cthulhu)
+24
+24
+3320
+Treasure Bag (Eater of Worlds)
+24
+24
+3321
+Treasure Bag (Brain of Cthulhu)
+24
+24
+3322
+Treasure Bag (Queen Bee)
+24
+24
+3323
+Treasure Bag (Skeletron)
+24
+24
+3324
+Treasure Bag (Wall of Flesh)
+24
+24
+3325
+Treasure Bag (The Destroyer)
+24
+24
+3326
+Treasure Bag (The Twins)
+24
+24
+3327
+Treasure Bag (Skeletron Prime)
+24
+24
+3328
+Treasure Bag (Plantera)
+24
+24
+3329
+Treasure Bag (Golem)
+24
+24
+3330
+Treasure Bag (Duke Fishron)
+24
+24
+3331
+Treasure Bag (Lunatic Cultist)
+24
+24
+3332
+Treasure Bag (Moon Lord)
+24
+24
+3333
+Hive Pack
+22
+22
+3334
+Yoyo Glove
+22
+22
+3335
+Demon Heart
+18
+18
+3336
+Spore Sac
+22
+22
+3337
+Shiny Stone
+22
+22
+3338
+Hardened Pearlsand Block
+12
+12
+3339
+Pearlsandstone Block
+12
+12
+3340
+Hardened Sand Wall
+12
+12
+3341
+Hardened Ebonsand Wall
+12
+12
+3342
+Hardened Crimsand Wall
+12
+12
+3343
+Hardened Pearlsand Wall
+12
+12
+3344
+Ebonsandstone Wall
+12
+12
+3345
+Crimsandstone Wall
+12
+12
+3346
+Pearlsandstone Wall
+12
+12
+3347
+Desert Fossil
+12
+12
+3348
+Desert Fossil Wall
+12
+12
+3349
+Exotic Scimitar
+32
+32
+3350
+Paintball Gun
+24
+14
+3351
+Classy Cane
+28
+28
+3352
+Stylish Scissors
+32
+32
+3353
+Mechanical Cart
+36
+26
+3354
+Mechanical Wheel Piece
+20
+20
+3355
+Mechanical Wagon Piece
+20
+20
+3356
+Mechanical Battery Piece
+20
+20
+3357
+Lunatic Cultist Trophy
+30
+30
+3358
+Martian Saucer Trophy
+30
+30
+3359
+Flying Dutchman Trophy
+30
+30
+3360
+Living Mahogany Wand
+8
+10
+3361
+Rich Mahogany Leaf Wand
+8
+10
+3362
+Fallen Tuxedo Shirt
+28
+20
+3363
+Fallen Tuxedo Pants
+28
+20
+3364
+Fireplace
+28
+28
+3365
+Chimney
+28
+28
+3366
+Yoyo Bag
+24
+24
+3367
+Shrimpy Truffle
+34
+34
+3368
+Arkhalis
+14
+38
+3369
+Confetti Cannon
+12
+12
+3370
+Music Box (The Towers)
+24
+24
+3371
+Music Box (Goblin Invasion)
+24
+24
+3372
+Lunatic Cultist Mask
+28
+20
+3373
+Moon Lord Mask
+28
+20
+3374
+Fossil Helmet
+18
+18
+3375
+Fossil Plate
+18
+18
+3376
+Fossil Greaves
+18
+18
+3377
+Amber Staff
+40
+40
+3378
+Bone Javelin
+30
+30
+3379
+Bone Throwing Knife
+18
+20
+3380
+Sturdy Fossil
+12
+12
+3381
+Stardust Helmet
+18
+18
+3382
+Stardust Plate
+18
+18
+3383
+Stardust Leggings
+18
+18
+3384
+Portal Gun
+16
+16
+3385
+Strange Plant
+20
+20
+3386
+Strange Plant
+20
+20
+3387
+Strange Plant
+20
+20
+3388
+Strange Plant
+20
+20
+3389
+Terrarian
+24
+24
+3390
+Goblin Warlock Banner
+10
+24
+3391
+Salamander Banner
+10
+24
+3392
+Giant Shelly Banner
+10
+24
+3393
+Crawdad Banner
+10
+24
+3394
+Fritz Banner
+10
+24
+3395
+Creature From The Deep Banner
+10
+24
+3396
+Dr. Man Fly Banner
+10
+24
+3397
+Mothron Banner
+10
+24
+3398
+Severed Hand Banner
+10
+24
+3399
+The Possessed Banner
+10
+24
+3400
+Butcher Banner
+10
+24
+3401
+Psycho Banner
+10
+24
+3402
+Deadly Sphere Banner
+10
+24
+3403
+Nailhead Banner
+10
+24
+3404
+Poisonous Spore Banner
+10
+24
+3405
+Medusa Banner
+10
+24
+3406
+Hoplite Banner
+10
+24
+3407
+Granite Elemental Banner
+10
+24
+3408
+Granite Golem Banner
+10
+24
+3409
+Blood Zombie Banner
+10
+24
+3410
+Drippler Banner
+10
+24
+3411
+Tomb Crawler Banner
+10
+24
+3412
+Dune Splicer Banner
+10
+24
+3413
+Antlion Swarmer Banner
+10
+24
+3414
+Antlion Charger Banner
+10
+24
+3415
+Ghoul Banner
+10
+24
+3416
+Lamia Banner
+10
+24
+3417
+Desert Spirit Banner
+10
+24
+3418
+Basilisk Banner
+10
+24
+3419
+Sand Poacher Banner
+10
+24
+3420
+Stargazer Banner
+10
+24
+3421
+Milkyway Weaver Banner
+10
+24
+3422
+Flow Invader Banner
+10
+24
+3423
+Twinkle Popper Banner
+10
+24
+3424
+Mini Star Cell Banner
+10
+24
+3425
+Star Cell Banner
+10
+24
+3426
+Corite Banner
+10
+24
+3427
+Sroller Banner
+10
+24
+3428
+Crawltipede Banner
+10
+24
+3429
+Drakomire Rider Banner
+10
+24
+3430
+Drakomire Banner
+10
+24
+3431
+Selenian Banner
+10
+24
+3432
+Predictor Banner
+10
+24
+3433
+Brain Suckler Banner
+10
+24
+3434
+Nebula Floater Banner
+10
+24
+3435
+Evolution Beast Banner
+10
+24
+3436
+Alien Larva Banner
+10
+24
+3437
+Alien Queen Banner
+10
+24
+3438
+Alien Hornet Banner
+10
+24
+3439
+Vortexian Banner
+10
+24
+3440
+Storm Diver Banner
+10
+24
+3441
+Pirate Captain Banner
+10
+24
+3442
+Pirate Deadeye Banner
+10
+24
+3443
+Pirate Corsair Banner
+10
+24
+3444
+Pirate Crossbower Banner
+10
+24
+3445
+Martian Walker Banner
+10
+24
+3446
+Red Devil Banner
+10
+24
+3447
+Pink Jellyfish Banner
+10
+24
+3448
+Green Jellyfish Banner
+10
+24
+3449
+Dark Mummy Banner
+10
+24
+3450
+Light Mummy Banner
+10
+24
+3451
+Angry Bones Banner
+10
+24
+3452
+Ice Tortoise Banner
+10
+24
+3453
+Damage Booster
+12
+12
+3454
+Life Booster
+12
+12
+3455
+Mana Booster
+12
+12
+3456
+Vortex Fragment
+18
+18
+3457
+Nebula Fragment
+18
+18
+3458
+Solar Fragment
+18
+18
+3459
+Stardust Fragment
+18
+18
+3460
+Luminite
+12
+12
+3461
+Luminite Brick
+12
+12
+3464
+Stardust Drill
+54
+26
+3466
+Stardust Pickaxe
+36
+36
+3467
+Luminite Bar
+20
+20
+3468
+Solar Wings
+22
+20
+3469
+Vortex Booster
+22
+20
+3470
+Nebula Mantle
+22
+20
+3471
+Stardust Wings
+22
+20
+3472
+Luminite Brick Wall
+12
+12
+3473
+Solar Eruption
+16
+16
+3474
+Stardust Cell Staff
+26
+28
+3475
+Vortex Beater
+20
+12
+3476
+Nebula Arcanum
+26
+28
+3477
+Blood Water
+18
+20
+3478
+Wedding Veil
+18
+18
+3479
+Wedding Dress
+18
+18
+3480
+Platinum Bow
+12
+28
+3481
+Platinum Hammer
+24
+28
+3482
+Platinum Axe
+24
+28
+3483
+Platinum Shortsword
+50
+18
+3484
+Platinum Broadsword
+24
+28
+3485
+Platinum Pickaxe
+24
+28
+3486
+Tungsten Bow
+12
+28
+3487
+Tungsten Hammer
+24
+28
+3488
+Tungsten Axe
+24
+28
+3489
+Tungsten Shortsword
+50
+18
+3490
+Tungsten Broadsword
+24
+28
+3491
+Tungsten Pickaxe
+24
+28
+3492
+Lead Bow
+12
+28
+3493
+Lead Hammer
+24
+28
+3494
+Lead Axe
+24
+28
+3495
+Lead Shortsword
+50
+18
+3496
+Lead Broadsword
+24
+28
+3497
+Lead Pickaxe
+24
+28
+3498
+Tin Bow
+12
+28
+3499
+Tin Hammer
+24
+28
+3500
+Tin Axe
+24
+28
+3501
+Tin Shortsword
+50
+18
+3502
+Tin Broadsword
+24
+28
+3503
+Tin Pickaxe
+24
+28
+3504
+Copper Bow
+12
+28
+3505
+Copper Hammer
+24
+28
+3506
+Copper Axe
+24
+28
+3507
+Copper Shortsword
+50
+18
+3508
+Copper Broadsword
+24
+28
+3509
+Copper Pickaxe
+24
+28
+3510
+Silver Bow
+12
+28
+3511
+Silver Hammer
+24
+28
+3512
+Silver Axe
+24
+28
+3513
+Silver Shortsword
+50
+18
+3514
+Silver Broadsword
+24
+28
+3515
+Silver Pickaxe
+24
+28
+3516
+Gold Bow
+12
+28
+3517
+Gold Hammer
+24
+28
+3518
+Gold Axe
+24
+28
+3519
+Gold Shortsword
+50
+18
+3520
+Gold Broadsword
+24
+28
+3521
+Gold Pickaxe
+24
+28
+3522
+Solar Flare Hamaxe
+42
+42
+3523
+Vortex Hamaxe
+42
+42
+3524
+Nebula Hamaxe
+42
+42
+3525
+Stardust Hamaxe
+42
+42
+3526
+Solar Dye
+20
+20
+3527
+Nebula Dye
+20
+20
+3528
+Vortex Dye
+20
+20
+3529
+Stardust Dye
+20
+20
+3530
+Void Dye
+20
+20
+3531
+Stardust Dragon Staff
+26
+28
+3532
+Bacon
+22
+22
+3533
+Shifting Sands Dye
+20
+20
+3534
+Mirage Dye
+20
+20
+3535
+Shifting Pearlsands Dye
+20
+20
+3536
+Vortex Monolith
+22
+32
+3537
+Nebula Monolith
+22
+32
+3538
+Stardust Monolith
+22
+32
+3539
+Solar Monolith
+22
+32
+3540
+Phantasm
+20
+12
+3541
+Last Prism
+16
+16
+3542
+Nebula Blaze
+16
+16
+3543
+Daybreak
+30
+30
+3544
+Super Healing Potion
+14
+24
+3545
+Detonator
+28
+28
+3546
+Celebration
+50
+20
+3547
+Bouncy Dynamite
+8
+28
+3548
+Happy Grenade
+20
+20
+3549
+Ancient Manipulator
+28
+28
+3550
+Flame and Silver Dye
+20
+20
+3551
+Green Flame and Silver Dye
+20
+20
+3552
+Blue Flame and Silver Dye
+20
+20
+3553
+Reflective Copper Dye
+20
+20
+3554
+Reflective Obsidian Dye
+20
+20
+3555
+Reflective Metal Dye
+20
+20
+3556
+Midnight Rainbow Dye
+20
+20
+3557
+Black and White Dye
+20
+20
+3558
+Bright Silver Dye
+20
+20
+3559
+Silver and Black Dye
+20
+20
+3560
+Red Acid Dye
+20
+20
+3561
+Gel Dye
+20
+20
+3562
+Pink Gel Dye
+20
+20
+3563
+Red Squirrel
+12
+12
+3564
+Gold Squirrel
+12
+12
+3565
+Red Squirrel Cage
+12
+12
+3566
+Gold Squirrel Cage
+12
+12
+3567
+Luminite Bullet
+8
+8
+3568
+Luminite Arrow
+10
+28
+3569
+Lunar Portal Staff
+18
+20
+3570
+Lunar Flare
+40
+40
+3571
+Rainbow Crystal Staff
+18
+20
+3572
+Lunar Hook
+18
+28
+3573
+Solar Fragment Block
+12
+12
+3574
+Vortex Fragment Block
+12
+12
+3575
+Nebula Fragment Block
+12
+12
+3576
+Stardust Fragment Block
+12
+12
+3577
+Suspicious Looking Tentacle
+24
+24
+3578
+Yoraiz0r's Uniform
+28
+20
+3579
+Yoraiz0r's Skirt
+18
+14
+3580
+Yoraiz0r's Spell
+18
+14
+3581
+Yoraiz0r's Scowl
+18
+14
+3582
+Jim's Wings
+24
+8
+3583
+Yoraiz0r's Recolored Goggles
+28
+20
+3584
+Living Leaf Wall
+12
+12
+3585
+Skiphs' Mask
+28
+20
+3586
+Skiphs' Skin
+28
+20
+3587
+Skiphs' Bear Butt
+18
+14
+3588
+Skiphs' Paws
+24
+8
+3589
+Loki's Helmet
+28
+20
+3590
+Loki's Breastplate
+28
+20
+3591
+Loki's Greaves
+18
+14
+3592
+Loki's Wings
+24
+8
+3593
+Sand Slime Banner
+10
+24
+3594
+Sea Snail Banner
+10
+24
+3595
+Moon Lord Trophy
+30
+30
+3596
+Not a Kid, nor a Squid
+30
+30
+3597
+Burning Hades Dye
+20
+20
+3598
+Grim Dye
+20
+20
+3599
+Loki's Dye
+20
+20
+3600
+Shadowflame Hades Dye
+20
+20
+3601
+Celestial Sigil
+22
+14
+3602
+Logic Gate Lamp (Off)
+16
+16
+3603
+Logic Gate (AND)
+16
+16
+3604
+Logic Gate (OR)
+16
+16
+3605
+Logic Gate (NAND)
+16
+16
+3606
+Logic Gate (NOR)
+16
+16
+3607
+Logic Gate (XOR)
+16
+16
+3608
+Logic Gate (XNOR)
+16
+16
+3609
+Conveyor Belt (Clockwise)
+16
+16
+3610
+Conveyor Belt (Counter Clockwise)
+16
+16
+3611
+The Grand Design
+20
+20
+3612
+Yellow Wrench
+24
+28
+3613
+Logic Sensor (Day)
+16
+16
+3614
+Logic Sensor (Night)
+16
+16
+3615
+Logic Sensor (Player Above)
+16
+16
+3616
+Junction Box
+16
+16
+3617
+Announcement Box
+28
+28
+3618
+Logic Gate Lamp (On)
+16
+16
+3619
+Mechanical Lens
+24
+28
+3620
+Actuation Rod
+24
+28
+3621
+Red Team Block
+16
+16
+3622
+Red Team Platform
+16
+16
+3623
+Static Hook
+18
+28
+3624
+Presserator
+30
+30
+3625
+Multicolor Wrench
+24
+28
+3626
+Pink Weighted Pressure Plate
+16
+16
+3627
+Engineering Helmet
+18
+18
+3628
+Companion Cube
+24
+24
+3629
+Wire Bulb
+16
+16
+3630
+Orange Weighted Pressure Plate
+16
+16
+3631
+Purple Weighted Pressure Plate
+16
+16
+3632
+Cyan Weighted Pressure Plate
+16
+16
+3633
+Green Team Block
+16
+16
+3634
+Blue Team Block
+16
+16
+3635
+Yellow Team Block
+16
+16
+3636
+Pink Team Block
+16
+16
+3637
+White Team Block
+16
+16
+3638
+Green Team Platform
+16
+16
+3639
+Blue Team Platform
+16
+16
+3640
+Yellow Team Platform
+16
+16
+3641
+Pink Team Platform
+16
+16
+3642
+White Team Platform
+16
+16
+3643
+Large Amber
+20
+20
+3644
+Ruby Gem Lock
+22
+22
+3645
+Sapphire Gem Lock
+22
+22
+3646
+Emerald Gem Lock
+22
+22
+3647
+Topaz Gem Lock
+22
+22
+3648
+Amethyst Gem Lock
+22
+22
+3649
+Diamond Gem Lock
+22
+22
+3650
+Amber Gem Lock
+22
+22
+3651
+Squirrel Statue
+20
+20
+3652
+Butterfly Statue
+20
+20
+3653
+Worm Statue
+20
+20
+3654
+Firefly Statue
+20
+20
+3655
+Scorpion Statue
+20
+20
+3656
+Snail Statue
+20
+20
+3657
+Grasshopper Statue
+20
+20
+3658
+Mouse Statue
+20
+20
+3659
+Duck Statue
+20
+20
+3660
+Penguin Statue
+20
+20
+3661
+Frog Statue
+20
+20
+3662
+Buggy Statue
+20
+20
+3663
+Logic Gate Lamp (Faulty)
+16
+16
+3664
+Portal Gun Station
+12
+12
+3665
+Trapped Chest
+26
+22
+3666
+Trapped Gold Chest
+26
+22
+3667
+Trapped Shadow Chest
+26
+22
+3668
+Trapped Ebonwood Chest
+26
+22
+3669
+Trapped Rich Mahogany Chest
+26
+22
+3670
+Trapped Pearlwood Chest
+26
+22
+3671
+Trapped Ivy Chest
+26
+22
+3672
+Trapped Frozen Chest
+26
+22
+3673
+Trapped Living Wood Chest
+26
+22
+3674
+Trapped Skyware Chest
+26
+22
+3675
+Trapped Shadewood Chest
+26
+22
+3676
+Trapped Web Covered Chest
+26
+22
+3677
+Trapped Lihzahrd Chest
+26
+22
+3678
+Trapped Water Chest
+26
+22
+3679
+Trapped Jungle Chest
+26
+22
+3680
+Trapped Corruption Chest
+26
+22
+3681
+Trapped Crimson Chest
+26
+22
+3682
+Trapped Hallowed Chest
+26
+22
+3683
+Trapped Ice Chest
+26
+22
+3684
+Trapped Dynasty Chest
+26
+22
+3685
+Trapped Honey Chest
+26
+22
+3686
+Trapped Steampunk Chest
+26
+22
+3687
+Trapped Palm Wood Chest
+26
+22
+3688
+Trapped Mushroom Chest
+26
+22
+3689
+Trapped Boreal Wood Chest
+26
+22
+3690
+Trapped Slime Chest
+26
+22
+3691
+Trapped Green Dungeon Chest
+26
+22
+3692
+Trapped Pink Dungeon Chest
+26
+22
+3693
+Trapped Blue Dungeon Chest
+26
+22
+3694
+Trapped Bone Chest
+26
+22
+3695
+Trapped Cactus Chest
+26
+22
+3696
+Trapped Flesh Chest
+26
+22
+3697
+Trapped Obsidian Chest
+26
+22
+3698
+Trapped Pumpkin Chest
+26
+22
+3699
+Trapped Spooky Chest
+26
+22
+3700
+Trapped Glass Chest
+26
+22
+3701
+Trapped Martian Chest
+26
+22
+3702
+Trapped Meteorite Chest
+26
+22
+3703
+Trapped Granite Chest
+26
+22
+3704
+Trapped Marble Chest
+26
+22
+3707
+Teal Pressure Pad
+12
+12
+3708
+Wall Creeper Statue
+20
+20
+3709
+Unicorn Statue
+20
+20
+3710
+Drippler Statue
+20
+20
+3711
+Wraith Statue
+20
+20
+3712
+Bone Skeleton Statue
+20
+20
+3713
+Undead Viking Statue
+20
+20
+3714
+Medusa Statue
+20
+20
+3715
+Harpy Statue
+20
+20
+3716
+Pigron Statue
+20
+20
+3717
+Hoplite Statue
+20
+20
+3718
+Granite Golem Statue
+20
+20
+3719
+Armed Zombie Statue
+20
+20
+3720
+Blood Zombie Statue
+20
+20
+3721
+Angler Tackle Bag
+26
+30
+3722
+Geyser
+20
+12
+3723
+Ultrabright Campfire
+12
+12
+3724
+Bone Campfire
+12
+12
+3725
+Pixel Box
+16
+16
+3726
+Liquid Sensor (Water)
+16
+16
+3727
+Liquid Sensor (Lava)
+16
+16
+3728
+Liquid Sensor (Honey)
+16
+16
+3729
+Liquid Sensor (Any)
+16
+16
+3730
+Bundled Party Balloons
+20
+22
+3731
+Balloon Animal
+20
+22
+3732
+Party Hat
+18
+18
+3733
+Silly Sunflower Petals
+18
+18
+3734
+Silly Sunflower Tops
+28
+20
+3735
+Silly Sunflower Bottoms
+18
+14
+3736
+Silly Pink Balloon
+16
+16
+3737
+Silly Purple Balloon
+16
+16
+3738
+Silly Green Balloon
+16
+16
+3739
+Blue Streamer
+16
+16
+3740
+Green Streamer
+16
+16
+3741
+Pink Streamer
+16
+16
+3742
+Silly Balloon Machine
+26
+20
+3743
+Silly Tied Balloon (Pink)
+12
+30
+3744
+Silly Tied Balloon (Purple)
+12
+30
+3745
+Silly Tied Balloon (Green)
+12
+30
+3746
+Pigronata
+12
+30
+3747
+Party Center
+12
+30
+3748
+Silly Tied Bundle of Balloons
+12
+30
+3749
+Party Present
+26
+20
+3750
+Slice of Cake
+22
+22
+3751
+Cog Wall
+12
+12
+3752
+Sandfall Wall
+12
+12
+3753
+Snowfall Wall
+12
+12
+3754
+Sandfall Block
+16
+16
+3755
+Snowfall Block
+16
+16
+3756
+Snow Cloud
+16
+16
+3757
+Pedguin's Hood
+18
+18
+3758
+Pedguin's Jacket
+28
+20
+3759
+Pedguin's Trousers
+18
+14
+3760
+Silly Pink Balloon Wall
+12
+12
+3761
+Silly Purple Balloon Wall
+12
+12
+3762
+Silly Green Balloon Wall
+12
+12
+3763
+0x33's Aviators
+18
+18
+3764
+Blue Phasesaber
+40
+40
+3765
+Red Phasesaber
+40
+40
+3766
+Green Phasesaber
+40
+40
+3767
+Purple Phasesaber
+40
+40
+3768
+White Phasesaber
+40
+40
+3769
+Yellow Phasesaber
+40
+40
+3770
+Djinn's Curse
+18
+14
+3771
+Ancient Horn
+34
+34
+3772
+Mandible Blade
+28
+28
+3773
+Ancient Headdress
+18
+18
+3774
+Ancient Garments
+18
+18
+3775
+Ancient Slacks
+18
+18
+3776
+Forbidden Mask
+18
+18
+3777
+Forbidden Robes
+18
+18
+3778
+Forbidden Treads
+18
+18
+3779
+Spirit Flame
+26
+28
+3780
+Sand Elemental Banner
+10
+24
+3781
+Pocket Mirror
+24
+28
+3782
+Magic Sand Dropper
+24
+24
+3783
+Forbidden Fragment
+18
+18
+3784
+Lamia Tail
+18
+18
+3785
+Lamia Wraps
+18
+18
+3786
+Lamia Mask
+18
+18
+3787
+Sky Fracture
+16
+16
+3788
+Onyx Blaster
+50
+14
+3789
+Sand Shark Banner
+10
+24
+3790
+Bone Biter Banner
+10
+24
+3791
+Flesh Reaver Banner
+10
+24
+3792
+Crystal Thresher Banner
+10
+24
+3793
+Angry Tumbler Banner
+10
+24
+3794
+Ancient Cloth
+18
+18
+3795
+Desert Spirit Lamp
+26
+18
+3796
+Music Box (Sandstorm)
+24
+24
+3797
+Apprentice's Hat
+18
+18
+3798
+Apprentice's Robe
+18
+18
+3799
+Apprentice's Trousers
+18
+18
+3800
+Squire's Great Helm
+18
+18
+3801
+Squire's Plating
+18
+18
+3802
+Squire's Greaves
+18
+18
+3803
+Huntress's Wig
+18
+18
+3804
+Huntress's Jerkin
+18
+18
+3805
+Huntress's Pants
+18
+18
+3806
+Monk's Bushy Brow Bald Cap
+18
+18
+3807
+Monk's Shirt
+18
+18
+3808
+Monk's Pants
+18
+18
+3809
+Apprentice's Scarf
+22
+22
+3810
+Squire's Shield
+22
+22
+3811
+Huntress's Buckler
+22
+22
+3812
+Monk's Belt
+22
+22
+3813
+Defender's Forge
+12
+12
+3814
+War Table
+12
+12
+3815
+War Table Banner
+12
+12
+3816
+Eternia Crystal Stand
+12
+12
+3817
+Defender Medal
+12
+12
+3818
+Flameburst Rod
+18
+20
+3819
+Flameburst Cane
+18
+20
+3820
+Flameburst Staff
+18
+20
+3821
+Ale Tosser
+20
+20
+3822
+Etherian Mana
+12
+12
+3823
+Brand of the Inferno
+34
+34
+3824
+Ballista Rod
+18
+20
+3825
+Ballista Cane
+18
+20
+3826
+Ballista Staff
+18
+20
+3827
+Flying Dragon
+30
+30
+3828
+Eternia Crystal
+22
+18
+3829
+Lightning Aura Rod
+18
+20
+3830
+Lightning Aura Cane
+18
+20
+3831
+Lightning Aura Staff
+18
+20
+3832
+Explosive Trap Rod
+18
+20
+3833
+Explosive Trap Cane
+18
+20
+3834
+Explosive Trap Staff
+18
+20
+3835
+Sleepy Octopod
+16
+16
+3836
+Ghastly Glaive
+16
+16
+3837
+Etherian Goblin Bomber Banner
+10
+24
+3838
+Etherian Goblin Banner
+10
+24
+3839
+Old One's Skeleton Banner
+10
+24
+3840
+Drakin Banner
+10
+24
+3841
+Kobold Glider Banner
+10
+24
+3842
+Kobold Banner
+10
+24
+3843
+Wither Beast Banner
+10
+24
+3844
+Etherian Wyvern Banner
+10
+24
+3845
+Etherian Javelin Thrower Banner
+10
+24
+3846
+Etherian Lightning Bug Banner
+10
+24
+3852
+Tome of Infinite Wisdom
+16
+16
+3854
+Phantom Phoenix
+20
+12
+3855
+Gato Egg
+16
+30
+3856
+Creeper Egg
+16
+30
+3857
+Dragon Egg
+16
+30
+3858
+Sky Dragon's Fury
+16
+16
+3859
+Aerial Bane
+14
+32
+3860
+Treasure Bag (Betsy)
+24
+24
+3863
+Betsy Mask
+28
+20
+3864
+Dark Mage Mask
+28
+20
+3865
+Ogre Mask
+28
+20
+3866
+Betsy Trophy
+30
+30
+3867
+Dark Mage Trophy
+30
+30
+3868
+Ogre Trophy
+30
+30
+3869
+Music Box (Old One's Army)
+24
+24
+3870
+Betsy's Wrath
+16
+16
+3871
+Valhalla Knight's Helm
+18
+18
+3872
+Valhalla Knight's Breastplate
+18
+18
+3873
+Valhalla Knight's Greaves
+18
+18
+3874
+Dark Artist's Hat
+18
+18
+3875
+Dark Artist's Robes
+18
+18
+3876
+Dark Artist's Leggings
+18
+18
+3877
+Red Riding Hood
+18
+18
+3878
+Red Riding Dress
+18
+18
+3879
+Red Riding Leggings
+18
+18
+3880
+Shinobi Infiltrator's Helmet
+18
+18
+3881
+Shinobi Infiltrator's Torso
+18
+18
+3882
+Shinobi Infiltrator's Pants
+18
+18
+3883
+Betsy's Wings
+22
+20
+3884
+Crystal Chest
+26
+22
+3885
+Golden Chest
+26
+22
+3886
+Trapped Crystal Chest
+26
+22
+3887
+Trapped Golden Chest
+26
+22
+3888
+Crystal Door
+14
+28
+3889
+Crystal Chair
+12
+30
+3890
+Crystal Candle
+8
+18
+3891
+Crystal Lantern
+12
+28
+3892
+Crystal Lamp
+10
+24
+3893
+Crystal Candelabra
+20
+20
+3894
+Crystal Chandelier
+26
+26
+3895
+Crystal Bathtub
+20
+20
+3896
+Crystal Sink
+20
+20
+3897
+Crystal Bed
+28
+20
+3898
+Crystal Clock
+20
+20
+3899
+Sunplate Clock
+20
+20
+3900
+Blue Dungeon Clock
+20
+20
+3901
+Green Dungeon Clock
+20
+20
+3902
+Pink Dungeon Clock
+20
+20
+3903
+Crystal Platform
+8
+10
+3904
+Golden Platform
+8
+10
+3905
+Dynasty Wood Platform
+8
+10
+3906
+Lihzahrd Platform
+8
+10
+3907
+Flesh Platform
+8
+10
+3908
+Frozen Platform
+8
+10
+3909
+Crystal Work Bench
+28
+14
+3910
+Golden Work Bench
+28
+14
+3911
+Crystal Dresser
+20
+20
+3912
+Dynasty Dresser
+20
+20
+3913
+Frozen Dresser
+20
+20
+3914
+Living Wood Dresser
+20
+20
+3915
+Crystal Piano
+20
+20
+3916
+Dynasty Piano
+20
+20
+3917
+Crystal Bookcase
+20
+20
+3918
+Crystal Sofa
+20
+20
+3919
+Dynasty Sofa
+20
+20
+3920
+Crystal Table
+26
+20
+3921
+Arkhalis' Hood
+28
+20
+3922
+Arkhalis' Bodice
+28
+20
+3923
+Arkhalis' Tights
+18
+14
+3924
+Arkhalis' Lightwings
+24
+8
+3925
+Leinfors' Hair Protector
+28
+20
+3926
+Leinfors' Excessive Style
+28
+20
+3927
+Leinfors' Fancypants
+18
+14
+3928
+Leinfors' Prehensile Cloak
+24
+8
+3929
+Leinfors' Luxury Shampoo
+18
+14
+3930
+Celebration Mk2
+20
+12
+3931
+Spider Bathtub
+20
+20
+3932
+Spider Bed
+28
+20
+3933
+Spider Bookcase
+20
+20
+3934
+Spider Dresser
+20
+20
+3935
+Spider Candelabra
+20
+20
+3936
+Spider Candle
+8
+18
+3937
+Spider Chair
+12
+30
+3938
+Spider Chandelier
+26
+26
+3939
+Spider Chest
+26
+22
+3940
+Spider Clock
+20
+20
+3941
+Spider Door
+14
+28
+3942
+Spider Lamp
+10
+24
+3943
+Spider Lantern
+12
+28
+3944
+Spider Piano
+20
+20
+3945
+Spider Platform
+8
+10
+3946
+Spider Sink
+20
+20
+3947
+Spider Sofa
+20
+20
+3948
+Spider Table
+26
+20
+3949
+Spider Work Bench
+28
+14
+3950
+Trapped Spider Chest
+26
+22
+3951
+Iron Brick
+16
+16
+3952
+Iron Brick Wall
+12
+12
+3953
+Lead Brick
+16
+16
+3954
+Lead Brick Wall
+12
+12
+3955
+Lesion Block
+16
+16
+3956
+Lesion Block Wall
+12
+12
+3957
+Lesion Platform
+8
+10
+3958
+Lesion Bathtub
+20
+20
+3959
+Lesion Bed
+28
+20
+3960
+Lesion Bookcase
+20
+20
+3961
+Lesion Candelabra
+20
+20
+3962
+Lesion Candle
+8
+18
+3963
+Lesion Chair
+12
+30
+3964
+Lesion Chandelier
+26
+26
+3965
+Lesion Chest
+26
+22
+3966
+Lesion Clock
+20
+20
+3967
+Lesion Door
+14
+28
+3968
+Lesion Dresser
+20
+20
+3969
+Lesion Lamp
+10
+24
+3970
+Lesion Lantern
+12
+28
+3971
+Lesion Piano
+20
+20
+3972
+Lesion Sink
+20
+20
+3973
+Lesion Sofa
+20
+20
+3974
+Lesion Table
+26
+20
+3975
+Lesion Work Bench
+28
+14
+3976
+Trapped Lesion Chest
+26
+22
+3977
+Hat Rack
+22
+32
+3979
+Pearlwood Crate
+12
+12
+3980
+Mythril Crate
+12
+12
+3981
+Titanium Crate
+12
+12
+3982
+Defiled Crate
+12
+12
+3983
+Hematic Crate
+12
+12
+3984
+Stockade Crate
+12
+12
+3985
+Azure Crate
+12
+12
+3986
+Divine Crate
+12
+12
+3987
+Bramble Crate
+12
+12
+3988
+Dead Man's Chest
+26
+22
+3989
+Golf Ball
+18
+20
+3990
+Amphibian Boots
+36
+28
+3991
+Arcane Flower
+30
+42
+3992
+Berserker's Glove
+20
+40
+3993
+Fairy Boots
+34
+30
+3994
+Frog Flipper
+24
+30
+3995
+Frog Gear
+34
+32
+3996
+Frog Webbing
+28
+30
+3997
+Frozen Shield
+36
+38
+3998
+Hero Shield
+36
+40
+3999
+Magma Skull
+22
+32
+4000
+Magnet Flower
+28
+32
+4001
+Mana Cloak
+26
+36
+4002
+Molten Quiver
+34
+36
+4003
+Molten Skull Rose
+30
+34
+4004
+Obsidian Skull Rose
+30
+32
+4005
+Recon Scope
+30
+30
+4006
+Stalker's Quiver
+36
+38
+4007
+Stinger Necklace
+26
+30
+4008
+Ultrabright Helmet
+24
+22
+4009
+Apple
+22
+22
+4011
+Apple Pie
+22
+22
+4012
+Banana Split
+22
+22
+4013
+BBQ Ribs
+22
+22
+4014
+Bunny Stew
+22
+22
+4015
+Burger
+22
+22
+4016
+Chicken Nugget
+22
+22
+4017
+Chocolate Chip Cookie
+22
+22
+4018
+Cream Soda
+22
+22
+4019
+Escargot
+22
+22
+4020
+Fried Egg
+22
+22
+4021
+Fries
+22
+22
+4022
+Golden Delight
+22
+22
+4023
+Grapes
+22
+22
+4024
+Grilled Squirrel
+22
+22
+4025
+Hotdog
+22
+22
+4026
+Ice Cream
+22
+22
+4027
+Milkshake
+22
+22
+4028
+Nachos
+22
+22
+4029
+Pizza
+22
+22
+4030
+Potato Chips
+22
+22
+4031
+Roasted Bird
+22
+22
+4032
+Roasted Duck
+22
+22
+4033
+Sauteed Frog Legs
+22
+22
+4034
+Seafood Dinner
+22
+22
+4035
+Shrimp Po' Boy
+22
+22
+4036
+Spaghetti
+22
+22
+4037
+Steak
+22
+22
+4038
+Molten Charm
+28
+34
+4039
+Golf Club (Iron)
+20
+20
+4040
+Golf Cup
+12
+12
+4041
+Blue Flower Seeds
+14
+14
+4042
+Magenta Flower Seeds
+14
+14
+4043
+Pink Flower Seeds
+14
+14
+4044
+Red Flower Seeds
+14
+14
+4045
+Yellow Flower Seeds
+14
+14
+4046
+Violet Flower Seeds
+14
+14
+4047
+White Flower Seeds
+14
+14
+4048
+Tall Grass Seeds
+14
+14
+4049
+Lawn Mower
+20
+20
+4050
+Crimstone Brick
+14
+14
+4051
+Smooth Sandstone
+14
+14
+4052
+Crimstone Brick Wall
+12
+12
+4053
+Smooth Sandstone Wall
+12
+12
+4054
+Blood Moon Monolith
+22
+32
+4055
+Dunerider Boots
+34
+30
+4056
+Ancient Chisel
+30
+30
+4057
+Rain Song
+24
+24
+4059
+Fossil Pickaxe
+16
+16
+4060
+Super Star Shooter
+42
+20
+4061
+Storm Spear
+32
+32
+4062
+Thunder Zapper
+40
+40
+4063
+Drum Set
+14
+14
+4064
+Picnic Table
+14
+14
+4065
+Fancy Picnic Table
+14
+14
+4066
+Desert Minecart
+36
+26
+4067
+Minecarp
+36
+26
+4068
+Pink Fairy
+12
+12
+4069
+Green Fairy
+12
+12
+4070
+Blue Fairy
+12
+12
+4071
+Junonia Shell
+22
+22
+4072
+Lightning Whelk Shell
+22
+22
+4073
+Tulip Shell
+22
+22
+4074
+Pin Wheel
+14
+14
+4075
+Weather Vane
+14
+14
+4076
+Void Vault
+12
+12
+4077
+Music Box (Ocean Night)
+24
+24
+4078
+Music Box (Slime Rain)
+24
+24
+4079
+Music Box (Space Day)
+24
+24
+4080
+Music Box (Town Day)
+24
+24
+4081
+Music Box (Town Night)
+24
+24
+4082
+Music Box (Windy Day)
+24
+24
+4083
+White Pin Flag
+14
+14
+4084
+Red Pin Flag
+14
+14
+4085
+Green Pin Flag
+14
+14
+4086
+Blue Pin Flag
+14
+14
+4087
+Yellow Pin Flag
+14
+14
+4088
+Purple Pin Flag
+14
+14
+4089
+Golf Tee
+12
+12
+4090
+Shell Pile
+14
+14
+4091
+Anti-Portal Block
+14
+14
+4092
+Golf Club (Putter)
+20
+20
+4093
+Golf Club (Wedge)
+20
+20
+4094
+Golf Club (Driver)
+20
+20
+4095
+Golf Whistle
+18
+18
+4096
+Ebonwood Toilet
+14
+14
+4097
+Rich Mahogany Toilet
+14
+14
+4098
+Pearlwood Toilet
+14
+14
+4099
+Living Wood Toilet
+14
+14
+4100
+Cactus Toilet
+14
+14
+4101
+Bone Toilet
+14
+14
+4102
+Flesh Toilet
+14
+14
+4103
+Mushroom Toilet
+14
+14
+4104
+Skyware Toilet
+14
+14
+4105
+Shadewood Toilet
+14
+14
+4106
+Lihzahrd Toilet
+14
+14
+4107
+Blue Dungeon Toilet
+14
+14
+4108
+Green Dungeon Toilet
+14
+14
+4109
+Pink Dungeon Toilet
+14
+14
+4110
+Obsidian Toilet
+14
+14
+4111
+Frozen Toilet
+14
+14
+4112
+Glass Toilet
+14
+14
+4113
+Honey Toilet
+14
+14
+4114
+Steampunk Toilet
+14
+14
+4115
+Pumpkin Toilet
+14
+14
+4116
+Spooky Toilet
+14
+14
+4117
+Dynasty Toilet
+14
+14
+4118
+Palm Wood Toilet
+14
+14
+4119
+Boreal Wood Toilet
+14
+14
+4120
+Slime Toilet
+14
+14
+4121
+Martian Toilet
+14
+14
+4122
+Granite Toilet
+14
+14
+4123
+Marble Toilet
+14
+14
+4124
+Crystal Toilet
+14
+14
+4125
+Spider Toilet
+14
+14
+4126
+Lesion Toilet
+14
+14
+4127
+Diamond Toilet
+14
+14
+4128
+Maid Bonnet
+18
+18
+4129
+Maid Dress
+18
+18
+4130
+Maid Shoes
+18
+18
+4131
+Void Bag
+26
+24
+4132
+Pink Maid Bonnet
+18
+18
+4133
+Pink Maid Dress
+18
+18
+4134
+Pink Maid Shoes
+18
+18
+4135
+Country Club Cap
+18
+18
+4136
+Country Club Vest
+18
+18
+4137
+Country Club Trousers
+18
+18
+4138
+Country Club Visor
+18
+18
+4139
+Spider Nest Block
+14
+14
+4140
+Spider Nest Wall
+12
+12
+4141
+Meteorite Toilet
+14
+14
+4142
+Decay Chamber
+14
+14
+4144
+Terragrim
+14
+38
+4145
+Solar Bathtub
+20
+20
+4146
+Solar Bed
+28
+20
+4147
+Solar Bookcase
+20
+20
+4148
+Solar Dresser
+20
+20
+4149
+Solar Candelabra
+20
+20
+4150
+Solar Candle
+8
+18
+4151
+Solar Chair
+12
+30
+4152
+Solar Chandelier
+26
+26
+4153
+Solar Chest
+26
+22
+4154
+Solar Clock
+20
+20
+4155
+Solar Door
+14
+28
+4156
+Solar Lamp
+10
+24
+4157
+Solar Lantern
+12
+28
+4158
+Solar Piano
+20
+20
+4159
+Solar Platform
+8
+10
+4160
+Solar Sink
+20
+20
+4161
+Solar Sofa
+20
+20
+4162
+Solar Table
+26
+20
+4163
+Solar Work Bench
+28
+14
+4164
+Trapped Solar Chest
+26
+22
+4165
+Solar Toilet
+14
+14
+4166
+Vortex Bathtub
+20
+20
+4167
+Vortex Bed
+28
+20
+4168
+Vortex Bookcase
+20
+20
+4169
+Vortex Dresser
+20
+20
+4170
+Vortex Candelabra
+20
+20
+4171
+Vortex Candle
+8
+18
+4172
+Vortex Chair
+12
+30
+4173
+Vortex Chandelier
+26
+26
+4174
+Vortex Chest
+26
+22
+4175
+Vortex Clock
+20
+20
+4176
+Vortex Door
+14
+28
+4177
+Vortex Lamp
+10
+24
+4178
+Vortex Lantern
+12
+28
+4179
+Vortex Piano
+20
+20
+4180
+Vortex Platform
+8
+10
+4181
+Vortex Sink
+20
+20
+4182
+Vortex Sofa
+20
+20
+4183
+Vortex Table
+26
+20
+4184
+Vortex Work Bench
+28
+14
+4185
+Trapped Vortex Chest
+26
+22
+4186
+Vortex Toilet
+14
+14
+4187
+Nebula Bathtub
+20
+20
+4188
+Nebula Bed
+28
+20
+4189
+Nebula Bookcase
+20
+20
+4190
+Nebula Dresser
+20
+20
+4191
+Nebula Candelabra
+20
+20
+4192
+Nebula Candle
+8
+18
+4193
+Nebula Chair
+12
+30
+4194
+Nebula Chandelier
+26
+26
+4195
+Nebula Chest
+26
+22
+4196
+Nebula Clock
+20
+20
+4197
+Nebula Door
+14
+28
+4198
+Nebula Lamp
+10
+24
+4199
+Nebula Lantern
+12
+28
+4200
+Nebula Piano
+20
+20
+4201
+Nebula Platform
+8
+10
+4202
+Nebula Sink
+20
+20
+4203
+Nebula Sofa
+20
+20
+4204
+Nebula Table
+26
+20
+4205
+Nebula Work Bench
+28
+14
+4206
+Trapped Nebula Chest
+26
+22
+4207
+Nebula Toilet
+14
+14
+4208
+Stardust Bathtub
+20
+20
+4209
+Stardust Bed
+28
+20
+4210
+Stardust Bookcase
+20
+20
+4211
+Stardust Dresser
+20
+20
+4212
+Stardust Candelabra
+20
+20
+4213
+Stardust Candle
+8
+18
+4214
+Stardust Chair
+12
+30
+4215
+Stardust Chandelier
+26
+26
+4216
+Stardust Chest
+26
+22
+4217
+Stardust Clock
+20
+20
+4218
+Stardust Door
+14
+28
+4219
+Stardust Lamp
+10
+24
+4220
+Stardust Lantern
+12
+28
+4221
+Stardust Piano
+20
+20
+4222
+Stardust Platform
+8
+10
+4223
+Stardust Sink
+20
+20
+4224
+Stardust Sofa
+20
+20
+4225
+Stardust Table
+26
+20
+4226
+Stardust Work Bench
+28
+14
+4227
+Trapped Stardust Chest
+26
+22
+4228
+Stardust Toilet
+14
+14
+4229
+Solar Brick
+14
+14
+4230
+Vortex Brick
+14
+14
+4231
+Nebula Brick
+14
+14
+4232
+Stardust Brick
+14
+14
+4233
+Solar Brick Wall
+12
+12
+4234
+Vortex Brick Wall
+12
+12
+4235
+Nebula Brick Wall
+12
+12
+4236
+Stardust Brick Wall
+12
+12
+4237
+Music Box (Day Remix)
+24
+24
+4238
+Cracked Blue Brick
+14
+14
+4239
+Cracked Green Brick
+14
+14
+4240
+Cracked Pink Brick
+14
+14
+4241
+Wild Flower Seeds
+14
+14
+4242
+Black Golf Ball
+18
+20
+4243
+Blue Golf Ball
+18
+20
+4244
+Brown Golf Ball
+18
+20
+4245
+Cyan Golf Ball
+18
+20
+4246
+Green Golf Ball
+18
+20
+4247
+Lime Golf Ball
+18
+20
+4248
+Orange Golf Ball
+18
+20
+4249
+Pink Golf Ball
+18
+20
+4250
+Purple Golf Ball
+18
+20
+4251
+Red Golf Ball
+18
+20
+4252
+Sky Blue Golf Ball
+18
+20
+4253
+Teal Golf Ball
+18
+20
+4254
+Violet Golf Ball
+18
+20
+4255
+Yellow Golf Ball
+18
+20
+4256
+Amber Robe
+18
+14
+4257
+Amber Hook
+18
+28
+4258
+Orange Phaseblade
+40
+40
+4259
+Orange Phasesaber
+40
+40
+4260
+Orange Stained Glass
+12
+12
+4261
+Orange Pressure Plate
+12
+12
+4262
+Snake Charmer's Flute
+20
+20
+4263
+Magic Conch
+20
+20
+4264
+Golf Cart Keys
+34
+34
+4265
+Golf Chest
+26
+22
+4266
+Trapped Golf Chest
+26
+22
+4267
+Sandstone Chest
+26
+22
+4268
+Trapped Sandstone Chest
+26
+22
+4269
+Sanguine Staff
+26
+28
+4270
+Blood Thorn
+26
+28
+4271
+Bloody Tear
+22
+14
+4272
+Drippler Crippler
+30
+10
+4273
+Vampire Frog Staff
+26
+28
+4274
+Gold Goldfish
+12
+12
+4275
+Gold Fish Bowl
+12
+12
+4276
+Bast Statue
+20
+20
+4277
+Gold Starry Block
+14
+14
+4278
+Blue Starry Block
+14
+14
+4279
+Gold Starry Wall
+12
+12
+4280
+Blue Starry Wall
+12
+12
+4281
+Finch Staff
+26
+28
+4282
+Apricot
+22
+22
+4283
+Banana
+22
+22
+4284
+Blackcurrant
+22
+22
+4285
+Blood Orange
+22
+22
+4286
+Cherry
+22
+22
+4287
+Coconut
+22
+22
+4288
+Dragon Fruit
+22
+22
+4289
+Elderberry
+22
+22
+4290
+Grapefruit
+22
+22
+4291
+Lemon
+22
+22
+4292
+Mango
+22
+22
+4293
+Peach
+22
+22
+4294
+Pineapple
+22
+22
+4295
+Plum
+22
+22
+4296
+Rambutan
+22
+22
+4297
+Star Fruit
+22
+22
+4298
+Sandstone Bathtub
+20
+20
+4299
+Sandstone Bed
+28
+20
+4300
+Sandstone Bookcase
+20
+20
+4301
+Sandstone Dresser
+20
+20
+4302
+Sandstone Candelabra
+20
+20
+4303
+Sandstone Candle
+8
+18
+4304
+Sandstone Chair
+12
+30
+4305
+Sandstone Chandelier
+26
+26
+4306
+Sandstone Clock
+20
+20
+4307
+Sandstone Door
+14
+28
+4308
+Sandstone Lamp
+10
+24
+4309
+Sandstone Lantern
+12
+28
+4310
+Sandstone Piano
+20
+20
+4311
+Sandstone Platform
+8
+10
+4312
+Sandstone Sink
+20
+20
+4313
+Sandstone Sofa
+20
+20
+4314
+Sandstone Table
+26
+20
+4315
+Sandstone Work Bench
+28
+14
+4316
+Sandstone Toilet
+14
+14
+4317
+Haemorrhaxe
+20
+20
+4318
+Void Monolith
+22
+32
+4319
+Arrow Sign
+28
+28
+4320
+Painted Arrow Sign
+28
+28
+4321
+Master Gamer's Jacket
+18
+18
+4322
+Master Gamer's Pants
+18
+18
+4323
+Star Princess Crown
+18
+18
+4324
+Star Princess Dress
+18
+14
+4325
+Chum Caster
+24
+28
+4326
+Plate
+14
+14
+4327
+Black Dragonfly Jar
+20
+20
+4328
+Blue Dragonfly Jar
+20
+20
+4329
+Green Dragonfly Jar
+20
+20
+4330
+Orange Dragonfly Jar
+20
+20
+4331
+Red Dragonfly Jar
+20
+20
+4332
+Yellow Dragonfly Jar
+20
+20
+4333
+Gold Dragonfly Jar
+20
+20
+4334
+Black Dragonfly
+20
+20
+4335
+Blue Dragonfly
+20
+20
+4336
+Green Dragonfly
+20
+20
+4337
+Orange Dragonfly
+20
+20
+4338
+Red Dragonfly
+20
+20
+4339
+Yellow Dragonfly
+20
+20
+4340
+Gold Dragonfly
+20
+20
+4341
+Step Stool
+30
+30
+4342
+Dragonfly Statue
+20
+20
+4343
+Paper Airplane
+22
+16
+4344
+White Paper Airplane
+22
+16
+4345
+Can Of Worms
+12
+12
+4346
+Encumbering Stone
+30
+30
+4347
+Gray Zapinator
+40
+40
+4348
+Orange Zapinator
+40
+40
+4349
+Green Moss
+14
+14
+4350
+Brown Moss
+14
+14
+4351
+Red Moss
+14
+14
+4352
+Blue Moss
+14
+14
+4353
+Purple Moss
+14
+14
+4354
+Lava Moss
+14
+14
+4355
+Boulder Statue
+20
+20
+4356
+Music Box (Journey's Beginning)
+24
+24
+4357
+Music Box (Storm)
+24
+24
+4358
+Music Box (Graveyard)
+24
+24
+4359
+Seagull
+20
+20
+4360
+Seagull Statue
+20
+20
+4361
+Ladybug
+20
+20
+4362
+Gold Ladybug
+20
+20
+4363
+Maggot
+12
+12
+4364
+Maggot Cage
+20
+20
+4365
+Celestial Wand
+16
+30
+4366
+Eucalyptus Sap
+16
+30
+4367
+Blue Kite
+20
+28
+4368
+Blue and Yellow Kite
+20
+28
+4369
+Red Kite
+20
+28
+4370
+Red and Yellow Kite
+20
+28
+4371
+Yellow Kite
+20
+28
+4372
+Ivy
+24
+24
+4373
+Pupfish
+12
+12
+4374
+Grebe
+12
+12
+4375
+Rat
+12
+12
+4376
+Rat Cage
+20
+20
+4377
+Krypton Moss
+14
+14
+4378
+Xenon Moss
+14
+14
+4379
+Wyvern Kite
+20
+28
+4380
+Ladybug Cage
+14
+14
+4381
+Blood Rain Bow
+14
+30
+4382
+Advanced Combat Techniques
+28
+28
+4383
+Desert Torch
+10
+12
+4384
+Coral Torch
+10
+12
+4385
+Corrupt Torch
+10
+12
+4386
+Crimson Torch
+10
+12
+4387
+Hallowed Torch
+10
+12
+4388
+Jungle Torch
+10
+12
+4389
+Argon Moss
+14
+14
+4390
+Rolling Cactus
+14
+14
+4391
+Thin Ice
+14
+14
+4392
+Echo Block
+14
+14
+4393
+Scarab Fish
+26
+26
+4394
+Scorpio Fish
+26
+26
+4395
+Owl
+12
+12
+4396
+Owl Cage
+14
+14
+4397
+Owl Statue
+20
+20
+4398
+Pupfish Bowl
+20
+20
+4399
+Gold Ladybug Cage
+14
+14
+4400
+Geode
+22
+22
+4401
+Flounder
+26
+26
+4402
+Rock Lobster
+26
+26
+4403
+Lobster Tail
+22
+22
+4404
+Inner Tube
+20
+12
+4405
+Frozen Crate
+14
+14
+4406
+Boreal Crate
+14
+14
+4407
+Oasis Crate
+14
+14
+4408
+Mirage Crate
+14
+14
+4409
+Spectre Goggles
+28
+24
+4410
+Oyster
+32
+22
+4411
+Shucked Oyster
+22
+22
+4412
+White Pearl
+22
+22
+4413
+Black Pearl
+22
+22
+4414
+Pink Pearl
+22
+22
+4415
+Stone Door
+14
+28
+4416
+Stone Platform
+8
+10
+4417
+Oasis Water Fountain
+8
+10
+4418
+Water Strider
+20
+20
+4419
+Gold Water Strider
+20
+20
+4420
+Lawn Flamingo
+20
+20
+4421
+Music Box (Underground Jungle)
+24
+24
+4422
+Grate
+14
+14
+4423
+Scarab Bomb
+20
+20
+4424
+Wrought Iron Fence
+12
+12
+4425
+Shark Bait
+16
+30
+4426
+Bee Minecart
+36
+26
+4427
+Ladybug Minecart
+36
+26
+4428
+Pigron Minecart
+36
+26
+4429
+Sunflower Minecart
+36
+26
+4430
+Potted Forest Cedar
+14
+14
+4431
+Potted Jungle Cedar
+14
+14
+4432
+Potted Hallow Cedar
+14
+14
+4433
+Potted Forest Tree
+14
+14
+4434
+Potted Jungle Tree
+14
+14
+4435
+Potted Hallow Tree
+14
+14
+4436
+Potted Forest Palm
+14
+14
+4437
+Potted Jungle Palm
+14
+14
+4438
+Potted Hallow Palm
+14
+14
+4439
+Potted Forest Bamboo
+14
+14
+4440
+Potted Jungle Bamboo
+14
+14
+4441
+Potted Hallow Bamboo
+14
+14
+4442
+Scarab Fishing Rod
+24
+28
+4443
+Demonic Hellcart
+36
+26
+4444
+Witch's Broom
+34
+34
+4445
+Cluster Rocket I
+20
+14
+4446
+Cluster Rocket II
+20
+14
+4447
+Wet Rocket
+20
+14
+4448
+Lava Rocket
+20
+14
+4449
+Honey Rocket
+20
+14
+4450
+Shroom Minecart
+36
+26
+4451
+Amethyst Minecart
+36
+26
+4452
+Topaz Minecart
+36
+26
+4453
+Sapphire Minecart
+36
+26
+4454
+Emerald Minecart
+36
+26
+4455
+Ruby Minecart
+36
+26
+4456
+Diamond Minecart
+36
+26
+4457
+Mini Nuke I
+20
+14
+4458
+Mini Nuke II
+20
+14
+4459
+Dry Rocket
+20
+14
+4460
+Sandcastle Bucket
+8
+10
+4461
+Turtle Cage
+14
+14
+4462
+Jungle Turtle Cage
+14
+14
+4463
+Gladius
+50
+18
+4464
+Turtle
+12
+12
+4465
+Jungle Turtle
+12
+12
+4466
+Turtle Statue
+20
+20
+4467
+Amber Minecart
+36
+26
+4468
+Beetle Minecart
+36
+26
+4469
+Meowmere Minecart
+36
+26
+4470
+Party Wagon
+36
+26
+4471
+The Dutchman
+36
+26
+4472
+Steampunk Minecart
+36
+26
+4473
+Grebe Cage
+14
+14
+4474
+Seagull Cage
+14
+14
+4475
+Water Strider Cage
+14
+14
+4476
+Gold Water Strider Cage
+14
+14
+4477
+Lesser Luck Potion
+14
+24
+4478
+Luck Potion
+14
+24
+4479
+Greater Luck Potion
+14
+24
+4480
+Seahorse
+12
+12
+4481
+Seahorse Cage
+14
+14
+4482
+Gold Seahorse
+12
+12
+4483
+Gold Seahorse Cage
+14
+14
+4484
+1/2 Second Timer
+10
+12
+4485
+1/4 Second Timer
+10
+12
+4486
+Ebonstone Wall
+12
+12
+4487
+Mud Wall
+12
+12
+4488
+Pearlstone Wall
+12
+12
+4489
+Snow Wall
+12
+12
+4490
+Amethyst Stone Wall
+12
+12
+4491
+Topaz Stone Wall
+12
+12
+4492
+Sapphire Stone Wall
+12
+12
+4493
+Emerald Stone Wall
+12
+12
+4494
+Ruby Stone Wall
+12
+12
+4495
+Diamond Stone Wall
+12
+12
+4496
+Green Mossy Wall
+12
+12
+4497
+Brown Mossy Wall
+12
+12
+4498
+Red Mossy Wall
+12
+12
+4499
+Blue Mossy Wall
+12
+12
+4500
+Purple Mossy Wall
+12
+12
+4501
+Rocky Dirt Wall
+12
+12
+4502
+Old Stone Wall
+12
+12
+4503
+Spider Wall
+12
+12
+4504
+Corrupt Grass Wall
+12
+12
+4505
+Hallowed Grass Wall
+12
+12
+4506
+Ice Wall
+12
+12
+4507
+Obsidian Wall
+12
+12
+4508
+Crimson Grass Wall
+12
+12
+4509
+Crimstone Wall
+12
+12
+4510
+Cave Dirt Wall
+12
+12
+4511
+Rough Dirt Wall
+12
+12
+4512
+Craggy Stone Wall
+12
+12
+4513
+Corrupt Growth Wall
+12
+12
+4514
+Corrupt Mass Wall
+12
+12
+4515
+Corrupt Pustule Wall
+12
+12
+4516
+Corrupt Tendril Wall
+12
+12
+4517
+Crimson Crust Wall
+12
+12
+4518
+Crimson Scab Wall
+12
+12
+4519
+Crimson Teeth Wall
+12
+12
+4520
+Crimson Blister Wall
+12
+12
+4521
+Layered Dirt Wall
+12
+12
+4522
+Crumbling Dirt Wall
+12
+12
+4523
+Cracked Dirt Wall
+12
+12
+4524
+Wavy Dirt Wall
+12
+12
+4525
+Hallowed Prism Wall
+12
+12
+4526
+Hallowed Cavern Wall
+12
+12
+4527
+Hallowed Shard Wall
+12
+12
+4528
+Hallowed Crystalline Wall
+12
+12
+4529
+Lichen Stone Wall
+12
+12
+4530
+Leafy Jungle Wall
+12
+12
+4531
+Ivy Stone Wall
+12
+12
+4532
+Jungle Vine Wall
+12
+12
+4533
+Ember Wall
+12
+12
+4534
+Cinder Wall
+12
+12
+4535
+Magma Wall
+12
+12
+4536
+Smouldering Stone Wall
+12
+12
+4537
+Worn Stone Wall
+12
+12
+4538
+Stalactite Stone Wall
+12
+12
+4539
+Mottled Stone Wall
+12
+12
+4540
+Fractured Stone Wall
+12
+12
+4541
+The Bride Banner
+10
+24
+4542
+Zombie Merman Banner
+10
+24
+4543
+Wandering Eye Fish Banner
+10
+24
+4544
+Blood Squid Banner
+10
+24
+4545
+Blood Eel Banner
+10
+24
+4546
+Hemogoblin Shark Banner
+10
+24
+4547
+Large Bamboo
+14
+14
+4548
+Large Bamboo Wall
+12
+12
+4549
+Demon Horns
+18
+18
+4550
+Bamboo Leaf
+16
+30
+4551
+Slice of Hell Cake
+16
+30
+4552
+Fog Machine
+14
+14
+4553
+Plasma Lamp
+14
+14
+4554
+Marble Column
+14
+14
+4555
+Chef Hat
+18
+18
+4556
+Chef Uniform
+18
+18
+4557
+Chef Pants
+18
+18
+4558
+Star Hairpin
+18
+18
+4559
+Heart Hairpin
+18
+18
+4560
+Bunny Ears
+18
+18
+4561
+Devil Horns
+18
+18
+4562
+Fedora
+18
+18
+4563
+Fake Unicorn Horn
+18
+18
+4564
+Bamboo
+14
+14
+4565
+Bamboo Wall
+12
+12
+4566
+Bamboo Bathtub
+20
+20
+4567
+Bamboo Bed
+28
+20
+4568
+Bamboo Bookcase
+20
+20
+4569
+Bamboo Dresser
+20
+20
+4570
+Bamboo Candelabra
+20
+20
+4571
+Bamboo Candle
+8
+18
+4572
+Bamboo Chair
+12
+30
+4573
+Bamboo Chandelier
+26
+26
+4574
+Bamboo Chest
+26
+22
+4575
+Bamboo Clock
+20
+20
+4576
+Bamboo Door
+14
+28
+4577
+Bamboo Lamp
+10
+24
+4578
+Bamboo Lantern
+12
+28
+4579
+Bamboo Piano
+20
+20
+4580
+Bamboo Platform
+8
+10
+4581
+Bamboo Sink
+20
+20
+4582
+Bamboo Sofa
+20
+20
+4583
+Bamboo Table
+26
+20
+4584
+Bamboo Work Bench
+28
+14
+4585
+Trapped Bamboo Chest
+26
+22
+4586
+Bamboo Toilet
+14
+14
+4587
+Worn Golf Club (Iron)
+20
+20
+4588
+Worn Golf Club (Putter)
+20
+20
+4589
+Worn Golf Club (Wedge)
+20
+20
+4590
+Worn Golf Club (Driver)
+20
+20
+4591
+Fancy Golf Club (Iron)
+20
+20
+4592
+Fancy Golf Club (Putter)
+20
+20
+4593
+Fancy Golf Club (Wedge)
+20
+20
+4594
+Fancy Golf Club (Driver)
+20
+20
+4595
+Premium Golf Club (Iron)
+20
+20
+4596
+Premium Golf Club (Putter)
+20
+20
+4597
+Premium Golf Club (Wedge)
+20
+20
+4598
+Premium Golf Club (Driver)
+20
+20
+4599
+Bronze Golf Trophy
+14
+14
+4600
+Silver Golf Trophy
+14
+14
+4601
+Gold Golf Trophy
+14
+14
+4602
+Dreadnautilus Banner
+10
+24
+4603
+Birdie Rattle
+16
+30
+4604
+Exotic Chew Toy
+16
+30
+4605
+Bedazzled Nectar
+16
+30
+4606
+Music Box (Jungle Night)
+24
+24
+4607
+Desert Tiger Staff
+26
+28
+4608
+Chum Bucket
+18
+20
+4609
+Garden Gnome
+14
+14
+4610
+Bone Serpent Kite
+20
+28
+4611
+World Feeder Kite
+20
+28
+4612
+Bunny Kite
+20
+28
+4613
+Pigron Kite
+20
+28
+4614
+Apple Juice
+22
+22
+4615
+Grape Juice
+22
+22
+4616
+Lemonade
+22
+22
+4617
+Frozen Banana Daiquiri
+22
+22
+4618
+Peach Sangria
+22
+22
+4619
+Piña Colada
+22
+22
+4620
+Tropical Smoothie
+22
+22
+4621
+Bloody Moscato
+22
+22
+4622
+Smoothie of Darkness
+22
+22
+4623
+Prismatic Punch
+22
+22
+4624
+Fruit Juice
+22
+22
+4625
+Fruit Salad
+22
+22
+4626
+Andrew Sphinx
+30
+30
+4627
+Watchful Antlion
+30
+30
+4628
+Burning Spirit
+30
+30
+4629
+Jaws of Death
+30
+30
+4630
+The Sands of Slime
+30
+30
+4631
+Snakes, I Hate Snakes
+30
+30
+4632
+Life Above the Sand
+30
+30
+4633
+Oasis
+30
+30
+4634
+Prehistory Preserved
+30
+30
+4635
+Ancient Tablet
+30
+30
+4636
+Uluru
+30
+30
+4637
+Visiting the Pyramids
+30
+30
+4638
+Bandage Boy
+30
+30
+4639
+Divine Eye
+30
+30
+4640
+Amethyst Stone Block
+14
+14
+4641
+Topaz Stone Block
+14
+14
+4642
+Sapphire Stone Block
+14
+14
+4643
+Emerald Stone Block
+14
+14
+4644
+Ruby Stone Block
+14
+14
+4645
+Diamond Stone Block
+14
+14
+4646
+Amber Stone Block
+14
+14
+4647
+Amber Stone Wall
+12
+12
+4648
+Man Eater Kite
+20
+28
+4649
+Blue Jellyfish Kite
+20
+28
+4650
+Pink Jellyfish Kite
+20
+28
+4651
+Shark Kite
+20
+28
+4652
+Superhero Mask
+18
+18
+4653
+Superhero Costume
+18
+18
+4654
+Superhero Tights
+18
+18
+4655
+Pink Fairy Jar
+20
+20
+4656
+Green Fairy Jar
+20
+20
+4657
+Blue Fairy Jar
+20
+20
+4658
+The Rolling Greens
+30
+30
+4659
+Study of a Ball at Rest
+30
+30
+4660
+Fore!
+30
+30
+4661
+The Duplicity of Reflections
+30
+30
+4662
+Fogbound Dye
+20
+20
+4663
+Bloodbath Dye
+20
+20
+4664
+Pretty Pink Dress
+18
+18
+4665
+Pretty Pink Stockings
+18
+18
+4666
+Pretty Pink Ribbon
+18
+18
+4667
+Bamboo Fence
+12
+12
+4668
+Illuminant Coating
+24
+24
+4669
+Sand Shark Kite
+20
+28
+4670
+Corrupt Bunny Kite
+20
+28
+4671
+Vicious Bunny Kite
+20
+28
+4672
+Leather Whip
+18
+18
+4673
+Drumstick
+16
+16
+4674
+Goldfish Kite
+20
+28
+4675
+Angry Trapper Kite
+20
+28
+4676
+Koi Kite
+20
+28
+4677
+Crawltipede Kite
+20
+28
+4678
+Durendal
+18
+18
+4679
+Morning Star
+18
+18
+4680
+Dark Harvest
+18
+18
+4681
+Spectrum Kite
+20
+28
+4682
+Release Doves
+20
+24
+4683
+Wandering Eye Kite
+20
+28
+4684
+Unicorn Kite
+20
+28
+4685
+Gravedigger Hat
+18
+18
+4686
+Gravedigger Coat
+18
+18
+4687
+Angry Dandelion Banner
+10
+24
+4688
+Gnome Banner
+10
+24
+4689
+Desert Campfire
+12
+12
+4690
+Coral Campfire
+12
+12
+4691
+Corrupt Campfire
+12
+12
+4692
+Crimson Campfire
+12
+12
+4693
+Hallowed Campfire
+12
+12
+4694
+Jungle Campfire
+12
+12
+4695
+Soul of Light in a Bottle
+12
+28
+4696
+Soul of Night in a Bottle
+12
+28
+4697
+Soul of Flight in a Bottle
+12
+28
+4698
+Soul of Sight in a Bottle
+12
+28
+4699
+Soul of Might in a Bottle
+12
+28
+4700
+Soul of Fright in a Bottle
+12
+28
+4701
+Mud Bud
+16
+30
+4702
+Release Lantern
+20
+24
+4703
+Quad-Barrel Shotgun
+50
+14
+4704
+Funeral Hat
+18
+18
+4705
+Funeral Coat
+18
+18
+4706
+Funeral Pants
+18
+18
+4707
+Tragic Umbrella
+44
+44
+4708
+Victorian Goth Hat
+18
+18
+4709
+Victorian Goth Dress
+18
+18
+4710
+Tattered Wood Sign
+28
+28
+4711
+Gravedigger's Shovel
+24
+28
+4712
+Desert Chest
+26
+22
+4713
+Trapped Desert Chest
+26
+22
+4714
+Desert Key
+14
+20
+4715
+Stellar Tune
+24
+24
+4716
+Mollusk Whistle
+34
+34
+4717
+Boreal Beam
+14
+14
+4718
+Rich Mahogany Beam
+14
+14
+4719
+Granite Column
+14
+14
+4720
+Sandstone Column
+14
+14
+4721
+Mushroom Beam
+14
+14
+4723
+Nevermore
+30
+30
+4724
+Reborn
+30
+30
+4725
+Graveyard
+30
+30
+4726
+Ghost Manifestation
+30
+30
+4727
+Wicked Undead
+30
+30
+4728
+Bloody Goblet
+30
+30
+4729
+Still Life
+30
+30
+4730
+Ghostar's Infinity Eight
+24
+8
+4731
+Terra Toilet
+14
+14
+4732
+Ghostar's Soul Jar
+18
+18
+4733
+Ghostar's Garb
+18
+18
+4734
+Ghostar's Tights
+18
+18
+4735
+Ball O' Fuse Wire
+16
+30
+4736
+Full Moon Squeaky Toy
+16
+30
+4737
+Ornate Shadow Key
+16
+30
+4738
+Dr. Man Fly Mask
+18
+18
+4739
+Dr. Man Fly's Lab Coat
+18
+18
+4740
+Butcher Mask
+18
+18
+4741
+Butcher's Bloodstained Apron
+18
+18
+4742
+Butcher's Bloodstained Pants
+18
+18
+4743
+Football
+10
+10
+4744
+Hunter Cloak
+26
+36
+4745
+Coffin Minecart
+36
+26
+4746
+Safeman's Blanket Cape
+24
+8
+4747
+Safeman's Sunny Day
+18
+18
+4748
+Safeman's Sun Dress
+18
+18
+4749
+Safeman's Pink Leggings
+18
+18
+4750
+FoodBarbarian's Tattered Dragon Wings
+24
+8
+4751
+FoodBarbarian's Horned Helm
+18
+18
+4752
+FoodBarbarian's Wild Wolf Spaulders
+18
+18
+4753
+FoodBarbarian's Savage Greaves
+18
+18
+4754
+Grox The Great's Wings
+24
+8
+4755
+Grox The Great's Horned Cowl
+18
+18
+4756
+Grox The Great's Chestplate
+18
+18
+4757
+Grox The Great's Greaves
+18
+18
+4758
+Blade Staff
+26
+28
+4759
+Squirrel Hook
+18
+28
+4760
+Sergeant United Shield
+26
+28
+4761
+Rock Golem Head
+12
+12
+4762
+Critter Shampoo
+24
+24
+4763
+Digging Molecart
+36
+26
+4764
+Shroomerang
+14
+28
+4765
+Tree Globe
+18
+18
+4766
+World Globe
+18
+18
+4767
+Guide to Critter Companionship
+30
+30
+4768
+Dog Ears
+18
+18
+4769
+Dog Tail
+18
+18
+4770
+Fox Ears
+18
+18
+4771
+Fox Tail
+18
+18
+4772
+Lizard Ears
+18
+18
+4773
+Lizard Tail
+18
+18
+4774
+Panda Ears
+18
+18
+4775
+Bunny Tail
+18
+18
+4776
+Fairy Glowstick
+12
+12
+4777
+Lightning Carrot
+16
+30
+4778
+Prismatic Dye
+20
+20
+4779
+Mushroom Hat
+18
+18
+4780
+Mushroom Vest
+18
+18
+4781
+Mushroom Pants
+18
+18
+4782
+Treasure Bag (Empress of Light)
+24
+24
+4783
+Empress of Light Trophy
+30
+30
+4784
+Empress of Light Mask
+18
+18
+4785
+Dusty Rawhide Saddle
+34
+34
+4786
+Royal Gilded Saddle
+34
+34
+4787
+Black Studded Saddle
+34
+34
+4788
+Jousting Lance
+32
+32
+4789
+Shadow Jousting Lance
+32
+32
+4790
+Hallowed Jousting Lance
+32
+32
+4791
+Pogo Stick
+10
+32
+4792
+The Black Spot
+10
+32
+4793
+Hexxed Branch
+10
+32
+4794
+Toy Tank
+10
+32
+4795
+Goat Skull
+10
+32
+4796
+Dark Mage's Tome
+10
+32
+4797
+Royal Delight
+16
+30
+4798
+Suspicious Grinning Eye
+16
+30
+4799
+Writhing Remains
+16
+30
+4800
+Brain in a Jar
+16
+30
+4801
+Possessed Skull
+16
+30
+4802
+Sparkling Honey
+16
+30
+4803
+Deactivated Probe
+16
+30
+4804
+Pair of Eyeballs
+16
+30
+4805
+Robotic Skull
+16
+30
+4806
+Plantera Seedling
+16
+30
+4807
+Guardian Golem
+16
+30
+4808
+Pork of the Sea
+16
+30
+4809
+Tablet Fragment
+16
+30
+4810
+Piece of Moon Squid
+16
+30
+4811
+Jewel of Light
+16
+30
+4812
+Pumpkin Scented Candle
+16
+30
+4813
+Shrub Star
+16
+30
+4814
+Frozen Crown
+16
+30
+4815
+Cosmic Skateboard
+16
+30
+4816
+Ogre's Club
+16
+30
+4817
+Betsy's Egg
+16
+30
+4818
+Combat Wrench
+14
+28
+4819
+Demon Conch
+20
+20
+4820
+Bottomless Lava Bucket
+20
+20
+4821
+Lavaproof Bug Net
+24
+28
+4822
+Flame Waker Boots
+34
+30
+4823
+Empress Wings
+24
+8
+4824
+Wet Bomb
+20
+20
+4825
+Lava Bomb
+20
+20
+4826
+Honey Bomb
+20
+20
+4827
+Dry Bomb
+20
+20
+4828
+Superheated Blood
+10
+32
+4829
+Cat License
+28
+28
+4830
+Dog License
+28
+28
+4831
+Amethyst Squirrel
+12
+12
+4832
+Topaz Squirrel
+12
+12
+4833
+Sapphire Squirrel
+12
+12
+4834
+Emerald Squirrel
+12
+12
+4835
+Ruby Squirrel
+12
+12
+4836
+Diamond Squirrel
+12
+12
+4837
+Amber Squirrel
+12
+12
+4838
+Amethyst Bunny
+12
+12
+4839
+Topaz Bunny
+12
+12
+4840
+Sapphire Bunny
+12
+12
+4841
+Emerald Bunny
+12
+12
+4842
+Ruby Bunny
+12
+12
+4843
+Diamond Bunny
+12
+12
+4844
+Amber Bunny
+12
+12
+4845
+Hell Butterfly
+12
+12
+4846
+Hell Butterfly Jar
+14
+14
+4847
+Lavafly
+12
+12
+4848
+Lavafly in a Bottle
+14
+14
+4849
+Magma Snail
+12
+12
+4850
+Magma Snail Cage
+14
+14
+4851
+Topaz Gemcorn
+14
+14
+4852
+Amethyst Gemcorn
+14
+14
+4853
+Sapphire Gemcorn
+14
+14
+4854
+Emerald Gemcorn
+14
+14
+4855
+Ruby Gemcorn
+14
+14
+4856
+Diamond Gemcorn
+14
+14
+4857
+Amber Gemcorn
+14
+14
+4858
+Hanging Pot
+14
+14
+4859
+Hanging Daybloom
+14
+14
+4860
+Hanging Moonglow
+14
+14
+4861
+Hanging Waterleaf
+14
+14
+4862
+Hanging Shiverthorn
+14
+14
+4863
+Hanging Blinkroot
+14
+14
+4864
+Hanging Corrupt Deathweed
+14
+14
+4865
+Hanging Crimson Deathweed
+14
+14
+4866
+Hanging Fireblossom
+14
+14
+4867
+Hanging Brazier
+14
+14
+4868
+Mini Volcano
+14
+14
+4869
+Large Volcano
+14
+14
+4870
+Potion of Return
+14
+24
+4871
+Sakura Sapling
+14
+14
+4872
+Lava Absorbant Sponge
+20
+20
+4873
+Hallowed Hood
+18
+18
+4874
+Hellfire Treads
+34
+30
+4875
+Jungle Pylon
+14
+14
+4876
+Forest Pylon
+14
+14
+4877
+Obsidian Crate
+14
+14
+4878
+Hellstone Crate
+14
+14
+4879
+Obsidian Lock Box
+12
+12
+4880
+Lava Serpent Bowl
+20
+20
+4881
+Lavaproof Fishing Hook
+34
+30
+4882
+Amethyst Bunny Cage
+14
+14
+4883
+Topaz Bunny Cage
+14
+14
+4884
+Sapphire Bunny Cage
+14
+14
+4885
+Emerald Bunny Cage
+14
+14
+4886
+Ruby Bunny Cage
+14
+14
+4887
+Diamond Bunny Cage
+14
+14
+4888
+Amber Bunny Cage
+14
+14
+4889
+Amethyst Squirrel Cage
+14
+14
+4890
+Topaz Squirrel Cage
+14
+14
+4891
+Sapphire Squirrel Cage
+14
+14
+4892
+Emerald Squirrel Cage
+14
+14
+4893
+Ruby Squirrel Cage
+14
+14
+4894
+Diamond Squirrel Cage
+14
+14
+4895
+Amber Squirrel Cage
+14
+14
+4896
+Ancient Hallowed Mask
+18
+18
+4897
+Ancient Hallowed Helmet
+18
+18
+4898
+Ancient Hallowed Headgear
+18
+18
+4899
+Ancient Hallowed Hood
+18
+18
+4900
+Ancient Hallowed Plate Mail
+18
+18
+4901
+Ancient Hallowed Greaves
+18
+18
+4902
+Potted Magma Palm
+14
+14
+4903
+Potted Brimstone Bush
+14
+14
+4904
+Potted Fire Brambles
+14
+14
+4905
+Potted Lava Bulb
+14
+14
+4906
+Potted Ember Tendrils
+14
+14
+4907
+Yellow Willow Sapling
+14
+14
+4908
+Dirt Bomb
+20
+20
+4909
+Sticky Dirt Bomb
+20
+20
+4910
+Bunny License
+28
+28
+4911
+Cool Whip
+18
+18
+4912
+Firecracker
+18
+18
+4913
+Snapthorn
+18
+18
+4914
+Kaleidoscope
+18
+18
+4915
+Tungsten Bullet
+8
+8
+4916
+Hallow Pylon
+14
+14
+4917
+Cavern Pylon
+14
+14
+4918
+Ocean Pylon
+14
+14
+4919
+Desert Pylon
+14
+14
+4920
+Snow Pylon
+14
+14
+4921
+Mushroom Pylon
+14
+14
+4922
+Cavern Water Fountain
+8
+10
+4923
+Starlight
+14
+38
+4924
+Eye of Cthulhu Relic
+14
+14
+4925
+Eater of Worlds Relic
+14
+14
+4926
+Brain of Cthulhu Relic
+14
+14
+4927
+Skeletron Relic
+14
+14
+4928
+Queen Bee Relic
+14
+14
+4929
+King Slime Relic
+14
+14
+4930
+Wall of Flesh Relic
+14
+14
+4931
+Twins Relic
+14
+14
+4932
+Destroyer Relic
+14
+14
+4933
+Skeletron Prime Relic
+14
+14
+4934
+Plantera Relic
+14
+14
+4935
+Golem Relic
+14
+14
+4936
+Duke Fishron Relic
+14
+14
+4937
+Lunatic Cultist Relic
+14
+14
+4938
+Moon Lord Relic
+14
+14
+4939
+Martian Saucer Relic
+14
+14
+4940
+Flying Dutchman Relic
+14
+14
+4941
+Mourning Wood Relic
+14
+14
+4942
+Pumpking Relic
+14
+14
+4943
+Ice Queen Relic
+14
+14
+4944
+Everscream Relic
+14
+14
+4945
+Santa-NK1 Relic
+14
+14
+4946
+Dark Mage Relic
+14
+14
+4947
+Ogre Relic
+14
+14
+4948
+Betsy Relic
+14
+14
+4949
+Empress of Light Relic
+14
+14
+4950
+Queen Slime Relic
+14
+14
+4951
+Universal Pylon
+14
+14
+4952
+Nightglow
+36
+22
+4953
+Eventide
+50
+18
+4954
+Celestial Starboard
+24
+8
+4955
+Rabbit Perch
+18
+18
+4956
+Zenith
+24
+24
+4957
+Treasure Bag (Queen Slime)
+24
+24
+4958
+Queen Slime Trophy
+30
+30
+4959
+Queen Slime Mask
+18
+18
+4960
+Regal Delicacy
+16
+30
+4961
+Prismatic Lacewing
+12
+12
+4962
+Stone Accent Slab
+14
+14
+4963
+Truffle Worm Cage
+14
+14
+4964
+Prismatic Lacewing Jar
+14
+14
+4965
+Rock Golem Banner
+10
+24
+4966
+Blood Mummy Banner
+10
+24
+4967
+Spore Skeleton Banner
+10
+24
+4968
+Spore Bat Banner
+10
+24
+4969
+Antlion Larva Banner
+10
+24
+4970
+Vicious Bunny Banner
+10
+24
+4971
+Vicious Goldfish Banner
+10
+24
+4972
+Vicious Penguin Banner
+10
+24
+4973
+Corrupt Mimic Banner
+10
+24
+4974
+Crimson Mimic Banner
+10
+24
+4975
+Hallowed Mimic Banner
+10
+24
+4976
+Moss Hornet Banner
+10
+24
+4977
+Wandering Eye Banner
+10
+24
+4978
+Fledgling Wings
+24
+8
+4979
+Music Box (Queen Slime)
+24
+24
+4980
+Hook of Dissonance
+18
+28
+4981
+Gelatinous Pillion
+10
+32
+4982
+Crystal Assassin Hood
+18
+18
+4983
+Crystal Assassin Shirt
+18
+18
+4984
+Crystal Assassin Pants
+18
+18
+4985
+Music Box (Empress Of Light)
+24
+24
+4986
+Sparkle Slime Balloon
+18
+20
+4987
+Volatile Gelatin
+16
+24
+4988
+Gelatin Crystal
+20
+20
+4989
+Soaring Insignia
+22
+22
+4990
+Music Box (Duke Fishron)
+24
+24
+4991
+Music Box (Morning Rain)
+24
+24
+4992
+Music Box (Alt Title)
+24
+24
+4993
+Chippy's Couch
+20
+20
+4994
+Blue Graduation Cap
+18
+14
+4995
+Maroon Graduation Cap
+18
+14
+4996
+Black Graduation Cap
+18
+14
+4997
+Blue Graduation Gown
+18
+14
+4998
+Maroon Graduation Gown
+18
+14
+4999
+Black Graduation Gown
+18
+14
+5000
+Terraspark Boots
+34
+30
+5001
+Moon Lord Legs
+18
+14
+5002
+Ocean Crate
+14
+14
+5003
+Seaside Crate
+14
+14
+5004
+Badger's Hat
+18
+14
+5005
+Terraprisma
+26
+28
+5006
+Music Box (Underground Desert)
+24
+24
+5007
+Dead Man's Sweater
+18
+18
+5008
+Teapot
+14
+14
+5009
+Teacup
+22
+22
+5010
+Treasure Magnet
+34
+30
+5011
+Mace
+28
+28
+5012
+Flaming Mace
+28
+28
+5013
+0
+0
+5014
+Otherworldly Music Box (Rain)
+24
+24
+5015
+Otherworldly Music Box (Overworld Day)
+24
+24
+5016
+Otherworldly Music Box (Night)
+24
+24
+5017
+Otherworldly Music Box (Underground)
+24
+24
+5018
+Otherworldly Music Box (Desert)
+24
+24
+5019
+Otherworldly Music Box (Ocean)
+24
+24
+5020
+Otherworldly Music Box (Mushrooms)
+24
+24
+5021
+Otherworldly Music Box (Dungeon)
+24
+24
+5022
+Otherworldly Music Box (Space)
+24
+24
+5023
+Otherworldly Music Box (Underworld)
+24
+24
+5024
+Otherworldly Music Box (Snow)
+24
+24
+5025
+Otherworldly Music Box (Corruption)
+24
+24
+5026
+Otherworldly Music Box (Underground Corruption)
+24
+24
+5027
+Otherworldly Music Box (Crimson)
+24
+24
+5028
+Otherworldly Music Box (Underground Crimson)
+24
+24
+5029
+Otherworldly Music Box (Ice)
+24
+24
+5030
+Otherworldly Music Box (Underground Hallow)
+24
+24
+5031
+Otherworldly Music Box (Eerie)
+24
+24
+5032
+Otherworldly Music Box (Boss 2)
+24
+24
+5033
+Otherworldly Music Box (Boss 1)
+24
+24
+5034
+Otherworldly Music Box (Invasion)
+24
+24
+5035
+Otherworldly Music Box (The Towers)
+24
+24
+5036
+Otherworldly Music Box (Lunar Boss)
+24
+24
+5037
+Otherworldly Music Box (Plantera)
+24
+24
+5038
+Otherworldly Music Box (Jungle)
+24
+24
+5039
+Otherworldly Music Box (Wall of Flesh)
+24
+24
+5040
+Otherworldly Music Box (Hallow)
+24
+24
+5041
+Carton of Milk
+22
+22
+5042
+Coffee
+22
+22
+5043
+Torch God's Favor
+18
+18
+5044
+Music Box (Journey's End)
+24
+24
+5045
+Plaguebringer's Skull
+18
+14
+5046
+Plaguebringer's Cloak
+18
+14
+5047
+Plaguebringer's Treads
+18
+14
+5048
+Wandering Jingasa
+18
+14
+5049
+Wandering Yukata
+18
+14
+5050
+Wandering Geta
+18
+14
+5051
+Timeless Traveler's Hood
+18
+14
+5052
+Timeless Traveler's Cloak
+18
+14
+5053
+Timeless Traveler's Footwear
+18
+14
+5054
+Floret Protector Helmet
+18
+14
+5055
+Floret Protector Shirt
+18
+14
+5056
+Floret Protector Pants
+18
+14
+5057
+Capricorn Helmet
+18
+14
+5058
+Capricorn Chestplate
+18
+14
+5059
+Capricorn Hooves
+18
+14
+5060
+Capricorn Tail
+18
+14
+5061
+Video Visage
+18
+14
+5062
+Lazer Blazer
+18
+14
+5063
+Pinstripe Pants
+18
+14
+5064
+Lavaproof Tackle Bag
+26
+30
+5065
+Resonance Scepter
+40
+40
+5066
+Bee Hive
+14
+14
+5067
+Antlion Eggs
+14
+14
+5068
+Flinx Fur Coat
+18
+18
+5069
+Flinx Staff
+26
+28
+5070
+Flinx Fur
+16
+16
+5071
+Royal Tiara
+18
+14
+5072
+Royal Blouse
+18
+14
+5073
+Royal Dress
+18
+14
+5074
+Spinal Tap
+18
+18
+5075
+Rainbow Cursor
+24
+24
+5076
+Royal Scepter
+16
+24
+5077
+Glass Slipper
+16
+16
+5078
+Prince Uniform
+18
+14
+5079
+Prince Pants
+18
+14
+5080
+Prince Cape
+16
+16
+5081
+Potted Crystal Fern
+14
+14
+5082
+Potted Crystal Spiral
+14
+14
+5083
+Potted Crystal Teardrop
+14
+14
+5084
+Potted Crystal Tree
+14
+14
+5085
+Princess 64
+30
+30
+5086
+Painting of a Lass
+30
+30
+5087
+Dark Side of the Hallow
+30
+30
+5088
+Bernie's Button
+16
+30
+5089
+Glommer's Flower
+16
+30
+5090
+Deerclops Eyeball
+16
+30
+5091
+Monster Meat
+16
+30
+5092
+Monster Lasagna
+22
+22
+5093
+Froggle Bunwich
+22
+22
+5094
+Tentacle Spike
+24
+28
+5095
+Lucy the Axe
+24
+28
+5096
+Ham Bat
+24
+28
+5097
+Bat Bat
+24
+28
+5098
+Eye Bone
+16
+30
+5099
+Garland
+18
+14
+5100
+Bone Helm
+18
+14
+5101
+Eyebrella
+28
+20
+5102
+Gentleman's Vest
+18
+14
+5103
+Gentleman's Trousers
+18
+14
+5104
+Gentleman's Beard
+18
+14
+5105
+Gentleman's Long Beard
+18
+14
+5106
+Gentleman's Magnificent Beard
+18
+14
+5107
+Magiluminescence
+26
+30
+5108
+Deerclops Trophy
+30
+30
+5109
+Deerclops Mask
+18
+18
+5110
+Deerclops Relic
+14
+14
+5111
+Treasure Bag (Deerclops)
+24
+24
+5112
+Music Box (Deerclops)
+24
+24
+5113
+Radio Thing
+26
+30
+5114
+Abigail's Flower
+26
+28
+5115
+Firestarter's Sweater
+18
+14
+5116
+Firestarter's Skirt
+18
+14
+5117
+Pew-matic Horn
+24
+24
+5118
+Weather Pain
+24
+24
+5119
+Houndius Shootius
+18
+20
+5120
+Deer Thing
+22
+14
+5121
+The Gentleman Scientist
+30
+30
+5122
+The Firestarter
+30
+30
+5123
+The Bereaved
+30
+30
+5124
+The Strongman
+30
+30
+5125
+Fart Kart
+36
+26
+5126
+Hand Of Creation
+26
+30
+5127
+Neon Moss
+14
+14
+5128
+Helium Moss
+14
+14
+5129
+Flymeal
+24
+28
+5130
+Lilith's Necklace
+10
+32
+5131
+Resplendent Dessert
+16
+30
+5132
+Stinkbug
+20
+20
+5133
+Stinkbug Cage
+14
+14
+5134
+Terraformer
+50
+18
+5135
+Venom Dart Trap
+12
+12
+5136
+Vulkelf Ears
+18
+18
+5137
+Stinkbug Blocker
+14
+14
+5138
+Ghostly Stinkbug Blocker
+14
+14
+5139
+Fishing Bobber
+14
+30
+5140
+Glowing Fishing Bobber
+14
+30
+5141
+Lava Moss Fishing Bobber
+14
+30
+5142
+Krypton Moss Fishing Bobber
+14
+30
+5143
+Xenon Moss Fishing Bobber
+14
+30
+5144
+Argon Moss Fishing Bobber
+14
+30
+5145
+Neon Moss Fishing Bobber
+14
+30
+5146
+Helium Moss Fishing Bobber
+14
+30
+5147
+Wand of Frosting
+26
+28
+5148
+Reef Bathtub
+20
+20
+5149
+Reef Bed
+28
+20
+5150
+Reef Bookcase
+20
+20
+5151
+Reef Dresser
+20
+20
+5152
+Reef Candelabra
+20
+20
+5153
+Reef Candle
+8
+18
+5154
+Reef Chair
+12
+30
+5155
+Reef Chandelier
+26
+26
+5156
+Reef Chest
+26
+22
+5157
+Reef Clock
+20
+20
+5158
+Reef Door
+14
+28
+5159
+Reef Lamp
+10
+24
+5160
+Reef Lantern
+12
+28
+5161
+Reef Piano
+20
+20
+5162
+Reef Platform
+8
+10
+5163
+Reef Sink
+20
+20
+5164
+Reef Sofa
+20
+20
+5165
+Reef Table
+26
+20
+5166
+Reef Work Bench
+28
+14
+5167
+Trapped Reef Chest
+26
+22
+5168
+Reef Toilet
+14
+14
+5169
+Balloon Bathtub
+20
+20
+5170
+Balloon Bed
+28
+20
+5171
+Balloon Bookcase
+20
+20
+5172
+Balloon Dresser
+20
+20
+5173
+Balloon Candelabra
+20
+20
+5174
+Balloon Candle
+8
+18
+5175
+Balloon Chair
+12
+30
+5176
+Balloon Chandelier
+26
+26
+5177
+Balloon Chest
+26
+22
+5178
+Balloon Clock
+20
+20
+5179
+Balloon Door
+14
+28
+5180
+Balloon Lamp
+10
+24
+5181
+Balloon Lantern
+12
+28
+5182
+Balloon Piano
+20
+20
+5183
+Balloon Platform
+8
+10
+5184
+Balloon Sink
+20
+20
+5185
+Balloon Sofa
+20
+20
+5186
+Balloon Table
+26
+20
+5187
+Balloon Work Bench
+28
+14
+5188
+Trapped Balloon Chest
+26
+22
+5189
+Balloon Toilet
+14
+14
+5190
+Ash Wood Bathtub
+20
+20
+5191
+Ash Wood Bed
+28
+20
+5192
+Ash Wood Bookcase
+20
+20
+5193
+Ash Wood Dresser
+20
+20
+5194
+Ash Wood Candelabra
+20
+20
+5195
+Ash Wood Candle
+8
+18
+5196
+Ash Wood Chair
+12
+30
+5197
+Ash Wood Chandelier
+26
+26
+5198
+Ash Wood Chest
+26
+22
+5199
+Ash Wood Clock
+20
+20
+5200
+Ash Wood Door
+14
+28
+5201
+Ash Wood Lamp
+10
+24
+5202
+Ash Wood Lantern
+12
+28
+5203
+Ash Wood Piano
+20
+20
+5204
+Ash Wood Platform
+8
+10
+5205
+Ash Wood Sink
+20
+20
+5206
+Ash Wood Sofa
+20
+20
+5207
+Ash Wood Table
+26
+20
+5208
+Ash Wood Work Bench
+28
+14
+5209
+Trapped Ash Wood Chest
+26
+22
+5210
+Ash Wood Toilet
+14
+14
+5211
+Biome Sight Potion
+14
+24
+5212
+Scarlet Macaw
+12
+12
+5213
+Scarlet Macaw Cage
+14
+14
+5214
+Ash Grass Seeds
+14
+14
+5215
+Ash Wood
+14
+14
+5216
+Ash Wood Wall
+12
+12
+5217
+Ash Wood Fence
+12
+12
+5218
+Outcast
+30
+30
+5219
+Fairy Guides
+30
+30
+5220
+A Horrible Night for Alchemy
+30
+30
+5221
+Morning Hunt
+30
+30
+5222
+Suspiciously Sparkly
+30
+30
+5223
+Requiem
+30
+30
+5224
+Cat Sword
+30
+30
+5225
+Kargoh's Summon
+30
+30
+5226
+High Pitch
+30
+30
+5227
+A Machine for Terrarians
+30
+30
+5228
+Terra Blade Chronicles
+30
+30
+5229
+Benny Warhol
+30
+30
+5230
+Lizard King
+30
+30
+5231
+My Son
+30
+30
+5232
+Duality
+30
+30
+5233
+Parsec Pals
+30
+30
+5234
+Remnants of Devotion
+30
+30
+5235
+Not So Lost In Paradise
+30
+30
+5236
+Ocular Resonance
+30
+30
+5237
+Wings of Evil
+30
+30
+5238
+Constellation
+30
+30
+5239
+Eyezorhead
+30
+30
+5240
+Dread of the Red Sea
+30
+30
+5241
+Do Not Eat the Vile Mushroom!
+30
+30
+5242
+Yuuma, The Blue Tiger
+30
+30
+5243
+Moonman & Company
+30
+30
+5244
+Sunshine of Israpony
+30
+30
+5245
+Purity
+30
+30
+5246
+Sufficiently Advanced
+30
+30
+5247
+Strange Growth
+30
+30
+5248
+Happy Little Tree
+30
+30
+5249
+Strange Dead Fellows
+30
+30
+5250
+Secrets
+30
+30
+5251
+Thunderbolt
+30
+30
+5252
+Crustography
+30
+30
+5253
+The Werewolf
+30
+30
+5254
+Blessing from the Heavens
+30
+30
+5255
+Love is in the Trash Slot
+30
+30
+5256
+Fangs
+30
+30
+5257
+Hail to the King
+30
+30
+5258
+See The World For What It Is
+30
+30
+5259
+What Lurks Below
+30
+30
+5260
+This Is Getting Out Of Hand
+30
+30
+5261
+Buddies
+30
+30
+5262
+Midnight Sun
+30
+30
+5263
+Couch Gag
+30
+30
+5264
+Silent Fish
+30
+30
+5265
+The Duke
+30
+30
+5266
+Royal Romance
+30
+30
+5267
+Bioluminescence
+30
+30
+5268
+Wildflowers
+30
+30
+5269
+Viking Voyage
+30
+30
+5270
+Bifrost
+30
+30
+5271
+Heartlands
+30
+30
+5272
+Forest Troll
+30
+30
+5273
+Aurora Borealis
+30
+30
+5274
+Lady Of The Lake
+30
+30
+5275
+Joja Cola
+22
+22
+5276
+Stardrop
+32
+32
+5277
+Spicy Pepper
+22
+22
+5278
+Pomegranate
+22
+22
+5279
+Ash Wood Helmet
+18
+18
+5280
+Ash Wood Breastplate
+18
+18
+5281
+Ash Wood Greaves
+18
+18
+5282
+Ash Wood Bow
+12
+28
+5283
+Ash Wood Hammer
+24
+28
+5284
+Ash Wood Sword
+24
+28
+5285
+Moon Globe
+18
+18
+5286
+Repaired Life Crystal
+14
+14
+5287
+Repaired Mana Crystal
+14
+14
+5288
+Terra Fart Kart
+36
+26
+5289
+Minecart Upgrade Kit
+18
+18
+5290
+Jim's Cap
+28
+20
+5291
+Echo Wall
+12
+12
+5292
+Echo Platform
+8
+10
+5293
+Mushroom Torch
+10
+12
+5294
+Hive-Five
+24
+24
+5295
+Axe of Regrowth
+24
+28
+5296
+Chlorophyte Extractinator
+26
+20
+5297
+Blue Chicken Egg
+32
+32
+5298
+Trimarang
+14
+28
+5299
+Mushroom Campfire
+12
+12
+5300
+Blue Macaw
+12
+12
+5301
+Blue Macaw Cage
+14
+14
+5302
+Bottomless Honey Bucket
+20
+20
+5303
+Honey Absorbant Sponge
+20
+20
+5304
+Ultra Absorbant Sponge
+20
+20
+5305
+Goblorc Ears
+18
+18
+5306
+Reef Block
+14
+14
+5307
+Reef Wall
+12
+12
+5308
+r/Terraria
+30
+30
+5309
+Guide to Environmental Preservation
+30
+30
+5310
+Princess Style
+30
+30
+5311
+Toucan
+12
+12
+5312
+Yellow Cockatiel
+12
+12
+5313
+Gray Cockatiel
+12
+12
+5314
+Toucan Cage
+14
+14
+5315
+Yellow Cockatiel Cage
+14
+14
+5316
+Gray Cockatiel Cage
+14
+14
+5317
+Macaw Statue
+20
+20
+5318
+Toucan Statue
+20
+20
+5319
+Cockatiel Statue
+20
+20
+5320
+Decorative Healing Potion
+20
+20
+5321
+Decorative Mana Potion
+20
+20
+5322
+Shadow Candle
+8
+18
+5323
+Guide to Peaceful Coexistence
+30
+30
+5324
+Rubblemaker (Small)
+14
+14
+5325
+Closed Void Bag
+26
+24
+5326
+Artisan Loaf
+22
+22
+5327
+TNT Barrel
+28
+14
+5328
+Chest Lock
+12
+12
+5329
+Rubblemaker (Medium)
+14
+14
+5330
+Rubblemaker (Large)
+14
+14
+5331
+Bundle of Horseshoe Balloons
+16
+24
+5332
+Spiffo Plush
+32
+32
+5333
+Glow Tulip
+32
+32
+5334
+Ocram's Razor
+22
+14
+5335
+Rod of Harmony
+20
+20
+5336
+Advanced Combat Techniques: Volume Two
+28
+28
+5337
+Vital Crystal
+28
+28
+5338
+Aegis Fruit
+28
+28
+5339
+Arcane Crystal
+28
+28
+5340
+Galaxy Pearl
+28
+28
+5341
+Gummy Worm
+28
+28
+5342
+Ambrosia
+28
+28
+5343
+Peddler's Satchel
+28
+28
+5344
+Echo Coating
+24
+24
+5345
+Echo Chamber
+22
+32
+5346
+Gas Trap
+18
+18
+5347
+Aether Monolith
+22
+32
+5348
+Shimmer Arrow
+10
+28
+5349
+Aetherium Block
+14
+14
+5350
+Faeling
+12
+12
+5351
+Faeling in a Bottle
+14
+14
+5352
+Shimmer Slime Banner
+10
+24
+5353
+Aether Torch
+10
+12
+5354
+Reflective Shades
+28
+32
+5355
+Chromatic Cloak
+26
+36
+5356
+Used Gas Trap
+18
+18
+5357
+Aether Campfire
+12
+12
+5358
+Shellphone (Home)
+20
+20
+5359
+Shellphone (Spawn)
+20
+20
+5360
+Shellphone (Ocean)
+20
+20
+5361
+Shellphone (Underworld)
+20
+20
+5362
+Music Box (Aether)
+24
+24
+5363
+Infested Spider Wall
+12
+12
+5364
+Bottomless Shimmer Bucket
+20
+20
+5365
+Cursed Blue Brick Wall
+12
+12
+5366
+Cursed Blue Slab Wall
+12
+12
+5367
+Cursed Blue Tiled Wall
+12
+12
+5368
+Cursed Pink Brick Wall
+12
+12
+5369
+Cursed Pink Slab Wall
+12
+12
+5370
+Cursed Pink Tiled Wall
+12
+12
+5371
+Cursed Green Brick Wall
+12
+12
+5372
+Cursed Green Slab Wall
+12
+12
+5373
+Cursed Green Tiled Wall
+12
+12
+5374
+Treacherous Sandstone Wall
+12
+12
+5375
+Treacherous Hardened Sand Wall
+12
+12
+5376
+Forbidden Lihzahrd Brick Wall
+12
+12
+5377
+Spelunker Flare
+12
+12
+5378
+Cursed Flare
+12
+12
+5379
+Rainbow Flare
+12
+12
+5380
+Shimmer Flare
+12
+12
+5381
+Enchanted Moondial
+18
+34
+5382
+Waffle's Iron
+30
+30
+5383
+Bouncy Boulder
+18
+18
+5384
+Life Crystal Boulder
+18
+18
+5385
+Dizzy's Rare Gecko Chester
+28
+20
+5386
+Raynbro's Hoodie
+18
+14
+5387
+Raynbro's Pants
+18
+14
+5388
+Eye of the Sun
+30
+30
+5389
+Cheesy Pizza Poster
+30
+30
+5390
+Raynbro's Hood
+28
+20
+5391
+Uncumbering Stone
+30
+30
+5392
+Yellow Solution
+10
+12
+5393
+White Solution
+10
+12
+5394
+Brown Solution
+10
+12
+5395
+Poo
+14
+14
+5396
+Poo Wall
+12
+12
+5397
+Aetherium Wall
+12
+12
+5398
+Aetherium Brick
+14
+14
+5399
+Aetherium Brick Wall
+12
+12
+5400
+The Dirtiest Block
+16
+16
+5401
+Lunar Rust Brick
+14
+14
+5402
+Dark Celestial Brick
+14
+14
+5403
+Astra Brick
+14
+14
+5404
+Cosmic Ember Brick
+14
+14
+5405
+Cryocore Brick
+14
+14
+5406
+Mercury Brick
+14
+14
+5407
+Star Royale Brick
+14
+14
+5408
+Heavenforge Brick
+14
+14
+5409
+Lunar Rust Brick Wall
+12
+12
+5410
+Dark Celestial Brick Wall
+12
+12
+5411
+Astra Brick Wall
+12
+12
+5412
+Cosmic Ember Brick Wall
+12
+12
+5413
+Cryocore Brick Wall
+12
+12
+5414
+Mercury Brick Wall
+12
+12
+5415
+Star Royale Brick Wall
+12
+12
+5416
+Heavenforge Brick Wall
+12
+12
+5417
+Ancient Blue Brick
+14
+14
+5418
+Ancient Blue Brick Wall
+12
+12
+5419
+Ancient Green Brick
+14
+14
+5420
+Ancient Green Brick Wall
+12
+12
+5421
+Ancient Pink Brick
+14
+14
+5422
+Ancient Pink Brick Wall
+12
+12
+5423
+Ancient Gold Brick
+14
+14
+5424
+Ancient Gold Brick Wall
+12
+12
+5425
+Ancient Silver Brick
+14
+14
+5426
+Ancient Silver Brick Wall
+12
+12
+5427
+Ancient Copper Brick
+14
+14
+5428
+Ancient Copper Brick Wall
+12
+12
+5429
+Ancient Cobalt Brick
+14
+14
+5430
+Ancient Cobalt Brick Wall
+12
+12
+5431
+Ancient Mythril Brick
+14
+14
+5432
+Ancient Mythril Brick Wall
+12
+12
+5433
+Ancient Obsidian Brick
+14
+14
+5434
+Ancient Obsidian Brick Wall
+12
+12
+5435
+Ancient Hellstone Brick
+14
+14
+5436
+Ancient Hellstone Brick Wall
+12
+12
+5437
+Shellphone
+20
+20
+5438
+Fertilizer
+16
+24
+5439
+Lava Moss Brick
+14
+14
+5440
+Argon Moss Brick
+14
+14
+5441
+Krypton Moss Brick
+14
+14
+5442
+Xenon Moss Brick
+14
+14
+5443
+Neon Moss Brick
+14
+14
+5444
+Helium Moss Brick
+14
+14
+5445
+Lava Moss Brick Wall
+12
+12
+5446
+Argon Moss Brick Wall
+12
+12
+5447
+Krypton Moss Brick Wall
+12
+12
+5448
+Xenon Moss Brick Wall
+12
+12
+5449
+Neon Moss Brick Wall
+12
+12
+5450
+Helium Moss Brick Wall
+12
+12
+5451
+Kwad Racer Drone
+32
+20
+5452
+FPV Goggles
+16
+24
+5453
+Guide to Critter Companionship (Inactive)
+30
+30
+5454
+Guide to Environmental Preservation (Inactive)
+30
+30
+5455
+Guide to Peaceful Coexistence (Inactive)
+30
+30
+5456
+Mushroom Staff
+26
+28
+5457
+The Beheaded's Head
+18
+14
+5458
+The Beheaded's Cuirass
+18
+14
+5459
+The Beheaded's Trousers
+18
+14
+5460
+Barrel Launcher
+56
+26
+5461
+Killing Deck
+18
+18
+5462
+Flint
+18
+18
+5463
+Barnacle Staff
+18
+20
+5464
+Mitey-Titey
+14
+14
+5465
+Ram Rune
+24
+24
+5466
+Swarm Grenade
+32
+32
+5467
+Replica Demon Altar
+14
+14
+5468
+Replica Crimson Altar
+14
+14
+5469
+Replica Shadow Orb
+14
+14
+5470
+Replica Crimson Heart
+14
+14
+5471
+Decorative Cobweb
+14
+14
+5472
+Item Flask
+14
+14
+5473
+Cobwhip
+18
+18
+5474
+Soulscourge
+18
+18
+5475
+Vasculash
+18
+18
+5476
+Starcrash
+18
+18
+5477
+Vulgar Display of Flower
+18
+18
+5478
+Electric Eel
+18
+18
+5479
+Constellation
+18
+18
+5480
+Possession
+18
+18
+5481
+Portable Kiln
+14
+14
+5482
+Alchemy Flask
+14
+14
+5483
+Queen of Bees
+30
+30
+5484
+Cow Bell
+24
+24
+5485
+Chicken Charm
+24
+24
+5486
+The Sea of Silence
+30
+30
+5487
+Heroes From Another World
+30
+30
+5488
+Crystallize
+30
+30
+5489
+Eater Of Life
+30
+30
+5490
+Brasilian Skies
+30
+30
+5491
+Winter At Varingskollen
+30
+30
+5492
+Magic Shimmer Dropper
+24
+24
+5493
+Shimmerfall Block
+14
+14
+5494
+Shimmerfall Wall
+12
+12
+5495
+Shimmer Gun
+38
+10
+5496
+Jungle Juice
+14
+24
+5497
+Pink Banner
+10
+24
+5498
+White Banner
+10
+24
+5499
+Froggy Neckband
+24
+24
+5500
+Goat's Tuft
+24
+24
+5501
+Old Companion Locket
+24
+24
+5502
+Cat Chime
+24
+24
+5503
+Dog Collar
+24
+24
+5504
+Turkey Wattle Necklace
+24
+24
+5505
+Mean Goblin's Spikes
+24
+24
+5506
+Crow's Beak
+24
+24
+5507
+Balloony Beads
+24
+24
+5508
+Grim Old Barb
+24
+24
+5509
+Vampire Pendant
+24
+24
+5510
+Slasher's Mysterious Skull
+36
+26
+5511
+Pufferfish
+20
+20
+5512
+Pufferfish Cage
+14
+14
+5513
+Puffer Shrimp
+20
+20
+5514
+Rainbow Boulder
+18
+18
+5515
+Moon Lord Torso
+18
+14
+5516
+Poo Boulder
+18
+18
+5517
+Faecorn
+32
+32
+5518
+Infused Fertilizer
+16
+24
+5519
+Axearang
+14
+28
+5520
+Lava Boulder
+18
+18
+5521
+Spider Boulder
+18
+18
+5522
+Ghoulder
+18
+18
+5523
+Friendly Boulder
+18
+18
+5524
+Chlorophyte Visor
+18
+18
+5525
+Cursed Piper Flute
+36
+26
+5526
+Flairon
+30
+10
+5527
+Of Sea and Dreams
+30
+30
+5528
+The Runic Pixie
+30
+30
+5529
+Banner of the Beast
+30
+30
+5530
+Stickman vs Terr Terr
+30
+30
+5531
+Cozy Window
+30
+30
+5532
+Demon Altar
+14
+14
+5533
+Crimson Altar
+14
+14
+5534
+Fairy Choker
+24
+24
+5535
+Pink Phaseblade
+40
+40
+5536
+Pink Phasesaber
+40
+40
+5537
+Blackened Fish
+22
+22
+5538
+Music Box (Queen Bee)
+24
+24
+5539
+Music Box (The Twins)
+24
+24
+5540
+Magic String
+24
+24
+5541
+Magic Yoyo Bag
+24
+24
+5542
+Freeze Bomb
+20
+20
+5543
+Stress Ball
+20
+20
+5544
+Cloud Platform
+8
+10
+5545
+Overgrown Living Wood Wall
+12
+12
+5546
+Natural Dirt Wall
+12
+12
+5547
+Strung Counterweight
+28
+28
+5548
+Aetherium Bathtub
+20
+20
+5549
+Aetherium Bed
+28
+20
+5550
+Aetherium Bookcase
+20
+20
+5551
+Aetherium Dresser
+20
+20
+5552
+Aetherium Candelabra
+20
+20
+5553
+Aetherium Candle
+8
+18
+5554
+Aetherium Chair
+12
+30
+5555
+Aetherium Chandelier
+26
+26
+5556
+Aetherium Chest
+26
+22
+5557
+Aetherium Clock
+20
+20
+5558
+Aetherium Door
+14
+28
+5559
+Aetherium Lamp
+10
+24
+5560
+Aetherium Lantern
+12
+28
+5561
+Aetherium Piano
+20
+20
+5562
+Aetherium Platform
+8
+10
+5563
+Aetherium Sink
+20
+20
+5564
+Aetherium Sofa
+20
+20
+5565
+Aetherium Table
+26
+20
+5566
+Aetherium Work Bench
+28
+14
+5567
+Trapped Aetherium Chest
+26
+22
+5568
+Aetherium Toilet
+14
+14
+5569
+Lava Cloud
+12
+12
+5570
+Star Cloud
+12
+12
+5571
+Rainbow Cloud
+12
+12
+5572
+Mud Ball
+12
+12
+5573
+Torch God's Flavor
+14
+24
+5574
+Lucky Clover
+24
+24
+5575
+Wilted Clover
+24
+24
+5576
+Raven Feather
+24
+24
+5577
+Pretty Mirror
+24
+24
+5578
+Music Box (King Slime)
+24
+24
+5579
+Music Box (Alt Queen Bee)
+24
+24
+5580
+Music Box (Lunatic Cultist)
+24
+24
+5581
+Music Box (Skeletron Prime)
+24
+24
+5582
+Music Box (The Destroyer)
+24
+24
+5583
+Chicken Bones' Visor
+18
+14
+5584
+Chicken Bones' Vest
+18
+14
+5585
+Chicken Bones' Pants
+18
+14
+5586
+Chicken Bones' Wings
+24
+8
+5587
+Chicken Bones' Robe
+26
+30
+5588
+Prospector Helmet
+18
+18
+5589
+Prospector Shirt
+18
+18
+5590
+Prospector Pants
+18
+18
+5591
+Captain Hat
+18
+18
+5592
+Captain Vest
+18
+18
+5593
+Captain Pants
+18
+18
+5594
+Power Bomb
+8
+28
+5595
+Sticky Power Bomb
+8
+28
+5596
+Welding Mask
+24
+24
+5597
+Amulet of the Night
+36
+26
+5598
+CRT Monolith
+22
+32
+5599
+Retro Monolith
+22
+32
+5600
+Blue Roller Skates
+36
+26
+5601
+Fallen Star Bathtub
+20
+20
+5602
+Fallen Star Bed
+28
+20
+5603
+Fallen Star Bookcase
+20
+20
+5604
+Fallen Star Dresser
+20
+20
+5605
+Fallen Star Candelabra
+20
+20
+5606
+Fallen Star Candle
+8
+18
+5607
+Fallen Star Chair
+12
+30
+5608
+Fallen Star Chandelier
+26
+26
+5609
+Fallen Star Chest
+26
+22
+5610
+Fallen Star Clock
+20
+20
+5611
+Fallen Star Door
+14
+28
+5612
+Fallen Star Lamp
+10
+24
+5613
+Fallen Star Lantern
+12
+28
+5614
+Fallen Star Piano
+20
+20
+5615
+Fallen Star Platform
+8
+10
+5616
+Fallen Star Sink
+20
+20
+5617
+Fallen Star Sofa
+20
+20
+5618
+Fallen Star Table
+26
+20
+5619
+Fallen Star Work Bench
+28
+14
+5620
+Trapped Fallen Star Chest
+26
+22
+5621
+Fallen Star Toilet
+14
+14
+5622
+Fallen Star Block
+14
+14
+5623
+Fallen Star Wall
+12
+12
+5624
+Chippy's Helmet
+18
+14
+5625
+Chippy's Chestplate
+18
+14
+5626
+Chippy's Greaves
+18
+14
+5627
+Chippy's Cloak
+24
+8
+5628
+Chippy's Headband
+26
+30
+5629
+Acorn Slingshot
+20
+20
+5630
+r/Terraria 2023
+30
+30
+5631
+Bould and Bash
+30
+30
+5632
+Dark Forebodings
+30
+30
+5633
+Oktober
+30
+30
+5634
+It's Scragglin' Time
+30
+30
+5635
+Kaguya
+30
+30
+5636
+Prost
+30
+30
+5637
+Music Box (Eater of Worlds)
+24
+24
+5638
+Music Box (Torch God)
+24
+24
+5639
+Music Box (Alt Torch God)
+24
+24
+5640
+Green Roller Skates
+36
+26
+5641
+Classic Roller Skates
+36
+26
+5642
+Party Roller Skates
+36
+26
+5643
+Rainbow Glowstick
+12
+12
+5644
+Scrying Orb
+20
+20
+5645
+Rock Candy
+22
+22
+5646
+Blue Bikini Top
+18
+18
+5647
+Blue Bikini Bottom
+18
+18
+5648
+Red Swimsuit
+18
+18
+5649
+Green Swimshorts
+18
+18
+5650
+Gray Swimshorts
+18
+18
+5651
+Orca Banner
+10
+24
+5652
+Underworld Pylon
+14
+14
+5653
+Aether Pylon
+14
+14
+5654
+Friendly Rainbow Boulder
+18
+18
+5655
+Film Projector
+22
+32
+5656
+Heroicis' Hat
+18
+14
+5657
+Heroicis' Coat
+18
+14
+5658
+Heroicis' Pants
+18
+14
+5659
+Heroicis' Wings
+24
+8
+5660
+Hallowed Crown
+18
+18
+5661
+Heroicis' Wings (Inactive)
+24
+8
+5662
+Enchanted Pixie Dust
+36
+26
+5663
+Cattiva
+26
+28
+5664
+Foxparks
+26
+28
+5665
+Chillet
+18
+18
+5666
+Chillet Ignis
+18
+18
+5667
+Digtoise
+20
+20
+5669
+True Copper Shortsword
+24
+24
+5670
+Rainbow Phaseblade
+40
+40
+5671
+Rainbow Phasesaber
+40
+40
+5672
+Librarian Skeleton Banner
+10
+24
+5673
+Water Bolt Mimic Banner
+10
+24
+5674
+Dull Red Team Block
+14
+14
+5675
+Dull Green Team Block
+14
+14
+5676
+Dull Blue Team Block
+14
+14
+5677
+Dull Yellow Team Block
+14
+14
+5678
+Dull Pink Team Block
+14
+14
+5679
+Dull White Team Block
+14
+14
+5680
+Lilac Dusk Hairclip
+18
+14
+5681
+Lilac Dusk Dress
+18
+14
+5682
+Lilac Dusk Skirt
+18
+14
+5683
+Kazzymodus' Hood
+18
+14
+5684
+Kazzymodus' Chestpiece
+18
+14
+5685
+Kazzymodus' Leggings
+18
+14
+5686
+Kazzymodus' Wings
+24
+8
+5687
+Slime Spear
+32
+32
+5688
+Slime Whip
+18
+18
+5689
+Feywood Bathtub
+20
+20
+5690
+Feywood Bed
+28
+20
+5691
+Feywood Bookcase
+20
+20
+5692
+Feywood Dresser
+20
+20
+5693
+Feywood Candelabra
+20
+20
+5694
+Feywood Candle
+8
+18
+5695
+Feywood Chair
+12
+30
+5696
+Feywood Chandelier
+26
+26
+5697
+Feywood Chest
+26
+22
+5698
+Feywood Clock
+20
+20
+5699
+Feywood Door
+14
+28
+5700
+Feywood Lamp
+10
+24
+5701
+Feywood Lantern
+12
+28
+5702
+Feywood Piano
+20
+20
+5703
+Feywood Platform
+8
+10
+5704
+Feywood Sink
+20
+20
+5705
+Feywood Sofa
+20
+20
+5706
+Feywood Table
+26
+20
+5707
+Feywood Work Bench
+28
+14
+5708
+Trapped Feywood Chest
+26
+22
+5709
+Feywood Toilet
+14
+14
+5710
+Feywood
+14
+14
+5711
+Feywood Wall
+12
+12
+5712
+Hallowed Bathtub
+20
+20
+5713
+Hallowed Bed
+28
+20
+5714
+Hallowed Bookcase
+20
+20
+5715
+Hallowed Dresser
+20
+20
+5716
+Hallowed Candelabra
+20
+20
+5717
+Hallowed Candle
+8
+18
+5718
+Hallowed Chair
+12
+30
+5719
+Hallowed Chandelier
+26
+26
+5720
+Fancy Hallowed Chest
+26
+22
+5721
+Hallowed Clock
+20
+20
+5722
+Hallowed Door
+14
+28
+5723
+Hallowed Lamp
+10
+24
+5724
+Hallowed Lantern
+12
+28
+5725
+Hallowed Piano
+20
+20
+5726
+Hallowed Platform
+8
+10
+5727
+Hallowed Sink
+20
+20
+5728
+Hallowed Sofa
+20
+20
+5729
+Hallowed Table
+26
+20
+5730
+Hallowed Work Bench
+28
+14
+5731
+Trapped Fancy Hallowed Chest
+26
+22
+5732
+Hallowed Toilet
+14
+14
+5733
+Hallowed Brick
+14
+14
+5734
+Hallowed Brick Wall
+12
+12
+5735
+Pal Metal Chestplate
+18
+14
+5736
+Pal Metal Leggings
+18
+14
+5737
+Chippy's Cloak (Inactive)
+24
+8
+5738
+Wall Racer Car
+18
+18
+5739
+Gothic Bathtub
+20
+20
+5740
+Gothic Bed
+28
+20
+5741
+Gothic Dresser
+20
+20
+5742
+Gothic Candelabra
+20
+20
+5743
+Gothic Candle
+8
+18
+5744
+Gothic Chandelier
+26
+26
+5745
+Gothic Chest
+26
+22
+5746
+Gothic Clock
+20
+20
+5747
+Gothic Door
+14
+28
+5748
+Gothic Lamp
+10
+24
+5749
+Gothic Lantern
+12
+28
+5750
+Gothic Piano
+20
+20
+5751
+Gothic Platform
+8
+10
+5752
+Gothic Sink
+20
+20
+5753
+Gothic Sofa
+20
+20
+5754
+Trapped Gothic Chest
+26
+22
+5755
+Gothic Toilet
+14
+14
+5756
+Demonite Bathtub
+20
+20
+5757
+Demonite Bed
+28
+20
+5758
+Demonite Bookcase
+20
+20
+5759
+Demonite Candelabra
+20
+20
+5760
+Demonite Candle
+8
+18
+5761
+Demonite Chair
+12
+30
+5762
+Demonite Chandelier
+26
+26
+5763
+Demonite Chest
+26
+22
+5764
+Demonite Clock
+20
+20
+5765
+Demonite Door
+14
+28
+5766
+Demonite Dresser
+20
+20
+5767
+Demonite Lamp
+10
+24
+5768
+Demonite Lantern
+12
+28
+5769
+Demonite Piano
+20
+20
+5770
+Demonite Platform
+8
+10
+5771
+Demonite Sink
+20
+20
+5772
+Demonite Sofa
+20
+20
+5773
+Demonite Table
+26
+20
+5774
+Demonite Toilet
+14
+14
+5775
+Demonite Work Bench
+28
+14
+5776
+Trapped Demonite Chest
+26
+22
+5777
+Crimtane Bathtub
+20
+20
+5778
+Crimtane Bed
+28
+20
+5779
+Crimtane Bookcase
+20
+20
+5780
+Crimtane Candelabra
+20
+20
+5781
+Crimtane Candle
+8
+18
+5782
+Crimtane Chair
+12
+30
+5783
+Crimtane Chandelier
+26
+26
+5784
+Crimtane Chest
+26
+22
+5785
+Crimtane Clock
+20
+20
+5786
+Crimtane Door
+14
+28
+5787
+Crimtane Dresser
+20
+20
+5788
+Crimtane Lamp
+10
+24
+5789
+Crimtane Lantern
+12
+28
+5790
+Crimtane Piano
+20
+20
+5791
+Crimtane Platform
+8
+10
+5792
+Crimtane Sink
+20
+20
+5793
+Crimtane Sofa
+20
+20
+5794
+Crimtane Table
+26
+20
+5795
+Crimtane Toilet
+14
+14
+5796
+Crimtane Work Bench
+28
+14
+5797
+Trapped Crimtane Chest
+26
+22
+5798
+Snow Bathtub
+20
+20
+5799
+Snow Bed
+28
+20
+5800
+Snow Bookcase
+20
+20
+5801
+Snow Candelabra
+20
+20
+5802
+Snow Candle
+8
+18
+5803
+Snow Chair
+12
+30
+5804
+Snow Chandelier
+26
+26
+5805
+Snow Chest
+26
+22
+5806
+Snow Clock
+20
+20
+5807
+Snow Door
+14
+28
+5808
+Snow Dresser
+20
+20
+5809
+Snow Lamp
+10
+24
+5810
+Snow Lantern
+12
+28
+5811
+Snow Piano
+20
+20
+5812
+Snow Platform
+8
+10
+5813
+Snow Sink
+20
+20
+5814
+Snow Sofa
+20
+20
+5815
+Snow Table
+26
+20
+5816
+Snow Toilet
+14
+14
+5817
+Snow Work Bench
+28
+14
+5818
+Trapped Snow Chest
+26
+22
+5819
+Flinx Fur Bathtub
+20
+20
+5820
+Flinx Fur Bed
+28
+20
+5821
+Flinx Fur Bookcase
+20
+20
+5822
+Flinx Fur Candelabra
+20
+20
+5823
+Flinx Fur Candle
+8
+18
+5824
+Flinx Fur Chair
+12
+30
+5825
+Flinx Fur Chandelier
+26
+26
+5826
+Flinx Fur Chest
+26
+22
+5827
+Flinx Fur Clock
+20
+20
+5828
+Flinx Fur Door
+14
+28
+5829
+Flinx Fur Dresser
+20
+20
+5830
+Flinx Fur Lamp
+10
+24
+5831
+Flinx Fur Lantern
+12
+28
+5832
+Flinx Fur Piano
+20
+20
+5833
+Flinx Fur Platform
+8
+10
+5834
+Flinx Fur Sink
+20
+20
+5835
+Flinx Fur Sofa
+20
+20
+5836
+Flinx Fur Table
+26
+20
+5837
+Flinx Fur Toilet
+14
+14
+5838
+Flinx Fur Work Bench
+28
+14
+5839
+Trapped Flinx Fur Chest
+26
+22
+5840
+Pine Bathtub
+20
+20
+5841
+Pine Bed
+28
+20
+5842
+Pine Bookcase
+20
+20
+5843
+Pine Candelabra
+20
+20
+5844
+Pine Candle
+8
+18
+5845
+Pine Chandelier
+26
+26
+5846
+Pine Chest
+26
+22
+5847
+Pine Clock
+20
+20
+5848
+Pine Dresser
+20
+20
+5849
+Pine Lamp
+10
+24
+5850
+Pine Lantern
+12
+28
+5851
+Pine Piano
+20
+20
+5852
+Pine Platform
+8
+10
+5853
+Pine Sink
+20
+20
+5854
+Pine Sofa
+20
+20
+5855
+Pine Toilet
+14
+14
+5856
+Pine Work Bench
+28
+14
+5857
+Trapped Pine Chest
+26
+22
+5858
+Easter Bathtub
+20
+20
+5859
+Easter Bed
+28
+20
+5860
+Easter Bookcase
+20
+20
+5861
+Easter Candelabra
+20
+20
+5862
+Easter Candle
+8
+18
+5863
+Easter Chair
+12
+30
+5864
+Easter Chandelier
+26
+26
+5865
+Easter Chest
+26
+22
+5866
+Easter Clock
+20
+20
+5867
+Easter Door
+14
+28
+5868
+Easter Dresser
+20
+20
+5869
+Easter Lamp
+10
+24
+5870
+Easter Lantern
+12
+28
+5871
+Easter Piano
+20
+20
+5872
+Easter Platform
+8
+10
+5873
+Easter Sink
+20
+20
+5874
+Easter Sofa
+20
+20
+5875
+Easter Table
+26
+20
+5876
+Easter Toilet
+14
+14
+5877
+Easter Work Bench
+28
+14
+5878
+Trapped Easter Chest
+26
+22
+5879
+Stone Bathtub
+20
+20
+5880
+Stone Bed
+28
+20
+5881
+Stone Bookcase
+20
+20
+5882
+Stone Candelabra
+20
+20
+5883
+Stone Candle
+8
+18
+5884
+Stone Chair
+12
+30
+5885
+Stone Chandelier
+26
+26
+5886
+Stone Chest
+26
+22
+5887
+Stone Clock
+20
+20
+5888
+Stone Dresser
+20
+20
+5889
+Stone Lamp
+10
+24
+5890
+Stone Lantern
+12
+28
+5891
+Stone Piano
+20
+20
+5892
+Stone Sink
+20
+20
+5893
+Stone Sofa
+20
+20
+5894
+Stone Table
+26
+20
+5895
+Stone Toilet
+14
+14
+5896
+Stone Work Bench
+28
+14
+5897
+Trapped Stone Chest
+26
+22
+5898
+Jellyfish Bathtub
+20
+20
+5899
+Jellyfish Bed
+28
+20
+5900
+Jellyfish Bookcase
+20
+20
+5901
+Jellyfish Candelabra
+20
+20
+5902
+Jellyfish Candle
+8
+18
+5903
+Jellyfish Chair
+12
+30
+5904
+Jellyfish Chandelier
+26
+26
+5905
+Jellyfish Chest
+26
+22
+5906
+Jellyfish Clock
+20
+20
+5907
+Jellyfish Door
+14
+28
+5908
+Jellyfish Dresser
+20
+20
+5909
+Jellyfish Lamp
+10
+24
+5910
+Jellyfish Lantern
+12
+28
+5911
+Jellyfish Piano
+20
+20
+5912
+Jellyfish Platform
+8
+10
+5913
+Jellyfish Sink
+20
+20
+5914
+Jellyfish Sofa
+20
+20
+5915
+Jellyfish Table
+26
+20
+5916
+Jellyfish Toilet
+14
+14
+5917
+Jellyfish Work Bench
+28
+14
+5918
+Trapped Jellyfish Chest
+26
+22
+5919
+Pine Tree Wall
+12
+12
+5920
+Easter Block
+14
+14
+5921
+Easter Wall
+12
+12
+5922
+Gothic Brick
+14
+14
+5923
+Gothic Brick Wall
+12
+12
+5924
+Flinx Fur Block
+14
+14
+5925
+Flinx Fur Wall
+12
+12
+5926
+Jellyfish Block
+14
+14
+5927
+Jellyfish Wall
+12
+12
+5928
+Toybreaker Brick
+14
+14
+5929
+Remix
+30
+30
+5930
+Pine Wood
+14
+14
+5931
+Pine Wood Wall
+12
+12
+5932
+Harpy Bathtub
+20
+20
+5933
+Harpy Bed
+28
+20
+5934
+Harpy Bookcase
+20
+20
+5935
+Harpy Candelabra
+20
+20
+5936
+Harpy Candle
+8
+18
+5937
+Harpy Chair
+12
+30
+5938
+Harpy Chandelier
+26
+26
+5939
+Harpy Chest
+26
+22
+5940
+Harpy Clock
+20
+20
+5941
+Harpy Door
+14
+28
+5942
+Harpy Dresser
+20
+20
+5943
+Harpy Lamp
+10
+24
+5944
+Harpy Lantern
+12
+28
+5945
+Harpy Piano
+20
+20
+5946
+Harpy Platform
+8
+10
+5947
+Harpy Sink
+20
+20
+5948
+Harpy Sofa
+20
+20
+5949
+Harpy Table
+26
+20
+5950
+Harpy Toilet
+14
+14
+5951
+Harpy Work Bench
+28
+14
+5952
+Trapped Harpy Chest
+26
+22
+5953
+Harpy Block
+14
+14
+5954
+Harpy Wall
+12
+12
+5955
+Cloud Bathtub
+20
+20
+5956
+Cloud Bed
+28
+20
+5957
+Cloud Bookcase
+20
+20
+5958
+Cloud Candelabra
+20
+20
+5959
+Cloud Candle
+8
+18
+5960
+Cloud Chair
+12
+30
+5961
+Cloud Chandelier
+26
+26
+5962
+Cloud Chest
+26
+22
+5963
+Cloud Clock
+20
+20
+5964
+Cloud Door
+14
+28
+5965
+Cloud Dresser
+20
+20
+5966
+Cloud Lamp
+10
+24
+5967
+Cloud Lantern
+12
+28
+5968
+Cloud Piano
+20
+20
+5969
+Cloud Sink
+20
+20
+5970
+Cloud Sofa
+20
+20
+5971
+Cloud Table
+26
+20
+5972
+Cloud Toilet
+14
+14
+5973
+Cloud Work Bench
+28
+14
+5974
+Trapped Cloud Chest
+26
+22
+5975
+Duskware Bathtub
+20
+20
+5976
+Duskware Bed
+28
+20
+5977
+Duskware Bookcase
+20
+20
+5978
+Duskware Candelabra
+20
+20
+5979
+Duskware Candle
+8
+18
+5980
+Duskware Chair
+12
+30
+5981
+Duskware Chandelier
+26
+26
+5982
+Duskware Chest
+26
+22
+5983
+Duskware Clock
+20
+20
+5984
+Duskware Door
+14
+28
+5985
+Duskware Dresser
+20
+20
+5986
+Duskware Lamp
+10
+24
+5987
+Duskware Lantern
+12
+28
+5988
+Duskware Piano
+20
+20
+5989
+Duskware Platform
+8
+10
+5990
+Duskware Sink
+20
+20
+5991
+Duskware Sofa
+20
+20
+5992
+Duskware Table
+26
+20
+5993
+Duskware Toilet
+14
+14
+5994
+Duskware Work Bench
+28
+14
+5995
+Trapped Duskware Chest
+26
+22
+5996
+Moonplate Block
+14
+14
+5997
+Crescent Wall
+12
+12
+5998
+Librarian Bathtub
+20
+20
+5999
+Librarian Bed
+28
+20
+6000
+Librarian Bookcase
+20
+20
+6001
+Librarian Candelabra
+20
+20
+6002
+Librarian Candle
+8
+18
+6003
+Librarian Chair
+12
+30
+6004
+Librarian Chandelier
+26
+26
+6005
+Librarian Chest
+26
+22
+6006
+Librarian Clock
+20
+20
+6007
+Librarian Door
+14
+28
+6008
+Librarian Dresser
+20
+20
+6009
+Librarian Lamp
+10
+24
+6010
+Librarian Lantern
+12
+28
+6011
+Librarian Piano
+20
+20
+6012
+Librarian Platform
+8
+10
+6013
+Librarian Sink
+20
+20
+6014
+Librarian Sofa
+20
+20
+6015
+Librarian Table
+26
+20
+6016
+Librarian Toilet
+14
+14
+6017
+Librarian Work Bench
+28
+14
+6018
+Trapped Librarian Chest
+26
+22
+6019
+Librarian Block
+14
+14
+6020
+Librarian Wall
+12
+12
+6021
+Spike Bathtub
+20
+20
+6022
+Spike Bed
+28
+20
+6023
+Spike Bookcase
+20
+20
+6024
+Spike Candelabra
+20
+20
+6025
+Spike Candle
+8
+18
+6026
+Spike Chair
+12
+30
+6027
+Spike Chandelier
+26
+26
+6028
+Spike Chest
+26
+22
+6029
+Spike Clock
+20
+20
+6030
+Spike Door
+14
+28
+6031
+Spike Dresser
+20
+20
+6032
+Spike Lamp
+10
+24
+6033
+Spike Lantern
+12
+28
+6034
+Spike Piano
+20
+20
+6035
+Spike Platform
+8
+10
+6036
+Spike Sink
+20
+20
+6037
+Spike Sofa
+20
+20
+6038
+Spike Table
+26
+20
+6039
+Spike Toilet
+14
+14
+6040
+Spike Work Bench
+28
+14
+6041
+Trapped Spike Chest
+26
+22
+6042
+Spike Block
+14
+14
+6043
+Spike Wall
+12
+12
+6044
+Office Bathtub
+20
+20
+6045
+Office Bed
+28
+20
+6046
+Office Bookcase
+20
+20
+6047
+Office Candelabra
+20
+20
+6048
+Office Candle
+8
+18
+6049
+Office Chair
+12
+30
+6050
+Office Chandelier
+26
+26
+6051
+Office Chest
+26
+22
+6052
+Office Clock
+20
+20
+6053
+Office Door
+14
+28
+6054
+Office Dresser
+20
+20
+6055
+Office Lamp
+10
+24
+6056
+Office Lantern
+12
+28
+6057
+Office Piano
+20
+20
+6058
+Office Platform
+8
+10
+6059
+Office Sink
+20
+20
+6060
+Office Sofa
+20
+20
+6061
+Office Table
+26
+20
+6062
+Office Toilet
+14
+14
+6063
+Office Work Bench
+28
+14
+6064
+Trapped Office Chest
+26
+22
+6065
+Office Block
+14
+14
+6066
+Office Wall
+12
+12
+6067
+Forbidden Bathtub
+20
+20
+6068
+Forbidden Bed
+28
+20
+6069
+Forbidden Bookcase
+20
+20
+6070
+Forbidden Candelabra
+20
+20
+6071
+Forbidden Candle
+8
+18
+6072
+Forbidden Chair
+12
+30
+6073
+Forbidden Chandelier
+26
+26
+6074
+Forbidden Chest
+26
+22
+6075
+Forbidden Clock
+20
+20
+6076
+Forbidden Door
+14
+28
+6077
+Forbidden Dresser
+20
+20
+6078
+Forbidden Lamp
+10
+24
+6079
+Forbidden Lantern
+12
+28
+6080
+Forbidden Piano
+20
+20
+6081
+Forbidden Platform
+8
+10
+6082
+Forbidden Sink
+20
+20
+6083
+Forbidden Sofa
+20
+20
+6084
+Forbidden Table
+26
+20
+6085
+Forbidden Toilet
+14
+14
+6086
+Forbidden Work Bench
+28
+14
+6087
+Trapped Forbidden Chest
+26
+22
+6088
+Forbidden Block
+14
+14
+6089
+Forbidden Wall
+12
+12
+6090
+Aquarium Bathtub
+20
+20
+6091
+Aquarium Bed
+28
+20
+6092
+Aquarium Bookcase
+20
+20
+6093
+Aquarium Candelabra
+20
+20
+6094
+Aquarium Candle
+8
+18
+6095
+Aquarium Chair
+12
+30
+6096
+Aquarium Chandelier
+26
+26
+6097
+Aquarium Clock
+20
+20
+6098
+Aquarium Door
+14
+28
+6099
+Aquarium Dresser
+20
+20
+6100
+Aquarium Lamp
+10
+24
+6101
+Aquarium Lantern
+12
+28
+6102
+Aquarium Piano
+20
+20
+6103
+Aquarium Platform
+8
+10
+6104
+Aquarium Sink
+20
+20
+6105
+Aquarium Sofa
+20
+20
+6106
+Aquarium Table
+26
+20
+6107
+Aquarium Toilet
+14
+14
+6108
+Aquarium Work Bench
+28
+14
+6109
+Aquarium Block
+14
+14
+6110
+Aquarium Wall
+12
+12
+6111
+Boulder Bathtub
+20
+20
+6112
+Boulder Bed
+28
+20
+6113
+Boulder Bookcase
+20
+20
+6114
+Boulder Candelabra
+20
+20
+6115
+Boulder Candle
+8
+18
+6116
+Boulder Chair
+12
+30
+6117
+Boulder Chandelier
+26
+26
+6118
+Boulder Chest
+26
+22
+6119
+Boulder Clock
+20
+20
+6120
+Boulder Door
+14
+28
+6121
+Boulder Dresser
+20
+20
+6122
+Boulder Lamp
+10
+24
+6123
+Boulder Lantern
+12
+28
+6124
+Boulder Piano
+20
+20
+6125
+Boulder Platform
+8
+10
+6126
+Boulder Sink
+20
+20
+6127
+Boulder Sofa
+20
+20
+6128
+Boulder Table
+26
+20
+6129
+Boulder Toilet
+14
+14
+6130
+Boulder Work Bench
+28
+14
+6131
+Trapped Boulder Chest
+26
+22
+6132
+Boulder Block
+14
+14
+6133
+Boulder Wall
+12
+12
+6134
+Sharp Spike Block
+14
+14
+6135
+Demon Altar
+0
+0
+6136
+Crimson Altar
+0
+0
+6137
+Luna's Runic Pixie Hood
+18
+14
+6138
+Luna's Runic Pixie Shirt
+18
+14
+6139
+Luna's Runic Pixie Pants
+18
+14
+6140
+Luna's Runic Pixie Wings
+24
+8
+6141
+Luna's Runic Pixie Cloak
+24
+8
+6142
+Huge Dragon Egg
+12
+12
+6143
+0
+0
+6144
+Music Box (Skeletron)
+24
+24

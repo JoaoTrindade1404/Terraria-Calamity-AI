@@ -1,0 +1,358 @@
+An example of average hover text. The yellow highlighted item is the "tooltip" as labeled on this wiki.
+Tooltips
+are bits of "hover text" displayed when
+hovering over items or
+selecting them in the
+inventory
+.
+The complete text shown for an item usually contains the item's statistics.
+An added bit of text also appears on many items, which is what is referred to on this wiki as the item's "tooltip" (they are referred to this way in
+Terraria
+'s
+game code as well). They usually describe the item further, often in fun or humorous ways.
+The statistics portion of the hover text may contain any of the following:
+Type
+Damage
+Critical strike chance
+Use time
+Knockback
+Mana usage
+Pickaxe power
+,
+axe power
+,
+hammer power
+,
+fishing power
+,
+bait power
+Health healed
+Defense
+Set bonus (when a full
+armor
+set is worn)
+Modifier
+effects
+Bonus effects
+Modifier effects, if applicable, always appear at the bottom of the tooltip, colored green (for good effects) or red (for negative effects).
+Contents
+1
+Item type
+2
+Slot type
+3
+List of tooltips
+4
+History
+5
+Footnotes
+Item type
+[
+edit
+]
+Below is a chart of what will appear at the top of the hover text depending on the item type (
+weapons
+show no type indication):
+Type
+Indication
+Can be placed
+Found on
+blocks
+,
+walls
+, and
+furniture
+. Indicates the item is able to be
+placed
+.
+Consumable
+Found on most
+consumable ranged weapons
+and
+critters
+when caught. Indicates the item will be "consumed" upon use.
+Material
+Found on
+crafting materials
+. Indicates this item is used in the crafting recipe of another.
+Equipable
+Found on
+armor
+,
+accessories
+,
+pets
+,
+light pets
+, and
+mounts
+. Indicates said item can be equipped in its respective slot in the Equipment Inventory.
+Ammo
+Found on items used by other items as
+ammunition
+, like
+Gel
+,
+arrows
+,
+Wire
+, and
+bait
+items. Indicates this item can be placed in the ammo slots of the player's inventory.
+Vanity Item
+Appears on
+vanity items
+. Indicates that the item will not provide any stat boosts when equipped as armor.
+Right Click to open
+[
+1
+]
+Indicates the item is a
+grab bag
+. Appears on
+Treasure Bags
+,
+Presents
+, and
+Goodie Bags
+, etc. Note does not apply to the
+Console version
+and
+Mobile version
+. They have separate controls.
+Nearby players get a bonus against:
+<enemy name(s)>
+Appears exclusively on
+enemy banners
+. Indicates that the banner will give a damage boost against that enemy when the player is in range of it.
+Slot type
+[
+edit
+]
+The following may additionally be displayed depending on the type or state of the item's inventory slot:
+Message
+Indication
+Marked as favorite
+Quick trash, stacking, and selling will be blocked
+Indicates the item is favorited.
+Equipped in social slot
+No stats will be gained
+When any item is used in the social slots.
+List of tooltips
+[
+edit
+]
+Below is a listing of all tooltips.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.0.4
+:
+Fixed a couple of tooltip typos.
+Fixed some consistency issues with
+Ninja gear
+tooltips.
+Updated
+Invisibility Potion
+'s tooltip.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+Footnotes
+[
+edit
+]
+↑
+Will appear as "Right Click" no matter what key "Interact" is set to.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

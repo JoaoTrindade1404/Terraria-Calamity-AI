@@ -1,0 +1,547 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Meteorite (biome)
+.
+This article is about the biome. For the ore, see
+Meteorite
+.
+A
+Meteorite biome
+is a
+mini-biome
+formed when a meteor crashes in the world. This event always occurs off-screen, leaving a crater lined with
+Meteorite
+ore for players to find somewhere in the world. A meteor event can only be triggered once the player has defeated the
+Eater of Worlds
+or the
+Brain of Cthulhu
+for the first time (see the exact conditions
+below
+). Players are alerted of a meteor crash via a
+status message
+:
+"
+A meteorite has landed!
+"
+Meteorite biomes spawn
+Meteor Heads
+, a unique enemy type, which fly toward the player and follow them as they move, passing through all
+blocks
+that they come across. The spawning of Meteor Heads cannot be prevented as long as the area is considered a Meteorite biome, even with several
+NPCs
+nearby. However, the
+Space
+layer can override the Meteorite biome, and
+Harpies
+will spawn instead. If the player is in a Meteorite biome but also near the Space border, both Harpies and Meteor Heads can spawn.
+A Meteorite biome requires at least 75 blocks of Meteorite (about 10% of an average Meteorite site). So, mining away most of the Meteorite removes the Meteorite biome and stops Meteor Heads from spawning.
+Contents
+1
+Contents
+2
+Conditions
+2.1
+First crash
+2.2
+Subsequent crashes
+2.3
+Details
+3
+Notes
+4
+Tips
+5
+Trivia
+6
+Gallery
+7
+History
+8
+References
+Contents
+[
+edit
+]
+Characters
+Meteor Head
+Unique Drops
+From terrain:
+Meteorite
+From
+Meteor Heads
+:
+Meteorite
+The Sea of Silence
+Music
+Eerie
+Eerie (Otherworldly)
+Conditions
+[
+edit
+]
+First crash
+[
+edit
+]
+A Meteorite crash site is guaranteed to spawn after the
+Eater of Worlds
+or
+Brain of Cthulhu
+is defeated for the first time.
+[
+1
+]
+If the boss is defeated between
+midnight
+and dawn (12:00 AM – 4:30 AM), then the meteor crashes immediately. Otherwise, it will crash at the next midnight (12:00 AM).
+Subsequent crashes
+[
+edit
+]
+Once the Eater of Worlds or Brain of Cthulhu has been defeated for the first time in the world, meteors start randomly crashing on their own. There is a
+1/50 (2%)
+chance each midnight (12:00 AM) for a meteor to fall.
+Additionally, subsequent defeats of the Eater of Worlds or Brain of Cthulhu have a
+1/2 (50%)
+to spawn a Meteorite biome each time.
+[
+1
+]
+Again, the crash site is generated immediately if the boss is defeated between midnight and dawn (and the
+1/2 (50%)
+chance succeeds). Defeating the boss repeatedly during this time may therefore cause multiple meteor crashes in the same night.
+Defeating the boss between dawn and midnight (4:30 AM – 12:00 AM) schedules a meteor crash for the following midnight (provided the
+1/2 (50%)
+chance succeeds). Defeating the boss repeatedly during this time therefore increases the chance of a meteor falling at midnight, but still only
+one
+meteor can fall at midnight.
+For example, defeating the boss once during the day has a
+1/2 (50%)
+chance to schedule a meteor crash, whereas defeating it twice increases the chance to
+3/4 (75%)
+, defeating it three times increases the chance to
+7/8 (87.5%)
+, and so on.
+Details
+[
+edit
+]
+When a Meteorite biome is going to be spawned, the game will first check the amount of
+Meteorite
+blocks in the world: A meteor will not fall if there are already too many blocks of Meteorite placed above
+0
+ft
+. The limits are different depending on
+world size
+:
+[
+2
+]
+Small worlds: 401 blocks
+Medium worlds: 610 blocks
+Large worlds: 801 blocks
+Meteorite blocks below the surface are ignored and do not count towards this limit.
+The horizontal coordinates of the Meteorite biome is randomly chosen between 150 tiles away from the left true
+world border
+and 150 tiles away from the right true world border. However, it cannot be around the world
+spawn point
+(exact width is 16% of the world width, or 672
+(small worlds)
+/ 1024
+(medium worlds)
+/ 1344
+(large worlds)
+tiles).
+[
+a
+]
+The vertical coordinates is determined by solid tiles at the horizontal coordinate: the search begins at 70% altitude
+(see
+Space § Notes
+)
+and goes down to find the first unactuated solid tile (
+Planter Boxes
+are eligible, but not
+platforms
+). Then, the game checks a 30×30-tile area
+[
+b
+]
+around the chosen location. There has to be at least 600 solid blocks within the area for the location to be considered valid. Additionally, in this check:
+Each
+Sunplate
+or
+Cloud Block
+counts as -100 solid blocks. Thus,
+Floating Islands
+are unlikely to be struck by a meteor.
+Each tile with any
+liquid
+counts as -1 solid block. Thus, meteors are less likely to crash in the
+Jungle
+or
+Ocean
+.
+After finding enough solid blocks, if any of the following conditions are met, this location will
+not
+be considered valid.
+[
+3
+]
+The location is within 35 tiles horizontally and vertically of any of the following:
+Placed
+Chests
+of any type,
+Mannequins
+,
+Womannequins
+, and
+Hat Racks
+(even if they do not contain/display any items)
+Fallen Logs
+, placed
+Dungeon Bricks
+,
+Lihzahrd Bricks
+, and
+pylons
+of any type
+Enemies
+,
+NPCs
+, and
+critters
+The location is on-screen for any player.
+The location is within 50 tiles of any of the four true world borders.
+If the location is considered invalid, the process above is repeated for 21000
+(small worlds)
+/ 32000
+(medium worlds)
+/ 42000
+(large worlds)
+times at most.
+Notes
+[
+edit
+]
+Meteor
+background sprite
+The background will show an animated falling meteor shortly before the impact site is generated in the world. Note that this is just a visual effect instead of an accurate representation of where the Meteorite crash site will actually be created in the world: The meteor may appear to fall to the right side of the world, but it might have landed on the left side instead.
+The meteor will only be displayed if the Eater of Worlds or Brain of Cthulhu was defeated between dusk (7:30 PM) and 11:40 PM, or if the meteor is falling due to the random chance each night. It will always start falling in the background at 11:40 PM.
+[
+4
+]
+Even if circumstances would prevent meteor landings (i.e., no new Meteorite biome would actually be generated), the background meteor will always appear when the conditions are fulfilled.
+Meteors can only spawn when there are at least one player in the world. This means that meteors will not randomly spawn in
+multiplayer
+servers
+when no players are online.
+When a Meteorite biome is generated, tiles near the center of the meteor are directly removed and do not trigger effects triggered upon breaking tiles; the rest of tiles are normally destroyed and can trigger these effects.
+[
+5
+]
+For example, if a meteor lands on a row of
+altars
+, only altars far from the center of the meteor are considered destroyed.
+If the world is in
+Hardmode
+, altars destroyed in this way do allow the
+Hardmode ores
+to be generated and
+mechanical bosses
+and
+Pirate Invasions
+to spawn naturally.
+If a straight opening without solid blocks exists at chosen location, a meteor can even crash into
+The Underworld
+.
+Tips
+[
+edit
+]
+For tips on defending against Meteor Heads, see
+Meteor Head § Tips
+.
+Proper equipment, such as a tool with high
+mining speed
+(the fastest pickaxe capable of mining Meteorite available
+pre-Hardmode
+is the
+Bone Pickaxe
+;
+reforged
+to Light for an even higher speed) and protection against the
+Burning
+debuff (e.g. with an
+Obsidian Skull
+) will greatly facilitate efficient mining of the Meteorite.
+Mining Potions
+, the
+Ancient Chisel
+, and the
+Slice of Cake
+, etc. can further increase mining speed.
+Since meteors cannot fall if there are
+too many
+Meteorite blocks placed above 0
+ft in the world, it is possible to completely prevent meteor strikes by placing a sufficient number of Meteorite blocks anywhere above 0
+ft.
+There are certain areas in the world a player may wish to protect from meteor crashes, such as player-built structures, the
+Ocean
+, the entrances to the
+Underground Jungle
+, the
+Underground Desert
+,
+chasms
+, or
+Living Trees
+. An easy way to protect these areas is by placing down a
+Chest
+near those areas. The Chest will protect everything within 35 tiles horizontally and vertically. Alternatively, adding a few
+Cloud
+or
+Sunplate Blocks
+will also protect an area.
+If a Meteorite crash site cannot be located on the surface, it might have crashed into a Living Tree or a chasm in
+The Corruption
+/
+Crimson
+.
+Trivia
+[
+edit
+]
+The music of Meteorite biomes is overridden by the theme music of
+The Corruption
+,
+The Crimson
+,
+Glowing Mushroom biomes
+, and
+Space
+when crashed there.
+While a
+player
+,
+Ghost
+, and the death screen can block a meteor from spawning at a location if the landing spot is within sight, the spawning of the meteor can actually be seen using
+Golf Balls
+to move the camera.
+Meteorites in a landing site will also be
+painted
+if the blocks the Meteorites replaced were painted.
+Gallery
+[
+edit
+]
+It is possible for a meteor to crash into a Living Tree.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Meteors now avoid Demon/Crimson
+Altars
+.
+Fixed Meteorites not fully syncing in multiplayer when landing.
+Fixed Meteorites not clearing slopes, paints and coatings when generated.
+Desktop 1.4.0.4
+:
+Removed the condition that at least one
+Shadow Orb
+or
+Crimson Heart
+must have been smashed in the world in order for meteors to spawn randomly at midnight. The only condition remaining for this now is that the
+Eater of Worlds
+or
+Brain of Cthulhu
+has been defeated at least once in the world.
+Fixed an issue where meteors would be unable to spawn if the entire top of the world was covered with
+platforms
+.
+Desktop 1.4.0.2
+:
+Meteors no longer fall until after the Eater of Worlds or Brain of Cthulhu has been defeated.
+Defeating the boss for the first time now guarantees a meteor crash.
+Smashing a Shadow Orb or Crimson Heart no longer has a stacking
+1/2 (50%)
+chance of spawning a meteor the following midnight (or immediately, if smashed between midnight and dawn). Instead, this effect is now triggered by subsequent defeats of the Eater of Worlds or Brain of Cthulhu.
+Desktop 1.4.0.1
+:
+Added meteor-falling animation in the background at night before a meteor falls.
+Meteors will no longer land on the
+Dungeon
+or
+Jungle Temple
+.
+Requires 75
+Meteorites
+instead of 50 to become a biome.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+:
+Lava Bats
+no longer spawn in Meteorite biomes during Hardmode.
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS 1.04
+: Music changed to new
+The Underworld
+music added to
+Desktop 1.3.0.1
+.
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DoDeathEvents()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+dropMeteor()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+dropMeteor()
+in
+Terraria.WorldGen.cs
+and
+meteor()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+HandleMeteorFall()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+meteor()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+For example, in a small world the 336 tiles to the right and left of the world's spawn point are protected from meteor crashes.
+↑
+From
+(x−15, y−15)
+to
+(x+14, y+14)
+View or edit this template
+Biomes
+and Structures
+Surface Layers
+Pure biomes
+Forest
+Space
+Desert
+Ocean
+Snow
+Jungle
+Glowing Mushroom
+Evil biome
+The Corruption
+The Crimson
+The Hallow
+Underground Layers
+Pure biomes
+Underground
+Cavern
+Dungeon
+Ice
+Underground Desert
+(Desktop, Console and Mobile versions)
+Underground Jungle
+Underground Mushroom
+Underground Corruption
+Underground Crimson
+Underground Hallow
+The Underworld
+Mini-Biomes
+The Aether
+(Desktop, Console and Mobile versions)
+Bee Hive
+Granite Cave
+(Desktop, Console and Mobile versions)
+Graveyard
+(Desktop, Console and Mobile versions)
+Jungle Temple
+Marble Cave
+(Desktop, Console and Mobile versions)
+Meteorite
+Oasis
+(Desktop, Console and Mobile versions)
+Spider Nest
+Structures and
+Other Biomes
+Chasm
+Enchanted Sword Shrine
+(Desktop, Console and Mobile versions)
+Floating Island
+Jungle Shrine
+Living Tree
+Living Mahogany Tree
+(Desktop, Console and Mobile versions)
+Pyramid
+Ruined House
+Underground Cabin

@@ -1,0 +1,311 @@
+Velocity
+is a hidden statistic that defines the travel speed of a
+projectile
+. It is not to be confused with
+use time
+, which is the delay between subsequent uses of an item (e.g. "Fast", "Average", "Slow"). The higher the weapon's velocity, the faster the projectile travels, and the less the player will need to lead shots ahead of a moving target. This is an advantage that may prove very useful when fighting fast-moving enemies or when attacking from a long distance.
+The velocity of a projectile is usually expressed as the number of pixels that it moves forward on its trajectory every tick.
+[
+1
+]
+For instance, a velocity value of 1 means that the projectile moves by 1 pixel every tick. As there are 16 pixels in 1 tile and 60 ticks in 1 second, this is equivalent to a speed of 3.75 tiles/second (
+5 mph
+on the
+Stopwatch
+).
+Contents
+1
+extraUpdates
+1.1
+Effective Velocity
+1.2
+Velocity Multiplier
+1.3
+Internal equation
+2
+Tips
+3
+Footnotes
+extraUpdates
+[
+edit
+]
+A special hidden velocity multiplier, internally known as
+extraUpdates
+, applies to certain select projectiles. It determines how many times the projectile moves by its listed velocity in each tick.
+These multipliers are not displayed in-game, but are displayed on Terraria Wiki in one of two ways: Effective Velocity (for weapons with built-in projectiles), or "Velocity Multiplier" (for
+ammo
+items).
+Effective Velocity
+[
+edit
+]
+For weapons with a specific associated projectile, the multiplier effect is automatically calculated and displayed as Effective Velocity.
+Velocity Multiplier
+[
+edit
+]
+For
+ammo
+items, the multiplier is displayed alone as Velocity Multiplier.
+To determine the total Effective Velocity of a weapon firing a particular type of ammo, add the weapon and ammo velocities together, then multiply the result by the Velocity Multiplier.
+Example: Firing
+Jester's Arrows
+from a
+Platinum Bow
+:
+Platinum Bow's velocity = 6.6
+Jester's Arrow's velocity = 0.5
+Jester's Arrow's Velocity Multiplier = 2
+(6.6 + 0.5) * 2 =
+14.2
+The total effective velocity when firing a Jester's Arrow from a Platinum Bow is
+14.2
+.
+Internal equation
+[
+edit
+]
+"extraUpdates" counts from zero, which indicates no multiplier (the value for most projectiles). 1 extraUpdate means a ×2 multiplier, 2 means a ×3 multiplier, etc.
+As a general rule, extraUpdates are applied last in the formula determining the projectile's velocity, after the sum of projectile and weapon velocity:
+totalEffectiveVelocity = (weaponVelocity + projectileVelocity) * (projectileExtraUpdates + 1)
+For example, a
+Chlorophyte Shotbow
+with a velocity of 11.5, shooting
+Wooden Arrows
+with a velocity of 3, results in arrows traveling at a velocity of 14.5 (
+(11.5 + 3) * (0 + 1)
+). A Chlorophyte Shotbow shooting
+Jester's Arrows
+with a velocity of 0.5 will instead have a total of 12, until the arrow's extraUpdates are calculated into the formula (1 in this case) doubling the effective velocity to 24 (
+(11.5 + 0.5) * (1 + 1)
+).
+The
+Magic Quiver
+sets the "extraUpdates" value of
+arrows
+with a value of less than
+1
+to
+1
+, which essentially doubles arrow speed (if the original "extraUpdates" value was
+0
+, like in most cases), but does not affect arrows like the
+Venom Arrow
+, which have an "extraUpdates" value of
+1
+or greater.
+For beam weapons such as the
+Shadowbeam Staff
+, "extraUpdates" will also determine the length of the beam. The length in this case is calculated by multiplying projectile velocity by the extraUpdates multiplier.
+Tips
+[
+edit
+]
+Weapons that use
+arrows
+generally have lower velocities than
+bullet
+-firing weapons.
+Certain ranged
+modifiers
+can affect a weapon's velocity.
+Some weapons (often magic weapons) do not have a consistent velocity.
+The
+Demon Scythe
+fires a projectile that gradually increases in velocity.
+The
+Death Sickle
+'s projectile is the opposite of the Demon Scythe – firing a projectile with exponentially decreasing velocity until it stops in place before disappearing.
+The
+Magical Harp
+'s note projectiles increase in velocity depending on the distance between the player and the cursor, though its maximum velocity is still very low.
+Magic weapons that fire projectiles
+cannot
+have their velocity modified.
+Melee speed bonuses increase the velocity of melee weapons that fire projectiles, such as
+boomerangs
+.
+Velocity modifiers on a Flamethrower will increase its range.
+Most projectiles significantly decrease in velocity when entering
+liquids
+such as
+water
+. Some projectiles, especially flame-related ones, are immediately destroyed upon entering a body of water. Many projectiles only last a certain amount of time, meaning that liquids reduce a weapon's effective range, and projectiles affected by gravity will follow a heavier arc.
+Footnotes
+[
+edit
+]
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

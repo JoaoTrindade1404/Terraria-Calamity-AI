@@ -1,0 +1,423 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Naturally generated
+The content described on this page is only generated naturally and therefore cannot be collected, crafted, or placed by players.
+Unbreakable Wall
+Statistics
+Type
+Wall
+Internal
+Wall ID
+:
+350
+The
+Unbreakable Wall
+is a type of
+background wall
+that cannot be broken or
+Block Swapped
+with other walls.
+[
+1
+]
+[
+2
+]
+Blocks
+placed in front of Unbreakable Walls are also rendered unbreakable, un-swappable, immune to explosions,
+[
+3
+]
+and unable to be
+sloped
+with hammers.
+[
+4
+]
+Wires
+and
+Actuators
+in front of Unbreakable Walls cannot be edited,
+[
+5
+]
+and neither the
+Rod of Discord
+nor the
+Rod of Harmony
+can teleport the player across a gap containing Unbreakable Walls.
+[
+6
+]
+It has no associated item, and only spawns naturally in worlds generated with
+Dual Dungeons
+included in its
+secret world seeds
+. In these worlds, the
+evil biome
+,
+Jungle
+,
+Dungeon
+, and
+Hallowed
+layers are surrounded by painted Unbreakable Walls to prevent breaking in. The Unbreakable Wall determines the required bosses for conversion through its painted color. Once one of these bosses is defeated, the matching painted Unbreakable Walls will convert to the designated wall type for the block that is on it.
+Contents
+1
+Types
+1.1
+Converted Walls
+2
+Notes
+3
+Tips
+4
+History
+5
+References
+Types
+[
+edit
+]
+Boss
+Paint
+Eye of Cthulhu
+No Paint
+Deep Lime Paint
+Internal
+Item ID
+: 1088
+Eater of Worlds
+Brain of Cthulhu
+No Paint
+Red Paint
+Internal
+Item ID
+: 1073
+Deep Lime Paint
+Internal
+Item ID
+: 1088
+Deep Green Paint
+Internal
+Item ID
+: 1089
+Queen Bee
+No Paint
+Red Paint
+Internal
+Item ID
+: 1073
+Orange Paint
+Internal
+Item ID
+: 1074
+Deep Lime Paint
+Internal
+Item ID
+: 1088
+Deep Green Paint
+Internal
+Item ID
+: 1089
+Deep Teal Paint
+Internal
+Item ID
+: 1090
+Skeletron
+No Paint
+Red Paint
+Internal
+Item ID
+: 1073
+Orange Paint
+Internal
+Item ID
+: 1074
+Yellow Paint
+Internal
+Item ID
+: 1075
+Deep Lime Paint
+Internal
+Item ID
+: 1088
+Deep Green Paint
+Internal
+Item ID
+: 1089
+Deep Teal Paint
+Internal
+Item ID
+: 1090
+Deep Cyan Paint
+Internal
+Item ID
+: 1091
+Queen Slime
+The Twins
+The Destroyer
+Skeletron Prime
+No Paint
+Red Paint
+Internal
+Item ID
+: 1073
+Orange Paint
+Internal
+Item ID
+: 1074
+Yellow Paint
+Internal
+Item ID
+: 1075
+Lime Paint
+Internal
+Item ID
+: 1076
+Deep Lime Paint
+Internal
+Item ID
+: 1088
+Deep Green Paint
+Internal
+Item ID
+: 1089
+Deep Teal Paint
+Internal
+Item ID
+: 1090
+Deep Cyan Paint
+Internal
+Item ID
+: 1091
+Deep Sky Blue Paint
+Internal
+Item ID
+: 1092
+Converted Walls
+[
+edit
+]
+Block
+Wall
+Mud Block
+Jungle Wall
+(unsafe version)
+Jungle grass
+Internal
+Tile ID
+: 60
+Jungle Wall
+(unsafe version)
+Hive
+Hive Wall
+(unsafe version)
+Ice Block
+Ice Wall
+(unsafe version)
+Sandstone Block
+Treacherous Sandstone Wall
+Ebonstone Block
+Ebonstone Wall
+(unsafe version)
+Crimstone Block
+Crimstone Wall
+(unsafe version)
+Pearlstone Block
+Pearlstone Wall
+(unsafe version)
+Gray Brick
+Stone Wall
+(unsafe version)
+Red Brick
+Red Brick Wall
+Blue Brick
+Cursed Blue Brick Wall
+Green Brick
+Cursed Green Brick Wall
+Pink Brick
+Cursed Pink Brick Wall
+Lihzahrd Brick
+Forbidden Lihzahrd Brick Wall
+Everything Else
+Wall Removed
+Notes
+[
+edit
+]
+Conversion conditions for Unbreakable Walls can only be fulfilled in worlds generated with Dual Dungeons included in its secret world seeds.
+Unbreakable walls with
+Illuminant Coating
+and or
+Echo Coating
+on it do not affect what bosses are required for conversion, but will apply the coating to the converted wall.
+If a boss is already marked as defeated for the world, the corresponding painted Unbreakable Walls will not get converted on world load or if the boss is killed again.
+Tips
+[
+edit
+]
+Unbreakable Walls do not prevent submerging in
+Shimmer
+to fall through blocks in front of them.
+Unbreakable Walls do not prevent tiles in front of them from being
+converted
+.
+Unbreakable Walls behind and on the supporting blocks of breakable objects will prevent them from being destroyed until the Unbreakable Wall's associated boss is defeated.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Introduced.
+Console version
+Console 1.4.5
+: Introduced.
+Nintendo Switch version
+Switch 1.4.5
+: Introduced.
+Mobile version
+Mobile 1.4.5
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+CanPlayerSmashWall()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+PlaceThing_ValidWallForReplacement()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+CanExplodeTile()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+CanPoundTile()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+CanDoWireStuffHere()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+ItemCheck_UseTeleportRod()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Unobtainable items
+Unobtainable
+Luminite
+Axes
+Chainsaws
+Hammers
+Treasure Bags
+Lunatic Cultist
+Ogre
+Dark Mage
+Enemy banners
+Blue Cultist Fighter
+Poisonous Spore
+Severed Hand
+White Cultist Archer
+White Cultist Caster
+White Cultist Fighter
+Others
+Apple Pie Slice
+Skull Bow
+The Imploder
+Unbreakable Wall
+Present (furniture)
+(
+)
+Unimplemented (
+)
+Boring Bow
+Etherian Javelin
+First Fractal
+Goblin Bomber Cap
+Goblin Mask
+Kobold Dynamite Backpack
+Ogre Mask (unobtainable)
+Phasic Warp Ejector
+Removed
+Biome Key Molds
+(
+(Desktop, Console and Mobile versions)
+)
+Golden Seaweed
+Icemourne
+Mysterious Package
+Scythe
+Shiny Black Slab
+Soul Scythe
+Other Removed
+Entities (
+)
+Chinese New Year
+Firecracker
+Mythical set
+Mythical Wyvern
+Red Envelope
+St. Patrick's Day
+Pot o' Gold
+Rainbow Piece
+Others
+Ocram Mask
+Heart Shrine
+Jungle Sanctum

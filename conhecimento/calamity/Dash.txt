@@ -1,0 +1,406 @@
+Dashing
+is an ability which allows the player to quickly travel a moderate distance when double-tapping the
+◀ Left
+or
+▶ Right
+keys (or by using a hotkey if the
+Dash Double Tap Override
+control
+is set), though some items may require a dedicated hotkey to be pressed in order for the player to perform the item's dash. Dashing increases the player's horizontal or vertical momentum, which can be used to evade enemy attacks, quickly reach
+sprinting
+speed, or accelerate to higher speeds on
+mounts
+with normally low acceleration.
+The Calamity Mod adds various equipment that allow the player to dash or affect how they dash in certain ways.
+If the
+Default Dash
+configuration option
+is enabled, the player can also perform a very short dash without requiring any items or equipment. This dash will be replaced with other available dashes granted by items or equipment.
+Contents
+1
+Dash Types
+2
+Dashes
+2.1
+Default Dash
+2.2
+Accessories
+2.3
+Armor
+2.4
+Weapons
+3
+Dash-affecting Equipment
+3.1
+Accessories
+3.2
+Armor
+4
+Notes
+5
+See also
+Dash Types
+[
+edit
+]
+There are several distinct categories of dashes, differentiated from each other by their effect upon hitting an enemy:
+Dash - This dash has no special effects upon hitting an enemy, the player will simply take damage like normal. Example:
+Tabi
+.
+Ram - This dash allows the player to dash through enemies, dealing damage to the enemy and granting
+i-frames
+to the player to allow them to pass through the enemy without taking any damage themselves. Example:
+Solar Flare armor
+.
+Bonk - This dash allows the player to dash into enemies, colliding with them, causing the player's dash to be cut short and causing them to bounce backwards slightly. The enemy will take damage, while the player is granted i-frames and thus will not take damage. Example:
+Shield of Cthulhu
+.
+Unique - Dashes that do not fit within the above categories.
+Dashes
+[
+edit
+]
+Default Dash
+[
+edit
+]
+Name
+Dash Type
+Dash distance
+Notes
+Default Dash
+Dash — Double-tap
+Short
+(~3-4 tiles)
+Granted to the player by default.
+Overridden by all other dashes.
+Can be enabled or disabled with the
+Default Dash
+configuration option
+.
+Accessories
+[
+edit
+]
+Item
+Dash Type
+Dash distance
+Notes
+Asgard's Valor
+Ram — Double-tap
+Medium
+(~18 tiles)
+Hitting enemies with the dash deals 200 melee damage.
+Grants the player 12
+immunity frames
+for each enemy hit by the dash.
+Asgardian Aegis
+Ram — Double-tap
+Long
+(~28 tiles)
+Hitting enemies with the dash deals 1000 melee damage, creates an explosion for additional 1000 typeless damage, and inflicts them with the
+God Slayer Inferno
+debuff
+.
+Grants the player 12 immunity frames for each enemy hit by the dash.
+Blunder Booster
+Unique — Hotkey
+Long
+(~30 tiles)
+The player can dash diagonally upwards when the
+Booster Key
+is pressed, which consumes 25% of their maximum stealth and has a 1 second cooldown.
+While dashing, the player leaves behind a trail of damaging red lightning bolts.
+Counter Scarf
+Dash — Double-tap
+Medium
+(~14 tiles)
+While dashing, the player can
+dodge
+attacks, which has a 30 second cooldown.
+The player can still dash even during the cooldown.
+Deep Diver
+Ram — Double-tap
+Short
+(~9 tiles)
+Can be used to dash in rapid succession.
+Hitting enemies with the dash deals 35 melee damage.
+Grants the player 16 immunity frames for each enemy hit by the dash.
+Elysian Aegis
+Ram — Double-tap
+Long
+(~28 tiles)
+Hitting enemies with the dash deals 500 melee damage, creates an explosion for additional 500 typeless damage, and inflicts them with the
+Holy Flames
+debuff.
+Grants the player 12 immunity frames for each enemy hit by the dash.
+Evasion Scarf
+Dash — Double-tap
+Medium
+(~17 tiles)
+While dashing, the player can dodge attacks, which has a 30 second cooldown.
+The player can still dash even during the cooldown.
+Ornate Shield
+Ram — Double-tap
+Medium
+(~15 tiles)
+Hitting enemies with the dash deals 50 melee damage and inflicts them with the
+Frostbite
+debuff.
+Grants the player 12 immunity frames for each enemy hit by the dash.
+Plagued Fuel Pack
+Unique — Hotkey
+Medium
+(~15 tiles)
+The player can dash diagonally upwards when the
+Booster Key
+is pressed, which consumes 25% of their maximum stealth and has a 1 second cooldown.
+While dashing, the player leaves behind a trail of damaging plague clouds.
+Shield of the High Ruler
+Bonk — Double-tap
+Medium
+(~19 tiles)
+The player rebounds when they hit an enemy while dashing, dealing 30 damage to said enemy and granting the player 12 immunity frames.
+Successful bounces reduce the delay of the dash by a half.
+Statis' Ninja Belt
+Dash — Double-tap
+Medium
+(~24 tiles)
+n/a
+Statis' Void Sash
+Dash — Double-tap
+Long
+(~38 tiles)
+While dashing, the player releases homing cosmic scythes behind them.
+Armor
+[
+edit
+]
+Armor
+Dash Type
+Dash distance
+Notes
+God Slayer armor
+Unique — Hotkey
+Very Long
+(~110 tiles)
+The player can dash in 8 directions when the
+God Slayer Dash
+key is pressed and while any movement keys are held, which has a 45 second cooldown.
+Hitting enemies with the dash deals 3000 damage and inflicts them with the
+God Slayer Inferno
+debuff.
+While dashing, the player is invulnerable and immune to most debuffs.
+Plaguebringer armor
+Ram — Double-tap
+Medium
+(~23 tiles)
+While dashing, the player leaves behind a trail of green particles.
+Hitting enemies with the dash deals 50 summon damage.
+Grants the player 12 immunity frames for each enemy hit by the dash.
+Weapons
+[
+edit
+]
+Item
+Dash Type
+Dash distance
+Notes
+Exoblade
+Bonk — Hotkey
+Very Long
+(~65 tiles)
+The player rebounds when they hit an enemy while dashing, causing several beam slashes to form and hit the enemy for additional damage, which has a 1 second cooldown.
+Speed Blaster
+Dash — Hotkey
+Long
+(~36 tiles)
+This dash can only be activated while the player is moving, which has a 5 second cooldown.
+After dashing, the weapon's fire rate increases by 15% and paintball shots are fired with 50% faster base velocity and have greatly less inaccuracy, deceleration, and gravity for 5 seconds.
+Stygian Shield
+Ram — Hotkey
+Long
+(~45 tiles)
+Dashes are disabled while the weapon is in use, though the player can dash if the weapon is not used for 1.5 seconds.
+Holding left click charges up a dash, indicated by a white arrow.
+While dashing, the player is granted 21 immunity frames and damaging enemies upon contact.
+The distance of the dash and the damage the dash deals linearly increase for how long the dash is charged for.
+Dash-affecting Equipment
+[
+edit
+]
+Accessories
+[
+edit
+]
+Item
+Effect
+Giant Shell
+Reduces dash velocity by 10%.
+If the player gets hit, their dash penalty is removed.
+Giant Tortoise Shell
+Reduces dash velocity by 10%.
+If the player gets hit, their dash penalty is removed.
+Leviathan Ambergris
+Increases dash velocity by 20%.
+Reduces dash cooldown by 33% after a short delay.
+While dashing, the player emits a seawater trail behind them.
+Dashing into enemies causes a small eruption of water particles that deals damage and heavy knockback, inflicting them with the
+Riptide
+and
+Wet
+debuffs.
+Old Duke's Scales
+Increases dash velocity and length by 25%.
+Using any dash consumes 20% stamina.
+If the player is exhausted, their dash velocity is reduced by 50%.
+Slagsplitter Pauldron
+While dashing, the player is granted 10%
+damage reduction
+and emits flaming sparks behind them.
+Dashing into enemies deals 67 or 170 typeless damage and causes an explosion, which deals an additional 50% typeless damage and inflicts them with the
+Armor Crunch
+and
+Hellfire
+debuffs.
+Armor
+[
+edit
+]
+Armor
+Effect
+Reaver Visage
+(Set bonus)
+Reduces the cooldown of dashes by 33%.
+Notes
+[
+edit
+]
+If the player has the
+Ball and Chain
+favorited in their inventory, it will disable any dashes activated by double-tapping the
+◀ Left
+or
+▶ Right
+keys.
+However, this does not apply to the dashes activated by using dedicated hotkeys, such as the
+Plagued Fuel Pack
+and its
+upgrade
+.
+See also
+[
+edit
+]
+Dash
+on the Vanilla Wiki.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

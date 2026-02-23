@@ -1,0 +1,908 @@
+Damage reduction (DR)
+is a stat that decreases damage received by the player or other NPCs based on a percentage. This is different from
+defense
+, which decreases damage by flat values. Each percentage point of DR is additive, incrementing a total value that the damage then gets decreased by.
+Contents
+1
+Player Damage Reduction
+1.1
+Vanilla changes
+1.2
+List of Damage Reduction Boosts
+1.2.1
+Armor and accessories
+1.2.2
+Buffs and debuffs
+1.3
+Alternative Damage Reduction
+1.3.1
+Player Sources
+1.3.2
+Non-Player Sources
+1.3.3
+Calculation
+2
+Enemy Damage Reduction
+2.1
+List of NPCs with Damage Reduction
+2.1.1
+Calamity NPCs
+2.1.2
+Vanilla NPCs
+2.2
+Unbreakable Damage Reduction
+2.2.1
+List of NPCs with unbreakable damage reduction
+2.3
+Reactive Damage Reduction
+3
+Trivia
+4
+See also
+Player Damage Reduction
+[
+edit
+]
+Vanilla changes
+[
+edit
+]
+The Calamity Mod
+adjusts
+the effective percentage of this stat for the player with a diminishing scale, with all DR reducing effects (such as
+Armor Crunch
+) being calculated after it has been scaled. NPC DR is not affected by this diminishing scaling.
+The scaling formula is:
+1 -
+1
+⁄
+(1 + dr)
+For example, if the player has 25% DR, it will be scaled to
+1 -
+1
+⁄
+(1 + 0.25)
+= 0.2, or 20% DR.
+Certain vanilla accessory
+modifiers
+have been
+changed
+to additionally grant damage reduction:
+Armored now grants 1.5% damage reduction
+Warding now grants 1% damage reduction
+Additionally, wearing a full set of Platinum armor now grants 10% damage reduction.
+List of Damage Reduction Boosts
+[
+edit
+]
+Armor and accessories
+[
+edit
+]
+Item
+Damage Reduction
+Notes
+The Community
++1.25% to 5%
+Depending on bosses killed
+Unholy Tonic
++4%
+While in the Corruption
+Vicious Tonic
++4%
+While in the Crimson
+Baroclaw
++5%
+Giant Tortoise Shell
++5%
+Disappears after taking damage for 3 seconds
+Profaned Soul Crystal
++5%
+At night or when submerged in water or honey
+Shattered Community
++5%
+Victide Breastplate
++5%
++10%
+When submerged in liquid
+Fearmonger Plate Mail
++8%
+Bloody Worm Scarf
++10%
+Old Duke's Scales
++10%
+While not exhausted
+Slagsplitter Pauldron
++10%
+When dashing
+The Sponge
++10%
+When the barrier is active
+Tarragon Breastplate
++10%
+Wulfrum armor
++10%
+When transformed
+Gem Tech armor
++12%
+While the pink gem is active
+Reaver Helm
++15%
+Rampart of Deities
++25%
+When below 50% health
+Buffs and debuffs
+[
+edit
+]
+Item
+Damage Reduction
+Phantomic Shield
++5%
+Regeneraga
++5%
+Afflicted
++7%
+Chi
++8%
+Encased
++10%
+Grax Boost
++10%
+Corruption Effigy
+-5%
+Irradiated
+-10%
+Vulnerability Hex
+-10%
+Crumbling
+-30%
+Armor Crunch
+-50%
+Alternative Damage Reduction
+[
+edit
+]
+Alternative damage reduction
+(
+Alternative DR
+or
+ADR
+) is a hidden player statistic separate from normal damage reduction. It directly modifies damage taken, and is affected differently by the scaling formula. The following tables show a list of damage reductions that are
+additive
+of each other, including sources inflicted to the player and external sources such as enemy debuffs.
+Player Sources
+[
+edit
+]
+Source
+Damage Reduction
+Contact
+Projectile
+Notes
+Abyssal Diving Suit
+0-15%
+When damage taken is above 50 while the Abyssal Diving Suit Plates buff is active.
+Reduces by 3% as more hits are taken, up to three times where the plates are broken and DR reduces to 0%.
+Onyx Excavator Key
+10%
+When moving over half of the mount's top speed while mounted.
+Tundra Leash
+Snow armor
+10%
+Only reduces damage taken from ice-based attacks.
+Trinket of Chi
+4%
+After not being previously struck for 5 seconds.
+The Evolution
+15%
+When struck by a projectile that has been previously reflected.
+Fearmonger armor
+15%
+During the
+Pumpkin Moon
+or
+Frost Moon
+while no
+bosses
+are alive.
+Shield of the High Ruler
+15%
+When struck by a projectile that faces the player.
+Aquatic Heart
+20%
+While the Ice Shield buff is active.
+Phantomic Artifact
+20%
+When struck with the Phantomic Bulwark active.
+Permafrost's Concoction
+30%
+While the Encased buff is active.
+Effect has a 3-minute cooldown.
+Auric Tesla Royal Helm
+Set bonus
+50%
+While the
+Tarragon Cloak
+set bonus buff is active.
+Effect has a 30-second cooldown.
+Tarragon Helm
+Set bonus
+Auric Tesla Royal Helm
+Set bonus
+50%
+While the
+Blood Frenzy
+set bonus buff is active.
+Effect has a 30-second cooldown.
+Bloodflare Ram Mask
+Set bonus
+The Bee
+50%
+When at full health with a 10-second cooldown.
+Flesh Totem
+50%
+Effect has a 20-second cooldown.
+Daedalus Helm
+Set bonus
+50%
+When reflecting a projectile.
+Lion Heart
+50%
+When the energy shell is active while the weapon is held.
+The Transformer
+50%
+Only reduces damage taken from electrical attacks and enemy bullets.
+A list of attacks can be seen
+here
+.
+Adrenaline Meter
+50-65%
+When taking damage while the meter is full.
+Each of Adrenaline's permanent power-ups increases value by 5%, to a maximum of 65%.
+Corruption Effigy
+-5%
+While the player is in range.
+Vulnerability Hex
+-10%
+While the player is inflicted with this debuff.
+Irradiated
+-10%
+While the player is inflicted with this debuff.
+Non-Player Sources
+[
+edit
+]
+Source
+Damage Reduction
+Contact
+Projectile
+Notes
+Profaned Weakness
+45%
+While enemies are inflicted with this debuff.
+Temporal Sadness
+50%
+While enemies are inflicted with this debuff.
+Calculation
+[
+edit
+]
+After the total damage reduction is calculated, several effects may take place that will modify this stat:
+If the player is inflicted with
+Armor Crunch
+, the final value is multiplied by 0.5.
+If the player is inflicted with
+Crumbling
+, the final value is multiplied by 0.55.
+If the player has normal DR stat, the final value is multiplied by
+(1 - DR)
+. The DR stat used is calculated
+after
+being accounted for regular DR scaling.
+After
+all
+calculations, the final value is scaled using the same formula as the normal DR stat:
+1 -
+1
+⁄
+(1 + dr)
+For example, if a player receives
+200
+contact damage from an enemy inflicted by Temporal Sadness while under the effects of Armor Crunch, Bloody Worm Scarf, Corruption Effigy, and Endurance Potion.
+First, all sources of contact damage reduction are added, including Temporal Sadness and Corruption Effigy, totaling
+50% - 5%
+= 45%.
+Next, the value is multiplied by Armor Crunch's multiplier, totaling
+45% * 0.5
+= 22.5%.
+Then, the normal DR from Bloody Worm Scarf, Corruption Effigy, and Endurance Potion is accounted. The player's unscaled normal DR is
+7% + 10% - 5%
+= 12%, and final normal DR is
+(1 - 1 / (1 + 0.12)) * 100%
+=
+10.71%
+.
+After that, the alternative DR is reduced based on the normal DR, becoming
+22.5% * (1 - 0.10714)
+= 20.09%.
+Finally, the alternative DR goes through scaling and results in a final alternative DR of
+(1 - 1 / (1 + 0.2009)) * 100%
+=
+16.73%
+.
+In the end, the player will take
+200 * (1 - 0.1071) * (1 - 0.1673)
+=
+148
+damage.
+Enemy Damage Reduction
+[
+edit
+]
+Unlike player damage reduction, enemy damage reduction is a stat not available in vanilla, but rather added by the Calamity Mod to various NPCs including vanilla ones. Similar to the player, the enemy DR is calculated after defense.
+Certain
+debuffs
+can reduce
+enemy
+damage reduction:
+Crumbling
+has a damage reduction multiplier of 0.92x.
+Armor Crunch
+has a damage reduction multiplier of 0.85x.
+Absorber Affliction
+has a damage reduction multiplier of 0.8x.
+Marked for Death
+has a damage reduction multiplier of 0.5x.
+Certain enemies such as enraged Supreme Witch, Calamitas and the
+Dungeon Guardian
+have a 99.9999% damage reduction, effectively taking 1/1,000,000 of the original damage dealt.
+List of NPCs with Damage Reduction
+[
+edit
+]
+Calamity NPCs
+[
+edit
+]
+Image
+NPC
+DR
+Astrum Deus Head
+20%
+Astrum Deus Body
+25%
+Astrum Deus Tail
+40%
+Stellar Culex
+15%
+Nuclear Terror
+30%
+Guardian Commander
+30%
+Guardian Defender
+40%
+Guardian Healer
+20%
+Soul Seeker
+(Supreme)
+25%
+Colossal Squid
+5%
+Dragonfolly
+10%
+Acid Eel
+5% (Tier 3)
+Atlas
+15%
+Blinded Angler
+20%
+Flak Crab
+20% (Tier 3)
+Cryogen
+30% (Phase 1)
+27% (Phase 2)
+21% (Phase 3)
+12% (Phase 4)
+0% (Phase 5 and 6)
+Cryogen's Shield
+40%
+Sightseer Spitter
+15%
+Brimling
+15% (Normal) / 60% (Boosted)
+XF-09 Ares
+(Body)
+35%
+XF-09 Ares Gauss Nuke
+35%
+XF-09 Ares Laser Cannon
+35%
+XF-09 Ares Plasma Cannon
+35%
+XF-09 Ares Tesla Cannon
+35%
+XS-01 Artemis
+(First Phase)
+25%
+XS-03 Apollo
+(First Phase)
+25%
+XS-01 Artemis
+(Second Phase)
+25%
+XS-03 Apollo
+(Second Phase)
+25%
+XM-05 Thanatos Head
+99.99% / 10%
+XM-05 Thanatos Body
+99.99% / 10%
+XM-05 Thanatos Tail
+99.99% / 10%
+Supreme Witch, Calamitas
+(Phase 1)
+25%
+Supreme Witch, Calamitas
+(Phase 2)
+25%
+Catastrophe
+(Brother of Supreme Witch, Calamitas)
+25%
+Cataclysm
+(Brother of Supreme Witch, Calamitas)
+25%
+Nova
+15%
+The Plaguebringer Goliath
+30%
+Cryon
+10%
+Providence, the Profaned Goddess
+30%
+Providence Offense
+30%
+Providence Defender
+40%
+Providence Healer
+20%
+Storm Weaver Head
+(Armored)
+99.99%
+Storm Weaver Body
+(Armored)
+99.99%
+Storm Weaver Head
+(Unarmored)
+20%
+Storm Weaver Body
+(Unarmored)
+30%
+Storm Weaver Tail
+(Unarmored)
+40%
+Gamma Slime
+15%
+Brimstone Elemental
+(Phase 1)
+15%
+Brimstone Elemental
+(Phase 2)
+15%
+Brimstone Elemental
+(Phase 3)
+15%
+Bobbit Worm Head
+25%
+Mantis
+15%
+Prism-Back
+25%
+Profaned Energy
+10%
+The Leviathan
+10%
+Ice Shield
+25%
+Earth Elemental
+10%
+The Old Duke
+50% (attacking)
+0% (exhausted)
+Sulphurous Skater
+15% (Tier 3)
+Despair Stone
+35%
+Eidolon Wyrm Head
+0%
+Eidolon Wyrm Body
+0%
+Eidolon Wyrm Tail
+0%
+Plaguebringer
+20%
+Astralachnea
+15%
+Astralachnea
+(On Wall)
+15%
+Aries
+15%
+Ceaseless Void
+50%
+Giant Clam
+30%
+Trilobite
+25%
+Soul Slurper
+15%
+Polterghast
+(Phase 1)
+20%
+Polterghast
+(Phase 2)
+20%
+Polterghast
+(Phase 3)
+20%
+Polterghast
+(Clone)
+10%
+Phantom
+10%
+Astral Probe
+15%
+Clam
+25%
+The Devourer of Gods Body
+92.5%
+The Devourer of Gods Body
+(Final Phase)
+92.5%
+Fusion Feeder
+15%
+Shockstorm Shuttle
+15%
+Sepulcher Head
+99.99%
+Sepulcher Body
+99.99%
+Sepulcher Body
+(Weak)
+99.99%
+Sepulcher Tail
+99.99%
+Eutrophic Ray
+5%
+Cloud Elemental
+5%
+Aquatic Scourge Head
+5%
+Aquatic Scourge Body
+10%
+Aquatic Scourge Body
+(Alternate)
+10%
+Aquatic Scourge Tail
+15%
+Astrum Aureus
+10%
+Scorn Eater
+5%
+Cnidrion
+5%
+Ravager Head
+15%
+Ravager Body
+35%
+Ravager Claw
+15%
+Ravager Leg
+15%
+Rock Pillar
+30%
+Flame Pillar
+20%
+Hadarian
+15%
+Armored Digger Head
+10%
+Armored Digger Body
+20%
+Armored Digger Tail
+30%
+Primordial Wyrm Head
+40%
+Primordial Wyrm Body
+0%
+Primordial Wyrm Body
+(Alternate)
+0%
+Primordial Wyrm Tail
+0%
+Great Sand Shark
+25%
+Orthocera
+7.5% (Tier 2)
+15% (Tier 3)
+Supreme Ultramage, Permafrost
+(Phase 1)
+25%
+Supreme Ultramage, Permafrost
+(Phase 2)
+25%
+XB-∞ Hekate
+(Body)
+35%
+XB-∞ Hekate Gauss Nuke
+35%
+XB-∞ Laser Cannon
+35%
+XB-∞ Hekate Plasma Cannon
+35%
+XB-∞ Hekate Tesla Cannon
+35%
+Blazing Eye of XB-∞ Hekate
+(First Phase)
+25%
+Corrosive Eye of XB-∞ Hekate
+(First Phase)
+25%
+Blazing Eye of XB-∞ Hekate
+(Second Phase)
+25%
+Corrosive Eye of XB-∞ Hekate
+(Second Phase)
+25%
+Spine of XB-∞ Hekate Head
+99.99% / 0%
+Spine of XB-∞ Hekate Body
+99.99% / 0%
+Spine of XB-∞ Hekate Tail
+99.99% / 0%
+Ruby Jewel
+10%
+Emerald Jewel
+15%
+Sapphire Jewel
+5%
+Vanilla NPCs
+[
+edit
+]
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Unbreakable Damage Reduction
+[
+edit
+]
+Unbreakable damage reduction
+(
+Unbreakable DR
+) is a mechanic that makes certain
+bosses
+and
+boss servants
+unable to have their damage reduction reduced by any means. Additionally, the defense-ignoring effect of
+Tyranny's End
+and damage reduction-bypassing effect of the
+Phantomic Artifact
+'s daggers will not trigger on enemies with unbreakable damage reduction. The addition of unbreakable DR to vanilla NPCs will only be present in
+Revengeance Mode
+mode or higher, or during the
+Boss Rush
+.
+List of NPCs with unbreakable damage reduction
+[
+edit
+]
+Image
+NPC
+Notes
+Cosmic Guardian
+Body segments only
+The Devourer of Gods
+Body segments only
+Golem Head
+(Free)
+Outside of the temple, while in Legendary Mode or Boss Rush
+Guardian Commander
+While the
+Guardian Defender
+is alive
+Guardian Healer
+While performing the holy ray attack
+Retinazer
+While Spazmatism is in phase 1
+Sepulcher
+The head and tail are exempt in
+Getfixedboi
+Skeletron Hand
+Skeletron Head
+While enraged
+While enraged
+Spazmatism
+While Retinazer is in phase 1
+Storm Weaver
+Body segments and head, only while in phase 1
+Supreme Witch, Calamitas
+While enraged
+XM-05 Thanatos
+Closed segments only
+Reactive Damage Reduction
+[
+edit
+]
+Reactive damage reduction (Reactive DR or RDR)
+, also known as
+Timed damage reduction (Timed DR or TDR)
+is a mechanic exclusive to
+Empress of Light
+during the day and
+Providence, the Profaned Goddess
+during the night. It is a mechanic that gives the boss extra damage reduction if the player appears to be dealing too much damage within the intended kill time. This DR gain is calculated after everything else, meaning it cannot be affected by debuffs.
+This mechanic takes into account the time elapsed and the boss's health. The time elapsed is divided by kill time for the
+Time Ratio
+value, while the boss's current health is divided by its total health for the
+Health Ratio
+value. The Empress of Light and Providence have an intended kill time of 180 and 240 seconds respectively.
+The damage reduction gained is based on a boss's Base DR, which is prior to any other effects such as debuffs. The total amount of damage reduction gained is equal to:
+[(1 - Base DR) * 10] -
+[(1 - Base DR) * 10]
+⁄
+(2 - Time Ratio - Health Ratio)
+Reactive DR does not occur if the sum of Time Ratio and Health Ratio is greater than or equal to 1, or if the player is in Boss Rush.
+For example, suppose night time Providence reaches 70% health within 46 seconds while she is inflicted with the Marked for Death debuff:
+Providence's base DR is 30% or 0.3.
+Providence's kill time value is 240 seconds. As such, the time ratio is equal to
+46 / 240
+= 0.19.
+The health ratio is equal to 70% or 0.7.
+Therefore, the amount of reactive DR gained is equal to
+(1 - 0.3) * 10 -
+(1 - 0.3) * 10
+⁄
+(2 - 0.19 - 0.7)
+=
+7 - (7 / 1.11)
+= 0.69 or
+69%
+.
+Providence is also affected by Marked for Death, which multiplies damage reduction by 0.5x, from 30% to
+15%
+.
+The two values combine into a total, instantaneous damage reduction of
+84%
+.
+Trivia
+[
+edit
+]
+The kill time-based damage reduction system is inspired by a
+similar mechanic
+from
+The Binding of Isaac: Rebirth
+.
+See also
+[
+edit
+]
+Damage reduction
+on the vanilla wiki.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

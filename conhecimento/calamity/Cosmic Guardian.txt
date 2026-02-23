@@ -1,0 +1,1518 @@
+This page describes
+old mod content that was removed or replaced
+.
+The information here does not apply to the current version of the Calamity Mod.
+Cosmic Guardian
+Statistics
+Type
+Burrowing Enemy
+Max Life
+50000 /
+100000
+/
+112500
+KB
+Resist
+100%
+Immune to
+All
+debuffs
+except:
+Sounds
+Hurt
+Killed
+The
+Cosmic Guardian
+was a post-
+Moon Lord
+boss servant
+that was spawned during the fight with
+The Devourer of Gods
+. In
+Revengeance Mode
+, it spawned when the Devourer of Gods was at 90% health, and an additional 2 would appear at 75% health. Another 3 would spawn in the Devourer of Gods' final phase at 20% health in all difficulties. It would fly up high and despawn after the Devourer of Gods had been defeated in its first phase.
+Cosmic Guardians would rarely attempt to directly attack the player, instead flying alongside the Devourer of Gods' head segment as additional hazards. They would also turn invisible and become unable to deal damage when the Devourer of Gods was firing its laser walls.
+Contents
+1
+Segments
+2
+Resistances
+3
+Notes
+4
+Trivia
+5
+History
+Segments
+[
+edit
+]
+Cosmic Guardian Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+240 /
+360
+/
+396
+/
+432
+/
+648
+Max Life
+50000 /
+100000
+/
+112500
+Defense
+40
+KB
+Resist
+100%
+Inflicts
+debuff
+God Slayer Inferno
+100% chance
+Debuff duration
+2 seconds
+Debuff tooltip
+Your flesh is burning off
+Cosmic Guardian Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+175 /
+260
+/
+290
+/
+320
+/
+474
+Max Life
+50000 /
+100000
+/
+112500
+Defense
+60
+KB
+Resist
+100%
+Inflicts
+debuff
+God Slayer Inferno
+100% chance
+Debuff duration
+1.33 seconds
+Debuff tooltip
+Your flesh is burning off
+Cosmic Guardian Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+135 /
+200
+/
+230
+/
+260
+/
+366
+Max Life
+50000 /
+100000
+/
+112500
+Defense
+70
+KB
+Resist
+100%
+Inflicts
+debuff
+God Slayer Inferno
+100% chance
+Debuff duration
+1 second
+Debuff tooltip
+Your flesh is burning off
+Resistances
+[
+edit
+]
+All segments take reduced damage from most non-
+minion
+piercing projectiles
+. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+Notes
+[
+edit
+]
+The Cosmic Guardian cannot damage or be damaged by the player for 3 seconds after spawning.
+Due to lacking a special resistance to piercing weapons like most worm bosses, the Cosmic Guardian is highly vulnerable to weapons such as
+Valediction
+or
+Blissful Bombardier
+.
+If all 3 Cosmic Guardians spawn at once while the Devourer of Gods is alive, some Cosmic Guardians may spawn without a few segments or lacking their entire body besides the head. This is the result of the many worms' segments reaching the NPC cap, preventing additional segments from spawning.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Cosmic Guardian:
+"Though of the same species as the nameless serpent, their minds and functions are far more basic. They possess very little will of their own and blindly follow the orders of their gluttonous master."
+The Cosmic Guardian used to be called "Another worm boss" as a reference to the prevalence of
+worm
+bosses
+in the mod. After that, it was known as "Devourer of Thots", in reference to the memetic slang term "thot" to refer to a promiscuous woman.
+Before the Cosmic Guardian was introduced, a second Devourer of Gods would spawn in its place.
+The player would have to defeat the newly spawned Devourer of Gods first because if the new Devourer was at 25% health after the old Devourer had been defeated, a
+third
+Devourer of Gods would spawn, and the process would begin anew.
+Only 2 Devourers of Gods could exist at once, so by defeating the newly spawned Devourer of Gods first, the original Devourer of Gods (which would already be below 25% health) could be defeated without worry of another spawning.
+Prior to an update, the Cosmic Guardians were unable to take any damage that would deal 50% of their health or more.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+: Removed.
+2.0.4.005
+: Fixed multiplayer desyncs which caused it to appear as only a head.
+2.0.4.001
+:
+Buffed head damage from 180 /
+360
+/
+396
+/
+420
+/
+510
+to 240 /
+360
+/
+396
+/
+432
+/
+720
+, body damage from 130 /
+260
+/
+290
+/
+320
+/
+420
+to 175 /
+260
+/
+290
+/
+320
+/
+525
+, and tail damage from 100 /
+200
+/
+230
+/
+260
+/
+330
+to 135 /
+200
+/
+230
+/
+260
+/
+405
+.
+Now has 25% less health and 10% less damage in Master Mode.
+No longer uses a global scaling contact damage formula based on boss velocity. Instead, it now uses a different formula for scaling contact damage based on velocity, which scales from half damage to full damage on the head, and 0 to full damage on the body and tail.
+No longer immune to lifesteal.
+2.0.3.005
+: Decreased God Slayer Inferno duration from the head from 3 seconds to 2, from the body from 2 seconds to 1.33, and from the tail from 1.5 seconds to 1.
+2.0.3.002
+: Now affected by the
+Boss Health Boost Percentage
+configuration option.
+2.0.2.002
+: Now properly displays vanilla debuff colors and Hunter Potion effects.
+2.0.1.003
+: No longer blacklisted from spawning during Boss Rush.
+2.0.1.002
+: No longer has a global grenade resistance.
+2.0.0.001
+: Reworked, they no longer have their own independent movement, and instead follow Devourer of Gods' head, flying around it.
+1.5.1.001
+: No longer increases in fall speed while over 200 and 350 tiles away from the player.
+1.5.0.001
+:
+Nerfed health from 100,000 /
+200,000
+to 50,000 /
+100,000
+.
+Fixed an issue that caused its audio cue to be extremely loud.
+1.4.5.004
+: Now accelerates much faster and has a higher top speed if the player is far away.
+1.4.5.003
+:
+Buffed head damage from 180 /
+360
+/
+396
+/
+417
+to 180 /
+360
+/
+396
+/
+420
+.
+Buffed body damage from 130 /
+260
+to 130 /
+260
+/
+290
+/
+320
+.
+Buffed tail damage from 100 /
+200
+to 100 /
+200
+/
+230
+/
+260
+.
+1.4.5.001
+:
+Significantly increased top speed, and decreased acceleration.
+Now has piercing resistance.
+1.4.3.001
+:
+Nerfed head damage from 180 /
+360
+/
+450
+/
+517
+to 180 /
+360
+/
+396
+/
+417
+.
+Nerfed body damage from 130 /
+260
+/
+299
+to 130 /
+260
+.
+Nerfed tail damage from 100 /
+200
+/
+230
+to 100 /
+200
+.
+1.4.2.106
+: Buffed head defense from 0 to 40, body defense from 0 to 60, and tail defense from 0 to 70.
+1.4.2.105
+:
+Now has glowmasks.
+Resprited it and gores. Previous sprite was
+1.4.2.102
+: Now despawns quicker, and will travel upwards instead of downwards.
+1.4.2.101
+:
+Body now takes 50% damage from all sources instead of 66%.
+Head now has an immunity frames cooldown slot of 1.
+No longer has immunity to any damage that would take over 50% of its health.
+Fixed head and tail doing much more damage than intended.
+1.4.2.001
+:
+Renamed from "The Devourer of Thots" to "Cosmic Guardian".
+Can no longer be lifestealed off of.
+1.4.1.003
+: No longer drops money.
+1.4.1.001
+:
+Decreased the speed at which it burrows when despawning.
+No longer takes 50% damage from ranged projectiles while Vortex armor's stealth ability is active.
+Now inflicts Frostburn and Darkness in all difficulty modes instead of just Expert Mode and higher.
+Now has its own gores instead of reusing phase 1 Devourer of Gods'.
+Now burrows away after defeating Devourer of Gods' first phase.
+Increased God Slayer Inferno duration from head from 2.5 seconds to 3.
+Increased God Slayer Inferno duration from body from 1 seconds to 2.
+Increased God Slayer Inferno duration from tail from 1.33 seconds to 1.5.
+No longer inflicts Horror in Revengeance Mode.
+1.3.2.001
+:
+Nerfed head damage from 250 /
+500
+to 180 /
+360
+.
+Nerfed body damage from 150 /
+300
+to 130 /
+260
+.
+1.3.0.001
+:
+Nerfed head damage from 300 /
+600
+to 250 /
+500
+.
+Lowered speed.
+1.2.4.201
+:
+Now invincible and harmless for 3 seconds after spawning.
+Changed health from 120,000 /
+192,000
+to 100,000 /
+200,000
+.
+Nerfed head damage from 400 /
+640
+to 300 /
+600
+.
+Buffed body damage from 150 /
+240
+to 150 /
+300
+.
+Buffed tail damage from 100 /
+160
+to 100 /
+200
+.
+1.2.4.002
+:
+Renamed from "Another worm boss" to "Devourer of Thots".
+Buffed head damage from 250 /
+400
+to 400 /
+640
+.
+Increased speed.
+1.2.3.001
+:
+Lowered speed.
+Now classified as a boss.
+1.2.2.007
+: Nerfed health from 150,000 /
+240,000
+to 120,000 /
+192,000
+.
+1.2.2.005
+:
+Renamed from "The Devourer of Thots" to "Another worm boss".
+Nerfed body damage from 200 /
+320
+/
+400
+to 150 /
+240
+/
+300
+.
+Nerfed tail damage from 150 /
+240
+/
+300
+to 100 /
+160
+/
+200
+.
+Resprited. Previous sprite was
+1.2.2.001
+:
+Nerfed health from 600,000 /
+960,000
+/
+1,040,000
+to 150,000 /
+240,000
+.
+No longer spawns Stasis Probes.
+No longer broadcasts messages to the chat.
+Now has a unique sprite instead of using Armored Digger's. Previous sprite was
+1.2.1.006
+: Nerfed health from 700,000 /
+1,120,000
+/
+1,200,000
+to 600,000 /
+960,000
+/
+1,040,000
+.
+1.2.1.004
+: Introduced.
+v
+·
+d
+·
+e
+Historical Content
+Items
+Armor
+and
+Accessories
+Arcanum of the Void
+•
+Astral Bulwark
+•
+Burden Breaker
+•
+Cirrus' Dress
+•
+Coco's Feather
+•
+Crystal Heart Vodka
+•
+Determination Breaker
+•
+Frigid Bulwark
+•
+Fungal Carapace
+•
+Gehenna
+•
+Lead Core
+•
+Legacy Reaver headpieces
+•
+Legacy Wulfrum headpieces
+•
+Level Meters
+•
+lul
+•
+Plague Hive
+•
+Psychotic Amulet
+•
+Sea Shell
+•
+Shroomite Visage
+Crafting Materials
+Ancient Feather
+•
+Beetle Juice
+•
+Blighted Lens
+•
+Bloodletting Essence
+•
+Brimstone Fish
+•
+Chaos Serpent Shard
+•
+Cloaking Gland
+•
+Coralskin Foolfish
+•
+Crystallite
+•
+Diamond Dust
+•
+Desert Feather
+•
+Enchanted Metal
+•
+Ectoblood
+•
+Energy Orb
+•
+Fetid Essence
+•
+Frigid Bar
+•
+Gypsy Powder
+•
+Hadarian Membrane
+•
+IOU an item
+•
+Living Dew Droplet
+•
+Maneater Bulb
+•
+Murky Sludge
+•
+Tenebris
+•
+Twisted Tendril
+Furniture
+Aquatic Aberration Banner
+•
+Aquatic Parasite Banner
+•
+Aquatic Seeker Banner
+•
+Astrageldon Slime Trophy
+•
+Blighted Eye Banner
+•
+Cirrus Couch
+•
+Cosmic Elemental Banner
+•
+Dungeon Wall Unsafe
+•
+Giant Clam Banner
+•
+Great Sand Shark Banner
+•
+Locked Ashen Chest
+•
+Mauler Banner
+•
+Parasea Banner
+•
+Particle Accelerator
+•
+Phantom Debris Banner
+•
+Sand Tortoise Banner
+•
+Sun Bat Banner
+•
+Water Leech Banner
+•
+Wulfrum Slime Banner
+Weapons
+and
+Ammunition
+Acceleration Round
+•
+Ancient Crusher
+•
+Ancient Shiv
+•
+Animus
+•
+Aquatic Dissolution
+•
+Arctic Arrow
+•
+Bazooka
+•
+Bittercold Staff
+•
+Blade of Enmity
+•
+Blood Clot Staff
+•
+Bloody Edge
+•
+Bloody Rupture
+•
+Bouncing Betty
+•
+Brimlash Buster
+•
+Brimstone Flameblaster
+•
+Carnage Ray
+•
+Charged Dart Blaster
+•
+Conclave Crossfire
+•
+Corrupted Crusher Blade
+•
+Crimsaber
+•
+Crimson Crusher Blade
+•
+Crystal Blade
+•
+Crystal Flare Staff
+•
+Demonic Pitchfork
+•
+Divine Retribution
+•
+Dodu's Handcannon
+•
+Dualpoon
+•
+Elephant Killer
+•
+Enhanced Nano Round
+•
+Eutrophic Shank
+•
+Excalibur Shortsword
+•
+Exo Gladius
+•
+Explosive Shotgun Shell
+•
+Flameburst Shortsword
+•
+Frostspark Bullet
+•
+Fulguration Halberd
+•
+Glacial Crusher
+•
+Golden Gun
+•
+Grand Dad
+•
+Grenade Shell
+•
+Hadopelagic Echo
+•
+Heart Rapier
+•
+Hell Burst
+•
+Holiday Halberd
+•
+Impaler
+•
+Latcher Mine
+•
+Lazinator
+•
+Lead Wizard
+•
+Leeching Dagger
+•
+Lightning Hawk
+•
+Magnum
+•
+Magnum Round
+•
+Mandible Bow
+•
+Mandible Claws
+•
+Mariana
+•
+Marked Magnum
+•
+Marnite Bayonet
+•
+Marnite Spear
+•
+Night's Stabber
+•
+Phantom Lance
+•
+Phoenix Blade
+•
+Proporse Pistol
+•
+Quasar
+•
+Raider's Glory
+•
+Seared Pan
+•
+Shadowdrop Staff
+•
+Skullmasher
+•
+Spectre Rifle
+•
+Spore Knife
+•
+Star Cannon EX
+•
+Stratus Sphere
+•
+Superball Bullet
+•
+Sylvan Slasher
+•
+Temporal Floe Sword
+•
+Terra Edge
+•
+Terra Shiv
+•
+Terra-cotta
+•
+Trinity
+•
+Triploon
+•
+True Bloody Edge
+•
+True Excalibur Shortsword
+•
+True Night's Stabber
+•
+Verdant
+•
+Waraxe
+•
+Warblade
+•
+Wulfrum Axe
+•
+Wulfrum Hammer
+•
+Yanmei's Knife
+Miscellaneous
+Alicorn on a Stick
+•
+Armageddon
+•
+Ashen Key
+•
+Astrageldon Slime (Lore)
+•
+Blood Fountain of Revengeance
+•
+Blood Relic
+•
+Brimstone Key
+•
+Cadance Potion
+•
+Calamity Spawner
+•
+Charger Test Item
+•
+Daylight
+•
+Defiled Feather
+•
+Demon Trophy
+•
+Draconic Elixir
+•
+Draedon's Remote
+•
+Iron Heart
+•
+Moonlight
+•
+Penumbra Potion
+•
+Princess Spirit in a Bottle
+•
+Profaned Rage Potion
+•
+Purified Jam
+•
+Revivify Potion
+•
+Rusty Lockpick
+•
+Satanic Scepter of Death
+•
+Scarred Angelfish
+•
+Shattering Potion
+•
+Spectral Feather
+•
+Titan Scale Potion
+•
+Tormented Mind of Malice
+•
+Treasure Bag (Astrageldon Slime)
+•
+Triumph Potion
+•
+Wyvern Feather
+•
+Yharim's Stimulants
+Other
+Buffs
+and
+Debuffs
+Absolute Rage
+•
+Abyssal Diving Suit Plates Broken
+•
+Abyssal Evade Cooldown
+•
+Abyssal Flames
+•
+Abyssal Madness Cooldown
+•
+Alicorn
+•
+Armor Shattering
+•
+Backfire
+•
+Blood Frenzy Cooldown
+•
+Bloodflare Soul Cooldown
+•
+Bloody Boost
+•
+Brimflame Frenzy Cooldown
+•
+Burnt Out
+•
+Concoction Cooldown
+•
+Demon Flames
+•
+Divine Recharge
+•
+Draconic Surge Cooldown
+•
+Eclipse Evade Cooldown
+•
+Elysian Guard
+•
+Energy Shell Cooldown
+•
+Evasion Scarf Boost
+•
+Evasion Scarf Cooldown
+•
+Exo Freeze
+•
+Flesh Totem Cooldown
+•
+Freezing Weather
+•
+God Slayer Cooldown
+•
+Heat Exhaustion
+•
+Horror
+•
+Ice Shield Cooldown
+•
+Ink Bomb Cooldown
+•
+Invincible
+•
+Kami Flu
+•
+Kami Injection
+•
+Molten
+•
+Plague Blackout Cooldown
+•
+Polaris Boost
+•
+Prismatic Cooldown
+•
+Resilience Cooldown
+•
+Revivify
+•
+Sand Cloak Cooldown
+•
+Scarf Boost
+•
+Scarf Cooldown
+•
+Shell Speed Boost
+•
+Silva Stun
+•
+Squirrel Squire
+•
+Tarragon Cloak Cooldown
+•
+Tarragon Immunity Cooldown
+•
+Universe Splitter Cooldown
+•
+War Cleave
+Enemies
+Angery Flame
+•
+Aquatic Parasite
+•
+Aquatic Seeker
+•
+Astrageldon Slime
+•
+Astral Head
+•
+Astrum Deus Probe
+•
+Blighted Eye
+•
+Chaos Slime
+•
+Cosmic Elemental
+•
+Cryocore
+•
+Detonating Flame
+•
+Devourer Spawn
+•
+Dried Seeker
+•
+Future bosses
+•
+Life Seeker
+•
+Parasea
+•
+Perforator Mini
+•
+Phantom Debris
+•
+Phantom Turret
+•
+Sand Tortoise
+•
+Siren Clone
+•
+Stasis Probe
+•
+Sun Bat
+•
+Ungodly Serpent
+•
+Water Leech
+•
+Wulfrum Slime
+Game mechanics
+Challenge items
+•
+Legendary items
+•
+Malice Mode
+•
+Prepare to Die\Cry
+•
+Proficiency
+•
+Rare item variants
+•
+Stress
+•
+Timed Aggression
+NPCs
+Drunk Princess
+Structures
+Cavern Shrine
+•
+Ice Tomb
+•
+Underworld Shrine
+Tiles and
+Walls
+Field Generator
+•
+Locked Rusty Chest
+•
+Mossy Gravel Wall
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

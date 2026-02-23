@@ -1,0 +1,221 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+The
+Granite Cave
+is a
+mini-biome
+found in the
+Underground
+and
+Cavern
+layers
+. Granite Caves are generally wide-open caverns dotted with occasional ledges, though their shape may vary due to the presence of overlapping cave systems. They are made entirely out of
+Granite Blocks
+and
+Granite Walls
+and contain several
+Pots
+.
+Underground Cabins
+spawned in a Granite Cave will be made out of
+Granite-themed blocks
+and
+furniture
+.
+Contents
+1
+Contents
+2
+Notes
+3
+Tips
+4
+See also
+5
+History
+6
+References
+Contents
+[
+edit
+]
+Characters
+Granite Golem
+Granite Elemental
+Unique Drops
+From
+Granite Golems
+,
+Granite Elementals
+, and terrain:
+Granite Block
+From
+Granite Golems
+and
+Granite Elementals
+:
+Night Vision Helmet
+Spaghetti
+Geode
+Notes
+[
+edit
+]
+Since it is only a mini-biome, the usual
+NPC spawning
+rules do not apply to the Granite Cave. Instead, Granite Elementals and Granite Golems require one Granite Block on which they can spawn, inside the player's
+spawn range
+; or any Granite Block between 30 and 60 tiles away from the player. A single Granite Block is sufficient (although the chance increases with the number of Granite Blocks) and
+Granite Walls
+do not have any impact. However, if the player is standing on a Granite Block, the chance for Granite Elementals and Granite Golems to spawn gets a significant boost. In that case, no further Granite Blocks in the vicinity are required.
+[
+1
+]
+In
+drunk worlds
+, the generation structure of Granite Caves is swapped with Marble Caves.
+Tips
+[
+edit
+]
+Granite biomes usually have at least a standalone chest in them, so once a player is powerful enough to repel Granite Elementals, they should explore the biome.
+See also
+[
+edit
+]
+Marble Cave
+Underground
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.0.1
+:
+Added new Granite rubble piles.
+Added two new drops from Granite Cave enemies:
+Both the
+Granite Elemental
+and
+Granite Golem
+have a 5% chance of dropping the
+Geode
+, a consumable which will drop two types of
+Gems
+upon being thrown, and a 2% chance of dropping the new
+Spaghetti
+food
+item.
+Fixed a world generation issue where Granite and
+Marble
+biomes that had generated under the
+Dungeon
+would still leave some of the
+Dungeon Bricks
+hammered in the same shape they were when before the Dungeon generated.
+Desktop 1.3.0.1
+: Introduced.
+Console version
+Console 1.0.933.1
+: Introduced. (
+)
+Console 1.0.750.0
+: Introduced. (
+)
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7.5
+: Introduced. (
+)
+Mobile 1.3.0.7
+: Introduced. (
+)
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.3.5.3
+source code, method
+SpawnNPC()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Biomes
+and Structures
+Surface Layers
+Pure biomes
+Forest
+Space
+Desert
+Ocean
+Snow
+Jungle
+Glowing Mushroom
+Evil biome
+The Corruption
+The Crimson
+The Hallow
+Underground Layers
+Pure biomes
+Underground
+Cavern
+Dungeon
+Ice
+Underground Desert
+(Desktop, Console and Mobile versions)
+Underground Jungle
+Underground Mushroom
+Underground Corruption
+Underground Crimson
+Underground Hallow
+The Underworld
+Mini-Biomes
+The Aether
+(Desktop, Console and Mobile versions)
+Bee Hive
+Granite Cave
+(Desktop, Console and Mobile versions)
+Graveyard
+(Desktop, Console and Mobile versions)
+Jungle Temple
+Marble Cave
+(Desktop, Console and Mobile versions)
+Meteorite
+Oasis
+(Desktop, Console and Mobile versions)
+Spider Nest
+Structures and
+Other Biomes
+Chasm
+Enchanted Sword Shrine
+(Desktop, Console and Mobile versions)
+Floating Island
+Jungle Shrine
+Living Tree
+Living Mahogany Tree
+(Desktop, Console and Mobile versions)
+Pyramid
+Ruined House
+Underground Cabin

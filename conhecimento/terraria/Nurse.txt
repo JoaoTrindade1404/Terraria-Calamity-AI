@@ -1,0 +1,1748 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Nurse
+.
+Nurse
+Map icon
+Dialogue portrait
+Classic
+Expert
+Master
+Statistics
+Type
+NPC
+Environment
+Valid house
+AI Type
+Passive AI
+Damage
+8
+12
+14
+(
+Syringe
+)
+[
+1
+]
+Max Life
+250
+Defense
+15
+KB
+Resist
+50%
+Projectiles created
+Projectiles created
+Projectiles created
+Syringe
+Syringe
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+18
+Internal
+Projectile ID
+:
+583
+,
+584
+“
+You look half digested. Have you been chasing slimes again?
+—
+The
+Nurse
+The
+Nurse
+is an
+NPC
+who will move in once the following criteria have been met:
+There is an available vacant
+house
+.
+The player's maximum
+health
+is greater than 100.
+The
+Merchant
+is present.
+The Nurse will fully restore the player's health and cure them of any active
+debuffs
+at the cost of
+coins
+(there are exceptions, see
+Notes
+and
+History
+).
+Healing costs are
+1
+CC
+per health restored, plus an additional
+1
+SC
+per active debuff on the player, all multiplied by the Nurse's current
+Happiness price adjustment
+, and then doubled if playing on
+Expert Mode
+. Also, the Nurse charges increasing amounts of money for healing as the game progresses; these specific increases are listed
+below
+. Thus, at the start of the game, the cost of restoring 100 health can range from
+75
+CC
+/
+1
+SC
+50
+CC
+(with maximum happiness) to
+1
+SC
+50
+CC
+/
+3
+SC
+(with maximum unhappiness), while by endgame it can range from
+1
+GC
+50
+SC
+/
+3
+GC
+up to
+3
+GC
+/
+6
+GC
+.
+The Nurse will defend herself against nearby
+enemies
+by throwing green syringes that damage and
+poison
+enemies for 3–5 seconds. She can also throw red syringes to heal herself and other nearby NPCs for 20 health, which can also home in on targets.
+[
+2
+]
+She deals 8 /
+12
+/
+14
+damage at the start of the game, and gains
+various stat boosts
+as the player progresses.
+[
+1
+]
+Contents
+1
+Price increases
+2
+Living preferences
+3
+Shimmered form
+4
+Notes
+5
+Achievements
+6
+Tips
+7
+Names
+8
+Quotes
+8.1
+Interaction quotes
+8.2
+Happiness quotes
+9
+Trivia
+10
+History
+11
+References
+Price increases
+[
+edit
+]
+The cost of healing changes based on three factors: The Nurse's current
+Happiness
+, game progression, and
+Expert Mode
+. Happiness affects the Nurse's price by raising or lowering it to within a range of 75% to 150% of its base (in the same way that other NPCs' prices are affected by their happiness). Playing in Expert (or
+Master
+) mode further affects prices by permanently doubling them. Progression-based price increases are based on which bosses have been defeated in the current world. These increases are listed in the table below; only the single
+highest applicable increase
+is chosen and applied.
+Event
+Price
+Modifier
+[
+3
+]
+Cost of Healing 100HP
+[
+cost 1
+]
+No Happiness scaling
+Max Happiness
+Min Happiness
+Classic
+Expert
+Classic
+Expert
+Classic
+Expert
+Eye of Cthulhu
+beaten
+3×
+3
+SC
+6
+SC
+2
+SC
+25
+CC
+4
+SC
+50
+CC
+4
+SC
+50
+CC
+9
+SC
+Eater of Worlds
+/
+Brain of Cthulhu
+beaten
+10×
+10
+SC
+20
+SC
+7
+SC
+50
+CC
+15
+SC
+15
+SC
+30
+SC
+Skeletron
+or
+Queen Bee
+beaten
+25×
+25
+SC
+50
+SC
+18
+SC
+75
+CC
+37
+SC
+50
+CC
+37
+SC
+50
+CC
+75
+SC
+Hardmode
+entered
+60×
+60
+SC
+1
+GC
+20
+SC
+45
+SC
+90
+SC
+90
+SC
+1
+GC
+80
+SC
+Any
+mechanical boss
+beaten
+100×
+1
+GC
+2
+GC
+75
+SC
+1
+GC
+50
+SC
+1
+GC
+50
+SC
+3
+GC
+Plantera
+beaten
+150×
+1
+GC
+50
+SC
+3
+GC
+1
+GC
+12
+SC
+50
+CC
+2
+GC
+25
+SC
+2
+GC
+25
+SC
+4
+GC
+50
+SC
+Golem
+beaten
+200×
+2
+GC
+4
+GC
+1
+GC
+50
+SC
+3
+GC
+3
+GC
+6
+GC
+↑
+The cost of healing 100 health is also equal to the cost of healing 1 debuff. Thus, the cost of healing 100 health and 1 debuff is 2× what is shown in this table; 100 health and 2 debuffs is 3× what is shown; etc.
+Living preferences
+[
+edit
+]
+Biome
+Neighbor
+Loves
+n/a
+Arms Dealer
+Likes
+The Hallow
+Princess
+Wizard
+Dislikes
+Snow biome
+Party Girl
+Dryad
+Hates
+n/a
+Zoologist
+For more information, see
+NPC happiness
+.
+Shimmered form
+[
+edit
+]
+Shimmered Nurse
+Map icon
+Portrait
+When submerged in
+Shimmer
+, the Nurse will transform into her Shimmered form. This has no impact on gameplay or dialogue and is only a visual change. She can be returned to her classic look by submerging her in Shimmer again.
+Notes
+[
+edit
+]
+If the player has an active
+debuff
+and is at full health, the heal option will also be available.
+If planning on healing and drinking
+Ale
+, make sure to drink the Ale after healing, as
+Tipsy
+is technically a debuff and will be cured by the Nurse.
+The Nurse can survive drowning forever due to the fact that she heals herself.
+The Nurse cannot remove
+Potion Sickness
+,
+Water Candle
+, and
+Creative Shock
+, nor does she charge extra for them.
+The Nurse cannot heal herself if the player is talking to her.
+If a healing syringe thrown by the Nurse does not hit her target, it will begin homing in on them.
+Achievements
+[
+edit
+]
+The Frequent Flyer
+•
+“Spend over 1 gold being treated by the nurse.”
+Spend over
+1
+GC
+total being treated by the
+Nurse
+.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Tips
+[
+edit
+]
+The Nurse can be used as a "healing station" when at low health during a boss fight, by teleporting to the
+spawn point
+(using a
+Magic/Ice Mirror
+or one of its upgrades) where the Nurse is present.
+Autopause
+can be used to grant more time.
+Names
+[
+edit
+]
+The Nurse may have any of the following names:
+Abigail
+Allison
+Amy
+Caitlin
+Carly
+Claire
+Emily
+Emma
+Hannah
+Heather
+Helen
+Holly
+Jenna
+Kaitlin
+Kaitlyn
+Katelyn
+Katherine
+Kathryn
+Katie
+Kayla
+Lisa
+Lorraine
+Madeline
+Molly
+Quotes
+[
+edit
+]
+Interaction quotes
+[
+edit
+]
+Anytime other than during a
+Blood Moon
+:
+"
+Turn your head and cough.
+"
+"
+That's not the biggest I've ever seen... Yes, I've seen bigger wounds for sure.
+"
+"
+Would you like a lollipop?
+"
+"
+Show me where it hurts.
+"
+When
+Guide
+is present:
+"
+I need to have a serious talk with <name of Guide>. How many times a week can you come in with severe lava burns?
+"
+Before defeating
+Skeletron
+:
+"
+Have you seen that old man pacing around the dungeon? He looks troubled.
+"
+When
+Demolitionist
+is present:
+"
+I wish <name of Demolitionist> would be more careful.  I'm getting tired of having to sew his limbs back on every day.
+"
+When
+Arms Dealer
+is present:
+"
+Hey, has <name of Arms Dealer> mentioned needing to go to the doctor for any reason? Just wondering.
+"
+When
+Tavernkeep
+is present:
+"
+I keep asking for wine, but all <name of Tavernkeep> gives me are mugs of ale.
+"
+When player is moderately injured
+(≥33% health, but <66% health)
+:
+"
+Quit being such a baby! I've seen worse.
+"
+"
+That's gonna need stitches!
+"
+"
+Trouble with those bullies again?
+"
+"
+Hold on, I've got some cartoon bandages around here somewhere.
+"
+"
+Walk it off, <name of player>, you'll be fine. Sheesh.
+"
+"
+Does it hurt when you do that? Don't do that.
+"
+"
+You look half digested. Have you been chasing slimes again?
+"
+When player is badly injured
+(<33% health)
+:
+"
+I think you look better this way.
+"
+"
+Eww... What happened to your face?
+"
+"
+MY GOODNESS! I'm good, but I'm not THAT good.
+"
+"
+Dear friends we are gathered here today to bid farewell... Oh, you'll be fine.
+"
+"
+You left your arm over there. Let me get that for you...
+"
+During a
+Blood Moon
+:
+When player is moderately injured
+(<66% health)
+:
+"
+You better not get blood on me.
+"
+"
+Hurry up and stop bleeding.
+"
+"
+If you're going to die, do it outside.
+"
+When player is not moderately injured
+(≥66% health)
+:
+"
+What is that supposed to mean?!
+"
+"
+I don't think I like your tone.
+"
+"
+Why are you even here? If you aren't bleeding, you don't need to be here. Get out.
+"
+"
+WHAT?!
+"
+When player clicks Heal:
+When player clicks Heal if slightly injured
+(≥75% health)
+:
+"
+That didn't hurt too bad, now did it?
+"
+When player clicks Heal if moderately injured
+(≥50% health, but <75% health)
+:
+"
+All better. I don't want to see you jumping off anymore cliffs.
+"
+When player clicks Heal if badly injured
+(≥25% health, but <50% health)
+:
+"
+That's probably going to leave a scar.
+"
+When player clicks Heal if very badly injured
+(<25% health)
+:
+"
+I managed to sew your face back on. Be more careful next time.
+"
+When player clicks Heal at full health:
+"
+I don't give happy endings.
+"
+"
+I can't do anymore for you without plastic surgery.
+"
+"
+Quit wasting my time.
+"
+When player clicks Heal without enough coins:
+"
+I'm sorry, but you can't afford me.
+"
+"
+I'm gonna need more gold than that.
+"
+"
+I don't work for free you know.
+"
+When player has died ≥1 but <25 times (outside of
+PvP
+):
+[
+4
+]
+"
+What, you again?! Feels like I see you a lot, let me check your chart... Yep, you've been slain <number of non-PvP deaths> times.
+"
+When player has died ≥25 but <100 times (outside of PvP):
+"
+The monsters of <world name> have slain you <number of non-PvP deaths> times already? I wonder which one picked up your banner...
+"
+When player has died ≥100 times (outside of PvP):
+"
+Wow, you have been defeated <number of non-PvP deaths> times? Have you ever considered a change of profession? Maybe take up farming?
+"
+During a
+Party
+:
+"
+No, I will not tell you how many candles are on my cake.
+"
+During
+Rain
+:
+"
+Great! Now my uniform is all wet. Stop staring!
+"
+"
+If you stay out there too long, you'll catch a cold!
+"
+During a
+Thunderstorm
+:
+"
+I do not perform shock therapy, just go stand outside under a tree!
+"
+"
+Just stay inside! I've already treated too many electrocuted patients today.
+"
+During a
+Windy Day
+:
+"
+I've been chasing my medical instruments all day. This gale is keeping me fit!
+"
+"
+This breeze is really extra right now! Beware of flying needles.
+"
+When in a
+Graveyard
+:
+"
+Ahh!! I'd rather be working at an abandoned hospital than hanging around here!
+"
+"
+This place creeps me out, and I can't treat dead patients!
+"
+Happiness quotes
+[
+edit
+]
+When homeless:
+"
+Tch, not having a house REALLY puts me in a bad mood.
+"
+When far from home:
+"
+I'm TOO FAR from my house, I hate all this walking.
+"
+When in a sparse area:
+"
+These digs are great - loving the personal space.
+"
+When overcrowded:
+"
+Hey, I dislike the lack of social distancing here.
+"
+"
+UGH, I hate how unhealthy it is to cram so many people in one place!
+"
+When in the
+Hallow
+:
+"
+I like how the Hallow is a beautiful place to get daily exercise.
+"
+When in the
+Snow biome
+:
+"
+Eww, I don't like the Snow's propensity for illness.
+"
+When in an
+Evil biome
+or the
+Dungeon
+:
+"
+Yuck, the Corruption/Crimson/Dungeon is extremely putrid and filthy, it'll make me sick!
+"
+When near the
+Arms Dealer
+:
+"
+What? <Name of Arms Dealer>? I don't have a crush! I don't! Shut up!
+"
+When near the
+Princess
+:
+"
+I accidentally dislocated <name of Princess>'s shoulder during a check-up, and she apologized to ME for the inconvenience!
+"
+When near the
+Wizard
+:
+"
+<Name of Wizard> is a smart and likeable goof.
+"
+When near the
+Dryad
+:
+"
+I don't like <name of Dryad> that much, kinda weirds me out.
+"
+When near the
+Party Girl
+:
+"
+I don't like <name of Party Girl> that much, kinda weirds me out.
+"
+When near the
+Zoologist
+:
+"
+Oh, I hate treating <name of Zoologist>, so difficult!
+"
+When neutral:
+"
+My vital signs are normal, if that's what you're asking.
+"
+Trivia
+[
+edit
+]
+There appears to be conflict between the Nurse and the
+Mechanic
+during a
+Blood Moon
+. During this time, the
+Merchant
+has a chance of saying, "
+Oh, great. I can hear <name of Mechanic> and <name of Nurse> arguing from here.
+"
+The
+Arms Dealer
+seemingly has romantic interest in her according to his quotes when the Nurse is present. This is also reflected in the Nurse's quote "
+Hey, has <name of Arms Dealer> mentioned needing to go to the doctor for any reason? Just wondering.
+" The Nurse, through other NPC dialogue, is implied to already be in a romantic relationship with the Arms Dealer as noted by the Stylist in her quote, "
+Mhmm, I heard from <name of Party Girl> that <name of Mechanic>'s friend <name of Nurse> spent her boyfriend's last paycheck on shoes.
+"
+The Nurse is depicted in a
+painting
+called
+Nurse Lisa
+, a reference to the famous portrait painting
+Mona Lisa
+by the Italian Renaissance artist
+Leonardo da Vinci
+.
+When talking to the Nurse while in a crowded area, she will say, "
+Hey, I dislike the lack of social distancing here.
+" This is a reference to the
+COVID-19 pandemic
+that was ongoing at the time of
+Journey's End
+'s launch, when the quote was introduced, and the "
+social distancing
+" practice people were encouraged to follow by staying six feet or two meters away from one another in public.
+During a
+Party
+, when the Nurse dons a party hat, her hairstyle is different. She wears it down instead of up in a ponytail; this makes sense as wearing a party hat while having hair in a ponytail would be cumbersome.
+The Nurse during a party.
+The Nurse's quote, "
+I don't give happy endings.
+" is a reference to
+happy endings
+, the practice of masseuses offering sexual favors to their clients at the end of a massage for additional payment.
+The Nurse will not use this quote if the
+Blood and Gore
+setting is turned off.
+[
+3
+]
+Although the Zoologist is registered as hated by the Nurse, she does not seem to actually hate her. The dialogue indicates that the Nurse hates the Zoologist's unique anatomy more than the Zoologist herself: "
+Oh, I hate treating <name of Zoologist>, so difficult!
+"
+However, such a phrase is also often used to describe someone who is being difficult, such as refusing to be still while being given a shot.
+Her quote "
+I need to have a serious talk with <name of Guide>. How many times a week can you come in with severe lava burns?
+" most likely refers to the
+Guide Voodoo Doll
+being sacrificed in
+lava
+or being carried around by
+Voodoo Demons
+near pools of lava in
+the Underworld
+.
+Her interaction phrase "
+The monsters of <world name> have slain you <number of non-PvP deaths> times already? I wonder which one picked up your banner...
+", said when the player was slain between 25 and 99 times inclusive, refers to the fact that most enemies can drop a
+banner
+if slain every 50th time, and a few rarer ones drop banners if slain every 25th time.
+The
+Bestiary
+entry for the Nurse:
+"
+The Nurse's snarky attitude and poor bedside manner may be scary, but for a price, she will cure all that ails a wounded Terrarian.
+"
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+The
+Discount Card
+now also applies to the Nurse's healing service.
+The Nurse can no longer remove
+Brain of Confusion
+'s
+Cerebal Mindtrick
+buff.
+Desktop 1.4.4
+: The Nurse can now comment on how often the player has been dying in her random dialogue.
+Desktop 1.4.0.1
+:
+Now charges increasing amounts of money for healing as the game progresses.
+Fixed a bug where the condition for the quote about the
+Guide
+was that a
+Demon Eye
+(rather than the Guide) is present.
+Desktop 1.3.0.1
+: Sprite updated.
+Desktop 1.2.3
+: Nurse no longer charges for or removes
+Heart Lantern
+and
+Campfire
+buffs. This also applies to the
+Potion Sickness
+and
+Water Candle
+debuffs.
+Desktop 1.1
+: Now has random name given to her on spawn. Her deaths will be reported with this name. Also other NPCs will use it in their quotes. No longer spawns a second Nurse in
+multiplayer
+.
+Desktop 1.0.3
+: Like other NPCs, can now be killed by enemies.
+Desktop-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+Information taken from the
+Desktop
+1.4.0.5
+source code, method
+AI_007_TownEntities()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.0.5
+source code, method
+AI()
+in
+Terraria.Projectile.cs
+. The relevant part is the
+aiStyle == 110
+block. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+3.0
+3.1
+Information taken from the
+Desktop
+1.4.0.5
+source code, method
+GUIChatDrawInner()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GetChat()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

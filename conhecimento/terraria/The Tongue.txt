@@ -1,0 +1,556 @@
+The Tongue
+Statistics
+Type
+Debuff
+Effects
+Forced to move in front of it, being unable to move or use items
+-50 health per second
+Tooltip
+You are being sucked into the mouth
+Internal IDs
+Buff ID
+38
+Internal name
+TheTongue
+The Tongue
+is a
+debuff
+inflicted by the
+Wall of Flesh
+when the player has the
+Horrified
+debuff and one of the following happens:
+The player gets behind the Wall of Flesh.
+The player attempts to leave the
+Underworld
+.
+When afflicted with this debuff, the Wall of Flesh draws in the player with a tendril at a base speed of
+56 mph
+, ignoring blocks in the way. In
+Expert Mode
+, the debuff also causes the player to take
+50 damage per second
+. If the
+euclidean distance
+between the player and Wall of Flesh is more than 187.5 tiles when the debuff is inflicted, the player will die instantly instead of being drawn to the Wall of Flesh.
+Causes
+[
+edit
+]
+From enemy
+[
+edit
+]
+From
+Duration
+Wall of Flesh
+When the player is being drawn towards the Wall of Flesh.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+: The debuff's pull speed now scales with the Wall of Flesh's speed in Expert/Master Mode, to prevent the boss from moving faster than it pulls the player in at the end of the fight.
+Desktop 1.1
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+View or edit this template
+Status Effects:
+Buffs
+Debuffs
+Buffs
+Regeneration
+Cozy Fire
+Heart Lamp
+Hearty Meal
+(Desktop, Console and Mobile versions)
+Honey
+Life Drain
+(Desktop, Console and Mobile versions)
+Life Nebula
+(Desktop, Console and Mobile versions)
+Mana Nebula
+(Desktop, Console and Mobile versions)
+Mana Regeneration
+Rapid Healing
+Regeneration
+Star in a Bottle
+Attack
+A Nice Buff
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Ammo Reservation
+Archery
+Ballista Panic!
+(Desktop, Console and Mobile versions)
+Banner
+Battle
+Beetle Might
+Bewitched
+(Desktop, Console and Mobile versions)
+Clairvoyance
+Damage Nebula
+(Desktop, Console and Mobile versions)
+Durendal's Blessing
+(Desktop, Console and Mobile versions)
+Harvest Time
+(Desktop, Console and Mobile versions)
+Jungle's Fury
+(Desktop, Console and Mobile versions)
+Leaf Crystal
+Magic Power
+Rage
+Sharpened
+(Desktop, Console and Mobile versions)
+Solar Blaze
+(Desktop, Console and Mobile versions)
+Strategist
+(Desktop, Console and Mobile versions)
+Striking Moment
+(Desktop, Console and Mobile versions)
+Summoning
+Thorns
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Werewolf
+Defense
+Beetle Endurance
+Calm
+Drunk
+Endurance
+Happy!
+(Desktop, Console and Mobile versions)
+Heartreach
+Holy Protection
+(Desktop, Console and Mobile versions)
+Ice Barrier
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Paladin's Shield
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Dodge
+(Old-gen console and 3DS versions)
+Stardust Guardian
+(Desktop, Console and Mobile versions)
+The Bast Defense
+(Desktop, Console and Mobile versions)
+Titanium Barrier
+(Desktop, Console and Mobile versions)
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Exploration
+and Movement
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Featherfall
+Flipper
+Gills
+Gravitation
+Hunter
+Merfolk
+Night Owl
+Obsidian Skin
+Panic!
+Shine
+Spelunker
+Swiftness
+Water Walking
+Flasks
+Confetti
+Cursed Flames
+Fire
+Gold
+Ichor
+Nanites
+Poison
+Venom
+Summoning
+Pets
+Alien Skater
+(Desktop, Console and Mobile versions)
+Baby Dinosaur
+Baby Eater
+Baby Grinch
+Baby Hornet
+Baby Imp
+(Desktop, Console and Mobile versions)
+Baby Ogre
+(Desktop, Console and Mobile versions)
+Baby Penguin
+Baby Red Panda
+(Desktop, Console and Mobile versions)
+Baby Skeletron Head
+Baby Snowman
+Baby Truffle
+Baby Werewolf
+(Desktop, Console and Mobile versions)
+Bernie
+(Desktop, Console and Mobile versions)
+Black Cat
+Caveling Gardener
+(Desktop, Console and Mobile versions)
+Cenaxe
+(Desktop, Console and Mobile versions)
+Chester
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Destroyer-Lite
+(Desktop, Console and Mobile versions)
+Dynamite Kitten
+(Desktop, Console and Mobile versions)
+Eater of Worms
+(Desktop, Console and Mobile versions)
+Estee
+(Desktop, Console and Mobile versions)
+Everscream Sapling
+(Desktop, Console and Mobile versions)
+Eyeball Spring
+Faun
+Fennec Fox
+(Desktop, Console and Mobile versions)
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Glittery Butterfly
+(Desktop, Console and Mobile versions)
+Glommer
+(Desktop, Console and Mobile versions)
+Hoardagron
+(Desktop, Console and Mobile versions)
+Honey Bee
+(Desktop, Console and Mobile versions)
+Ice Queen
+Itsy Betsy
+(Desktop, Console and Mobile versions)
+Junimo
+(Desktop, Console and Mobile versions)
+Lil' Harpy
+(Desktop, Console and Mobile versions)
+Mini Prime
+(Desktop, Console and Mobile versions)
+Moonling
+(Desktop, Console and Mobile versions)
+Pet Bunny
+(Desktop and Mobile versions)
+Pet Lizard
+Pet Parrot
+Pet Sapling
+Pet Spider
+Pet Turtle
+Phantasmal Dragon
+(Desktop, Console and Mobile versions)
+Pig
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Plantero
+(Desktop, Console and Mobile versions)
+Propeller Gato
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Puppy
+(Desktop, Console, Old-gen console and Mobile versions)
+Rez and Spaz
+(Desktop, Console and Mobile versions)
+Shadow Mimic
+Shark Pup
+(Desktop, Console and Mobile versions)
+Skeletron Jr.
+(Desktop, Console and Mobile versions)
+Slime Prince
+(Desktop, Console and Mobile versions)
+Slime Princess
+(Desktop, Console and Mobile versions)
+Slime Royals
+(Desktop, Console and Mobile versions)
+Spider Brain
+(Desktop, Console and Mobile versions)
+Spiffo
+(Desktop, Console and Mobile versions)
+Squashling
+Suspicious Eye
+(Desktop, Console and Mobile versions)
+Swarm Biter
+(Desktop, Console and Mobile versions)
+Tiki Spirit
+Tiny Deerclops
+(Desktop, Console and Mobile versions)
+Tiny Fishron
+(Desktop, Console and Mobile versions)
+Volt Bunny
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+(Old-gen console and 3DS versions)
+Pets
+Pet Bat
+Pet Cupid
+Pet Elfa
+Pet Guinea Pig
+Pet Old Lady
+Pet Slime
+Pet Tiphia
+Pet Turkey
+Pet Werewolf
+Pet Worm
+Pet Zombie
+Light Pets
+Crimson Heart
+Fairy
+(Desktop, Console and Mobile versions)
+Fairy Princess
+(Desktop, Console and Mobile versions)
+Flickerwick
+(Desktop, Console and Mobile versions)
+Jack 'O Lantern
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Shadow Orb
+Suspicious Looking Eye
+Toy Golem
+(Desktop, Console and Mobile versions)
+Wisp
+Mounts
+Basilisk
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console, Old-gen console and Mobile versions)
+Blessing of the Moon
+(Desktop, Console and Mobile versions)
+Book
+(Desktop, Console and Mobile versions)
+Bunny
+(Desktop, Console, Old-gen console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cute Fishron
+(Desktop, Console and Mobile versions)
+Curse of the Bat
+(Desktop, Console and Mobile versions)
+Dark Horse
+(Desktop, Console and Mobile versions)
+Drill
+(Desktop, Console and Mobile versions)
+Flamingo
+(Desktop, Console and Mobile versions)
+Form of the Fae
+(Desktop, Console and Mobile versions)
+Goat
+(Desktop, Console and Mobile versions)
+Golf Cart
+(Desktop, Console and Mobile versions)
+Instinct of the Raptor
+(Desktop, Console and Mobile versions)
+Lava Shark
+(Desktop, Console and Mobile versions)
+Majestic Horse
+(Desktop, Console and Mobile versions)
+Minecart
+Nature of the Rat
+(Desktop, Console and Mobile versions)
+Painted Horse
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Ship
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Roller Skates
+(Desktop, Console and Mobile versions)
+Rudolph
+Tree
+(Desktop, Console and Mobile versions)
+Santank
+(Desktop, Console and Mobile versions)
+Scutlix
+(Desktop, Console and Mobile versions)
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Turtle
+(Desktop, Console, Old-gen console and Mobile versions)
+UFO
+(Desktop, Console and Mobile versions)
+Unicorn
+(Desktop, Console and Mobile versions)
+Winged Slime
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minions
+Baby Finch
+(Desktop, Console and Mobile versions)
+Baby Slime
+Cattiva
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Desert Tiger
+(Desktop, Console and Mobile versions)
+Enchanted Daggers
+(Desktop, Console and Mobile versions)
+Flinx
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet
+Imp
+Pirate
+Pygmies
+Ravens
+Sanguine Bat
+(Desktop, Console and Mobile versions)
+Sharknado
+Spider
+Stardust Cell
+(Desktop, Console and Mobile versions)
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Twins
+UFO
+(Desktop, Console and Mobile versions)
+Vampire Frog
+(Desktop, Console and Mobile versions)
+Other
+Well Fed
+Plenty Satisfied
+(Desktop, Console and Mobile versions)
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
+Alchemic Enhancement
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Crate
+Dryad's Blessing
+(Desktop, Console and Mobile versions)
+Fishing
+Lucky
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Sonar
+Sugar Rush
+(Desktop, Console and Mobile versions)
+Torch Blessing
+(Desktop, Console and Mobile versions)
+Debuffs
+Damaging
+Acid Venom
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Burning
+Cursed Inferno
+Daybroken
+(Desktop, Console and Mobile versions)
+Dryad's Bane
+(Desktop, Console and Mobile versions)
+Electrified
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostburn
+Hellfire
+(Desktop, Console and Mobile versions)
+Hemorrhage
+(Desktop, Console and Mobile versions)
+On Fire!
+Penetrated
+(Desktop, Console and Mobile versions)
+Poisoned
+Shadowflame
+(Desktop, Console and Mobile versions)
+Suffocation
+Combat
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Bleeding
+Broken Armor
+Cerebral Mindtrick
+(Desktop, Console and Mobile versions)
+Ichor
+Mana Sickness
+(Desktop, Console, Old-gen console and Mobile versions)
+Oiled
+(Desktop, Console and Mobile versions)
+Tipsy
+Water Candle
+Weak
+Withered Armor
+(Desktop, Console and Mobile versions)
+Withered Weapon
+(Desktop, Console and Mobile versions)
+Movement
+Chilled
+Confused
+Distorted
+(Desktop, Console and Mobile versions)
+Frozen
+Mighty Wind
+(Desktop, Console and Mobile versions)
+Oozed
+(Desktop, Console and Mobile versions)
+Shimmering
+(Desktop, Console and Mobile versions)
+Slow
+Stoned
+(Desktop, Console and Mobile versions)
+Webbed
+(Desktop, Console and Mobile versions)
+Abilities
+Blackout
+Chaos State
+Creative Shock
+(Desktop, Console and Mobile versions)
+Cursed
+Darkness
+Obstructed
+(Desktop, Console and Mobile versions)
+Potion Sickness
+Silenced
+Visual
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Stinky
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Feral Bite
+(Desktop, Console and Mobile versions)
+Midas
+Moon Bite
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Horrified
+The Tongue
+Cannot be
+Inflicted
+Dazed
+(Desktop, Console and Mobile versions)

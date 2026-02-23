@@ -1,0 +1,831 @@
+Heart of the Elements
+Statistics
+Type
+Accessory
+Tooltip
+Summons all elementals to protect you
+'The heart of the world'
+Grants
+Buff
+Heart of the Elements
+Buff tooltip
+All elementals will protect you
+Inflicts
+Debuff
+Brimstone Flames
+100% chance
+Debuff duration
+4 seconds (Brimstone fireballs)
+Debuff tooltip
+Incinerating both body and mind
+Rarity
+Sell
+16
+Research
+1 required
+Sounds
+Tornado Indicator
+Tornado Spawn
+Water Spear
+Ice Mist
+Treble Clef
+Fireball
+Dropped by
+Entity
+Quantity
+Rate
+Brimstone Elemental
+(in
+get fixed boi
+worlds)
+1
+100%
+Summons
+Minions
+Sand Elemental
+Rare Sand Elemental
+Anahita
+Cloud Elemental
+Brimstone Elemental
+The
+Heart of the Elements
+is a craftable
+Hardmode
+accessory
+. It will summon all of the Elementals to assist the player and attack enemies.
+When equipped, the Heart of the Elements will summon a
+Brimstone Elemental
+, a
+Sand Elemental
+, a
+Cloud Elemental
+, and a
+Water Elemental
+to attack nearby enemies and a
+Rare Sand Elemental
+to heal the player. Elementals have a base damage of 50 and are affected by summon damage bonuses.
+Contents
+1
+Projectiles
+2
+Crafting
+2.1
+Recipe
+3
+Notes
+4
+Tips
+5
+Trivia
+6
+History
+Projectiles
+[
+edit
+]
+Type
+Source
+Note
+Brimstone Hellfireball
+Brimstone Elemental
+Pierces once and inflicts the
+Brimstone Flames
+debuff. On impact with an object, the brimstone fireball explodes, lasting for about 1 second. Not affected by gravity
+Frost Mist
+Anahita
+Change their direction after travelling around 45 blocks.
+Magical Note
+Anahita
+Become slower after travelling around 50 blocks. Not affected by gravity.
+Water Spear
+Anahita
+Have higher velocity than Anahita's other projectiles. Not affected by gravity.
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Ancient Manipulator
+Ingredient(s)
+Amount
+Elemental in a Bottle
+1
+Rare Elemental in a Bottle
+1
+Pearl of Enthrallment
+1
+Eye of the Storm
+1
+Rose Stone
+1
+Stardust Fragment
+6
+Result
+Heart of the Elements
+1
+Notes
+[
+edit
+]
+All of the elementals' attacks grant enemies 20 local
+immunity frames
+, except for the Sand Elemental that grants 30 local immunity frames with contact damage.
+Equipping the accessory in the vanity slot will summon all of its minions, but they will not attack nor damage enemies or spawn healing orbs for the player.
+Tips
+[
+edit
+]
+This accessory can be very helpful when performing less combat-oriented tasks such as
+fishing
+, as the elementals will keep most normal enemies at bay and allow the player's full attention to be focused on what they're doing.
+Potions
+such as the
+Heartreach Potion
+effectively grant homing to the Rare Sand Elemental's healing orbs.
+Trivia
+[
+edit
+]
+Despite being an "elemental" accessory similar to the
+Elemental Gauntlet
+or
+Quiver
+, it is craftable before defeating the Moon Lord and thus The Devourer of Gods.
+Fittingly for the item's name and summons, each of the Elemental minions seem to correspond to one of the classical Greek elements:
+The Brimstone Elemental minion corresponds to fire.
+The Cloud Elemental minion corresponds to air.
+The two Sand Elemental minions correspond to earth.
+The Anahita minion corresponds to water.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Now uses 6 Stardust Fragments in its recipe.
+No longer has its item name colored rainbow.
+2.0.3.007
+:
+Nerfed minion base damage from 90 to 50.
+Brimstone Elemental's hellfireballs no longer explode on death.
+2.0.2.001
+: Now spawns its minions while equipped in vanity slots, they will not attack or deal any damage to enemies.
+2.0.1.001
+: Increased the frame rate of the minions.
+1.5.1.001
+: Fireball and explosion now inflict Brimstone Flames for 4 seconds instead of 10.
+1.5.0.002
+: No longer grants the player 9 defense while equipped.
+1.5.0.001
+:
+All minions' base damages no longer scale through progression, and now scale with summon damage boosts.
+No longer grants any stats.
+No longer uses Aero Stone, Bloom Stone, Chaos Stone, or Cryo Stone in its recipe.
+1.4.5.004
+: Nerfed normal damage boost from 8% to 5%, and damage boost with the Elementals disabled from 10% to 7%.
+1.4.5.003
+: Now receives a jump speed reduction if the player has auto-jump enabled.
+1.4.5.002
+: Fixed minions not showing up for other players in multiplayer.
+1.4.5.001
+:
+All minions can no longer attack when initially spawning to prevent their compacted damage being exploited.
+Fixed an exploit that caused Elemental minions to fire much faster than intended.
+Tooltip now accurately displays its jump speed boost instead of it being exaggerated by 5x.
+1.4.3.002
+: Fixed tornadoes not properly dealing summon damage.
+1.4.3.001
+: Fixed minions not benefitting from increased all-class damage.
+1.4.2.104
+: Nerfed jump speed boost from 200% to 100% (220% to 110% when the elementals are hidden).
+1.4.2.102
+:
+Brimstone Elemental's Hellfireballs now inflict Brimstone Flames for 10 seconds instead of 16.67.
+Fixed sheeting errors.
+Fixed Brimstone Elemental's Hellfireballs dealing magic damage instead of summon damage.
+1.4.1.001
+:
+Buffed defense boost from 6 to 9.
+When the Elementals are enabled: buffed damage boost from 5% to 8%, removed critical strike chance boost, and nerfed life regeneration boost from 2 to 1.
+When the Elementals are disabled: buffed damage boost from 6% to 10%, removed critical strike chance boost, and nerfed life regeneration boost from 3 to 2.
+1.4.0.002
+:
+Sand Elemental minion's tornadoes now grant local immunity frames.
+Brimstone Elemental minion's Hellfireballs and their explosions now always grant 15 local immunity frames instead of scaling throughout progression, starting at 20.
+1.4.0.001
+:
+Condensed all of its buffs into the
+Heart of the Elements
+buff.
+Now grants increased stats if its visibility is toggled off.
+1.3.4.102
+: Resprited. Previous sprite was
+1.3.2.001
+: Nerfed max health boost from 50 to 20, and defense boost from 10 to 6.
+1.2.4.001
+: Fixed an oversight where it could be equipped at the same time as its components, resulting in duplicate summons.
+1.2.3.001
+: Damage now scales by 200% after defeating The Devourer of Gods instead of 250%.
+1.2.2.005
+: Toggling visibility now disables the waifus.
+1.2.1.004
+:
+Nerfed damage and critical strike chance boosts from 10% to 5%.
+Nerfed pre-Moon Lord waifu damage from 100 to 60, and post-Moon Lord damage from 300 to 100.
+1.2.0.002
+:
+Cloud Elemental changes:
+Shifted sprite offset.
+Increased local immunity frames from 10 initially, 8 post-Golem, 4 post-Moon Lord, 2 post-Devourer of Gods, and 1 post-Yharon to 20 initially, 15 post-Golem, 10 post-Moon Lord, 6 post-Devourer of Gods, and 3 post-Yharon.
+Tornado marks now grant 30 local immunity frames initially, 25 post-Golem, 20 post-Moon Lord, 16 post-Devourer of Gods, and 13 post-Yharon.
+Increased tornado local immunity frames from 15 initially, 9 post-Golem, 7 post-Moon Lord, 5 post-Devourer of Gods, and 3 post-Yharon to 20 initially, 15 post-Golem, 10 post-Moon Lord, 6 post-Devourer of Gods, and 3 post-Yharon.
+Tornadoes now only infinitely pierce after defeating Moon Lord, and pierce 3 times beforehand.
+Tornadoes now last thrice as long and no longer produce dust.
+Sand Elemental and Rare Sand Elemental changes:
+Shifted sprite offset.
+Increased local immunity frames from 10 initially, 8 post-Golem, 4 post-Moon Lord, 2 post-Devourer of Gods, and 1 post-Yharon to 20 initially, 15 post-Golem, 10 post-Moon Lord, 6 post-Devourer of Gods, and 3 post-Yharon.
+Tornado marks now grant 30 local immunity frames initially, 25 post-Golem, 20 post-Moon Lord, 16 post-Devourer of Gods, and 13 post-Yharon.
+Increased tornado local immunity frames from 15 initially, 9 post-Golem, 7 post-Moon Lord, 5 post-Devourer of Gods, and 3 post-Yharon to 20 initially, 15 post-Golem, 10 post-Moon Lord, 6 post-Devourer of Gods, and 3 post-Yharon.
+Tornadoes now only infinitely pierce after defeating Moon Lord, and pierce 3 times beforehand.
+Tornadoes now last thrice as long and no longer produce dust.
+Brimstone Elemental changes:
+Shifted sprite offset.
+Increased local immunity frames from 10 initially, 8 post-Golem, 4 post-Moon Lord, 2 post-Devourer of Gods, and 1 post-Yharon to 20 initially, 15 post-Golem, 10 post-Moon Lord, 6 post-Devourer of Gods, and 3 post-Yharon.
+Shifted sprite offset of Siren Lure.
+1.1.7.911
+:
+Nerfed damage of Elemental minions after defeating Moon Lord from 500 to 300.
+Nerfed damage multiplier after defeating Devourer of Gods from 3x to 2.5x.
+1.1.7.864
+:
+The Cloud Elemental minion now ignores 10 immunity frames instead of 6 before defeating Golem and 8 instead of 5 after defeating Golem.
+The Cloud Elemental minion's tornadoes now ignore 10 immunity frames instead of 6 before defeating Golem, and 7 instead of 5 after defeating Golem.
+The Rare Sand Elemental minion now ignores 10 immunity frames instead of 6 before defeating Golem and 8 instead of 5 after defeating Golem.
+The Brimstone Elemental minion now ignores 10 immunity frames instead of 6 before defeating Golem and 8 instead of 5 after defeating Golem.
+The Brimstone Elemental minion's Hellfireballs and their explosions now ignore 10 immunity frames instead of 6 before defeating Golem, and 7 instead of 5 after defeating Golem.
+The Sand Elemental minion now ignores 10 immunity frames instead of 6 before defeating Golem and 8 instead of 5 after defeating Golem.
+1.1.7.861
+:
+Altered lighting.
+No longer passively damages enemies that get close to the player.
+1.1.7.855
+: Elementals now grant local immunity frames instead of global immunity frames when hitting enemies.
+1.1.7.803
+: The Elemental minions now stay at set positions relative to the player instead of gathering near them.
+1.1.7.701
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

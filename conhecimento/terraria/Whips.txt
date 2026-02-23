@@ -1,0 +1,1417 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+This article is about the group of summon weapons. For the hook, see
+Ivy Whip
+.
+"Tag" redirects here. For tags used for displaying various special messages in chat, see
+Chat § Tags
+.
+Whips
+are
+summon weapons
+that swing in an arcing motion instead of summoning a secondary character. Like all summon weapons, whips receive damage bonuses from
+summon damage
+and cannot normally deal
+critical hits
+. The last enemy hit by a whip will be targeted by the player's
+minions
+and
+sentries
+, as if the player had pressed
+⚷
+Open / Activate
+on the enemy with a minion/sentry-summoning weapon.
+Whips inflict a special tag effect on struck enemies for 4 seconds.
+[
+1
+]
+When
+minions
+and
+sentries
+attack tagged enemies, the whip's tag damage is added to the damage dealt. Some whip tags may have additional effects other than tag damage, such as granting critical strike chance to
+minions
+and
+sentries
+, granting
+buffs
+to the player, or generating extra projectiles.
+Only one type of tag effect can be applied to an enemy at a time. Hitting an enemy with a whip clears all existing tag effects from other whips on the enemy before applying the whip's tag effect.
+[
+2
+]
+Whips pierce an unlimited number of enemies, but will deal progressively less damage to each additional enemy they hit per swing. The damage dealt will be reduced by a fixed percentage on each consecutive hit. This stat for each whip is listed as "Multihit penalty" in the table
+below
+.
+Whips can have the same
+modifiers
+as
+swords
+. They can receive modifiers that affect size or critical strike chance despite these two stats not having actual effect. Their best modifier is
+Legendary
+.
+Contents
+1
+Types
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+History
+6
+References
+Types
+[
+edit
+]
+There are 18 different types of whips, 10 of which are
+Hardmode
+-exclusive.
+Name
+Damage
+Velocity
+Use time
+Knockback
+Range
+(tiles)
+On-hit effect
+Multihit penalty
+HM
+Rarity
+Sell
+Source
+Cobwhip
+Internal
+Item ID
+: 5473
+9
+6
+35
+(Slow)
+0.7
+(Extremely weak)
+9
+3 summon tag damage,
+spider minion
+60%
+❌
+01*
+1
+SC
+50
+CC
+Crafted:
+30
++ 10
+( @
+)
+Constellation
+Internal
+Item ID
+: 5479
+130
+8
+30
+(Average)
+4
+(Weak)
+33
+15 summon tag damage
+and 15% critical chance,
+friendly stars
+10%
+✔️
+10*
+10
+GC
+Crafted:
+18
+( @
+)
+Cool Whip
+Internal
+Item ID
+: 4911
+45
+8
+30
+(Average)
+1.5
+(Extremely weak)
+23
+6 summon tag damage,
+snowflake minion,
+Frostbite
+30%
+✔️
+04*
+4
+GC
+Crafted:
+8
++ 8
++
+( @
+/
+)
+Dark Harvest
+Internal
+Item ID
+: 4680
+110
+12
+27
+(Average)
+3
+(Very weak)
+28
+15 summon tag damage,
+dark energy,
+attack speed
+bonus
+10%
+✔️
+08*
+10
+GC
+Dropped by
+Pumpking
+.
+Durendal
+Internal
+Item ID
+: 4678
+55
+12
+28
+(Average)
+2
+(Very weak)
+24
+9 summon tag damage,
+attack speed
+bonus
+20%
+✔️
+05*
+4
+GC
+60
+SC
+Crafted:
+12
+( @
+/
+)
+Electric Eel
+Internal
+Item ID
+: 5478
+150
+8
+30
+(Average)
+3
+(Very weak)
+30
+12 summon tag damage
+and 5% critical chance,
+electric energy
+5%
+✔️
+08*
+5
+GC
+Dropped by
+Duke Fishron
+.
+Firecracker
+Internal
+Item ID
+: 4912
+37
+8
+30
+(Average)
+2
+(Very weak)
+21
+Blazing energy,
+Hellfire
+34%
+✔️
+04*
+3
+GC
+Dropped by
+Wall of Flesh
+.
+Kaleidoscope
+Internal
+Item ID
+: 4914
+170
+12
+30
+(Average)
+4
+(Weak)
+33
+20 summon tag damage
+and 10% critical chance
+20%
+✔️
+08*
+5
+GC
+Dropped by
+Empress of Light
+.
+Leather Whip
+Internal
+Item ID
+: 4672
+14
+8
+30
+(Average)
+1
+(Extremely weak)
+11
+4 summon tag damage
+50%
+❌
+01*
+2
+GC
+Purchased from the
+Zoologist
+(
+10
+GC
+).
+Morning Star
+Internal
+Item ID
+: 4679
+160
+8
+35
+(Slow)
+11
+(Extremely strong)
+28
+8 summon tag damage
+and 12% critical chance
+5%
+✔️
+08*
+6
+GC
+Dropped by
+Blue Armored Bones
+,
+Hell Armored Bones
+, and
+Rusty Armored Bones
+.
+Possession
+Internal
+Item ID
+: 5480
+110
+8
+30
+(Average)
+4
+(Weak)
+34
+25 summon tag damage
+and 10% critical chance, prophetic energy
+5%
+✔️
+10*
+10
+GC
+Dropped by
+Moon Lord
+.
+Slime Whip
+Internal
+Item ID
+: 5688
+12
+8
+30
+(Average)
+1
+(Extremely weak)
+11
+3 summon tag damage,
+Slime
+,
+On Fire!
+60%
+❌
+01*
+50
+CC
+Crafted:
+50
+( @
+)
+Snapthorn
+Internal
+Item ID
+: 4913
+18
+8
+30
+(Average)
+1.5
+(Extremely weak)
+15
+6 summon tag damage,
+attack speed
+bonus,
+Poisoned
+40%
+❌
+03*
+1
+GC
+Crafted:
+15
++ 3
++ 12
+( @
+/
+)
+Soulscourge
+Internal
+Item ID
+: 5474
+17
+8
+30
+(Average)
+1.35
+(Extremely weak)
+14
+5 summon tag damage
+40%
+❌
+01*
+1
+GC
+Crafted:
+12
+( @
+/
+)
+Spinal Tap
+Internal
+Item ID
+: 5074
+29
+10
+30
+(Average)
+2
+(Very weak)
+18
+7 summon tag damage
+10%
+❌
+02*
+1
+GC
+50
+SC
+Crafted:
+90
++ 55
+( @
+)
+Starcrash
+Internal
+Item ID
+: 5476
+18
+8
+30
+(Average)
+1.5
+(Extremely weak)
+17
+2 summon tag damage, primed energy
+30%
+❌
+02*
+2
+GC
+50
+SC
+Crafted:
+20
++ 10
++ 10
+( @
+/
+)
+Vasculash
+Internal
+Item ID
+: 5475
+19
+8
+30
+(Average)
+1.25
+(Extremely weak)
+13
+5 summon tag damage
+40%
+❌
+01*
+1
+GC
+Crafted:
+12
+( @
+/
+)
+Vulgar Display of Flower
+Internal
+Item ID
+: 5477
+75
+8
+30
+(Average)
+2
+(Very weak)
+27
+9 summon tag damage, volatile energy
+15%
+✔️
+07*
+6
+GC
+Dropped by
+Plantera
+.
+Notes
+[
+edit
+]
+All whips are affected by
+melee speed
+bonuses, the
+autoswing
+effect from the
+Feral Claws
+and its upgrades, and bonuses from
+flasks
+. Any other melee bonuses do not affect whips.
+Whip tag effects only apply to minions, sentries, any projectiles fired by them, and
+Stardust Guardian
+. They do not apply to whips themselves, any additional projectiles spawned by them, or other things that deal summon damage like
+Ram Rune
+and certain
+mounts
+.
+[
+3
+]
+Whips produce a
+unique sound
+when used.
+Whips swing in varying arcs, but this is purely visual with no hitbox change.
+Tips
+[
+edit
+]
+The summon tag bonus has a greater effect on minions and sentries with low base damage.
+Melee-oriented armor sets and equipment, such as the
+Feral Claws
+, can greatly increase whips' effectiveness, since they benefit from melee
+attack speed
+bonuses.
+Whips are effective against enemies that pass through
+blocks
+, such as
+worm enemies
+,
+Cursed Skulls
+, and
+casters
+with destructible projectiles.
+Whips' large range and ability to attack through blocks make them useful for breaking
+thorny bushes
+,
+vines
+, and safely trigger
+Rolling Cacti
+to roll away.
+Trivia
+[
+edit
+]
+Whips were added as a homage to summoners with whips from the Japanese science fantasy media franchise
+Final Fantasy
+, notably
+Rydia
+from the video game
+Final Fantasy IV
+. They also reference the monster-catching and summoning Beastmaster class from the video game
+Final Fantasy V
+.
+In real life,
+whips
+are generally used on animals, for training and performance purposes. This is potentially why the
+Zoologist
+sells the
+Leather Whip
+.
+Despite its name, the
+Ivy Whip
+is a
+hook
+, present before whips were added to the game.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.4
+: Fully restored the hitbox of whips to match
+1.4.4
+'s, and adjusted the backswing's visuals to match it (the swing now always collides as if it is up-to-down, for damage consistency).
+Desktop 1.4.5.0
+:
+Added
+Cobwhip
+,
+Slime Whip
+,
+Soulscourge
+,
+Vasculash
+,
+Starcrash
+,
+Vulgar Display of Flower
+,
+Electric Eel
+,
+Constellation
+, and
+Possession
+.
+Different whip tags can no longer stack with one another. Hitting an enemy with a whip now clears the effect of any other whip that is active.
+Whips now apply unique "tag" effects to enemies instead of
+debuffs
+.
+Whips now use varying arcs when swung.
+Whips now show their use time in their tooltip.
+Desktop 1.4.4
+: Whip tags and effects now apply to sentry damage (the same way they apply to minions).
+Desktop 1.4.1
+:
+Added
+Spinal Tap
+.
+Whips now benefit from the effects of
+flasks
+.
+Every whip (except for
+Leather Whip
+) got a range increase.
+Speed modifiers no longer have an inverse effect on range.
+Whip damage penalty is now heavier on early whips and lighter on later whips.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, field
+TagDuration
+in
+Terraria.GameContent.Items.UniqueTagEffect.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+TryApplyTagToNPC()
+in
+Terraria.GameContent.Items.TagEffectState.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.5
+source code, methods
+CanRunHitEffects()
+in
+Terraria.GameContent.Items.WhipTagEffect.cs
+and
+SetDefaults()
+in
+Terraria.Projectile.cs
+and fields
+Sets.MinionShot
+in
+Terraria.ID.ProjectileID.cs
+and
+Sets.SentryShot
+in
+Terraria.ID.ProjectileID.cs
+.
+View or edit this template
+Weapons
+(List)
+:
+Melee weapons
+Ranged weapons
+Magic weapons
+Summon weapons
+Melee Weapons
+Ore
+Swords
+Shortswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Broadswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Light's Bane
+Blood Butcherer
+Volcano
+Hardmode
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Saber
+Claymore
+Pre-Hardmode
+Wooden Sword
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Cactus Sword
+Zombie Arm
+Gladius
+(Desktop, Console and Mobile versions)
+Breathing Reed
+(Desktop, Console and Mobile versions)
+Ruler
+(Desktop, Console and Mobile versions)
+Umbrella
+(Desktop, Console and Mobile versions)
+Tragic Umbrella
+(Desktop, Console and Mobile versions)
+Tentacle Spike
+(Desktop, Console and Mobile versions)
+Mandible Blade
+(Desktop, Console and Mobile versions)
+Bladed Glove
+Stylish Scissors
+(Desktop, Console and Mobile versions)
+Candy Cane Sword
+(Desktop, Console, Old-gen console and Mobile versions)
+Bat Bat
+(Desktop, Console and Mobile versions)
+Bone Sword
+Flymeal
+(Desktop, Console and Mobile versions)
+Katana
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Blade
+Muramasa
+Exotic Scimitar
+(Desktop, Console and Mobile versions)
+Phaseblade
+Starfury
+Purple Clubberfish
+Enchanted Sword
+Bee Keeper
+Blade of Grass
+Falcon Blade
+Night's Edge
+Hardmode
+Pearlwood Sword
+Classy Cane
+(Desktop, Console and Mobile versions)
+Waffle's Iron
+(Desktop, Console and Mobile versions)
+Ham Bat
+(Desktop, Console and Mobile versions)
+Slap Hand
+(Desktop, Console and Mobile versions)
+Breaker Blade
+Phasesaber
+Ice Sickle
+Cutlass
+Frostbrand
+Excalibur
+Seedler
+(Desktop, Console and Mobile versions)
+Beam Sword
+Bladetongue
+(Desktop, Console and Mobile versions)
+Brand of the Inferno
+(Desktop, Console and Mobile versions)
+Death Sickle
+Fetid Baghnakhs
+(Desktop, Console and Mobile versions)
+Keybrand
+Psycho Knife
+(Desktop, Console and Mobile versions)
+Flying Dragon
+(Desktop, Console and Mobile versions)
+The Horseman's Blade
+Christmas Tree Sword
+True Excalibur
+True Night's Edge
+Terra Blade
+Influx Waver
+(Desktop, Console and Mobile versions)
+Starlight
+(Desktop, Console and Mobile versions)
+Star Wrath
+(Desktop, Console and Mobile versions)
+Meowmere
+(Desktop, Console and Mobile versions)
+Tizona
+(Old-gen console and 3DS versions)
+Other Melee Weapons
+Spears
+Ore
+Cobalt Naginata
+Palladium Pike
+Mythril Halberd
+Orichalcum Halberd
+Adamantite Glaive
+Titanium Trident
+Gungnir
+Chlorophyte Partisan
+Other
+Spear
+Trident
+Storm Spear
+(Desktop, Console and Mobile versions)
+The Rotted Fork
+Swordfish
+Dark Lance
+Mushroom Spear
+Ghastly Glaive
+(Desktop, Console and Mobile versions)
+Obsidian Swordfish
+North Pole
+Tonbogiri
+(Old-gen console and 3DS versions)
+Boomerangs
+Wooden
+Enchanted
+Ice
+Shroomerang
+(Desktop, Console and Mobile versions)
+Trimarang
+(Desktop, Console and Mobile versions)
+Fruitcake Chakram
+(Desktop, Console, Old-gen console and Mobile versions)
+Bloody Machete
+Thorn Chakram
+Combat Wrench
+(Desktop, Console and Mobile versions)
+Flamarang
+Flying Knife
+(Desktop, Console and Mobile versions)
+Light Disc
+Bananarang
+Sergeant United Shield
+(Desktop, Console and Mobile versions)
+Paladin's Hammer
+Possessed Hatchet
+Axearang
+(Desktop, Console and Mobile versions)
+Flails
+Chain Knife
+Mace
+(Desktop, Console and Mobile versions)
+Flaming Mace
+(Desktop, Console and Mobile versions)
+Ball O' Hurt
+The Meatball
+Blue Moon
+Anchor
+Sunfury
+KO Cannon
+Chain Guillotines
+(Desktop, Console and Mobile versions)
+Dao of Pow
+Drippler Crippler
+(Desktop, Console and Mobile versions)
+Flower Pow
+Golem Fist
+Flairon
+Yoyos
+(Desktop, Console and Mobile versions)
+Wooden Yoyo
+Rally
+Malaise
+Artery
+Amazon
+Hive-Five
+Code 1
+Valor
+Cascade
+Format:C
+Chik
+Hel-Fire
+Amarok
+Code 2
+Gradient
+Yelets
+Red's Throw
+Valkyrie Yoyo
+Kraken
+The Eye of Cthulhu
+Terrarian
+Other
+Terragrim
+(Desktop, Console and Mobile versions)
+Ale Tosser
+(Desktop, Console and Mobile versions)
+Arkhalis
+(Desktop, Console and Mobile versions)
+Shadowflame Knife
+(Desktop, Console and Mobile versions)
+Flint
+(Desktop, Console and Mobile versions)
+Jousting Lance
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Shadow
+(Desktop, Console and Mobile versions)
+Sleepy Octopod
+(Desktop, Console and Mobile versions)
+Scourge of the Corruptor
+Vampire Knives
+Sky Dragon's Fury
+(Desktop, Console and Mobile versions)
+Daybreak
+(Desktop, Console and Mobile versions)
+Solar Eruption
+(Desktop, Console and Mobile versions)
+Zenith
+(Desktop, Console and Mobile versions)
+True Copper Shortsword
+(Desktop, Console and Mobile versions)
+Removed
+Weapons
+Scythe
+(3DS version)
+Soul Scythe
+Icemourne
+(3DS version)
+Ranged Weapons
+Arrow
+consuming
+Bows
+Wooden
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Pearlwood
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Blood Rain
+(Desktop, Console and Mobile versions)
+Demon
+Tendon
+Hellwing
+(Desktop, Console and Mobile versions)
+The Bee's Knees
+(Desktop, Console and Mobile versions)
+Molten Fury
+Marrow
+Phantom Phoenix
+(Desktop, Console and Mobile versions)
+Daedalus Stormbow
+(Desktop, Console and Mobile versions)
+Ice
+Shadowflame
+(Desktop, Console and Mobile versions)
+Aerial Bane
+(Desktop, Console and Mobile versions)
+Tsunami
+Pulse
+(Desktop, Console, Old-gen console and Mobile versions)
+Eventide
+(Desktop, Console and Mobile versions)
+Phantasm
+(Desktop, Console and Mobile versions)
+Sharanga
+(Old-gen console and 3DS versions)
+Repeaters
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Hallowed
+Chlorophyte Shotbow
+Vulcan
+(Old-gen console and 3DS versions)
+Bullet
+consuming
+Manual
+Guns
+Flintlock Pistol
+Boomstick
+The Undertaker
+Handgun
+Shotgun
+Quad-Barrel Shotgun
+(Desktop, Console and Mobile versions)
+Revolver
+(Desktop, Console, Old-gen console and Mobile versions)
+Phoenix Blaster
+Onyx Blaster
+(Desktop, Console and Mobile versions)
+Venus Magnum
+Sniper Rifle
+Egg Cannon
+(3DS version)
+Automatic
+Guns
+Minishark
+Pew-matic Horn
+(Desktop, Console and Mobile versions)
+Clockwork Assault Rifle
+Red Ryder
+(Desktop, Console, Old-gen console and Mobile versions)
+Gatligator
+(Desktop, Console, Old-gen console and Mobile versions)
+Megashark
+Musket
+Tactical Shotgun
+Uzi
+Chain Gun
+Xenopopper
+(Desktop, Console and Mobile versions)
+Vortex Beater
+(Desktop, Console and Mobile versions)
+S.D.M.G.
+(Desktop, Console and Mobile versions)
+Rocket
+consuming
+Proximity Mine Launcher
+Rocket Launcher
+Grenade Launcher
+Snowman Cannon
+Electrosphere Launcher
+(Desktop, Console and Mobile versions)
+Celebration
+(Desktop, Console and Mobile versions)
+Celebration Mk2
+(Desktop, Console and Mobile versions)
+Other Ranged Weapons
+Alternate
+Ammo
+Arrows
+Stake Launcher
+Bullets
+Candy Corn Rifle
+Rockets
+Stynger
+Jack 'O Lantern Launcher
+Nail Gun
+(Desktop, Console and Mobile versions)
+Special
+Ammo
+Darts
+Blowpipe
+Blowgun
+Dart Pistol
+(Desktop, Console and Mobile versions)
+Dart Rifle
+(Desktop, Console and Mobile versions)
+Gel
+Flamethrower
+Elf Melter
+Fallen Star
+Star Cannon
+Super Star Shooter
+(Desktop, Console and Mobile versions)
+Other
+Sandgun
+Snowball Cannon
+Coin Gun
+Unlimited
+Ammo
+Water Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintball Gun
+(Desktop, Console and Mobile versions)
+Harpoon
+Barrel Launcher
+(Desktop, Console and Mobile versions)
+Toxikarp
+(Desktop, Console and Mobile versions)
+Piranha Gun
+Consumable
+Paper Airplanes
+(Desktop, Console and Mobile versions)
+Snowball
+Mud Ball
+Rotten Egg
+Shuriken
+Throwing Knife
+Bone
+(Desktop, Console and Mobile versions)
+Poisoned
+Star Anise
+(Desktop, Console, Old-gen console and Mobile versions)
+Spiky Ball
+Frost Daggerfish
+(Desktop, Console and Mobile versions)
+Javelin
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Bone
+Molotov Cocktail
+(Desktop, Console, Old-gen console and Mobile versions)
+Beenade
+Grenade
+Sticky
+(Desktop, Console, Old-gen console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Happy
+(Desktop, Console and Mobile versions)
+Magic Weapons
+Direct
+Gem Staves
+Amethyst Staff
+Topaz Staff
+Sapphire Staff
+Emerald Staff
+Amber Staff
+(Desktop, Console and Mobile versions)
+Ruby Staff
+Diamond Staff
+Other
+Wand of Sparking
+(Desktop, Console and Mobile versions)
+Wand of Frosting
+(Desktop, Console and Mobile versions)
+Gray Zapinator
+(Desktop, Console and Mobile versions)
+Aqua Scepter
+Thunder Zapper
+(Desktop, Console and Mobile versions)
+Space Gun
+Ice Rod
+Killing Deck
+(Desktop, Console and Mobile versions)
+Golden Shower
+Demon Scythe
+Laser Rifle
+Magic Dagger
+Orange Zapinator
+(Desktop, Console and Mobile versions)
+Sky Fracture
+(Desktop, Console and Mobile versions)
+Shadowflame Hex Doll
+(Desktop, Console and Mobile versions)
+Crystal Serpent
+(Desktop, Console and Mobile versions)
+Leaf Blower
+Frost Staff
+Poison Staff
+Razorpine
+Heat Ray
+Venom Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Unholy Trident
+Bubble Gun
+Laser Machinegun
+(Desktop, Console and Mobile versions)
+Charged Blaster Cannon
+(Desktop, Console and Mobile versions)
+Last Prism
+(Desktop, Console and Mobile versions)
+Betsy's Wrath
+(Desktop, Console and Mobile versions)
+Zapinator
+(3DS version)
+Area Effect
+Vilethorn
+Nettle Burst
+Crimson Rod
+Nimbus Rod
+Clinger Staff
+(Desktop, Console and Mobile versions)
+Crystal Vile Shard
+(Desktop, Console and Mobile versions)
+Blood Thorn
+(Desktop, Console and Mobile versions)
+Magnet Sphere
+Rainbow Gun
+Inferno Fork
+Toxic Flask
+(Desktop, Console and Mobile versions)
+Tome of Infinite Wisdom
+(Desktop, Console and Mobile versions)
+Resonance Scepter
+(Desktop, Console and Mobile versions)
+Homing
+Bee Gun
+Book of Skulls
+Weather Pain
+(Desktop, Console and Mobile versions)
+Medusa Head
+(Desktop, Console and Mobile versions)
+Spirit Flame
+(Desktop, Console and Mobile versions)
+Wasp Gun
+Bat Scepter
+Razorblade Typhoon
+Nightglow
+(Desktop, Console and Mobile versions)
+Stellar Tune
+(Desktop, Console and Mobile versions)
+Spectre Staff
+Nebula Blaze
+(Desktop, Console and Mobile versions)
+Nebula Arcanum
+(Desktop, Console and Mobile versions)
+Bouncing
+Water Bolt
+Flower of Fire
+Crystal Storm
+Cursed Flames
+Flower of Frost
+Magical Harp
+Staff of Earth
+Shadowbeam Staff
+Controlled
+Magic Missile
+Flamelash
+Meteor Staff
+(Desktop, Console and Mobile versions)
+Rainbow Rod
+Life Drain
+(Desktop, Console and Mobile versions)
+Blizzard Staff
+Lunar Flare
+(Desktop, Console and Mobile versions)
+Summon Weapons
+Minions
+Finch Staff
+(Desktop, Console and Mobile versions)
+Slime Staff
+Flinx Staff
+(Desktop, Console and Mobile versions)
+Digtoise
+(Desktop, Console and Mobile versions)
+Abigail's Flower
+(Desktop, Console and Mobile versions)
+Mushroom Staff
+(Desktop, Console and Mobile versions)
+Cattiva
+(Desktop, Console and Mobile versions)
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Vampire Frog Staff
+(Desktop, Console and Mobile versions)
+Imp Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Blade Staff
+(Desktop, Console and Mobile versions)
+Sanguine Staff
+(Desktop, Console and Mobile versions)
+Optic Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pygmy Staff
+Raven Staff
+Desert Tiger Staff
+(Desktop, Console and Mobile versions)
+Tempest Staff
+Deadly Sphere Staff
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Xeno Staff
+(Desktop, Console and Mobile versions)
+Stardust Cell Staff
+(Desktop, Console and Mobile versions)
+Stardust Dragon Staff
+(Desktop, Console and Mobile versions)
+Sentries
+Houndius Shootius
+(Desktop, Console and Mobile versions)
+Barnacle Staff
+(Desktop, Console and Mobile versions)
+Queen Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Staff of the Frost Hydra
+Rainbow Crystal Staff
+(Desktop, Console and Mobile versions)
+Lunar Portal Staff
+(Desktop, Console and Mobile versions)
+Ballista Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Explosive Trap Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Flameburst Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Lightning Aura Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Whips
+(Desktop, Console and Mobile versions)
+Cobwhip
+Slime Whip
+Leather Whip
+Soulscourge
+Vasculash
+Snapthorn
+Starcrash
+Spinal Tap
+Firecracker
+Cool Whip
+Durendal
+Vulgar Display of Flower
+Morning Star
+Dark Harvest
+Electric Eel
+Kaleidoscope
+Constellation
+Possession
+Other Weapons
+Explosive
+Bomb
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Scarab
+(Desktop, Console and Mobile versions)
+Power
+(Desktop, Console and Mobile versions)
+Sticky Power
+(Desktop, Console and Mobile versions)
+Dynamite
+Sticky
+(Desktop, Console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Bomb Fish
+(Desktop, Console and Mobile versions)
+Holy Hand Grenade
+(3DS version)
+Placeable
+Snowball Launcher
+Cannon
+Bunny Cannon
+Land Mine
+(
+Traps
+)
+(
+Lava
+)
+Thrown
+Holy Water
+Unholy
+Blood
+(Desktop, Console and Mobile versions)
+Pretty Mirror
+(Desktop, Console and Mobile versions)
+Tool Weapon
+Acorn Slingshot
+(Desktop, Console and Mobile versions)
+Flare Gun

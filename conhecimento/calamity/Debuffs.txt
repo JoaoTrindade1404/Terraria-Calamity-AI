@@ -1,0 +1,1698 @@
+Debuffs
+are status effects inflicted on a player or
+enemy
+during combat or through various items or the environment. In contrast with
+buffs
+, debuffs are almost universally negative and cannot be removed by the player via
+Right Click
+on their icons. This page lists all debuffs added by the Calamity Mod, new mechanics involving debuffs, and changes to vanilla debuffs.
+Contents
+1
+Debuff Resistances and Vulnerabilities
+1.1
+Amplification
+1.2
+NPC-Specific Resistances
+1.3
+Debuffs by Category
+1.3.1
+Cold debuffs
+1.3.2
+Water debuffs
+1.3.3
+Sickness debuffs
+1.3.4
+Electricity debuffs
+1.3.5
+Heat debuffs
+2
+Boss Slows and Stuns
+2.1
+Boss Slowing Debuffs
+2.2
+Boss Stunning Debuffs
+3
+List of debuffs
+3.1
+From enemies
+3.2
+From Alcohols
+3.3
+From Items and the Environment
+3.4
+From the player
+4
+Vanilla Debuff Changes
+5
+Trivia
+6
+See also
+Debuff Resistances and Vulnerabilities
+[
+edit
+]
+The Calamity Mod introduces a debuff resistance and vulnerability system. There are five sets of debuffs that enemies may be resistant or vulnerable to: cold, water, sickness, electricity and heat. If an NPC is vulnerable to one of these sets, damage over time (DoT) effects from that set are 2x as effective. If an NPC is resistant to one of these sets, all effects from that set are 0.5x as effective.
+In the table below,
+represents a vulnerability and
+represents a resistance.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Amplification
+[
+edit
+]
+Certain buffs, debuffs, and equipment can amplify the effects of these vulnerabilities or cancel out resistances:
+NPCs that are
+Wet
+or submerged in
+water
+,
+lava
+, or
+honey
+are considered vulnerable to electricity.
+If that NPC is already vulnerable to electricity, then electricity debuffs are 1.5x more effective again on that NPC. This means they will be 3x as effective in total.
+If that NPC is resistant to electricity, then being Wet or submerged cancels out the resistance. This means that electricity debuffs will work as normal while that NPC is Wet or submerged.
+The same logic applies to
+Slimed
+or
+Sparkle Slimed
+NPCs with heat debuffs as well as
+Irradiated
+NPCs with sickness debuffs.
+Item
+Debuff Type
+Boost
+Cryo Stone
+Cold
++50%
+Snow armor
+Cold
++25%
+Sea Spirit Amulet
+Water
++35%
+Evergreen Gin
+Water
+Sickness
++50%
+Toxic Heart
+Sickness
++50%
+Fireball
+Heat
++50%
+Flame Waker Boots
+Heat
++25%
+Hellfire Treads
+Heat
++50%
+NPC-Specific Resistances
+[
+edit
+]
+Some NPCs are less affected by their vulnerabilities:
+Worm NPCs that are vulnerable to a certain set of debuffs only cause them to be 1.5x as effective, rather than the normal 2x.
+Similarly, amplifications only increase effectiveness by 1.25x instead of 1.5x (bringing the total to 1.875x effectiveness from 3x).
+The Slime God
+shares this logic, but only for heat debuffs.
+Debuffs by Category
+[
+edit
+]
+Cold debuffs
+[
+edit
+]
+Frostbite
+Frostburn
+Glacial State
+Nightwither
+Water debuffs
+[
+edit
+]
+Crush Depth
+Eutrophication
+Riptide
+Sickness debuffs
+[
+edit
+]
+Absorber Affliction
+Acid Venom
+Astral Infection
+Brain Rot
+Burning Blood
+Plague
+Poisoned
+Sage Poison
+Sulphuric Poisoning
+Whispering Death
+Electricity debuffs
+[
+edit
+]
+Electrified
+Galvanic Corrosion
+Heat debuffs
+[
+edit
+]
+Banishing Fire
+Brimstone Flames
+Burning
+Cursed Inferno
+Daybroken
+Dragonfire
+God Slayer Inferno
+Hellfire
+Holy Flames
+On Fire!
+Shadowflame
+Vulnerability Hex
+Weak Brimstone Flames
+Boss Slows and Stuns
+[
+edit
+]
+In the Calamity Mod, many
+bosses
+are now vulnerable to most debuffs that allow them to be slowed down or stunned. However, after being afflicted with one of these debuffs, the boss will become immune to slowing effects from these debuffs for 30 seconds.
+Boss Slowing Debuffs
+[
+edit
+]
+Temporal Sadness
+Time Distortion
+Vaporfied
+Vulnerability Hex
+Boss Stunning Debuffs
+[
+edit
+]
+Eutrophication
+Galvanic Corrosion
+Glacial State
+Webbed
+List of debuffs
+[
+edit
+]
+From
+enemies
+[
+edit
+]
+Debuff
+From
+Effect
+Tooltip
+Armor Crunch
+Golem
+,
+Ravager
+,
+Earth Elemental
+,
+The Leviathan
+, several Skeleton-type
+Dungeon
+enemies, and various
+weapons
+.
+-15 defense and -50% damage reduction (to player)
+-15% damage reduction (to enemy)
+Your armor is shredded
+Astral Infection
+Astrum Aureus
+,
+Astrum Deus
+, enemies in the
+Astral Infection
+biome, Astral Infection-themed items,
+Nucleogenesis
+, and
+The Amalgam
+.
+No health regeneration
+-12 health per second and -10% damage (to player)
+-37.5 health per second and -5% contact damage (to enemy)
+Your flesh is melting off
+Boss Effects
+While any
+boss
+is alive
+-80% spawn rate
+-99.9% maximum spawn count
++400% Nurse healing cost
+Target Dummy and Super Dummy hitboxes are disabled
+The nearby boss is:
+Greatly reducing enemy spawn rates
+Increasing Nurse healing cost by 400%
+Disabling Target and Super Dummy hitboxes
+Brain Rot
+Eater of Worlds
+,
+The Hive Mind
+,
+Corruptor
+, and weapons dropped from The Hive Mind.
+No health regeneration
+-4 health per second (to player)
+-20 health per second (to enemy)
+Your neurons are popping like corn kernels
+Brimstone Flames
+Brimstone Elemental
+,
+Calamitas Clone
+and her brothers,
+Exo Mechs
+,
+The Torch God
+, enemies in the
+Brimstone Crag
+,
+Lava Chicken Broth
+, and various weapons.
+No health regeneration
+-15 health per second (to player)
+-30 health per second (to enemy)
+Incinerating both body and mind
+Burning Blood
+Eye of Cthulhu
+and its minions,
+The Perforators
+, enemies from the
+Blood Moon
+,
+Rem's Revenge
+,
+Respiteblock
+, and several Blood themed weapons.
+No health regeneration
+-4 health per second (to player)
+-20 health per second (to enemy)
+Your blood is on fire
+Clamity
+Giant Clam
+Increased spawn rate of Clams
+0% spawn rate of everything else
+The clams have been angered!
+Crush Depth
+The Abyss
+and some of its enemies,
+Briny Baron
+,
+Unstable Caster's Gauntlet
+,
+The Old Reaper
+, and Abyss-themed items.
+No health regeneration
+-9 health per second (to player)
+-50 health per second (to enemy)
+Crushed by aquatic pressure
+Dragonfire
+Yharon, Dragon of Rebirth
+, The Torch God, Lava Chicken Broth, and items dropped from Yharon.
+No life regeneration and -30 health per second (to player)
+-480 health per second (to enemy)
+Engulfed by roaring flames
+Extreme Gravity
+Astrum Deus
+and
+The Devourer of Gods
+-25% flight time
+Infinite flight is disabled
+25% decreased wing time
+Infinite flight is disabled
+Fish Alert
+Luminous Corvina
+Enemies in the Abyss can notice the player more easily and from further away.
+The abyssal creatures have spotted you!
+God Slayer Inferno
+Signus, Envoy of the Devourer
+, The Devourer of Gods and his minions, The Torch God, Lava Chicken Broth,
+Prismatic armor
+, and The Devourer of Gods-themed items.
+No health regeneration
+-25 health per second (to player)
+-125 health per second (to enemy)
+Your flesh is burning off
+Hadopelagic Pressure
+Layer 4
+Abyss
+enemies and Post-
+Polterghast
+Abyss-themed weapons.
+No health regeneration
+20 health per second (to player)
+200 health per second (to enemy)
+Rapidly sinking to a watery grave
+Heavy Bleeding
+Ravager
+,
+Buzzkill
+, and Ravager-themed weapons.
+-4 health per second (to player)
+-40 health per second (to enemy)
+That's gonna need stitches
+Holy Flames
+Empress of Light
+,
+Lunatic Cultist
+,
+Primordial Wyrm
+,
+Profaned Guardians
+,
+Providence, the Profaned Goddess
+, The Torch God, profaned enemies, Lava Chicken Broth, and various weapons.
+No health regeneration
+-20 health per second (to player)
+-100 health per second (to enemy)
+Dissolving from holy light
+Holy Inferno
+Providence, the Profaned Goddess
+Target takes damage that exponentially increases in severity as time spent away from Providence increases to a maximum of 100 health per second.
+You've gone too far from the Profaned Goddess!
+Icarus' Folly
+Providence, the Profaned Goddess
+-33% flight time
+Infinite flight is disabled
+33% decreased wing time
+Infinite flight is disabled
+Irradiated
+Aquatic Scourge
+,
+The Old Duke
+,
+Acid Rain
+enemies,
+Mythril Knife
+, Nucleogenesis, The Amalgam, and Acid Rain-themed weapons.
+-10 defense
+-10% damage reduction
+-2 health per second (to player)
+-10 health per second and increased effectiveness of sickness debuffs (to enemy)
+Your skin is burning off
+Laceration
+Bloodstone Core
+weapons, Ravager post-Providence,
+Rem's Revenge
+, and
+Superradiant Slaughterer
+.
+-18 health per second (to player)
+-200 health per second (to enemy)
+You're a bloody mess
+Miracle Blight
+XF-09 Ares
+,
+XM-05 Thanatos
+, some Exo Mechs drops, and weapons made with
+Miracle Matter
+.
+No health regeneration
+-40 health per second (to player)
+-1250 health per second (to enemy)
+Exotic resonance shreds your corporeal form
+Nightwither
+Empress of Light,
+Moon Lord
+, Providence, the Profaned Goddess,
+Polterghast
+,
+Umbraphile armor
+, Polterghast drops, and various weapons.
+No health regeneration
+-20 health per second (to player)
+-100 health per second (to enemy)
+Incinerated by lunar rays
+NO U
+THE LORDE
+Armor and accessories are disabled
+All buffs are removed
+Maximum health cannot be over 600
+Equips disabled
+Plague
+The Plaguebringer Goliath
+, Plague enemies,
+Norfleet
+, The Amalgam, and Plague-themed items.
+No health regeneration
+-15 health per second and -10% damage (to player)
+-50 health per second and -5% contact damage (to enemy)
+Rotting from the inside
+Riptide
+Some enemies from the Abyss,
+Sea Spirit Amulet
+,
+Depth Crusher
+, and
+Leviathan Ambergris
+.
+No health regeneration
+-3 health per second (to player)
+-15 health per second (to enemy)
+Lashed at by powerful waters
+Static Discharge
+Storm Weaver
+'s lasers,
+Cloud Elemental
+,
+Stormlions
+, Various electricity-themed weapons,
+Gacruxian Mollusk
+,
+Star-Tainted Generator
+, and
+Nucleogenesis
+.
+-1.5 health per second (to player)
+-2.5 health per second (to enemy)
+Damage over time is multiplied by 4 if the target is moving.
+You're a bloody mess
+Sulphuric Poisoning
+Radiators
+post-
+Polterghast
+, water in the
+Sulphurous Sea
+, The Amalgam, and Old Duke drops.
+No health regeneration
+-3 health per second (to player)
+-120 health per second (to enemy)
+The acidic water burns away your flesh
+Vulnerability Hex
+Calamitas Clone
+,
+Supreme Witch, Calamitas
+and her minions, The Torch God,
+Calamity
+,
+Cinders of Lament
+, Lava Chicken Broth, and weapons enchanted with
+Aflame
+.
+No health regeneration
+-17.5 health per second, -20 defense, -10% damage reduction, and -25% flight time (to player)
+-1332 health per second and maximum velocity is set to 5(to enemy)
+Your mental fortitude is fading
+Warped
+The Devourer of Gods
+1.01x vertical velocity every frame
+Movement is being warped
+Weak Petrification
+Ravager
+-50% flight time
+Double jumps are disabled
+Your vertical movement is weakened
+Whispering Death
+Polterghast, Signus, Envoy of the Devourer, The Devourer of Gods,
+Phantom Spirit
+, and several weapons.
+No health regeneration
+-20% damage (to player)
+-10% contact damage (to enemy)
+Death approaches; attack power and life regen reduced
+From
+Alcohols
+[
+edit
+]
+Debuff
+Effects
+Duration
+Positive
+Negative
+Alcohol Poisoning
+n/a
+-
+1.5 HP/s
+for each drink active
+While 3 or more drinks are active (
+Everclear
+counts as 2)
+Bloody Mary
+During a Blood Moon, +10% damage and movement speed
+-
+2 HP/s
+-4% defense
+8 minutes
+Caribbean Rum
++
+1 HP/s
++10% movement speed
++20% flight time
+-10% defense
+Warped
+effect, making you floaty
+8 minutes
+Cinnamon Roll
++5 mana/s and less delay before mana begins regenerating
++25% player-inflicted
+heat debuff
+DoT
+-10% defense
+8 minutes
+Everclear
++25% damage
+-
+5 HP/s
+-30% defense
+1 minute
+Evergreen Gin
++25% player-inflicted
+water and sickness debuff
+DoT
+-
+0.5 HP/s
+8 minutes
+Fireball
++25% player-inflicted
+heat debuff
+DoT
+-
+0.5 HP/s
+8 minutes
+Grape Beer
+Restores 100 health and mana
+-3% defense
+Potion Sickness
+for 1 minute and
+Mana Sickness
+for 5 seconds
+15 seconds
+Margarita
+Restores 200 health and mana
+Halves the duration of most debuffs
+-6% defense
+-
+0.5 HP/s
+Potion Sickness
+for 1 minute and
+Mana Sickness
+for 5 seconds
+3 minutes
+Moonshine
++10 defense
++3% damage reduction
+-
+0.5 HP/s
+8 minutes
+Moscow Mule
++9% damage
++50% knockback
++3% critical strike chance
+-
+2 HP/s
+8 minutes
+Old Fashioned
++50% armor set bonus and accessory damage
+-25% damage
+6 minutes
+Purple Haze
++8% damage
+When struck for 1 damage, +5 immunity frames. When struck for more than 1 damage, +10 immunity frames
+-10% defense
+15 minutes
+Red Wine
+Restores 200 health
+-
+0.5 HP/s
+15 seconds
+Rum
++
+1 HP/s
++10% movement speed
+-5% defense
+8 minutes
+Screwdriver
+Multiplies piercing projectile damage by 1.05
+-
+0.5 HP/s
+8 minutes
+Star Beam Rye
++50 maximum mana
++8% magic damage
++10% reduced mana costs
+-6% defense
+-
+1 HP/s
+8 minutes
+Tequila
+During daytime, +5 defense, +4% critical strike chance, and +10% knockback
+-
+0.5 HP/s
+8 minutes
+Tequila Sunrise
+During daytime, +10 defense, +8% critical strike chance, and +20% knockback
+-
+1 HP/s
+8 minutes
+Vodka
++6% damage
++2% critical strike chance
+-
+0.5 HP/s
+-5% defense
+8 minutes
+Whiskey
++4% damage
++2% critical strike chance
++20% knockback
+-5% defense
+8 minutes
+White Wine
+Restores 300 mana
++8% magic damage
+-6% defense
+-
+0.5 HP/s
+5 minutes
+From Items and the Environment
+[
+edit
+]
+Icon
+Name
+From
+Effect
+Tooltip
+Enraged
+Demonshade armor
+The player deals 125% more damage but takes 25% more damage.
+Total damage multiplied by 1.5x, but you take 1.25x damage
+Frozen Lungs
+Water in the
+Snow biome
+and
+Ice biome
+in
+Expert Mode
+The breath meter decreases significantly faster.
+The icy waters restrict your breathing
+Mana Burn
+Chaos Stone
+if the player is inflicted with
+Mana Sickness
+Exponentially deals more damage to the player over time, peaking at 36 damage per second. Replaces Mana Sickness.
+The excess of mana sears your body and mind
+Noseless Popo
+Magic Scarf and Hat
+The player (as a snowman) loses their nose
+Your nose has been stolen!
+Searing Lava
+Lava
+in the
+Brimstone Crag
+Player loses 15 health per second.
+The brimstone lava sears your flesh
+Weak Brimstone Flames
+Using any weapon with the Aflame
+Enchantment
+The player loses 3.5 health per second.
+Using the Supreme Witch's power causes you to suffer, but makes your weapons strong
+Withered
+Using any weapon with the Withering Enchantment
+Decreases life regeneration based on how long the Enchanted weapon had been held for.
+Holding withered weapons causes you to suffer but makes your weapons strong
+From the player
+[
+edit
+]
+Icon
+Name
+From
+Effect
+Tooltip
+Absorber Affliction
+The Absorber
+Reduces enemy damage reduction by 30%.
+Damn nature, you scary!
+Auric Rebuke
+Touching
+Auric Ore
+,
+Kingsbane
+,
+The Oracle
+,
+Auric Land Mine
+, and
+Void Vortex
+-8 health per second (to player)
+-100 health per second (to enemy)
+Damage increases if the target is moving.
+Your cells are violently bouncing off each other
+Banishing Fire
+Angelic Alliance
+The target will lose 0.2% of its max health per second, or take 2000 damage per second; whichever is greater.
+You shall not be forgiven for your sins
+Clammed
+Snap Clam
+Target loses 30 health per second per attached clam, capping at 2 clams.
+Clapped by Snap Clams
+Crumbling
+Broken Biome Blade
+,
+Craw Carapace
+,
+Flask of Crumbling
+,
+Rotten Dogtooth
+, and
+Marrow
+If inflicted on an enemy: Target's damage reduction is multiplied by 0.92.
+If inflicted on a player: Target loses 10 defense and their damage reduction is multiplied by 0.7.
+Your armor is damaged
+Elemental Mix
+Elemental weapons,
+Elemental Gauntlet
+,
+Orderbringer
+,
+Mad Alchemist's Cocktail Glove
+, and
+Ultima
+.
+If inflicted on an enemy: Target loses 200 health per second.
+If inflicted on the player: Target loses 25 health per second.
+A beautiful elemental symphony is flaying you alive
+Eutrophication
+Giant Clam
+drops,
+Prismalline
+,
+Apoctolith
+bricks,
+Amidias' Pendant
+prisms,
+Abyssal Mirror
+shards, and
+Eutrophic Sand
+fired from a
+Sandgun
+.
+Reduces the target's movement speed by 5% per frame. If the target is vulnerable to water debuffs, it is slowed down by 40% per frame. If it is resistant to water debuffs, then it is slowed down by only 1% per frame
+Excessive nutrients restrict your movement
+Galvanic Corrosion
+Hydra
+,
+Doomsday Device
+and
+Tesla's Amulet
+Reduces the target's movement speed by 5% per frame. If the target is vulnerable to electricity debuffs, it is slowed down by 40% per frame. If it is resistant to electricity debuffs, then it is slowed down by only 1% per frame.
+Your limbs have begun to corrode
+Glacial State
+Various ice themed weapons and accessories,
+Terratomere
+.
+Target cannot move at all.
+Cannot move
+Marked for Death
+Lunic Eye
+,
+Eye of Magnus
+,
+Anti-materiel Rifle
+,
+Caustic Staff
+,
+Auralis
+,
+Tyranny's End
+, and
+Temporal Umbrella
+bullets.
+Target's damage reduction reduced by 50%.
+Damage reduction reduced
+Pearl Aura
+Giant Pearl
+Target's horizontal and vertical speeds are slowed.
+Slowed down
+Profaned Crystal Whip Debuff
+Profaned Soul Crystal
+Target takes 20% (40% if the player is empowered) more damage.
+Your flesh has been torn asunder by a profaned crystalline whip!
+Profaned Weakness
+Relic of Resilience
+Target's next attack damage is reduced by 45%.
+You take more damage
+Sage Poison
+Viral Sprout
+Deals a constant damage over time, increasing in damage the more Sage Spirits are present.
+Poisoned
+Shellfish Claps
+Mollusk armor
+and
+Shellfish Staff
+Target loses 31 health per second per summoned shellfish, capping at 5 shellfish, or 155 damage per second.
+Clamfest
+Shred
+Soma Prime
+Deals 150 damage per second and can apply on top of each other.
+Someone built ten Tri-Tip Daggers...
+Temporal Sadness
+Teardrop Cleaver
+Target's contact damage is reduced by 50%, and movement speed is reduced by 50% per frame.
+You are crying
+Time Distortion
+Time Bolt
+and
+Chronomancer's Scythe
+Target's movement speed is reduced by 15% per frame.
+Time is slowed
+Vaporfied
+Aestheticus
+If inflicted on an enemy: Target loses 15 health per second and reduces their movement speed by 5% per frame.
+If inflicted on a player: Target loses 4 health per second and reduces their movement speed by 2% per frame.
+Vape
+Wither
+Rem's Revenge
+Reduces enemy's defense by 20.
+Withered...
+Defense decreased by 20
+Vanilla Debuff Changes
+[
+edit
+]
+Debuff
+From
+Vanilla
+Calamity
+Acid Venom
+Various weapons and enemies.
+No health regeneration
+-15 health per second (to player)
+-30 health per second (to enemy)
+No health regeneration
+-15 health per second (to player)
+-30 health per second and -5% contact damage (to enemy)
+Enemies affected by the debuff through the Leviathan Teeth, Lionfish, or Jaws of Oblivion take 15 damage per second for each projectile stuck onto the target, up to a maximum of 6 projectiles
+Chaos State
+Rod of Discord
+,
+Normality Relocator
+, and
+Spectral Veil
+-14% of maximum health upon use of Rod of Discord
+Rod of Discord, Normality Relocator and
+Spectral Veil
+teleports cannot be used
+While in the
+Abyss
+, spawns the
+Primordial Wyrm
+Ichor
+Various weapons,
+Flask of Ichor
+and
+The Perforator Hive
+-15 defense
+-10 defense
+Oiled
+Totality Breakers
+and
+Draconic Destruction
+-25 health per second while afflicted by a flame debuff
++25 damage per second on flame debuffs
+Shadowflame
+Various weapons, various enemies in
+Revengeance Mode
+No health regeneration
+-15 health per second
+No health regeneration
+-15 health per second (to player)
+-30 health per second (to enemy)
+Slow
+Various enemies and bosses
+-50% horizontal movement speed
+-5% movement speed per frame
+Tipsy
+Ale
+,
+Sake
+-4 defense
++2% melee critical strike chance
++10% melee speed
++10% melee damage
++5
+Fishing Power
++15% melee weapon size
+-10% melee speed
++5 Fishing Power
+Is considered an alcohol and counts towards
+Alcohol Poisoning
+Webbed
+Web Ball
+,
+Black Recluse
+,
+Jungle Creeper
+0x movement speed
+Unable to use most items
+-15% movement speed per frame
+Trivia
+[
+edit
+]
+The debuff vulnerability system is inspired by the
+Status Effects
+system from
+Noita
+.
+See also
+[
+edit
+]
+Debuffs
+on the vanilla wiki.
+v
+·
+d
+·
+e
+Buffs/Debuffs:
+Buffs
+•
+Debuffs
+Buffs
+Potions
+Anechoic Coating
+•
+Astral Injection
+•
+Baguette
+•
+Bloodfin Boost
+•
+Bounding
+•
+Calcium
+•
+Ceaseless Hunger
+•
+Gravity Normalizer
+•
+Omniscience
+•
+Photosynthesis
+•
+Shadow
+•
+Soaring
+•
+Sulphurskin
+•
+Weapon Imbue: Brimstone
+•
+Weapon Imbue: Crumbling
+•
+Weapon Imbue: Holy Flames
+•
+Zen
+•
+Zerg
+Armor
+Abyssal Madness
+•
+Baby Slime God
+•
+Blood Frenzy
+•
+Brimflame Frenzy
+•
+Daedalus Crystal
+•
+Empyrean Wrath
+•
+Hydrothermic Vent
+•
+Lil' Plaguebringer
+•
+Reaver Rage
+•
+Red Devil
+•
+Sea Snail
+•
+Shellfish
+•
+Silva Crystal
+•
+Silva Immunity
+•
+Tarra Life
+•
+Tarragon Cloak
+•
+Tarragon Immunity
+•
+Valkyrie
+Accessories
+Abyssal Diving Suit
+•
+Afflicted
+•
+Anahita
+•
+Archer of Lunamoon
+•
+Baby Boomer
+•
+Brimstone Elemental
+•
+Chi
+•
+Cloud Elemental
+•
+Devotion
+•
+Divine Bless
+•
+Encased
+•
+Fungal Clump
+•
+Gladiator Swords
+•
+Hallowed Defense
+•
+Hallowed Power
+•
+Hallowed Regen
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Ice Shield
+•
+Ocean's Blessing
+•
+Phantomic Empowerment
+•
+Phantomic Regen
+•
+Phantomic Shield
+•
+Popo
+•
+Profaned Crystal Whip Empowerment
+•
+The Profaned Soul
+•
+Rare Sand Elemental
+•
+Sand Elemental
+•
+Spirit Defense
+•
+Spirit Power
+•
+Spirit Regen
+•
+Water Elemental
+Friendly NPCs
+Amidias' Blessing
+•
+Mushy
+Items and Environment
+Adrenaline Mode
+•
+Chaos Candle
+•
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+•
+Limber
+•
+Rage Mode
+•
+Resilience
+•
+Spite
+•
+Tranquility Candle
+•
+Trippy
+•
+Vigor
+Weapons
+Ancient Mineral Shark
+•
+Aquatic Star
+•
+Ares' Cannons
+•
+Astral Jelly
+•
+Astral Probe
+•
+Avertor Bonus
+•
+Baby Blood Crawler
+•
+Baby Stormlion
+•
+Belladonna Spirit
+•
+Black Hawk
+•
+Brimseeker
+•
+Brittle Star
+•
+Calamari
+•
+Caustic Dragon
+•
+Celestial Dragons
+•
+Cinder Blossom
+•
+Concentrated Void
+•
+Coral Symbiosis
+•
+Corroslime
+•
+Cosmic Energy
+•
+Cosmic Freeze
+•
+Cosmic Viper
+•
+Cosmilamp
+•
+Crimslime
+•
+Daedalus Golem
+•
+Dank Creeper
+•
+Dazzling Stabber
+•
+Legion of Celestia
+•
+Endo Cooper
+•
+Endo Hydra
+•
+Entropy's Vigil
+•
+Eye of Night
+•
+Fiery Draconid
+•
+Finality
+•
+Flesh Ball
+•
+Flowers of Mortality
+•
+Frost Blossom
+•
+Gamma Hydra
+•
+Gastric Aberration
+•
+Glacial Embrace
+•
+Grax Boost
+•
+Haste
+•
+Haunted Dishes
+•
+Hermit Crab
+•
+Herring
+•
+Ice Clasper
+•
+Igneous Blade
+•
+Magic Hat
+•
+Mechworm
+•
+Midnight Sun UFO
+•
+Mini Plaguebringer
+•
+Miniature Eye of Cthulhu
+•
+Mirror of Kalandra
+•
+Mounted Scanner
+•
+Perdition
+•
+Phantom
+•
+Plantation
+•
+Pole Warper
+•
+Raven
+•
+Resurrection Butterfly
+•
+Sage Spirit
+•
+Sandnado
+•
+Saros Possession
+•
+Sepulcher
+•
+Shellfish
+•
+Sirius
+•
+Skeletal Dragons
+•
+Small Skeleton
+•
+Snake Eyes
+•
+Solar Spirit
+•
+Soul Seeker
+•
+Star Swallower
+•
+Stellar Torus
+•
+Tactical Plague Engine
+•
+Tundra Flame Blossom
+•
+Vengeful Solar Spirit
+•
+Vile Feeder
+•
+Virid Vanguard
+•
+Virili
+•
+Wither Blossoms
+•
+Wulfrum Droid
+Pets
+Akato
+•
+Astrophage
+•
+Baby Ghost Bell
+•
+Bear
+•
+Blood Bound
+•
+Brimling
+•
+Chibii Devourer
+•
+Danny Devito
+•
+Dreamfog
+•
+Electric Troublemaker
+•
+The Father
+•
+Flak Hermit
+•
+Fox Pet
+•
+Furtastic Duo
+•
+Kendra
+•
+Levi
+•
+Little Light
+•
+Mini Mind
+•
+Ocean Spirit
+•
+Pineapple
+•
+Plaguebringer Bab
+•
+Radiator
+•
+Son of Yharon
+•
+Sparks
+•
+Supreme Calamitas
+•
+Third Sage
+Mounts
+Andromeda
+•
+Andromeda Small
+•
+Brimrose Mount
+•
+Bumbledoge
+•
+The Cart of Gods
+•
+Exo Chair
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator
+•
+Rimehound
+•
+Squishy Bean
+Debuffs
+Enemies
+Armor Crunch
+•
+Astral Infection
+•
+Boss Effects
+•
+Brain Rot
+•
+Brimstone Flames
+•
+Burning Blood
+•
+Clamity
+•
+Crush Depth
+•
+Dragonfire
+•
+Extreme Gravity
+•
+Fish Alert
+•
+Glacial State
+•
+God Slayer Inferno
+•
+Holy Flames
+•
+Holy Inferno
+•
+Icarus' Folly
+•
+Irradiated
+•
+Miracle Blight
+•
+Nightwither
+•
+NO U
+•
+Plague
+•
+Sulphuric Poisoning
+•
+Vulnerability Hex
+•
+Warped
+•
+Weak Petrification
+•
+Whispering Death
+Alcohols
+Alcohol Poisoning
+•
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fab
+•
+Fireball
+•
+Grape Beer
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Items and Environment
+Enraged
+•
+Frozen Lungs
+•
+Mana Burn
+•
+Noseless Popo
+•
+Searing Lava
+•
+Weak Brimstone Flames
+•
+Withered
+Player
+Banishing Fire
+•
+Clammed
+•
+Crumbling
+•
+Elemental Mix
+•
+Eutrophication
+•
+Galvanic Corrosion
+•
+Heavy Bleeding
+•
+Laceration
+•
+Marked for Death
+•
+Pearl Aura
+•
+Profaned Crystal Whip
+•
+Profaned Weakness
+•
+Riptide
+•
+Sage Poison
+•
+Shellfish Claps
+•
+Shred
+•
+Temporal Sadness
+•
+Time Distortion
+•
+Vaporfied
+•
+Wither
+Vanilla Debuffs
+Bleeding
+•
+Burning
+•
+Chilled
+•
+Confused
+•
+Cursed Inferno
+•
+Darkness
+•
+Daybroken
+•
+Electrified
+•
+Frostbite
+•
+Frostburn
+•
+Hellfire
+•
+Ichor
+•
+On Fire!
+•
+Slime
+•
+Slow
+•
+Weak
+•
+Webbed
+•
+Wet
+Calamity Augmented
+Acid Venom
+•
+Betsy's Curse
+•
+Chaos State
+•
+Oiled
+•
+Poisoned
+•
+Shadowflame
+•
+Water Candle
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

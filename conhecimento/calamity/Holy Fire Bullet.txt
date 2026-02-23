@@ -1,0 +1,715 @@
+Holy Fire Bullet
+Statistics
+Type
+Ammunition
+Damage
+19
+Ranged
+Knockback
+2
+(Very Weak)
+Velocity
+1
+Velocity Multiplier
+5x
+Tooltip
+Profaned bullets that deal 1.15x damage and explode on impact
+The explosion is larger and the bullet deals increased damage if impact occurs immediately after firing
+The extra damage bonus caps at 1.15x
+Inflicts
+Debuff
+Holy Flames
+100% chance
+Debuff duration
+5 seconds
+Debuff tooltip
+Dissolving from holy light
+Rarity
+Sell
+24
+Research
+99 required
+Projectile created
+Holy Fire Bullet
+Sounds
+Explosion
+Holy Fire Bullets
+are craftable post-
+Moon Lord
+bullets
+. They deal up to 15% increased damage based on how close it is to the player, as well as explode upon collision with any enemy or tile, creating explosions which deal 33% of the bullet's damage and inflicting the
+Holy Flames
+debuff
+. Explosions shrink the longer the bullet has remained in the air, reducing down to half size after 0.27 seconds, and cannot hit enemies the bullet has hit.
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Exploding Bullet
+333
+Unholy Essence
+1
+Result
+Holy Fire Bullet
+333
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed damage from 20 to 19. Bullets now deal 1.15x damage when not converted, plus up to 15% increased damage based on closeness to the enemy.
+Explosions now deal 33% base damage instead of 27.5%, but cannot hit the enemy hit by the bullet.
+Now requires a Hardmode Anvil to craft instead of an Ancient Manipulator.
+Fixed explosion immunity frames interfering with other attacks.
+2.0.4.003
+: Nerfed damage from 22 to 20. Explosions now deal 27.5% base damage instead of 33%.
+2.0.4.002
+: Fixed explosions not hitting the same enemy as the bullet.
+2.0.4.001
+:
+Explosions are now larger the sooner the bullet hits and grant local immunity frames instead of global immunity frames.
+Improved dust visuals and added new particle visuals.
+2.0.3.001
+: Fixed explosions maintaining the ranged damage class despite using non-ranged weapons.
+2.0.2.001
+: No longer inflicts On Fire!.
+1.5.1.001
+:
+Explosions now inflict On Fire! for 3 seconds instead of 5.
+Decreased sell price from
+4
+to
+24
+.
+1.5.0.003
+: Explosions now deal 33% bullet damage instead of 22.5%, but now grant 600 local immunity frames instead of 10.
+1.5.0.001
+: Nerfed damage from 27 to 22.
+1.4.3.001
+:
+Decreased amount of dust generated on hit from 10 to 4 and allowed them to have 40%-80% increased size, defy gravity, and spread in random directions.
+Now has full brightness.
+Now uses the
+rarity instead of
+.
+Resprited. Previous sprite was
+1.4.2.108
+: Now has more afterimages.
+1.4.2.106
+: Now uses sprites for projectiles instead of just dust.
+1.4.2.105
+:
+Explosions now use a custom projectile instead of the vanilla solar explosion projectile.
+No longer produces light on its own, only their dust does.
+1.4.1.001
+: Buffed damage from 23 to 27, and explosions now deal 85% bullet damage instead of 33%.
+1.3.4.101
+: Explosions now deal ranged damage instead of melee damage.
+1.2.4.204
+: Nerfed damage from 25 to 23, and explosions now deal 33% bullet damage.
+1.2.2.005
+: Nerfed damage from 30 to 25.
+1.2.2.001
+: Resprited. Previous sprite was
+1.2.0.001
+:
+Nerfed shot speed from 16 to 12.
+Lowered the amount of dust created.
+1.1.7.5
+: Now requires an Ancient Manipulator to craft instead of a Hardmode Anvil.
+1.1.7.2
+: Introduced.
+v
+·
+d
+·
+e
+Profaned
+Unholy Essence
+•
+Divine Geode
+Rock
+•
+Rock Wall
+•
+Crystal
+•
+Crystal Wall
+•
+Living Holy Fire Block
+•
+Furniture
+Elysian Arrow
+•
+Holy Fire Bullet
+•
+Flask of Holy Flames
+•
+Shard
+•
+Mark of Providence
+Seeking Scorcher
+•
+The Prince
+•
+Partisan
+•
+Shattered Dawn
+Soul Artifact
+•
+Soul Crystal
+•
+Flame Dye
+v
+·
+d
+·
+e
+Consumables:
+Potions
+(
+Buff Potions
+) •
+Ammunition
+•
+Materials
+(
+Drops
+•
+Ores
+•
+Bars
+) •
+Miscellaneous
+Potions
+Recovery Potions
+Aureus Cell
+•
+Bloodfin
+•
+Hadal Stew
+•
+Omega Healing
+•
+Supreme Healing
+•
+Supreme Mana
+Food
+Baguette
+•
+Barberry
+•
+Blasphemous Donut
+•
+Cometfruit
+•
+Delicious Meat
+•
+Hadal Stew
+•
+Jackfruit
+•
+Lava Chicken Broth
+•
+Lotus
+•
+Mangosteen
+•
+Salak
+•
+Shroom Bowl
+Alcohols
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fireball
+•
+Grape Beer
+•
+Manhattan
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Purple Haze
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Permanent Power-ups
+Health
+Miracle Fruit
+•
+Sacred Strawberry
+•
+Sanguine Tangerine
+•
+Tainted Cloudberry
+Mana
+Comet Shard
+•
+Enchanted Starfish
+•
+Ethereal Core
+•
+Phantom Heart
+Rage Meter
+Infernal Blood
+•
+Mushroom Plasma Root
+•
+Red Lightning Container
+Adrenaline Meter
+Ectoheart
+•
+Electrolyte Gel Pack
+•
+Starlight Fuel Cell
+Other
+Celestial Onion
+Other
+Hair Dyes
+•
+Odd Mushroom
+Buff Potions
+Offense
+Aureus Cell
+•
+Photosynthesis
+•
+Shadow
+Flasks
+Flask of Brimstone
+•
+Flask of Crumbling
+•
+Flask of Holy Flames
+Detection and Vision
+Anechoic Coating
+•
+Potion of Omniscience
+Movement
+Bounding
+•
+Calcium
+•
+Gravity Normalizer
+•
+Soaring
+Other
+Astral Injection
+•
+Ceaseless Hunger
+•
+Sulphurskin
+•
+Zen
+•
+Zerg
+Ammunition
+Arrows
+Bloodfire
+•
+Cinder
+•
+Elysian
+•
+Icicle
+•
+Sprouting
+•
+Vanquisher
+•
+Verium Bolt
+Bullets
+Bloodfire
+•
+Bubonic Round
+•
+Dryad's Tear
+•
+Flash Round
+•
+God Slayer Slug
+•
+Hailstorm
+•
+Hallow-Point Round
+•
+Holy Fire
+•
+Hyperius
+•
+Marksman Round
+•
+Mortar Round
+•
+Rubber Mortar Round
+Miscellaneous
+Astral Solution
+•
+Blood Rune
+Materials
+Crafted
+Anodized Wulfrum Metal
+•
+Ascendant Spirit Essence
+•
+Bloodstone Core
+•
+Core of Calamity
+•
+Galactica Singularity
+•
+Lab Seeking Mechanism
+•
+Miracle Matter
+•
+Sea Remains
+•
+Unholy Core
+Fished
+Aldebaran Alewife
+•
+Coastal Demonfish
+•
+Crag Bullhead
+•
+Prismatic Guppy
+•
+Procyonid Prawn
+•
+Shadowfish
+•
+Sunken Sailfish
+•
+Twinkling Pollox
+Found
+Dubious Plating
+•
+Mysterious Circuitry
+•
+Prototype Plasma Drive Core
+•
+Suspicious Scrap
+Drops
+Pre-Hardmode
+Ancient Bone Dust
+•
+Blighted Gel
+•
+Blood Orb
+•
+Energy Core
+•
+Pearl Shard
+•
+Prism Shard
+•
+Purified Gel
+•
+Stormlion Mandible
+•
+Sulphuric Scale
+•
+Wulfrum Metal Scrap
+Hardmode
+Ashes of Calamity
+•
+Aureus Cell
+•
+Corroded Fossil
+•
+Depth Cells
+•
+Essence of Eleum
+•
+Essence of Havoc
+•
+Essence of Sunlight
+•
+Grand Scale
+•
+Infected Armor Plating
+•
+Living Shard
+•
+Lumenyl
+•
+Meld Blob
+•
+Mollusk Husk
+•
+Plague Cell Canister
+•
+Solar Veil
+•
+Starblight Soot
+•
+Titan Heart
+Post-
+Moon Lord
+Armored Shell
+•
+Ashes of Annihilation
+•
+Bloodstone
+•
+Dark Plasma
+•
+Darksun Fragment
+•
+Divine Geode
+•
+Effulgent Feather
+•
+Endothermic Energy
+•
+Exo Prism
+•
+Nightmare Fuel
+•
+Necroplasm
+•
+Reaper Tooth
+•
+Ruinous Soul
+•
+Twisting Nether
+•
+Unholy Essence
+•
+Yharon Soul Fragment
+Ores and Bars
+Pre-Hardmode
+Ores
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Bars
+Aerialite Bar
+Hardmode
+Ores
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Bars
+Astral Bar
+•
+Cryonic Bar
+•
+Life Alloy
+•
+Meld Construct
+•
+Perennial Bar
+•
+Scoria Bar
+Post-
+Moon Lord
+Ores
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Bars
+Auric Bar
+•
+Cosmilite Bar
+•
+Miracle Matter
+•
+Shadowspec Bar
+•
+Uelibloom Bar
+Miscellaneous
+Summoning
+Boss
+Abombination
+•
+Ashes of Calamity
+•
+Astral Chunk
+•
+Blessed Phoenix Egg
+•
+Bloody Worm Food
+•
+Ceremonial Urn
+•
+Charred Idol
+•
+Cosmic Worm
+•
+Cryo Key
+•
+Death Whistle
+•
+Decapodita Sprout
+•
+Desert Medallion
+•
+Eidolon Tablet
+•
+Exotic Pheromones
+•
+Eye of Desolation
+•
+Mark of Providence
+•
+Naiad's Warhorn
+•
+Necroplasmic Beacon
+•
+NO
+•
+Overloaded Sludge
+•
+Portabulb
+•
+Profaned Core
+•
+Profaned Shard
+•
+Sandstorm's Core
+•
+Seafood
+•
+Starcore
+•
+Teratoma
+•
+Titan Heart
+Event
+Arid Artifact
+•
+Caustic Tear
+•
+Martian Distress Remote
+•
+Terminus
+•
+Torrential Tear
+Other
+Super Dummy
+Grab bags
+Abyssal Treasure
+•
+Crates
+(
+Astral
+•
+Brimstone
+•
+Eutrophic
+•
+Hydrothermal
+•
+Monolith
+•
+Prism
+•
+Slag
+•
+Sulphurous
+) •
+Fish of Flight
+•
+Fleshy Geode
+•
+Glimmering Gemfish
+•
+Gorecodile
+•
+Necromantic Geode
+•
+Starter Bag
+•
+Stuffed Fish
+•
+Sulphuric Treasure
+•
+Treasure Bag
+Bait
+Arcturus Astroidean
+•
+Baby Ghost Bell
+•
+Bloodworm
+•
+Grand Marquis Bait
+•
+Sea Minnow
+•
+Twinkler
+Fishing Drops
+Charred Lasher
+•
+Greenwave Loach
+Seeds
+Astral Grass Seeds
+•
+Cinder Blossom Seeds
+•
+Small Spine
+Other
+Coldheart Icicle
+•
+Draedon's Logs
+•
+Draedon Power Cell
+•
+Lore items
+•
+Schematics
+•
+Wulfrum Digging Turtle

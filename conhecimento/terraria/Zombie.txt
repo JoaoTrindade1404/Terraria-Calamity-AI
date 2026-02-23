@@ -1,0 +1,3130 @@
+Zombie
+Statistics
+Type
+Undead Enemy
+Environment
+Surface
++
+Night
+AI Type
+Fighter AI
+Banner
+Zombie Banner
+Drops
+Item
+(Quantity)
+Rate
+Shackle
+2%
+Zombie Arm
+0.4%
+Spiffo Plush
+(Desktop, Console and Mobile versions)
+0.07%
+Sounds
+Hurt
+Killed
+Idle
+The
+Zombie
+is a common
+pre-Hardmode
+enemy
+that spawns on the
+surface
+at
+night
+, and is a primary reason newer players will want to build a shelter before night arrives. Along with
+Demon Eyes
+, they are generally among the first nighttime enemies a player will encounter, as they appear in areas a player first
+spawns
+.
+Zombies follow the
+Fighter AI
+and walk towards the player, dealing damage on contact. They can jump and navigate
+platforms
+. Zombies will seem to hit closed
+doors
+and
+Tall Gates
+(Desktop, Console and Mobile versions)
+in their path repeatedly, though most of them cannot open them unless it is a
+Blood Moon
+(any regular and
+Blood Zombies
+(Desktop, Console and Mobile versions)
+that spawn during which are all able to open doors/Tall Gates);
+Spore Zombies
+and
+Maggot Zombies
+(Desktop, Console and Mobile versions)
+can open doors and Tall Gates at any time.
+See
+Fighter AI
+for more details.
+In
+Expert Mode
+(Desktop, Console and Mobile versions)
+,
+Armed Zombies
+that carry disembodied arms will spawn. When they are close to the player, they will stop to perform a special "claw attack" which extends their attack range and deals more damage to the player. These arm-wielding zombies are unable to open or interact with doors at any time. The
+Armed Zombie Statue
+can spawn regular Armed Zombies in any difficulty.
+Contents
+1
+Variants
+2
+Other Zombies
+3
+Notes
+4
+Tips
+4.1
+Blood Moon
+5
+Trivia
+5.1
+Bestiary
+entries
+6
+See also
+7
+History
+8
+References
+Variants
+[
+edit
+]
+Classic
+Expert
+Master
+2 values: Pre-Hardmode › Hardmode
+3 values: Pre-Hardmode › Hardmode › Post-Plantera
+NPC ID
+Type
+Health
+Damage
+Defense
+KB Resist
+Coins
+Extra Drops
+3
+Zombie
+45
+/
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+14
+/
+28
+›
+50
+›
+74
+/
+42
+›
+75
+›
+111
+6
+/
+6
+›
+12
+›
+18
+50%
+/
+55%
+/
+60%
+60
+CC
+Pre-Hardmode:
+1
+SC
+50
+CC
+Hardmode:
+2
+SC
+40
+CC
+Post-Plantera:
+3
+SC
+60
+CC
+-26
+Small Zombie
+40
+/
+81
+›
+178
+›
+266
+/
+121
+›
+267
+›
+399
+12
+/
+25
+›
+45
+›
+66
+/
+37
+›
+67
+›
+99
+5
+/
+5
+›
+10
+›
+16
+45%
+/
+51%
+/
+56%
+54
+CC
+Pre-Hardmode:
+1
+SC
+35
+CC
+Hardmode:
+2
+SC
+16
+CC
+Post-Plantera:
+3
+SC
+24
+CC
+-27
+Big Zombie
+49
+/
+99
+›
+217
+›
+325
+/
+148
+›
+326
+›
+488
+15
+/
+30
+›
+55
+›
+81
+/
+46
+›
+82
+›
+122
+6
+/
+6
+›
+13
+›
+19
+55%
+/
+60%
+/
+64%
+66
+CC
+Pre-Hardmode:
+1
+SC
+65
+CC
+Hardmode:
+2
+SC
+64
+CC
+Post-Plantera:
+3
+SC
+96
+CC
+430
+Armed Zombie
+(Desktop, Console and Mobile versions)
+45
+/
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+14
+/
+28
+›
+50
+›
+74
+/
+42
+›
+75
+›
+111
+26
+52
+›
+93
+›
+138
+78
+›
+140
+›
+208
+(claw attack)
+[
+1
+]
+6
+/
+6
+›
+12
+›
+18
+50%
+/
+55%
+/
+60%
+60
+CC
+Pre-Hardmode:
+1
+SC
+50
+CC
+Hardmode:
+2
+SC
+40
+CC
+Post-Plantera:
+3
+SC
+60
+CC
+132
+Bald Zombie
+40
+/
+80
+›
+176
+›
+264
+/
+120
+›
+264
+›
+396
+15
+/
+30
+›
+54
+›
+80
+/
+45
+›
+81
+›
+120
+5
+/
+5
+›
+10
+›
+15
+50%
+/
+55%
+/
+60%
+65
+CC
+Pre-Hardmode:
+1
+SC
+62
+CC
+Hardmode:
+2
+SC
+60
+CC
+Post-Plantera:
+3
+SC
+90
+CC
+-28
+Small Bald Zombie
+34
+/
+68
+›
+149
+›
+224
+/
+102
+›
+224
+›
+336
+12
+/
+25
+›
+45
+›
+68
+/
+38
+›
+68
+›
+102
+4
+/
+4
+›
+8
+›
+12
+43%
+/
+48%
+/
+54%
+55
+CC
+Pre-Hardmode:
+1
+SC
+37
+CC
+Hardmode:
+2
+SC
+21
+CC
+Post-Plantera:
+3
+SC
+31
+CC
+-29
+Big Bald Zombie
+46
+/
+92
+›
+202
+›
+303
+/
+138
+›
+303
+›
+455
+17
+/
+34
+›
+62
+›
+92
+/
+51
+›
+93
+›
+138
+5
+/
+5
+›
+11
+›
+17
+58%
+/
+62%
+/
+66%
+74
+CC
+Pre-Hardmode:
+1
+SC
+86
+CC
+Hardmode:
+2
+SC
+99
+CC
+Post-Plantera:
+4
+SC
+48
+CC
+186
+Pincushion Zombie
+50
+/
+100
+›
+220
+/
+150
+›
+330
+16
+/
+32
+›
+56
+/
+48
+›
+84
+8
+/
+8
+›
+16
+55%
+/
+60%
+/
+64%
+65
+CC
+Pre-Hardmode:
+1
+SC
+62
+CC
+Hardmode:
+2
+SC
+60
+CC
+Wooden Arrow
+(1–9)
+100%
+-30
+Small Pincushion Zombie
+46
+/
+93
+›
+204
+/
+139
+›
+306
+14
+/
+29
+›
+52
+/
+44
+›
+78
+7
+/
+7
+›
+14
+52%
+/
+57%
+/
+61%
+60
+CC
+Pre-Hardmode:
+1
+SC
+50
+CC
+Hardmode:
+2
+SC
+41
+CC
+Wooden Arrow
+(1–9)
+100%
+-31
+Big Pincushion Zombie
+56
+/
+112
+›
+248
+/
+169
+›
+372
+18
+/
+36
+›
+63
+/
+54
+›
+94
+9
+/
+9
+›
+18
+61%
+/
+65%
+/
+69%
+73
+CC
+Pre-Hardmode:
+1
+SC
+83
+CC
+Hardmode:
+2
+SC
+93
+CC
+Wooden Arrow
+(1–9)
+100%
+432
+Armed Pincushion Zombie
+(Desktop, Console and Mobile versions)
+(Expert Mode exclusive)
+100
+›
+220
+/
+150
+›
+330
+32
+›
+56
+/
+48
+›
+84
+60
+›
+105
+›
+105
+90
+›
+157
+›
+157
+(claw attack)
+[
+1
+]
+8
+›
+16
+60%
+/
+64%
+Pre-Hardmode:
+1
+SC
+62
+CC
+Hardmode:
+2
+SC
+60
+CC
+Wooden Arrow
+(1–9)
+100%
+187
+Slimed Zombie
+40
+/
+80
+›
+176
+›
+264
+/
+120
+›
+264
+›
+396
+13
+/
+26
+›
+46
+›
+70
+/
+39
+›
+69
+›
+105
+6
+/
+6
+›
+12
+›
+18
+45%
+/
+51%
+/
+56%
+55
+CC
+Pre-Hardmode:
+1
+SC
+37
+CC
+Hardmode:
+2
+SC
+20
+CC
+Post-Plantera:
+3
+SC
+30
+CC
+Slime Staff
+0.01%
+0.014%
+Gel
+(1–2)
+100%
+-32
+Small Slimed Zombie
+35
+/
+71
+›
+156
+›
+234
+/
+106
+›
+234
+›
+352
+11
+/
+23
+›
+40
+›
+62
+/
+34
+›
+61
+›
+93
+5
+/
+5
+›
+10
+›
+16
+39%
+/
+45%
+/
+51%
+48
+CC
+Pre-Hardmode:
+1
+SC
+21
+CC
+Hardmode:
+1
+SC
+95
+CC
+Post-Plantera:
+2
+SC
+93
+CC
+Slime Staff
+0.01%
+0.014%
+Gel
+(1–2)
+100%
+-33
+Big Slimed Zombie
+44
+/
+88
+›
+195
+›
+293
+/
+133
+›
+293
+›
+439
+14
+/
+28
+›
+51
+›
+77
+/
+43
+›
+76
+›
+116
+6
+/
+6
+›
+13
+›
+19
+51%
+/
+56%
+/
+61%
+61
+CC
+Pre-Hardmode:
+1
+SC
+52
+CC
+Hardmode:
+2
+SC
+44
+CC
+Post-Plantera:
+3
+SC
+66
+CC
+Slime Staff
+0.01%
+0.014%
+Gel
+(1–2)
+100%
+433
+Armed Slimed Zombie
+(Desktop, Console and Mobile versions)
+(Expert Mode exclusive)
+80
+›
+176
+›
+264
+/
+120
+›
+264
+›
+396
+26
+›
+46
+›
+70
+/
+39
+›
+69
+›
+105
+48
+›
+86
+›
+131
+73
+›
+129
+›
+196
+(claw attack)
+[
+1
+]
+6
+›
+12
+›
+18
+51%
+/
+56%
+Pre-Hardmode:
+1
+SC
+37
+CC
+Hardmode:
+2
+SC
+20
+CC
+Post-Plantera:
+3
+SC
+30
+CC
+Slime Staff
+0.014%
+Gel
+(1–2)
+100%
+188
+Swamp Zombie
+45
+/
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+13
+/
+26
+›
+46
+›
+70
+/
+39
+›
+69
+›
+105
+8
+/
+8
+›
+16
+›
+24
+55%
+/
+60%
+/
+64%
+80
+CC
+Pre-Hardmode:
+2
+SC
+Hardmode:
+3
+SC
+20
+CC
+Post-Plantera:
+4
+SC
+80
+CC
+-34
+Small Swamp Zombie
+39
+/
+78
+›
+172
+›
+257
+/
+117
+›
+258
+›
+386
+11
+/
+22
+›
+40
+›
+60
+/
+33
+›
+60
+›
+91
+6
+/
+6
+›
+13
+›
+20
+49%
+/
+54%
+/
+59%
+69
+CC
+Pre-Hardmode:
+1
+SC
+74
+CC
+Hardmode:
+2
+SC
+78
+CC
+Post-Plantera:
+4
+SC
+17
+CC
+-35
+Big Swamp Zombie
+50
+/
+101
+›
+223
+›
+334
+/
+152
+›
+335
+›
+501
+14
+/
+29
+›
+51
+›
+79
+/
+44
+›
+77
+›
+118
+9
+/
+9
+›
+18
+›
+27
+61%
+/
+65%
+/
+69%
+90
+CC
+Pre-Hardmode:
+2
+SC
+25
+CC
+Hardmode:
+3
+SC
+61
+CC
+Post-Plantera:
+5
+SC
+42
+CC
+434
+Armed Swamp Zombie
+(Desktop, Console and Mobile versions)
+(Expert Mode exclusive)
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+26
+›
+46
+›
+70
+/
+39
+›
+69
+›
+105
+48
+›
+86
+›
+131
+73
+›
+129
+›
+196
+(claw attack)
+[
+1
+]
+8
+›
+16
+›
+24
+60%
+/
+64%
+Pre-Hardmode:
+2
+SC
+Hardmode:
+3
+SC
+20
+CC
+Post-Plantera:
+4
+SC
+80
+CC
+189
+Twiggy Zombie
+45
+/
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+16
+/
+32
+›
+56
+›
+86
+/
+48
+›
+84
+›
+129
+4
+/
+4
+›
+8
+›
+12
+45%
+/
+51%
+/
+56%
+70
+CC
+Pre-Hardmode:
+1
+SC
+75
+CC
+Hardmode:
+2
+SC
+80
+CC
+Post-Plantera:
+4
+SC
+20
+CC
+-36
+Small Twiggy Zombie
+41
+/
+82
+›
+182
+›
+272
+/
+124
+›
+273
+›
+408
+14
+/
+29
+›
+51
+›
+79
+/
+44
+›
+77
+›
+118
+3
+/
+3
+›
+7
+›
+11
+41%
+/
+47%
+/
+52%
+64
+CC
+Pre-Hardmode:
+1
+SC
+61
+CC
+Hardmode:
+2
+SC
+57
+CC
+Post-Plantera:
+3
+SC
+86
+CC
+-37
+Big Twiggy Zombie
+48
+/
+97
+›
+213
+›
+319
+/
+145
+›
+320
+›
+479
+17
+/
+34
+›
+60
+›
+92
+/
+51
+›
+90
+›
+139
+4
+/
+4
+›
+8
+›
+12
+49%
+/
+54%
+/
+60%
+75
+CC
+Pre-Hardmode:
+1
+SC
+89
+CC
+Hardmode:
+3
+SC
+2
+CC
+Post-Plantera:
+4
+SC
+53
+CC
+435
+Armed Twiggy Zombie
+(Desktop, Console and Mobile versions)
+(Expert Mode exclusive)
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+32
+›
+56
+›
+86
+/
+48
+›
+84
+›
+129
+60
+›
+105
+›
+161
+90
+›
+157
+›
+241
+(claw attack)
+[
+1
+]
+4
+›
+8
+›
+12
+51%
+/
+56%
+Pre-Hardmode:
+1
+SC
+75
+CC
+Hardmode:
+2
+SC
+80
+CC
+Post-Plantera:
+4
+SC
+20
+CC
+200
+Female Zombie
+38
+/
+76
+›
+250
+›
+334
+/
+114
+›
+375
+›
+501
+12
+/
+24
+›
+64
+›
+86
+/
+36
+›
+96
+›
+129
+4
+/
+4
+›
+12
+›
+16
+40%
+/
+46%
+/
+52%
+65
+CC
+Pre-Hardmode:
+1
+SC
+62
+CC
+Hardmode:
+3
+SC
+90
+CC
+Post-Plantera:
+5
+SC
+20
+CC
+-44
+Small Female Zombie
+33
+/
+66
+›
+217
+›
+290
+/
+99
+›
+326
+›
+435
+10
+/
+20
+›
+55
+›
+74
+/
+31
+›
+83
+›
+112
+3
+/
+3
+›
+10
+›
+13
+32%
+/
+39%
+/
+46%
+56
+CC
+Pre-Hardmode:
+1
+SC
+40
+CC
+Hardmode:
+3
+SC
+39
+CC
+Post-Plantera:
+4
+SC
+52
+CC
+-45
+Big Female Zombie
+39
+/
+79
+›
+262
+›
+350
+/
+119
+›
+393
+›
+526
+12
+/
+25
+›
+67
+›
+90
+/
+37
+›
+100
+›
+135
+4
+/
+4
+›
+12
+›
+16
+43%
+/
+49%
+/
+54%
+68
+CC
+Pre-Hardmode:
+1
+SC
+70
+CC
+Hardmode:
+4
+SC
+9
+CC
+Post-Plantera:
+5
+SC
+46
+CC
+436
+Armed Female Zombie
+(Desktop, Console and Mobile versions)
+(Expert Mode exclusive)
+76
+›
+250
+›
+334
+/
+114
+›
+375
+›
+501
+24
+›
+64
+›
+86
+/
+36
+›
+96
+›
+129
+45
+›
+120
+›
+161
+67
+›
+180
+›
+241
+(claw attack)
+[
+1
+]
+4
+›
+12
+›
+16
+46%
+/
+52%
+Pre-Hardmode:
+1
+SC
+62
+CC
+Hardmode:
+3
+SC
+90
+CC
+Post-Plantera:
+5
+SC
+20
+CC
+590
+Torch Zombie
+(Desktop, Console and Mobile versions)
+45
+/
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+14
+/
+28
+›
+50
+›
+74
+/
+42
+›
+75
+›
+111
+6
+/
+6
+›
+12
+›
+18
+50%
+/
+55%
+/
+60%
+60
+CC
+Pre-Hardmode:
+1
+SC
+50
+CC
+Hardmode:
+2
+SC
+40
+CC
+Post-Plantera:
+3
+SC
+60
+CC
+Torch
+(5–20)
+100%
+591
+Armed Torch Zombie
+(Desktop, Console and Mobile versions)
+(Expert Mode exclusive)
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+28
+›
+50
+›
+74
+/
+42
+›
+75
+›
+111
+52
+›
+93
+›
+138
+78
+›
+140
+›
+208
+(claw attack)
+[
+1
+]
+6
+›
+12
+›
+18
+55%
+/
+60%
+Pre-Hardmode:
+1
+SC
+50
+CC
+Hardmode:
+2
+SC
+40
+CC
+Post-Plantera:
+3
+SC
+60
+CC
+Torch
+(5–20)
+100%
+Halloween
+Exclusive Variants
+319
+Doctor Zombie
+(
+Halloween
+Variant 1)
+40
+/
+80
+›
+176
+/
+120
+›
+264
+20
+/
+40
+›
+72
+/
+60
+›
+108
+6
+/
+6
+›
+12
+40%
+/
+46%
+/
+52%
+85
+CC
+Pre-Hardmode:
+2
+SC
+12
+CC
+Hardmode:
+3
+SC
+40
+CC
+320
+Superman Zombie
+(
+Halloween
+Variant 2)
+60
+/
+120
+›
+264
+/
+180
+›
+396
+15
+/
+30
+›
+54
+/
+45
+›
+81
+8
+/
+8
+›
+16
+50%
+/
+55%
+/
+60%
+1
+SC
+5
+CC
+Pre-Hardmode:
+2
+SC
+62
+CC
+Hardmode:
+4
+SC
+20
+CC
+321
+Pixie Zombie
+(
+Halloween
+Variant 3)
+34
+/
+68
+›
+74
+›
+148
+/
+102
+›
+111
+›
+222
+20
+/
+40
+›
+36
+›
+72
+/
+60
+›
+54
+›
+108
+14
+/
+14
+›
+14
+›
+28
+70%
+/
+73%
+/
+76%
+1
+SC
+20
+CC
+Pre-Hardmode:
+3
+SC
+Hardmode:
+2
+SC
+40
+CC
+Post-Plantera:
+4
+SC
+80
+CC
+Christmas
+Exclusive Variants
+331
+Xmas Zombie
+(
+Christmas
+Variant 1)
+45
+/
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+14
+/
+28
+›
+50
+›
+74
+/
+42
+›
+75
+›
+111
+6
+/
+6
+›
+12
+›
+18
+50%
+/
+55%
+/
+60%
+60
+CC
+Pre-Hardmode:
+1
+SC
+50
+CC
+Hardmode:
+2
+SC
+40
+CC
+Post-Plantera:
+3
+SC
+60
+CC
+332
+Sweater Zombie
+(
+Christmas
+Variant 2)
+45
+/
+90
+›
+198
+›
+296
+/
+135
+›
+297
+›
+444
+14
+/
+28
+›
+50
+›
+74
+/
+42
+›
+75
+›
+111
+6
+/
+6
+›
+12
+›
+18
+50%
+/
+55%
+/
+60%
+60
+CC
+Pre-Hardmode:
+1
+SC
+50
+CC
+Hardmode:
+2
+SC
+40
+CC
+Post-Plantera:
+3
+SC
+60
+CC
+Other Zombies
+[
+edit
+]
+Raincoat Zombie
+– spawns during
+Rain
+at night
+Frozen Zombie
+– spawns in the
+Snow biome
+at night
+Spore Zombie
+– spawns in a Surface
+Glowing Mushroom biome
+at any time
+Doctor Bones
+– spawns rarely in the
+Jungle
+at night
+Blood Zombie
+(Desktop, Console and Mobile versions)
+– spawns during a
+Blood Moon
+The Groom
+– spawns rarely during a Blood Moon
+The Bride
+(Desktop, Console and Mobile versions)
+– spawns rarely during a Blood Moon
+Maggot Zombie
+(Desktop, Console and Mobile versions)
+– spawns in
+Graveyards
+Moss Zombie
+(Desktop, Console and Mobile versions)
+– spawns in Graveyards
+Eyezor
+– spawns during a
+Solar Eclipse
+Notes
+[
+edit
+]
+Armed Zombies can only perform claw attacks when they are on the ground.
+Zombies sometimes spawn as either larger or smaller than normal; larger zombies have more health, damage, defense, and knockback resistance, while smaller zombies are faster and have smaller hitboxes, fitting in 1.5 vertical block gaps.
+The Swamp Zombie is the fastest Zombie.
+Zombies attempt to leave the screen at dawn and will despawn immediately once off-screen. Even though they appear to run away, they may still end up attacking the player, especially if their path off-screen is blocked. However, armed Zombies will not continue to perform the claw attack.
+As with all Fighter AI enemies, a Zombie will leave if it cannot find a clear path to the player. They will not consider
+doors
+to be blocking their path, even if it is not a
+Blood Moon
+.
+On the
+Skyblock
+Special seed
+, zombies have a chance to drop a
+Sickle
+.
+Tips
+[
+edit
+]
+While Zombies may move slowly, they are surprisingly good jumpers. They also have a fair amount of health and cause significant damage to newer players. It is advisable that new players remain indoors at night until they gain better
+weapons
+and
+defense
+.
+Zombies can be safely fought at any point by building a wooden box around the player and opening up a small hole to hit enemies through with a
+Shortsword
+or
+Bow
+.
+In
+Classic Mode
+, a simple
+Wooden Sword
+swung repeatedly is enough to keep one or two Zombies at bay. Three or more Zombies will likely be able to get past the sword and cause damage. Weapons that can hit multiple enemies work best. To kill Zombies easily, build
+lava
+traps. The
+Spear
+or
+Vilethorn
+are ideal for this job.
+Ranged weapons
+also work well, like
+bows
+;
+Shurikens
+and
+Throwing Knives
+are ranged weapons that also pierce through multiple enemies, making them good candidates as well.
+Blood Moon
+[
+edit
+]
+If one wishes to avoid Zombies entirely during a
+Blood Moon
+, blockading doorways with any solid
+blocks
+will stop Zombies from entering houses. Placing a
+Wood Platform
+,
+Wooden Beam
+, or a piece of
+furniture
+next to the door on the inside will prevent doors from swinging inward, which is the only way Zombies can enter.
+Placing doors above ground level or digging a trench two blocks wide and deep forces Zombies to jump at the doors, during which they cannot open these doors.
+Another strategy is to place two doors parallel to each other, allowing NPC movement to be uninhibited by blockades. Doors will not open for Zombies during a
+Blood Moon
+, any
+Skeletons
+underground, or Hardmode enemies that can open up single doors by bashing on them, as the other door will block them from opening them inward. If the outer door is already open, though, this will not work.
+Trivia
+[
+edit
+]
+Occasionally, when a Pincushion Zombie takes damage, broken Wooden Arrow shafts will fall from their body which cannot be retrieved.
+The Bald Zombie is the only regular Zombie variant that cannot carry an arm in Expert Mode.
+The internal name that corresponds to the Armed Female Zombie is
+ArmedZombieCenx
+, a reference to
+Cenx
+.
+The internal name of the Armed Pincushion Zombie is spelled
+ArmedZombiePincussion
+.
+Bestiary
+entries
+Zombie:
+"
+Leaving doors open may be an invitation for shambling brain-eaters to enter the home, and nobody likes that.
+"
+Slimed Zombie:
+"
+Sometimes, a slime's victim will turn into a zombie mid-digestion. Walking around like that is quite awkward for both parties.
+"
+Torch Zombie:
+"
+In life, this torch-wielding zombie joined an angry mob to hunt the undead. In death, it joined an undead mob to hunt the living.
+"
+Halloween Zombies:
+"
+Wearing costumes isn't fooling anyone; these zombies are clearly way too old to be trick or treating.
+"
+Christmas Zombies:
+"
+Even zombies can celebrate the holidays. Their festive outfits are just right, but their holiday spirit could use some work.
+"
+See also
+[
+edit
+]
+Zombie Elf
+– another undead enemy that spawns during the
+Frost Moon
+event
+Zombie Pet
+(Old-gen console and 3DS versions)
+– a zombie pet summoned using the
+Brain
+(Old-gen console and 3DS versions)
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+: Most variants can now drop the
+Spiffo Plush
+.
+Desktop 1.4.0.1
+:
+Maggot Zombie and Torch Zombie variants added.
+Zombie Eskimo renamed to Frozen Zombie.
+Fixed a visual issue where large zombies would slightly clip into the ground.
+Desktop 1.3.5
+: Sprites updated for the following variants:
+Regular, Pincushion, Swamp, and Twiggy Zombies.
+Expert Mode
+variants.
+Halloween
+and
+Christmas
+variants.
+Desktop 1.3.2
+: Regular, Slimed Zombie, Bald Zombie and Swamp Zombie sprites updated.
+Desktop 1.3.0.1
+: Some zombies now wield
+Zombie Arms
+in
+Expert Mode
+.
+Desktop 1.2.2
+: Added Santa and Sweater Zombie variants, which only spawn during the Christmas season.
+Desktop 1.2.1.2
+: Costumed Zombies will not open doors when there is no Blood Moon.
+Desktop 1.2.1
+: Added Nurse, Superhero, and Pixie Zombie variants, which only spawn during the Halloween season.
+Desktop 1.2.0.3
+: Can now drop its own respective banner.
+Desktop 1.2
+: New variants introduced: Pincushion Zombie, Slimed Zombie, Swamp Zombie, Twiggy Zombie, Female Zombie,
+Rain Coat Zombie
+,
+Zombie Eskimo
+,
+Spore Zombie
+, and
+Mushroom Zombie
+.
+Desktop 1.1
+: Bald Zombie variation added.
+Desktop-Release
+: Introduced.
+Console version
+Console 1.19
+: Variants' sprites updated to match Desktop 1.3.5.
+Console 1.0.933.1
+: Made changes from PS4's 1.0.750.0 update. (
+)
+Console 1.0.750.0
+: (
+)
+Regular, Slimed Zombie, Bald Zombie and Swamp Zombie sprites updated to match Desktop 1.3.2.
+Some zombies now wield Zombie Arms in Expert Mode.
+Console 1.04
+: Added Santa and Sweater Zombie variants, which only spawn during the Christmas season.
+Console 1.02
+:
+New variants introduced: Pincushion Zombie, Slimed Zombie, Swamp Zombie, Twiggy Zombie, Female Zombie, Rain Coat Zombie, Zombie Eskimo, Spore Zombie, and Mushroom Zombie. Also introduced Nurse, Superhero, and Pixie Zombie variants, which only spawn during the Halloween season.
+Can now drop its own respective banner.
+Console-Release
+: Introduced with Bald Zombie variation.
+Nintendo Switch version
+Switch 1.0.1096.2
+: Variants' sprites updated to match Desktop 1.3.5.
+Switch 1.0.711.6
+: Introduced with changes up to Desktop 1.3.0.1.
+Mobile version
+Mobile 1.4.0.5.0
+:
+Maggot Zombie and Torch Zombie variants added.
+Zombie Eskimo renamed to Frozen Zombie.
+Variants' sprites updated to match Desktop 1.3.5.
+Mobile 1.3.0.7
+: Some zombies now wield Zombie Arms in Expert Mode.
+Mobile 1.2.11212
+: Added Santa and Sweater Zombie variants, which only spawn during the Christmas season.
+Mobile 1.2.6508
+:
+New variants introduced: Pincushion Zombie, Slimed Zombie, Swamp Zombie, Twiggy Zombie, Female Zombie, Rain Coat Zombie, Zombie Eskimo, Spore Zombie, and Mushroom Zombie. Also introduced Nurse, Superhero, and Pixie Zombie variants, which only spawn during the Halloween season.
+Can now drop its own respective banner.
+Mobile-Release
+: Introduced with Bald Zombie variation.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced with changes up to Desktop 1.2.1.
+Verify
+References
+[
+edit
+]
+↑
+1.0
+1.1
+1.2
+1.3
+1.4
+1.5
+1.6
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+AI_003_Fighters()
+in
+Terraria.NPC.cs
+and
+GetMeleeCollisionData()
+in
+Terraria.NPC.cs
+. Claw attack lasts 20 ticks, and will enlarge the enemy's hitbox during the attack. During the first 5 ticks, damage is base damage×1.5, but during this period the enemy stops to start claw attack animation and its hitbox is unchanged, and the player should not be able to touch the enemy's hitbox if they are not moving very fast. In the remaining 15 ticks, the hitbox is enlarged and the damage becomes base damage×1.5×1.25, which is the damage displayed here. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

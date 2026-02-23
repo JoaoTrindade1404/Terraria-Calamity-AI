@@ -1,0 +1,1638 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Buff IDs
+.
+Main article:
+Data IDs
+This page contains a sortable list of
+buff IDs
+that are used internally in
+Terraria
+'s
+game code to reference
+buffs
+and
+debuffs
+. This information can be useful for research purposes or in the development of third-party software, like
+mods
+.
+Contents
+1
+ID list
+2
+History
+ID list
+[
+edit
+]
+ID
+Image
+Name
+Internal name
+Type
+1
+Obsidian Skin
+ObsidianSkin
+Buff
+2
+Regeneration
+Regeneration
+Buff
+3
+Swiftness
+Swiftness
+Buff
+4
+Gills
+Gills
+Buff
+5
+Ironskin
+Ironskin
+Buff
+6
+Mana Regeneration
+ManaRegeneration
+Buff
+7
+Magic Power
+MagicPower
+Buff
+8
+Featherfall
+Featherfall
+Buff
+9
+Spelunker
+Spelunker
+Buff
+10
+Invisibility
+Invisibility
+Buff
+11
+Shine
+Shine
+Buff
+12
+Night Owl
+NightOwl
+Buff
+13
+Battle
+Battle
+Buff
+14
+Thorns
+Thorns
+Buff
+15
+Water Walking
+WaterWalking
+Buff
+16
+Archery
+Archery
+Buff
+17
+Hunter
+Hunter
+Buff
+18
+Gravitation
+Gravitation
+Buff
+19
+Shadow Orb
+ShadowOrb
+Buff
+20
+Poisoned
+Poisoned
+Debuff
+21
+Potion Sickness
+PotionSickness
+Debuff
+22
+Darkness
+Darkness
+Debuff
+23
+Cursed
+Cursed
+Debuff
+24
+On Fire!
+OnFire
+Debuff
+25
+Tipsy
+Tipsy
+Debuff
+26
+Well Fed
+WellFed
+Buff
+27
+Fairy
+(Blue)
+FairyBlue
+Buff
+28
+Werewolf
+Werewolf
+Buff
+29
+Clairvoyance
+Clairvoyance
+Buff
+30
+Bleeding
+Bleeding
+Debuff
+31
+Confused
+Confused
+Debuff
+32
+Slow
+Slow
+Debuff
+33
+Weak
+Weak
+Debuff
+34
+Merfolk
+Merfolk
+Buff
+35
+Silenced
+Silenced
+Debuff
+36
+Broken Armor
+BrokenArmor
+Debuff
+37
+Horrified
+Horrified
+Debuff
+38
+The Tongue
+TheTongue
+Debuff
+39
+Cursed Inferno
+CursedInferno
+Debuff
+40
+Pet Bunny
+PetBunny
+Buff
+41
+Baby Penguin
+BabyPenguin
+Buff
+42
+Pet Turtle
+PetTurtle
+Buff
+43
+Paladin's Shield
+PaladinsShield
+Buff
+44
+Frostburn
+Frostburn
+Debuff
+45
+Baby Eater
+BabyEater
+Buff
+46
+Chilled
+Chilled
+Debuff
+47
+Frozen
+Frozen
+Debuff
+48
+Honey
+Honey
+Buff
+49
+Pygmies
+Pygmies
+Buff
+50
+Baby Skeletron Head
+BabySkeletronHead
+Buff
+51
+Baby Hornet
+BabyHornet
+Buff
+52
+Tiki Spirit
+TikiSpirit
+Buff
+53
+Pet Lizard
+PetLizard
+Buff
+54
+Pet Parrot
+PetParrot
+Buff
+55
+Baby Truffle
+BabyTruffle
+Buff
+56
+Pet Sapling
+PetSapling
+Buff
+57
+Wisp
+Wisp
+Buff
+58
+Rapid Healing
+RapidHealing
+Buff
+59
+Holy Protection
+ShadowDodge
+Buff
+60
+Leaf Crystal
+LeafCrystal
+Buff
+61
+Baby Dinosaur
+BabyDinosaur
+Buff
+62
+Ice Barrier
+IceBarrier
+Buff
+63
+Panic!
+Panic
+Buff
+64
+Baby Slime
+BabySlime
+Buff
+65
+Eyeball Spring
+EyeballSpring
+Buff
+66
+Baby Snowman
+BabySnowman
+Buff
+67
+Burning
+Burning
+Debuff
+68
+Suffocation
+Suffocation
+Debuff
+69
+Ichor
+Ichor
+Debuff
+70
+Acid Venom
+Venom
+Debuff
+71
+Weapon Imbue: Acid Venom
+WeaponImbueVenom
+Buff
+72
+Midas
+Midas
+Debuff
+73
+Weapon Imbue: Cursed Flames
+WeaponImbueCursedFlames
+Buff
+74
+Weapon Imbue: Fire
+WeaponImbueFire
+Buff
+75
+Weapon Imbue: Gold
+WeaponImbueGold
+Buff
+76
+Weapon Imbue: Ichor
+WeaponImbueIchor
+Buff
+77
+Weapon Imbue: Nanites
+WeaponImbueNanites
+Buff
+78
+Weapon Imbue: Confetti
+WeaponImbueConfetti
+Buff
+79
+Weapon Imbue: Poison
+WeaponImbuePoison
+Buff
+80
+Blackout
+Blackout
+Debuff
+81
+Pet Spider
+PetSpider
+Buff
+82
+Squashling
+Squashling
+Buff
+83
+Ravens
+Ravens
+Buff
+84
+Black Cat
+BlackCat
+Buff
+85
+Cursed Sapling
+CursedSapling
+Buff
+86
+Water Candle
+WaterCandle
+Debuff
+87
+Cozy Fire
+Campfire
+Buff
+88
+Chaos State
+ChaosState
+Debuff
+89
+Heart Lamp
+HeartLamp
+Buff
+90
+Rudolph
+Rudolph
+Buff
+91
+Puppy
+Puppy
+Buff
+92
+Baby Grinch
+BabyGrinch
+Buff
+93
+Ammo Box
+AmmoBox
+Buff
+94
+Mana Sickness
+ManaSickness
+Debuff
+95
+Beetle Endurance
+(15%)
+BeetleEndurance1
+Buff
+96
+Beetle Endurance
+(30%)
+BeetleEndurance2
+Buff
+97
+Beetle Endurance
+(45%)
+BeetleEndurance3
+Buff
+98
+Beetle Might
+(10%)
+BeetleMight1
+Buff
+99
+Beetle Might
+(20%)
+BeetleMight2
+Buff
+100
+Beetle Might
+(30%)
+BeetleMight3
+Buff
+101
+Fairy
+(Red)
+FairyRed
+Buff
+102
+Fairy
+(Green)
+FairyGreen
+Buff
+103
+Wet
+Wet
+Debuff
+104
+Mining
+Mining
+Buff
+105
+Heartreach
+Heartreach
+Buff
+106
+Calm
+Calm
+Buff
+107
+Builder
+Builder
+Buff
+108
+Titan
+Titan
+Buff
+109
+Flipper
+Flipper
+Buff
+110
+Summoning
+Summoning
+Buff
+111
+Dangersense
+Dangersense
+Buff
+112
+Ammo Reservation
+AmmoReservation
+Buff
+113
+Lifeforce
+Lifeforce
+Buff
+114
+Endurance
+Endurance
+Buff
+115
+Rage
+Rage
+Buff
+116
+Inferno
+Inferno
+Buff
+117
+Wrath
+Wrath
+Buff
+118
+Minecart
+Minecart
+Buff
+119
+Lovestruck
+Lovestruck
+Debuff
+120
+Stinky
+Stinky
+Debuff
+121
+Fishing
+Fishing
+Buff
+122
+Sonar
+Sonar
+Buff
+123
+Crate
+Crate
+Buff
+124
+Warmth
+Warmth
+Buff
+125
+Hornet
+HornetMinion
+Buff
+126
+Imp
+ImpMinion
+Buff
+127
+Zephyr Fish
+ZephyrFish
+Buff
+128
+Bunny Mount
+BunnyMount
+Buff
+129
+Pigron Mount
+PigronMount
+Buff
+130
+Slime Mount
+SlimeMount
+Buff
+131
+Turtle Mount
+TurtleMount
+Buff
+132
+Bee Mount
+BeeMount
+Buff
+133
+Spider
+SpiderMinion
+Buff
+134
+Twins
+TwinEyesMinion
+Buff
+135
+Pirate
+PirateMinion
+Buff
+136
+Faun
+MiniMinotaur
+Buff
+137
+Slime
+Slimed
+Debuff
+138
+MinecartLegacyUnused
+Buff
+139
+Sharknado
+SharknadoMinion
+Buff
+140
+UFO
+UFOMinion
+Buff
+141
+UFO Mount
+UFOMount
+Buff
+142
+Drill Mount
+DrillMount
+Buff
+143
+Scutlix Mount
+ScutlixMount
+Buff
+144
+Electrified
+Electrified
+Debuff
+145
+Moon Bite
+MoonLeech
+Debuff
+146
+Happy!
+Sunflower
+Buff
+147
+Banner
+MonsterBanner
+Buff
+148
+Feral Bite
+Rabies
+Debuff
+149
+Webbed
+Webbed
+Debuff
+150
+Bewitched
+Bewitched
+Buff
+151
+Life Drain
+SoulDrain
+Buff
+152
+Magic Lantern
+MagicLantern
+Buff
+153
+Shadowflame
+ShadowFlame
+Debuff
+154
+Baby Face Monster
+BabyFaceMonster
+Buff
+155
+Crimson Heart
+CrimsonHeart
+Buff
+156
+Stoned
+Stoned
+Debuff
+157
+Peace Candle
+PeaceCandle
+Buff
+158
+Star in a Bottle
+StarInBottle
+Buff
+159
+Sharpened
+Sharpened
+Buff
+160
+Dazed
+Dazed
+Debuff
+161
+Deadly Sphere
+DeadlySphere
+Buff
+162
+Unicorn Mount
+UnicornMount
+Buff
+163
+Obstructed
+Obstructed
+Debuff
+164
+Distorted
+VortexDebuff
+Debuff
+165
+Dryad's Blessing
+DryadsWard
+Buff
+166
+Minecart
+(Mechanical)
+MinecartMech
+Buff
+167
+MinecartMechLegacyUnused
+Buff
+168
+Cute Fishron Mount
+CuteFishronMount
+Buff
+169
+Penetrated
+BoneJavelin
+Debuff
+170
+Solar Blaze
+(1 stack)
+SolarShield1
+Buff
+171
+Solar Blaze
+(2 stacks)
+SolarShield2
+Buff
+172
+Solar Blaze
+(3 stacks)
+SolarShield3
+Buff
+173
+Life Nebula
+(1 stack)
+NebulaUpLife1
+Buff
+174
+Life Nebula
+(2 stacks)
+NebulaUpLife2
+Buff
+175
+Life Nebula
+(3 stacks)
+NebulaUpLife3
+Buff
+176
+Mana Nebula
+(1 stack)
+NebulaUpMana1
+Buff
+177
+Mana Nebula
+(2 stacks)
+NebulaUpMana2
+Buff
+178
+Mana Nebula
+(3 stacks)
+NebulaUpMana3
+Buff
+179
+Damage Nebula
+(1 stack)
+NebulaUpDmg1
+Buff
+180
+Damage Nebula
+(2 stacks)
+NebulaUpDmg2
+Buff
+181
+Damage Nebula
+(3 stacks)
+NebulaUpDmg3
+Buff
+182
+Stardust Cell
+(Stardust Minion)
+StardustMinion
+Buff
+183
+Celled
+StardustMinionBleed
+Debuff
+184
+Minecart
+(Wooden)
+MinecartWood
+Buff
+185
+MinecartWoodLegacyUnused
+Buff
+186
+Dryad's Bane
+DryadsWardDebuff
+Debuff
+187
+Stardust Guardian
+StardustGuardianMinion
+Buff
+188
+Stardust Dragon
+StardustDragonMinion
+Buff
+189
+Daybroken
+Daybreak
+Debuff
+190
+Suspicious Looking Eye
+SuspiciousTentacle
+Buff
+191
+Companion Cube
+CompanionCube
+Buff
+192
+Sugar Rush
+SugarRush
+Buff
+193
+Basilisk Mount
+BasiliskMount
+Buff
+194
+Mighty Wind
+WindPushed
+Debuff
+195
+Withered Armor
+WitheredArmor
+Debuff
+196
+Withered Weapon
+WitheredWeapon
+Debuff
+197
+Oozed
+OgreSpit
+Debuff
+198
+Striking Moment
+ParryDamageBuff
+Buff
+199
+Creative Shock
+NoBuilding
+Debuff
+200
+Propeller Gato
+PetDD2Gato
+Buff
+201
+Flickerwick
+PetDD2Ghost
+Buff
+202
+Hoardagron
+PetDD2Dragon
+Buff
+203
+Betsy's Curse
+BetsysCurse
+Debuff
+204
+Oiled
+Oiled
+Debuff
+205
+Ballista Panic!
+BallistaPanic
+Buff
+206
+Plenty Satisfied
+WellFed2
+Buff
+207
+Exquisitely Stuffed
+WellFed3
+Buff
+208
+Minecart
+(Desert)
+DesertMinecart
+Buff
+209
+DesertMinecartLegacyUnused
+Buff
+210
+Minecart
+(Minecarp)
+FishMinecart
+Buff
+211
+FishMinecartLegacyUnused
+Buff
+212
+Golf Cart
+GolfCartMount
+Buff
+213
+Sanguine Bat
+BatOfLight
+Buff
+214
+Vampire Frog
+VampireFrog
+Buff
+215
+The Bast Defense
+CatBast
+Buff
+216
+Baby Finch
+BabyBird
+Buff
+217
+Estee
+UpbeatStar
+Buff
+218
+Sugar Glider
+SugarGlider
+Buff
+219
+Shark Pup
+SharkPup
+Buff
+220
+Minecart
+(Bee)
+BeeMinecart
+Buff
+221
+BeeMinecartLegacyUnused
+Buff
+222
+Minecart
+(Ladybug)
+LadybugMinecart
+Buff
+223
+LadybugMinecartLegacyUnused
+Buff
+224
+Minecart
+(Pigron)
+PigronMinecart
+Buff
+225
+PigronMinecartLegacyUnused
+Buff
+226
+Minecart
+(Sunflower)
+SunflowerMinecart
+Buff
+227
+SunflowerMinecartLegacyUnused
+Buff
+228
+Minecart
+(Demonic Hellcart)
+HellMinecart
+Buff
+229
+HellMinecartLegacyUnused
+Buff
+230
+Witch's Broom
+WitchBroom
+Buff
+231
+Minecart
+(Shroom)
+ShroomMinecart
+Buff
+232
+ShroomMinecartLegacyUnused
+Buff
+233
+Minecart
+(Amethyst)
+AmethystMinecart
+Buff
+234
+AmethystMinecartLegacyUnused
+Buff
+235
+Minecart
+(Topaz)
+TopazMinecart
+Buff
+236
+TopazMinecartLegacyUnused
+Buff
+237
+Minecart
+(Sapphire)
+SapphireMinecart
+Buff
+238
+SapphireMinecartLegacyUnused
+Buff
+239
+Minecart
+(Emerald)
+EmeraldMinecart
+Buff
+240
+EmeraldMinecartLegacyUnused
+Buff
+241
+Minecart
+(Ruby)
+RubyMinecart
+Buff
+242
+RubyMinecartLegacyUnused
+Buff
+243
+Minecart
+(Diamond)
+DiamondMinecart
+Buff
+244
+DiamondMinecartLegacyUnused
+Buff
+245
+Minecart
+(Amber)
+AmberMinecart
+Buff
+246
+AmberMinecartLegacyUnused
+Buff
+247
+Minecart
+(Beetle)
+BeetleMinecart
+Buff
+248
+BeetleMinecartLegacyUnused
+Buff
+249
+Minecart
+(Meowmere)
+MeowmereMinecart
+Buff
+250
+MeowmereMinecartLegacyUnused
+Buff
+251
+Minecart
+(Party)
+PartyMinecart
+Buff
+252
+PartyMinecartLegacyUnused
+Buff
+253
+Minecart
+(The Dutchman)
+PirateMinecart
+Buff
+254
+PirateMinecartLegacyUnused
+Buff
+255
+Minecart
+(Steampunk)
+SteampunkMinecart
+Buff
+256
+SteampunkMinecartLegacyUnused
+Buff
+257
+Lucky
+Lucky
+Buff
+258
+Lil' Harpy
+LilHarpy
+Buff
+259
+Fennec Fox
+FennecFox
+Buff
+260
+Glittery Butterfly
+GlitteryButterfly
+Buff
+261
+Baby Imp
+BabyImp
+Buff
+262
+Baby Red Panda
+BabyRedPanda
+Buff
+263
+Desert Tiger
+StormTiger
+Buff
+264
+Plantero
+Plantero
+Buff
+265
+Flamingo
+Flamingo
+Buff
+266
+Dynamite Kitten
+DynamiteKitten
+Buff
+267
+Baby Werewolf
+BabyWerewolf
+Buff
+268
+Shadow Mimic
+ShadowMimic
+Buff
+269
+Minecart
+(Coffin)
+CoffinMinecart
+Buff
+270
+CoffinMinecartLegacyUnused
+Buff
+271
+Enchanted Daggers
+Smolstar
+Buff
+272
+Digging Molecart
+DiggingMoleMinecart
+Buff
+273
+DiggingMoleMinecartLegacyUnused
+Buff
+274
+Volt Bunny
+VoltBunny
+Buff
+275
+Painted Horse Mount
+PaintedHorseMount
+Buff
+276
+Majestic Horse Mount
+MajesticHorseMount
+Buff
+277
+Dark Horse Mount
+DarkHorseMount
+Buff
+278
+Pogo Stick Mount
+PogoStickMount
+Buff
+279
+Pirate Ship Mount
+PirateShipMount
+Buff
+280
+Tree Mount
+SpookyWoodMount
+Buff
+281
+Santank Mount
+SantankMount
+Buff
+282
+Goat Mount
+WallOfFleshGoatMount
+Buff
+283
+Book Mount
+DarkMageBookMount
+Buff
+284
+Slime Prince
+KingSlimePet
+Buff
+285
+Suspicious Eye
+EyeOfCthulhuPet
+Buff
+286
+Eater of Worms
+EaterOfWorldsPet
+Buff
+287
+Spider Brain
+BrainOfCthulhuPet
+Buff
+288
+Skeletron Jr.
+SkeletronPet
+Buff
+289
+Honey Bee
+QueenBeePet
+Buff
+290
+Destroyer-Lite
+DestroyerPet
+Buff
+291
+Rez and Spaz
+TwinsPet
+Buff
+292
+Mini Prime
+SkeletronPrimePet
+Buff
+293
+Plantera Seedling
+PlanteraPet
+Buff
+294
+Toy Golem
+GolemPet
+Buff
+295
+Tiny Fishron
+DukeFishronPet
+Buff
+296
+Phantasmal Dragon
+LunaticCultistPet
+Buff
+297
+Moonling
+MoonLordPet
+Buff
+298
+Fairy Princess
+FairyQueenPet
+Buff
+299
+Jack 'O Lantern
+PumpkingPet
+Buff
+300
+Everscream Sapling
+EverscreamPet
+Buff
+301
+Ice Queen
+IceQueenPet
+Buff
+302
+Alien Skater
+MartianPet
+Buff
+303
+Baby Ogre
+DD2OgrePet
+Buff
+304
+Itsy Betsy
+DD2BetsyPet
+Buff
+305
+Lava Shark Mount
+LavaSharkMount
+Buff
+306
+Titanium Barrier
+TitaniumStorm
+Buff
+307
+BlandWhipEnemyDebuff
+Debuff
+308
+Durendal's Blessing
+SwordWhipPlayerBuff
+Buff
+309
+SwordWhipNPCDebuff
+Debuff
+310
+ScytheWhipEnemyDebuff
+Debuff
+311
+Harvest Time
+ScytheWhipPlayerBuff
+Buff
+312
+A Nice Buff
+CoolWhipPlayerBuff
+Buff
+313
+FlameWhipEnemyDebuff
+Debuff
+314
+Jungle's Fury
+ThornWhipPlayerBuff
+Buff
+315
+ThornWhipNPCDebuff
+Debuff
+316
+RainbowWhipNPCDebuff
+Debuff
+317
+Slime Princess
+QueenSlimePet
+Buff
+318
+Winged Slime Mount
+QueenSlimeMount
+Buff
+319
+MaceWhipNPCDebuff
+Debuff
+320
+Sparkle Slime
+GelBalloonBuff
+Debuff
+321
+Cerebral Mindtrick
+BrainOfConfusionBuff
+Debuff
+322
+Terraprisma
+EmpressBlade
+Buff
+323
+Hellfire
+OnFire3
+Debuff
+324
+Frostbite
+Frostburn2
+Debuff
+325
+Flinx
+FlinxMinion
+Buff
+326
+BoneWhipNPCDebuff
+Debuff
+327
+Bernie
+BerniePet
+Buff
+328
+Glommer
+GlommerPet
+Buff
+329
+Tiny Deerclops
+DeerclopsPet
+Buff
+330
+Pig
+PigPet
+Buff
+331
+Chester
+ChesterPet
+Buff
+332
+Peckish
+NeutralHunger
+Debuff
+333
+Hungry
+Hunger
+Debuff
+334
+Starving
+Starving
+Debuff
+335
+Abigail
+AbigailMinion
+Buff
+336
+Hearty Meal
+HeartyMeal
+Buff
+337
+TentacleSpike
+Debuff
+338
+Fart Kart
+FartMinecart
+Buff
+339
+FartMinecartLegacyUnused
+Buff
+340
+CoolWhipNPCDebuff
+Buff
+341
+Slime Royals
+DualSlimePet
+Buff
+342
+Blessing of the Moon
+WolfMount
+Buff
+343
+Biome Sight
+BiomeSight
+Buff
+344
+Blood Butchered
+BloodButcherer
+Debuff
+345
+Junimo
+JunimoPet
+Buff
+346
+Terra Fart Kart
+TerraFartMinecart
+Buff
+347
+TerraFartMinecartLegacyUnused
+Buff
+348
+Strategist
+WarTable
+Buff
+349
+Blue Chicken
+BlueChickenPet
+Buff
+350
+Shadow Candle
+ShadowCandle
+Debuff
+351
+Spiffo
+Spiffo
+Buff
+352
+Caveling Gardener
+CavelingGardener
+Buff
+353
+Shimmering
+Shimmer
+Debuff
+354
+The Dirtiest Block
+DirtiestBlock
+Buff
+355
+Mushroom Boi!
+DeadCellsMushroomBoiMinion
+Buff
+356
+Swarm Biter
+DeadCellsSwarmBiter
+Buff
+357
+CobWhipNPCDebuff
+Debuff
+358
+CorruptWhipNPCDebuff
+Debuff
+359
+CrimsonWhipNPCDebuff
+Debuff
+360
+MeteorWhipNPCDebuff
+Debuff
+361
+FlowerWhipNPCDebuff
+Debuff
+362
+EelWhipNPCDebuff
+Debuff
+363
+ConstellationWhipNPCDebuff
+Debuff
+364
+MoonLordWhipNPCDebuff
+Debuff
+365
+Whip Spider
+CobWhipPlayerBuff
+Buff
+366
+Alchemic Enhancement
+DeadCellsPotionStation
+Buff
+367
+FlowerWhipNPCDebuffProc
+Debuff
+368
+MoonLordWhipNPCDebuffProc
+Debuff
+369
+MeteorWhipNPCDebuffProc
+Debuff
+370
+Instinct of the Raptor
+VelociraptorMount
+Buff
+371
+Pufferfish
+Pufferfish
+Buff
+372
+Cenaxe
+AxeFairyPet
+Buff
+373
+Friendly Boulder
+BoulderPet
+Buff
+374
+Nature of the Rat
+RatMount
+Buff
+375
+Hemorrhage
+Hemorrhage
+Debuff
+376
+Torch Blessing
+TorchGodPotion
+Buff
+377
+Curse of the Bat
+BatMount
+Buff
+378
+Blue Roller Skates
+RollerSkatesMount
+Buff
+379
+Green Roller Skates
+RollerSkatesGreenMount
+Buff
+380
+Classic Roller Skates
+RollerSkatesWhiteMount
+Buff
+381
+Party Roller Skates
+RollerSkatesPinkMount
+Buff
+382
+Friendly Rainbow Boulder
+RainbowBoulderPet
+Buff
+383
+High Spirits
+Kite
+Buff
+384
+Form of the Fae
+PixieMount
+Buff
+385
+Cattiva
+PalworldMinionCattiva
+Buff
+386
+Foxparks
+PalworldMinionFoxsparks
+Buff
+387
+Chillet
+PalworldPetChillet
+Buff
+388
+Chillet Ignis
+PalworldPetChilletIgnis
+Buff
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+: Added IDs 338–354.
+Desktop 1.4.3
+: Added IDs 327–337.
+Desktop 1.4.1
+: Added IDs 323–326.
+Desktop 1.4.0.1
+: Added IDs 206–322.
+Desktop 1.3.4
+: Added IDs 195–205.
+Desktop 1.3.3
+: Added IDs 193–194.
+Desktop 1.3.2
+: Added ID 192.
+Desktop 1.3.1
+: Added ID 191.
+Desktop 1.3.0.1
+: Added IDs 140–190.
+Desktop 1.2.4
+: Added IDs 104–139.
+Desktop 1.2.3
+: Added IDs 93–103.
+Desktop 1.2.2
+: Added IDs 90–92.
+Desktop 1.2.1.2
+: Added IDs 86–89.
+Desktop 1.2.1
+: Added IDs 81–85.
+Desktop 1.2
+: Added IDs 41–80.
+Desktop 1.1.2
+: Added ID 40.
+Desktop 1.1
+: Added IDs 27–39.
+Desktop 1.0.6
+: Added IDs 19–26.
+Desktop 1.0.5
+: Introduced IDs 1–18.

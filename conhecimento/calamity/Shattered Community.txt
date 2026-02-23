@@ -1,0 +1,843 @@
+Dedicated Content
+Developer
+This item is dedicated to:
+Ozzatron
+Shattered Community
+Statistics
+Type
+Accessory
+Tooltip
+'Ruined by unknowable hatred, it still contains (most of) the power of The Community...'
+Increases damage, max health, and movement speed by 10%
+Increases defense by 10, and life regen by 1 HP/s
+Increases critical strike chance and damage reduction by 5%, and flight time by 20%
+You generate rage over time and rage does not fade out of combat
+Gain rage after taking damage regardless of defensive stats
+While Rage Mode is active, taking damage gives only half as much rage
+Deal damage with Rage Mode to further empower your wrath
+Current level: [LEVEL] (+[BOOST]% Rage Mode damage)
+Progress to next level: [PROGRESS RATIO]%
+Total Rage Mode damage: [CUMULATIVE DAMAGE DEALT]
+Rarity
+Sell
+56
+Research
+1 required
+The
+Shattered Community
+is a post-
+Moon Lord
+developer
+accessory
+. It is the
+exhumed
+form of
+The Community
+. It grants the following effects while equipped:
++10% damage
++5% critical strike chance
++10% maximum health
++5% damage reduction
++10 defense
++
+1 HP/s
++10% movement speed
++20% flight time
+Reworks the
+Rage Meter
+(and adds it if
+Revengeance
+or
+Death Mode
+are not enabled):
+Rage no longer depletes when out of combat
+Rage generates passively over time
+Rage generates upon taking damage. While Rage Mode is active, this effect is halved
+Doubles the duration of Rage Mode
+The more damage dealt with Rage Mode, the higher damage Rage Mode will deal
+Contents
+1
+Stat Scaling
+2
+Crafting
+2.1
+Recipe
+2.2
+Used in
+3
+Notes
+4
+Trivia
+5
+History
+Stat Scaling
+[
+edit
+]
+The Shattered Community has a level mechanic which is based on the amount of damage dealt when equipped while the Rage Mode buff is active. All stats will persist even after the buff runs out, the player dies, the player goes to another world, it is given to another player, or it is unequipped. When it levels up, a purple laser beam falls from the sky, followed by a pop-up text
+"The Community cracks..."
+above the player.
+The Shattered Community can be leveled up to a maximum of 25. Each level grants 1% extra damage with the Rage Mode buff. The marginal and total damage required for each level are listed below.
+Level
+Boost
+Marginal Damage Required
+Total Damage Required
+1
++1%
+400,000
+400,000
+2
++2%
+800,000
+1,200,000
+3
++3%
+1,200,000
+2,400,000
+4
++4%
+1,600,000
+4,000,000
+5
++5%
+2,000,000
+6,000,000
+6
++6%
+2,400,000
+8,400,000
+7
++7%
+2,800,000
+11,200,000
+8
++8%
+3,200,000
+14,400,000
+9
++9%
+3,600,000
+18,000,000
+10
++10%
+4,000,000
+22,000,000
+11
++11%
+4,400,000
+26,400,000
+12
++12%
+4,800,000
+31,200,000
+13
++13%
+5,200,000
+36,400,000
+14
++14%
+5,600,000
+42,000,000
+15
++15%
+6,000,000
+48,000,000
+16
++16%
+6,400,000
+54,400,000
+17
++17%
+6,800,000
+61,200,000
+18
++18%
+7,200,000
+68,400,000
+19
++19%
+7,600,000
+76,000,000
+20
++20%
+8,000,000
+84,000,000
+21
++21%
+8,400,000
+92,400,000
+22
++22%
+8,800,000
+101,200,000
+23
++23%
+9,200,000
+110,400,000
+24
++24%
+9,600,000
+120,000,000
+25
++25%
+10,000,000
+130,000,000
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Exhume
+Ingredient(s)
+Amount
+The Community
+1
+Result
+Shattered Community
+1
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+The Community
+Shattered Community
+Shimmer Transmutation
+total: 1 row(s)
+Notes
+[
+edit
+]
+The amount of rage passively gained per second is 2 units, which also equals to 2% of the full meter.
+The non-rage stat boosts given by the Shattered Community are identical to those of a fully-powered Community, but the life regen boost always applies regardless of condition.
+The amount of rage gained per hit is the following:
+True Damage Taken
+/
+Max Health
+* Rage Mode penalty * Max Rage penalty * 80
+The true damage taken is calculated after damage multipliers, but before defense and damage reduction.
+Rage Mode penalty is equal to 1 by default, 0.5 if the player has Rage Mode buff.
+Max Rage penalty is equal to 1 by default,
+3
+/
+(3 + Current Rage/100)
+if the player has at least a full meter (100 units) of Rage.
+For example, if the player were to take 100 damage with 1000 max health, they would gain 8 units of rage. This is reduced to 4 with Rage Mode active, and further reduced to 2.5 if the player has 180 units of rage when taking the hit.
+If the player has the Shattered Community equipped, they cannot equip
+The Community
+and vice versa.
+Trivia
+[
+edit
+]
+This accessory actually has a unique rarity but is referred to here as Hot Pink for consistency between items.
+This unique rarity alternates between dark purple (
+#803E80 ●
+) and bright pink (
+#F569F5 ●
+) colors.
+Building the
+Rage Meter
+by taking damage was previously the main way of charging it prior to its rework in the
+1.5.0.001
+update, the same update that added this accessory.
+This is the only exhumed item to often be considered a direct upgrade to its base form, as the other exhumed items all have effects that can harm the player as well as enemies, while the Shattered Community only has a few stat bonuses removed.
+It can be considered the counterpart to
+Draedon's Heart
+, as each of these two accessories rework one of the Revengeance Mode meters.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.0.4.001
+: Increased sell price from
+40
+to
+56
+.
+2.0.3.003
+:
+Can now be shimmered to de-exhume it into The Community.
+Fixed it missing its level-up text.
+2.0.3.001
+: Adjusted its offset and scale in the inventory.
+2.0.2.001
+: Tooltip now shows the stat boosts it gives.
+1.5.1.001
+: Nerfed movement speed boost from 20% to 10%. Buffed flight time boost from 15% to 20%.
+1.5.0.002
+: Decreased maximum rage level from 60 to 25.
+1.5.0.001
+: Introduced.
+v
+·
+d
+·
+e
+Exhumed
+Cinders of Lament
+•
+Gruesome Eminence
+•
+Metastasis
+•
+Rancor
+•
+Shattered Community
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

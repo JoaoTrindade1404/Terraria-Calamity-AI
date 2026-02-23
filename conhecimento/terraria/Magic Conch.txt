@@ -1,0 +1,856 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Magic Conch
+Statistics
+Type
+Tool
+Miscellaneous
+Crafting material
+Use time
+90
+(Snail)
+Tooltip
+If you listen closely, you can hear the ocean
+Rarity
+01*
+Sell
+1
+GC
+Research
+1 required
+Sounds
+Use
+Teleport
+Internal
+Item ID
+:
+4263
+(Desktop, Console and Mobile versions)
+Obtained from
+Classic
+Expert
+Master
+Entity
+Qty.
+Rate
+Mirage Crate
+(Desktop, Console and Mobile versions)
+Mirage Crate
+(Desktop, Console and Mobile versions)
+1
+12.5%
+Oasis Crate
+(Desktop, Console and Mobile versions)
+Oasis Crate
+(Desktop, Console and Mobile versions)
+1
+12.5%
+Sandstone Chest
+(Desktop, Console and Mobile versions)
+Sandstone Chest
+(Desktop, Console and Mobile versions)
+1
+1/4 (25%)
+Not to be confused with
+Demon Conch
+.
+The
+Magic Conch
+is a
+tool
+that teleports the player to the
+Ocean
+that is furthest away from them. Like the
+Magic Mirror
+and
+Demon Conch
+, it can be used limitlessly. The Magic Conch can be found in
+Sandstone Chests
+in the top 4/7ths of the
+Underground Desert
+and
+Oasis Crates
+and
+Mirage Crates
+obtained from
+fishing
+in the
+Oasis
+.
+Contents
+1
+Crafting
+1.1
+Used in
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+See also
+6
+History
+Crafting
+[
+edit
+]
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Shellphone
+(Desktop, Console and Mobile versions)
+Cell Phone
+(Desktop, Console and Mobile versions)
+Magic Conch
+(Desktop, Console and Mobile versions)
+Demon Conch
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Notes
+[
+edit
+]
+Teleport location based on mount height and pillar distance from water level.
+The exact tile that the player is transferred to is the one furthest from them horizontally, then the highest, that is not obstructed by liquid. When a world first generates, this will typically be on the sand, directly in front of the water.
+If the player is on the eastern side of the world relative to the spawn point, then they will be teleported to the western Ocean, and vice versa.
+There must be blocks extending down to the Ocean surface level underneath a tile for the conch to teleport the player to it. The blocks can have gaps less than the height of the player between each other and above the Ocean. This allows the Magic Conch to potentially teleport a player to 6 different locations per map, utilizing mounts to change their height. If both Oceans are fully obstructed from spawning (e.g. flooding), the teleport will fail, and the player will be teleported to their current location.
+A failed Magic Conch teleport will reset the player's momentum, and reset any extra jumps from accessories. Furthermore, holding
+↷
+Jump
+until the teleport fails will only reset the flight time provided by
+Rocket Boots
+and its upgrades, while releasing
+↷
+Jump
+before the teleport will reset the flight time provided by both Rocket Boots and
+wings
+, making it possible to gain "infinite" flight.
+The particular tile the player will be teleported to is determined right before the actual teleportation takes place, not when activating the item.
+The particles that are seen upon use are water particles. These particles will change color depending on the biome that the player is in. The effect of
+Water fountains
+and
+Blood Moons
+also changes the particle colors, taking priority over the biome's natural color.
+Tips
+[
+edit
+]
+The Magic Conch can be used to find the
+Angler
+quickly to start
+fishing
+quests
+, if both Oceans have not been yet explored.
+However, because the item is found in the
+Underground Desert
+, a dangerous biome for unprepared players, or found in
+Oasis
+or
+Mirage Crates
+, which are rare fishing drops, it might be faster just to travel on foot to the Oceans.
+Since only one
+Ocean Pylon
+can be used in a world while each world has two Oceans, the Magic Conch can also be useful for accessing the Ocean that does not have a Pylon.
+The Magic Conch is especially useful during the
+Lunar Events
+, as two
+Celestial Pillars
+often spawn closer to the edges of the world.
+The Magic Conch makes setting up a Pylon network a lot easier. When setting up a town in the Ocean biome, the Magic Conch allows the player to go from their
+spawn point
+to the Ocean they are setting up much quicker and return back to spawn in order to get supplies, as opposed to having to travel across a large portion of the world.
+The Magic Conch makes traveling to the
+Dungeon
+much quicker as well. Since the Dungeon is always closer to the Ocean, the player can access it much more easily. This is especially useful when exploring the post-
+Plantera
+Dungeon, as it is likely the player will be dying a lot there.
+The Magic Conch will send the user to the other
+Ocean
+biome if they are already in one. This allows easy access to either side of the world, as the player simply has to use the Magic Conch a second time.
+The Magic Conch can save time when attempting to start the
+Martian Madness
+event, as it enables teleporting straight to either side of the map where the
+Martian Probe
+can spawn.
+Trivia
+[
+edit
+]
+The Magic Conch's tooltip, "
+If you listen closely, you can hear the ocean
+" is a reference to how holding a shell to one's ear can sound like ocean waves. In reality, the cavity of the shell causes surrounding noises to resonate, which can sound like ocean waves.
+It has one of the slowest
+use times
+in the game, tied with the
+Demon Conch
+,
+Magic Mirrors
+,
+Cell Phone
+,
+Shellphone
+, and
+Snake Charmer's Flute
+.
+The name of the Magic Conch is likely based on the
+Magic Conch Shell
+featured in "Club Spongebob", the second episode of the third season of the animated television series
+Spongebob Squarepants
+, which became a popular meme online.
+See also
+[
+edit
+]
+Demon Conch
+Magic Mirrors
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Fixed the Magic Conch not always teleporting players onto solid ground.
+Desktop 1.4.4
+:
+Animation sequence is now as fast as Magic Mirror.
+Now used to craft the
+Shellphone
+.
+Desktop 1.4.0.5
+: Fixed a rare crash caused by using the Magic Conch in a
+Sandstorm
+.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced with changes from Desktop 1.4.0.5.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced with changes from Desktop 1.4.0.5.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced with changes from Desktop 1.4.0.5.
+View or edit this template
+Tools:
+Usual Tools
+Grappling Hooks
+Summoning Tools
+Other Tools
+Usual Tools
+Digging Tools
+Pickaxes
+Copper
+Tin
+Cactus
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Candy Cane
+(Desktop, Console, Old-gen console and Mobile versions)
+Platinum
+Fossil
+(Desktop, Console and Mobile versions)
+Reaver Shark
+Bone
+Nightmare
+Deathbringer
+Molten
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Spectre
+Luminite
+(Desktop, Console and Mobile versions)
+Drills
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Laser Drill
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Other
+Gravedigger's Shovel
+(Desktop, Console and Mobile versions)
+Cutting Tools
+Axes
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+War Axe of the Night
+Blood Lust Cluster
+Axe of Regrowth
+(Desktop, Console and Mobile versions)
+Lucy the Axe
+(Desktop, Console and Mobile versions)
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Chainsaws
+Sawtooth Shark
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Butcher's
+(Desktop, Console and Mobile versions)
+Other
+Axearang
+(Desktop, Console and Mobile versions)
+Hammers
+Wooden
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+The Breaker
+Flesh Grinder
+Rockfish
+Pwnhammer
+Hammush
+Chlorophyte
+Warhammer
+Jackhammer
+Multi-use Tools
+Pickaxe and Axe
+Pickaxe Axe
+Drax
+Shroomite Digging Claw
+(Desktop, Console, Old-gen console and Mobile versions)
+Picksaw
+Hammer and Axe
+Meteor
+Molten
+Haemorrhaxe
+(Desktop, Console and Mobile versions)
+Spectre
+Luminite
+(Desktop, Console and Mobile versions)
+The Axe
+Grappling Hooks
+Single Hooks
+Grappling
+Squirrel
+(Desktop, Console and Mobile versions)
+Amethyst
+Topaz
+Sapphire
+Emerald
+Ruby
+Diamond
+Candy Cane
+(Desktop, Console, Old-gen console and Mobile versions)
+Bat
+Dissonance
+(Desktop, Console and Mobile versions)
+Multi Hooks
+Web Slinger
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeletron Hand
+Fish
+Ivy Whip
+Dual
+Thorn
+(Desktop, Console and Mobile versions)
+Illuminant
+(Desktop, Console and Mobile versions)
+Worm
+(Desktop, Console and Mobile versions)
+Tendon
+(Desktop, Console and Mobile versions)
+Anti-Gravity
+(Desktop, Console and Mobile versions)
+Spooky
+Christmas
+Lunar
+(Desktop, Console and Mobile versions)
+Static
+(Desktop, Console and Mobile versions)
+Summoning Tools
+Pets
+Amber Mosquito
+Baby Grinch's Mischief Whistle
+Ball O' Fuse Wire
+(Desktop, Console and Mobile versions)
+Bamboo Leaf
+(Desktop, Console and Mobile versions)
+Bedazzled Nectar
+(Desktop, Console and Mobile versions)
+Beguiling Lyre
+Bernie's Button
+(Desktop, Console and Mobile versions)
+Betsy's Egg
+(Desktop, Console and Mobile versions)
+Birdie Rattle
+(Desktop, Console and Mobile versions)
+Blue Chicken Egg
+(Desktop, Console and Mobile versions)
+Bone Key
+Bone Rattle
+(Desktop, Console and Mobile versions)
+Brain in a Jar
+(Desktop, Console and Mobile versions)
+Carrot
+(Desktop and Mobile versions)
+Celestial Wand
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cosmic Skateboard
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+Deactivated Probe
+(Desktop, Console and Mobile versions)
+Deerclops Eyeball
+(Desktop, Console and Mobile versions)
+Digtoise
+(Desktop, Console and Mobile versions)
+Dog Whistle
+(Desktop, Console, Old-gen console and Mobile versions)
+Dragon Egg
+(Desktop, Console and Mobile versions)
+Eater's Bone
+Eucalyptus Sap
+(Desktop, Console and Mobile versions)
+Exotic Chew Toy
+(Desktop, Console and Mobile versions)
+Eye Bone
+(Desktop, Console and Mobile versions)
+Eye Spring
+Faecorn
+(Desktop, Console and Mobile versions)
+Fish
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Frozen Crown
+(Desktop, Console and Mobile versions)
+Full Moon Squeaky Toy
+(Desktop, Console and Mobile versions)
+Gato Egg
+(Desktop, Console and Mobile versions)
+Glommer's Flower
+(Desktop, Console and Mobile versions)
+Glow Tulip
+(Desktop, Console and Mobile versions)
+Lightning Carrot
+(Desktop, Console and Mobile versions)
+Lizard Egg
+Magical Pumpkin Seed
+Monster Meat
+(Desktop, Console and Mobile versions)
+Mud Bud
+(Desktop, Console and Mobile versions)
+Nectar
+Ogre's Club
+(Desktop, Console and Mobile versions)
+Ornate Shadow Key
+(Desktop, Console and Mobile versions)
+Pair of Eyeballs
+(Desktop, Console and Mobile versions)
+Parrot Cracker
+Piece of Moon Squid
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Pork of the Sea
+(Desktop, Console and Mobile versions)
+Possessed Skull
+(Desktop, Console and Mobile versions)
+Puffer Shrimp
+(Desktop, Console and Mobile versions)
+Regal Delicacy
+(Desktop, Console and Mobile versions)
+Resplendent Dessert
+(Desktop, Console and Mobile versions)
+Robotic Skull
+(Desktop, Console and Mobile versions)
+Royal Delight
+(Desktop, Console and Mobile versions)
+Seaweed
+Seedling
+Shark Bait
+(Desktop, Console and Mobile versions)
+Shrub Star
+(Desktop, Console and Mobile versions)
+Slice of Hell Cake
+(Desktop, Console and Mobile versions)
+Sparkling Honey
+(Desktop, Console and Mobile versions)
+Spider Egg
+Spiffo Plush
+(Desktop, Console and Mobile versions)
+Stardrop
+(Desktop, Console and Mobile versions)
+Strange Glowing Mushroom
+Suspicious Grinning Eye
+(Desktop, Console and Mobile versions)
+Swarm Grenade
+(Desktop, Console and Mobile versions)
+Tablet Fragment
+(Desktop, Console and Mobile versions)
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Tiki Totem
+Toy Sled
+Unlucky Yarn
+Writhing Remains
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+Brain
+(Old-gen console and 3DS versions)
+Broken Heart
+(3DS version)
+Beeswax
+(Old-gen console and 3DS versions)
+Cabbage
+(Old-gen console and 3DS versions)
+Golden Seaweed
+Holiday Bauble
+(3DS version)
+Old Walking Stick
+(3DS version)
+Petri Dish
+(Old-gen console and 3DS versions)
+Pot o' Gold
+(3DS version)
+Shiny Black Slab
+Suspicious Looking Apple
+(3DS version)
+Turkey feather
+(3DS version)
+Vial of Blood
+(Old-gen console and 3DS versions)
+Wolf Fang
+(Old-gen console and 3DS versions)
+Mounts
+Amulet of the Night
+(Desktop, Console and Mobile versions)
+Ancient Horn
+(Desktop, Console and Mobile versions)
+Black Studded Saddle
+(Desktop, Console and Mobile versions)
+Blessed Apple
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+(Desktop, Console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cosmic Car Key
+(Desktop, Console and Mobile versions)
+Cursed Piper Flute
+(Desktop, Console and Mobile versions)
+Dark Mage's Tome
+(Desktop, Console and Mobile versions)
+Drill Containment Unit
+(Desktop, Console and Mobile versions)
+Dusty Rawhide Saddle
+(Desktop, Console and Mobile versions)
+Enchanted Pixie Dust
+(Desktop, Console and Mobile versions)
+Fuzzy Carrot
+(Desktop, Console, Old-gen console and Mobile versions)
+Gelatinous Pillion
+(Desktop, Console and Mobile versions)
+Goat Skull
+(Desktop, Console and Mobile versions)
+Golf Cart Keys
+(Desktop, Console and Mobile versions)
+Hardy Saddle
+(Desktop, Console, Old-gen console and Mobile versions)
+Hexxed Branch
+(Desktop, Console and Mobile versions)
+Honeyed Goggles
+(Desktop, Console, Old-gen console and Mobile versions)
+Lilith's Necklace
+(Desktop, Console and Mobile versions)
+Mollusk Whistle
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Reindeer Bells
+Roller Skates
+(Desktop, Console and Mobile versions)
+Royal Gilded Saddle
+(Desktop, Console and Mobile versions)
+Scaly Truffle
+(Desktop, Console, Old-gen console and Mobile versions)
+Shrimpy Truffle
+(Desktop, Console and Mobile versions)
+Slasher's Mysterious Skull
+(Desktop, Console and Mobile versions)
+Slimy Saddle
+(Desktop, Console, Old-gen console and Mobile versions)
+Superheated Blood
+(Desktop, Console and Mobile versions)
+The Black Spot
+(Desktop, Console and Mobile versions)
+Toy Tank
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minecarts
+Wooden
+(Desktop, Console and Mobile versions)
+Minecart
+Mechanical
+(Desktop, Console and Mobile versions)
+Desert
+(Desktop, Console and Mobile versions)
+Minecarp
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console and Mobile versions)
+Sunflower
+(Desktop, Console and Mobile versions)
+Demonic Hellcart
+(Desktop, Console and Mobile versions)
+Shroom
+(Desktop, Console and Mobile versions)
+Amethyst
+(Desktop, Console and Mobile versions)
+Topaz
+(Desktop, Console and Mobile versions)
+Sapphire
+(Desktop, Console and Mobile versions)
+Emerald
+(Desktop, Console and Mobile versions)
+Ruby
+(Desktop, Console and Mobile versions)
+Diamond
+(Desktop, Console and Mobile versions)
+Amber
+(Desktop, Console and Mobile versions)
+Beetle
+(Desktop, Console and Mobile versions)
+Meowmere
+(Desktop, Console and Mobile versions)
+Party Wagon
+(Desktop, Console and Mobile versions)
+The Dutchman
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Coffin
+(Desktop, Console and Mobile versions)
+Digging Molecart
+(Desktop, Console and Mobile versions)
+Fart Kart
+(Desktop, Console and Mobile versions)
+Terra Fart Kart
+(Desktop, Console and Mobile versions)
+Light Pets
+Shadow Orb
+Crimson Heart
+(Desktop, Console and Mobile versions)
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Fairy Bell
+Creeper Egg
+(Desktop, Console and Mobile versions)
+Guardian Golem
+(Desktop, Console and Mobile versions)
+Jewel of Light
+(Desktop, Console and Mobile versions)
+Pumpkin Scented Candle
+(Desktop, Console and Mobile versions)
+Wisp in a Bottle
+Suspicious Looking Tentacle
+(Desktop, Console and Mobile versions)
+Portable storage
+Money Trough
+(Desktop, Console and Mobile versions)
+Void Bag
+(Desktop, Console and Mobile versions)
+Other Tools
+Exploration
+Binoculars
+Breathing Reed
+Magic Mirror
+Ice Mirror
+(Desktop, Console and Mobile versions)
+Cell Phone
+(Desktop, Console and Mobile versions)
+Shellphone
+(Desktop, Console and Mobile versions)
+Trident
+Portal Gun
+(Desktop, Console and Mobile versions)
+Rod of Discord
+Rod of Harmony
+(Desktop, Console and Mobile versions)
+Umbrella
+Tragic Umbrella
+(Desktop, Console and Mobile versions)
+Magic Conch
+(Desktop, Console and Mobile versions)
+Demon Conch
+(Desktop, Console and Mobile versions)
+Terrain affecting
+Wands
+Dirt Rod
+Sandcastle Bucket
+(Desktop, Console and Mobile versions)
+Staff of Regrowth
+Axe of Regrowth
+(Desktop, Console and Mobile versions)
+Clentaminator
+Terraformer
+(Desktop, Console and Mobile versions)
+Lawn Mower
+(Desktop, Console and Mobile versions)
+Rubblemaker
+(Desktop, Console and Mobile versions)
+Mitey-Titey
+(Desktop, Console and Mobile versions)
+Portable Kiln
+(Desktop, Console and Mobile versions)
+Wiring
+Wrench
+Blue
+Green
+Yellow
+(Desktop, Console and Mobile versions)
+Multicolor
+(Desktop, Console and Mobile versions)
+Wire Cutter
+The Grand Design
+(Desktop, Console and Mobile versions)
+Actuation Rod
+(Desktop, Console and Mobile versions)
+Painting
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintbrush
+Spectre
+Paint Roller
+Spectre
+Paint Scraper
+Spectre
+Other
+Bucket
+Bottomless Buckets
+(Desktop, Console and Mobile versions)
+Sponges
+(Desktop, Console and Mobile versions)
+Dirt Bomb
+(Desktop, Console and Mobile versions)
+Sticky
+(Desktop, Console and Mobile versions)
+Dry Bomb
+(Desktop, Console and Mobile versions)
+Honey
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Wet
+(Desktop, Console and Mobile versions)
+Freeze Bomb
+(Desktop, Console and Mobile versions)
+Bug Net
+Lavaproof
+(Desktop, Console and Mobile versions)
+Golden
+(Desktop, Console and Mobile versions)
+Sickle
+Bubble Wand
+Fishing poles
+Golf Clubs
+(Desktop, Console and Mobile versions)
+Golf Whistle
+(Desktop, Console and Mobile versions)
+Snake Charmer's Flute
+(Desktop, Console and Mobile versions)
+Rain Song
+(Desktop, Console and Mobile versions)
+Ivy
+(Desktop, Console and Mobile versions)
+Encumbering Stone
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Lucky Clover
+(Desktop, Console and Mobile versions)
+Wilted
+(Desktop, Console and Mobile versions)
+Raven Feather
+(Desktop, Console and Mobile versions)
+Guide to Critter Companionship
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Guide to Environmental Preservation
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Guide to Peaceful Coexistence
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Scrying Orb
+(Desktop, Console and Mobile versions)
+Shimmer Gun
+(Desktop, Console and Mobile versions)

@@ -1,0 +1,855 @@
+A
+Terraria
+server
+provides a platform for players to connect over the internet or other network for
+multiplayer
+games. Windows installations of
+Terraria
+include its server software. For running on a Linux distribution, you must download the server files. See the Downloads section.
+A server can also be used for standalone single-player gameplay. This offers the ability to adjust the in-game
+time
+at will.
+Contents
+1
+Before You Host
+2
+Public servers
+2.1
+Joining Servers
+3
+How to (Windows)
+4
+How to (Linux)
+4.1
+Prerequisites
+4.2
+Installing the server
+4.3
+Starting the server
+4.4
+Launching in the background
+4.5
+Notes
+5
+How to (macOS)
+5.1
+Prerequisites
+5.2
+Installing the server
+5.3
+Launching the server using a script
+5.4
+Launching the server manually
+5.5
+Notes
+6
+How to (RPI / Others OSes)
+6.1
+Prerequisites
+6.2
+Launching the server
+6.3
+Troubleshooting
+7
+Downloads
+8
+Server files
+9
+List of console commands
+10
+Command-line parameters
+11
+Server config file
+12
+Banning and un-banning
+13
+System requirements
+14
+Notes
+15
+LAN
+16
+History
+Before You Host
+[
+edit
+]
+The server runs on TCP port 7777 by default. If you are behind NAT (e.g. residential user), the port used must be
+port-forwarded
+in order for other players to be able to join. If one cannot forward a port, one may choose to use a VPN service like
+Hamachi
+or
+Radmin VPN
+instead (although in those cases, every player needs to install the VPN software). The default max number of players is 16 (8 pre-
+1.4.0.1
+), but this can be changed during server start-up, as well as within the server configuration file (serverconfig.txt). Non-NAT connections (e.g. business or data center user) typically do not need port forwarding but may need to allow the port through a firewall.
+If running on a cloud service provider such as AWS or GCP, ensure port 7777 on TCP and UDP is open to allow connections to the server.
+Public servers
+[
+edit
+]
+Servers can be found via these server lists:
+Server forum at Official Terraria Forum
+https://www.tserverweb.com
+https://topg.org/terraria-servers/
+http://terraria-servers.com
+Joining Servers
+[
+edit
+]
+A server can be joined by selecting the Multiplayer option on the main menu, selecting a character, and then entering the server's IP and port.
+Often different servers have different requirements for a player to join. Some servers will require the player to have a
+Softcore
+or
+Mediumcore
+player to play, and some may require that players be at a certain level of the game before joining. Often a public server will have a /register and /login system where the player must have a character with both a unique name and password.
+Public servers also usually are run by a group of Administrators and/or Moderators who enforce or regulate rules. Often these rules will disallow mods and hacks, impersonation, and the like. Some servers may also have the capability to allow a player to play online with their single-player character without losing their single-player inventory.
+A list of servers you have recently played will be saved under "
+Join via IP
+" in Multiplayer.
+How to (Windows)
+[
+edit
+]
+By default, on a 32-bit Windows installation of Terraria, TerrariaServer.exe can be found at:
+%programfiles%\Steam\steamapps\common\terraria
+On a 64-bit Windows installation, it can be found at:
+%programfiles(x86)%\Steam\steamapps\common\terraria
+If you cannot find it in paths above, open Steam and right click Terraria in your library, then hit "Properties" > "LOCAL FILES" > "BROWSE LOCAL FILES..." to open the folder.
+If you do not have Steam:
+%programfiles(x86)%\terraria or %programfiles%\terraria
+If you use GOG:
+GOG Games\terraria
+A player then may join the server from the game menu by choosing the Multiplayer option.
+How to (Linux)
+[
+edit
+]
+Prerequisites
+[
+edit
+]
+First we will install the tools we need to run the server. These are likely preinstalled on your distribution.
+For a Debian-based system (Ubuntu), run:
+sudo apt update && sudo apt install -y wget tmux unzip
+For an Arch-based system (Manjaro), run:
+sudo pacman -Syu wget tmux unzip
+Installing the server
+[
+edit
+]
+Download the file:
+wget
+https://terraria.org/api/download/pc-dedicated-server/terraria-server-1455.zip
+. See the
+Downloads
+section for links to other versions.
+Unzip the file:
+unzip terraria-server-1455.zip
+Navigate into the directory you just unzipped:
+cd 1455
+Navigate to the Linux directory:
+cd Linux
+Add executable permissions to the server binary:
+chmod +x TerrariaServer.bin.x86*
+Starting the server
+[
+edit
+]
+Launch the server. The 64 bit version is TerrariaServer.bin.x86_64, the 32 bit version is TerrariaServer.bin.x86:
+./TerrariaServer.bin.x86_64
+Place your world files in the following location for the server to find them:
+~/.local/share/Terraria/Worlds/
+Launching in the background
+[
+edit
+]
+Tmux is a terminal multiplexer that allows multiple virtual terminal instances. It can be used to launch the server in the background.
+Launch the server in a tmux session:
+tmux
+In the tmux session, launch the server:
+./TerrariaServer.bin.x86_64
+Now the server should start up as normal. To detatch from the tmux instance, leaving the server running in the background, use the following key combination:
+<Ctrl+b> d
+You should now be back at the previous terminal instance. You can see that the tmux session is running in the background with
+tmux list
+To re-attach to the instance to edit or shut it down, just run
+tmux attach
+Notes
+[
+edit
+]
+In some cases it is needed to export TERM variable in this way:
+export TERM=xterm
+How to (macOS)
+[
+edit
+]
+Prerequisites
+[
+edit
+]
+If you're using a Mac with Apple Silicon (M1 or newer) you will need Rosetta 2 installed to run the server. You can skip this step if you're using a Mac with Intel. If you're unsure which chip your Mac has, you can check by clicking the Apple menu, About This Mac.
+If you've previously used apps that require Rosetta 2, you can continue to the next step. If you're not sure whether you have Rosetta 2 installed or not, you can open the Terraria Server app and you'll be prompted to install if needed. Finder may prevent the app from opening due to
+Gatekeeper
+policy for unsigned apps, however you can still open it by going to System Settings, Privacy & Security, scrolling down and clicking Open Anyway, and entering your password.
+Installing the server
+[
+edit
+]
+The process is similar to installing the server on
+Linux
+, however there are some additional steps needed to let
+Gatekeeper
+run the server. These steps have to be taken every time you update the server to a new version.
+Download the latest server version:
+https://terraria.org/api/download/pc-dedicated-server/terraria-server-1455.zip
+. Or, using the terminal:
+wget
+https://terraria.org/api/download/pc-dedicated-server/terraria-server-1455.zip
+Decompress the file by opening it in Finder, or using the terminal:
+unzip terraria-server-1455.zip
+From here, you will need to use the terminal to add executable permissions to the server's binaries and disable Gatekeeper quarantine.
+Launching the server using a script
+[
+edit
+]
+If you plan on updating your server frequently, it is recommended that you use a shell script to automatically configure and run the server.
+Next to the Terraria Server app, create a new file named
+start.sh
+and open it in an editor. If you use TextEdit, set the file to plain text by going to the menu bar and clicking Format, Make Plain Text. The file should have a file extension
+.sh
+and not
+.txt
+. Again, using TextEdit you can Save, then un-check
+If no extension is provided, use ".txt".
+Copy and paste the code below, and save the file.
+Using the terminal, run
+chmod +x start.sh
+Run the script
+./start.sh
+#!/bin/bash
+
+xattr -d com.apple.quarantine Terraria\ Server.app
+
+cd ./Terraria\ Server.app/Contents/MacOS
+
+Binaries=('Terraria' 'TerrariaServer' 'TerrariaServer.bin.osx')
+for i in "${Binaries[@]}"; do
+	chmod +x "$i"
+done
+
+./TerrariaServer
+From top to bottom, the code:
+Disables
+Gatekeeper
+quarantine and lets the app launch.
+Navigates to the contents of the server, where the binaries are stored.
+Adds executable permissions to each binary.
+Runs the server.
+You may edit this script using the
+command-line parameters
+to automatically run the server with pre-configured options. For example, replacing the last line of the code above with the following will run the server using a
+config file
+saved next to the Terraria Server app.
+./TerrariaServer -config ../../myConfig.txt
+Launching the server manually
+[
+edit
+]
+If you plan on updating infrequently or do not want to use a shell script, you will still need to take the same steps to give the server executable permissions and disable Gatekeeper quarantine. You only need to do this
+once
+every time you use a new server version.
+In a terminal, navigate to the directory where the server app is saved, and follow these steps.
+Disable Gatekeeper quarantine
+xattr -d com.apple.quarantine Terraria\ Server.app
+Change directory to
+cd Terraria\ Server.app/Contents/MacOS
+Add executable permissions to the binaries
+chmod +x Terraria TerrariaServer TerrariaServer.bin.osx
+To launch the server, open the Terraria Server app or run the binary in terminal
+./Terraria\ Server.app/Contents/MacOS/TerrariaServer
+Notes
+[
+edit
+]
+World saves are stored in the Application Support directory in your user's library:
+~/Library/Application Support/Terraria/Worlds
+How to (RPI / Others OSes)
+[
+edit
+]
+If you are using an operating system (Such as Raspberry Pi OS (previously called Raspbian) or FreeBSD) that does not come with a prebuilt executable, you could use
+mono
+to start the server. This could be useful if you want to host a server on a device such as a
+Raspberry Pi
+, or any device that does not run on the x86 architecture.
+Prerequisites
+[
+edit
+]
+NOTE: If you are using a non-x86 Linux-based operating system (Such as Raspberry Pi OS), the first few instructions should be the same as the one found
+here
+, up until the
+chmod
+command. You would need to install
+mono
+and and any other required libraries (such as
+sqlite
+or
+screen
+) if it does not come preinstalled on your system.
+Launching the server
+[
+edit
+]
+Download
+and extract the Terraria files following your system specifications. (For Raspberry Pi Users Follow The
+Linux
+Guide)
+Navigate to the
+Linux
+directory.
+Launch the server by using the following mono command:
+mono --server --gc=sgen -O=all ./TerrariaServer.exe
+The server should run as expected.
+Troubleshooting
+[
+edit
+]
+If you encounter an error saying
+"Your mono runtime and class libraries are out of sync."
+, navigate within the Terraria directory and remove monoconfig, mscorlib.dll, and any files that begin with "Mono" or "System".
+Example instructions with Linux:
+rm System*
+rm Mono*
+rm monoconfig
+rm mscorlib.dll
+WindowsBase.dll and FNA.dll should be the only .dll files in the directory
+NOTE: This procedure will delete any other files starting with "Mono" or "System", so keep that in mind!
+Downloads
+[
+edit
+]
+The vanilla Terraria server software is included with the regular Terraria package (see above), but can also be downloaded:
+Terraria Server 1.4.5.5
+Terraria Server 1.4.5.4
+Terraria Server 1.4.5.3
+Terraria Server 1.4.5.2
+Terraria Server 1.4.5.1
+Terraria Server 1.4.5.0
+Terraria Server 1.4.4.9
+Terraria Server 1.4.4.8.1
+Terraria Server 1.4.4.8
+Terraria Server 1.4.4.7
+Terraria Server 1.4.4.6
+Terraria Server 1.4.4.5
+Terraria Server 1.4.4.4
+Terraria Server 1.4.4.3
+Terraria Server 1.4.4.2
+Terraria Server 1.4.4.1
+Terraria Server 1.4.4
+Terraria Server 1.4.3.6
+Terraria Server 1.4.3.5
+Terraria Server 1.4.3.4
+Terraria Server 1.4.3.3
+Terraria Server 1.4.3.2
+Terraria Server 1.4.3.1
+Terraria Server 1.4.3
+Terraria Server 1.4.2.3
+Terraria Server 1.1.2
+Terraria Server 1.0.6.1
+Dedicated Server GUI is a third-party add-on for the vanilla server that offers graphical controls (the server is normally a command-line program):
+Dedicated Server GUI
+Tshock
+and TDSM are third-party server packages that offer additional functionality, such as in-game commands, whitelists, player passwords, and a plugin interface for added features (such as factions):
+Tshock
+TDSM
+(Latest version 1.3.2.1; No longer maintained.)
+Server files
+[
+edit
+]
+The Windows server consists of these files:
+TerrariaServer.exe
+- The main server file. Can be run stand-alone.
+serverconfig.txt
+- The server config files. Defines all parameters for the server (see below).
+start-server.bat
+- A Windows Batch file which starts the server using the
+serverconfig.txt
+file. Also contains a loopback to restart the server if it should crash.
+start-server-steam-friends.bat
+- functions as "
+Host & Play
+" would, but through the console. Steam friends will be able to join your game through this.
+List of console commands
+[
+edit
+]
+Once a dedicated server is running, the following commands can be run:
+help
+-  Displays a list of commands.
+playing
+-  Shows the list of players. This can be used in-game by typing /playing into the chat.
+clear
+-  Clear the console window.
+exit
+-  Shutdown the server and save.
+exit-nosave
+- Shutdown the server without saving.
+save
+-  Save the game world.
+kick <player name>
+- Kicks a player from the server.
+ban <player name>
+- Bans a player from the server.
+password
+-  Show password.
+password <pass>
+- Change password.
+version
+-  Print version number.
+time
+-  Display game time.
+port
+-  Print the listening port.
+maxplayers
+- Print the max number of players.
+say <message>
+- Send a message to all players. They will see the message in yellow prefixed with
+<server>
+in the chat.
+motd
+-  Print MOTD.
+motd <message>
+- Change MOTD.
+dawn
+-  Change time to dawn (4:30 AM).
+noon
+-  Change time to noon (12:00 PM).
+dusk
+-  Change time to dusk (7:30 PM).
+midnight
+-  Change time to midnight (12:00 AM).
+settle
+-  Settle all water.
+(Desktop, Console and Mobile versions)
+death
+-  Shows the number of deaths for the player.
+(Desktop, Console and Mobile versions)
+pvpdeath
+-  Shows the number of PVP-related deaths for the player.
+(Desktop, Console and Mobile versions)
+alldeath
+-  Shows the number of deaths for all players in the server.
+(Desktop, Console and Mobile versions)
+allpvpdeath
+-  Shows the number of PVP-related deaths for all players in the server.
+Note that a forward-slash
+/
+is
+not
+required to precede the command, as some command interfaces require. For a list of Tshock commands, refer to
+the TShock readme
+.
+Command-line parameters
+[
+edit
+]
+This content is transcluded from
+Command-line parameters § Server
+.
+The following command-line parameters are available for
+Terraria's
+server
+application,
+TerrariaServer
+:
+-config <file path>
+- Specifies a configuration file to use (see
+Server § Server config file
+).
+-port <number>
+- Specifies the port to listen on.
+-players <number> / -maxplayers <number>
+- Sets the max number of players.
+-pass <password> / -password <password>
+- Sets the server password.
+-motd <text>
+- Set the server motto of the day text.
+-world <file path>
+- Load a world and automatically start the server.
+-autocreate <number>
+- Creates a world if none is found in the path specified by -world. World size is specified by: 1 (small), 2 (medium), and 3 (large).
+-banlist <file path>
+- Specifies the location of the banlist. Defaults to "banlist.txt" in the working directory.
+-worldname <world name>
+- Sets the name of the world when using -autocreate.
+-secure
+- Adds additional cheat protection to the server.
+-noupnp
+- Disables automatic universal plug and play.
+-steam
+- Enables Steam support.
+-lobby friends / -lobby private
+- Allows only friends to join the server or sets it to private if Steam is enabled.
+-ip <ip address>
+- Sets the IP address for the server to listen on
+-forcepriority <priority>
+- Sets the process priority for this task. If this is used the "priority" setting below will be ignored.
+-disableannouncementbox
+- Disables the text announcements Announcement Box makes when pulsed from wire.
+-announcementboxrange <number>
+- Sets the announcement box text messaging range in pixels, -1 for serverwide announcements.
+-seed <seed>
+- Specifies the world seed when using -autocreate
+Server config file
+[
+edit
+]
+It is possible to start the dedicated server using a configuration file that enters the above parameters automatically. The config file must be called using the -config parameter. The file can have any name, relative paths will be resolved relative to the folder containing TerrariaServer.exe. If a server config file is defined and the file is not located during the server boot, then the server will ask the user to input the parameters as it would if run without a defined config file.
+The following is a list of available config commands:
+world=C:\Users\Defaults\My Documents\My Games\Terraria\Worlds\world1.wld
+- Load a world and automatically start the server.
+autocreate=3
+- Creates a new world if none is found. World size is specified by: 1(small), 2(medium), and 3(large).
+seed=AwesomeSeed
+- Sets the world seed when using autocreate
+worldname=World
+- Sets the name of the world when using autocreate
+difficulty=0
+- Sets world difficulty when using -autocreate. Options: 0(normal), 1(expert), 2(master), 3(journey) [Note: Mobile Servers require 1 to be added to the difficulty (e.g. 2 is expert for mobile terraria servers).]
+maxplayers=8
+- Sets the max number of players allowed on a server. Value must be between 1 and 255
+port=7777
+- Set the port number
+password=p@55w0rd*
+- Set the server password
+motd=Please do not cut the purple trees!
+- Set the message of the day
+worldpath=C:\Users\Defaults\My Documents\My Games\Terraria\Worlds\
+- Sets the folder where world files will be stored
+banlist=banlist.txt
+- The location of the banlist. Defaults to "banlist.txt" in the working directory.
+secure=1
+- Adds additional cheat protection.
+language
+- Sets the server language from its language code. Available codes:
+en-US
+= English
+de-DE
+= German
+it-IT
+= Italian
+fr-FR
+= French
+es-ES
+= Spanish
+ru-RU
+= Russian
+zh-Hans
+= Chinese
+pt-BR
+= Portuguese
+pl-PL
+= Polish
+upnp=1
+- Automatically forward ports with uPNP.
+npcstream=60
+- Reduces enemy skipping but increases bandwidth usage. The lower the number the less skipping will happen, but more data is sent. 0 is off.
+priority=1
+- Default system priority 0:Realtime, 1:High, 2:AboveNormal, 3:Normal, 4:BelowNormal, 5:Idle
+Journey Mode power permissions for every individual power.
+0: Locked for everyone, 1: Can only be changed by host, 2: Can be changed by everyone
+journeypermission_time_setfrozen=2
+journeypermission_time_setdawn=2
+journeypermission_time_setnoon=2
+journeypermission_time_setdusk=2
+journeypermission_time_setmidnight=2
+journeypermission_godmode=2
+journeypermission_wind_setstrength=2
+journeypermission_rain_setstrength=2
+journeypermission_time_setspeed=2
+journeypermission_rain_setfrozen=2
+journeypermission_wind_setfrozen=2
+journeypermission_increaseplacementrange=2
+journeypermission_setdifficulty=2
+journeypermission_biomespread_setfrozen=2
+journeypermission_setspawnrate=2
+Comment lines can be included using the hash symbol (#). Lines that begin with # will be skipped entirely.
+Banning and un-banning
+[
+edit
+]
+The command
+ban <player>
+will ban the indicated player from the server. A banned player, when they try to login, will be displayed the message:You are banned for [duration]: [reason]- [modname]. A banned player may then be un-banned by editing the file "banlist.txt," which is located in the Terraria folder. This document contains a list of all currently banned players. To un-ban a player, delete the player's name and IP address from the list.
+System requirements
+[
+edit
+]
+500 MB free RAM for a small world (RAM depends on world size and number of players)
+.NET Framework 4.0
+XNA Framework
+An easy method of installing .NET and XNA is to simply install the Terraria client, which should install both as part of its regular installation.
+Notes
+[
+edit
+]
+The server will auto-save the world now and then, but will only save on shutdown when using the exit command. That said, consider saving manually prior to shutdown.
+When no players are online the server hibernates. Time only passes when players are connected.
+When you launch a server, it will ask if you want to auto port forward, however this does not always work.
+Servers are often set up using
+Hamachi
+. This removes the need of having to port-forward, but relies on a third party program.
+LAN
+[
+edit
+]
+Below are instructions for a very basic LAN party setup. At the very least, all computers must be connected to the same network for this to work. If you feel so inclined, you can set the server to have a static LAN IP address, but that's not really necessary. Note that these instructions are targeted at people who have little to no networking experience, and just want to play games.
+Make sure that all computers are connected to the same network
+Connect the computers to the network via ethernet if possible, since ethernet is almost always faster than wireless.
+If you have a regular home router and want to connect many players, you can connect more computers to the network via ethernet by use of a switch. Simply plug any port of the switch into the router, and plug the rest of the computers (and the server) into the switch. If you do not have a switch, try to at least connect the computer running the server to the network via ethernet. If you cannot do that, just make sure all computers are connected to the same wifi connection and it will probably work, just a bit more slowly.
+Get server information
+First, make sure that the server is connected to the internet, or at least connected to your router. To test router connectivity, you can try logging into your router via web panel. Usually the router login information is printed on a sticker on the back of the router. If the page loads, great - just make sure the other computers are connected to the same network.
+Windows:
+Open Command Prompt and run "ipconfig" to get information about your network. Record the IP address that appears after "IPV4 Address......" It should be something like 192.168.1.27, 172.16.0.55 10.0.0.42. This is the IP address you will use for joining on terraria. If the IP address starts with 127, look for one that does not. If it starts with 169, you're doing something wrong.
+MacOS:
+Open System Preferences > Network and record the IP Address. See above for what the IP should look like.
+GNU/Linux:
+Run "ifconfig" or "ip a" from a terminal window to get your local IP. See above for what the IP should look like.
+Connect the clients to the server
+Open Terraria, click multiplayer, and connect to the IP address that you recorded from the second step.
+You should be connected to the server!
+Troubleshooting (if something does not work)
+Make sure that the firewall on the computer running the server is disabled, or at least allows traffic through on port 7777. Be sure to re-enable the firewall once again when you have the chance.
+If your local IP address does start with 169, you should check your network settings to get connected to the internet.
+The IP of the server may change, especially if the router restarts. If you are unable to connect to the server, go through step 2 once again to see if the IP has changed.
+If this becomes a recurring problem, you should look up "setting a static IP on (OS Name)", where OS Name is the name of the server's operating system.
+If you set the port of the Terraria server to something other than the default of 7777, make sure that the clients are connecting to whatever port the server is configured to use.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Servers now save the world when the last player leaves.
+Desktop 1.4.4
+: The game now tracks deaths, and they can be viewed with the /death and /pvpdeath commands. Additionally includes the /alldeath and /allpvpdeath for server-wide numbers.
+Desktop 1.4.0.1
+:
+New difficulty values: 2 for master mode, 3 for journey mode.
+A bunch of configuration file options have been added for controlling journey mode power permissions.
+Desktop 1.3.0.4
+:
+Dedicated servers can now be launched with -forcepriority to override server settings file's process priority.
+Dedicated server can now use -ip again to set their local IP address.
+Desktop 1.3.0.3
+: You should now have an easier time reporting errors if they happen on a server.
+Desktop 1.3.0.2
+:
+You will now be able to enter the password every time when entering or creating a server.
+Many issues with the dedicated server and its configurations have been resolved.
+Fixed an issue where users would be unable to invite each other when in "Invite Only" mode.
+Desktop 1.2.3.1
+: Fixed crashes when starting the dedicated server in a language other than English.
+Desktop 1.0.2
+:
+Servers now listen to all IP addresses on the hosting PC, regardless of how many network connections are active.
+Typing "localhost" instead of your own local IP address will connect to your own same-PC server.
+Game default port changed from 31337 to 7777.
+Client will now resolve a hostname into its IP address, for example, if randomsite.org ran a server, you could type randomsite.org as the IP address and be able to connect.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size
+View or edit this template
+Terraria-related software
+Servers
+(
+TShock
+)
+Map viewers
+Inventory editors
+Mods
+(
+tModLoader
+)

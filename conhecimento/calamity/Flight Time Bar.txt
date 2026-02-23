@@ -1,0 +1,185 @@
+Flight Time Bar
+The
+Flight Time Bar
+is a mechanic added by the Calamity Mod. The Flight Time Bar displays a percentage of how much flight time is currently remaining on certain equipment that supports flight.
+The Flight Time Bar will appear on the top of the inventory interface when one of the following criteria are met:
+The player has equipped any
+wing
+-
+accessory
+.
+The player is currently on a
+Flying Carpet
+.
+The player is riding on a flying
+mount
+.
+The Flight Time Bar can be disabled via the
+configuration options
+and, unless the Lock Meters Positions config is turned on, it can also be moved around by clicking and dragging it.
+The Flight Time Bar has four unique appearances which can change depending on certain conditions.
+Appearances
+[
+edit
+]
+Image
+Conditions
+Notes
+When the player has equipped any wings accessory.
+The normal appearance of the Flight Time Bar.
+When the player is affected by the
+Extreme Gravity
+,
+Icarus' Folly
+,
+Vulnerability Hex
+, or
+Weak Petrification
+debuffs
+.
+The Flight Time Bar when flight time has been reduced.
+When the
+Ascendant Insignia
+ability is activated.
+When
+The Devourer of Gods
+performs its laser grid attack in phase 2.
+When
+Ares
+performs its Exo Overload Beam attack.
+When the player is riding a flying mount that has infinite flight.
+The Flight Time Bar when granted infinite flight.
+n/a
+The Flight Time Bar when flight is disabled.
+Notes
+[
+edit
+]
+The Flight Time Bar also works with flying mounts from other Terraria mods, though it may not work as intended.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+: Added a new animation when infinite flight is activated.
+2.0.5
+: Fixed the bar not displaying properly if the player has flight abilities but 0 max flight time.
+2.0.4.001
+: Now supports flight from mounts and the Flying Carpet.
+2.0.3.005
+: The flight time bar now scales with the UI scale setting.
+2.0.3.003
+: Improved the visuals of the flight time UI indicator to have the bar fill the entire meter.
+2.0.3.002
+: Introduced.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

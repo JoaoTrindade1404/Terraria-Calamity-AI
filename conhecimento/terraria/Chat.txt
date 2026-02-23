@@ -1,0 +1,1360 @@
+v
+·
+d
+·
+e
+This article has open info requests.
+The following is a list of requests for additions or changes to this article. See
+Category:Article info requests
+for all current requests across Terraria Wiki.
+Control keys related with chat on different game platforms, mainly console versions
+When a request is fulfilled, edit this page and remove it. When all requests are fulfilled, remove the {{
+info request
+}} template from this page.
+Chat
+is the system by which players in a
+multiplayer
+game can communicate. On
+Desktop version
+, Chat messages received are shown near the bottom left corner of the screen. Players can press
+↵
+Enter
+to open the chat box, type a message, then press
+↵
+Enter
+again to send it. It is also possible to cut, copy and paste entire messages being entered, using
+Ctrl
++
+X
+,
+Ctrl
++
+C
+, and
+Ctrl
++
+V
+respectively. The alternative shortcuts
+⇧ Shift
++
+Delete
+,
+Ctrl
++
+Insert
+and
+⇧ Shift
++
+Insert
+, respectively, also work.
+The following are the keys used for opening chat on other game platforms:
+Xbox:
++
+.
+PlayStation:
++ Track pad.
+Nintendo Switch:
++ Share button.
+While the chat box is open, a log of received messages is shown. Up to 500 messages can be remembered, and the
+↑
+and
+↓
+arrow keys scroll through the history.
+By default, the color of a player's Chat message is based on the
+difficulty
+of
+character
+:
+[
+1
+]
+Difficulty
+Color
+Journey
+Classic
+#FFFFFF
+Mediumcore
+#FF9900
+Hardcore
+#FF2619
+Tags
+can be used to format messages, allowing the player to change text color or even post game objects. This can be used to send items in chat. To do this, have the
+inventory
+open before opening the chat box, and hold
+Alt
+while clicking an item in the main inventory to enter it into the message.
+The server admin can use the
+"say" command
+to chat with their players from the console.
+The chat display is functional in single player. It can still be used to enter messages or commands, though it is mainly used to display
+status messages
+, e.g. the beginning of an
+event
+or
+boss
+fight.
+Contents
+1
+Commands
+2
+Tags
+2.1
+Color
+2.2
+Item
+2.3
+Name
+2.4
+Achievement
+2.5
+Glyph
+3
+Notes
+4
+History
+5
+References
+Commands
+[
+edit
+]
+For server commands, see
+Server § List of console commands
+. For commands used for testing and debugging, see
+Debug commands
+.
+The following commands can be used by all players on vanilla servers.
+[
+2
+]
+Note that some
+mods
+, such as
+TShock
+or
+TerrariaPatcher
+, allow the player to use other, more advanced commands, which are not discussed here.
+Command
+Ingame description
+[
+3
+]
+Notes
+Text color
+Example
+/p
+<message>
+Send the message to your party members
+If the user is in a
+team
+, the message is only sent to fellow team members. The color of the text will be the same as the team's color.
+If the player is not in any team, informs them with a status message.
+#CC3333
+#3BDA55
+#3B95DA
+#F2DD64
+#E064F2
+#FFF014
+<Player_name> message
+(Red team)
+You are not in a team!
+(When player is not in any team)
+/me
+<message>
+Send the message in third-person perspective
+Displays text starting with an asterisk, followed by the player's name and the message.
+#CC6600
+* Player_name message
+/playing
+/players
+List the names of all players on the server
+Gives a list of player names, divided by commas.
+#FFF014
+Player_name1, Player_name2
+/roll
+Roll a number from 1 to 100
+Gives a random integer between 1 and 100 (inclusive).
+#FFF014
+* Player_name
+rolls a
+83
+/emoji
+<emote>
+/e
+<emote>
+/e
+<emote ID>
+Show an emoji
+Makes the player use the respective
+emote
+, similar to directly using emote commands.
+n/a
+/emoji
+heart
+,
+/heart
+, and
+/e 0
+all send the
+"Emotion Love" emote.
+/help
+Lists all the commands you can use
+List all commands and their description.
+#FFF014
+/p message: Send the message to your party members
+/rps
+Randomly uses a Rock, Paper, or Scissors emote
+Makes the player randomly use an emote among "RPS Rock", "RPS Paper", and "RPS Scissors".
+n/a
+/death
+Shows your number of deaths
+Displays the current character's total death count. This death count, as well as the following counts, is tracked per character.
+#FF1919
+*Player_name was slain 5 times.
+/pvpdeath
+Shows your number of PVP deaths
+Displays the current character's total
+PvP
+death count (i.e. deaths caused by other players).
+#FF1919
+*Player_name was slain by other players 5 times.
+/alldeath
+Shows everyone's number of deaths
+Displays death count of all the players in the server.
+#FF1919
+*Player_name1 was slain 5 times.
+*Player_name2 was slain 1 time.
+/allpvpdeath
+Shows everyone's number of PVP deaths
+Displays PvP death count of all the players in the server.
+#FF1919
+*Player_name1 was slain by other players 5 times.
+*Player_name2 was slain by other players 1 time.
+/bossdamage
+Shows recent boss kill contribution
+Displays time and damage ranking for up to three recent boss fights/events.
+Lists damage results by player
+Damage is counted for "
+Traps & Debuffs
+" if a source cannot be found for it
+#37FF82
+#FFAF00
+Damage ranking for Eye of Cthulhu:
+Killed in 0:34
+(If the boss was defeated)
+Escaped after 0:34
+(If the boss despawned)
+Defeated in 0:34
+(If
+Betsy
+was defeated)
+Lost after 0:34
+(If failed the tier 3
+Old One's Army
+event)
+74%	2074	Another player
+19%	523	Current player
+7%	203
+Traps & Debuffs
+If the server is using a language other than English, some commands will be different. However, English commands can always be used regardless of language.
+English
+German
+French
+Italian
+Polish
+Portuguese
+Russian
+Chinese
+/p
+/g
+/g
+/s
+/d
+/g
+/p
+/p
+/me
+/ich
+/moi
+/io
+/ja
+/eu
+/me
+/me
+/playing
+/players
+/spielt
+/Spieler
+/en train de jouer
+/joueurs
+/gioca
+/giocatori
+/gra
+/gracze
+/jogando
+/jogadores
+/playing
+/players
+/playing
+/players
+/roll
+/rollen
+/lance les dés
+/numero
+/rzuć
+/rolar
+/roll
+/roll
+/emoji
+/e
+/emoji
+/e
+/emoji
+/e
+/emoji
+/e
+/emotikon
+/e
+/emoji
+/e
+/emoji
+/e
+/emoji
+/e
+/help
+/hilfe
+/help
+/help
+/pomoc
+/ajuda
+/help
+/help
+/rps
+/ssp
+/rps
+/rps
+/kpn
+/ppt
+/rps
+/rps
+/death
+/tode
+/death
+/death
+/death
+/death
+/death
+/death
+/pvpdeath
+/pvptode
+/pvpdeath
+/pvpdeath
+/pvpdeath
+/pvpdeath
+/pvpdeath
+/pvpdeath
+/alldeath
+/alletode
+/alldeath
+/alldeath
+/alldeath
+/alldeath
+/alldeath
+/alldeath
+/allpvpdeath
+/allepvptode
+/allpvpdeath
+/allpvpdeath
+/allpvpdeath
+/allpvpdeath
+/allpvpdeath
+/allpvpdeath
+/bossdamage
+/bossschaden
+/bossdamage
+/dannoboss
+/obrażeniabossa
+/bossdamage
+/bossdamage
+/bossdamage
+Tags
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Tags change the way parts of messages are displayed, formatted as either
+[
+identifier
+:
+text
+]
+or
+[
+identifier
+/
+options
+:
+text
+]
+. They can also be used in
+Announcement Boxes
+.
+Invalid tags (for example, a non-existent identifier or achievement) are displayed with the
+text
+parameter as regular chat text.
+Using multiple tags within each other is not possible; for example,
+[c/ff0000:[n:Player]]
+will result in "
+[n:Player
+]" with the last bracket not accepting the color. In addition, the name tag will not complete because of how the outside bracket was supposed to be used rather than the inside – order of operations, basically. However, it is possible to color a closing bracket if it directly follows the colon, so the output "
+[Player]
+" can be received by typing
+[c/ff0000:[Player][c/ff0000:]]
+.
+Color
+[
+edit
+]
+An Announcement Box being used to print chat messages in various colors, plus an example of a gradient.
+Identifier:
+color
+c
+The color tag displays the
+text
+parameter in a different color. The
+options
+parameter specifies the color
+RGB
+values as a
+hexadecimal
+number.
+Example:
+[c/FF0000:This text is red.]
+displays "
+This text is red.
+"
+Status message colors
+Color
+Usage
+Example
+#32FF82
+[
+4
+]
+When most
+events
+begin.
+"
+The Blood Moon is rising...
+"
+"
+Impending doom approaches...
+"
+#AF4BFF
+[
+5
+]
+When an
+invasion
+begins, or when a
+boss
+is defeated or summoned.
+"
+Skeletron has awoken!
+"
+#E11919
+[
+6
+]
+When a player dies.
+"
+<Player name> was slain
+"
+#FF1919
+[
+7
+]
+When a town
+NPC
+or pet dies.
+"
+<Name of NPC> the <type of NPC>
+was slain...
+"
+#327DFF
+[
+8
+]
+When a town NPC or pet arrives.
+"
+<Name of NPC> the <type of NPC>
+has arrived!
+"
+#FFF014
+[
+9
+]
+General
+status messages
+.
+"
+Spawn point set!
+"
+"
+You are not close enough to a pylon to teleport with the pylon network
+"
+#FF00A0
+[
+10
+]
+When an NPC throws a
+Party
+.
+"
+Looks like <name of NPC> is throwing a party
+"
+One can achieve a color shift/gradient by using many color tags back to back:
+Example:
+[c/FF0000:R][c/DF0020:e][c/BF0040:d] [c/9F0060:t][c/800080:o] [c/60009F:b][c/4000BF:l][c/2000DF:u][c/0000FF:e]
+displays "
+R
+e
+d
+t
+o
+b
+l
+u
+e
+"
+Item
+[
+edit
+]
+Identifier:
+item
+i
+The item tag displays an item icon. Hovering over it will show its normal
+tooltip
+. The
+text
+parameter specifies the item type (as a
+numeric ID
+). The
+options
+parameter contains a comma-separated list of options that consist of a letter followed by a number.
+p
+specifies a
+modifier
+;
+s
+or
+x
+specify the number of stacked items.
+All items in chat occupy the same width and height, and will be scaled down if necessary to fit.
+Example:
+[i:2]
+displays a
+Dirt Block
+(item ID 2)
+Example:
+[i/p57:4]
+displays a Ruthless
+Iron Broadsword
+(item ID 4)
+Example:
+[i/s10:29]
+displays a stack of ten
+Life Crystals
+(item ID 29)
+tModLoader
+adds additional support for using internal names for items
+[
+11
+]
+. An internal mod name can be prepended with a forward slash to specify which mod the item is from.
+Example:
+[i:DirtBlock]
+displays a
+Dirt Block
+(internal item name of
+DirtBlock
+)
+Example:
+[i:ExampleMod/ExampleItem]
+displays an Example Item from Example Mod
+Name
+[
+edit
+]
+Identifier:
+name
+n
+The name tag displays a player's name in angle brackets. This is prepended to all messages from players. The characters
+[
+,
+]
+, and
+\
+can be escaped using a backslash.
+Example:
+[n:Player]
+displays "<Player>"
+Example:
+[n:\Pl\[ay\]er]
+displays "<\Pl[ay]er>"
+Achievement
+[
+edit
+]
+Identifier:
+a
+The achievement tag displays an achievement's name in light blue. Clicking on it will open the achievements menu at the achievement's position. The
+text
+parameter specifies the achievement via its internal name.
+This tag is also registered in the code with the identifier
+achievement
+; however, at 11 characters, this does not work.
+Example:
+[a:NO_HOBO]
+Example:
+[a:PLAY_ON_A_SPECIAL_SEED]
+Achievement internal names
+Achievement
+Internal name
+Timber!!
+TIMBER
+No Hobo
+NO_HOBO
+Stop! Hammer Time!
+OBTAIN_HAMMER
+Heart Breaker
+HEART_BREAKER
+Ooo! Shiny!
+OOO_SHINY
+Heavy Metal
+HEAVY_METAL
+I Am Loot!
+I_AM_LOOT
+Star Power
+STAR_POWER
+Hold on Tight!
+HOLD_ON_TIGHT
+Eye on You
+EYE_ON_YOU
+Smashing, Poppet!
+SMASHING_POPPET
+Worm Fodder
+WORM_FODDER
+Mastermind
+MASTERMIND
+Where's My Honey?
+WHERES_MY_HONEY
+Sting Operation
+STING_OPERATION
+Boned
+BONED
+Dungeon Heist
+DUNGEON_HEIST
+It's Getting Hot in Here
+ITS_GETTING_HOT_IN_HERE
+Miner for Fire
+MINER_FOR_FIRE
+Still Hungry
+STILL_HUNGRY
+It's Hard!
+ITS_HARD
+Begone, Evil!
+BEGONE_EVIL
+Extra Shiny!
+EXTRA_SHINY
+Head in the Clouds
+HEAD_IN_THE_CLOUDS
+Like a Boss
+LIKE_A_BOSS
+Buckets of Bolts
+BUCKETS_OF_BOLTS
+Drax Attax
+DRAX_ATTAX
+Photosynthesis
+PHOTOSYNTHESIS
+Get a Life
+GET_A_LIFE
+The Great Southern Plantkill
+THE_GREAT_SOUTHERN_PLANTKILL
+Temple Raider
+TEMPLE_RAIDER
+Lihzahrdian Idol
+LIHZAHRDIAN_IDOL
+Robbing the Grave
+ROBBING_THE_GRAVE
+Big Booty
+BIG_BOOTY
+Fish Out of Water
+FISH_OUT_OF_WATER
+Obsessive Devotion
+OBSESSIVE_DEVOTION
+Star Destroyer
+STAR_DESTROYER
+Champion of Terraria
+CHAMPION_OF_TERRARIA
+Bloodbath
+BLOODBATH
+Goblin Punter
+GOBLIN_PUNTER
+Kill the Sun
+KILL_THE_SUN
+Walk the Plank
+WALK_THE_PLANK
+Do You Want to Slay a Snowman?
+DO_YOU_WANT_TO_SLAY_A_SNOWMAN
+Tin-Foil Hatter
+TIN_FOIL_HATTER
+Baleful Harvest
+BALEFUL_HARVEST
+Ice Scream
+ICE_SCREAM
+Slippery Shinobi
+SLIPPERY_SHINOBI
+Sticky Situation
+STICKY_SITUATION
+Real Estate Agent
+REAL_ESTATE_AGENT
+Not the Bees!
+NOT_THE_BEES
+Jeepers Creepers
+JEEPERS_CREEPERS
+Funkytown
+FUNKYTOWN
+Into Orbit
+INTO_ORBIT
+Rock Bottom
+ROCK_BOTTOM
+Mecha Mayhem
+MECHA_MAYHEM
+Gelatin World Tour
+GELATIN_WORLD_TOUR
+Fashion Statement
+FASHION_STATEMENT
+Vehicular Manslaughter
+VEHICULAR_MANSLAUGHTER
+Bulldozer
+BULLDOZER
+There are Some Who Call Him...
+THERE_ARE_SOME_WHO_CALL_HIM
+Deceiver of Fools
+DECEIVER_OF_FOOLS
+Sword of the Hero
+SWORD_OF_THE_HERO
+Lucky Break
+LUCKY_BREAK
+Throwing Lines
+THROWING_LINES
+Dye Hard
+DYE_HARD
+The Frequent Flyer
+FREQUENT_FLYER
+The Cavalry
+THE_CAVALRY
+Completely Awesome
+COMPLETELY_AWESOME
+Til Death...
+TIL_DEATH
+Archaeologist
+ARCHAEOLOGIST
+Pretty in Pink
+PRETTY_IN_PINK
+Rainbows and Unicorns
+RAINBOWS_AND_UNICORNS
+You and What Army?
+YOU_AND_WHAT_ARMY
+Prismancer
+PRISMANCER
+It Can Talk?!
+IT_CAN_TALK
+Watch Your Step!
+WATCH_YOUR_STEP
+Marathon Medalist
+MARATHON_MEDALIST
+Glorious Golden Pole
+GLORIOUS_GOLDEN_POLE
+Servant-in-Training
+SERVANT_IN_TRAINING
+Good Little Slave
+GOOD_LITTLE_SLAVE
+Trout Monkey
+TROUT_MONKEY
+Fast and Fishious
+FAST_AND_FISHIOUS
+Supreme Helper Minion!
+SUPREME_HELPER_MINION
+Topped Off
+TOPPED_OFF
+Slayer of Worlds
+SLAYER_OF_WORLDS
+You Can Do It!
+YOU_CAN_DO_IT
+Sick Throw
+SICK_THROW
+Matching Attire
+MATCHING_ATTIRE
+Benched
+BENCHED
+Just Desserts
+DEFEAT_QUEEN_SLIME
+Fae Flayer
+DEFEAT_EMPRESS_OF_LIGHT
+Infinity +1 Sword
+GET_ZENITH
+Hey! Listen!
+FIND_A_FAIRY
+Don't Dread on Me
+DEFEAT_DREADNAUTILUS
+Hero of Etheria
+DEFEAT_OLD_ONES_ARMY_TIER3
+A Rather Blustery Day
+FLY_A_KITE_ON_A_WINDY_DAY
+Heliophobia
+TURN_GNOME_TO_STATUE
+Leading Landlord
+TALK_TO_NPC_AT_MAX_HAPPINESS
+Boots of the Hero
+GET_TERRASPARK_BOOTS
+Jolly Jamboree
+THROW_A_PARTY
+Feeling Petty
+PET_THE_PET
+Hot Reels!
+GO_LAVA_FISHING
+Quiet Neighborhood
+FOUND_GRAVEYARD
+Dead Men Tell No Tales
+DIE_TO_DEAD_MANS_CHEST
+An Eye For An Eye
+DEFEAT_DEERCLOPS
+Feast of Midas
+GET_GOLDEN_DELIGHT
+Unusual Survival Strategies
+DRINK_BOTTLED_WATER_WHILE_DROWNING
+Black Mirror
+GET_CELL_PHONE
+Ankhumulation Complete
+GET_ANKH_SHIELD
+Torch God
+GAIN_TORCH_GODS_FAVOR
+A Rare Realm
+PLAY_ON_A_SPECIAL_SEED
+The Great Slime Mitosis
+ALL_TOWN_SLIMES
+A Shimmer In The Dark
+TRANSMUTE_ITEM
+And Good Riddance!
+PURIFY_ENTIRE_WORLD
+To Infinity... and Beyond!
+TO_INFINITY_AND_BEYOND
+Book Worm
+BOOK_WORM
+Boulder Lord
+BOULDER_LORD
+Queen Machine
+QUEEN_MACHINE
+Rollin’ In Your Grave
+ROLLIN_IN_YOUR_GRAVE
+Fear The Sun
+FEAR_THE_SUN
+It’s Shaling Outside
+ITS_SHALING_OUTSIDE
+Extra Life
+EXTRA_LIFE
+Grave Mistake
+GRAVE_MISTAKE
+Spicy Licks
+SPICY_LICKS
+Organized Chaos
+ORGANIZED_CHAOS
+On Fleek
+ON_FLEEK
+Fortune Favors the Bould
+FORTUNE_FAVORS_THE_BOULD
+Training Day
+TRAINING_DAY
+Mini-Me
+MINI_ME
+Terrarist
+TERRARIST
+New Digs
+NEW_DIGS
+My People Need Me
+MY_PEOPLE_NEED_ME
+Going Oldschool
+GOING_OLDSCHOOL
+Sea You Later
+SEA_YOU_LATER
+Trash Compactor
+TRASH_COMPACTOR
+Conservationist
+CONSERVATIONIST
+Interdimensional Recycling
+INTERDIMENSIONAL_RECYCLING
+Glyph
+[
+edit
+]
+Identifier:
+glyph
+g
+The glyph tag displays a controller button. The
+text
+parameter specifies the type of glyph by its index.
+Note that this outputs literal button glyphs, and the output may not match functions assigned in the player's current control scheme. While minor, this could limit their usefulness.
+The button output is also determined by the controller icon settings in the Keybind menu.
+Example:
+[g:0]
+displays
+Example:
+[g:16][g:16][g:15][g:15][g:14][g:13][g:14][g:13][g:1][g:0][g:5]
+displays the classic
+Konami Code
+:
+Glyphs
+Index
+Image
+Description
+Xbox
+PlayStation
+Nintendo
+Switch
+0
+A
+1
+B
+2
+X
+3
+Y
+4
+Back
+5
+Start
+6
+Left shoulder button
+7
+Right shoulder button
+8
+Left trigger
+9
+Right trigger
+10
+Left stick
+11
+Right stick
+12
+Undefined stick
+13
+D-pad right
+14
+D-pad left
+15
+D-pad down
+16
+D-pad up
+17
+Left stick left
+18
+Left stick right
+19
+Left stick up
+20
+Left stick down
+21
+Right stick left
+22
+Right stick right
+23
+Right stick up
+24
+Right stick down
+25
+Left stick wiggling left and right
+Notes
+[
+edit
+]
+Tags can also be used in the names of
+characters
+,
+worlds
+,
+storage items
+. They can even be properly displayed in
+World Seeds
+. Note that the total count of characters in these fields are limited, including the characters used for tags.
+tModLoader
+increases the character limit of storage items' name to 63.
+[
+12
+]
+Type
+Character limit
+Character name
+20
+World name
+27
+World Seed
+40
+Storage item name
+20
+63
+Tags can also be properly displayed in almost any text fields: name of enemies, user interface texts, item tooltips, etc. This can be achieved by
+Resource Packs
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Added a
+boss
+damage tracker that tracks how much damage each player deals during a boss fight. The results can be viewed using the
+/bossdamage
+command.
+English chat commands can now be used regardless of what language
+Terraria
+is set to.
+Overhead chat and
+multiplayer
+nameplates now also appear above the player in
+reverse gravity
+.
+Fixed multiplayer chat not drawing above
+Hardcore
+ghost
+'s heads.
+Fixed certain chat commands converting their input to lowercase.
+Fixed the Esc key not working for anything but chat on Mac/Linux.
+Fixed player chat text going offscreen when resizing the game window.
+Fixed visual issues involving player's overhead chat, nameplates, reverse gravity, and high latencies.
+Added glyphs for PlayStation and Nintendo Switch controllers.
+Sprites updated for Xbox glyphs. Old sprites were:
+Desktop 1.4.4
+:
+/death
+,
+/pvpdeath
+,
+/alldeath
+, and
+/allpvpdeath
+commands added.
+Desktop 1.3.2
+: Made improvement to chat tags and they should no longer break over long lines.
+Desktop 1.3.1
+: Glyph tag added.
+Desktop 1.3.0.1
+: Tags added.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ChatColor()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, namespace
+Terraria.Chat.Commands
+There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Description from
+/help
+command
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+UpdateTime_StartNight()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SpawnBoss()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+KillMe()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+checkDead()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SpawnTownNPC()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+TileInteractionsUse()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+NaturalAttempt()
+in
+Terraria.GameContent.Events.BirthdayParty.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+tModLoader commit
+which expanded item tag support.
+↑
+tModLoader pull request
+which increased the chest character limit. See also the
+MaxNameLength
+constant in
+Chest.cs.patch
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

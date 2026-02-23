@@ -1,0 +1,377 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Pyramid
+.
+A Pyramid.
+The
+Pyramid
+is a
+Desert
+structure composed of
+Sandstone Bricks
+. The bulk of it is buried underground, with its tip sometimes visible from the Desert surface. It contains a single zigzagging tunnel leading downwards, with a treasure room in its center. The room contains unique loot and is furnished with unique decorative
+banners
+and a variety of
+Pots
+and
+Coin Stashes
+.
+Pyramids are rare structures and will not appear in every world. They are slightly more common in
+Drunk worlds
+, while
+Celebration Mk 10
+and
+Zenith
+worlds always feature a Pyramid as the entrance to the
+Underground Desert
+. They are much more common in
+surfaceIsDesert
+worlds.
+Contents
+1
+Contents
+2
+Notes
+2.1
+Generation
+2.1.1
+Secret world seeds
+2.1.2
+Technical details
+3
+Tips
+4
+Trivia
+5
+Gallery
+6
+History
+7
+References
+Contents
+[
+edit
+]
+For Chest loot details, see
+Gold Chest § Pyramid
+.
+Unique Treasures
+Flying Carpet
+Sandstorm in a Bottle
+Pharaoh's set
+Unique Drops
+Through plundering:
+Snake Banner
+Omega Banner
+Ankh Banner
+From terrain:
+Sandstone Brick
+Sandstone Brick Wall
+Gold Chest
+Notes
+[
+edit
+]
+The
+Pots
+that generate in Pyramids have the highest chance to spawn a
+Coin Portal
+out of every other Pot in the game, with a
+1/125 (0.8%)
+chance of spawning one.
+The lowest possible altitude of the tip of a Pyramid is 4' (on the
+Depth Meter
+).
+The tip of a Pyramid is normally buried 13–19 blocks in the sand, although it can be lower or higher than that if the main
+Desert
+with the
+Underground Desert
+or an
+Oasis
+happens to be generated in the vicinity of a Pyramid. In certain cases, it is even possible for the Pyramid to slightly protrude from the sand.
+Generation
+[
+edit
+]
+Below are the details about the creation of Pyramids during
+world generation
+.
+[
+1
+]
+Pyramids can only be generated in
+Dunes
+biomes, smaller patches of Desert that do not feature the Underground Desert. The chance that a Pyramid generation attempt occurs in a Dunes biome is
+4/5 (80%)
+, but since the attempt may fail
+(see
+below
+)
+, the actual chance of a Dunes biome containing a Pyramid is lower. Only one Pyramid can be generated in a Dunes biome at most, and as the number of Dunes in a world is limited (depending on
+world size
+), the maximum possible number of Pyramids is limited accordingly:
+World size
+Dunes
+Pyramids (max.)
+Small
+1–2
+2
+Medium
+1–3
+3
+Large
+2–4
+4
+The main Desert (with the Underground Desert) is generated after the Dunes biomes but before the Pyramids. As a result, it is possible that the main Desert and Underground Desert are placed in the same location as an existing Dunes biome ("overwriting" it), in which case a Pyramid may be generated in the main Desert and possibly the Underground Desert. The same applies to Oases, which are generated after the Pyramids.
+Secret world seeds
+[
+edit
+]
+In
+drunk worlds
+, the generation chance per Dunes biome is increased to 100%. Again, this does not mean that every Dunes biome is guaranteed to contain a Pyramid, as the generation attempt may fail.
+In
+Celebration Mk 10
+and
+Zenith
+worlds, an additional Pyramid will always be generated in the main Desert, acting as the entrance to the Underground Desert. This Pyramid does not count into the maximum numbers above.
+Technical details
+[
+edit
+]
+While a Dunes biome is being generated, a potential location for the basis for the tip of a Pyramid is being determined (provided the
+4/5 (80%)
+roll succeeds). The horizontal coordinate of the location is randomly chosen within 200 tiles of the center of the Dunes biome, and the vertical coordinate is 20 tiles below the topmost solid block at the selected horizontal coordinate (checking from the top true
+world border
+to the bottom of the world).
+After the Dunes biomes and the main Desert have been generated, the previously determined locations are evaluated for the validity of a Pyramid placement.
+Each determined potential location must meet the criteria below. Otherwise, the Pyramid will not be generated there.
+It must be more than 300 tiles away from the left or right true world borders.
+This area is normally occupied by the
+Ocean
+, where Dunes biomes cannot be generated anyway.
+It must not be located in the short stretch between the
+Dungeon
+and the Ocean (i.e., between the Dungeon and the Ocean that is on the same side of the world as the Dungeon), and also has to be at least 630
+(small worlds)
+/ 960
+(medium)
+/ 1260
+(large)
+tiles horizontally away from the
+Dungeon
+.
+For example, if the Dungeon is on the left side of the world, Pyramids can only generate at the right side of the Dungeon, and have to be at least 630 / 960 / 1260 tiles away.
+In Celebrationmk10 and Get fixed boi worlds, the location must not intersect with the
+Underground Desert
+.
+It must be at least 220 tiles (110 tiles in drunk worlds) horizontally away from any Pyramids that have been generated before, i.e. this restriction does not apply to the first Pyramid that is generated in the world.
+It must be above the
+surface
+line.
+If the tile at the potential location is open air, then the spot is moved downward to the first solid block. As before, this block must be above the surface line, and it must also be a pure
+Sand Block
+. If so, the tip of the Pyramid will be one to seven tiles above this Sand Block and the rest of it will be generated going down from there. Otherwise, the Pyramid will not be generated.
+It can be seen that the constraints of this process make Pyramids significantly rarer than the seemingly high rate of 80% of Dunes biomes. The initially selected random location oftentimes does not fulfill the criteria, causing the generation attempt to fail, and there are no re-rolls for repeated attempts.
+Tips
+[
+edit
+]
+Since Pyramids are made out of
+Sandstone Bricks
+which cannot be corrupted, they can be helpful in blocking the
+spread
+of
+evil biomes
+or
+the Hallow
+.
+Trivia
+[
+edit
+]
+While the Pyramids' real-life counterparts are located in Egypt, the
+Cactus
+plants that grow in the nearby
+Desert
+are based on the
+saguaro
+, a species native to the Sonoran Desert, a desert spanning large areas of Mexico and the United States of America.
+An experiment generating one hundred small worlds in
+1.2.0.3.1
+showed an 83% chance of having no Pyramids, a 15% chance of having one Pyramid, and a 2% chance of having two Pyramids.
+[
+2
+]
+Another experiment generating one hundred small, medium, and large worlds in
+1.3.5
+showed a 16% chance in small worlds, 42% chance in medium worlds, and 39% chance in large worlds of having one or multiple Pyramids.
+[
+3
+]
+Since then, Pyramids were made more common.
+Gallery
+[
+edit
+]
+Map view of a large world with four Pyramids in
+1.4.4.9
+.
+Two Pyramids generated in
+Dunes
+biomes close to the
+Ocean
+in
+1.4.4.9
+.
+Two Pyramids that generated close to each other in one world.
+A Pyramid generated in the
+Underground Desert
+in
+1.3.5.3
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Pharaoh's set
+is now less common from Chests, increasing relative frequency of the other drops.
+Desktop 1.4.1
+: Made 50% more common.
+Desktop 1.4.0.1
+: World generation overhauled, reducing the maximum amount of Pyramids that can be generated in all world sizes to 2/3/4.
+Desktop 1.2.3
+: Made slightly more common.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.06
+: Made slightly more common.
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced with changes from Desktop 1.2.3.
+Mobile version
+Mobile 1.3.0.7
+:
+Generated
+Pots
+no longer spawn
+Mummies
+when broken.
+No longer contains a second, "secret" room enclosed in the structure.
+Mobile 1.2.11212
+: Made slightly more common.
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GenerateWorld()
+in
+Terraria.WorldGen.cs
+. The related generation passes are
+Dunes
+and
+Pyramids
+. Related generation parameters are stored in
+Terraria.GameContent.WorldBuilding.Configuration.json
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Terraria world generator statistics - Pastebin.com
+(archived from the
+original
+on 05 Jan 2024, 11:29:59 UTC)
+↑
+Terraria World Generation Experiment
+(archived from the
+original
+on 21 Nov 2025, 22:37:09 UTC)
+View or edit this template
+Biomes
+and Structures
+Surface Layers
+Pure biomes
+Forest
+Space
+Desert
+Ocean
+Snow
+Jungle
+Glowing Mushroom
+Evil biome
+The Corruption
+The Crimson
+The Hallow
+Underground Layers
+Pure biomes
+Underground
+Cavern
+Dungeon
+Ice
+Underground Desert
+(Desktop, Console and Mobile versions)
+Underground Jungle
+Underground Mushroom
+Underground Corruption
+Underground Crimson
+Underground Hallow
+The Underworld
+Mini-Biomes
+The Aether
+(Desktop, Console and Mobile versions)
+Bee Hive
+Granite Cave
+(Desktop, Console and Mobile versions)
+Graveyard
+(Desktop, Console and Mobile versions)
+Jungle Temple
+Marble Cave
+(Desktop, Console and Mobile versions)
+Meteorite
+Oasis
+(Desktop, Console and Mobile versions)
+Spider Nest
+Structures and
+Other Biomes
+Chasm
+Enchanted Sword Shrine
+(Desktop, Console and Mobile versions)
+Floating Island
+Jungle Shrine
+Living Tree
+Living Mahogany Tree
+(Desktop, Console and Mobile versions)
+Pyramid
+Ruined House
+Underground Cabin

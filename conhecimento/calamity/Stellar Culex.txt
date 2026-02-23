@@ -1,0 +1,685 @@
+Stellar Culex
+Statistics
+Type
+Flying Enemy
+Environment
+Astral Infection
+–
+Underground
+Damage
+55 /
+110
+/
+150
+(pre-
+Astrum Aureus
+)
+90 /
+180
+/
+243
+(post-
+Astrum Aureus
+)
+Max Life
+210 /
+420
+/
+474
+(pre-
+Astrum Aureus
+)
+320 /
+640
+/
+720
+(post-
+Astrum Aureus
+)
+Defense
+18 (pre-
+Astrum Aureus
+)
+28 (post-
+Astrum Aureus
+)
+DR
+15%
+KB
+Resist
+35% /
+41.5%
+/
+48%
+(pre-
+Astrum Aureus
+)
+45% /
+50.5%
+/
+56%
+(post-
+Astrum Aureus
+)
+Inflicts
+debuff
+Astral Infection
+100% chance
+Debuff duration
+3 seconds
+Debuff tooltip
+Your flesh is melting off
+Immune to
+Banner
+Stellar Culex Banner
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Drops
+Coins
+10
+Item
+(Quantity)
+Rate
+Starblight Soot
+(1-2 /
+1-3
+)
+100%
+Starbuster Core
+(After defeating
+Astrum Aureus
+)
+10%
+Sounds
+Hurt
+Killed
+The
+Stellar Culex
+is a
+Hardmode
+enemy
+that spawns in the
+underground
+Astral Infection
+. It flies over the player's head and attempts to slowly swoop down on them.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Stellar Culex:
+"Their pincers work not only as a weapon, but as a means of spreading the star further. By digging their claws into the ground, they are capable of infecting nearby caves with the help of their supercharged cores."
+This enemy's name refers to a
+genus of mosquito
+.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Buffed health pre-Astrum Aureus from 210 /
+420
+/
+472
+to 280 /
+560
+/
+840
+, and post-Astrum Aureus from 320 /
+640
+/
+720
+to 420 /
+840
+/
+1260
+. Buffed defense pre-Astrum Aureus from 18 to 26, and post-Astrum Aureus from 28 to 36.
+No longer has 15% damage reduction.
+Now takes up 1 NPC slot instead of 0.5.
+Increased Astral Infection duration on contact from 0.75 seconds to 3.
+Decreased coin drop value from
+10
+to
+5
+.
+Decreased Starbuster Core drop rate from 14.29% to 10%.
+2.0.4.001
+: Now has 25% less health and 10% less damage in Master Mode.
+2.0.3.005
+: Decreased Astral Infection duration from 1 second to 0.75.
+2.0.3.003
+: Decreased Astral Infection duration from 2 seconds to 1.
+1.5.1.001
+: Now vulnerable to heat debuffs, but resistant to sickness debuffs.
+1.4.5.001
+: Fixed it spawning during events.
+1.4.3.002
+: Now immune to Astral Infection.
+1.4.2.105
+: Fixed its death sound not playing.
+1.4.2.104
+: Now inflicts Astral Infection for 2 seconds on contact.
+1.4.2.102
+:
+Now gains increased stats, equivalent to old stat values, after defeating Astrum Aureus.
+Nerfed health from 320 /
+640
+to 210 /
+420
+, damage from 90 /
+180
+to 55 /
+110
+, defense from 28 to 18, and knockback resistance from 45% to 35%.
+1.4.2.101
+: Now has 15% damage reduction.
+1.4.1.003
+:
+Increased delay between when its hit sound can play.
+Increased minimum coin drop amount from
+7
+to
+10
+.
+1.4.0.002
+:
+Increased volume of hit and death sounds.
+Fixed all sounds not playing properly.
+1.4.0.001
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

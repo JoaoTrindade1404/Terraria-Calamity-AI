@@ -1,0 +1,202 @@
+This article is about the Calamity Mod's boss health bar, for the vanilla one, see
+Boss health bar
+.
+Boss Health Bar
+An example of a boss health bar mid-fight.
+The Calamity Mod adds a custom
+boss health bar
+that can be toggled via the
+settings
+menu. When enabled, this will replace the vanilla boss health bar.
+Contents
+1
+Features
+2
+Notes
+3
+Trivia
+4
+History
+Features
+[
+edit
+]
+Appears in the lower right corner of the screen when a
+boss
+or
+mini boss
+is alive.
+Also appears when certain rare vanilla enemies (e.g.
+Biome Mimics
+) appear.
+The boss health bar does not show for
+Abyss
+mini bosses.
+The segments of bosses with multiple parts (e.g.
+Moon Lord
+) have their own separate bars.
+Has a health percentage gauge, a yellow health bar, and a blue bar separating them.
+The health bar turns red as the enemy takes damage, with the red disappearing if the enemy has not taken damage for 0.5 seconds. This is to indicate recent "combo" damage.
+Small extra information text to the lower right of the bar displays the enemy's total and current health.
+Bosses with a high number of parts, such as
+Eater of Worlds
+' segments, have their remaining number of parts displayed with the small text instead of health.
+Extra text can also be toggled via the
+configuration options
+.
+When opening the
+inventory
+or during
+events
+and invasions, the bar adjusts to the left to make room for the armor and accessories tab or event progress meter.
+When a boss is enraged, the blue bar and the name of the boss will glow red.
+When a boss is under the effect of a defensive boost, the blue bar and the name of the boss will glow grey.
+Notes
+[
+edit
+]
+The boss health bar also works with bosses from other Terraria mods, though it may not work as intended.
+The boss health bar will not appear with any NPC with 800 life or less.
+Trivia
+[
+edit
+]
+The design is based on the health bars from
+Metal Gear Rising: Revengeance
+.
+The boss health bar was co-coded by mod creator Fabsol/MountainDrew and programmer Boffin.
+The Devourer of Gods
+' final form's health was intentionally displayed as 600% in previous versions of the mod, alluding to its increased defense and health.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.0.0.001
+: Now toggleable in the "Interface" section of the Settings menu through the "Boss Bar Style" option.
+1.5.1.003
+: Now glows gray if bosses are affected by a temporary defense or damage reduction increase.
+1.5.0.001
+: Now glows red while a boss is enraged.
+1.4.2.001
+: Increased the maximum health needed for an enemy to appear from 400 to 800, and Cnidrion can no longer appear on it.
+1.4.1.002
+: No longer appears for any NPCs with under 400 health.
+1.4.0.002
+: Fixed an issue on platforms such as Linux.
+1.3.4.101
+:
+Now accounts for Old One's Army event progress bar.
+Now counts Moon Lord's individual parts.
+1.3.4.001
+: Introduced.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

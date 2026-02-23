@@ -1,0 +1,1611 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+, see
+Legacy:Stylist
+.
+Stylist
+Map icon
+Dialogue portrait
+Classic
+Expert
+Master
+Statistics
+Type
+NPC
+Environment
+Spider Nest
+Valid house
+AI Type
+Passive AI
+Damage
+10
+15
+17
+(
+Stylish Scissors
+)
+[
+1
+]
+Max Life
+250
+Defense
+15
+KB
+Resist
+50%
+Drops
+Item
+(Quantity)
+Rate
+Stylish Scissors
+12.5%
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+353
+Webbed Stylist
+Statistics
+Type
+NPC
+Environment
+Spider Nest
+AI Type
+No AI
+Damage
+10
+Max Life
+250
+Defense
+15
+KB
+Resist
+50%
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+354
+“
+For you I think we'll do something... low maintenance.
+—
+The
+Stylist
+The
+Stylist
+is an
+NPC
+vendor who can change the player's
+hairstyle
+and hair color. She also sells a variety of
+Hair Dyes
+, which apply dynamic effects to the player's hair. She will move in once the following criteria have been met:
+There is an available vacant
+house
+.
+Rescuing her as the
+Webbed Stylist
+, who can be encountered randomly in
+Spider Nests
+in the
+Cavern
+layer
+. Interacting with her in this state with
+⚷
+Open / Activate
+will free her. If the Webbed Stylist is killed, she will still be able to respawn afterwards; if the Stylist NPC is killed, she will move in again after some time as long as there are vacant
+houses
+.
+Selecting the "
+Hair Style
+" option in the Stylist's dialog opens a window where the player can choose a new hairstyle and color. The changes are immediately visible on the character for preview. Permanently applying the changes incurs a fee: switching to a different hairstyle costs
+10
+GC
+; changing hair color costs
+2
+GC
+. Hairstyle and color can be changed repeatedly and at any time.
+Like with all other vendors, the Stylist's prices can vary depending on her
+happiness
+; this also affects her prices for hairstyle and color changes, as follows: The combined cost of changing hairstyle and color is multiplied by her happiness-based price multiplier, and then rounded to the nearest multiple of
+1
+GC
+.
+[
+2
+]
+Thus, the cost of changing hairstyles can be
+8–15
+, changing hair colors can cost
+2–3
+, and changing both hairstyle and hair color at once can range from
+10
+GC
+to
+18
+GC
+.
+The Stylist will defend herself against nearby
+enemies
+with her
+Stylish Scissors
+. She deals 10 /
+15
+/
+17
+damage at the start of the game, and gains
+various stat boosts
+as the player progresses.
+[
+1
+]
+The Stylist also has a
+1/8 (12.5%)
+chance of dropping the Stylish Scissors upon death.
+The Webbed Stylist is one of the few entities that can be detected by the
+Lifeform Analyzer
+or its upgrades.
+Contents
+1
+Items sold
+2
+Living preferences
+3
+Shimmered form
+4
+Notes
+5
+Tips
+6
+Names
+7
+Quotes
+7.1
+Interaction quotes
+7.2
+Happiness quotes
+8
+Trivia
+9
+History
+10
+References
+Items sold
+[
+edit
+]
+Note:
+All item prices can be decreased by equipping a
+Discount Card
+or
+Greedy Ring
+(Desktop, Console and Mobile versions)
+. Prices can also be higher or lower based on the NPC's
+happiness level
+.
+Inventory
+Item
+Cost
+Availability
+Gentleman's Beard
+5
+GC
+Always available.
+Hair Dye Remover
+2
+GC
+Always available.
+Depth Hair Dye
+5
+GC
+Always available.
+Life Hair Dye
+5
+GC
+If the player has at least 400 maximum
+health
+.
+Mana Hair Dye
+5
+GC
+If the player has at least 200 maximum
+mana
+.
+Money Hair Dye
+10
+GC
+If the player has at least
+1
+PC
+in their inventory.
+Time Hair Dye
+5
+GC
+During a
+waning gibbous
+, waning crescent, waxing crescent, or a waxing gibbous:
+Team Hair Dye
+5
+GC
+If the player is on a team in
+multiplayer
+.
+Party Hair Dye
+7
+GC
+50
+SC
+If the
+Party Girl
+is present.
+Biome Hair Dye
+5
+GC
+In
+Hardmode
+.
+Speed Hair Dye
+5
+GC
+In
+Hardmode
+, when any
+mechanical boss
+has been defeated.
+Rainbow Hair Dye
+15
+GC
+In
+Hardmode
+, when all three
+mechanical bosses
+have been defeated.
+Martian Hair Dye
+30
+GC
+When a
+Martian Madness
+has been defeated.
+Twilight Hair Dye
+30
+GC
+When a
+Martian Madness
+has been defeated.
+Any Pylon
+10
+GC
+When in a specific
+biome
+and near another NPC.
+Living preferences
+[
+edit
+]
+Biome
+Neighbor
+Loves
+n/a
+Dye Trader
+Likes
+Ocean
+Princess
+Pirate
+Dislikes
+Snow biome
+Tavernkeep
+Hates
+n/a
+Goblin Tinkerer
+For more information, see
+NPC happiness
+.
+Shimmered form
+[
+edit
+]
+Shimmered Stylist
+Map icon
+Portrait
+When submerged in
+Shimmer
+, the Stylist will transform into her Shimmered form. This has no impact on gameplay or dialogue and is only a visual change. She can be returned to her classic look by submerging her in Shimmer again.
+Notes
+[
+edit
+]
+Example of proper spawn conditions for the Stylist.
+Since
+Spider Nests
+were added in the
+1.2
+patch, the Stylist is much harder to obtain in worlds created before 1.2.
+Infested Spider Walls
+can be used to create an artificial Spider Nest, which will allow the Stylist to spawn. Regular
+Spider Walls
+cannot be used for this, as they are considered
+safe walls
+and will not allow the Stylist to spawn.
+Unlike other Spider Nest spawns, the Webbed Stylist specifically requires an unsafe Spider Wall to be behind an
+eligible block
+and in the
+Cavern
+layer (except in
+Remix
+and
+Zenith
+worlds, where it must be the
+Underground
+layer).
+Tips
+[
+edit
+]
+Using a
+Battle Potion
+and/or
+Water Candle
+and running in and out of the Spider Nest will give the Webbed Stylist a better chance of spawning.
+As with all similar NPCs, she
+spawns
+the same as enemies – positioning oneself with a Spider Nest just off-screen and then checking it once in a while for the spawn is an easy way to find her.
+A Webbed Stylist can be damaged and killed by spiders (
+Wall Creeper
+in pre-Hardmode and
+Black Recluse
+in Hardmode). Finding her is therefore made simpler by looking for red damage numbers.
+Due to how difficult it can be to deal with Black Recluses in early Hardmode, it is recommended to find the Stylist in pre-Hardmode.
+Once obtained, the Stylist is one of the easiest NPCs to make happy. By placing her in the
+Ocean
+, a relatively safe biome to build in once reached; alongside the
+Dye Trader
+, an easily-obtainable NPC; items can be sold to her for 126% of their usual value.
+This also allows the
+Ocean Pylon
+to be bought, making the trip between spawn and the Ocean much more convenient.
+Names
+[
+edit
+]
+The Stylist may have any of the following names:
+Annabel
+Biah
+Bri
+Brianne
+Esmeralda
+Flora
+Hazel
+Iris
+Kati
+Kylie
+Lola
+Meliyah
+Pearl
+Petra
+Rox
+Roxanne
+Ruby
+Scarlett
+Stella
+Tallulah
+Quotes
+[
+edit
+]
+Interaction quotes
+[
+edit
+]
+"
+Check my fresh.
+"
+"
+Just a little off the top?  That's no fun...
+"
+"
+I have no problem cleaning up ears and eyebrows, but I draw the line at nose hair.
+"
+"
+Alright, you sit and marinate. I'll be back to rinse your color out in 25 minutes...
+"
+"
+Short back and sides' is it?
+"
+"
+Those highlights really bring out your eyes!
+"
+"
+My hands are sticky from all that... wax.
+"
+"
+Tea? Coffee? Or is it just orange juice again?
+"
+"
+Sit down for a second and I'll have you steppin' razor.
+"
+"
+Either you have style, or you get styled.
+"
+"
+For you I think we'll do something... low maintenance.
+"
+"
+I tried using one of the Dye Master's products once. Ends fried. Disaster.
+"
+"
+Oh you poor, poor thing. Just... just sit down here. It'll be okay. Shhhh.
+"
+When first meeting:
+"
+Thanks hun! Now I can finally do my hair.
+"
+"
+I would have given you a free cut if you'd come earlier.
+"
+"
+Don't go exploring with scissors, they said. You won't get trapped in a spider's web, they said!
+"
+"
+Ew, my hair, there's spider web all over it!
+"
+If player's character is male:
+"
+Which aftershave can I interest you in today, sir?
+"
+"
+Hello sir, I'm <name of Stylist>, and I'll be your barber today.
+"
+If player's character is female:
+"
+Doll, we seriously need to fix those split ends.
+"
+"
+Gurrllll! You are my favorite gossip ever.
+"
+"
+So a pixie cut, would you like to keep some lady burns?
+"
+During the morning:
+"
+Did you even try to brush your hair today?
+"
+When
+Demolitionist
+is present:
+"
+There is nothing I can do for <name of Demolitionist>'s singed head. He's a lost cause.
+"
+When
+Mechanic
+,
+Party Girl
+, and
+Nurse
+are present:
+"
+Mhmm, I heard from <name of Party Girl> that <name of Mechanic>'s friend <name of Nurse> spent her boyfriend's last paycheck on shoes.
+"
+When
+Party Girl
+is present:
+"
+I hope you like what I did to <name of Party Girl>'s hair!
+"
+When
+Cyborg
+is present:
+"
+One time I put a wig on <name of Cyborg> just so I could cut his hair. I think he kinda liked it!
+"
+When
+Tavernkeep
+is present:
+"
+I offered <name of Tavernkeep> a free trim, but he refused. I mean, I could have at least worked on his mustache!
+"
+During a
+Blood Moon
+:
+"
+Tipping IS optional, but remember I have access to scissors and your head.
+"
+"
+This is a cut-throat razor by the way.
+"
+"
+You better stay outta my hair tonight, hun. I just sharpened my scissors, and I'm looking for an excuse to use them!
+"
+During a
+Party
+:
+"
+I may have gotten my hair done up just for today, but honestly, I just want to pop balloons with my scissors.
+"
+During
+Rain
+:
+"
+That totally will not do. Soggy rat is not a hairstyle!
+"
+"
+What?! It's raining? I just got a perm!
+"
+During a
+Thunderstorm
+:
+"
+I'm staying inside! The Einstein look is NOT in fashion.
+"
+"
+Like, really? This crazy storm is bad for business!
+"
+During a
+Windy Day
+:
+"
+Want windswept hair? Go outside, it's free.
+"
+"
+Ugh! I should just take the day off, this wind will blow away all my hard work!
+"
+When in a
+Graveyard
+:
+"
+Eek! This deathly atmosphere is ruining my perm!
+"
+"
+I kinda want to go out there and collect heads of hair for wigs, but I kinda don't want to GO OUT THERE!
+"
+Happiness quotes
+[
+edit
+]
+When homeless:
+"
+Sorry hun, I can't style hair without a place to set up my station.
+"
+When neutral:
+"
+I'm feeling fresh today.
+"
+When far from home:
+"
+I'm too far from my tools...
+"
+When in a sparse area:
+"
+Lovely, I get to keep to myself and study my technique without distraction.
+"
+When overcrowded:
+"
+Am I hearing spiders? Oh, just noisy neighbors, I don't like that.
+"
+"
+I absolutely cannot stand having so many people living around me, I can't focus.
+"
+When in the
+Ocean
+:
+"
+It's nice, calm atmosphere for cutting hair in the Ocean.
+"
+When in a
+Snow biome
+:
+"
+Hun, I don't like it here in the Snow, how can anyone show off their hair when it's so cold?
+"
+When in an
+Evil biome
+or the
+Dungeon
+:
+"
+Ugh, the Corruption/Crimson/Dungeon is causing severe damage to my hair!
+"
+When near the
+Dye Trader
+:
+"
+<name of Dye Trader> is quite the looker... so exotic... I think I'm in love...
+"
+When near the
+Pirate
+:
+"
+<name of Pirate> is strong and mysterious. I like that.
+"
+When near the
+Tavernkeep
+:
+"
+I tried to work on <name of Tavernkeep>, but was rudely rejected, I don't like stubborn people!
+"
+When near the
+Goblin Tinkerer
+:
+"
+I hate <name of Goblin Tinkerer>, how can you literally NOT grow hair?
+"
+When near the
+Princess
+:
+"
+I can't even touch <name of Princess>'s hair, it's too perfect!
+"
+Trivia
+[
+edit
+]
+The Stylist was created as a result of an official NPC design contest, being a heavily modified version of the
+Salonist
+. The original poster, TerrariaOnline poster bwdy (aka avarisc, Ripsand), is credited and thanked in the
+1.2.3 changelog
+, as well as poster Omnir for contributing several of the hairstyles.
+Her line "
+Don't go exploring with scissors, they said. You won't get trapped in a spider's web, they said!
+" is a case of the
+Laundry Room Viking
+meme.
+Despite her saying this, she will attack enemies with her Stylish Scissors as soon as she is freed.
+The phrase "X they said, it would be Y they said" derives from the 1959 French comic book series
+Asterix
+. One of the catchphrases is translated into English as "Join up, they said! It's a man's life, they said!".
+The Stylist, alongside the
+Princess
+, is depicted in the
+painting
+Princess Style
+.
+In one of her quotes, she refers to the Dye Trader as the "Dye Master."
+Despite saying "
+Tea? Coffee? Or is it just orange juice again?
+", she does not sell
+tea
+nor
+coffee
+. Also, orange juice does not exist in any version of the game.
+The Stylist seems to be attracted to the
+Dye Trader
+, according to her happiness quote "
+<name of Dye Trader> is quite the looker... so exotic... I think I'm in love...
+". However, he has no similar quote so the feeling does not appear to be mutual.
+Her quote "
+I'm staying inside! The Einstein look is NOT in fashion.
+" is a reference to the fact that the physicist
+Albert Einstein
+is often portrayed as having electrified hair. This is further evidenced since the quote only happens during storms.
+As evidenced by her quote "
+Am I hearing spiders? Oh, just noisy neighbors, I don't like that.
+" the Stylist is implied to have some lingering trauma from being trapped in the Spider Nest. Despite this, she does not dislike living in the
+Underground
+biome.
+The gore pieces of her head and hair.
+In the game files, the Stylist has separate "
+gore
+" images for her head and hair.
+The Painter and Demolitionist without hats.
+Judging by the happiness quote about the
+Goblin Tinkerer
+, the Stylist hates bald people, but she does not hate the
+Painter
+and the
+Demolitionist
+who are also bald.
+The
+Bestiary
+entry for the Stylist:
+"
+The Stylist loves style, gossip, and hair. Aside from performing a miracle makeover, she sells some hair product as well.
+"
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: The
+Discount Card
+now also applies to the Stylist's
+hairstyle
+shop.
+Desktop 1.4.4
+:
+Changed the price of changing the player's hairstyle to
+10
+GC
+, and all hairstyles now cost the same. Previously, switching to any of the hairstyles 1–51 cost
+2
+GC
+, and switching to any other hairstyle cost
+20
+GC
+.
+Sprite updated.
+Desktop 1.4.3
+: Now sells
+Gentleman's Beard
+.
+Desktop 1.4.0.1
+:
+Increased the cost of changing the player's hairstyle from
+1
+GC
+(hairstyles 1–51) /
+5
+GC
+(other hairstyles) to
+2
+GC
+/
+20
+GC
+.
+Increased the cost of changing the player's hair color from
+1
+GC
+to
+2
+GC
+.
+Desktop 1.3.0.1
+:
+Now drops
+Stylish Scissors
+.
+Now sells
+Martian
+and
+Twilight Hair Dyes
+.
+Desktop 1.2.3.1
+:
+Fixed bug where Stylist had a hole in her selling list if the player did not meet a requirement.
+Fixed the Stylist name "Esmeralda" to not have a space at the end.
+Fixed bug where
+Queen Statue
+did not teleport the Stylist.
+Desktop 1.2.3
+: Introduced.
+Console version
+Console 1.0.933.1
+: Made changes from PS4's 1.0.750.0 update. (
+)
+Console 1.0.750.0
+: (
+)
+Now drops Stylish Scissors.
+Now sells Martian and Twilight Hair Dyes.
+Console 1.08
+: Introduced Stylist along with
+Hair Dye
+(Life, Mana, Depth, Money, Time, Team, Biome, Party, Rainbow, and Speed) and Hair Dye Remover.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+:
+Now drops Stylish Scissors.
+Now sells Martian and Twilight Hair Dyes.
+Updated store mechanics to match Desktop 1.3.0.1.
+Mobile 1.2.11212
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+Information taken from the
+Desktop
+1.4.0.5
+source code, method
+AI_007_TownEntities()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DrawHairWindow()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

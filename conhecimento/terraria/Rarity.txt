@@ -1,0 +1,713 @@
+Rarity
+is a property that applies to all items, loosely indicating their value and the difficulty through which they are obtained. An item's rarity is indicated in-game by the color of its name text, as displayed, for example, when hovering the cursor over the item in an
+inventory
+slot. An item's base rarity can be raised or lowered by up to two tiers depending on its
+modifier
+.
+Contents
+1
+Tiers
+2
+Impact
+3
+Notes
+4
+History
+5
+References
+Tiers
+[
+edit
+]
+Click/tap a rarity color to see a listing of items of that rarity.
+Tier/Color
+Description
+[
+a
+]
+Example
+Color code
+[
+1
+]
+−1
+Junk
+items caught from fishing
+Used Gas Trap
+(Desktop, Console and Mobile versions)
+#828282
+0
+Majority of
+blocks
+,
+walls
+, and
+furniture
+Early
+tools
+,
+weapons
+, and
+armor
+(made from
+woods
+or low-tier
+ores
+)
+Common
+crafting materials
+like
+Gel
+and
+herbs
+Most items sold by early
+NPCs
+Coins
+,
+Hearts
+and
+Mana Stars
+#FFFFFF
+1
+Early
+pre-Hardmode
+items
+Some weapons and armor crafted from early ores
+Early dropped/looted items including the
+Shackle
+and
+Lucky Horseshoe
+Enemy banners
+,
+War Table Banner
+,
+trophies
+,
+masks
+Some
+fishing catches
+Pre-Hardmode
+dyes
+Most
+buff potions
+#9696FF
+2
+Midway pre-Hardmode items
+The exceptions are
+Bone Sword
+,
+Trimarang
+(Desktop, Console and Mobile versions)
+,
+Valor
+(Desktop, Console and Mobile versions)
+,
+Blood Rain Bow
+(Desktop, Console and Mobile versions)
+, and some
+Tinkerer's Workshop
+combinations
+#96FF96
+3
+Late-stage pre-Hardmode items
+Weapons and armor made of
+Hellstone
+,
+Jungle
+,
+Underground Jungle
+, and
+Underworld
+materials
+Most pre-Hardmode
+minion
+- and
+sentry-summoning weapons
+Several
+Hardmode
+ores, crafting materials, and consumables (including the
+Greater Healing Potion
+and some
+ammunition
+items)
+Most
+pet
+-summoning items
+Void Bag
+#FFC896
+4
+Early Hardmode items, including those crafted from the six
+Hardmode ores
+spawned from destroying
+altars
+Item drops from early and/or common Hardmode enemies
+Some items that are rare, but still obtainable very early on, such as the
+Golden Bug Net
+and
+Slime Staff
+Some late pre-Hardmode items such as
+Mana Flower
+, and most of the items crafted with the
+Shiny Red Balloon
+Flasks
+#FF9696
+5
+Pre-
+Plantera
+items, including those acquired after defeating
+mechanical bosses
+(e.g.
+Flamethrower
+,
+Optic Staff
+, and
+Hallowed armor
+)
+The more expensive Hardmode NPC purchases like the
+Clentaminator
+Rarer Hardmode drops, including the special mid-tier
+wing
+materials (
+Tattered Bee Wing
+,
+Fire Feather
+, etc)
+Certain pre-Hardmode
+vanity items
+such as the
+Winter Cape
+#FF96FF
+6
+A smaller tier consisting of the rarest pre-
+Plantera
+items, mostly purchased or dropped, like the
+Death Sickle
+and
+Coin Gun
+Consumables
+acquired through
+Shimmer
+transmutation
+Higher tier
+Tinkerer's Workshop
+combinations, like the
+Ankh Charm
+and the
+Hand Of Creation
+Ammo Box
+(obtainable
+pre-Hardmode
+on
+Old-gen console
+)
+#D2A0FF
+7
+Items acquired around Plantera and
+Golem
+, and the Hardmode Underground Jungle
+Chlorophyte
+tools and weapons
+Ankh Shield
+,
+Temple Key
+, and the
+Candy Cane Hook
+Higher tier pre-Hardmode Tinkerer's Workshop combinations, like the
+Cell Phone
+(Desktop, Console and Mobile versions)
+,
+Frostspark Boots
+,
+Lava Waders
+, and
+Terraspark Boots
+(Desktop, Console and Mobile versions)
+#96FF0A
+8
+Items acquired or crafted from loot obtained in the
+Hardmode Dungeon
+:
+Spectre
+/
+Ectoplasm
+items,
+Biome Chest
+items like
+Vampire Knives
+;
+Shroomite
+items
+Drops from the late-game
+events
+:
+Martian Madness
+,
+Pumpkin Moon
+,
+Frost Moon
+,
+Old One's Army
+Tier 3 boss
+Betsy
+Duke Fishron
+and
+Empress of Light
+drops
+Beetle armor
+,
+Terra Blade
+,
+Shellphone
+,
+Bundle of Balloons
+,
+Portal Gun
+All
+mounts
+(except for
+Minecarts
+and
+(Desktop, Console and Mobile versions)
+Master Mode-exclusive
+mounts)
+#FFFF0A
+9
+This smaller tier contains early items acquired from the
+Lunar Events
+(Desktop, Console and Mobile versions)
+(primarily
+Lunar Fragments
+and
+Monoliths
+) as well as
+Luminite Bricks
+Developer items
+(which are rare drops from
+Treasure Bags
+in
+Expert Mode
+) and
+streamer items
+Echo Chamber
+For
+Old-gen console
+and
+3DS
+, only
+reforged
+weapons
+and
+accessories
+with a base rarity of Lime or Yellow, as Cyan is the highest rarity in those versions
+#05C8FF
+(Desktop, Console and Mobile versions)
+10
+Items crafted at the
+Ancient Manipulator
+from
+Lunar Fragments
+and/or
+Luminite
+, and the Ancient Manipulator crafting station itself
+Most direct
+Moon Lord
+drops and Shimmer upgrades that require the Moon Lord to be defeated
+Static Hook
+and
+Rubblemaker
+#FF2864
+(Desktop, Console and Mobile versions)
+11
+This tier consists of Cyan and Red items that have high-level modifiers. No items have this as a base rarity
+#B428FF
+(Desktop, Console and Mobile versions)
+Expert (−12)
+This special tier contains
+Expert Mode-exclusive
+items obtained by opening
+Treasure Bags
+dropped by
+Expert Mode
+and
+Master Mode
+bosses
+, as well as the Treasure Bags themselves. All Expert-exclusive items have this rarity, with the exception of
+developer items
+In the game code, these items contain other tier numbers, despite displaying the animated Rainbow rarity color in-game
+Animated
+[
+2
+]
+(Desktop, Console and Mobile versions)
+Master (−13)
+This special tier contains
+Master Mode-exclusive
+items dropped by
+bosses
+in
+Master Mode
+. All Master-exclusive items have this rarity, with the exception of
+0x33's Aviators
+Animated
+[
+3
+]
+Quest (−11)
+This special tier contains only "quest items" to be turned over to quest-giving
+NPCs
+(the
+Dye Trader
+and
+Angler
+) for rewards. Quest items have no other use, though the
+Strange Plants
+can be sold for
+20
+SC
+each, and can be used as decoration
+#FFAF00
+Impact
+[
+edit
+]
+The rarity stat is primarily a visual aid for the player, but there are a few functional effects.
+All items with a rarity of
+00*
+will be destroyed when dropped into
+lava
+and half-submerged in it.
+The items listed below are exceptions and will not be destroyed by lava despite their rarity of
+00*
+. All items with a rarity that is not
+00*
+will never be destroyed when dropped into lava.
+Booster Track
+Chain
+Crispy Honey Block
+Empty Bucket
+Fireblossom
+Fireblossom Seeds
+Grate
+(Desktop, Console and Mobile versions)
+Honey Bucket
+Inlet Pump
+Lava Bucket
+Living Fire Block
+(Desktop, Console, Old-gen console and Mobile versions)
+Minecart Track
+Obsidian
+Outlet Pump
+Pressure Plate Track
+Water Bucket
+The color of liquid in an
+Item Flask
+depends on the rarity of the item placed within it.
+Item Flask liquid colors.
+Notes
+[
+edit
+]
+Items without a rarity value specified in
+Terraria
+'s
+game code default to
+00*
+.
+The
+Sonar Potion
+and
+Void Bag
+(Desktop, Console and Mobile versions)
+apply a color mask on the rarity colors.
+See
+Sonar Potion § Notes
+and
+Void Bag § Notes
+, respectively, for details.
+Quest items that have a
+modifier
+which increases their rarity will have a rarity of
+-1*
+instead. This can be seen in-game via the
+Announcement Box
+(Desktop, Console and Mobile versions)
+, for instance.
+Items with a rarity of
+-1*
+will not be destroyed when dropped in
+lava
+, even though their rarity is lower than
+00*
+.
+[
+4
+]
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.0.1
+: Introduced the Fiery Red rarity.
+Desktop 1.3.0.1
+: Introduced Red, Purple, and Rainbow rarities.
+Desktop 1.2.4
+: Introduced the Amber rarity.
+Desktop 1.2
+: Introduced Lime, Yellow, and Cyan rarities.
+Desktop 1.1
+:
+Introduced Gray, Pink and Light Purple rarities.
+Light Red rarity is now obtainable.
+Desktop-Release
+: Introduced White, Blue, Green, and Orange rarities. Light Red rarity introduced, but unobtainable.
+Console version
+Console 1.0.933.1
+: Introduced Red, Purple, and Rainbow rarities. (
+)
+Console 1.0.750.0
+: Introduced Red, Purple, and Rainbow rarities. (
+)
+Console 1.07
+: Introduced the Amber Rarity.
+Console 1.02
+: Introduced Lime, Yellow, and Cyan rarities.
+Console-Release
+: Introduced Gray, White, Blue, Green, Orange, Light Red, Pink, and Light Purple rarities.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced Gray, White, Blue, Green, Orange, Light Red, Pink, Light Purple, Lime, Yellow, Cyan, Amber, Red, Purple, and Rainbow rarities.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced the Fiery Red rarity.
+Mobile 1.3.0.7
+: Introduced Red, Purple, and Rainbow rarities.
+Mobile 1.2.11212
+: Introduced the Amber rarity.
+Mobile 1.2.6508
+: Introduced Lime, Yellow, and Cyan rarities.
+Mobile 1.1.5536
+:
+Introduced Gray, Pink and Light Purple rarities.
+Light Red rarity is now obtainable.
+Mobile-Release
+: Introduced White, Blue, Green, and Orange rarities. Light Red rarity introduced, but unobtainable.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced Gray, White, Blue, Green, Orange, Light Red, Pink, Light Purple, Lime, Yellow, and Cyan rarities.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+NewText()
+in
+Terraria.PopUpText.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DoUpdate_AnimateDiscoRGB()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DoUpdate_AnimateCursorColors()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+CheckLavaDeath()
+in
+Terraria.Item.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+These are general descriptions of the items in each tier. Some exceptions will apply.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

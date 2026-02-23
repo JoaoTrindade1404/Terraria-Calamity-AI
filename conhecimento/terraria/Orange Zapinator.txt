@@ -1,0 +1,1013 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Orange Zapinator
+Statistics
+Type
+Weapon
+Damage
+100
+(Magic)
+Knockback
+6
+(Average)
+Mana
+16
+Critical chance
+4%
+Use time
+36
+(Very slow)
+Velocity
+60
+(
+effective
+)
+Tooltip
+'It might be broken'
+Rarity
+05*
+Buy
+50
+GC
+Sell
+10
+GC
+Research
+1 required
+Projectile created
+Zapinator
+Sounds
+Use
+Internal
+Item ID
+:
+4348
+(Desktop, Console and Mobile versions)
+Internal
+Projectile ID
+:
+876
+Shooting the Orange Zapinator to demonstrate its chaotic behavior.
+This article is about the Hardmode magic weapon. For its pre-Hardmode counterpart, see
+Gray Zapinator
+. For the
+Nintendo
+3DS
+version
+-exclusive magic weapon, see
+Zapinator
+.
+The
+Orange Zapinator
+is a
+Hardmode
+magic gun
+that can be purchased from the
+Traveling Merchant
+for
+50
+GC
+.
+Meteor armor
+'s set bonus will reduce its
+mana
+cost to 0.
+This content is transcluded from
+Gray Zapinator
+.
+The weapon fires a blue laser beam that behaves very erratically. Upon striking an enemy, the projectile slows down by 40%, decreases its current damage and
+knockback
+by 10%, and can choose from an assortment of special effects as described below. The laser beam will disappear after hitting eight enemies or after 60 seconds. While a full set of
+Meteor armor
+is equipped, it costs no
+mana
+to use.
+Its best
+modifier
+is
+Mythical
+.
+Contents
+1
+Special effects
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+History
+6
+References
+Special effects
+[
+edit
+]
+Upon hitting an enemy, the beam can do any (and perhaps more than one) of the following things:
+[
+1
+]
+Effect
+Chance
+Disable tile collision (i.e., gain the ability to move through blocks)
+Teleport up to 16 tiles left or right
+1/20 (5%)
+Disable tile collision
+Teleport up to 16 tiles up or down
+1/20 (5%)
+Disable tile collision
+1/2 (50%)
+Move the projectile backwards along the current trajectory up to 39 ticks
+[
+2
+]
+[
+3
+]
+(i.e., teleport to the location that would normally only be reached after reversing direction and waiting up to 39 ticks, or 0.65 seconds)
+(applied
+before
+the general 40% velocity decrease per hit)
+2/3 (66.67%)
+Shift direction slightly to the right of the screen
+1/7 (14.29%)
+Shift direction slightly to the bottom of the screen
+1/7 (14.29%)
+Multiply current knockback by 10
+(applied after the general 10% knockback decrease per hit)
+1/20 (5%)
+Multiply current damage by 10
+(applied after the general 10% damage decrease per hit)
+1/50 (2%)
+Teleport up to 4 tiles left or right
+[
+3
+]
+1/7 (14.29%)
+Teleport up to 4 tiles up or down
+[
+3
+]
+1/7 (14.29%)
+Mirror trajectory vertically
+1/14 (7.14%)
+Mirror trajectory horizontally
+1/14 (7.14%)
+Slow down to between 0.05% and 10% of the current velocity
+(applied after the general 40% velocity decrease per hit)
+1/10 (10%)
+These effects are applied in the given order. While it is possible for a projectile to trigger all of them at once upon hitting an enemy, it is also possible that none of them are triggered.
+Notes
+[
+edit
+]
+The damage increase effect can also apply to
+critical hits
+.
+Because the Orange Zapinator gains effects on hit, following hits can give the same beam new effects, which can lead to stacked damage and knockback modifiers, causing some beams to deal thousands of damage and/or extreme knockback.
+Only the front of the beam deals damage. Enemies can walk through beams without taking damage if they do not touch the front.
+Once Hardmode is initiated, the Orange Zapinator replaces the
+Gray Zapinator
+in the inventory of newly arriving
+Traveling Merchants
+, making the latter unobtainable.
+[
+4
+]
+Tips
+[
+edit
+]
+The player should use caution when using the Orange Zapinator near the post-
+Golem
+Dungeon
+. The erratic nature of the shots may hit a
+Cultist
+, unintentionally summoning the
+Lunatic Cultist
+.
+Despite its low
+rarity
+, it can be a very effective weapon throughout early Hardmode (especially when paired with
+armor
+that boosts magic power), given the luck required to benefit from the projectiles' behavior.
+The slower beams that often appear can be useful in boss fights with larger, slower moving targets such as
+Plantera
+.
+Trivia
+[
+edit
+]
+There is a 5.87% chance that none of the special effects occur upon hit. The general 40% velocity and 10% damage and knockback decrease is still applied in this case.
+The odds of triggering all possible effects at once are 1 in 5,647,152,000,000.
+The Orange Zapinator's name and sprite resemble the
+NES Zapper
+, an electronic light gun accessory for the
+Famicom
+(known as the Family Computer in Japan, and the
+Nintendo Entertainment System
+or NES in North America and internationally). The Orange Zapinator in particular resembles the re-released NES Zapper released in North America and internationally in 1989, with its bright orange coloration and black trigger.
+The reason why the NES Zapper's color was distributed as orange is because European and American laws prohibit painting toy firearms in the color of real firearms to prevent their use in crime. Thus, the re-released NES Zapper took on its orange coloration upon release in these regions.
+The erratic behavior of the projectiles along with the tooltip,
+'It might be broken'
+, are most likely references to the fact that NES Zappers were inconsistent when used in their respective light gun games on the NES.
+The
+Zapinator
+was first introduced in the original
+desktop release
+by the developers to instantly kill enemies for testing purposes, and it was removed with the
+1.0.1
+version. Later on, the item was added to the
+Nintendo
+3DS
+version
+. The Zapinator was eventually reintroduced to the
+Desktop version
+,
+Console version
+, and
+Mobile version
+as the
+Gray Zapinator
+and Orange Zapinator in
+1.4.0.1
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Fixed the
+Gray
+/Orange Zapinator's tooltip still showing a
+mana
+cost when using
+Meteor Armor
+.
+Desktop 1.4.4
+: Use time reduced from 37 to 36.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Damage()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+↑
+3.0
+3.1
+3.2
+The teleportations will not take effect if the new location is within blocks and the projectile is incapable of moving through blocks.
+↑
+It is technically possible to obtain in Hardmode from a Traveling Merchant that spawned in pre-Hardmode, then activating Hardmode without him despawning.
+View or edit this template
+Weapons
+(List)
+:
+Melee weapons
+Ranged weapons
+Magic weapons
+Summon weapons
+Melee Weapons
+Ore
+Swords
+Shortswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Broadswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Light's Bane
+Blood Butcherer
+Volcano
+Hardmode
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Saber
+Claymore
+Pre-Hardmode
+Wooden Sword
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Cactus Sword
+Zombie Arm
+Gladius
+(Desktop, Console and Mobile versions)
+Breathing Reed
+(Desktop, Console and Mobile versions)
+Ruler
+(Desktop, Console and Mobile versions)
+Umbrella
+(Desktop, Console and Mobile versions)
+Tragic Umbrella
+(Desktop, Console and Mobile versions)
+Tentacle Spike
+(Desktop, Console and Mobile versions)
+Mandible Blade
+(Desktop, Console and Mobile versions)
+Bladed Glove
+Stylish Scissors
+(Desktop, Console and Mobile versions)
+Candy Cane Sword
+(Desktop, Console, Old-gen console and Mobile versions)
+Bat Bat
+(Desktop, Console and Mobile versions)
+Bone Sword
+Flymeal
+(Desktop, Console and Mobile versions)
+Katana
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Blade
+Muramasa
+Exotic Scimitar
+(Desktop, Console and Mobile versions)
+Phaseblade
+Starfury
+Purple Clubberfish
+Enchanted Sword
+Bee Keeper
+Blade of Grass
+Falcon Blade
+Night's Edge
+Hardmode
+Pearlwood Sword
+Classy Cane
+(Desktop, Console and Mobile versions)
+Waffle's Iron
+(Desktop, Console and Mobile versions)
+Ham Bat
+(Desktop, Console and Mobile versions)
+Slap Hand
+(Desktop, Console and Mobile versions)
+Breaker Blade
+Phasesaber
+Ice Sickle
+Cutlass
+Frostbrand
+Excalibur
+Seedler
+(Desktop, Console and Mobile versions)
+Beam Sword
+Bladetongue
+(Desktop, Console and Mobile versions)
+Brand of the Inferno
+(Desktop, Console and Mobile versions)
+Death Sickle
+Fetid Baghnakhs
+(Desktop, Console and Mobile versions)
+Keybrand
+Psycho Knife
+(Desktop, Console and Mobile versions)
+Flying Dragon
+(Desktop, Console and Mobile versions)
+The Horseman's Blade
+Christmas Tree Sword
+True Excalibur
+True Night's Edge
+Terra Blade
+Influx Waver
+(Desktop, Console and Mobile versions)
+Starlight
+(Desktop, Console and Mobile versions)
+Star Wrath
+(Desktop, Console and Mobile versions)
+Meowmere
+(Desktop, Console and Mobile versions)
+Tizona
+(Old-gen console and 3DS versions)
+Other Melee Weapons
+Spears
+Ore
+Cobalt Naginata
+Palladium Pike
+Mythril Halberd
+Orichalcum Halberd
+Adamantite Glaive
+Titanium Trident
+Gungnir
+Chlorophyte Partisan
+Other
+Spear
+Trident
+Storm Spear
+(Desktop, Console and Mobile versions)
+The Rotted Fork
+Swordfish
+Dark Lance
+Mushroom Spear
+Ghastly Glaive
+(Desktop, Console and Mobile versions)
+Obsidian Swordfish
+North Pole
+Tonbogiri
+(Old-gen console and 3DS versions)
+Boomerangs
+Wooden
+Enchanted
+Ice
+Shroomerang
+(Desktop, Console and Mobile versions)
+Trimarang
+(Desktop, Console and Mobile versions)
+Fruitcake Chakram
+(Desktop, Console, Old-gen console and Mobile versions)
+Bloody Machete
+Thorn Chakram
+Combat Wrench
+(Desktop, Console and Mobile versions)
+Flamarang
+Flying Knife
+(Desktop, Console and Mobile versions)
+Light Disc
+Bananarang
+Sergeant United Shield
+(Desktop, Console and Mobile versions)
+Paladin's Hammer
+Possessed Hatchet
+Axearang
+(Desktop, Console and Mobile versions)
+Flails
+Chain Knife
+Mace
+(Desktop, Console and Mobile versions)
+Flaming Mace
+(Desktop, Console and Mobile versions)
+Ball O' Hurt
+The Meatball
+Blue Moon
+Anchor
+Sunfury
+KO Cannon
+Chain Guillotines
+(Desktop, Console and Mobile versions)
+Dao of Pow
+Drippler Crippler
+(Desktop, Console and Mobile versions)
+Flower Pow
+Golem Fist
+Flairon
+Yoyos
+(Desktop, Console and Mobile versions)
+Wooden Yoyo
+Rally
+Malaise
+Artery
+Amazon
+Hive-Five
+Code 1
+Valor
+Cascade
+Format:C
+Chik
+Hel-Fire
+Amarok
+Code 2
+Gradient
+Yelets
+Red's Throw
+Valkyrie Yoyo
+Kraken
+The Eye of Cthulhu
+Terrarian
+Other
+Terragrim
+(Desktop, Console and Mobile versions)
+Ale Tosser
+(Desktop, Console and Mobile versions)
+Arkhalis
+(Desktop, Console and Mobile versions)
+Shadowflame Knife
+(Desktop, Console and Mobile versions)
+Flint
+(Desktop, Console and Mobile versions)
+Jousting Lance
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Shadow
+(Desktop, Console and Mobile versions)
+Sleepy Octopod
+(Desktop, Console and Mobile versions)
+Scourge of the Corruptor
+Vampire Knives
+Sky Dragon's Fury
+(Desktop, Console and Mobile versions)
+Daybreak
+(Desktop, Console and Mobile versions)
+Solar Eruption
+(Desktop, Console and Mobile versions)
+Zenith
+(Desktop, Console and Mobile versions)
+True Copper Shortsword
+(Desktop, Console and Mobile versions)
+Removed
+Weapons
+Scythe
+(3DS version)
+Soul Scythe
+Icemourne
+(3DS version)
+Ranged Weapons
+Arrow
+consuming
+Bows
+Wooden
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Pearlwood
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Blood Rain
+(Desktop, Console and Mobile versions)
+Demon
+Tendon
+Hellwing
+(Desktop, Console and Mobile versions)
+The Bee's Knees
+(Desktop, Console and Mobile versions)
+Molten Fury
+Marrow
+Phantom Phoenix
+(Desktop, Console and Mobile versions)
+Daedalus Stormbow
+(Desktop, Console and Mobile versions)
+Ice
+Shadowflame
+(Desktop, Console and Mobile versions)
+Aerial Bane
+(Desktop, Console and Mobile versions)
+Tsunami
+Pulse
+(Desktop, Console, Old-gen console and Mobile versions)
+Eventide
+(Desktop, Console and Mobile versions)
+Phantasm
+(Desktop, Console and Mobile versions)
+Sharanga
+(Old-gen console and 3DS versions)
+Repeaters
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Hallowed
+Chlorophyte Shotbow
+Vulcan
+(Old-gen console and 3DS versions)
+Bullet
+consuming
+Manual
+Guns
+Flintlock Pistol
+Boomstick
+The Undertaker
+Handgun
+Shotgun
+Quad-Barrel Shotgun
+(Desktop, Console and Mobile versions)
+Revolver
+(Desktop, Console, Old-gen console and Mobile versions)
+Phoenix Blaster
+Onyx Blaster
+(Desktop, Console and Mobile versions)
+Venus Magnum
+Sniper Rifle
+Egg Cannon
+(3DS version)
+Automatic
+Guns
+Minishark
+Pew-matic Horn
+(Desktop, Console and Mobile versions)
+Clockwork Assault Rifle
+Red Ryder
+(Desktop, Console, Old-gen console and Mobile versions)
+Gatligator
+(Desktop, Console, Old-gen console and Mobile versions)
+Megashark
+Musket
+Tactical Shotgun
+Uzi
+Chain Gun
+Xenopopper
+(Desktop, Console and Mobile versions)
+Vortex Beater
+(Desktop, Console and Mobile versions)
+S.D.M.G.
+(Desktop, Console and Mobile versions)
+Rocket
+consuming
+Proximity Mine Launcher
+Rocket Launcher
+Grenade Launcher
+Snowman Cannon
+Electrosphere Launcher
+(Desktop, Console and Mobile versions)
+Celebration
+(Desktop, Console and Mobile versions)
+Celebration Mk2
+(Desktop, Console and Mobile versions)
+Other Ranged Weapons
+Alternate
+Ammo
+Arrows
+Stake Launcher
+Bullets
+Candy Corn Rifle
+Rockets
+Stynger
+Jack 'O Lantern Launcher
+Nail Gun
+(Desktop, Console and Mobile versions)
+Special
+Ammo
+Darts
+Blowpipe
+Blowgun
+Dart Pistol
+(Desktop, Console and Mobile versions)
+Dart Rifle
+(Desktop, Console and Mobile versions)
+Gel
+Flamethrower
+Elf Melter
+Fallen Star
+Star Cannon
+Super Star Shooter
+(Desktop, Console and Mobile versions)
+Other
+Sandgun
+Snowball Cannon
+Coin Gun
+Unlimited
+Ammo
+Water Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintball Gun
+(Desktop, Console and Mobile versions)
+Harpoon
+Barrel Launcher
+(Desktop, Console and Mobile versions)
+Toxikarp
+(Desktop, Console and Mobile versions)
+Piranha Gun
+Consumable
+Paper Airplanes
+(Desktop, Console and Mobile versions)
+Snowball
+Mud Ball
+Rotten Egg
+Shuriken
+Throwing Knife
+Bone
+(Desktop, Console and Mobile versions)
+Poisoned
+Star Anise
+(Desktop, Console, Old-gen console and Mobile versions)
+Spiky Ball
+Frost Daggerfish
+(Desktop, Console and Mobile versions)
+Javelin
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Bone
+Molotov Cocktail
+(Desktop, Console, Old-gen console and Mobile versions)
+Beenade
+Grenade
+Sticky
+(Desktop, Console, Old-gen console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Happy
+(Desktop, Console and Mobile versions)
+Magic Weapons
+Direct
+Gem Staves
+Amethyst Staff
+Topaz Staff
+Sapphire Staff
+Emerald Staff
+Amber Staff
+(Desktop, Console and Mobile versions)
+Ruby Staff
+Diamond Staff
+Other
+Wand of Sparking
+(Desktop, Console and Mobile versions)
+Wand of Frosting
+(Desktop, Console and Mobile versions)
+Gray Zapinator
+(Desktop, Console and Mobile versions)
+Aqua Scepter
+Thunder Zapper
+(Desktop, Console and Mobile versions)
+Space Gun
+Ice Rod
+Killing Deck
+(Desktop, Console and Mobile versions)
+Golden Shower
+Demon Scythe
+Laser Rifle
+Magic Dagger
+Orange Zapinator
+(Desktop, Console and Mobile versions)
+Sky Fracture
+(Desktop, Console and Mobile versions)
+Shadowflame Hex Doll
+(Desktop, Console and Mobile versions)
+Crystal Serpent
+(Desktop, Console and Mobile versions)
+Leaf Blower
+Frost Staff
+Poison Staff
+Razorpine
+Heat Ray
+Venom Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Unholy Trident
+Bubble Gun
+Laser Machinegun
+(Desktop, Console and Mobile versions)
+Charged Blaster Cannon
+(Desktop, Console and Mobile versions)
+Last Prism
+(Desktop, Console and Mobile versions)
+Betsy's Wrath
+(Desktop, Console and Mobile versions)
+Zapinator
+(3DS version)
+Area Effect
+Vilethorn
+Nettle Burst
+Crimson Rod
+Nimbus Rod
+Clinger Staff
+(Desktop, Console and Mobile versions)
+Crystal Vile Shard
+(Desktop, Console and Mobile versions)
+Blood Thorn
+(Desktop, Console and Mobile versions)
+Magnet Sphere
+Rainbow Gun
+Inferno Fork
+Toxic Flask
+(Desktop, Console and Mobile versions)
+Tome of Infinite Wisdom
+(Desktop, Console and Mobile versions)
+Resonance Scepter
+(Desktop, Console and Mobile versions)
+Homing
+Bee Gun
+Book of Skulls
+Weather Pain
+(Desktop, Console and Mobile versions)
+Medusa Head
+(Desktop, Console and Mobile versions)
+Spirit Flame
+(Desktop, Console and Mobile versions)
+Wasp Gun
+Bat Scepter
+Razorblade Typhoon
+Nightglow
+(Desktop, Console and Mobile versions)
+Stellar Tune
+(Desktop, Console and Mobile versions)
+Spectre Staff
+Nebula Blaze
+(Desktop, Console and Mobile versions)
+Nebula Arcanum
+(Desktop, Console and Mobile versions)
+Bouncing
+Water Bolt
+Flower of Fire
+Crystal Storm
+Cursed Flames
+Flower of Frost
+Magical Harp
+Staff of Earth
+Shadowbeam Staff
+Controlled
+Magic Missile
+Flamelash
+Meteor Staff
+(Desktop, Console and Mobile versions)
+Rainbow Rod
+Life Drain
+(Desktop, Console and Mobile versions)
+Blizzard Staff
+Lunar Flare
+(Desktop, Console and Mobile versions)
+Summon Weapons
+Minions
+Finch Staff
+(Desktop, Console and Mobile versions)
+Slime Staff
+Flinx Staff
+(Desktop, Console and Mobile versions)
+Digtoise
+(Desktop, Console and Mobile versions)
+Abigail's Flower
+(Desktop, Console and Mobile versions)
+Mushroom Staff
+(Desktop, Console and Mobile versions)
+Cattiva
+(Desktop, Console and Mobile versions)
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Vampire Frog Staff
+(Desktop, Console and Mobile versions)
+Imp Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Blade Staff
+(Desktop, Console and Mobile versions)
+Sanguine Staff
+(Desktop, Console and Mobile versions)
+Optic Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pygmy Staff
+Raven Staff
+Desert Tiger Staff
+(Desktop, Console and Mobile versions)
+Tempest Staff
+Deadly Sphere Staff
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Xeno Staff
+(Desktop, Console and Mobile versions)
+Stardust Cell Staff
+(Desktop, Console and Mobile versions)
+Stardust Dragon Staff
+(Desktop, Console and Mobile versions)
+Sentries
+Houndius Shootius
+(Desktop, Console and Mobile versions)
+Barnacle Staff
+(Desktop, Console and Mobile versions)
+Queen Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Staff of the Frost Hydra
+Rainbow Crystal Staff
+(Desktop, Console and Mobile versions)
+Lunar Portal Staff
+(Desktop, Console and Mobile versions)
+Ballista Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Explosive Trap Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Flameburst Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Lightning Aura Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Whips
+(Desktop, Console and Mobile versions)
+Cobwhip
+Slime Whip
+Leather Whip
+Soulscourge
+Vasculash
+Snapthorn
+Starcrash
+Spinal Tap
+Firecracker
+Cool Whip
+Durendal
+Vulgar Display of Flower
+Morning Star
+Dark Harvest
+Electric Eel
+Kaleidoscope
+Constellation
+Possession
+Other Weapons
+Explosive
+Bomb
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Scarab
+(Desktop, Console and Mobile versions)
+Power
+(Desktop, Console and Mobile versions)
+Sticky Power
+(Desktop, Console and Mobile versions)
+Dynamite
+Sticky
+(Desktop, Console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Bomb Fish
+(Desktop, Console and Mobile versions)
+Holy Hand Grenade
+(3DS version)
+Placeable
+Snowball Launcher
+Cannon
+Bunny Cannon
+Land Mine
+(
+Traps
+)
+(
+Lava
+)
+Thrown
+Holy Water
+Unholy
+Blood
+(Desktop, Console and Mobile versions)
+Pretty Mirror
+(Desktop, Console and Mobile versions)
+Tool Weapon
+Acorn Slingshot
+(Desktop, Console and Mobile versions)
+Flare Gun

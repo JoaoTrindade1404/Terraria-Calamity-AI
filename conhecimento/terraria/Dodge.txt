@@ -1,0 +1,386 @@
+A player dodging an attack from a
+Skeleton
+using the
+Black Belt
+.
+A
+dodge
+is an effect that fully negates all negative impacts applied when the player takes
+damage
+, including the damage itself,
+knockback
+, and any newly inflicted
+debuffs
+. A few items grant a chance (or guarantee) to activate dodging upon taking damage.
+Almost all damage sources can be dodged, from
+enemy
+attacks and environmental hazards like
+thorny bushes
+,
+traps
+, or
+lava
+, to
+fall damage
+. Damage from debuffs and other indirect sources cannot be dodged.
+Contents
+1
+Sources
+2
+Exceptions
+2.1
+Enemy attacks
+2.2
+Other
+3
+Notes
+4
+Tips
+5
+History
+6
+References
+Sources
+[
+edit
+]
+The sources are listed in the order of priority, with source in the top row having the highest priority.
+[
+1
+]
+Source
+Dodging chance
+Black Belt
+1/10 (10%)
+Master Ninja Gear
+Brain of Confusion
+(Desktop, Console and Mobile versions)
+(when without the
+Cerebral Mindtrick
+debuff)
+1/6 (16.67%)
+Holy Protection
+(Desktop, Console and Mobile versions)
+Always when buff is active
+Shadow Dodge
+(Old-gen console and 3DS versions)
+Exceptions
+[
+edit
+]
+Some damage sources are undodgeable: The dodge effects will not activate and the player will take damage (and other negative impacts) from these attacks as normal.
+Enemy attacks
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Certain or all attacks of the following enemies are undodgeable.
+[
+2
+]
+Enemy
+Undodgeable attacks
+Skeletron Head
+All attacks when enraged
+Dungeon Guardian
+All attacks
+Skeletron Prime
+All attacks when enraged
+Empress of Light
+Contact damage during daytime
+Any projectile attack that has at least 9999 damage (i.e. projectiles during her enraged state)
+Other
+[
+edit
+]
+Drowning
+Debuffs
+which inflict damage over time, such as
+On Fire!
+Attempting to escape the
+Wall of Flesh
+(
+Horrified
+)
+Using the
+Rod of Discord
+while
+Chaos State
+is active
+Notes
+[
+edit
+]
+Performing a dodge grants 1.33 seconds of
+invincibility frames
+of all types. With the
+Cross Necklace
+or its upgrades equipped, the length of invincibility frames is increased to 2 seconds.
+The damage-reflecting effects from the
+Thorns
+buff,
+Turtle armor
+, and
+Cactus armor
+still activate normally when an attack is dodged.
+Only one of the dodge effects can be triggered at a time.
+[
+1
+]
+For example, if the Black Belt successfully cause a dodge, the other effects will not be triggered; the Holy Protection buff will be retained for the next attack if it is currently active.
+Damage from the
+Paladin's Shield
+and
+Companion Cube
+buffs can be dodged.
+Tips
+[
+edit
+]
+The dodge chances from the Brain of Confusion and Black Belt or Master Ninja Gear can be stacked, with the final dodge chance being
+1/4 (25%)
+. The Black Belt and Master Ninja Gear themselves do not stack, however.
+The ability to negate one out of four attacks (on average) is very helpful in situations where defense is not enough to nullify high damage, such as in
+Master Mode
+. Fights against
+bosses
+who move at high speeds or fire large numbers of projectiles can also be made significantly easier this way.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Corrected an issue where
+Skeletons
+opening a
+Tall Gate
+could not be dodged by dodging effects instead of Skeletron and Skeletron Prime when enraged.
+Desktop 1.4.4
+:
+"Instant kill" attacks can no longer be avoided by dodge effects.
+Regular Skeletons' damage cannot be dodged by dodging effects when they are trying to open a Tall Gate.
+Desktop 1.4.1
+: Fixed an issue where dodged attacks could still result in debuffs on the player.
+Desktop 1.4.0.1
+:
+Brain of Confusion now grants a dodge effect.
+Removed Shadow Dodge; its effect is now granted by Holy Protection.
+Desktop 1.2
+: Introduced Shadow Dodge, Black Belt, and Master Ninja Gear.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Hurt()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+IsDamageDodgeable()
+in
+Terraria.NPC.cs
+and
+IsDamageDodgable()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

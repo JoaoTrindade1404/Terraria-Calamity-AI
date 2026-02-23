@@ -1,0 +1,1047 @@
+This page describes
+old mod content that was removed or replaced
+.
+The information here does not apply to the current version of the Calamity Mod.
+Iron Heart
+Statistics
+Type
+Tool
+Use time
+45
+Extremely Slow
+Tooltip
+Healing with potions and all positive life regen is disabled.
+Enemy damage scales with your max health.
+Can be toggled on and off.
+Rarity
+Sell
+No value
+Sounds
+Use
+Heart icon after using the Iron Heart
+The
+Iron Heart
+was an item placed in a newly spawned player's inventory. Upon being used in
+Expert Mode
+, it enabled or disabled several effects on every character in the current world:
+Natural
+Health regeneration
+couldn't increase beyond 0, preventing the player from naturally healing over time.
+If the player was under effects that decreased life regeneration (such as
+Alcohols
+, the
+Mana Polarizer
+, or the
+Ethereal Extorter
+), life regeneration bonuses were able to offset them up to the point where they dealt no damage. Damaging
+debuffs
+, however, were unaffected by this, and would deal full damage regardless of the player's hidden life regeneration.
+Recovery potions
+could not be used.
+Direct damage taken by the player dealt a minimum amount of damage, dependent on the player's max HP. The damage floor was calculated as 40 + 10% of the player's max HP. Hits that would deal more damage than this minimum would deal their normal damage.
+Damage reduction
+was applied before Iron Heart's damage floor; it could only reduce the base damage of the attack taken down to that floor.
+Defense
+, however, was applied
+after
+Iron Heart, and could reduce the amount of damage taken in one hit to below the damage floor.
+The player's life hearts would become light gray in appearance, with black 'eyes' on either side of each, matching the appearance of being heart-shaped skulls. They remained with this appearance even after using
+Life Fruits
+or other
+permanent power-ups
+.
+The player would have custom hit and death sounds.
+A softer version of the hit sound played if the taken damage was below (and therefore increased to) the damage floor, and a louder version played if the damage taken was above the damage floor.
+Contents
+1
+Notes
+2
+Tips
+3
+Trivia
+4
+History
+Notes
+[
+edit
+]
+The Iron Heart's effects were tied to the world it was used in, rather than the player that used it. This means that all players that join a world in which the Iron Heart had been used would have the Iron Heart's effects, even if they didn't use the item.
+Hearts
+, the
+Nurse
+, and
+Lifesteal
+effects would still heal the player even while Iron Heart was active.
+The damage multiplier applied to the player by the
+Blood Pact
+'s critical hits and the
+Dimensional Soul Artifact
+were applied after Iron Heart's damage floor.
+Permafrost's Concoction
+, the
+Nebulous Core
+, and the
+Draconic Elixir
+'s revive effects could still restore the player to their set health amounts while Iron Heart was active.
+Fall damage, thorny bushes, and (wooden) spikes were unaffected by Iron Heart's damage floor, but
+Traps
+were affected.
+The
+Bloodflare Core
+could heal the player while Iron Heart was active, as it healed the player directly instead of increasing life regeneration.
+Tips
+[
+edit
+]
+Due to disabled life regeneration, Iron Heart would be used to trigger certain effects that only happened when below certain amount of health such as
+Necklace of Vexation
+, or
+Old Duke's Scales
+.
+The player could manually lower their health to trigger these effects by using items such as the
+Thorn Blossom
+.
+Trivia
+[
+edit
+]
+The appearance of the life hearts after using the Iron Heart was a reference to the game
+Hollow Knight
+, in which the player's
+mask-based life meter
+bears a striking resemblance.
+The item's sprite is based on the
+Void Heart
+charm.
+This item's name is a reference to
+Hollow Knight's
+perma-death mode, known as "
+Steel Soul
+".
+The life hearts' appearance also referenced the life hearts in
+Minecraft
+'
+s perma-death mode known as "
+Hardcore
+", as the mode causes the player's hearts to develop eye-like streaks.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+1.5.1.001
+: Removed.
+1.4.5.006
+: Can no longer be toggled while a boss is alive. If the player attempts to use it while a boss is alive, a custom status message will be displayed, and nothing will happen.
+1.4.5.004
+:
+Decreased minimum damage taken from 60 + 10% of max health to 40 + 10% of max health. Minimum damage is no longer affected by damage reduction.
+Increased the threshold for special hurt sound from 60 + 10% of max health to 80 + 10% of max health.
+1.4.5.001
+: Reworked, now prevents the player from healing and regenerating their health. Enemy damage is scaled depending on how much health the player has. No longer acts like a Hardcore mode while a boss is alive.
+1.4.3.001
+: Fixed it replacing or being replaced by starting items spawned by other mods.
+1.4.2.107
+: Can no longer be used during the countdown to The Devourer of Gods' second phase.
+1.4.2.105
+: Now has custom hit sounds.
+1.4.2.102
+: Now internally uses the
+rarity.
+1.4.2.002
+: Can now be toggled on and off.
+1.4.0.001
+: Can now be used at any time before a boss has been defeated instead of becoming unusable after 1 minute.
+1.3.4.102
+: Resprited heart icons. Previous sprite was
+1.3.4.001
+: Introduced.
+v
+·
+d
+·
+e
+Historical Content
+Items
+Armor
+and
+Accessories
+Arcanum of the Void
+•
+Astral Bulwark
+•
+Burden Breaker
+•
+Cirrus' Dress
+•
+Coco's Feather
+•
+Crystal Heart Vodka
+•
+Determination Breaker
+•
+Frigid Bulwark
+•
+Fungal Carapace
+•
+Gehenna
+•
+Lead Core
+•
+Legacy Reaver headpieces
+•
+Legacy Wulfrum headpieces
+•
+Level Meters
+•
+lul
+•
+Plague Hive
+•
+Psychotic Amulet
+•
+Sea Shell
+•
+Shroomite Visage
+Crafting Materials
+Ancient Feather
+•
+Beetle Juice
+•
+Blighted Lens
+•
+Bloodletting Essence
+•
+Brimstone Fish
+•
+Chaos Serpent Shard
+•
+Cloaking Gland
+•
+Coralskin Foolfish
+•
+Crystallite
+•
+Diamond Dust
+•
+Desert Feather
+•
+Enchanted Metal
+•
+Ectoblood
+•
+Energy Orb
+•
+Fetid Essence
+•
+Frigid Bar
+•
+Gypsy Powder
+•
+Hadarian Membrane
+•
+IOU an item
+•
+Living Dew Droplet
+•
+Maneater Bulb
+•
+Murky Sludge
+•
+Tenebris
+•
+Twisted Tendril
+Furniture
+Aquatic Aberration Banner
+•
+Aquatic Parasite Banner
+•
+Aquatic Seeker Banner
+•
+Astrageldon Slime Trophy
+•
+Blighted Eye Banner
+•
+Cirrus Couch
+•
+Cosmic Elemental Banner
+•
+Dungeon Wall Unsafe
+•
+Giant Clam Banner
+•
+Great Sand Shark Banner
+•
+Locked Ashen Chest
+•
+Mauler Banner
+•
+Parasea Banner
+•
+Particle Accelerator
+•
+Phantom Debris Banner
+•
+Sand Tortoise Banner
+•
+Sun Bat Banner
+•
+Water Leech Banner
+•
+Wulfrum Slime Banner
+Weapons
+and
+Ammunition
+Acceleration Round
+•
+Ancient Crusher
+•
+Ancient Shiv
+•
+Animus
+•
+Aquatic Dissolution
+•
+Arctic Arrow
+•
+Bazooka
+•
+Bittercold Staff
+•
+Blade of Enmity
+•
+Blood Clot Staff
+•
+Bloody Edge
+•
+Bloody Rupture
+•
+Bouncing Betty
+•
+Brimlash Buster
+•
+Brimstone Flameblaster
+•
+Carnage Ray
+•
+Charged Dart Blaster
+•
+Conclave Crossfire
+•
+Corrupted Crusher Blade
+•
+Crimsaber
+•
+Crimson Crusher Blade
+•
+Crystal Blade
+•
+Crystal Flare Staff
+•
+Demonic Pitchfork
+•
+Divine Retribution
+•
+Dodu's Handcannon
+•
+Dualpoon
+•
+Elephant Killer
+•
+Enhanced Nano Round
+•
+Eutrophic Shank
+•
+Excalibur Shortsword
+•
+Exo Gladius
+•
+Explosive Shotgun Shell
+•
+Flameburst Shortsword
+•
+Frostspark Bullet
+•
+Fulguration Halberd
+•
+Glacial Crusher
+•
+Golden Gun
+•
+Grand Dad
+•
+Grenade Shell
+•
+Hadopelagic Echo
+•
+Heart Rapier
+•
+Hell Burst
+•
+Holiday Halberd
+•
+Impaler
+•
+Latcher Mine
+•
+Lazinator
+•
+Lead Wizard
+•
+Leeching Dagger
+•
+Lightning Hawk
+•
+Magnum
+•
+Magnum Round
+•
+Mandible Bow
+•
+Mandible Claws
+•
+Mariana
+•
+Marked Magnum
+•
+Marnite Bayonet
+•
+Marnite Spear
+•
+Night's Stabber
+•
+Phantom Lance
+•
+Phoenix Blade
+•
+Proporse Pistol
+•
+Quasar
+•
+Raider's Glory
+•
+Seared Pan
+•
+Shadowdrop Staff
+•
+Skullmasher
+•
+Spectre Rifle
+•
+Spore Knife
+•
+Star Cannon EX
+•
+Stratus Sphere
+•
+Superball Bullet
+•
+Sylvan Slasher
+•
+Temporal Floe Sword
+•
+Terra Edge
+•
+Terra Shiv
+•
+Terra-cotta
+•
+Trinity
+•
+Triploon
+•
+True Bloody Edge
+•
+True Excalibur Shortsword
+•
+True Night's Stabber
+•
+Verdant
+•
+Waraxe
+•
+Warblade
+•
+Wulfrum Axe
+•
+Wulfrum Hammer
+•
+Yanmei's Knife
+Miscellaneous
+Alicorn on a Stick
+•
+Armageddon
+•
+Ashen Key
+•
+Astrageldon Slime (Lore)
+•
+Blood Fountain of Revengeance
+•
+Blood Relic
+•
+Brimstone Key
+•
+Cadance Potion
+•
+Calamity Spawner
+•
+Charger Test Item
+•
+Daylight
+•
+Defiled Feather
+•
+Demon Trophy
+•
+Draconic Elixir
+•
+Draedon's Remote
+•
+Iron Heart
+•
+Moonlight
+•
+Penumbra Potion
+•
+Princess Spirit in a Bottle
+•
+Profaned Rage Potion
+•
+Purified Jam
+•
+Revivify Potion
+•
+Rusty Lockpick
+•
+Satanic Scepter of Death
+•
+Scarred Angelfish
+•
+Shattering Potion
+•
+Spectral Feather
+•
+Titan Scale Potion
+•
+Tormented Mind of Malice
+•
+Treasure Bag (Astrageldon Slime)
+•
+Triumph Potion
+•
+Wyvern Feather
+•
+Yharim's Stimulants
+Other
+Buffs
+and
+Debuffs
+Absolute Rage
+•
+Abyssal Diving Suit Plates Broken
+•
+Abyssal Evade Cooldown
+•
+Abyssal Flames
+•
+Abyssal Madness Cooldown
+•
+Alicorn
+•
+Armor Shattering
+•
+Backfire
+•
+Blood Frenzy Cooldown
+•
+Bloodflare Soul Cooldown
+•
+Bloody Boost
+•
+Brimflame Frenzy Cooldown
+•
+Burnt Out
+•
+Concoction Cooldown
+•
+Demon Flames
+•
+Divine Recharge
+•
+Draconic Surge Cooldown
+•
+Eclipse Evade Cooldown
+•
+Elysian Guard
+•
+Energy Shell Cooldown
+•
+Evasion Scarf Boost
+•
+Evasion Scarf Cooldown
+•
+Exo Freeze
+•
+Flesh Totem Cooldown
+•
+Freezing Weather
+•
+God Slayer Cooldown
+•
+Heat Exhaustion
+•
+Horror
+•
+Ice Shield Cooldown
+•
+Ink Bomb Cooldown
+•
+Invincible
+•
+Kami Flu
+•
+Kami Injection
+•
+Molten
+•
+Plague Blackout Cooldown
+•
+Polaris Boost
+•
+Prismatic Cooldown
+•
+Resilience Cooldown
+•
+Revivify
+•
+Sand Cloak Cooldown
+•
+Scarf Boost
+•
+Scarf Cooldown
+•
+Shell Speed Boost
+•
+Silva Stun
+•
+Squirrel Squire
+•
+Tarragon Cloak Cooldown
+•
+Tarragon Immunity Cooldown
+•
+Universe Splitter Cooldown
+•
+War Cleave
+Enemies
+Angery Flame
+•
+Aquatic Parasite
+•
+Aquatic Seeker
+•
+Astrageldon Slime
+•
+Astral Head
+•
+Astrum Deus Probe
+•
+Blighted Eye
+•
+Chaos Slime
+•
+Cosmic Elemental
+•
+Cryocore
+•
+Detonating Flame
+•
+Devourer Spawn
+•
+Dried Seeker
+•
+Future bosses
+•
+Life Seeker
+•
+Parasea
+•
+Perforator Mini
+•
+Phantom Debris
+•
+Phantom Turret
+•
+Sand Tortoise
+•
+Siren Clone
+•
+Stasis Probe
+•
+Sun Bat
+•
+Ungodly Serpent
+•
+Water Leech
+•
+Wulfrum Slime
+Game mechanics
+Challenge items
+•
+Legendary items
+•
+Malice Mode
+•
+Prepare to Die\Cry
+•
+Proficiency
+•
+Rare item variants
+•
+Stress
+•
+Timed Aggression
+NPCs
+Drunk Princess
+Structures
+Cavern Shrine
+•
+Ice Tomb
+•
+Underworld Shrine
+Tiles and
+Walls
+Field Generator
+•
+Locked Rusty Chest
+•
+Mossy Gravel Wall
+v
+·
+d
+·
+e
+Tools
+:
+Usual Tools •
+Summoning Tools •
+Other Tools
+Usual Tools
+Pickaxes
+Astral Pickaxe
+•
+Beastial Pickaxe
+•
+Blossom Pickaxe
+•
+Crystyl Crusher
+•
+Gelpick
+•
+Genesis Pickaxe
+•
+Greatbay Pickaxe
+•
+Shardlight Pickaxe
+•
+Skyfringe Pickaxe
+•
+Spadefish
+Drills
+Marnite Obliterator
+•
+Wulfrum Drill
+Axes
+Axe of Purity
+•
+Berserker Waraxe
+•
+Feller of Evergreens
+•
+Inferna Cutter
+•
+Tectonic Truncator
+Chainsaws
+Photon Ripper
+•
+Respiteblock
+Hammers
+Abyssal Warhammer
+•
+Acidwood Hammer
+•
+Driftwood Hammer
+•
+Hydraulic Volt Crasher
+•
+Marnite Deconstructor
+•
+Monolith Hammer
+Multi-use Tools
+Hammer and Axe
+Aerial Hamaxe
+•
+Astral Hamaxe
+•
+Grax
+•
+Reefclaw Hamaxe
+Pickaxe and Hammer
+Seismic Hampick
+Fishing Poles
+The Devourer of Cods
+•
+Early Bloom Rod
+•
+Feral Double Rod
+•
+Heron Rod
+•
+Navy Fishing Rod
+•
+Rift Reeler
+•
+Slurper Pole
+•
+Verstaltite Fishing Rod
+•
+Wulfrum Fishing Pole
+Hooks
+Bobbit Hook
+•
+Serpent's Bite
+Summoning Tools
+Pets
+Abyss Shell Fossil
+•
+Astrophage
+•
+Bear's Eye
+•
+Bloody Vein
+•
+Brimstone Jewel
+•
+Charred Relic
+•
+Cosmic Plushie
+•
+The Etomer
+•
+Forgotten Dragon Egg
+•
+Fox Drive
+•
+Geyser Shell
+•
+Hermit's Box of One Hundred Medicines
+•
+Joyful Heart
+•
+Levi
+•
+McNuggets
+•
+Pineapple
+•
+Plague Caller
+•
+Primrose Keepsake
+•
+Romajeda Orchid
+•
+Rotting Eyeball
+•
+Trash Can
+Light Pets
+Burrower Beacon
+•
+Chromatic Orb
+•
+Enchanted Butterfly
+•
+Frosty Bat Bottle
+•
+Little Light
+•
+Radiating Crystal
+•
+Rusted Jingle Bell
+•
+Strange Orb
+•
+Suspicious Looking NO U
+•
+Thief's Dime
+•
+Toasty Bat Bottle
+Mounts
+Brimrose
+•
+The Cart of Gods
+•
+Exo Armaments Kit
+•
+Exo Box
+•
+Folly Feed
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator Key
+•
+Suspicious Looking Jelly Bean
+•
+Tundra Leash
+Other Tools
+Combat
+Ball and Chain
+•
+Relic of Convergence
+•
+Relic of Resilience
+Informative
+Brimstone Locus
+•
+Seeking Mechanisms
+•
+Wulfrum Treasure Pinger
+Spawn Blockers
+Anti-Cyst Ointment
+•
+Anti-Tumor Ointment
+•
+Bleach Ball
+•
+Broken Water Filter
+•
+Sirenproof Earmuffs
+•
+Voodoo Demon Voodoo Doll
+Movement
+Momentum Capacitor
+•
+Normality Relocator
+Miscellaneous
+Androomba
+•
+Bakidon
+•
+Cosmolight
+•
+Disgusting Meat
+•
+Wulfrum Digging Turtle
+•
+Wulfrum Scaffold Kit
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

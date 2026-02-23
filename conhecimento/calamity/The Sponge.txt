@@ -1,0 +1,730 @@
+The Sponge
+Statistics
+Type
+Accessory
+Tooltip
+Grants immunity to knockback
+Gain a barrier with 120 health
+The barrier grants 10% damage reduction while active
+Halved Adrenaline loss if all damage is absorbed
+The barrier will regenerate 8 seconds after being hit, taking 10 seconds to completely regenerate
+Getting hit resets the timer
+Rarity
+Sell
+40
+Research
+1 required
+Cooldowns used
+Sponge Barrier Durability
+(Absorbs 180 damage, depletes when hit)
+Sponge Barrier Recharge
+9 seconds (Taking damage)
+Sounds
+Activate
+Hit
+Break
+April Fool's sprite
+The Sponge's protective barrier
+The Sponge
+is a craftable post-
+Moon Lord
+accessory
+which is the direct upgrade of the
+Rover Drive
+. After eight seconds of equipping the item without taking damage, a barrier covers its user, which grants 10%
+damage reduction
+. As the barrier is formed, it builds up to 120 shield durability at a rate of 12 durability per second. Durability depletes instead of health as the player takes damage equal to the amount of damage taken. Once all 120 shield durability is depleted, the barrier breaks and all effects are taken away.
+Durability regenerates the same way as it is formed, requiring the player to not take damage for eight seconds, causing it to regenerate at a rate of 12 durability per second. It can regenerate if the shield is partially or fully damaged, but will immediately be interrupted as the player takes damage.
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+History
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Rover Drive
+1
+Mysterious Circuitry
+10
+Dubious Plating
+20
+Cosmilite Bar
+5
+Ascendant Spirit Essence
+4
+Result
+The Sponge
+1
+Notes
+[
+edit
+]
+If the shield absorbs an attack without breaking, then the blocked attack will not trigger any on-hit events, such as resetting the not-hit time counter of health regeneration,
+defense damage
+, inflicting the attack's debuffs (if it has any) or granting any on-hit effects granted by accessories or armor.
+Equipping The Sponge in a social accessory slot will create a visual shield that has no protection.
+Tips
+[
+edit
+]
+The Sponge's energy shield blocks damage after all reductions, meaning that it gets more powerful with tanky builds.
+This accessory has synergy with
+The Evolution
+, as it reduces the damage of incoming projectiles to 1, dealing minimal damage to the shield.
+Trivia
+[
+edit
+]
+During April 1st (
+April Fool's Day
+), the Sponge's sprite changes to a cube resembling a real life
+cleaning sponge
+.
+The Sponge gets its name from the term "damage sponge" due to its ability to increase the defense and survivability of the player.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Now grants knockback immunity.
+Nerfed shield durability from 180 to 120, and it no longer grants 30 defense while the shield is active. Decreased time taken for the shield to start regenerating from 9 seconds to 8, but increased time taken for the shield to fully regenerate from 6 seconds to 10.
+Fixed shield durability and cooldown logic desyncing in multiplayer.
+Fixed shield drawing not properly accounting for zoom.
+2.0.4.005
+: Fixed shield effect having strange flickering in multiplayer, and shield dye rendering breaking network streams.
+2.0.4.001
+:
+Now halves the amount of Adrenaline lost if the shield fully absorbs a hit.
+Increased sell price from
+28
+to
+40
+.
+Fixed an exploit where its shield granted immunity frames for all cooldown slots if the shield fully absorbed a hit.
+2.0.3.008
+: Shield can now be dyed, and no longer changes color based on the player's team.
+2.0.3.005
+: Nerfed damage reduction boost while the shield is up from 30% to 10%.
+2.0.3.003
+:
+Reworked:
+No longer grants 20 defense, 30 max mana, or immunity to Armor Crunch.
+Now grants a shield with a durability of 180. This shield can recharge if no damage is taken for 9 seconds, taking 6 seconds to fully charge.
+While the shield is active, the player is granted 30 defense and 30% damage reduction.
+2.0.3.002
+:
+No longer has any of The Absorber's functionality, and now only grants 20 defense, 30 max mana, and immunity to Armor Crunch.
+Now uses Rover Drive in its recipe instead of The Absorber.
+Tooltip now reads "OUT OF ORDER".
+2.0.3.001
+: Adjusted its offset and scale in the inventory.
+1.5.0.001
+:
+Jump speed boost is now 75% less effective if the player has auto jump.
+Buffed mushroom spore damage from 56 to 70, and spore lifespan from 2 seconds to 5.
+Buffed defense boost from 10 to 20, damage reduction boost from 10% to 15%, max health and mana boosts from 20 to 30, life and mana regeneration boosts when standing still from 2 to 4, and healing on hit from 5% to 6.25%.
+Nerfed movement speed boost from 12% to 5%.
+No longer inherits the effects of Amidias' Spark, Giant Shell, or Ambrosial Ampoule.
+Now uses 4 Ascendant Spirit Essences, 20 Dubious Plating, and 10 Mysterious Circuitry in its recipe instead of 1 Ascendant Spirit Essence and Ambrosial Ampoule.
+Now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Adjusted tooltip to clarify the amount of healing provided on hit.
+1.4.5.002
+: Now uses 5 Cosmilite Bars and 1 Ascendant Spirit Essence in its recipe instead of 15 Cosmilite Bars and 15 Phantoplasm.
+1.4.5.001
+:
+Fixed a bug that prevented its thorn effect from stacking with The Absorber.
+Tooltip now accurately displays its jump speed boost instead of it being exaggerated by 5x.
+1.4.4.001
+: Resprited. Previous sprite was
+1.4.3.002
+: Now has a tooltip stating it provides cold immunity in Death Mode.
+1.4.2.106
+: Now inherits Sea Shell's effect.
+1.4.0.001
+:
+Nerfed damage reduction boost from 12% to 10%.
+Removed the "-like" from "Honey-like" in tooltip.
+1.3.2.001
+: Nerfed max health and mana boosts from 30 to 20, defense boost from 20 to 10, and damage reduction towards bee/hornet enemies from 50% to 25%.
+1.2.1.001
+: Tooltip now mentions that it grants 30 max health and mana.
+1.2.0.002
+: Nerfed damage reduction boost from 18% to 12%.
+1.1.7.971
+: Sparks now hit every 10 frames.
+1.1.7.921
+:
+Now uses 5 Phantoplasm in its recipe.
+Merged several lines in its tooltip.
+1.1.7.901
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

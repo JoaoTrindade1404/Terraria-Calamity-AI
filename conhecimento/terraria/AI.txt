@@ -1,0 +1,1598 @@
+Note:
+In the Terraria Wiki, the term "NPCs" generally refers to
+Town NPCs
+; however, for the purpose of this article, it also encompasses
+enemies
+and
+critters
+.
+AI
+(
+artificial intelligence
+) refers to the behavioral pattern exhibited by an NPC. An AI type can be considered a template: some base AIs are shared across many NPCs, while others are unique. Furthermore, some NPCs have additional AI logic on top of their base AI, such as the non-aggressive mode of surface
+slimes
+, the
+Wandering Eye
+'s increased acceleration, or the ranged attack of some
+Fighter AI
+enemies.
+Most AIs are not explicitly named in the game code, thus the wiki names them for identification. Names are mainly given based on observed behavior (e.g. Flying AI), NPC groups (e.g. Slime AI), or the first NPC to use the AI (e.g. Demon Eye AI).
+Contents
+1
+Types
+2
+History
+Types
+[
+edit
+]
+There are 132  different AI types:
+ID
+Name
+Description
+NPCs
+0
+No AI
+Does not move.
+Bound Goblin
+Bound Mechanic
+Bound Wizard
+Golfer
+(Desktop, Console and Mobile versions)
+Sleeping Angler
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+1
+Slime AI
+Hops in one direction, slides on slopes, floats in water, follows player if damaged or during nighttime. Grasshoppers, on the other hand, flee from nearby players.
+Baby Slime
+Black Slime
+Blue Slime
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Corrupt Slime
+Crimslime
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Dungeon Slime
+Gold Grasshopper
+(Desktop, Console and Mobile versions)
+Golden Slime
+(Desktop, Console and Mobile versions)
+Grasshopper
+Green Slime
+Hoppin' Jack
+Ice Slime
+Illuminant Slime
+Jungle Slime
+Lava Slime
+Mother Slime
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Pinky
+Purple Slime
+Rainbow Slime
+Red Slime
+Sand Slime
+(Desktop, Console and Mobile versions)
+Shimmer Slime
+(Desktop, Console and Mobile versions)
+Slimeling
+Slimer
+Spiked Ice Slime
+Spiked Jungle Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Toxic Sludge
+Umbrella Slime
+Yellow Slime
+2
+Demon Eye AI
+Flies, follows player, bounces off walls in an arc.
+Demon Eye
+Pigron
+The Hungry
+Wandering Eye
+3
+Fighter AI
+Will walk, jump over holes, follow player. It will try to line up vertically first. If it fails to reach its target, it will back up a bit, then re-attempt. It is the most common AI in
+Terraria
+.
+Alien Hornet
+(Desktop, Console and Mobile versions)
+Alien Larva
+(Desktop, Console and Mobile versions)
+Alien Queen
+(Desktop, Console and Mobile versions)
+Angry Bones
+Anomura Fungus
+Antlion Charger
+(Desktop, Console and Mobile versions)
+Antlion Larva
+(Desktop, Console and Mobile versions)
+Armored Skeleton
+Armored Viking
+Basilisk
+(Desktop, Console and Mobile versions)
+Black Recluse
+Blood Crawler
+Blood Mummy
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Blue Armored Bones
+Bone Lee
+Brain Scrambler
+(Desktop, Console and Mobile versions)
+Butcher
+(Desktop, Console and Mobile versions)
+Chaos Elemental
+Clown
+Cochineal Beetle
+Corrupt Bunny
+Corrupt Penguin
+Crab
+Crawdad
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Cultist Archer
+Cyan Beetle
+Dark Mummy
+Diseaster Bunny
+(3DS version)
+Doctor Bones
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Drakanian
+(Desktop, Console and Mobile versions)
+Drakomire
+(Desktop, Console and Mobile versions)
+Dreamer Ghoul
+(Desktop, Console and Mobile versions)
+Elf Archer
+Eyezor
+Face Monster
+Frankenstein
+Fritz
+(Desktop, Console and Mobile versions)
+Frozen Zombie
+Ghoul
+(Desktop, Console and Mobile versions)
+Giant Antlion Charger
+(Desktop, Console and Mobile versions)
+Gigazapper
+(Desktop, Console and Mobile versions)
+Gingerbread Man
+Gnome
+(Desktop, Console and Mobile versions)
+Goblin Archer
+Goblin Peon
+Goblin Scout
+Goblin Thief
+Goblin Warlock
+(Desktop, Console and Mobile versions)
+Goblin Warrior
+Granite Golem
+(Desktop, Console and Mobile versions)
+Gray Grunt
+(Desktop, Console and Mobile versions)
+Hell Armored Bones
+Hoplite
+(Desktop, Console and Mobile versions)
+Ice Golem
+Icy Merman
+Jungle Creeper
+Krampus
+Lac Beetle
+Lamia
+(Desktop, Console and Mobile versions)
+Light Mummy
+Lihzahrd
+Maggot Zombie
+(Desktop, Console and Mobile versions)
+Martian Engineer
+(Desktop, Console and Mobile versions)
+Martian Officer
+(Desktop, Console and Mobile versions)
+Martian Walker
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Moss Zombie
+(Desktop, Console and Mobile versions)
+Mummy
+Mushi Ladybug
+Nailhead
+(Desktop, Console and Mobile versions)
+Nutcracker
+Nymph
+Paladin
+Pirate Captain
+Pirate Corsair
+Pirate Crossbower
+Pirate Deadeye
+Pirate Deckhand
+Possessed Armor
+Predictor
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Raincoat Zombie
+Ray Gunner
+(Desktop, Console and Mobile versions)
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rusty Armored Bones
+Salamander
+(Desktop, Console and Mobile versions)
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Scarecrow
+Scutlix
+(Desktop, Console and Mobile versions)
+Sea Snail
+Selenian
+(Desktop, Console and Mobile versions)
+Skeleton Archer
+Skeleton Commando
+Skeleton Sniper
+Skeleton
+Snow Flinx
+Spectral Elemental
+(Old-gen console and 3DS versions)
+Splinterling
+Spore Skeleton
+(Desktop, Console and Mobile versions)
+Spore Zombie
+Stargazer
+(Desktop, Console and Mobile versions)
+Storm Diver
+(Desktop, Console and Mobile versions)
+Swamp Thing
+Tactical Skeleton
+Tainted Ghoul
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+The Possessed
+(Desktop, Console and Mobile versions)
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Twinkle Popper
+(Desktop, Console and Mobile versions)
+Undead Miner
+Undead Viking
+Vampire
+Vicious Bunny
+(Desktop, Console and Mobile versions)
+Vicious Penguin
+(Desktop, Console and Mobile versions)
+Vile Ghoul
+(Desktop, Console and Mobile versions)
+Vortexian
+(Desktop, Console and Mobile versions)
+Wall Creeper
+Werewolf
+Yeti
+Zombie Elf
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Zombie
+4
+Eye of Cthulhu AI
+Alternates between trying to stay above the player and summoning
+Servants of Cthulhu
+, and charging at the player occasionally. Spins when at low health, and begins exclusively charging at the player. Always looks at player.
+Eye of Cthulhu
+5
+Flying AI
+Flies, looks at player, follows player.
+Bee
+Blood Squid
+(Desktop, Console and Mobile versions)
+Corruptor
+Crimera
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Eater of Souls
+Hornet
+Meteor Head
+Moss Hornet
+Moth
+Parrot
+Probe
+Servant of Cthulhu
+Servant of Ocram
+(Old-gen console and 3DS versions)
+6
+Worm AI
+Burrows in ground (and/or air), passes through blocks, follows player. Truffle Worm instead flees from players.
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Blood Eel
+(Desktop, Console and Mobile versions)
+Bone Serpent
+Crawltipede
+(Desktop, Console and Mobile versions)
+Devourer
+Digger
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Eater of Worlds
+Giant Worm
+Leech
+Milkyway Weaver
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Truffle Worm
+World Feeder
+Wyvern
+7
+Passive AI
+Walks semi-randomly, jumps over holes.
+As of the 1.3 update, all Town NPCs talk to each other and the player, and each Town NPC has a different weapon to defend themselves when an enemy is nearby.
+Amber Bunny
+(Desktop, Console and Mobile versions)
+Amber Squirrel
+(Desktop, Console and Mobile versions)
+Amethyst Bunny
+(Desktop, Console and Mobile versions)
+Amethyst Squirrel
+(Desktop, Console and Mobile versions)
+Angler
+Arms Dealer
+Bunny
+Clothier
+Clumsy Slime
+(Desktop, Console and Mobile versions)
+Cool Slime
+(Desktop, Console and Mobile versions)
+Cyborg
+Demolitionist
+Diamond Bunny
+(Desktop, Console and Mobile versions)
+Diamond Squirrel
+(Desktop, Console and Mobile versions)
+Diva Slime
+(Desktop, Console and Mobile versions)
+Dryad
+Duck
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Elder Slime
+(Desktop, Console and Mobile versions)
+Emerald Bunny
+(Desktop, Console and Mobile versions)
+Emerald Squirrel
+(Desktop, Console and Mobile versions)
+Explosive Bunny
+Frog
+Goblin Tinkerer
+Gold Bunny
+(Desktop, Console and Mobile versions)
+Gold Frog
+(Desktop, Console and Mobile versions)
+Gold Goldfish
+(Desktop, Console and Mobile versions)
+Gold Mouse
+(Desktop, Console and Mobile versions)
+Gold Squirrel
+(Desktop, Console and Mobile versions)
+Goldfish
+Golfer
+(Desktop, Console and Mobile versions)
+Grebe
+(Desktop, Console and Mobile versions)
+Guide
+Jungle Turtle
+(Desktop, Console and Mobile versions)
+Mc MoneyPants
+Mechanic
+Merchant
+Mouse
+Mystic Frog
+(Desktop, Console and Mobile versions)
+Mystic Slime
+(Desktop, Console and Mobile versions)
+Nerdy Slime
+(Desktop, Console and Mobile versions)
+Nurse
+Old Man
+Painter
+Party Girl
+Penguin
+Pirate
+Princess
+(Desktop, Console and Mobile versions)
+Rat
+(Desktop, Console and Mobile versions)
+Red Squirrel
+(Desktop, Console and Mobile versions)
+Ruby Bunny
+(Desktop, Console and Mobile versions)
+Ruby Squirrel
+(Desktop, Console and Mobile versions)
+Santa Claus
+Sapphire Bunny
+(Desktop, Console and Mobile versions)
+Sapphire Squirrel
+(Desktop, Console and Mobile versions)
+Scorpion
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Squire Slime
+(Desktop, Console and Mobile versions)
+Squirrel
+Steampunker
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Surly Slime
+(Desktop, Console and Mobile versions)
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Tax Collector
+(Desktop, Console and Mobile versions)
+Topaz Bunny
+(Desktop, Console and Mobile versions)
+Topaz Squirrel
+(Desktop, Console and Mobile versions)
+Town Bunny
+(Desktop, Console and Mobile versions)
+Town Cat
+(Desktop, Console and Mobile versions)
+Town Dog
+(Desktop, Console and Mobile versions)
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Truffle
+Turtle
+(Desktop, Console and Mobile versions)
+Witch Doctor
+Wizard
+Zoologist
+(Desktop, Console and Mobile versions)
+8
+Caster AI
+Casts spells at player, stays stationary, warps after three casts, warps if falling. It stops casting spells if damaged, then warps if left alone.
+Dark Caster
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Diabolist
+Fire Imp
+Goblin Sorcerer
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Necromancer
+Ragged Caster
+Rune Wizard
+Tim
+9
+Spell AI
+Travels in a direct line towards player, going through blocks. Used by casters.
+Burning Sphere
+Chaos Ball
+Solar Flare
+(Desktop, Console and Mobile versions)
+Vile Spit
+Water Sphere
+10
+Cursed Skull AI
+Tries to drift towards or around player, often stays a little bit out of reach once having touched the player.
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Giant Cursed Skull
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+11
+Head AI
+Tries to stay above player, spins and moves towards player occasionally, enrages during the daytime.
+Dungeon Guardian
+Skeletron
+12
+Skeletron Hand AI
+Follows the Skeletron head, flails, waves, and attempts to damage player.
+Skeletron
+13
+Plant AI
+Extends on a vine towards player, looks at player. Dies if not rooted to a block.
+Angry Trapper
+Clinger
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Fungi Bulb
+Giant Fungi Bulb
+Man Eater
+Snatcher
+14
+Bat AI
+Spasmodically flies towards player.
+Arch Demon
+(Old-gen console and 3DS versions)
+Cave Bat
+Demon
+Flying Snake
+Giant Bat
+Giant Flying Fox
+Harpy
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+Hellbat
+Ice Bat
+Illuminant Bat
+Jungle Bat
+Lava Bat
+Red Devil
+Slimer
+Spore Bat
+(Desktop, Console and Mobile versions)
+Vampire
+Voodoo Demon
+15
+King Slime AI
+Hops towards the player and releases
+Blue Slimes
+when damaged.
+(Desktop, Console and Mobile versions)
+Teleports to the player when the player is out of reach; releases
+Spiked Slimes
+when damaged in
+Expert Mode
+.
+King Slime
+16
+Swimming AI
+Swims back and forth and moves towards the player if they are in water, except for Goldfish, Gold Goldfish and Pupfish.
+Angler Fish
+Arapaima
+Blood Feeder
+Corrupt Goldfish
+Dolphin
+(Desktop, Console and Mobile versions)
+Gold Goldfish
+(Desktop, Console and Mobile versions)
+Goldfish
+Orca
+Piranha
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Shark
+Vicious Goldfish
+(Desktop, Console and Mobile versions)
+17
+Vulture AI
+Stands still until player gets within five blocks of AI or it is damaged. AI then acts similarly to the Flying AI.
+Raven
+Vulture
+18
+Jellyfish AI
+Floats back and forth, swims towards player in small bursts if player is in water.
+Blood Jelly
+Blue Jellyfish
+Fungo Fish
+Green Jellyfish
+Pink Jellyfish
+Squid
+19
+Antlion AI
+Looks at player, climbs overlapping blocks, shoots falling
+sand
+at nearby players.
+Albino Antlion
+(Old-gen console and 3DS versions)
+Antlion
+20
+Spike Ball AI
+Swings in a circle from a pivot point on a chain.
+Spike Ball
+21
+Blazing Wheel AI
+Moves along walls, floors and closed doors.
+Blazing Wheel
+22
+Hovering AI
+Similar to the Fighter AI, floats over the ground instead of jumping.
+Drippler
+(Desktop, Console and Mobile versions)
+Floaty Gross
+Gastropod
+Ghost
+Ice Elemental
+Ichor Sticker
+Pixie
+Poltergeist
+Reaper
+Spectral Gastropod
+(Old-gen console and 3DS versions)
+Wraith
+23
+Flying Weapon AI
+Does not adhere to gravity or tile collisions. Spins several times, then heads straight towards the player. Any damage cancels its attack and forces it to spin again.
+Crimson Axe
+Cursed Hammer
+Enchanted Sword
+Shadow Hammer
+(Old-gen console and 3DS versions)
+24
+Bird AI
+Stands still until player gets nearby, then flies away. Avoids walls and obstacles and changes direction if one is in the way.
+Bird
+Blue Jay
+Blue Macaw
+(Desktop, Console and Mobile versions)
+Cardinal
+Gold Bird
+(Desktop, Console and Mobile versions)
+Gray Cockatiel
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Scarlet Macaw
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Yellow Cockatiel
+(Desktop, Console and Mobile versions)
+25
+Mimic AI
+Stands still until player approaches or attacks, then leaps towards them with varying heights.
+Ice Mimic
+Mimic
+Present Mimic
+26
+Unicorn AI
+Slowly gains speed while moving, jumps over obstacles.
+Angry Tumbler
+(Desktop, Console and Mobile versions)
+Evolution Beast
+(Desktop, Console and Mobile versions)
+Headless Horseman
+Hellhound
+Twinkle
+(Desktop, Console and Mobile versions)
+Unicorn
+Wolf
+27
+Wall of Flesh AI
+Wall of Flesh Mouth with Wall image attached. Traverses the world horizontally. Also spawns with two Wall of Flesh Eyes which share its health.
+Wall of Flesh
+28
+Wall of Flesh Eye AI
+Bound to an entity, watches player, and shoots projectiles. The more damaged it is, the more it shoots.
+Wall of Flesh
+29
+The Hungry AI
+Similar to the Plant AI, but attached to an entity.
+The Hungry
+30
+Retinazer AI
+Alternates between attempting to stay diagonally above player while shooting projectiles slowly, and attempting to stay beside player and shooting projectiles very rapidly.
+Retinazer
+31
+Spazmatism AI
+Alternates between shooting projectiles and staying beside player, and charging toward player.
+Spazmatism
+32
+Skeletron Prime Head AI
+Same as Head AI.
+Skeletron Prime
+33
+Prime Saw AI
+Occasionally charges at the player, heads directly towards player when enraged.
+Prime Saw
+34
+Prime Vice AI
+Occasionally charges at the player, rapidly charges when enraged.
+Prime Vice
+35
+Prime Cannon AI
+Fires bombs upwards, aims directly at player when enraged.
+Prime Cannon
+36
+Prime Laser AI
+Fires projectiles at player, shoots very rapidly when enraged.
+Prime Laser
+37
+The Destroyer AI
+Similar to Worm AI except it will shoot projectiles from the body and tail and is unable to "fly" in air. It will also release
+Probes
+.
+The Destroyer
+38
+Snowman AI
+Jumps and runs towards the player, similar to Fighter AI.
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+39
+Tortoise AI
+Crawls a bit, then leaps towards player. Will indefinitely leap towards the player in water.
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Giant Tortoise
+Ice Tortoise
+Sroller
+(Desktop, Console and Mobile versions)
+40
+Spider AI
+Capable of climbing background walls as well as through platforms. Used only when crawling on a wall. Without a wall listed enemies seamlessly transform into their walking variants, which use Fighter AI.
+Black Recluse
+Blood Crawler
+Jungle Creeper
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Wall Creeper
+41
+Herpling AI
+Jumps high and attempts to land on the player. It can strafe to the sides in midair.
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Derpling
+Herpling
+42
+Lost Girl AI
+Turns into a
+Nymph
+when taking damage, when being caused to move, or when a player comes too close.
+Lost Girl
+43
+Queen Bee AI
+Alternates between attempting to stay above player while firing projectiles downwards or spawning
+bees
+, and charging back and forth very rapidly.
+Queen Bee
+44
+Flying Fish AI
+Flies straight towards player.
+Antlion Swarmer
+(Desktop, Console and Mobile versions)
+Flying Fish
+Giant Antlion Swarmer
+(Desktop, Console and Mobile versions)
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+45
+Golem Body AI
+Jumps towards player every few seconds, shoots lasers.
+Golem
+46
+Golem Head AI
+Bound to an entity.
+Golem Head
+47
+Golem Fist AI
+Flies towards player, returns when hit.
+Golem Fist
+48
+Free Golem Head AI
+Attempts to fly back and forth, shoots projectiles at player.
+Golem Head
+49
+Angry Nimbus AI
+Attempts to stay directly above the player, and fires projectiles downwards.
+Angry Nimbus
+50
+Spore AI
+Drifts downwards while following player, destroyed on contact.
+Fungi Spore
+Spore
+51
+Plantera AI
+Clings to nearby blocks, chases player, fires projectiles and spiky balls that bounce around.
+Plantera
+52
+Plantera's Hook AI
+Moves forward briefly before latching onto a block.
+Plantera's Hook
+53
+Plantera's Tentacle AI
+Acts very similar to the Plant AI, only bound to a certain entity.
+Plantera's Tentacle
+54
+Brain of Cthulhu AI
+Does not adhere to gravity or tile collisions, and teleports occasionally in first form. Once all Creepers are killed, it will begin rapidly teleporting and moving towards the player.
+Brain of Cthulhu
+55
+Creeper AI
+Circles around an entity, charging at player.
+Creeper
+56
+Dungeon Spirit AI
+Moves directly towards player, gaining momentum. Emits blue-ish particles.
+Dungeon Spirit
+57
+Mourning Wood AI
+Moves towards player, stops, and fires projectiles straight at the player.
+Everscream
+Mourning Wood
+58
+Pumpking AI
+Very similar to the Head AI. Spawns with two Pumpking Scythes.
+Pumpking
+59
+Pumpking Scythe AI
+Very similar to the Skeletron Hand AI.
+Pumpking
+60
+Ice Queen AI
+Flies around, shooting a barrage of ice-based projectiles.
+Ice Queen
+61
+Santa-NK1 AI
+Moves across the ground, stops moving, and launches many different types of projectiles.
+Santa-NK1
+62
+Elf Copter AI
+Attempts to fly around the player, shooting bullets rapidly if they are in sight.
+Elf Copter
+63
+Flocko AI
+Flies towards the player at high speed.
+Flocko
+64
+Firefly AI
+Flies slowly in any direction and occasionally glows.
+Faeling
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+65
+Butterfly AI
+Flies slowly in any direction.
+Butterfly
+Gold Butterfly
+(Desktop, Console and Mobile versions)
+Hell Butterfly
+(Desktop, Console and Mobile versions)
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+66
+Passive Worm AI
+Moves along the ground, pause for a bit, then continue moving. Will avoid walls and moves in the other direction if it has hit one.
+Buggy
+(Desktop, Console and Mobile versions)
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold Worm
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Truffle Worm
+Worm
+67
+Snail AI
+Acts similarly to the Passive Worm AI, but climbs up walls instead of moving away. It can move on ceilings, but might fall off while doing so.
+Glowing Snail
+Magma Snail
+(Desktop, Console and Mobile versions)
+Snail
+68
+Duck AI
+Swims on water and walks on land. Will fly away when a player is nearby, but only while swimming. Lands after flying for a while.
+Duck
+Grebe
+(Desktop, Console and Mobile versions)
+Mallard Duck
+Seagull
+(Desktop, Console and Mobile versions)
+69
+Duke Fishron AI
+Rams player multiple times before summoning entities. In second form, it flies in circles and summons entities.
+Duke Fishron
+70
+Detonating Bubble AI
+Flies through the air, chases player, and disappears after a period of time. Explodes and deals damage if it succeeds in reaching player.
+Detonating Bubble
+71
+Sharkron AI
+Follows an arcing path, dies when it touches a wall or player.
+Sharkron
+72
+Bubble Shield AI
+(Desktop, Console and Mobile versions)
+Created by the
+Martian Officer
+, absorbs all damage dealt to the officer.
+Bubble Shield
+(Desktop, Console and Mobile versions)
+73
+Tesla Turret AI
+(Desktop, Console and Mobile versions)
+Built by
+Martian Engineers
+on the ground.
+Tesla Turret
+(Desktop, Console and Mobile versions)
+74
+Corite AI
+(Desktop, Console and Mobile versions)
+Travels through blocks, charges at the player.
+Corite
+(Desktop, Console and Mobile versions)
+Martian Drone
+(Desktop, Console and Mobile versions)
+75
+Rider AI
+(Desktop, Console and Mobile versions)
+Has a Rider and a corresponding mount, if one is destroyed the other keeps attacking.
+Drakomire Rider
+(Desktop, Console and Mobile versions)
+Dutchman Cannon
+(Desktop, Console and Mobile versions)
+Martian Saucer Cannon
+(Desktop, Console and Mobile versions)
+Martian Saucer Turret
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Scutlix Gunner
+(Desktop, Console and Mobile versions)
+76
+Martian Saucer AI
+(Desktop, Console and Mobile versions)
+Flies around the player, fires a Death Ray straight down, can only be damaged if all four turrets have been destroyed.
+Martian Saucer
+(Desktop, Console and Mobile versions)
+77
+Moon Lord Core AI
+(Desktop, Console and Mobile versions)
+Positions behind the player, invulnerable until the Moon Lord's head and hands are defeated.
+Moon Lord's Core
+(Desktop, Console and Mobile versions)
+78
+Moon Lord Hand AI
+(Desktop, Console and Mobile versions)
+Flees to the left and right of the player, opens and closes, fires Phantasmal Spheres, Phantasmal Eyes, and Phantasmal Bolts. Spawns True Eye of Cthulhu when health is depleted.
+Moon Lord's Hand
+(Desktop, Console and Mobile versions)
+79
+Moon Lord Head AI
+(Desktop, Console and Mobile versions)
+Flies above the player, shoots a Phantasmal Deathray and then some Phantasmal Bolts, spawns True Eye of Cthulhu when defeated.
+Moon Lord
+(Desktop, Console and Mobile versions)
+80
+Martian Probe AI
+(Desktop, Console and Mobile versions)
+Floats at a constant height, turns red and files away if the player gets near it, triggers the
+Martian Madness
+event if it gets off screen.
+Martian Probe
+(Desktop, Console and Mobile versions)
+81
+True Eye of Cthulhu AI
+(Desktop, Console and Mobile versions)
+Flies around the Moon Lord, shoots Phantasmal Sphere, Phantasmal Deathray, Phantasmal Eye and Phantasmal Bolts at the player.
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+82
+Moon Leech Clot AI
+(Desktop, Console and Mobile versions)
+Travels from the player to the Moon Lord's head, heals part of the Moon Lord for 1000 HP if it reaches the mouth.
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+83
+Lunatic Devotee AI
+Never moves, causes the
+Lunatic Cultist
+to spawn when all are killed.
+Lunatic Devotee
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+84
+Lunatic Cultist AI
+(Desktop, Console and Mobile versions)
+Teleports around the player, fires shadow fireballs, ice mist, fireballs and lighting orbs. Creates duplicates of itself and summons
+Phantasm Dragons
+and
+Ancient Visions
+, triggers Lunar events when defeated.
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+85
+Star Cell/Brain Suckler AI
+(Desktop, Console and Mobile versions)
+Flies around the player, slowly floats towards them. Usually sticks to the player.
+Brain Suckler
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Star Cell
+(Desktop, Console and Mobile versions)
+86
+Ancient Vision AI
+(Desktop, Console and Mobile versions)
+Flies around the player, does not adhere to gravity or tile collisions.
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+87
+Biome Mimic AI
+(Desktop, Console and Mobile versions)
+Passive until approached by the player. Attacks by jumping, dashing rapidly, and jumping into the air and slamming down on the player, ignoring block collision. Periodically "shuts" and becomes immune to damage and reflects projectiles in Expert Mode.
+Corrupt Mimic
+(Desktop, Console and Mobile versions)
+Crimson Mimic
+(Desktop, Console and Mobile versions)
+Hallowed Mimic
+(Desktop, Console and Mobile versions)
+Jungle Mimic
+(Desktop, Console and Mobile versions)
+88
+Mothron AI
+(Desktop, Console and Mobile versions)
+Flies through blocks, lunges at the player, occasionally lays a Mothron Egg.
+Mothron
+(Desktop, Console and Mobile versions)
+89
+Mothron Egg AI
+(Desktop, Console and Mobile versions)
+Does not move, spawns
+Baby Mothrons
+after a while.
+Mothron Egg
+(Desktop, Console and Mobile versions)
+90
+Baby Mothron AI
+(Desktop, Console and Mobile versions)
+Spawns from
+Mothron Eggs
+, flies, lunges at the player.
+Baby Mothron
+(Desktop, Console and Mobile versions)
+91
+Granite Elemental AI
+(Desktop, Console and Mobile versions)
+Floats towards the player. Drops to the ground when hurt in Expert Mode.
+Granite Elemental
+(Desktop, Console and Mobile versions)
+92
+Target Dummy AI
+(Desktop, Console and Mobile versions)
+Stationary, recoils when damaged.
+Target Dummy
+(Desktop, Console and Mobile versions)
+93
+Flying Dutchman AI
+(Desktop, Console and Mobile versions)
+Floats about the player, is defeated when all 4 cannons are destroyed.
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+94
+Celestial Pillar AI
+(Desktop, Console and Mobile versions)
+Bobs up and down in place, can only be damaged when 100 of its event enemies are defeated. Triggers Moon Lord to spawn when all 4 are defeated.
+Nebula Pillar
+(Desktop, Console and Mobile versions)
+Solar Pillar
+(Desktop, Console and Mobile versions)
+Stardust Pillar
+(Desktop, Console and Mobile versions)
+Vortex Pillar
+(Desktop, Console and Mobile versions)
+95
+Mini Star Cell AI
+(Desktop, Console and Mobile versions)
+Remains stationary, eventually grows into a full sized
+Star Cell
+.
+Mini Star Cell
+(Desktop, Console and Mobile versions)
+96
+Flow Invader AI
+(Desktop, Console and Mobile versions)
+Floats around the player, summons 3 orbiting minions, fires projectiles at the player.
+Flow Invader
+(Desktop, Console and Mobile versions)
+97
+Nebula Floater AI
+(Desktop, Console and Mobile versions)
+Floats around the player, summons 3 orbiting minions, charges at the player and fires laser while teleporting.
+Nebula Floater
+(Desktop, Console and Mobile versions)
+98
+Unknown
+If the player is far, rolls quickly towards it, else approaches slowly before shooting
+Solar Flares
+.
+99
+Solar Fragment AI
+(Desktop, Console and Mobile versions)
+Spawned from the top of the
+Solar Pillar
+. Shot upward on spawn and gradually falls down to the ground, destroyed on contact with blocks or the player.
+Solar Fragment
+(Desktop, Console and Mobile versions)
+100
+Ancient Light AI
+(Desktop, Console and Mobile versions)
+Fired in spreads of five by the
+Lunatic Cultist
+.
+Ancient Light
+(Desktop, Console and Mobile versions)
+101
+Ancient Doom AI
+(Desktop, Console and Mobile versions)
+Spawned from
+Lunatic Cultist
+in
+Expert Mode
+, fires 4 projectiles in a "+" shape when defeated/summoned.
+Ancient Doom
+(Desktop, Console and Mobile versions)
+102
+Sand Elemental AI
+(Desktop, Console and Mobile versions)
+Floats around, moving towards the player, and occasionally spawns three 'sandnados'. Gets faster the more it is damaged.
+Sand Elemental
+(Desktop, Console and Mobile versions)
+103
+Sand Shark AI
+(Desktop, Console and Mobile versions)
+Hides under sand (and its variants), occasionally dashes at the player. If in water, it acts similar to Swimming AI, except it always targets the player regardless if they're in water or not.
+Bone Biter
+(Desktop, Console and Mobile versions)
+Crystal Thresher
+(Desktop, Console and Mobile versions)
+Flesh Reaver
+(Desktop, Console and Mobile versions)
+Sand Shark
+(Desktop, Console and Mobile versions)
+104
+Unknown
+An NPC with this AI immediately despawns.
+105
+Eternia Crystal AI
+(Desktop, Console and Mobile versions)
+Stays still, targeted by
+Old One's Army
+monsters, ends the Old One's Army
+event
+if health reaches 0.
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+106
+Mysterious Portal AI
+(Desktop, Console and Mobile versions)
+Spawns Etherian enemies.
+Mysterious Portal
+(Desktop, Console and Mobile versions)
+107
+Attacker AI
+(Desktop, Console and Mobile versions)
+Moves towards the
+Eternia Crystal
+to attack it, and floats through blocks if it cannot reach the crystal.
+Drakin
+(Desktop, Console and Mobile versions)
+Etherian Goblin Bomber
+(Desktop, Console and Mobile versions)
+Etherian Goblin
+(Desktop, Console and Mobile versions)
+Etherian Javelin Thrower
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+Kobold
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Wither Beast
+(Desktop, Console and Mobile versions)
+108
+Flying Attacker AI
+(Desktop, Console and Mobile versions)
+Flies above the
+Eternia Crystal
+, pauses, and then dives for it. The cycle then repeats.
+Etherian Wyvern
+(Desktop, Console and Mobile versions)
+Kobold Glider
+(Desktop, Console and Mobile versions)
+109
+Dark Mage AI
+(Desktop, Console and Mobile versions)
+Slowly moves towards the
+Eternia Crystal
+. Occasionally summons multiple Old One's Skeletons around it and heals enemies.
+Dark Mage
+(Desktop, Console and Mobile versions)
+110
+Betsy AI
+(Desktop, Console and Mobile versions)
+AI behaves similarly to the Duke Fishron AI. Shoots fireballs and rarely sweeps over the crystal with Flame Breath.
+Betsy
+(Desktop, Console and Mobile versions)
+111
+Etherian Lightning Bug AI
+(Desktop, Console and Mobile versions)
+AI behaves similarly to the Hovering AI. Shoots lightning below it repeatedly.
+Etherian Lightning Bug
+(Desktop, Console and Mobile versions)
+112
+Fairy AI
+(Desktop, Console and Mobile versions)
+Moves towards the player, floats around them if no treasure is nearby, moves towards nearby treasure if detected, then waits for the player to go near it, despawns when on top of treasure.
+Blue Fairy
+(Desktop, Console and Mobile versions)
+Green Fairy
+(Desktop, Console and Mobile versions)
+Pink Fairy
+(Desktop, Console and Mobile versions)
+113
+Windy Balloon AI
+(Desktop, Console and Mobile versions)
+Spawns attached to an entity, floats up and down along with attached entity, rapidly flies up if attached entity dies, dies if it hits a block.
+Windy Balloon
+(Desktop, Console and Mobile versions)
+114
+Dragonfly AI
+(Desktop, Console and Mobile versions)
+Flies in bursts in random directions, flies away at fast speeds if a player approaches.
+Black Dragonfly
+(Desktop, Console and Mobile versions)
+Blue Dragonfly
+(Desktop, Console and Mobile versions)
+Gold Dragonfly
+(Desktop, Console and Mobile versions)
+Green Dragonfly
+(Desktop, Console and Mobile versions)
+Orange Dragonfly
+(Desktop, Console and Mobile versions)
+Red Dragonfly
+(Desktop, Console and Mobile versions)
+Yellow Dragonfly
+(Desktop, Console and Mobile versions)
+115
+Ladybug AI
+(Desktop, Console and Mobile versions)
+Alternates between flying slowly in any direction and walking back and forth on the ground.
+Gold Ladybug
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+116
+Water Strider AI
+(Desktop, Console and Mobile versions)
+Glides on water and hops on land.
+Gold Water Strider
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+117
+Dreadnautilus AI
+(Desktop, Console and Mobile versions)
+Cycles between firing blood projectiles at the player, charging and spinning around the player, and summoning
+Blood Squids
+.
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+118
+Seahorse AI
+(Desktop, Console and Mobile versions)
+Swims in bursts in random directions.
+Gold Seahorse
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+119
+Angry Dandelion AI
+(Desktop, Console and Mobile versions)
+Does not move, shoots projectiles at nearby players, but only in the wind’s direction.
+Angry Dandelion
+(Desktop, Console and Mobile versions)
+120
+Empress of Light AI
+(Desktop, Console and Mobile versions)
+Hovers slightly above the player, cycles between several projectile attacks and charging the player. Disappears and reappears at half health, and starts cycling through attacks faster. Enrages during the daytime.
+Empress of Light
+(Desktop, Console and Mobile versions)
+121
+Queen Slime AI
+(Desktop, Console and Mobile versions)
+Cycles between performing hops, leaping towards the player to pound them, and firing Regal Gel. Grows wings at half health, and begins flying towards the player's position, firing Regal Gel and attempting to pound the player when above them. Spawns Crystal Slimes, Heavenly Slimes, and Bouncy Slimes when damaged.
+Queen Slime
+(Desktop, Console and Mobile versions)
+122
+Pirate's Curse AI
+(Desktop, Console and Mobile versions)
+Floats towards the player, passes through blocks.
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+123
+Deerclops AI
+(Desktop, Console and Mobile versions)
+Walks towards the player, jumping over gaps, summons ice spikes if the player is close to it, flings debris if otherwise, and roars occasionally. Will not despawn if the player dies until 1 in-game day passes. Periodically summons Shadow Hands in
+Expert Mode
+.
+Deerclops
+(Desktop, Console and Mobile versions)
+124
+DeerclopsLeg AI
+(Desktop, Console and Mobile versions)
+Was previously used by the unused
+DeerclopsLeg
+NPC. Would despawn instantly unless tied to an active Deerclops, where it would snap to the Deerclops' feet and bob up and down while moving. The AI code remains in the game despite the NPC having been removed.
+124
+Old Shaking Chest AI
+(Desktop, Console and Mobile versions)
+Dummy, unused. Its internal name is
+ElderSlimeChest
+but the
+Old Shaking Chest
+uses Slime AI.
+125
+Clumsy Balloon Slime AI
+(Desktop, Console and Mobile versions)
+Similar to Windy Balloon AI.
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+126
+Statue AI
+(Desktop, Console and Mobile versions)
+Statue
+(Desktop, Console and Mobile versions)
+127
+Pal AI
+(Desktop, Console and Mobile versions)
+Cattiva
+(Desktop, Console and Mobile versions)
+Foxparks
+(Desktop, Console and Mobile versions)
+n/a
+Lepus AI
+(3DS version)
+Jumps similarly to
+King Slime
+, generates entities while on the ground.
+n/a
+Ocram AI
+(Old-gen console and 3DS versions)
+Flies around, spawns minions, shoots lasers, and charges at the player.
+n/a
+Turkor the Ungrateful AI
+(3DS version)
+Body does not move; heads lunge at the player. Occasionally spawns more heads.
+Turkor the Ungrateful
+(3DS version)
+History
+[
+edit
+]
+This section lists changes to the IDs of the AI types. For changes to the behavior of NPCs of a certain AI, see the History section of those NPCs' pages.
+Desktop version
+Desktop 1.4.5.0
+: Added AI types 126–127.
+Desktop 1.4.4
+:
+Added AI type 125.
+Changed the internal name of AI type 124 from
+AI_124_DeerclopsLeg
+to
+AI_124_ElderSlimeChest
+. The old AI code is still present, but can no longer be assigned to an NPC.
+Desktop 1.4.3
+: Added AI types 123–124.
+Desktop 1.4.0.1
+: Added AI types 112–122.
+Desktop 1.3.4
+: Added AI types 104–111.
+Desktop 1.3.3
+: Added AI types 102–103.
+Desktop 1.3.0.1
+: Added AI types 72–101.
+Desktop 1.2.4
+: Added AI types 69–71.
+Desktop 1.2.3
+: Added AI types 64–68.
+Desktop 1.2.2
+: Added AI types 60–63.
+Desktop 1.2.1
+: Added AI types 57–59.
+Desktop 1.2
+: Added AI types 39–56.
+Desktop 1.1.1
+: Added AI type 38.
+Desktop 1.1
+: Added AI types 22–37.
+Desktop 1.0.6
+: Added AI types 20–21.
+Desktop 1.0.5
+: Added AI types 17–19.
+Desktop 1.0.4
+: Added AI types 14–16.
+Desktop-Release
+: Introduced AI types 0–13.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

@@ -1,0 +1,1368 @@
+Tarragon armor
+Statistics
+Type
+Armor
+–
+Set
+Defense
+102/90/79/72/84
+Set Bonus
+Reduces enemy spawn rates
+Increased heart pickup range
+Enemies have a chance to drop extra hearts on death
+Helm
+: 15% increased melee speed
+Enemies are more likely to target you
+Taking damage gives the Tarra Life buff, which grants +1.5 HP/s life regen
+Press
+Armor Set Bonus
+to cloak yourself in life energy that heavily reduces contact damage for 10 seconds
+This has a 30 second cooldown
+Visage
+: Ranged projectiles split into homing life energy and leaves on death
+Mask
+: On every 5th critical strike you will fire a leaf storm
+Magic projectiles heal you on enemy hits
+Amount healed is based on projectile damage
+Horned Helm
+: 50% increased summon damage and +3 max minions
+Summons a life aura around you that damages nearby enemies
+Helmet
+: +115 maximum stealth
+After every 50 rogue critical hits you will gain 2.5 seconds of damage immunity
+This effect has a cooldown of 25 seconds
+While under effects of a debuff you gain 10% increased rogue damage
+Grants
+Buff
+Tarra Life
+Buff duration
+2-6 seconds (when hit while wearing Helm)
+Buff tooltip
+Rapid healing
+Grants
+Buff
+Tarragon Cloak
+Buff duration
+10 seconds (Upon activation while wearing Helm)
+Buff tooltip
+50% reduced contact damage
+Grants
+Buff
+Tarragon Immunity
+Buff duration
+2.5 seconds (50th rogue critical strike while wearing Helmet)
+Buff tooltip
+You are immune
+Rarity
+Sell
+90
+(set)
+Projectile created
+Leaf
+Cooldowns used
+Tarragon Cloak Cooldown
+30 seconds (After cloak's usage)
+Tarragon Immunity Cooldown
+25 seconds (After immunity's usage)
+Tarragon armor
+is a craftable post-
+Moon Lord
+armor
+set crafted from
+Uelibloom Bars
+and
+Divine Geodes
+. If the full set is visible (whether equipped or in social slots), the player will emit faint pulses.
+It consists of the
+Tarragon Breastplate
+and
+Tarragon Leggings
+, as well as one headpiece for each class: the
+Tarragon Helm
+,
+Tarragon Visage
+,
+Tarragon Mask
+,
+Tarragon Horned Helm
+, and
+Tarragon Helmet
+. All headpieces share a general set bonus, and also provide set bonuses specific to their class.
+The full set grants the following effects while equipped (this includes the set bonus):
+With Helm
+With Visage
+With Mask
+With Horned Helm
+With Helmet
++102
+defense
++30%
+melee damage
++23% melee
+critical strike chance
++15%
+melee speed
++800
+aggro
++10%
+movement speed
+Upon taking damage, the player is given the
+Tarra Life
+buff
+, which provides +
+1.5 HP/s
+for 2-6 seconds.
+Pressing
+Armor Set Bonus
+activates the
+Tarragon Cloak
+buff, providing -50% contact damage taken for 10 seconds. This effect has a 30-second cooldown.
++90
+defense
++28%
+ranged damage
++23% ranged
+critical strike chance
++10%
+movement speed
+-56% enemy spawn rate and -44% maximum spawn count
+Ranged projectiles split into 2 homing life energies and leaf projectiles on hit, with a 1-second cooldown.
+Life energies deal 33% of the attack's damage, while leaves deal 25%.
++79
+defense
++33%
+magic damage
++23% magic
+critical strike chance
++100 maximum
+mana
+-15% mana usage
++10%
+movement speed
+-56% enemy spawn rate and -44% maximum spawn count
+On every fifth critical strike, the player fires a burst of 8 to 10 leaf projectiles, each dealing 20% of the attack's damage.
+Magic projectiles have a 50% chance to
+heal
+the player on enemy hits, with a 1.5-second cooldown.
+The amount healed is calculated by finding
+(20% - times the projectile has hit * 5%) * (current mana / max mana)
+, then multiplying it by the projectile's damage. The maximum heal amount is 10 HP.
++72
+defense
++73%
+summon damage
++3
+minion
+slots
++10%
+movement speed
+-56% enemy spawn rate and -44% maximum spawn count
+Summons a life aura around the player that damages nearby enemies
+The aura deals 120 damage per 1.33 seconds and is affected by summon damage bonuses.
+The aura does not affect enemies that do not deal contact damage.
++84
+defense
++28%
+rogue damage
++23% rogue
+critical strike chance
++115 maximum
+stealth
++15%
+movement speed
+-56% enemy spawn rate and -44% maximum spawn count
+On every 50th rogue critical strike, the player is given the
+Tarragon Immunity
+buff, providing complete invincibility for 2.5 seconds. This effect has a 25-second cooldown.
+The player gains +10% rogue damage for each of the following
+debuffs
+being inflicted on them:
+Absorber Affliction
+Acid Venom
+Armor Crunch
+Astral Infection
+Auric Rebuke
+Betsy's Curse
+Blackout
+Bleeding
+Brain Rot
+Brimstone Flames
+Broken Armor
+Burning
+Burning Blood
+Chilled
+Confused
+Crumbling
+Crush Depth
+Cursed
+Cursed Inferno
+Darkness
+Daybroken
+Dazed
+Distorted
+Dragonfire
+Electrified
+Elemental Mix
+Eutrophication
+Extreme Gravity
+Feral Bite
+Fish Alert
+Frozen
+Frozen Lungs
+Frostburn
+Glacial State
+God Slayer Inferno
+Hadopelagic Pressure
+Heavy Bleeding
+Holy Flames
+Holy Inferno
+Icarus' Folly
+Ichor
+Irradiated
+Laceration
+Mana Burn
+Marked for Death
+Miracle Blight
+Nightwither
+Noseless Popo
+On Fire!
+Oozed
+Plague
+Poisoned
+Riptide
+Searing Lava
+Shadowflame
+Silenced
+Slow
+Static Discharge
+Stoned
+Sulphuric Poisoning
+Suffocation
+Vaporfied
+Vermillion Flux
+Voidfrost
+Vulnerability Hex
+Weak
+Weak Brimstone Flames
+Webbed
+Whispering Death
+Withered
+Withered Armor
+Withered Weapon
++10%
+damage reduction
++40 maximum
+health
++
+1.5 HP/s
+Heartreach Potion
+effect, providing increased heart pickup range
+Enemies have a chance to drop extra hearts upon death
+Set
+[
+edit
+]
+Tarragon Breastplate
+Statistics
+Type
+Armor
+–
+Crafting material
+Defense
+37
+Body slot
+Shirt
+Tooltip
+10% increased damage and 5% increased critical strike chance
++1.5 HP/s life regen and +40 max life
+Sell
+30
+Research
+1 required
+Tarragon Leggings
+Statistics
+Type
+Armor
+–
+Crafting material
+Defense
+32
+Body slot
+Pants
+Tooltip
+10% increased movement speed
+8% increased damage and critical strike chance
+Sell
+30
+Research
+1 required
+Helmet variants
+[
+edit
+]
+Tarragon Helm
+Statistics
+Type
+Armor
+–
+Crafting material
+Defense
+33
+Body slot
+Helmet
+Tooltip
+12% increased melee damage and 10% increased melee critical strike chance
+10% increased damage reduction
+Sell
+30
+Research
+1 required
+Tarragon Visage
+Statistics
+Type
+Armor
+–
+Crafting material
+Defense
+21
+Body slot
+Helmet
+Tooltip
+10% increased ranged damage and critical strike chance
+10% increased damage reduction
+Sell
+30
+Research
+1 required
+Tarragon Mask
+Statistics
+Type
+Armor
+–
+Crafting material
+Defense
+10
+Body slot
+Helmet
+Tooltip
+15% increased magic damage and 10% increased magic critical strike chance
+10% increased damage reduction, +100 max mana, and 15% reduced mana usage
+Sell
+30
+Research
+1 required
+Tarragon Horned Helm
+Statistics
+Type
+Armor
+–
+Crafting material
+Defense
+3
+Body slot
+Helmet
+Tooltip
+10% increased damage reduction and 5% increased summon damage
+Sell
+30
+Research
+1 required
+Tarragon Helmet
+Statistics
+Type
+Armor
+–
+Crafting material
+Defense
+15
+Body slot
+Helmet
+Tooltip
+10% increased rogue damage and critical strike chance
+10% increased damage reduction and 5% increased movement speed
+Sell
+30
+Research
+1 required
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Uelibloom Bar
+15
+Divine Geode
+18
+Result
+Tarragon Breastplate
+1
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Uelibloom Bar
+7
+Divine Geode
+6
+Result
+Tarragon Helm
+1
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Uelibloom Bar
+7
+Divine Geode
+6
+Result
+Tarragon Helmet
+1
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Uelibloom Bar
+7
+Divine Geode
+6
+Result
+Tarragon Horned Helm
+1
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Uelibloom Bar
+11
+Divine Geode
+12
+Result
+Tarragon Leggings
+1
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Uelibloom Bar
+7
+Divine Geode
+6
+Result
+Tarragon Mask
+1
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Uelibloom Bar
+7
+Divine Geode
+6
+Result
+Tarragon Visage
+1
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Auric Tesla Body Armor
+Silva Armor
+or
+God Slayer Chestplate
+Bloodflare Body Armor
+Tarragon Breastplate
+Auric Bar
+(18)
+Cosmic Anvil
+Auric Tesla Cuisses
+Silva Leggings
+or
+God Slayer Leggings
+Bloodflare Cuisses
+Tarragon Leggings
+Flying Carpet
+Auric Bar
+(15)
+Auric Tesla Hooded Facemask
+God Slayer Helmet
+Bloodflare Horned Helm
+Tarragon Visage
+Auric Bar
+(12)
+Auric Tesla Plumed Helm
+God Slayer Mask
+Bloodflare Imp Mask
+Tarragon Helmet
+Auric Bar
+(12)
+Auric Tesla Royal Helm
+God Slayer Horned Greathelm
+Bloodflare Ram Mask
+Tarragon Helm
+Auric Bar
+(12)
+Auric Tesla Space Helmet
+Silva Horned Hood
+Bloodflare Wyvern Helm
+Tarragon Horned Helm
+Auric Bar
+(12)
+Auric Tesla Wire-Hemmed Visage
+Silva Masked Cap
+Bloodflare Hydra Hood
+Tarragon Mask
+Auric Bar
+(12)
+total: 7 row(s)
+Notes
+[
+edit
+]
+The reduced enemy spawn rates do not stack with the
+Calming Potion
+.
+Trivia
+[
+edit
+]
+Tarragon
+, also known as estragon, is a species of perennial herb in the sunflower family.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Buffed Tarragon Helm's defense from 33 to 40, Tarragon Visage's defense from 21 to 28, Tarragon Mask's defense from 10 to 16, Tarragon Horned Helm's defense from 3 to 10, and Tarragon Helmet's defense from 15 to 24.
+All helmets no longer grant 10% damage reduction.
+Nerfed Tarragon Helm's melee damage boost from 12% to 10% and melee critical strike chance boost from 10% to 5%, but it now grants 15% melee speed.
+Nerfed Tarragon Visage's ranged critical strike chance boost from 10% to 7%, but it now grants 25% ammo cost reduction.
+Tarragon Mask's mana cost reduction is now additive instead of multiplicative.
+Buffed Tarragon Horned Helm's summon damage boost from 5% to 25%, and it now grants 1 minion slot.
+Nerfed Tarragon Helmet's rogue critical strike chance boost from 10% to 7%.
+Nerfed Tarragon Breastplate's defense from 37 to 36, and Tarragon Leggings' defense from 32 to 24.
+Buffed Tarragon Breastplate's damage boost from 10% to 12%, critical strike chance boost from 5% to 8%, and life regeneration boost from 1.5 HP/s to 2 HP/s. It now grants 10% damage reduction instead of 40 max health.
+Non-melee set bonuses no longer reduce enemy spawn rates.
+Melee set bonus no longer grants 15% melee speed. Increased Tarra Life buff duration from 2 seconds to 5. Tarragon Cloak ability damage reduction is now multiplicative, but applies after defense instead of before.
+Ranged set bonus leaf projectiles now have a damage softcap of 150, and life energies now have a damage softcap of 200.
+Magic set bonus no longer spawns lifestealing orbs when hitting enemies.
+Nerfed summoner set bonus summon damage boost from 50% to 30%, and minion slot boost from 3 to 2.
+Decreased rogue set bonus Tarragon Immunity cooldown from 30 seconds to 25.
+Now requires a Hardmode Anvil to craft instead of an Ancient Manipulator.
+Resprited Tarra Life.
+2.0.4.006
+: Fixed Tarragon Helm stating an incorrect melee critical strike chance boost in its tooltip.
+2.0.4.003
+: Melee set bonus now clarifies Tarra Life's life regeneration.
+2.0.4.001
+:
+Buffed all headpieces' damage reduction boosts from 5% to 10%.
+Buffed Tarragon Helm's melee damage boost from 10% to 12%, and melee critical strike chance boost from 5% to 10%.
+Nerfed Tarragon Mask's magic damage boost from 20% to 15%.
+Buffed Tarragon Breastplate's life regeneration boost from 2 to 3.
+Melee set bonus now always gives the Tarra Life buff when hit, instead of having a 25% chance.
+Decreased how much the magic set bonus affects the lifesteal cooldown.
+Summon set bonus tarragon aura can now hit enemies with 0 contact damage.
+Ranged set bonus life energies now home towards the closest enemy instead of the earliest enemy in the NPC array.
+Increased sell price of all pieces from
+24
+to
+30
+.
+2.0.3.005
+: Added new visuals effects for Tarra Life.
+2.0.3.003
+: Fixed rogue set bonus having an outdated tooltip.
+2.0.3.001
+:
+All helmets no longer grant lava immunity or allow the player to ignore water physics.
+Removed flavor tooltips from Tarragon Helm, Tarragon Breastplate, and Tarragon Leggings.
+Fixed summon set bonus aura causing Profaned Soul Crystal to not drop.
+2.0.1.002
+:
+Increased Tarragon Helm, Tarragon Helmet, Tarragon Horned Helm, Tarragon Mask, and Tarragon Visage sell price from
+10
+to
+24
+.
+Increased Tarragon Breastplate sell price from
+8
+to
+24
+.
+Increased Tarragon Leggings sell price from
+6
+to
+24
+.
+1.5.1.001
+:
+Nerfed Tarragon Helmet movement speed boost from 12% to 5%.
+Buffed Tarragon Leggings damage and critical strike chance boosts from 6% to 8%, but nerfed movement speed boost from 15% to 10%.
+Removed Tarragon Cloak Cooldown and Tarragon Immunity Cooldown debuffs; they now appear on the cooldown rack.
+1.5.0.001
+:
+Tarragon Helm now increases aggro by 800.
+Tarragon Horned Helm's minion slot boost has been moved to the set bonus.
+Nerfed Tarragon Leggings movement speed boost from 20% and 35% below half health to 15% at all times.
+Tarragon Visage set bonus no longer creates an explosion upon a ranged critical hit. Bonus leaf projectiles now always spawn instead of having a 25%-33% chance to spawn; this effect now has a 1 second cooldown. Decreased how many leaves can be spawned at once from 5 to 2.
+Buffed Tarragon Mask magic damage boost from 10% to 20%.
+Nerfed Tarragon Horned Helm life aura damage from 150 to 120.
+Nerfed Tarragon Helmet set bonus Tarragon Immunity buff duration from 5 seconds to 3.
+1.4.5.003
+:
+Mask set bonus leaves now have a soft damage cap of 50.
+Visage set bonus leaves now have a soft damage cap of 60.
+1.4.5.001
+: All Tarragon helmets no longer grant immunity to Chilled, Cursed, Cursed Inferno, or On Fire!.
+1.4.3.002
+:
+Now increases max stealth by 115 instead of 130.
+Moved Tarragon Helm and Tarragon Leggings' flavor texts to the first lines of tooltips.
+Tarragon Helm, Helmet, Horned Helm, Mask, and Visage now have tooltips stating they provide heat immunity in Death Mode.
+Fixed summoner armor's aura not functioning properly.
+1.4.3.001
+: Ranged set bonus now only spawns energy projectiles when hitting an enemy and now has a maximum count of 20.
+1.4.2.108
+: Rogue set bonus now explains how to use stealth strikes in its tooltip.
+1.4.2.107
+: Resprited all pieces. Previous sprites were
+1.4.2.105
+:
+Summoner armor changes:
+Now provides 1 minion slot at all times instead of 2 minion slots but only at full health.
+Buffed summon damage boost from 50% to 55%.
+No longer provides 10% increased summon damage while at full health.
+Fixed a bug where ranged armor would spawn energy particles in the wrong place.
+1.4.2.102
+:
+Tarragon Helmet now provides a 12% movement speed boost.
+Tarragon Mask now reduces mana cost by 15%.
+Melee set bonus Tarra Life buff now always lasts 2 seconds instead of 1.5-2.98 seconds.
+1.4.2.101
+: Tarragon Mask now increases max mana by 100 instead of the Tarragon Breastplate increasing it by 40.
+1.4.2.002
+: Reworded a line in melee set bonus tooltip, and nerfed Tarra Life's life regeneration boost from 10 to 3.
+1.4.2.001
+:
+All helmets' lava immunities are now temporary.
+Enemies with below 100 max health no longer drop Hearts.
+Rogue set bonus now increases the time interval required for Rage to increase.
+Magic set bonus healing effect no longer triggers on enemies with the canGhostHeal tag disabled, and reduced the potency of its lifesteal by 25%.
+Ranged set bonus energy projectiles now have a damage cap of 65.
+1.4.1.001
+:
+Updated Tarragon Helmet's tooltip to reflect throwing being reworked into rogue.
+Hearts can now drop from bosses that deal no contact damage, however they can no longer drop from enemies that deal less than 6 contact damage.
+Summoner set bonus no longer emits light.
+Moved Tarragon Horned Helm's summon damage boost to its set bonus, buffed it from 10% to 50%, and reworded its description to say it boosts "minion damage" instead of "summon damage".
+Nerfed Tarragon Breastplate's life regeneration boost from 3 to 2.
+Nerfed Tarragon Leggings' damage and critical strike chance boosts from 10% to 6%.
+1.4.0.001
+:
+Changed the line "Enemies are less likely to target you" in all of Tarragon armor's set bonuses aside from melee to "Reduces enemy spawn rates".
+Reworked Tarragon armor's ranged set bonus:
+No longer grants the player small damage boosts on critical strikes.
+Critical strikes now cause explosions of leaves.
+Nerfed Tarragon armor's summoner bonus' area of effect extra damage by 33%.
+1.3.4.001
+:
+Ranged Tarragon armor's critical strike chance induced damage boosts now cap at 15%.
+Magic Tarragon armor's set bonus healing now has a cooldown of 1.5 seconds instead of having a 50% chance to activate on projectile hits and now heals the player for 2% of their health instead of 1%.
+Fixed some sheeting errors with Tarragon Helmet, Tarragon Horned Helm, Tarragon Mask, and Tarragon Visage.
+1.3.3.011
+:
+Nerfed summoner Tarragon armor's damaging aura's damage from 1500 to 300.
+Fixed Tarra Life's cooldown resetting when taking off the armor.
+1.3.3.002
+: Ranged Tarragon armor's set bonus projectiles now deal 33% damage instead of 20%.
+1.3.3.001
+:
+Introduced Tarragon Helmet, Tarragon Horned Helm, Tarragon Mask, and Tarragon Visage.
+Melee Tarragon armor now has a cloaking ability bound to a hotkey which reduces contact damage for 10 seconds and has a 30 second cooldown.
+Buffed Tarragon Helm's defense from 25 to 33.
+Buffed Tarragon Leggings' defense from 23 to 32.
+Tarragon Helm now only provides melee boosts instead of boosts to all classes.
+Boosts to damage and critical strike chance have been moved to each respective class' helmet instead of its set bonus.
+Increased chance to be granted Tarra Life from 20% to 25% and made it exclusive to melee Tarragon armor.
+1.3.2.001
+:
+Nerfed Tarragon Helm's defense from 30 to 25.
+Nerfed Tarragon Breastplate's defense from 42 to 37, and max health and mana boosts from 100 to 40.
+Nerfed Tarragon Leggings' defense from 26 to 23.
+Tarragon Helm now uses 6 Divine Geodes in its recipe.
+Tarragon Breastplate now uses 18 Divine Geodes in its recipe.
+Tarragon Leggings now use 12 Divine Geodes in their recipe.
+1.2.4.204
+:
+Set bonus no longer provides increased stats as the player's health lowers.
+Buffed Helm's defense from 27 to 30.
+Helm now provides a 10% damage and critical strike chance boost.
+Buffed Breastplate's defense from 30 to 42, but nerfed critical strike chance boost from 10% to 5%.
+Leggings now provide a 10% damage and critical strike chance boost.
+1.2.2.001
+:
+Life regeneration now activates at a 20% chance when getting hit instead of when hitting enemies.
+Resprited. Previous sprites were
+1.2.0.004
+: Nerfed Tarragon Breastplate max health boost from 150 to 100.
+1.1.7.921
+: Now requires an Ancient Manipulator to craft instead of a Hardmode Anvil.
+1.1.7.901
+: Set bonus now activates at different health values.
+1.1.7.862
+: Tarragon Helm now provides 3 minion slots.
+1.1.7.854
+: Tarragon Breastplate now increases the wearer's max health and mana by 150 and 100 respectively, and its tooltip now states that it grants extra life regeneration.
+1.1.7.851
+:
+Buffed Tarragon Helm defense from 17 to 27, but it no longer provides 100 extra health.
+Tarragon Helm's tooltip now mentions that it makes the wearer immune to lava and several debuffs.
+Buffed Tarragon Breastplate defense from 27 to 30.
+Buffed Tarragon Leggings defense from 8 to 26.
+All pieces now use the
+rarity instead of
+.
+Nerfed set bonus defense boosts as health lowers from intervals of 7 each to 4 each.
+Nerfed set bonus damage reduction boost when below 50% health from 5% to 2.5%, and when below 25% health from 7.5% to 5%.
+1.1.7.61
+:
+Buffed Tarragon Helmet defense from 12 to 17.
+Buffed Tarragon Breastplate defense from 20 to 27.
+Buffed Tarragon Leggings defense from 18 to 22, and removed the word "speed" from the line "greater speed boost if health is lower" in its tooltip.
+Heart gores now last shorter.
+1.1.6.13
+: Resprited. Previous sprites were
+1.1.5.08
+:
+Simplified Tarragon Breastplate's tooltip to say "10% increased damage and crit chance" instead of "10% increased damage and 10% increased crit chance".
+Now requires a Hardmode Anvil to craft instead of a Particle Accelerator.
+1.1.5
+:
+Set bonus Heartreach and Calm buffs are now active at all times.
+Replaced its regeneration boost with the
+Tarra Life
+buff which activates on enemy hits.
+1.1.4.44
+:
+Nerfed Tarragon Leggings movement speed boost from 25% to 20%.
+Nerfed set bonus defense and damage reduction boosts when below 75% health from 10 and 5% to 7 and 2.5%, defense boost when below 50% health from 20 to 14, and defense and damage reduction boosts when below 25% health from 30 and 15% to 21 and 10%.
+1.1.4.43
+: Nerfed set bonus defense boost from 10 to 7.
+1.1.4.42
+: Fixed a sheeting error on Tarragon Helm.
+1.1
+:
+Tarragon Helm's tooltip now mentions that the armor grants the player an additional 100 health.
+Tarragon Breastplate's tooltip now mentions that it increases the player's melee, ranged, and magic damage and critical strike chances by 10%.
+Tarragon Leggings' tooltip now says "25% increased movement speed" instead of "Provides multiple movement stat boosts".
+1.0
+: Introduced.
+v
+·
+d
+·
+e
+Uelibloom
+Ore
+•
+Bar
+Brick
+•
+Brick Wall
+•
+Furniture
+•
+Blossom Pickaxe
+•
+Early Bloom Rod
+Lifehunt Scythe
+•
+Nettlevine Greatbow
+•
+Biofusillade
+•
+Virid Vanguard
+•
+Tarragon Throwing Dart
+Tarragon armor
+•
+Tarragon Wings
+•
+Badge of Bravery
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

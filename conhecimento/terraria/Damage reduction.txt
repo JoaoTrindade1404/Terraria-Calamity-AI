@@ -1,0 +1,329 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Damage reduction
+.
+Damage reduction
+is a hidden player statistic that decreases damage taken from non-player sources (i.e. it has no effect on
+PvP
+damage
+[
+1
+]
+). All boosts (except
+Warmth Potion
+) affect damage taken
+after
+defense
+.
+Contents
+1
+Boosts
+1.1
+Buffs
+1.2
+Items
+2
+Notes
+3
+Maximum damage reduction
+4
+References
+Boosts
+[
+edit
+]
+Buffs
+[
+edit
+]
+Buff
+Damage reduction bonus
+Solar Blaze
+20%
+Beetle Endurance
+15% / 30% / 45%
+Paladin's Shield
+25%
+(only active when the wearer is above 25% health)
+Endurance
+10%
+Ice Barrier
+25%
+(when below 50% health)
+Warmth
+30%
+(reduces damage only from cold-themed enemies)
+Items
+[
+edit
+]
+Item
+Damage reduction bonus
+Chlorophyte armor
+(with Mask)
+5%
+Turtle armor
+15%
+Solar Flare armor
+12%
+Worm Scarf
+17%
+Notes
+[
+edit
+]
+The Solar Blaze, Beetle Endurance, Warmth, and Paladin's Shield buffs calculate damage multiplicative with each other, while all other effects calculate additive. So firstly the raw damage is decreased by the
+banner
+'s effect (25% /
+50%
+reduction) and Warmth Potion (30% reduction from cold sources), then the remaining damage is reduced by defense (50% /
+75%
+/
+100%
+), the remaining damage is then reduced by all additive damage reduction, then by Beetle and Solar Flare armor's buff, and finally by Paladin's Shield. (Also, each step will round down the damage value, but the value cannot be less than 1.)
+[
+2
+]
+For example, in a
+Master
+world, a cold-themed enemy somehow will deal 2000 damage to a player, the player wears a full set of Solar Flare armor (with its buff), a Worm Scarf, a Frozen Turtle Shell (with its buff on), with buff of Endurance, Warmth, a banner of that enemy, a teammate with Paladin's Shield and 140 defense.
+The banner reduces the damage by half to 1000.
+The Warmth buff reduces it by 30% to 700.
+The defense reduces it by 140 to 560.
+The Worm Scarf (17%), Endurance (10%), Solar Flare armor (12%) and Frozen Turtle Shell (25%) reduce damage additively, so they reduce it by 64% to 201.6, rounded down to 201.
+Solar Flare armor's buff reduces it by 20% to 160.8, rounded down to 160.
+A teammate's Paladin's Shield reduces it by 25%, so the player will take 120 damage.
+The teammate will take 40 damage, and it will be further reduced by that player's status (banner and Warmth will not take effect, though).
+Maximum damage reduction
+[
+edit
+]
+The highest damage reduction possible is 73.6% (or 81.52% against cold-themed enemies), using the following setup:
+Armor (multiplicative)
+Beetle armor
+with shell – 45% reduction
+Warmth Potion
+– 30% reduction against cold-themed enemies
+Accessories and potions (additive)
+Frozen Turtle Shell
+– 25% reduction
+Worm Scarf
+– 17% reduction
+Endurance Potion
+– 10% reduction
+If
+Paladin's Shield
+buff is on, it can reduce additional 25% damage after defense.
+Therefore, the maximum damage reduction is:
+(1 - 0.45) × (1 - (0.25 + 0.17 + 0.1)) = 0.264 = 26.4% damage taken = 73.6%
+The maximum damage reduction against cold-themed enemies is:
+(1 - 0.45) × (1 - 0.3) × (1 - (0.25 + 0.17 + 0.1)) = 0.1848 = 18.48% damage taken = 81.52%
+(note that the Warmth Potion is calculated
+before
+defense).
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Hurt()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.0.5
+source code, method
+Hurt()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

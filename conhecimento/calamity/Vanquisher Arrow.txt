@@ -1,0 +1,732 @@
+Vanquisher Arrow
+Statistics
+Type
+Ammunition
+Damage
+16
+Ranged
+Knockback
+3.5
+(Weak)
+Velocity
+0.1
+Velocity Multiplier
+9x
+Tooltip
+Powerful arrows forged with cosmic steel
+Pierces through tiles and homes in on enemies
+Inflicts
+Debuff
+God Slayer Inferno
+100% chance
+Debuff duration
+3 seconds
+Debuff tooltip
+Your flesh is burning off
+Rarity
+Sell
+28
+Research
+99 required
+Sounds
+Void Slash
+Vanquisher Arrows
+are craftable post-
+Moon Lord
+arrows
+. They appear as pink or magenta colors, can pass through tiles and aggressively seek the closest target within 4 tiles of range, inflicting the
+God Slayer Inferno
+debuff
+. They can pierce once, dealing 40% on the initial hit and full damage on the second hit. Upon expiring, they spawn void slash effects which are purely visual.
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Cosmilite Bar
+1
+Result
+Vanquisher Arrow
+999
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed damage from 30 to 16.
+Increased the arrow's homing speed, but the first hit now deals 40% base damage instead of 85%.
+Optimized visual effects to reduce lag.
+2.0.4.001
+:
+Reworked:
+Buffed damage from 24 to 30, and arrows now have 8 extra updates instead of 1.
+No longer spawns split arrows as it travels that home in on enemies.
+Arrows now pierce once, dealing 85% base damage, and gain homing when they pass close enough to an enemy. It additionally spawns slashes on death that deal 100% base damage.
+Resprited. Previous sprite was
+1.5.1.001
+: Decreased sell price from
+4
+50
+to
+28
+.
+1.5.0.001
+:
+Nerfed damage from 33 to 22.
+Increased the cooldown for arrow splits by 50%.
+No longer uses Nightmare Fuel or Endothermic Energy in its recipe, and now yields 999 instead of 333.
+Now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+1.4.5.002
+: Decreased the overall amount of secondary arrows that spawn.
+1.4.4.002
+: Recipe now yields 333 instead of 250.
+1.4.3.001
+: Split arrow now functions in PvP.
+1.4.2.105
+:
+Now has glowmasks.
+Resprited. Previous sprite was
+1.4.2.104
+:
+Now uses 1 Nightmare Fuel or Endothermic Energy in its recipe.
+Split arrows now deal 100% main arrow damage instead of 70%.
+1.4.2.102
+: Decreased God Slayer Inferno duration from split arrows from 8.33 seconds to 5.
+1.4.1.001
+:
+Split arrows now deal 70% main arrow damage instead of 100%.
+Fixed main and split projectiles not being internally counted as arrows.
+1.2.4.204
+: Buffed damage from 18 to 33.
+1.2.4.001
+: Nerfed damage from 32 to 18.
+1.2.3.008
+:
+Buffed damage from 24 to 32.
+Now passes through tiles and spawns homing arrows instead of having one arrow that does both.
+1.2.1.007
+: Resprited. Previous sprite was
+1.2.1.004
+:
+Nerfed damage from 30 to 24.
+No longer produces dust during flight, and produces less dust on death.
+1.2.0.001
+: Now splits half as often.
+1.1.7.901
+: Now requires a Draedon's Forge to craft instead of an Ancient Manipulator.
+1.1.7.855
+: Now grants local immunity frames instead of global immunity frames when hitting enemies.
+1.1.7.701
+: Now uses the
+rarity instead of
+.
+1.1.7.5
+: Now requires an Ancient Manipulator to craft instead of a Hardmode Anvil.
+1.1.7.2
+: Introduced.
+v
+·
+d
+·
+e
+Cosmilite
+Bar
+Brick
+•
+Brick Wall
+•
+Living God Slayer Fire Block
+•
+Furniture
+•
+Monoliths
+God Slayer Slug
+•
+Vanquisher Arrow
+•
+The Devourer of Cods
+Cosmic Shiv
+•
+Stream Gouge
+•
+Essence Flayer
+•
+Galaxy Smasher
+•
+Scourge of the Cosmos
+•
+Cleansing Blaze
+•
+Soul Piercer
+•
+Cosmic Viper Engine
+•
+Executioner's Blade
+•
+Gods' Paranoia
+God Slayer armor
+•
+Asgardian Aegis
+•
+Dimensional Soul Artifact
+•
+Void Striders
+•
+The Cart of Gods
+Dye
+•
+Pink Cosmic Flame Dye
+•
+Blue Cosmic Flame Dye
+•
+Swirling Cosmic Flame Dye
+v
+·
+d
+·
+e
+Consumables:
+Potions
+(
+Buff Potions
+) •
+Ammunition
+•
+Materials
+(
+Drops
+•
+Ores
+•
+Bars
+) •
+Miscellaneous
+Potions
+Recovery Potions
+Aureus Cell
+•
+Bloodfin
+•
+Hadal Stew
+•
+Omega Healing
+•
+Supreme Healing
+•
+Supreme Mana
+Food
+Baguette
+•
+Barberry
+•
+Blasphemous Donut
+•
+Cometfruit
+•
+Delicious Meat
+•
+Hadal Stew
+•
+Jackfruit
+•
+Lava Chicken Broth
+•
+Lotus
+•
+Mangosteen
+•
+Salak
+•
+Shroom Bowl
+Alcohols
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fireball
+•
+Grape Beer
+•
+Manhattan
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Purple Haze
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Permanent Power-ups
+Health
+Miracle Fruit
+•
+Sacred Strawberry
+•
+Sanguine Tangerine
+•
+Tainted Cloudberry
+Mana
+Comet Shard
+•
+Enchanted Starfish
+•
+Ethereal Core
+•
+Phantom Heart
+Rage Meter
+Infernal Blood
+•
+Mushroom Plasma Root
+•
+Red Lightning Container
+Adrenaline Meter
+Ectoheart
+•
+Electrolyte Gel Pack
+•
+Starlight Fuel Cell
+Other
+Celestial Onion
+Other
+Hair Dyes
+•
+Odd Mushroom
+Buff Potions
+Offense
+Aureus Cell
+•
+Photosynthesis
+•
+Shadow
+Flasks
+Flask of Brimstone
+•
+Flask of Crumbling
+•
+Flask of Holy Flames
+Detection and Vision
+Anechoic Coating
+•
+Potion of Omniscience
+Movement
+Bounding
+•
+Calcium
+•
+Gravity Normalizer
+•
+Soaring
+Other
+Astral Injection
+•
+Ceaseless Hunger
+•
+Sulphurskin
+•
+Zen
+•
+Zerg
+Ammunition
+Arrows
+Bloodfire
+•
+Cinder
+•
+Elysian
+•
+Icicle
+•
+Sprouting
+•
+Vanquisher
+•
+Verium Bolt
+Bullets
+Bloodfire
+•
+Bubonic Round
+•
+Dryad's Tear
+•
+Flash Round
+•
+God Slayer Slug
+•
+Hailstorm
+•
+Hallow-Point Round
+•
+Holy Fire
+•
+Hyperius
+•
+Marksman Round
+•
+Mortar Round
+•
+Rubber Mortar Round
+Miscellaneous
+Astral Solution
+•
+Blood Rune
+Materials
+Crafted
+Anodized Wulfrum Metal
+•
+Ascendant Spirit Essence
+•
+Bloodstone Core
+•
+Core of Calamity
+•
+Galactica Singularity
+•
+Lab Seeking Mechanism
+•
+Miracle Matter
+•
+Sea Remains
+•
+Unholy Core
+Fished
+Aldebaran Alewife
+•
+Coastal Demonfish
+•
+Crag Bullhead
+•
+Prismatic Guppy
+•
+Procyonid Prawn
+•
+Shadowfish
+•
+Sunken Sailfish
+•
+Twinkling Pollox
+Found
+Dubious Plating
+•
+Mysterious Circuitry
+•
+Prototype Plasma Drive Core
+•
+Suspicious Scrap
+Drops
+Pre-Hardmode
+Ancient Bone Dust
+•
+Blighted Gel
+•
+Blood Orb
+•
+Energy Core
+•
+Pearl Shard
+•
+Prism Shard
+•
+Purified Gel
+•
+Stormlion Mandible
+•
+Sulphuric Scale
+•
+Wulfrum Metal Scrap
+Hardmode
+Ashes of Calamity
+•
+Aureus Cell
+•
+Corroded Fossil
+•
+Depth Cells
+•
+Essence of Eleum
+•
+Essence of Havoc
+•
+Essence of Sunlight
+•
+Grand Scale
+•
+Infected Armor Plating
+•
+Living Shard
+•
+Lumenyl
+•
+Meld Blob
+•
+Mollusk Husk
+•
+Plague Cell Canister
+•
+Solar Veil
+•
+Starblight Soot
+•
+Titan Heart
+Post-
+Moon Lord
+Armored Shell
+•
+Ashes of Annihilation
+•
+Bloodstone
+•
+Dark Plasma
+•
+Darksun Fragment
+•
+Divine Geode
+•
+Effulgent Feather
+•
+Endothermic Energy
+•
+Exo Prism
+•
+Nightmare Fuel
+•
+Necroplasm
+•
+Reaper Tooth
+•
+Ruinous Soul
+•
+Twisting Nether
+•
+Unholy Essence
+•
+Yharon Soul Fragment
+Ores and Bars
+Pre-Hardmode
+Ores
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Bars
+Aerialite Bar
+Hardmode
+Ores
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Bars
+Astral Bar
+•
+Cryonic Bar
+•
+Life Alloy
+•
+Meld Construct
+•
+Perennial Bar
+•
+Scoria Bar
+Post-
+Moon Lord
+Ores
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Bars
+Auric Bar
+•
+Cosmilite Bar
+•
+Miracle Matter
+•
+Shadowspec Bar
+•
+Uelibloom Bar
+Miscellaneous
+Summoning
+Boss
+Abombination
+•
+Ashes of Calamity
+•
+Astral Chunk
+•
+Blessed Phoenix Egg
+•
+Bloody Worm Food
+•
+Ceremonial Urn
+•
+Charred Idol
+•
+Cosmic Worm
+•
+Cryo Key
+•
+Death Whistle
+•
+Decapodita Sprout
+•
+Desert Medallion
+•
+Eidolon Tablet
+•
+Exotic Pheromones
+•
+Eye of Desolation
+•
+Mark of Providence
+•
+Naiad's Warhorn
+•
+Necroplasmic Beacon
+•
+NO
+•
+Overloaded Sludge
+•
+Portabulb
+•
+Profaned Core
+•
+Profaned Shard
+•
+Sandstorm's Core
+•
+Seafood
+•
+Starcore
+•
+Teratoma
+•
+Titan Heart
+Event
+Arid Artifact
+•
+Caustic Tear
+•
+Martian Distress Remote
+•
+Terminus
+•
+Torrential Tear
+Other
+Super Dummy
+Grab bags
+Abyssal Treasure
+•
+Crates
+(
+Astral
+•
+Brimstone
+•
+Eutrophic
+•
+Hydrothermal
+•
+Monolith
+•
+Prism
+•
+Slag
+•
+Sulphurous
+) •
+Fish of Flight
+•
+Fleshy Geode
+•
+Glimmering Gemfish
+•
+Gorecodile
+•
+Necromantic Geode
+•
+Starter Bag
+•
+Stuffed Fish
+•
+Sulphuric Treasure
+•
+Treasure Bag
+Bait
+Arcturus Astroidean
+•
+Baby Ghost Bell
+•
+Bloodworm
+•
+Grand Marquis Bait
+•
+Sea Minnow
+•
+Twinkler
+Fishing Drops
+Charred Lasher
+•
+Greenwave Loach
+Seeds
+Astral Grass Seeds
+•
+Cinder Blossom Seeds
+•
+Small Spine
+Other
+Coldheart Icicle
+•
+Draedon's Logs
+•
+Draedon Power Cell
+•
+Lore items
+•
+Schematics
+•
+Wulfrum Digging Turtle

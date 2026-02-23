@@ -1,0 +1,1537 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Chlorophyte Ore
+.
+Chlorophyte Ore
+Statistics
+200%
+Type
+Ore
+Crafting material
+Placeable
+✔️
+(1 wide × 1 high)
+Use time
+15
+(Very fast)
+Tooltip
+'Reacts to the light'
+Rarity
+07*
+Sell
+15
+SC
+Research
+100 required
+Internal
+Item ID
+:
+947
+Internal
+Tile ID
+:
+211
+“An organic ore found deep among the thickest of flora.”
+Chlorophyte Ore
+is a
+Hardmode
+ore
+. When Hardmode starts, a portion of
+Mud Blocks
+located near
+Jungle grass
+blocks (naturally in the
+Underground Jungle
+) will be converted into Chlorophyte Ore. It requires at least a
+Pickaxe Axe
+or
+Drax
+to be mined, whose materials require defeating all three
+mechanical bosses
+.
+Chlorophyte Ore is renewable; it will slowly spread itself by converting adjacent Mud and Jungle grass blocks into more Chlorophyte Ore. It will also attempt to spread by converting nearby
+Dirt Blocks
+to Mud, as well as blocks of
+Corrupt
+,
+Crimson
+,
+Hallowed
+, and regular
+grass
+to Jungle grass. Chlorophyte Ore can only spread and convert blocks if it is in or below the bottom half of the
+Underground
+layer (in a regular
+world
+Verify
+). It can only spread itself to directly adjacent tiles (and only if there is not
+too much
+Chlorophyte nearby already) and can only convert tiles up to six tiles away.
+Contents
+1
+Crafting
+1.1
+Used in
+1.2
+Shimmer transmutation
+2
+Notes
+2.1
+Conversions
+2.2
+Technical details
+3
+Achievements
+4
+Tips
+5
+Trivia
+6
+History
+7
+References
+Crafting
+[
+edit
+]
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+only:
+Chlorophyte Bar
+Chlorophyte Ore
+5
+Adamantite Forge
+or
+Titanium Forge
+Chlorophyte Brick
+(Desktop, Console and Mobile versions)
+5
+Stone Block
+5
+Chlorophyte Ore
+Furnace
+Shimmer transmutation
+[
+edit
+]
+Shimmer
+(Desktop, Console and Mobile versions)
+Output
+Input
+Chlorophyte Ore
+Luminite
+(Desktop, Console and Mobile versions)
+Titanium Ore
+Chlorophyte Ore
+Notes
+[
+edit
+]
+Chlorophyte Bricks
+also have the ability to spread Chlorophyte
+Ore
+.
+Chlorophyte will only spread in a Hardmode world.
+Chlorophyte Ore can spread to
+hammered
+,
+actuated
+, and
+painted
+blocks. This will cause the ore to be hammered, actuated, or painted too.
+Despite being mud-based, Chlorophyte Ore cannot convert
+Mushroom grass
+blocks.
+Despite its tooltip and achievement, it does not need
+light
+to grow. However, it visually glows green when exposed to light.
+Chlorophyte Ore and Chlorophyte Bricks restrict the spread of
+evil biomes
+around them.
+[
+1
+]
+See
+Biome spread
+for further information.
+Conversions
+[
+edit
+]
+Resulting converted tile
+Original tiles
+Chlorophyte Ore
+Internal
+Tile ID
+: 211
+[
+a
+]
+Mud Block
+Internal
+Tile ID
+: 59
+Jungle grass
+Internal
+Tile ID
+: 60
+Jungle grass
+Internal
+Tile ID
+: 60
+Corrupt Jungle grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 661
+Crimson Jungle grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 662
+Corrupt grass
+Internal
+Tile ID
+: 23
+Crimson grass
+Internal
+Tile ID
+: 199
+Grass
+Internal
+Tile ID
+: 2
+Mowed grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 477
+Mowed Hallowed grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 492
+Hallowed grass
+Internal
+Tile ID
+: 109
+Mud Block
+Internal
+Tile ID
+: 59
+Dirt Block
+Internal
+Tile ID
+: 0
+Stone Block
+Internal
+Tile ID
+: 1
+Ebonstone Block
+Internal
+Tile ID
+: 25
+Crimstone Block
+Internal
+Tile ID
+: 203
+Sand Block
+Internal
+Tile ID
+: 53
+Ebonsand Block
+Internal
+Tile ID
+: 112
+Crimsand Block
+Internal
+Tile ID
+: 234
+Hardened Sand Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 397
+Hardened Ebonsand Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 398
+Hardened Crimsand Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 399
+Sandstone Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 396
+Ebonsandstone Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 400
+Crimsandstone Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 401
+Technical details
+[
+edit
+]
+For the natural spawning of a
+new
+deposit of Chlorophyte Ore, every block of Jungle grass in the lower half of the
+Underground
+layer or below
+[
+b
+]
+periodically has a chance to convert a random
+Mud Block
+into Chlorophyte Ore, given the following criteria:
+[
+2
+]
+The random Mud Block is within an 11×11-tile rectangular area centered on the Jungle grass block. In other words, a Mud Block can only turn into a new deposit of Chlorophyte Ore if there is at least one block of Jungle grass within 5 tiles (horizontally and vertically) of it.
+There is no
+tree
+,
+Plantera's Bulb
+, or
+Life Fruit
+directly above the random Mud Block.
+There is not
+too much
+Chlorophyte nearby the random Mud Block.
+When a new block of Chlorophyte Ore is to be created naturally, either for a new deposit from a Jungle grass block or for spreading an existing vein, the amount of Chlorophyte Ore nearby is checked. The new block will not be created if too much Chlorophyte is already present in the vicinity, to ensure that it does not completely overtake the Underground Jungle. This process consists of two checks. In each check, the game scans a rectangular area centered on the reference tile
+[
+c
+]
+for existing Chlorophyte Ore blocks. If the number of Chlorophyte Ore in this rectangle does not exceed a certain limit, then the check is considered "passed". Both checks must pass in order for the new Chlorophyte Ore to be created.
+[
+3
+]
+The limit and rectangle size are lower in the
+Cavern
+layer and in
+the Underworld
+, causing Chlorophyte Ore to potentially spawn and spread faster there.
+Regular world
+Cavern layer and below
+Above the Cavern layer
+Ore limit
+(tile)
+Area size
+(tiles)
+Ore limit
+(tile)
+Area size
+(tiles)
+Check 1
+40
+71×71
+20
+105×105
+Check 2
+130
+171×171
+65
+255×255
+Remix
+(Desktop, Console and Mobile versions)
+or
+Zenith
+(Desktop, Console and Mobile versions)
+(Any layer)
+Ore limit
+(tile)
+Area size
+(tiles)
+Check 1
+45
+63×63
+Check 2
+1950
+Verify
+155×155
+For example, consider a block of Chlorophyte Ore placed in the Cavern layer. It can only spread to nearby Mud Blocks and Jungle grass blocks if both checks pass:
+There are at most 40 other blocks of Chlorophyte Ore within 35 tiles (horizontally and vertically).
+There are at most 130 other blocks of Chlorophyte Ore within 85 tiles (horizontally and vertically).
+If both of these are true, then the Chlorophyte Ore is allowed to spread.
+Achievements
+[
+edit
+]
+Photosynthesis
+•
+“Mine chlorophyte, an organic ore found deep among the thickest of flora.”
+Mine your first
+Chlorophyte Ore
+.
+(Desktop, Console and Mobile versions)
+Category:
+Explorer
+Tips
+[
+edit
+]
+For in-depth farming techniques, see
+Guide:Farming_resources § Chlorophyte
+.
+A
+Spelunker Potion
+can be used to find Chlorophyte faster.
+When harvesting Chlorophyte, it is advisable to leave small clusters of the ore unmined. With time, they will result in a renewable supply of Chlorophyte.
+Since
+Chlorophyte Bricks
+can also spread the ore, the player can craft their Chlorophyte Ore into Bricks to cover much more area for farming.
+A fast way to obtain Chlorophyte in the endgame is via
+Shimmering
+Luminite
+.
+Chlorophyte Ore is completely renewable due to the fact that
+Dirt Blocks
+can be crafted into
+Mud Blocks
+.
+Dirt Bombs
+provide a renewable supply of Dirt Blocks, and
+Stone Blocks
+and
+Wood
+blocks can be
+Shimmered
+into dirt.
+Trivia
+[
+edit
+]
+Chlorophyte Ore inside the
+Terraria
+logo displayed on the
+Official Terraria Forums
+(Jungle style).
+The name
+Chlorophyte
+is derived from
+chlorophyll
+, the color pigment responsible for photosynthesis, plus the common rock suffix
+-ite
+.
+The prefix
+chloro-
+means green, while the suffix
+-phyte
+means plant; so "chlorophyte" translates to "green plant".
+Chlorophyta
+is a division of green algae, informally called "chlorophytes".
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Stack limit increased from 999 to 9999.
+Infection protection is now slightly stronger.
+Verify
+It can also purify a wider selection of infected block, such as
+Sand
+and
+Sandstone
+.
+Desktop 1.4.0.1
+:
+Sell value increased from
+6
+SC
+to
+15
+SC
+.
+Sprite updated.
+Desktop 1.3.0.1
+:
+Chlorophyte can grow in bigger chunks now.
+Chlorophyte Ore can now revert
+Crimson
+and
+Corrupt grass
+to normal
+grass
+and convert
+Dirt
+into
+Mud
+.
+Placed sprite updated. Old sprite was
+.
+Can now be crafted into
+Chlorophyte Bricks
+.
+Sell value increased from
+50
+CC
+to
+6
+SC
+.
+Desktop 1.2.3
+:
+Is now rarer and grows slower.
+Stack limit increased from 99 to 999.
+Desktop 1.2.0.3
+:
+Chlorophyte Drill
+can mine Chlorophyte Ore again, as its
+pickaxe power
+has been increased from 190% to 200%.
+Chlorophyte Pickaxe
+can now mine Chlorophyte Ore.
+Desktop 1.2.0.2
+:
+Can no longer be mined by
+explosives
+.
+Can no longer be mined with the Chlorophyte Drill, whose pickaxe power has been reduced from 210% to 190%.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+nearbyChlorophyte()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+hardUpdateWorld()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Chlorophyte()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+If within ore limits; see
+Chlorophyte Ore § Limit
+for details.
+↑
+In
+Remix
+(Desktop, Console and Mobile versions)
+and
+Zenith
+(Desktop, Console and Mobile versions)
+worlds, this elevation limit does not apply. Every Jungle grass block in the entire world qualifies.
+↑
+When spawning a new deposit, the reference tile is the random Mud Block which is to be turned into Chlorophyte Ore.
+When spreading from an existing block of Chlorophyte Ore or
+Brick
+, the reference tile is that existing ore or brick.
+View or edit this template
+Chlorophyte
+Ore
+Bar
+Spectre
+(Desktop, Console and Mobile versions)
+Shroomite
+Brick
+(Desktop, Console and Mobile versions)
+Brick Wall
+(Desktop, Console and Mobile versions)
+Arrow
+Bullet
+Pickaxe
+Drill
+Greataxe
+Chainsaw
+Warhammer
+Jackhammer
+Saber
+Claymore
+Shotbow
+Partisan
+Venom Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Armor
+Turtle armor
+Beetle armor
+Dye
+(Desktop, Console and Mobile versions)
+Extractinator
+(Desktop, Console and Mobile versions)
+View or edit this template
+Consumables
+:
+Potions
+(
+Buff potions
+)
+Weapons
+Ammunition
+Seeds
+Materials
+(
+Drops
+Ores
+Bars
+)
+Other
+Potions
+Health
+Lesser Healing
+Healing
+Greater Healing
+Super Healing
+(Desktop, Console and Mobile versions)
+Mushroom
+Bottled Water
+Bottled Honey
+Eggnog
+(Desktop, Console, Old-gen console and Mobile versions)
+Honeyfin
+Jungle Juice
+Restoration
+Strange Brew
+(Desktop, Console and Mobile versions)
+Horn o' plenty
+(3DS version)
+Mana
+Lesser Mana
+Mana
+Greater Mana
+Super Mana
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Gender Change
+(Desktop, Console and Mobile versions)
+Recall
+Teleportation
+Return
+(Desktop, Console and Mobile versions)
+Wormhole
+(Desktop, Console and Mobile versions)
+Lesser Restoration
+Buff Potions
+Attack
+Ammo Reservation
+Archery
+Battle
+Magic Power
+Rage
+Summoning
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Defense
+Calming
+Endurance
+Heartreach
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Mana Regeneration
+Regeneration
+Thorns
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Wiesnbräu
+(3DS version)
+Tipsy
+Ale
+Sake
+(Desktop, Console, Old-gen console and Mobile versions)
+Movement
+Featherfall
+Flipper
+(Desktop, Console, Old-gen console and Mobile versions)
+Gills
+Gravitation
+Obsidian Skin
+Swiftness
+Water Walking
+Detection
+and Vision
+Biome Sight
+(Desktop, Console and Mobile versions)
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Hunter
+Night Owl
+Shine
+Spelunker
+Fishing
+Fishing
+Sonar
+Crate
+Luck
+(Desktop, Console and Mobile versions)
+Greater Luck
+Luck
+Lesser Luck
+Other
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Love
+(Desktop, Console, Old-gen console and Mobile versions)
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Red
+(Desktop, Console and Mobile versions)
+Stink
+Torch God's Flavor
+(Desktop, Console and Mobile versions)
+Food
+Apple Pie
+(Desktop, Console and Mobile versions)
+Bacon
+(Desktop, Console and Mobile versions)
+Banana Split
+(Desktop, Console and Mobile versions)
+BBQ Ribs
+(Desktop, Console and Mobile versions)
+Bowl of Soup
+Bunny Stew
+(Desktop, Console and Mobile versions)
+Burger
+(Desktop, Console and Mobile versions)
+Carton of Milk
+(Desktop, Console and Mobile versions)
+Chicken Nugget
+(Desktop, Console and Mobile versions)
+Chocolate Chip Cookie
+(Desktop, Console and Mobile versions)
+Christmas Pudding
+(Desktop, Console, Old-gen console and Mobile versions)
+Coffee
+(Desktop, Console and Mobile versions)
+Cooked Marshmallow
+Cream Soda
+(Desktop, Console and Mobile versions)
+Escargot
+(Desktop, Console and Mobile versions)
+Fishing foods
+Fried Egg
+(Desktop, Console and Mobile versions)
+Fries
+(Desktop, Console and Mobile versions)
+Froggle Bunwich
+(Desktop, Console and Mobile versions)
+Fruits
+(Desktop, Console and Mobile versions)
+Apple
+Apricot
+Banana
+Blackcurrant
+Blood Orange
+Cherry
+Coconut
+Dragon Fruit
+Elderberry
+Grapefruit
+Lemon
+Mango
+Peach
+Pineapple
+Plum
+Pomegranate
+Rambutan
+Spicy Pepper
+Star Fruit
+Fruit Juice
+Fruit Salad
+Apple Juice
+Bloody Moscato
+Frozen Banana Daiquiri
+Lemonade
+Peach Sangria
+Piña Colada
+Prismatic Punch
+Smoothie of Darkness
+Tropical Smoothie
+Gingerbread Cookie
+(Desktop, Console, Old-gen console and Mobile versions)
+Golden Delight
+(Desktop, Console and Mobile versions)
+Grapes
+(Desktop, Console and Mobile versions)
+Grape Juice
+(Desktop, Console and Mobile versions)
+Grilled Squirrel
+(Desktop, Console and Mobile versions)
+Grub Soup
+(Desktop, Console and Mobile versions)
+Hotdog
+(Desktop, Console and Mobile versions)
+Ice Cream
+(Desktop, Console and Mobile versions)
+Joja Cola
+(Desktop, Console and Mobile versions)
+Milkshake
+(Desktop, Console and Mobile versions)
+Monster Lasagna
+(Desktop, Console and Mobile versions)
+Nachos
+(Desktop, Console and Mobile versions)
+Pad Thai
+(Desktop, Console, Old-gen console and Mobile versions)
+Pizza
+(Desktop, Console and Mobile versions)
+Pho
+(Desktop, Console, Old-gen console and Mobile versions)
+Potato Chips
+(Desktop, Console and Mobile versions)
+Pumpkin Pie
+Roasted Bird
+(Desktop, Console and Mobile versions)
+Roasted Duck
+(Desktop, Console and Mobile versions)
+Rock Candy
+(Desktop, Console and Mobile versions)
+Sauteed Frog Legs
+(Desktop, Console and Mobile versions)
+Shrimp Po' Boy
+(Desktop, Console and Mobile versions)
+Shucked Oyster
+(Desktop, Console and Mobile versions)
+Spaghetti
+(Desktop, Console and Mobile versions)
+Steak
+(Desktop, Console and Mobile versions)
+Sugar Cookie
+(Desktop, Console, Old-gen console and Mobile versions)
+Teacup
+(Desktop, Console and Mobile versions)
+Flasks
+Poison
+Fire
+Venom
+Gold
+Ichor
+Cursed Flames
+Nanites
+Party
+Weapons
+Consumable
+Ranged Weapons
+Paper Airplanes
+(Desktop, Console and Mobile versions)
+Snowball
+Mud Ball
+Rotten Egg
+Shuriken
+Grenade
+Sticky
+(Desktop, Console, Old-gen console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Happy
+(Desktop, Console and Mobile versions)
+Beenade
+Throwing Knife
+Bone
+(Desktop, Console and Mobile versions)
+Poisoned
+Star Anise
+(Desktop, Console, Old-gen console and Mobile versions)
+Spiky Ball
+Frost Daggerfish
+(Desktop, Console and Mobile versions)
+Javelin
+(Desktop, Console and Mobile versions)
+Bone Javelin
+Bone
+Molotov Cocktail
+(Desktop, Console, Old-gen console and Mobile versions)
+Explosives
+Bomb
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Scarab
+(Desktop, Console and Mobile versions)
+Fish
+(Desktop, Console and Mobile versions)
+Power
+(Desktop, Console and Mobile versions)
+Sticky Power
+(Desktop, Console and Mobile versions)
+Dynamite
+Sticky
+(Desktop, Console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Land Mine
+Holy Hand Grenade
+(3DS version)
+Other Consumable
+Weapons
+Holy Water
+Unholy Water
+Blood Water
+(Desktop, Console and Mobile versions)
+Pretty Mirror
+(Desktop, Console and Mobile versions)
+Ammunition
+Arrows
+Normal
+Wooden
+Endless Quiver
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Flaming
+Frostburn
+Unholy
+Jester's
+Hellfire
+Shimmer
+(Desktop, Console and Mobile versions)
+Holy
+Cursed
+Ichor
+Chlorophyte
+Venom
+Luminite
+(Desktop, Console and Mobile versions)
+Spectral
+(Old-gen console and 3DS versions)
+Vulcan Bolt
+(Old-gen console and 3DS versions)
+Heart
+(3DS version)
+Other
+Stake
+Bullets
+Normal
+Musket Ball
+Endless Musket Pouch
+(Desktop, Console and Mobile versions)
+Crystal
+Silver
+Tungsten
+(Desktop, Console and Mobile versions)
+Meteor Shot
+Party
+Golden
+High Velocity
+Nano
+Exploding
+Chlorophyte
+Cursed
+Ichor
+Venom
+Luminite
+(Desktop, Console and Mobile versions)
+Other
+Candy Corn
+Rockets
+Normal
+Rocket I
+Rocket II
+Rocket III
+Rocket IV
+Mini Nuke I
+(Desktop, Console and Mobile versions)
+Mini Nuke II
+(Desktop, Console and Mobile versions)
+Cluster Rocket I
+(Desktop, Console and Mobile versions)
+Cluster Rocket II
+(Desktop, Console and Mobile versions)
+Dry Rocket
+(Desktop, Console and Mobile versions)
+Honey Rocket
+(Desktop, Console and Mobile versions)
+Lava Rocket
+(Desktop, Console and Mobile versions)
+Wet Rocket
+(Desktop, Console and Mobile versions)
+Other
+Stynger Bolt
+Explosive Jack 'O Lantern
+Nail
+(Desktop, Console and Mobile versions)
+Miscellaneous
+Flares
+Red
+Blue
+Spelunker
+(Desktop, Console and Mobile versions)
+Cursed
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Shimmer
+(Desktop, Console and Mobile versions)
+Darts
+Seed
+Crystal
+(Desktop, Console and Mobile versions)
+Cursed
+(Desktop, Console and Mobile versions)
+Ichor
+(Desktop, Console and Mobile versions)
+Poison
+Sand
+Ebonsand
+Crimsand
+Pearlsand
+Solutions
+Green
+Yellow
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Brown
+(Desktop, Console and Mobile versions)
+Blue
+Purple
+Dark Blue
+Red
+Ale
+Gel
+Fallen Star
+Snowball
+Cannonball
+Explosive Bunny
+Coins
+Seeds
+Grass Seeds
+Grass
+Jungle
+Mushroom
+Ash
+(Desktop, Console and Mobile versions)
+Corrupt
+Crimson
+(Desktop, Console, Old-gen console and Mobile versions)
+Hallowed
+Plant Seeds
+Blinkroot
+Daybloom
+Moonglow
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Waterleaf
+Fireblossom
+Deathweed
+Other Seeds
+Acorns
+Gemcorns
+(Desktop, Console and Mobile versions)
+Pumpkin
+Flower
+(Desktop, Console and Mobile versions)
+Sakura Sapling
+(Desktop, Console and Mobile versions)
+Yellow Willow Sapling
+(Desktop, Console and Mobile versions)
+Materials
+Found
+Book
+Cactus
+Cobweb
+Coral
+Crystal Shard
+Fallen Star
+Fish
+Jungle Spores
+Mushroom
+Glowing
+Vicious
+(Desktop, Console and Mobile versions)
+Vile
+Pearls
+(Desktop, Console and Mobile versions)
+Pumpkin
+Wood
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Bought
+Empty Bullet
+Empty Dropper
+(Desktop, Console and Mobile versions)
+Cog
+Confetti
+Explosive Powder
+Gold Dust
+Nanites
+Vial of Venom
+Bell
+Harp
+Dynasty Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Illegal Gun Parts
+Marshmallow
+Spell Tome
+Crafted
+Chain
+Black Thread
+Green
+(Desktop, Console and Mobile versions)
+Pink
+Purple
+(Old-gen console and 3DS versions)
+White
+Leather
+Sturdy Fossil
+(Desktop, Console and Mobile versions)
+Terrarium
+Silk
+Pine Wood
+(Desktop, Console and Mobile versions)
+Feywood
+(Desktop, Console and Mobile versions)
+Gems
+Amber
+Amethyst
+Topaz
+Sapphire
+Emerald
+Ruby
+Diamond
+Herbs
+Blinkroot
+Daybloom
+Moonglow
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Waterleaf
+Fireblossom
+Deathweed
+Dyes
+(Desktop, Console, Old-gen console and Mobile versions)
+Red
+(Desktop, Console, Old-gen console and Mobile versions)
+Orange
+Yellow
+Lime
+Green
+Teal
+Cyan
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Blue
+Blue
+Purple
+(Desktop, Console, Old-gen console and Mobile versions)
+Violet
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+Black
+(Desktop, Console, Old-gen console and Mobile versions)
+Drops
+Pre-Hardmode
+Antlion Mandible
+Bee Wax
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone
+Flinx Fur
+(Desktop, Console and Mobile versions)
+Gel
+Hook
+Lens
+Black
+Rotten Chunk
+Vertebra
+Shadow Scale
+Tissue Sample
+Shark Fin
+Stinger
+Tattered Cloth
+Vine
+Worm Tooth
+Pink Gel
+(Desktop, Console and Mobile versions)
+Hardmode
+Ancient Cloth
+(Desktop, Console and Mobile versions)
+Beetle Husk
+Broken Hero Sword
+Cursed Flame
+Ichor
+Ectoplasm
+Forbidden Fragment
+(Desktop, Console and Mobile versions)
+Frost Core
+(Desktop, Console, Old-gen console and Mobile versions)
+Light Shard
+Dark
+Mechanical Pieces
+(Desktop, Console and Mobile versions)
+Battery
+Wagon
+Wheel
+Pixie Dust
+Spider Fang
+(Desktop, Console, Old-gen console and Mobile versions)
+Solar Tablet Fragment
+(Desktop, Console and Mobile versions)
+Spooky Wood
+Turtle Shell
+Unicorn Horn
+Wings
+Black Fairy Dust
+Broken Bat Wing
+Butterfly Dust
+Feather
+Bone
+Fire
+Giant Harpy
+Ice
+Tattered Bee Wing
+Spooky Twig
+Souls
+Light
+Night
+Flight
+Sight
+Might
+Fright
+Blight
+(Old-gen console and 3DS versions)
+Lunar Fragments
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Ores and Bars
+Ores
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Demonite
+Crimtane
+Meteorite
+Obsidian
+Hellstone
+Hardmode
+Ores
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Luminite
+(Desktop, Console and Mobile versions)
+Bars
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Demonite
+Crimtane
+Meteorite
+Hellstone
+Hardmode Bars
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Hallowed
+Chlorophyte
+Shroomite
+Spectre
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Other
+Summoning
+Boss
+Slime Crown
+Suspicious Looking Eye
+Worm Food
+Bloody Spine
+Abeemination
+Deer Thing
+(Desktop, Console and Mobile versions)
+Gelatin Crystal
+(Desktop, Console and Mobile versions)
+Mechanical
+Eye
+Worm
+Skull
+Ocram's Razor
+(Desktop, Console and Mobile versions)
+Lihzahrd Power Cell
+Celestial Sigil
+(Desktop, Console and Mobile versions)
+Suspicious Looking Skull
+(Old-gen console and 3DS versions)
+Suspicious Looking Egg
+(3DS version)
+Cursed stuffing
+(3DS version)
+Event
+Goblin Battle Standard
+Snow Globe
+Pirate Map
+Pumpkin Moon Medallion
+Naughty Present
+Solar Tablet
+(Desktop, Console and Mobile versions)
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Bloody Tear
+(Desktop, Console and Mobile versions)
+Keys
+Golden
+Shadow
+Temple
+Biome
+Frozen
+Jungle
+Corruption
+Crimson
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Night
+(Desktop, Console and Mobile versions)
+Light
+(Desktop, Console and Mobile versions)
+Grab bags
+Can Of Worms
+(Desktop, Console and Mobile versions)
+Golden Lock Box
+(Desktop, Console and Mobile versions)
+Goodie Bag
+Herb Bag
+(Desktop, Console and Mobile versions)
+Huge Dragon Egg
+(Desktop, Console and Mobile versions)
+Obsidian Lock Box
+(Desktop, Console and Mobile versions)
+Oyster
+(Desktop, Console and Mobile versions)
+Present
+Treasure Bag
+(Desktop, Console and Mobile versions)
+Pre-Hardmode
+Crates
+Wooden
+Iron
+Golden
+Jungle
+(Desktop, Console and Mobile versions)
+Sky
+(Desktop, Console and Mobile versions)
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Dungeon
+(Desktop, Console and Mobile versions)
+Frozen
+(Desktop, Console and Mobile versions)
+Oasis
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console and Mobile versions)
+Ocean
+(Desktop, Console and Mobile versions)
+Hardmode
+Crates
+(Desktop, Console and Mobile versions)
+Pearlwood
+Mythril
+Titanium
+Bramble
+Azure
+Defiled
+Hematic
+Divine
+Stockade
+Boreal
+Mirage
+Hellstone
+Seaside
+Permanent
+Power-Ups
+Life Crystal
+Life Fruit
+Mana Crystal
+Demon Heart
+(Desktop, Console and Mobile versions)
+Peddler's Satchel
+(Desktop, Console and Mobile versions)
+Advanced Combat Techniques
+(Desktop, Console and Mobile versions)
+Advanced Combat Techniques: Volume Two
+(Desktop, Console and Mobile versions)
+Minecart Upgrade Kit
+(Desktop, Console and Mobile versions)
+Artisan Loaf
+(Desktop, Console and Mobile versions)
+Torch God's Favor
+(Desktop, Console and Mobile versions)
+Vital Crystal
+(Desktop, Console and Mobile versions)
+Arcane Crystal
+(Desktop, Console and Mobile versions)
+Aegis Fruit
+(Desktop, Console and Mobile versions)
+Ambrosia
+(Desktop, Console and Mobile versions)
+Galaxy Pearl
+(Desktop, Console and Mobile versions)
+Gummy Worm
+(Desktop, Console and Mobile versions)
+Power-Ups
+Heart
+Candy Apple
+Candy Cane
+Star
+Soul Cake
+Sugar Plum
+Damage Booster
+(Desktop, Console and Mobile versions)
+Life Booster
+(Desktop, Console and Mobile versions)
+Mana Booster
+(Desktop, Console and Mobile versions)
+Miscellaneous
+Coins
+Defender Medal
+(Desktop, Console and Mobile versions)
+Bait
+Etherian Mana
+(Desktop, Console and Mobile versions)
+Paints
+(Desktop, Console, Old-gen console and Mobile versions)
+Hair Dyes
+(Desktop, Console, Old-gen console and Mobile versions)
+Wire
+Ropes
+Chain
+Streamers
+(Desktop, Console and Mobile versions)
+Rope Coils
+Silk
+(Desktop, Console and Mobile versions)
+Vine
+(Desktop, Console and Mobile versions)
+Web
+(Desktop, Console and Mobile versions)
+Marshmallow on a Stick
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Vile Powder
+Vicious Powder
+(Desktop, Console and Mobile versions)
+Purification Powder
+Smoke Bomb
+Sparkle Slime Balloon
+(Desktop, Console and Mobile versions)
+Confetti Gun
+Licenses
+(Desktop, Console and Mobile versions)
+Cat
+Dog
+Bunny
+Chum Bucket
+(Desktop, Console and Mobile versions)
+Fertilizer
+(Desktop, Console and Mobile versions)
+Infused
+(Desktop, Console and Mobile versions)
+Geode
+(Desktop, Console and Mobile versions)
+Chest Lock
+(Desktop, Console and Mobile versions)
+World Globe
+(Desktop, Console and Mobile versions)
+Tree Globe
+(Desktop, Console and Mobile versions)
+Moon Globe
+(Desktop, Console and Mobile versions)
+Gas Trap
+(Desktop, Console and Mobile versions)

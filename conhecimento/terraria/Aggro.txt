@@ -1,0 +1,588 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Aggro
+.
+Aggro
+, short for
+aggression
+or
+aggravation
+, is an invisible statistic that determines which player
+enemies
+will prioritize as a target. Outside of
+multiplayer
+, aggro has little effect.
+All enemies target the player based on criteria set in their
+AI
+. While some kinds of enemies may only target the player if they are in
+water
+, for example, most will constantly try to find the closest target.
+Armor
+and other items that have the effect of "enemies are more/less likely to target the player" cause enemies to consider a player to be closer or farther away than they actually are. Enemies generally do not have a maximum range, and will always target the player if no other targets are available, regardless of distance or aggro.
+If the
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+is present, enemies from the
+Old One's Army
+will target it, but can also target the player depending on their distance and aggro.
+Contents
+1
+Impact
+1.1
+Target selection
+1.1.1
+Example
+1.1.2
+Old One's Army
+1.2
+Target chasing
+2
+Items that affect aggro
+2.1
+Examples
+3
+Notes
+4
+History
+5
+References
+Impact
+[
+edit
+]
+Aggro primarily influences which player is targeted by most kinds of enemies in multiplayer.
+[
+1
+]
+A secondary effect of aggro is whether or not most kinds of enemies chase the player they are targeting (in both multiplayer and singleplayer).
+Target selection
+[
+edit
+]
+Most enemies prioritize to attack the player they are closest to. They calculate the distance between themselves and every living player in the world and pick the one with the smallest distance as their target. In this calculation, each player's aggro statistic is subtracted from the distance:
+[math]\displaystyle{ \text{distance} = \text{distance}_\text{real} - \text{aggro} + g }[/math]
+In this formula,
+[math]\displaystyle{ \text{distance}_\text{real} }[/math]
+is the actual
+taxicab distance
+between the center of the enemy's hitbox and the center of the player's hitbox, measured in pixels.  The constant
+[math]\displaystyle{ g }[/math]
+is normally 0 and has no effect; it is 1000 if the player in question has the
+Royal Gel
+equipped and the enemy is one of the
+slimes
+affected by it.
+If there is only one living player in the world (e.g. in singleplayer or if all other players in multiplayer are dead), then these distance calculations are irrelevant. All enemies will target the only present player in this case.
+Example
+[
+edit
+]
+The
+[math]\displaystyle{ \text{distance}_\text{real} }[/math]
+from the Skeleton to each player (in pixels) is displayed in red.
+Consider a
+Skeleton
+with a player on either side of it, all lined up so that their vertical distances are zero, as shown in the image to the right. Assuming that both players have an aggro value of 0 (the standard case), the Skeleton will target the left player, as the taxicab distance between them of 128 pixels (or 8 tiles) is smaller than the taxicab distance to the other player (160 pixels, or 10 tiles). When the player on the right increases their aggro value to 100, the distance formula looks as follows:
+[math]\displaystyle{ \text{distance} = 160 - 100 + 0 }[/math]
+The Skeleton now considers this player to be only
+[math]\displaystyle{ 160 - 100 = 60 }[/math]
+pixels away. Since this is less than the 128 pixels to the player on the left, the Skeleton will target the player on the right instead.
+Old One's Army
+[
+edit
+]
+Enemies in the
+Old One's Army
+(Desktop, Console and Mobile versions)
+use a slightly different method.
+[
+2
+]
+When calculating the distances to the living players in the world, these enemies
+[
+a
+]
+disregard any player that is more than 200 pixels (12.5 tiles) away from them. Aggro is not accounted for yet in that calculation:
+[math]\displaystyle{ \text{distance} = \text{distance}_\text{real} }[/math]
+Then, the remaining players in the 200-pixel radius (
+[math]\displaystyle{ \text{distance} \le 200 }[/math]
+) are considered as targets, using the usual formula that does include aggro:
+[math]\displaystyle{ \text{distance} = \text{distance}_\text{real} - \text{aggro} }[/math]
+In both formulas,
+[math]\displaystyle{ \text{distance}_\text{real} }[/math]
+is the actual
+Euclidean distance
+(not taxicab like before!) between the center of the enemy's hitbox and the center of the player's hitbox, measured in pixels.
+Finally,  an Old One's Army enemy calculates the Euclidean distance between the center of its hitbox and the center of the
+Eternia Crystal's
+hitbox. Whichever is closest (Eternia Crystal or closest player, with distance adjusted for aggro) will be targeted, barring the chance that the enemy is currently "ghosted".
+Target chasing
+[
+edit
+]
+Most
+Fighter AI
+enemies and those with similar behavior usually endeavor to face the player they are targeting as they move forward (left or right) to chase them. This behavior is suspended if the targeted player has negative aggro and is not using any
+items
+. For instance,
+Skeletons
+will walk by the player and continue in their current direction, when they would normally switch direction to keep facing the player.
+Notably, the player's aggro statistic only needs to be negative for this mechanic to become active. The specific value does not matter as long as it is below 0, unlike in the target selection process above.
+Nonetheless, the impact of this mechanic is rather small due to the many constraints:
+Only the regular movement of chasing the player is affected. Other attacks outside of that (like the
+Giant Tortoise
+'s leap or generally any
+projectile
+being fired) will still be carried out as normal.
+Even some parts of enemies' normal movement remain unaffected – Fighter AI enemies will still jump if the player jumps next to them, for example.
+Enemies with no concept of "facing left or right" are unaffected by this, as are all
+bosses
+.
+Examples include enemies that can rotate 360 degrees to chase the player (e.g.
+Spider AI enemies
+on walls or
+Jellyfish AI enemies
+in water), stationary enemies (e.g.
+Caster AI
+enemies or the
+Tesla Turret
+), or burrowing
+Worm AI
+enemies.
+While the targeted player is using an item, i.e. for the duration of the item animation, the normal behavior is restored and enemies chase the player again.
+In addition, this behavior is always active for
+slimes
+affected by the
+Royal Gel
+if they are targeting a player who has it equipped, regardless of aggro or item usage.
+Items that affect aggro
+[
+edit
+]
+The following items reduce or increase the player's aggro statistic. Lower values mean that the player is considered to be further away from enemies than they actually are, while higher values mean that the player is considered to be closer to enemies than they actually are.
+Stacking items
+Item
+Aggro change
+Turtle Helmet
++250
+Turtle Scale Mail
++250
+Turtle Leggings
++250
+Beetle Helmet
++250
+Beetle Shell
++400
+Beetle Leggings
++250
+Solar Flare Helmet
+(Desktop, Console and Mobile versions)
++300
+Solar Flare Breastplate
+(Desktop, Console and Mobile versions)
++300
+Solar Flare Leggings
+(Desktop, Console and Mobile versions)
++300
+Putrid Scent
+(Desktop, Console and Mobile versions)
+−400
+Flesh Knuckles
+(Desktop, Console and Mobile versions)
++400
+Arcane Flower
+(Desktop, Console and Mobile versions)
+−400
+Berserker's Glove
+(Desktop, Console and Mobile versions)
++400
+Hero Shield
+(Desktop, Console and Mobile versions)
++400
+Recon Scope
+(Desktop, Console and Mobile versions)
+−400
+Stalker's Quiver
+(Desktop, Console and Mobile versions)
+−400
+All of the items above stack with each other.
+The Invisibility buff from the
+Invisibility Potion
+does not stack with the above items. Instead, after calculating the effects from the above items, the buff directly sets the player's aggro stat:
+[
+3
+]
+While the player is not using an item, it sets aggro to −750. If the player's aggro is already lower than −750, then the buff does not change it.
+While the player is using any item, it sets aggro to −250. If the player's aggro is already lower than −250, then the buff does not change it.
+See
+below
+for examples.
+Invisibility Potion
+Item
+Aggro
+Invisibility Potion
+−750
+(while not using an item)
+−250
+(while using an item)
+Lastly, aggro reduction from the stealth modes of the following three items is applied.
+[
+b
+]
+Only one out of these three stealth modes can be active at a time; the Psycho Knife's takes precedence.
+Stealth mode
+Item
+Aggro change
+Psycho Knife
+(Desktop, Console and Mobile versions)
+−750
+(in stealth mode)
+Shroomite armor
+(full set)
+−750
+(in stealth mode)
+Vortex armor
+(Desktop, Console and Mobile versions)
+(full set)
+−1,200
+(in stealth mode)
+Examples
+[
+edit
+]
+Combining the
+Putrid Scent
+(−400 aggro) with the Invisibility Potion (−750 aggro while not using an item) does not grant −1,150 aggro, because the Invisibility Potion resets any aggro above −750. This combination only grants the −750 aggro from the potion.
+Adding a full set of
+Shroomite armor
+(−750 aggro in stealth mode) does stack to −1,500, though, because the Shroomite armor is evaluated last.
+The combination of
+Arcane Flower
+(−400 aggro),
+Recon Scope
+(−400 aggro), and
+Stalker's Quiver
+(−400 aggro) causes the Invisibility Potion to have no effect on aggro, as these three accessories grant a combined −1,200 aggro, which is lower than the threshold of the Invisibility Potion. The combined aggro reduction stays in effect, but the Invisibility Potion does not contribute its −750 (or −250) aggro.
+An aggro increase of +900 from a full set of
+Solar Flare armor
+is completely nullified by the Invisibility Potion, which resets aggro to −750.
+Notes
+[
+edit
+]
+Positive aggro values (compared to the standard aggro value of 0) have almost no effect whatsoever in singleplayer.
+Bees
+can target other enemies and are affected by positive aggro, being the only enemy that can do so. In singleplayer, with positive aggro, bees are more likely to target the player rather than other enemies.
+Vortex armor
+provides the single largest aggro reduction available in the game.
+The lowest attainable aggro is −2800, resulting from a combination of the
+Putrid Scent
+, the
+Arcane Flower
+, the
+Recon Scope
+, the
+Stalker's Quiver
+, and the Vortex armor in stealth mode.
+The
+Invisibility Potion
+would not contribute any more aggro reduction due to its unique, non-stacking nature.
+The highest attainable aggro is 2200, resulting from a combination of
+Solar Flare Helmet and Leggings
+,
+Beetle Shell
+,
+Flesh Knuckles
+,
+Berserker's Glove
+, and the
+Hero Shield
+.
+An enemy that becomes inflicted with the
+Confused
+debuff will face the opposite of its current direction. Usually this means that it faces away from its target, but if it is currently not chasing its target (as described
+above
+), then the Confused debuff might actually make it face towards its target again.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.0.1
+: The Stardust Guardian now targets the closest enemy; it no longer diverts aggro, and its actions can no longer be influenced by the player.
+Desktop 1.3.4
+: NPCs can now be targeted.
+Verify
+Desktop 1.3.0.1
+:
+Slimes no longer target the player if the player has
+Royal Gel
+equipped.
+Introduced the Stardust Guardian, which can divert aggro away from the player.
+Desktop-Release
+: Introduced.
+Console version
+Console 1.0.933.1
+: Made changes from Console 1.0.750.0. (
+)
+Console 1.0.750.0
+: (
+)
+Slimes no longer target the player if the player has Royal Gel equipped.
+Introduced the Stardust Guardian, which can divert aggro away from the player.
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+TargetClosest()
+in
+Terraria.NPC.cs
+,
+TryTrackingTarget()
+in
+Terraria.NPC.cs
+, and
+SetTargetTrackingValues()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+TargetClosestOldOnesInvasion()
+in
+Terraria.Utilities.NPCUtils.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Update()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Except for
+Betsy
+. She always considers all players in the world for targeting, regardless of their distance from her.
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+TargetClosestBetsy()
+in
+Terraria.Utilities.NPCUtils.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Stealth mode additionally prevents enemies with
+Fighter AI
+and
+Flying AI
+from firing projectiles at the player. This mechanic is unrelated to aggro.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

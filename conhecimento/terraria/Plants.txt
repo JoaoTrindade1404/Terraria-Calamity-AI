@@ -1,0 +1,2470 @@
+For trees growing all across a
+Terraria
+world, see
+Trees
+.
+Plants
+are found all across a
+Terraria
+world
+, and may grow from certain
+block
+types given various conditions. Most can be harvested for use, and may additionally drop
+seeds
+for replanting, such as Jungle grass and Jungle grass seeds. Different
+biomes
+generally have distinct plant life.
+Plants randomly grow over time. They also have different growth speed in different
+layers
+. See
+below
+for details.
+Contents
+1
+Growth
+2
+Grass
+2.1
+Mowed grass
+(Desktop, Console and Mobile versions)
+3
+Wild plants on grass
+3.1
+Walls eligible for plant growth
+4
+Moss
+5
+Herbs
+6
+Mushrooms
+7
+Vines
+8
+Cattails
+9
+Lily pads
+10
+Cactus
+11
+Oasis vegetation
+12
+Bamboo
+13
+Seaweeds
+14
+Sea oats
+15
+Thorny bushes
+16
+Sunflower
+17
+Life Fruit
+18
+Dye plants
+19
+Strange Plants
+20
+Plantera's Bulb
+21
+Pumpkin
+22
+Decorative, furniture, and wall plants
+23
+History
+24
+References
+Growth
+[
+edit
+]
+It has been suggested that this page/section be rewritten.
+[
+discuss
+]
+Reason: "
+Update rates are changed as of
+1.4.5.0
+, depending on activated seeds and
+rain
+.
+"
+The growth of all kinds of plants,
+seashells
+,
+Corals
+, and any other tiles that generates over time is determined by random tile updates per tick.
+[
+1
+]
+[
+2
+]
+Generally, more tiles updated per tick means faster growth.
+The tile update is divided to two parts:
+"Overground" updates
+[
+3
+]
+, which includes the updates usually happening in
+surface
+layer and above.
+"Subterranean" updates
+[
+4
+]
+, which includes the updates usually happening in
+underground
+layer and below.
+Each tick, the game will randomly update some tiles in a certain range of the world. The total number of updates is based on
+world size
+and an "update rate". The formula is:
+Update count = World width × World height × Update rate × Journey Mode time rate
+There are 3 different update rates used in different conditions. Below is a table of total updates per tick in a certain area for all world sizes.
+The values below assume the time rate is normal (1×). If time rate is changed by
+Journey Mode
+(Desktop, Console and Mobile versions)
+'s Time Menu, multiply the following values by the time rate to get actual updates per tick. No updates will be performed if time is frozen.
+Area
+Update rate
+Total updates per tick
+Small world
+Medium world
+Large world
+Surface
+layer and above
+3×10
+-5
+152
+346
+605
+Underground
+layer and below
+in a regular world
+1.5×10
+-5
+76
+173
+303
+Underground
+layer and below
+in a
+don't dig up
+or
+get fixed boi
+(Desktop, Console and Mobile versions)
+world
+2.5×10
+-5
+126
+288
+504
+Each update selects a tile either above or below the surface line with uniform random distribution. These updates are what process the chances for things like grass spreading or trees growing.
+While processing
+surface
+updates, the game will try to
+generate herb sprouts
+at random locations in the world. This is separate from the normal tile updates, and is not restricted to the surface. Larger worlds have more surface tile updates, but lower chances of each update successfully producing an herb, shown in the following table:
+Chance
+Small world
+Medium world
+Large world
+1/15100 (0.00662%)
+1/29338 (0.00341%)
+1/42280 (0.00237%)
+This gives an average of 1 herb sprout generation attempt every 99 ticks in small worlds, 85 ticks in medium worlds, or 70 ticks in large worlds.
+Worlds also start with herbs upon generation. The starting herb placement is equivalent to 3 hours and 18 minutes of natural herb growth on a small world, or 4 hours and 37 minutes on a large world.
+Each tick, the game will do the following:
+World type
+Sequence
+Regular worlds
+Perform
+overground updates
+in the
+surface area
+.
+Perform
+subterranean updates
+in the
+underground area
+.
+Remix
+(Desktop, Console and Mobile versions)
+/
+get fixed boi
+(Desktop, Console and Mobile versions)
+worlds
+Perform
+overground updates
+in the
+surface area
+.
+Perform both
+overground
+and
+subterranean updates
+in the
+underground area
+.
+Grass
+[
+edit
+]
+Grass
+enables many plants to grow on it, and covers most of the above-ground landscape. There are 11 different types of grass.
+This content is transcluded from
+Grasses
+.
+Type
+Soil
+type
+Seeds
+Notes
+Grass
+Internal
+Tile ID
+: 2
+Dirt
+Generated in
+Forests
+and on
+Floating Islands
+Naturally grows
+trees
+,
+Mushrooms
+,
+wild plants
+,
+Dayblooms
+, and
+Yellow Marigolds
+over time
+Sufficient for planting
+Pumpkins
+and
+Sunflowers
+Corrupt grass
+Internal
+Tile ID
+: 23
+Dirt
+Generated in
+The Corruption
+Naturally grows
+Ebonwood trees
+,
+Vile Mushrooms
+,
+wild Corrupt plants
+,
+Deathweed
+, and
+thorny bushes
+over time
+Emits particles
+Corrupt Jungle grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 661
+Mud
+Generated when the Corruption
+spreads
+into the
+Jungle
+and
+Underground Jungle
+Naturally grows
+Ebonwood trees
+,
+Vile Mushrooms
+,
+wild Corrupt plants
+,
+Deathweed
+, and
+thorny bushes
+over time
+Crimson grass
+Internal
+Tile ID
+: 199
+Dirt
+Generated in
+The Crimson
+Naturally grows
+Shadewood trees
+,
+Vicious Mushrooms
+(Desktop, Console and Mobile versions)
+,
+wild Crimson plants
+,
+Deathweed
+, and
+thorny bushes
+over time
+Crimson Jungle grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 662
+Mud
+Generated when the Crimson
+spreads
+into the
+Jungle
+and
+Underground Jungle
+Naturally grows
+Shadewood trees
+,
+Vicious Mushrooms
+(Desktop, Console and Mobile versions)
+,
+wild Crimson plants
+,
+Deathweed
+, and
+thorny bushes
+over time
+Mushroom grass
+Internal
+Tile ID
+: 70
+Mud
+Generated in
+Glowing Mushroom biomes
+Naturally grows
+Glowing Mushrooms
+and
+Giant Glowing Mushrooms
+over time
+Gives off a faint glow (
+(Desktop, Console and Mobile versions)
+color changes with
+paint
+)
+Jungle grass
+Internal
+Tile ID
+: 60
+Mud
+Generated in the
+Jungle
+and
+Underground Jungle
+Naturally grows
+Mahogany trees
+,
+wild Jungle plants
+,
+Moonglow
+, and
+Bamboo
+in the Jungle over time
+Naturally grows
+wild Jungle plants
+,
+Moonglow
+,
+thorny bushes
+,
+Jungle Spores
+,
+Jungle Roses
+, and
+Nature's Gifts
+in the Underground Jungle over time
+Sufficient for planting
+Sunflowers
+Hallowed grass
+Internal
+Tile ID
+: 109
+Dirt
+Generated in
+The Hallow
+Naturally grows
+Pearlwood trees
+,
+Mushrooms
+,
+wild Hallowed plants
+, and
+Dayblooms
+over time
+Emits sparkling particles
+Sufficient for planting
+Pumpkins
+and
+Sunflowers
+Ash grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 633
+Ash
+Generated in
+ash forests
+Naturally grows
+Ash trees
+,
+wild Ash plants
+, and
+Fireblossoms
+over time
+Cannot be destroyed by
+lava
+, unlike other grass types
+Sufficient for planting
+Sunflowers
+Mowed grass
+(Desktop, Console and Mobile versions)
+[
+edit
+]
+This content is transcluded from
+Grasses
+.
+Type
+Soil
+type
+Source
+Mowed grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 477
+Dirt
+Lawn Mower
+(Desktop, Console and Mobile versions)
+used on grass
+Mowed Hallowed grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 492
+Dirt
+Lawn Mower
+(Desktop, Console and Mobile versions)
+used on Hallowed grass
+Wild plants on grass
+[
+edit
+]
+This content is transcluded from
+Grasses § Wild plants on grass
+.
+These weeds and flowers grow naturally on the different types of grass on the surface. They do not grow below the surface (except on Jungle, Mushroom, and Ash grass), and do not grow on mowed grass. Plants growing on
+painted
+grass blocks will take on the block's color (except large Jungle plants).
+Many types of wild plants have a chance to spawn a
+critter
+when destroyed. Wearing the
+Flower Boots
+(Desktop, Console and Mobile versions)
+will drastically decrease the spawn chance from destroyed flower plants.
+[
+5
+]
+Some of these plants can be planted manually with
+Flower Seeds
+(Desktop, Console and Mobile versions)
+, Flower Boots, and the
+Rubblemaker
+(Desktop, Console and Mobile versions)
+. The rest cannot be planted manually.
+Images
+Tile ID
+Grows on
+Notes
+3
+(0–5)
+Grass
+May spawn
+Worms
+and
+Grasshoppers
+(or their
+gold variants
+) when destroyed.
+(Desktop, Console and Mobile versions)
+Maggots
+will spawn instead of Worms if player is in a
+Graveyard
+.
+Drops 1–2
+(tile ID 3)
+/ 2–4
+(tile ID 73)
+Hay
+if cut with a
+Sickle
+.
+Drops a
+Seed
+(
+1/2 (50%)
+chance) if the
+Blowpipe
+or
+Blowgun
+is in the player's inventory.
+Only grows when there are
+proper walls
+or no walls at all.
+3
+(6–7, 9–20)
+73
+(0–5)
+73
+(6–7, 9–20)
+24
+(0–5)
+Corrupt grass
+or
+Corrupt Jungle grass
+Contributes to the Corruption biome
+tile count
+.
+Drops 1–2
+Hay
+if cut with a
+Sickle
+.
+Only grows when there are
+proper walls
+or no walls at all.
+24
+(6–7, 9–20)
+201
+(0–5)
+Crimson grass
+or
+Crimson Jungle grass
+Does not contribute to the Crimson biome
+tile count
+.
+Drops 1–2
+Hay
+if cut with a
+Sickle
+.
+Only grows when there are
+proper walls
+or no walls at all.
+201
+(6–14, 16–22)
+71
+(0–4)
+Mushroom grass
+Drops
+Glowing Mushrooms
+and may drop
+Mushroom Grass Seeds
+.
+Produces ambient light.
+Contributes to the Glowing Mushroom biome
+tile count
+.
+61
+(0–5)
+Jungle grass
+May spawn
+Grubbies
+,
+Sluggies
+, or
+Buggies
+when destroyed.
+Have different item drops:
+Red flowers
+(tile ID 61 (6–7))
+may drop the
+Jungle Rose
+.
+Glowing orbs
+(tile ID 61 (8))
+drop 2–3
+Jungle Spores
+.
+Blue flowers
+(tile ID 61 (9))
+drop the
+Nature's Gift
+.
+All other plants may drop
+Jungle Grass Seeds
+.
+Contributes to the Jungle biome
+tile count
+.
+Can grow
+underwater
+, unlike other wild plants.
+Drops 1–2
+(tile ID 61)
+/ 2–4
+(tile ID 74)
+Hay
+if cut with a
+Sickle
+.
+61
+(10–22)
+61
+(6–7)
+61
+(8)
+61
+(9)
+233
+(0–7)
+233
+(9–20)
+74
+(0–5)
+74
+(6–7, 9–16)
+110
+(0–5)
+Hallowed grass
+Contributes to the Hallowed biome
+tile count
+.
+Drops 1–2
+(tile ID 110)
+/ 2–4
+(tile ID 113)
+Hay
+if cut with a
+Sickle
+.
+Only grows when there are
+proper walls
+or no walls at all.
+110
+(6–7, 9–20)
+113
+(0–5)
+113
+(6–7)
+637
+(0–5)
+Ash grass
+May spawn
+Hell Butterflies
+or
+Lavaflies
+when destroyed.
+May drop
+Ash Grass Seeds
+.
+Drops 1–2
+Hay
+if cut with a
+Sickle
+.
+Only grows when there are
+proper walls
+or no walls at all.
+637
+(6–10)
+Walls eligible for plant growth
+[
+edit
+]
+When trying to grow some types of plants, the tile of the soil block and the tile above the soil block must not occupied by walls, or occupied by one of the walls listed below.
+[
+6
+]
+Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 63
+Jungle Wall
+(unsafe)
+Internal
+Wall ID
+: 64
+Flower Wall
+(unsafe)
+Internal
+Wall ID
+: 65
+Grass Wall
+(safe)
+Internal
+Wall ID
+: 66
+Jungle Wall
+(safe)
+Internal
+Wall ID
+: 67
+Flower Wall
+(safe)
+Internal
+Wall ID
+: 68
+Corrupt Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 69
+Hallowed Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 70
+Mushroom Wall
+(safe)
+Internal
+Wall ID
+: 74
+Mushroom Wall
+(unsafe)
+Internal
+Wall ID
+: 80
+Crimson Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 81
+Wooden Fence
+(safe)
+Internal
+Wall ID
+: 106
+Lead Fence
+(safe)
+Internal
+Wall ID
+: 107
+Ebonwood Fence
+(safe)
+Internal
+Wall ID
+: 138
+Rich Mahogany Fence
+(safe)
+Internal
+Wall ID
+: 139
+Pearlwood Fence
+(safe)
+Internal
+Wall ID
+: 140
+Shadewood Fence
+(safe)
+Internal
+Wall ID
+: 141
+Iron Fence
+(safe)
+Internal
+Wall ID
+: 145
+Boreal Wood Fence
+(Desktop, Console, Old-gen console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 150
+Palm Wood Fence
+(Desktop, Console, Old-gen console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 152
+Wrought Iron Fence
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 245
+Corrupt Grass Wall
+(safe)
+Internal
+Wall ID
+: 264
+Hallowed Grass Wall
+(safe)
+Internal
+Wall ID
+: 265
+Crimson Grass Wall
+(safe)
+Internal
+Wall ID
+: 268
+Bamboo Fence
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 315
+Ash Wood Fence
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 317
+Moss
+[
+edit
+]
+Moss
+is a grass-like plant that grows on
+Stone Blocks
+. It comes in several different colors and can be found either randomly on cave surfaces or in
+moss chambers
+with a matching mossy wall. Moss sprouts fuzz that can be cut like grass weeds. On the
+Desktop version
+,
+Console version
+, and
+Mobile version
+, it can be collected as an item using a
+Paint Scraper
+and used for replanting or crafting mossy walls.
+There are 11 different types of moss.
+This content is transcluded from
+Moss § Types
+.
+Type
+Placed on
+Stone Block
+Gray Brick
+Green Moss
+Internal
+Item ID
+: 4349
+Brown Moss
+Internal
+Item ID
+: 4350
+Red Moss
+Internal
+Item ID
+: 4351
+Blue Moss
+Internal
+Item ID
+: 4352
+Purple Moss
+Internal
+Item ID
+: 4353
+Lava Moss
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4354
+Krypton Moss
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4377
+Xenon Moss
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4378
+Argon Moss
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4389
+Neon Moss
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5127
+Helium Moss
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5128
+Herbs
+[
+edit
+]
+Herbs
+are used at a
+Placed Bottle
+or an
+Alchemy Table
+to craft
+potions
+. They can be found all across the world, or in
+Herb Bags
+(Desktop, Console and Mobile versions)
+, and can be harvested with almost any
+weapon
+or
+tool
+. Each herb will bloom when certain requirements are met. Herbs harvested while blooming will drop 1–3
+seeds
+of their kind in addition.
+This content is transcluded from
+Herbs § Types
+.
+There are 7 different types of herbs.
+Plant
+Seeds
+Suitable soil
+Blooming condition
+[
+7
+]
+Daybloom
+Internal
+Item ID
+: 313
+Grass
+Mowed grass
+(Desktop, Console and Mobile versions)
+Hallowed grass
+Mowed Hallowed grass
+(Desktop, Console and Mobile versions)
+Daytime
+(4:30 AM to 7:29 PM)
+Moonglow
+Internal
+Item ID
+: 314
+Jungle grass
+Nighttime (7:30 PM to 4:29 AM)
+Blinkroot
+Internal
+Item ID
+: 315
+Dirt Block
+Mud Block
+At random
+Deathweed
+Internal
+Item ID
+: 316
+Corrupt grass
+Corrupt Jungle grass
+(Desktop, Console and Mobile versions)
+Ebonstone Block
+Crimson grass
+Crimson Jungle grass
+(Desktop, Console and Mobile versions)
+Crimstone Block
+Blood Moon
+or
+Full Moon
+at
+nighttime
+(7:30 PM to 4:29 AM)
+Waterleaf
+Internal
+Item ID
+: 317
+Sand Block
+Pearlsand Block
+Rain
+Fireblossom
+Internal
+Item ID
+: 318
+Ash Block
+Ash grass
+(Desktop, Console and Mobile versions)
+Sunset (3:45 PM to 7:30 PM) unless it is
+raining
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2358
+Snow Block
+Ice Block
+Purple Ice Block
+Red Ice Block
+Pink Ice Block
+At random, blooms permanently until harvested
+Mushrooms
+[
+edit
+]
+Mushrooms
+are plants which grow randomly on many
+grasses
+and some
+soils
+.
+Biome spread
+or artificial biome change methods (
+solutions
+,
+Thrown Powders
+,
+Thrown Water
+) can convert regular
+Mushroom
+,
+Vile Mushroom
+, and
+Vicious Mushroom
+between each other, and convert
+Glowing Mushrooms
+and
+Jungle Spores
+between each other.
+There are 4 types of mushrooms that grow as normal plants, and 2 types of mushrooms that grow as dye materials:
+This content is transcluded from
+Mushrooms
+.
+Name
+Location
+Notes
+Mushroom
+Internal
+Item ID
+: 5
+Surface
+/
+Space
+, on
+regular
+/
+Hallow grass
+Heals 15 health when consumed
+Used in recipes for healing items
+Glowing Mushroom
+Internal
+Item ID
+: 183
+Any layer, on
+Mushroom grass
+Does not always yield mushrooms when harvested
+May yield
+Mushroom Grass Seeds
+when harvested
+Used to craft
+Shroomite Bars
+and furniture
+Vile Mushroom
+Internal
+Item ID
+: 60
+Any layer, on
+Corrupt grass
+Used to craft
+Vile Powder
+Vicious Mushroom
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2887
+Any layer, on
+Crimson grass
+Used to craft
+Vicious Powder
+Green Mushroom
+Internal
+Item ID
+: 1108
+Underground
+and
+Cavern
+Used to craft
+Green Dye
+Cannot be broken by weapon/tool swings, unlike other mushrooms
+Teal Mushroom
+Internal
+Item ID
+: 1107
+Underground
+Used to craft
+Teal Dye
+Cannot be broken by weapon/tool swings, unlike other mushrooms
+Vines
+[
+edit
+]
+Vines
+Regular vine
+Jungle vine
+Hallowed vine
+Crimson vine
+Flower vine
+(Desktop, Console and Mobile versions)
+Mushroom vine
+(Desktop, Console and Mobile versions)
+Corrupt vine
+(Desktop, Console and Mobile versions)
+Ash vine
+(Desktop, Console and Mobile versions)
+"Vines" redirects here. For the item dropped by
+Man Eaters
+, see
+Vine
+. For climbable vine, see
+Vine Rope
+.
+Vines
+are plants that grow downward from blocks. Given there is enough empty space, they can reach a length of up to ten tiles. Although they block light (excluding Glowing Mushroom vines, which produce light), they do not impede movement and can easily be destroyed with nearly any
+weapon
+or
+tool
+. Destroying a tile of a vine destroys all tiles of the vine below it and destroying the topmost tile or mining the block it hangs from will destroy the entire vine.
+There are
+(Desktop, Console and Mobile versions)
+eight /
+(Old-gen console and 3DS versions)
+four different types of vines: Regular vines (growing from
+Grass
+and
+Leaf Blocks
+), Jungle vines (growing from
+Jungle grass
+blocks), Hallowed vines (growing from
+Hallowed grass
+blocks), Crimson vines (growing from
+Crimson grass
+blocks),
+Flower vines
+(Desktop, Console and Mobile versions)
+(growing from
+grass
+in grassy caves, or in front of player-placed
+Grass
+or
+Flower Walls
+),
+Glowing Mushroom vines
+(Desktop, Console and Mobile versions)
+(growing from
+Mushroom grass
+),
+Corrupt vines
+(Desktop, Console and Mobile versions)
+(growing from
+Corrupt grass
+), and
+Ash vines
+(Desktop, Console and Mobile versions)
+(growing from
+Ash grass
+).
+Vines can only grow above the
+surface
+(with the exception of Jungle, Glowing Mushroom, and Ash vines which can grow at any elevation) and only from blocks that are not
+sloped
+on their underside.
+Vines can be
+painted
+. New vines growing from painted blocks will take on the color of that block and vine tiles spawned by naturally extending vines will take on the color of the existing tip of the vine.
+Jungle vine tiles count towards its
+biome existence requirements
+, but Corrupt, Crimson and Hallowed vines do not.
+[
+8
+]
+However, these vines do
+spread
+their respective biome to blocks nearby. The
+Guide to Plant Fiber Cordage
+(Desktop, Console and Mobile versions)
+allows the collection of
+Vine Ropes
+(Desktop, Console and Mobile versions)
+from regular and Jungle vines.
+Vines will never drop the
+Vine
+item; this is an uncommon
+Man Eater
+drop. In spite of this, Glowing Mushroom vines will drop
+Glowing Mushrooms
+when destroyed.
+Cattails
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Forest cattails in a lake.
+Cattails
+are plants that grow naturally on blocks submerged
+underwater
+1–7 tiles deep. They are background objects and can be destroyed with most
+weapons
+or
+tools
+. Destroying a tile of the cattail will destroy all tiles of the cattail above it and destroying the base or block it is attached to will completely destroy the cattail.
+There are 6 types of cattails: Regular cattails (growing from
+Grass
+), Desert cattails (growing from
+Sand Blocks
+in an
+Oasis
+), Hallowed cattails (unobtainable), Glowing Mushroom cattails (growing from
+Mushroom grass
+), Corruption cattails (growing from
+Corrupt grass
+or
+Ebonsand
+) and Crimson cattails (growing from
+Crimson grass
+or
+Crimsand
+). Excluding Glowing Mushroom cattails, cattails can grow at any surface level.
+Glowing Mushroom cattails drop
+Glowing Mushrooms
+when destroyed; the other types of cattails do not yield any drops.
+Lily pads
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+All lilypad variants. From top to bottom: Regular, Hallowed, Jungle, Crimson, and Corruption lily pads
+Lily pads
+are plants that grow on the water's surface when there are suitable blocks within 3–12 tiles below the water surface. They are background objects and are destroyed by most
+weapons
+and
+tools
+.
+There are 5 types of lily pads with 18 variants each adding up to a total of 90 lily pads. These are: Regular lily pads (above
+grass
+), Jungle lily pads (above
+Jungle grass
+), Hallowed lily pads (above
+Hallowed grass
+or
+Pearlsand
+), Corruption lily pads (unobtainable) and Crimson lily pads (unobtainable).
+Cactus
+[
+edit
+]
+Regular, Corrupt, Crimson, and Hallowed cacti
+Cactus
+grows naturally on
+Sand Blocks
+in the
+Desert
+biome
+, and persists even if the Desert becomes infected with
+Corruption
+,
+Crimson
+, or
+Hallow
+. It can be cut down with any
+axe
+and can be used to make cactus-themed
+weapons
+,
+armor
+,
+furniture
+, or just be placed and used as a building material. Occasionally, a
+Pink Prickly Pear
+will grow on top of a cactus. On the
+Old-gen console version
+and
+Nintendo
+3DS
+version
+, mining the Sand Block underneath a cactus will cause the entire plant to drop.
+Oasis vegetation
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Oasis vegetation
+Oasis vegetation
+consists of plants that grow naturally on
+Sand Blocks
+in the
+Oasis
+biome.
+Bamboo
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Bamboo seen in a
+Jungle
+.
+Bamboo
+grows naturally on
+Jungle grass
+that is submerged under water 2–5 blocks deep. It grows in straight columns at a very slow rate. Bamboo can be cut down with a
+pickaxe
+and can be used to make
+furniture
+or
+Large Bamboo
+.
+Seaweeds
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+All seaweed variants
+"Seaweeds" redirects here. For other items, see
+Seaweed (disambiguation)
+.
+Seaweeds
+are plants that naturally grow on
+Sand Blocks
+submerged under water at the
+Underground
+layer, most notably in
+Ocean Caves
+.
+Sea oats
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+All sea oat variants
+Sea oats
+are plants that naturally grow on
+Sand Blocks
+in the
+Oasis
+and
+Ocean
+biomes. Each tile of sea oats yields 1–2
+Hay
+blocks when harvested with a
+Sickle
+.
+Thorny bushes
+[
+edit
+]
+"Thorn" redirects here. For the magic weapon obtained during a Blood Moon, see
+Blood Thorn
+. For the potion granting the Thorns buff, see
+Thorns Potion
+.
+Thorny bushes from
+the Corruption
+Thorny bushes from the
+Underground Jungle
+Thorny bushes from
+the Crimson
+Thorny bushes from
+Plantera
+Thorny bushes
+or
+thorns
+are plants that damage any player on contact. There are
+(Desktop, Console and Mobile versions)
+four /
+(Old-gen console and 3DS versions)
+two types of thorny bushes:
+Brown bushes from the
+Underground Jungle
+deal 17 base damage.
+Purple bushes from
+the Corruption
+deal 10 base damage.
+(Desktop, Console and Mobile versions)
+Red bushes from
+the Crimson
+deal 10 base damage.
+(Desktop, Console and Mobile versions)
+Pink bushes from
+Plantera
+in
+For the Worthy
+worlds deal 100 base damage.
+[
+9
+]
+Thorny bushes are destroyed after contact with a
+weapon
+,
+tool
+or the player, but invisible projectiles (
+Medusa Head
+,
+Life Drain
+, etc.) do not destroy them. They cannot be obtained as an item. All
+NPCs
+,
+enemies
+, and
+critters
+do not take damage from thorny bushes and cannot destroy them. Specially, all of Plantera's thorny bushes will be destroyed when Plantera is not alive.
+[
+10
+]
+Thorny bushes can grow six tiles in all directions, although their growth is blocked by
+solid objects
+. Unlike
+wild grass plants
+, thorny bushes can still grow if there are background walls behind the soil block.
+The purple and red variants
+spread the Corruption/Crimson
+; the brown variant, however, does not spread
+Jungle grass
+.
+Sunflower
+[
+edit
+]
+Naturally generated Sunflowers in a
+forest
+.
+Sunflowers
+are surface plants that prevent the spread of the
+Corruption
+,
+Crimson
+(
+(Desktop, Console and Mobile versions)
+and
+Hallow
+) on the blocks they are planted, and provide the
+Happy!
+(Desktop, Console and Mobile versions)
+buff
+to nearby players, mildly increasing movement speed and reducing enemy
+spawn rate
+.
+Life Fruit
+[
+edit
+]
+A Life Fruit plant found in the Jungle.
+Life Fruit
+are consumables that permanently increase the player's maximum
+health
+by 5, up to a total of 500 (if 20 are used after 400 health is reached from
+Life Crystals
+). They are found in the
+Underground Jungle
+(Desktop, Console and Mobile versions)
+after defeating at least one
+mechanical boss
+/
+(Old-gen console and 3DS versions)
+during Hardmode
+. Life Fruit spawn rates do not increase as more mechanical bosses are defeated, though the time spent killing the other bosses can give them more time to grow. Life Fruit will glow under the effect of
+Spelunker Potions
+. Life Fruit require 2 contiguous flat jungle grass tiles below the surface line to spawn on, and can break other jungle plants besides Life Fruit and
+Plantera's Bulbs
+to make room for their spawn. They cannot spawn if there are any other Life Fruit intersecting a 121×121/
+101×101
+square centered on the left tile the fruit attempts to spawn on, and if conditions are met, they will spawn with a
+9/10000 (0.09%)
+/
+3/2500 (0.12%)
+chance per update.
+An unmodified jungle will generally have Life Fruit spawn on average every 3 to 15 minutes, depending on world size. Due to requiring flat ground to spawn on, Life Fruit can spawn much more quickly if the player has already mined long horizontal tunnels in the underground Jungle, or if they
+make a farm for them
+.
+Dye plants
+[
+edit
+]
+Dye plants
+can be crafted into
+dyes
+at a
+Dye Vat
+. They can be encountered in various biomes, and show on the map. Dye plants cannot grow if there is another dye plant in a 181×181 square centered on the target tile. Dye plants have a
+1/3000 (0.03%)
+chance of generating when updating a tile with valid conditions. There are 8 types of dye plants (inventory sprites left, placed sprites right):
+Teal Mushroom
+Green Mushroom
+Sky Blue Flower
+Yellow Marigold
+Blue Berries
+Lime Kelp
+Pink Prickly Pear
+Orange Bloodroot
+Strange Plants
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Placed strange plants.
+Strange Plants
+are uncommon
+Hardmode
+quest items that can be traded with the
+Dye Trader
+, who rewards the player with 1 out of 33 special
+dyes
+in accordance to which
+bosses
+and/or
+events
+have been defeated. The player receives a quantity of 6 of the randomly chosen dye type. Strange Plants cannot grow if there is another Strange Plant in a 481×481 square centered on the target tile. Strange Plants have a
+1/15000 (0.01%)
+chance of generating when updating a tile with valid conditions.
+Plantera's Bulb
+[
+edit
+]
+Plantera's Bulb
+Plantera's Bulb
+is a pink plant in the
+Underground Jungle
+that will begin to grow after all 3
+mechanical bosses
+have been defeated (1 will suffice on the
+Nintendo
+3DS
+version
+) and the world is in
+Hardmode
+. It will summon
+Plantera
+when mined with a
+pickaxe
+/
+drill
+, broken by
+explosives
+, hit by a
+Clentaminator
+with
+Solution
+, or if the
+Jungle grass
+under it is
+hammered
+or
+converted
+to another block. Though it cannot be broken by other weapons or projectiles, caution should still be taken if these conditions are met to prevent any unwanted boss fights. Plantera's Bulbs require 2 contiguous flat jungle grass tiles below the surface line to spawn on, and can break other jungle plants besides
+Life Fruit
+and Plantera's Bulbs to make room for their spawn. They cannot spawn if there are any other Plantera's Bulbs intersecting a 301×301 square centered on the left tile the bulb attempts to spawn on, and if conditions are met, they will spawn with a
+3/5000 (0.06%)
+chance per update.
+An unmodified jungle will generally have Plantera's Bulbs spawn on average every 6 to 20 minutes, depending on world size. Due to requiring flat ground to spawn on, Plantera's Bulbs can spawn much more quickly if the player has already mined long horizontal tunnels in the Underground Jungle, or if they
+make a farm for them
+.
+One Plantera's Bulb will automatically spawn once the final mechanical boss is killed for the first time. This first bulb will always spawn on the side opposite the
+Dungeon
+point (thus, near the natural jungle) between 15% and 35% the total width of the world, or 65% and 85% the total width of the world depending on side.
+Pumpkin
+[
+edit
+]
+The stages of pumpkin growth.
+Pumpkins
+grow naturally during
+Halloween
+and can be planted manually with
+Pumpkin Seeds
+sold by the
+Dryad
+. Harvested Pumpkins drop Pumpkin blocks, which can be placed as well as crafted into
+armor
+,
+furniture
+,
+walls
+,
+Pumpkin Pies
+, and
+Pumpkin Moon Medallions
+. Harvested Pumpkins also have a chance to drop the
+Magical Pumpkin Seed
+.
+Decorative, furniture, and wall plants
+[
+edit
+]
+The following items are not considered plants, but are regular
+walls
+,
+blocks
+, and
+furniture
+items with a plant theme instead.
+Christmas Tree
+Potted Trees
+(Desktop, Console and Mobile versions)
+Potted Lava Plants
+(Desktop, Console and Mobile versions)
+Potted Crystal Plants
+(Desktop, Console and Mobile versions)
+Hanging herbs
+(Desktop, Console and Mobile versions)
+Leaf Block
+Mahogany Leaf Block
+(Desktop, Console and Mobile versions)
+Grass Wall
+Flower Wall
+Jungle Wall
+Living Leaf Wall
+(Desktop, Console and Mobile versions)
+Corrupt Grass Wall
+Crimson Grass Wall
+Hallowed Grass Wall
+Furthermore, the
+Clay Pot
+,
+Planter Boxes
+(Desktop, Console and Mobile versions)
+, and the
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+will randomly grow a
+wild grass plant
+if placed on the
+surface
+or in
+Space
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Added Neon and Helium moss variants.
+Added Corrupt vines and Ash vines.
+Added Plantera's thorny bushes in
+For the Worthy
+.
+Desktop 1.4.2.3
+: Fixed every vine type except normal/flower vines from passing on
+paint
+as they grow longer.
+Desktop 1.4.0.1
+:
+Added Oasis vegetation, cattails, lily pads, sea oats, Bamboo, glowing mushroom vines and seaweeds.
+Added Argon, Krypton, and Xenon moss variants.
+Added flower vines to grassy caves.
+Strange Plants
+now show up on the
+Metal Detector
+and only appear during
+Hardmode
+.
+Wild plants on Jungle grass and Glowing Mushrooms no longer grow on
+actuated
+blocks (which used to result in their items immediately breaking off and falling to be collected).
+Desktop 1.3.0.4
+: Dye plants now glow from spelunking effects.
+Desktop 1.3.0.1
+:
+Strange Plants
+introduced.
+Vicious Mushrooms
+introduced.
+Sunflowers
+give a new buff "Happy" when near them, just like the
+Campfire
+.
+Thorny bushes added to
+the Crimson
+.
+Desktop 1.2.1
+:
+Sunflowers
+now reduce Crimson's effects.
+Desktop 1.2
+:
+New plants.
+Crimson grass introduced.
+Desktop 1.1
+:
+Cacti
+no longer damage players that touch them.
+Desktop 1.0.6
+:
+Thorny bushes are now destroyed on contact with the player.
+Cacti
+will no longer cause knockback or destroy blocks as they grow.
+Desktop 1.0.5
+:
+Rate of plant growth is slowed.
+Vines that refused to grow longer than 1 tile in length while underwater will now grow correctly.
+Desktop 1.0.4
+:
+Jungle
+plants now grow underwater.
+References
+[
+edit
+]
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+UpdateWorld()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+UpdateWorld_OvergroundTile()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+UpdateWorld_UndergroundTile()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+KillTile_DropBait()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+PlaceTile()
+in
+Terraria.WorldGen.cs
+and field
+Sets.AllowsPlantsToGrow
+in
+Terraria.ID.WallID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+IsAlchemyPlantHarvestable()
+in
+Terraria.GameContent.Drawing.TileDrawing.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.5
+source code, method
+ExportTileCountsToMain()
+in
+Terraria.SceneMetrics.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.6
+source code, method
+ApplyTouchDamage()
+in
+Terraria.Player.cs
+and field
+TouchDamageImmediate
+in
+Terraria.ID.TileID.Sets.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+UpdateWorld_OvergroundTile()
+in
+Terraria.WorldGen.cs
+and
+UpdateWorld_UndergroundTile()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

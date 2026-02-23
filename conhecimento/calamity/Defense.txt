@@ -1,0 +1,479 @@
+For defense mechanics, refer to
+Defense
+on the vanilla wiki.
+Defense
+is a player statistic that determines how much damage can be taken per hit. The damage the player takes is reduced by half /
+three quarters
+/
+all
+of their defense value. Defense can be increased by equipping
+armor
+and
+accessories
+, or temporarily boosted by various
+buffs
+.
+Some forms of damage are impossible to reduce through defense. Damage from health-draining
+debuffs
+like
+Plague
+or drowning in water are not reduced by defense. Damage taken from lava, however, can be reduced through defense.
+Contents
+1
+Damage Reduction
+2
+Defense Boosts
+2.1
+Items
+2.2
+Buffs and debuffs
+3
+Armor Penetration
+4
+Defense Reduction
+5
+Vanilla changes
+Damage Reduction
+[
+edit
+]
+Main Article:
+Damage reduction
+Damage reduction (DR) is a stat alongside defense that decreases damage that both the player and other NPCs take based on a percentage. The player can boost their damage reduction with certain
+accessories
+, although it scales diminishingly as more damage reduction is gained.
+Defense Boosts
+[
+edit
+]
+For defense granted by armor pieces and their set bonuses, see
+here
+.
+Items
+[
+edit
+]
+Item
+Defense
+Notes
+Aquatic Emblem
++0 to 20
+Gradually builds up when submerged in liquid
+Crown Jewel
++1
+The Community
++2 to 10
+Depending on bosses killed
+Ornate Shield
++2
+Shield of the Ocean
++2
++5
+When submerged in liquid
+Bloody Worm Scarf
++3
+Bloody Worm Tooth
++3
+Marnite Repulsion Shield
++3
+Wulfrum Controller
++3
+For each existing Wulfrum Droid
+Asgard's Valor
++4
+Brittle Star Staff
++4
+For each orbiting Brittle Star
+Dark Sun Ring
++4
++8
+During a
+Solar Eclipse
++16
+At night
+Infected Jewel
++4
++12
+While any debuff is active
++4
+For each additional debuff the player has
+Sand Cloak
++4
+While in the dust veil
+Shield of the High Ruler
++4
+Stress Pills
++4
+Elysian Aegis
++5
+Giant Shell
++5
+-3
+For 3 seconds after taking damage
+Occult Skull Crown
++5
++10
+When
+Weak
+debuff is active
++15
+When
+Armor Crunch
+or
+Confused
+debuff is active
++20
+When
+Ichor
+debuff is active
++25%
+When
+Broken Armor
+debuff is active
+Radiance
++5
++15
+While any debuff is active
++5
+For each additional debuff the player has
+Asgardian Aegis
++6
+The Absorber
++6
+Unholy Tonic
++6
+While in
+The Corruption
+Vicious Tonic
++6
+While in
+The Crimson
+Rampart of Deities
++8
+Affliction
++9
+For the player and their teammates
+The Camper
++10
+Frost Barrier
++10
+Giant Tortoise Shell
++10
+-6
+For 3 seconds after taking damage
+Laudanum
++10
+When
+Weak
+debuff is active
++15
+When
+Armor Crunch
+or
+Confused
+debuff is active
++20
+When
+Ichor
+debuff is active
++25%
+When
+Broken Armor
+debuff is active
+Shattered Community
++10
+Yharim's Gift
++12
+Frost Flare
++15
+When below 50% health
+Profaned Soul Crystal
++15
+At night or when submerged in water or honey
+-15
+At day or when submerged in lava
+Draedon's Heart
++20
+Bloodflare Core
+Up to -50%
+When the player is hit depending on amount of damage taken
+Buffs and debuffs
+[
+edit
+]
+Buff/Debuff
+Defense
+Notes
+Spirit Defense
++3
+Hallowed Defense
++5
+Mushy
++5
+Reaver Rage
++5
+Afflicted
++9
+Crimson Effigy
++10
+Phantomic Shield
++10
+Encased
++30
+Grax Boost
++30
+Crumbling
+-10
+Irradiated
+-10
+Armor Crunch
+-15
+Vulnerability Hex
+-20
+Wither
+-20
+Everclear
+-30%
+Armor Penetration
+[
+edit
+]
+Armor penetration is a statistic that reduces the defense of the player's targets. For instance, a
+Purple Slime
+normally has 6 defense. If the player has 5 armor penetration and attacks the slime, then the slime will take damage as if it only had 1 defense instead.
+Source
+Armor penetration bonus
+Condition
+Wulfrum Blunderbuss
+3
+Always
+Badge of Bravery
+5
+Melee
+Tin armor
+5
+Set bonus
+Marnite Obliterator
+5
+Always
+Experimental Wulfrum Fusion Array
+10
+Always
+Filthy Glove
+8
+When performing a
+stealth strike
+Marnite Deconstructor
+10
+Always
+Sand Shark Tooth Necklace
+10
+Always
+Reaper Tooth Necklace
+15
+Always
+Omega Blue armor
+15
+Set bonus
+Electrician's Glove
+8
+When performing stealth strikes
+Nanotech
+15
+When performing stealth strikes
+Defense Reduction
+[
+edit
+]
+Several weapons can permanently lower an
+enemy
+'s defense on hit. These defense reduction effects cannot stack with themselves or each other, unless marked with the + symbol.
+Source
+Defense Reduction
+Earth
++1
+Grand Guardian
++1
+Majestic Guard
++1
+Apoctolith
+15
+Anti-materiel Rifle
+25
+Vanilla changes
+[
+edit
+]
+Items with their defense values changed:
+Item
+Vanilla
+Calamity
+Notes
+Adamantite armor
+set bonus
+0
+≤10
+While continuously dealing damage.
+Fairy Boots
+0
+6
+When
+Fairies
+are nearby.
+Magma Skull
+0
+3
+Molten Charm
+0
+3
+Molten Skull Rose
+0
+4
+Obsidian Skull
+1
+2
+Obsidian Skull Rose
+0
+3
+Shackle
+1
+3
+Squire's Great Helm
+13
+12
+Squire's Greaves
+18
+16
+Squire's Plating
+27
+23
+Valhalla Knight's Breastplate
+24
+21
+Valhalla Knight's Greaves
+24
+21
+Valhalla Knight's Helm
+20
+18
+Certain vanilla
+modifiers
+have been
+changed
+which have the following effects on defense:
+Armored now increases defense by 2 instead of 3.
+Hard now increases defense by 5 instead of 1.
+Spiked now increases defense by 2.
+The
+Tipsy
+debuff no longer decreases defense by 4.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

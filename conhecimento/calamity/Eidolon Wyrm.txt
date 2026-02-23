@@ -1,0 +1,820 @@
+Eidolon Wyrm
+Statistics
+Type
+Burrowing Enemy
+Environment
+Abyss
+Max Life
+160,000 /
+320,000
+/
+360,000
+KB
+Resist
+100%
+Immune to
+Banner
+Eidolon Wyrm Banner
+Resistances
+Cold
+-
+Water
+Resistant
+Sickness
+Vulnerable
+Electricity
+Vulnerable
+Heat
+Resistant
+Drops
+Coins
+25
+Item
+(Quantity)
+Rate
+Voidstone
+(30-40)
+100%
+Lumenyl
+(After defeating
+Leviathan and Anahita
+)
+(6-8 /
+8-11
+)
+100%
+Ectoplasm
+(After defeating
+Plantera
+)
+(8-12)
+100%
+Void Edge
+(After defeating
+Polterghast
+)
+33.33%
+Eidolic Wail
+(After defeating
+Polterghast
+)
+33.33%
+Eidolon Staff
+(After defeating
+Polterghast
+)
+33.33%
+Abyss Shell Fossil
+2%
+Sounds
+Hurt
+Killed
+Scream
+The
+Eidolon Wyrm
+is an
+enemy
+that spawns in the 4th layer of the
+Abyss
+and is also summoned by the
+Primordial Wyrm
+during its first four phases. It is initially passive and will not attempt to hurt the player in any way.
+The Eidolon Wyrm will become aggressive when at least one of the following conditions are met:
+The player gets near it or damages it.
+The player is inflicted with the
+Chaos State
+debuff
+.
+The Primordial Wyrm is alive.
+Once provoked, it
+screams
+and starts attacking the player by chasing them like a
+Wyvern
+. Only the head segment can deal contact damage and take damage. The head segment inflicts the
+Hadopelagic Pressure
+debuff.
+Contents
+1
+Segments
+2
+Notes
+3
+Trivia
+4
+History
+Segments
+[
+edit
+]
+Eidolon Wyrm Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+0 (Passive)
+170 /
+340
+/
+459
+(Provoked)
+Max Life
+160,000 /
+320,000
+/
+360,000
+Defense
+70
+DR
+0%
+KB
+Resist
+100%
+Inflicts
+debuff
+Hadopelagic Pressure
+100% chance
+Debuff duration
+5 seconds (Contact)
+Debuff tooltip
+Rapidly sinking to a watery grave
+Eidolon Wyrm Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+160,000 /
+320,000
+/
+360,000
+Defense
+0
+DR
+0%
+KB
+Resist
+100%
+Eidolon Wyrm Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+160,000 /
+320,000
+/
+360,000
+Defense
+0
+DR
+0%
+KB
+Resist
+100%
+Notes
+[
+edit
+]
+The Eidolon Wyrm will not spawn if another Eidolon Wyrm is already present.
+The Eidolon Wyrm can be detected with the
+Lifeform Analyzer
+.
+In the
+Get fixed boi
+seed, it plays the
+Sunskater
+squeak sound instead of its usual roar sound.
+It has a total of 42 segments.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Eidolon Wyrm:
+"Relatives of the auric dragons, they adapted to hide away in a forgotten corner of the world to survive the great purges. And yet even without auric souls, the power of eidolon wyrms rivals many of their brethren who possessed them."
+An
+eidolon
+in Greek Literature is a spirit-like image of a person, either living or dead.
+The term "eidolon" describes something idolized (potentially in the sense of a cult).
+This also gives them a connection to the
+Eidolist
+, as their names, appearance, significance, and spawn areas are similar.
+Its design is based on a creature from the aquatic exploration game
+Subnautica
+, known as the
+Ghost Leviathan
+. The original sprite was also a copy of the Ghost Leviathan's design.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+No longer has 15% damage reduction.
+Now inflicts Hadopelagic Pressure on contact instead of Crush Depth.
+Now animates in the bestiary when hovered over or selected.
+Fixed bestiary loot report displaying Eidolic Wail, Eidolon Staff, Lumenyl, and Void Edge twice.
+2.0.4.005
+: Fixed multiplayer desyncs which caused it to appear as only a head.
+2.0.4.002
+: Fixed it not properly targeting a new player in multiplayer.
+2.0.4.001
+:
+Now has 25% less health and 10% less damage in Master Mode.
+No longer deals
+10%
+/
+16%
+more damage.
+Now drops Abyss Shell Fossil at a 2% chance, and now drops Lumenyl after defeating Anahita and Leviathan instead of Calamitas Clone.
+2.0.3.007
+: Now only requires 10 kills to obtain its banner.
+2.0.2.001
+: No longer summons cultist projectiles and no longer uses telekinesis.
+1.5.1.001
+:
+No longer pushes the player if the Adult Eidolon Wyrm is alive.
+Now drops 6-8 /
+8-11
+Lumenyl at a 100% chance instead of 6-8 at a 100% chance with a 50% chance to drop an extra 2-3 in Expert Mode.
+Now vulnerable to electricity and sickness debuffs, but resistant to water and heat debuffs.
+1.5.0.002
+: No longer drops the Lunar Cultist set.
+1.5.0.001
+:
+Nerfed defense from 300 to 70.
+Decreased Crush Depth duration from 20 seconds to 5.
+No longer drops Halibut Cannon.
+1.4.5.001
+:
+Now picks an area to swim around in when it spawns. Movement has been adjusted to be more natural.
+Now swims down and despawns after killing the player.
+1.4.3.002
+: Now only drops Ectoplasm after defeating Plantera.
+1.4.3.001
+:
+Nerfed contact damage from 170 /
+340
+/
+425
+/
+488
+to 170 /
+340
+/
+374
+/
+394
+.
+Now drops Lunar Cultist Hood and Lunar Cultist Robe at a 10% chance instead of 100%.
+1.4.2.103
+: No longer blocks spawn rates with Colossal Squids and Reaper Sharks.
+1.4.2.002
+: Decreased Halibut Cannon drop rate from
+1%
+to
+0.01%
+.
+1.4.1.003
+: Decreased minimum coin drop amount from
+10
+to
+25
+.
+1.4.1.002
+: Fixed it having inconsistent health values across segments.
+1.4.1.001
+:
+Nerfed health from 200,000 /
+400,000
+to 160,000 /
+320,000
+.
+Buffed contact damage from 130 /
+260
+to 170 /
+340
+, and projectile damage from 120 to 160.
+Increased despawn range.
+No longer inflicts Horror and Marked for Death in Normal and Expert Mode.
+Now has gores.
+Resprited. Previous sprite was
+1.4.0.001
+: Nerfed damage reduction from 30% to 15%.
+1.3.4.101
+: Can now drop 30-41 Voidstone.
+1.3.4.001
+:
+Nerfed health from 330,000 /
+660,000
+to 200,000 /
+400,000
+.
+Can now drop Halibut Cannon at a 1% chance.
+1.3.3.011
+:
+No longer produce dusts and is no longer slightly transparent.
+Resprited. Previous sprite was
+1.3.3.001
+: Can now drop Ectoplasm and Lumenyl after defeating Calamitas.
+1.3.2.001
+: Can now be detected by the Lifeform Analyzer and its upgrades.
+1.3.1.001
+:
+Buffed health from 300,000 /
+600,000
+to 330,000 /
+660,000
+.
+Lowered the force of telekinetic push.
+Can no longer naturally spawn if any other Abyss minibosses are currently alive.
+1.3.0.001
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

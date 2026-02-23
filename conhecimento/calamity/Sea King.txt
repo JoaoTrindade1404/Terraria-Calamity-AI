@@ -1,0 +1,1015 @@
+Sea King
+Map icon
+Statistics
+Type
+NPC
+Environment
+Valid house
+Max Life
+7,500
+Defense
+25
+KB
+Resist
+35%
+Grants
+buff
+Amidias' Blessing
+Buff duration
+10 minutes (Help option)
+Buff tooltip
+You are blessed by Amidias
+Lets you breathe underwater, even in the Abyss!
+Just don't get hit...
+Inflicts
+debuff
+Clammed
+100% chance
+Debuff duration
+4 seconds (Snap Clam attack)
+Debuff tooltip
+Clapped by Snap Clams
+Sounds
+Hurt
+Killed
+If you were looking for something other than the town NPC, see
+Amidias (disambiguation)
+.
+The
+Sea King
+is an
+NPC
+vendor that provides a plethora of helpful information, several useful weapons, and a unique
+buff
+known as
+Amidias' Blessing
+.
+The Sea King will immediately spawn upon killing a
+Giant Clam
+, but if killed he will only move in once the following conditions have been met:
+There is an empty
+house
+.
+The
+Desert Scourge
+has been defeated.
+When threatened by
+enemies
+, he will defend himself with
+Snap Clams
+.
+Contents
+1
+Items sold
+1.1
+Inventory
+2
+Help
+3
+Living preferences
+4
+Names
+5
+Quotes
+5.1
+Interaction Quotes
+5.2
+Happiness Quotes
+6
+Notes
+7
+Trivia
+8
+History
+Items sold
+[
+edit
+]
+Inventory
+Item
+Cost
+Availability
+Shellshooter
+2
+Always available.
+Snap Clam
+2
+Always available.
+Sand Dollar
+1
+Always available.
+Waywasher
+2
+Always available.
+Amidias' Trident
+2
+Always available.
+Enchanted Conch
+2
+Always available.
+Polyp Launcher
+2
+Always available.
+Truffle Worm
+25
+In
+Hardmode
+.
+Bloodworm
+1
+After
+The Old Duke
+is defeated.
+Any Pylon
+10
+When in a specific
+biome
+and is
+happy
+enough.
+Help
+[
+edit
+]
+Bubble
+When the player selects the Sea King's "Help" option, they will be granted the
+Amidias' Blessing
+buff for 10 minutes, allowing them unlimited underwater breathing until they get hit for 50 or more damage or the duration is over. The Sea King will also tell the player some information about the world in the form of tips, hints, or
+lore
+. After certain milestones are reached, all possible Help dialogues will be replaced with new ones.
+During
+Pre-Hardmode
+:
+"There are rumors of ores that lay in latency. When you defeat certain bosses you will undo the ancient magic which conceals those materials."
+"Have you heard of the city in the Brimstone Crags? It lies in the Underworld, and was constructed beneath the Abyss. It was once the oldest and largest city in the world, though it seems nothing but danger lies there now. It would be wise to avoid it."
+"Ah yes, the Abyss. That trench is full of powerful creatures that could devour you in a heartbeat. I would explore the dungeon first."
+"The Sulphurous Seas are dangerous. The toxic waters will burn your skin, but if you can brave them you will be able to reach the Abyss, where there are powerful weapons and dangers aplenty."
+"The Sulphurous Sea was created more than a millenia ago, but it has gotten truly unbearable in the past decades. It's the fault of that accursed robot, Draedon, dumping waste and abandoned projects in there constantly. It's viler than it's ever been, thanks to him."
+"Be careful what you attack in the [Corruption / Crimson]. You might just unveil a greater threat than what was there before."
+"Scattered across the lands are shrines dedicated to the gods. They contain powerful gear that may help you on your adventures."
+"I assume you have heard of the legendary ninja, Statis? He and his clan worshiped the God of slime, who may be a survivor of the war due to its trickery and knowing when to hide or flee."
+"The [Corruption / Crimson] is a relatively recent development in the world, and its formation marked the start of Yharim's treacherous war. Although the source of its growth would be sealed away, nothing was ever done about the original manifestations.
+"Throughout the world lie various structures left behind by Draedon. Archaic defenses may remain, but the goods inside may be worth your while."
+During
+Hardmode
+:
+"Have you ever heard of the Archmage, Permafrost? Once an advisor to Yharim, he one day vanished and Calamitas abandoned Yharim's cause soon after. From what I know, Permafrost was akin to a father to her. Perhaps if she had something to do with his disappearance, he may yet live...?" (only if Cryogen has not been defeated)
+"I would recommend saving some of your old items. You never know if you can engineer them into stronger weapons in the future."
+"If you take an idol down to the Brimstone Crags you might be able to see just what is lurking in the shadows."
+"Azafure, the city founded in the Brimstone Crags, was one of the first places to support Yharim in his war. Now, it is nothing more than ruins... Just what happened there?"
+"If you've gathered the souls used to power those automatons head once more to the jungle. You will find a powerful enemy to fight, which will unleash the full fervor of the jungle once defeated. Do not underestimate it!"
+"Be careful when defeating Plantera and the Golem. You might accidentally unleash a new threat in the jungle that needs to be quelled."
+"When exploring the jungle temple be careful. You may not wish to disturb the Lihzahrd's idol, the Golem. It's quite the destructive force."
+After
+Golem
+has been defeated:
+"The men at the front of the dungeon are performing a ritual to keep the Moon Lord contained in his prison. In order to gain Yharim's attention, however, you may need to defeat them."
+"The Abyss has become far more active than before. You might be able to mine some of the volcanic rubble contained within."
+"The nature of this plague in the jungle bothers me; it certainly is not the average infection. From afar they seem normal, yet up close it is obvious that the infected creatures are equipped with lights and metallic plating. Whatever it may be, it certainly isn't natural."
+After
+Moon Lord
+has been defeated:
+"Your adventure focuses to the jungle it seems. The Dragonfolly and its swarming offspring should be eliminated before their numbers spiral out of control."
+"Profaned creatures now lurk in the Hallow and in Hell. If you destroy enough and gather their essence together you shall be able to capture the attention of the Profaned Guardians."
+"The Profaned Guardians serve Providence, one of the few Gods even I despise. The Guardians attempt to eliminate threats to their Goddess preemptively, and it is likely that their next target is you."
+"Providence can likely be drawn out for combat by using the relic her Guardians left behind. I wonder... Why has Yharim not challenged her? Is he simply that negligent now?"
+"Providence was a great threat to Yharim and his army. She would appear out of seemingly thin air, wreck havoc, and vanish before much damage could be done to her. Perhaps she would be overconfident in facing but a single warrior."
+After
+Providence, the Profaned Goddess
+has been defeated:
+"The Mark of Providence holds a significant portion of Providence's brand of magic, easily distinguishable from all others. Activating it in certain places would have some... risky consequences."
+"I do wonder what has happened to Braelor and Statis. I have heard or seen very little of either. In my days, both were great heroes to those who worshiped the Gods. Have they been killed, captured, or are they simply in hiding?"
+After
+Polterghast
+has been defeated:
+"The Abyss holds many secrets revealed with time. Checking it out again may not be a bad idea."
+"Ah...I can sense a powerful change in the weather. You may want to venture to the Sulphurous Seas once more during the rain to experience it."
+After
+The Devourer of Gods
+has been defeated:
+"The Devourer's armor was specially made by Draedon. Extremely flexible yet durable and massive, it may be one of his most impressive creations. I shudder to think of what unholy things he may be able to create now, if his research has not stopped."
+"With the cosmic steel you can fashion many of your weapons into much more powerful forms."
+"The Devourer of Gods is truly an enigma. Some say it's not even from this world at all. What is known is that he is a being that can devour the essence of Gods entirely, leaving absolutely nothing left. It's no wonder Yharim recruited that monster."
+After
+Yharon, Dragon of Rebirth
+has been defeated:
+"Auric is near impossible to work with without being attuned to a Dragon or using the claimed soul of a Dragon to perform a "mock" attunement. However, if one can work with it truly powerful things can be created; enough so that using it in anything was deemed heretical by the Gods."
+"The Golden Heretic, Yharim, possesses strength that may just surpass all of the Gods. When you face him, be well prepared for the battle of your life."
+"Draedon isn't a frontline fighter; he is a scientist and inventor. He is unlikely to face you directly, and will likely have his creations confront you instead. Be prepared for anything that blasphemous machine could throw at you."
+Living preferences
+[
+edit
+]
+Happiness Level
+Biome
+Neighbor
+Love
+n/a
+n/a
+Like
+Ocean
+Pirate
+Dislike
+Desert
+Demolitionist
+Hate
+n/a
+Angler
+Names
+[
+edit
+]
+The Sea King will always be named Amidias.
+Quotes
+[
+edit
+]
+Interaction Quotes
+[
+edit
+]
+While Homeless:
+"How much more has the world fallen to ruin? Even the Tyrant's empire..."
+During the daytime:
+"
+My home
+may have been destroyed and my people lost... But I will assist you to honor their memory."
+"How odd it is, that your people leave the care of those yet to be born to the females. Our males carry the eggs until they hatch."
+"How can I survive on land? Ah, that is a secret. No, actually...I can breathe air like you!"
+"Ah, if only you could have seen the beauty of a kingdom submerged in water. The way the light refracted and shone over our coral homes..."
+Only at
+night
+:
+"There lurk horrifying creatures beyond the light of our homes. You should take care."
+"My eyes are not well suited to bright lights after so many years of darkness. The peace of the night is welcome."
+"Oh, me? I do not sleep, it is part of my nature."
+During a
+Blood Moon
+:
+"Since ancient times people have said that deities cause celestial events. Which one then, is the cause for these?"
+"I'm never keen on these nights. They're so violent."
+During
+Hardmode
+:
+"Your presence is now known to a great many things. It is unlikely that they will be as friendly towards you as I have been."
+"Hm... The veil has fallen, and the world begins to show its true colors. I hope you will trek a righteous path, though even I am not sure what that may be."
+If
+Moon Lord
+has been defeated:
+"These days, the night sky feels... just a little less oppressive now."
+"Some of these beings I had thought previously to be only legends. To see them in all their glory... what a macabre privilege."
+If
+The Devourer of Gods
+has been defeated:
+"To see that Tyrant's serpent free of its shackles. It gave me chills."
+When
+Angler
+is present:
+"Meet me at [Name of Angler]'s house at night. We're going to throw him to the
+Trashers
+."
+"Not sure how [Name of Angler] has not been roasted and digested by now, hanging around the
+sulphuric seas
+for so long. Perhaps it has gotten to his head."
+When
+Party Girl
+is present:
+"[Name of Party Girl] asked if my nose could be used as a vuvuzela. What is a vuvuzela?"
+When
+Brimstone Witch
+is present:
+"I must admit, the Witch's presence is unsettling to me. But so many years have passed, and she too has suffered much."
+Happiness Quotes
+[
+edit
+]
+When homeless:
+"Thank you for your service, but I am afraid I am without a home now."
+When far from home:
+"My scales will dry away from shelter. I am too far from my home."
+When in a sparse area:
+"Ah the quiet of solitude is something I much enjoy."
+When overcrowded:
+"The living conditions here are quite cramped, are they not?"
+"I disliked leveraging my status but when I was royalty, I was far more accustomed to having less people around."
+When in the Ocean:
+"So close to the ocean. It is bittersweet, though I cannot help but like it."
+When in the Desert:
+"The sun is too harsh on me. I dislike the arid climate here."
+When in an Evil Biome or Dungeon:
+"This is simply no place to live. Let us depart immediately."
+When near the Pirate:
+"The way <Name of Pirate> the Pirate acts is a bit too coarse for me, but his love of the ocean is something I can quite appreciate!"
+When near the Princess:
+"That child, <Name of Princess> the Princess. She is an innocent soul. Let us hope the horrors of war never reach her."
+When near the Demolitionist:
+"I've had quite enough carnage for one lifetime thank you! <Name of Demolitionist> the Demolitionist's destructive tendencies are a bit insensitive."
+When near the Angler:
+"<Name of Angler> the Angler is just a child, but his attitude towards marine life is unacceptable! Absolutely unacceptable!"
+When Happiness is neutral:
+"I am satisfied."
+Notes
+[
+edit
+]
+Unlike all other town NPCs, the Sea King cannot drown.
+Since Amidias' Blessing provides unlimited breath in all watery areas, including the
+Abyss
+, it makes him very useful for exploration.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Sea King:
+"The seventeenth ruler of the constitutional monarchy of Ilmeris since the tribes of the Ilmeran Sea unified, under the Electric Goddess, Otonilou, and the elusive God of the Seas. Alas, one cannot be a ruler without subjects, and while he remains respected by those who opposed Godseeker Yharim, his kingdom is no more."
+The Sea King has only one possible name, sharing this trait with
+Santa Claus
+, the
+Archmage
+, and the
+Brimstone Witch
+.
+The Sea King, along with the Archmage, are two characters with large roles in the
+lore
+.
+Further supporting this claim, many of the Sea King's quotes are references to the lore, such as mentioning his whole kingdom being evaporated by
+Calamitas
+.
+The Sea King mentions Lord Yharim when selecting Help after defeating Yharon, who is a prominent figure in the lore.
+The dialogue about "males carrying young" is a reference to real-world seahorse biology, playing to the fact that the Sea King's design is derived from said animal.
+The quote about the
+Angler
+is a reference to him dropping the
+Golden Fishing Rod
+when fed to the
+Trasher
+.
+In the mod's source files, the Sea King is referred to as 'SEAHOE'.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Increased Truffle Worm buy price from
+15
+to
+25
+, but decreased Bloodworm's buy price from
+2
+to
+1
+.
+No longer sells Coral Cannon, Urchin Flail, Shrimp Po' Boy, or Fries.
+Now vulnerable to electricity and sickness debuffs, but resistant to water and heat debuffs.
+Removed a dialogue line about the Angler.
+2.0.5
+: Fixed Shrimp Po' Boy and Fries not being sold in the Don't dig up seed.
+2.0.4.002
+: Increased Truffle Worm buy price from
+10
+to
+15
+.
+2.0.3.004
+: Resprited Amidias' Blessing. Previous sprite was
+2.0.3.002
+: Fixed Pre-Hardmode help dialogue options not working unless it included a prompt for the world evil.
+2.0.2.001
+:
+Changed Bestiary entry from "The Sea King of an ancient civilization long lost to the sands of time— and the desert. He is able to give useful advice on the world around you, having lived for so long. He also used to like clams." to "The Sea King of an ancient civilization long lost to the sands of time— and the desert. He is able to give useful advice on the world around you, having lived for so long."
+Now sells Shrimp Po' Boy for
+5
+50
+while in the Ocean biome, and Fries for
+2
+while in the Ocean after defeating Eye of Cthulhu if he is happy enough.
+2.0.1.002
+:
+Bestiary icon is now animated during interaction.
+Amidias' Blessing now only removes itself after taking more than 50 damage.
+2.0.0.003
+: Fixed an error in the dialog regarding the Demolitionist.
+2.0.0.001
+: Now sells Truffle Worms for
+10
+after defeating Wall of Flesh instead of after defeating Duke Fishron.
+1.5.1.001
+:
+Fixed a spelling error of "Lihzahrd" in his quote.
+Rewrote a quote about shrines which previously contained outdated information.
+1.5.0.003
+: Removed "Ah, the dragon Yharon is fickle. You may find that he will refuse to use his full power unless you are strong enough to unleash the power of the Dark Sun." and "The dungeon is a dark place. None of us know of its true purpose, however, the ancient Eidolist cultists used it for worship before Lord Yharim took it over." dialogs.
+1.5.0.001
+:
+Can now sell Gills, Water Walking and Flipper Potions for
+1
+each.
+Decreased buy price for Truffle Worm from
+40
+to
+10
+, and Bloodworm from
+8
+to
+2
+.
+No longer sells Desert Medallion, Caustic Tear, or Seafood.
+Rewrote dialogue:
+While homeless:
+"How much more has the world fallen to ruin? Even the Tyrant's empire..."
+"Thank you for your service, my child, but I am afraid I am without a home now."
+During the Day:
+"My home may have been destroyed and my people lost... But I will assist you to honor their memory."
+"How odd it is, that your people leave the care of those yet to be born to the females. Our males carry the eggs until they hatch."
+"How can I survive on land? Ah, that is a secret. No, actually... I can breathe air like you!"
+"Ah, if only you could have seen the beauty of a kingdom submerged in water. The way the light refracted and shone over our coral homes..."
+During the Night:
+"There lurk horrifying creatures beyond the light of our homes. You should take care."
+"My eyes are not well suited to bright lights after so many years of darkness. The peace of the night is welcome."
+"Oh, me? I do not sleep, it is part of my nature."
+If the Party Girl is present:
+"[Name of Party Girl] asked if my nose could be used as a vuvuzela. What is a vuvuzela?"
+If the Angler is present:
+"Meet me at [Name of Angler]'s house at night. We will throw him to the Trashers."
+"Not sure how [Name of Angler] has not been roasted and digested by now, hanging around the sulphuric seas for so long. Perhaps it got to his head."
+If the Drunk Princess is present:
+"Rumor has it [Name of Drunk Princess] drinks to forget her troubled past."
+If the Brimstone Witch is present:
+"I must admit, the Witch's presence is unsettling to me. But so many years have passed, and she too has suffered much."
+During a Blood Moon:
+"Since ancient times people have said that deities cause celestial events. Which one then, is the cause for these?"
+"I've never been keen on these nights. Such violence."
+During Hardmode:
+"Your presence is now known to a great many things. It is unlikely that they will be as friendly towards you as I have been."
+"Hm... The veil has fallen, and the world begins to show its true colors. I hope you will trek a righteous path, though even I am not sure what that may be."
+If the Moon Lord has been defeated:
+"These days, the night sky feels... just a little less oppressive now."
+"Some of these beings I had thought previously to be only legends. To see them in all their glory... what a macabre privilege."
+If The Devourer of Gods has been defeated:
+"To see that Tyrant's serpent free of its shackles. It gave me chills."
+Help dialogue:
+Anytime:
+"There are rumors of ores that lay in latency. When you defeat certain bosses you will undo the ancient magic which conceals those materials."
+"Have you heard of the Brimstone Crags? It was once a grand kingdom, not too different from my own. However, it also met a similar fate. I would not advise going down there, unless you seek a painful death."
+"Ah yes, the Abyss. That trench is full of powerful creatures that could devour you in a heartbeat. I would explore the dungeon first."
+"The Sulphurous Seas are dangerous. The toxic waters will burn your skin, but if you can brave them you will be able to reach the Abyss, where there are powerful weapons and dangers aplenty."
+"The Sulphurous Seas were created long ago, when Yharim's dungeon could no longer hold as many corpses as it needed to. Many of the bodies were dumped into the ocean. This, along with severe pollution from the heydays of Draedon's experiments have turned a paradise into a wasteland."
+"Be careful what you attack in the [World Evil]. You might just unveil a greater threat than what was there before."
+"Scattered across the lands are shrines dedicated to the gods. You can take whatever is in them, but a few items you may not be able to use until much later."
+"I'm assuming you've heard the legends that speak of the ninja, Statis? There are some who say that if you were able to defeat the gods which his clan once worshipped you would be able to harness some of his powers."
+"The dungeon is a dark place. None of us know of its true purpose, however, the ancient Eidolist cultists used it for worship before Lord Yharim took it over."
+"The [World Evil] used to be easily manageable and controlled by nature. However, the recent wars and pollution have tipped the balance out of favor."
+"Throughout the world lie various structures left behind by Draedon. Archaic defenses may remain, but the goods inside may be worth your while."
+During Hardmode:
+"Have you heard of the story of Archmage Permafrost? Rumor has it he's been locked away in an icy prison by Lord Yharim. Perhaps you would be able to free him if Cryogen was destroyed."
+If Cryogen has been defeated this dialog will be replaced with "You will find more ores have been unlocked due to the magic sealing them away being dispelled. Some of them may require more than just the ore itself to create."
+"I would recommend saving some of your old items. You never know if you can engineer them into stronger weapons in the future."
+"Once those mechanical creations have been defeated you would do well to seek out the crippled clone of the witch, Calamitas. It might provide some useful weaponry."
+"If you take an idol down to the Brimstone Crags you might be able to see just what is lurking in the shadows."
+"The Brimstone Crags... Yharim despised that place, and did everything he could to raze it to the ground. It might explain a few things about him."
+"If you've gathered the souls used to power those automatons head once more to the jungle. You will find a powerful enemy to fight, which will unleash the full fervor of the jungle once defeated. Do not underestimate it!"
+"Be careful when defeating Plantera and the Golem. You might accidentally unleash a new threat in the jungle that needs to be quelled."
+"When exploring the jungle temple be careful. You may not wish to disturb the Lihzard's idol, the Golem. It's quite the destructive force."
+If Golem has been defeated:
+"The men at the front of the dungeon are performing a ritual to keep the Moon Lord contained in his prison. In order to gain Yharim's attention, however, you may need to defeat them."
+"The Abyss has become far more active than before. You might be able to mine some of the volcanic rubble contained within."
+"The plague was just one of the many experiments authorized by Yharim to raze towns to the ground. This is probably one of the few he shelved for being too terrible."
+If the Moon Lord has been defeated:
+"Your adventure focuses to the jungle it seems. The Dragonfolly and its swarming offspring should be eliminated before their numbers spiral out of control."
+"Profaned creatures now lurk in the Hallow and in Hell. If you destroy enough and gather their essence together you shall be able to capture the attention of the Profaned Guardians."
+"The Profaned Guardians will do anything to protect their goddess. Makes sense they would die for her since they can be revived just as quickly."
+"Touching Providence's offerings is usually a death wish. Shame that Yharim didn't think to just mess with her things to get her out of hiding."
+"Providence is as much the sun goddess as much as the Moon Lord is the moon god. They are two sides of the same coin, choosing to remain neutral amongst our petty squabbles."
+"The stories have it that when Providence faced and defeated Yharim and his forces she lost a lot of energy and reverted to a more skeletal form. She's merely a fraction of the power she was before."
+If Providence, the Profaned Goddess has been defeated:
+"The Rune of Kos holds a significant portion of Providence's brand of magic, easily distinguishable from all others. Activating it in certain places would have some... risky consequences."
+"Ironic, is it not, that Statis was defeated by the very Sentinel his people fashioned their art of stealth from. Fate so often weaves cruel tales."
+"The Dungeon seems to be more active now. You may hear the faint whisperings of angry spirits who have not left to the Void... I would recommend searching there before taking on the Sentinels."
+If Polterghast has been defeated:
+"The Abyss holds many secrets revealed with time. Checking it out again may not be a bad idea."
+"Ah... I can sense a powerful change in the weather. You may want to venture to the Sulphurous Seas once more during the rain to experience it."
+If The Devourer of Gods has been defeated:
+"The Devourer of God's cosmic armor is unique in that it is capable of not only protecting his body from tearing itself apart when ripping through the fabric of space and time, but also allows him to control his powers."
+"With the cosmic steel you can fashion many of your weapons into much more powerful forms."
+"The Devourer of Gods is extremely powerful. However, he is young, foolhardy, and very lazy. Perhaps if he had been given time to develop he would have turned into quite the threat."
+"Ah, the dragon Yharon is fickle. You may find that he will refuse to use his full power unless you are strong enough to unleash the power of the Dark Sun."
+If Jungle Dragon, Yharon has been defeated:
+"Pockets of ore have appeared once more in the land. This will allow you to create the most powerful weaponry and armor imagined!"
+"Lord Yharim possesses god-like strength. He may not even fight you at full power which is fortunate for you. His attacks may just kill you in one hit, so be careful."
+"Draedon's style of confrontation is very... alien and hands-off. You may be more likely to fight any one of his mechs before taking him down."
+1.4.5.002
+:
+Help quotes are now spoken in a rotation.
+Now has a quote regarding the Arsenal Labs, and moved the Acid Rain quote to post-Polterghast.
+1.4.5.001
+: Fixed grammar issues in some of his quotes.
+1.4.4.002
+: Now sells the consumable Caustic Tear after defeating the Acid Rain.
+1.4.3.002
+: Fixed various apostrophes in the dialogues.
+1.4.2.108
+: Fixed an issue that prevented his party hat from being properly placed.
+1.4.2.106
+: Can now be teleported to King Statues.
+1.4.2.101
+:
+Buffed health from 250 to 7500, defense from 15 to 25, and nerfed knockback resistance from 50% to 45%.
+Now has new quote if the Drunk Princess is present.
+No longer immune to Lovestruck or Stinky.
+1.4.2.004
+: Now requires Desert Scourge to be defeated to respawn.
+1.4.2.002
+:
+Fixed Amidias' Blessing's tooltip spelling "breathe" as "breath".
+Fixed various grammar errors in dialogue.
+Fixed Bumblebirb related dialogue appearing far later than intended.
+1.4.2.001
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

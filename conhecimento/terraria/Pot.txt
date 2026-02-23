@@ -1,0 +1,1165 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Pot
+.
+Pot
+Statistics
+Type
+Background object
+Dimensions
+2 wide × 2 high
+Internal
+Tile ID
+:
+28
+This article is about the naturally-generated pots, broken upon contact with weapons. For the craftable pots, see
+Clay Pot
+and
+Cooking Pot
+. For the decorative pots, see
+Portable Kiln
+.
+Pots
+are common
+background objects
+generated at world creation in random areas. When broken with any
+weapon
+or
+tool
+, they will drop
+coins
+and/or random common items. Pots cannot be picked up, never respawn, and cannot be crafted, even with
+Ecto Mist
+.
+Contents
+1
+Types
+2
+Upon breaking
+3
+Notes
+4
+Trivia
+5
+Gallery
+6
+History
+7
+References
+Types
+[
+edit
+]
+Pot
+Spawning location
+Forest
+,
+Underground
+,
+Cavern
+Snow biome
+,
+Ice biome
+Jungle
+,
+Underground Jungle
+Dungeon
+The Underworld
+The Corruption
+,
+Underground Corruption
+The Crimson
+,
+Underground Crimson
+Spider Nest
+Pyramid
+Jungle Temple
+Marble Cave
+Underground Desert
+Upon breaking
+[
+edit
+]
+Upon breaking a Pot, the game follows the process below to decide what happens:
+[
+1
+]
+There is a small chance that a
+Coin Portal
+will spawn in place of the Pot's normal drops. A Coin Portal displays briefly as a floating circular effect, dispensing
+5–15
+, one at a time, before disappearing. The chance of a portal spawning is based on the pot type and the closest player's
+luck
+.
+Pot Type
+Chance of coin portal spawning
+Forest
+Pots
+1/500
+Tundra
+Pots
+1/461
+Jungle
+Pots
+1/400
+Dungeon
+Pots
+1/384
+Underworld
+Pots
+1/365
+Corruption
+/
+Crimson
+Pots
+1/365
+Spider Nest
+Pots
+1/272
+Pyramid
+Pots
+1/125
+Lihzahrd
+Pots
+1/250
+(Hardmode)
+/ 1/500
+(pre-Hardmode)
+Marble Cave
+Pots
+1/375
+Underground Desert
+Pots
+1/461
+If it is in front of natural dungeon walls and below the surface level, there is a 1/35 (2.85%) chance to drop a
+Golden Key
+. If it drops, the process ends.
+If the player is playing on the secret world seed
+For the Worthy
+, there is a 1/6 chance the pot will drop a lit bomb. If this happens, the process ends.
+If the player is playing on the secret world seed
+Remix
+, there is a 1/5 chance that a
+Fallen Star
+will spawn. Half of the time this will be as an item, and the other half it will be within a slime. If the pot is in the underworld, it will always drop a star instead. If this happens, the process ends.
+If the pot is within the "safe area" of the underworld (here up to 20 blocks above the underworld and within the center 26% of the world), if a star fails to drop, the pot will always drop 20–40
+Rope
+.
+1/45 (
+2/45
+) chance to drop a potion. If a potion drops, the process ends. The possible types of potions vary with depth:
+Surface
+Drop
+Chance
+Ironskin Potion
+1/10 (10%)
+Shine Potion
+1/10 (10%)
+Night Owl Potion
+1/10 (10%)
+Swiftness Potion
+1/10 (10%)
+Mining Potion
+1/10 (10%)
+Calming Potion
+1/10 (10%)
+Builder Potion
+1/10 (10%)
+Recall Potion
+3/10 (30%)
+Underground
+Drop
+Chance
+Regeneration Potion
+1/11 (9.09%)
+Shine Potion
+1/11 (9.09%)
+Night Owl Potion
+1/11 (9.09%)
+Swiftness Potion
+1/11 (9.09%)
+Archery Potion
+1/11 (9.09%)
+Gills Potion
+1/11 (9.09%)
+Hunter Potion
+1/11 (9.09%)
+Mining Potion
+1/11 (9.09%)
+Dangersense Potion
+1/11 (9.09%)
+Recall Potion
+2/11 (18.18%)
+Cavern
+Drop
+Chance
+Spelunker Potion
+1/15 (6.67%)
+Featherfall Potion
+1/15 (6.67%)
+Night Owl Potion
+1/15 (6.67%)
+Water Walking Potion
+2/15 (13.33%)
+Archery Potion
+1/15 (6.67%)
+Gravitation Potion
+1/15 (6.67%)
+Hunter Potion
+1/15 (6.67%)
+Invisibility Potion
+1/15 (6.67%)
+Thorns Potion
+1/15 (6.67%)
+Mining Potion
+1/15 (6.67%)
+Heartreach Potion
+1/15 (6.67%)
+Flipper Potion
+1/15 (6.67%)
+Dangersense Potion
+1/15 (6.67%)
+Recall Potion
+1/15 (6.67%)
+Underworld
+Drop
+Chance
+Spelunker Potion
+1/14 (7.14%)
+Featherfall Potion
+1/14 (7.14%)
+Mana Regeneration Potion
+1/14 (7.14%)
+Obsidian Skin Potion
+1/14 (7.14%)
+Magic Power Potion
+1/14 (7.14%)
+Invisibility Potion
+1/14 (7.14%)
+Hunter Potion
+1/14 (7.14%)
+Gravitation Potion
+1/14 (7.14%)
+Thorns Potion
+1/14 (7.14%)
+Water Walking Potion
+1/14 (7.14%)
+Battle Potion
+1/14 (7.14%)
+Heartreach Potion
+1/14 (7.14%)
+Titan Potion
+1/14 (7.14%)
+Potion of Return
+1/5 (20%)
+(May drop along with any
+of the potions above.)
+In multiplayer, there is 1/30 chance to drop 1
+Wormhole Potion
+. If it drops, the process ends.
+Generate a random number
+S
+from 0 to 6  (inclusive), then:
+If
+S
+is
+0
+: if the player closest to the pot is not full of health, drops 1
+Heart
+, and then 50% chance to drop 1 more. In
+Expert Mode
+, there will be 2 additional 50% chance of dropping 1 Heart. Therefore, in Expert Mode, there is a 1/8 chance to drop 1 Heart, a 3/8 chance to drop 2 Hearts, a 3/8 chance to drop 3 Hearts, and a 1/8 chance to drop 4 Hearts.
+If the closest player is at full health, but has less than 20
+torches
+of any kind: drop torches.
+Otherwise, drop money, as below.
+If
+S
+is
+1
+: drop torches, as per the table below. Note that if the pot is in a liquid, the torches will instead be replaced with
+Glowsticks
+. If the pot is a Tundra Pot, it will drop
+Sticky Glowsticks
+instead.
+Pot Type
+Pot Location
+Torch Type
+Amount
+n/a
+Hallow
+Hallowed Torch
+4–12 (
+5–18
+)
+Corruption
+Corrupt Torch
+4–12 (
+5–18
+)
+Crimson
+Crimson Torch
+4–12 (
+5–18
+)
+n/a
+Jungle Torch
+4–12 (
+5–18
+)
+n/a
+Ice Torch
+2–6 (
+3–12
+)
+n/a
+Desert Torch
+4–12 (
+5–18
+)
+If
+S
+is
+2
+: Drops 10–20
+ammo
+. The default type is
+Wooden Arrow
+. If in Surface layer or Underground layer, there is a 50% chance it will be replaced by
+Shuriken
+(pre-Hardmode)
+/
+Grenade
+(Hardmode)
+. Then, if in Underworld, it will be replaced by
+Hellfire Arrow
+, otherwise, in Hardmode, it will be replaced by
+Unholy Arrow
+or
+Silver Bullet
+(in worlds with silver) /
+Tungsten Bullet
+(in worlds with tungsten) (50% chance for either Arrow or Bullet).
+If
+S
+is
+3
+: Drops 1
+Lesser Healing Potion
+or
+Healing Potion
+(when in Underworld or in Hardmode). In Expert Mode, there will be 1/3 chance to drop 1 more.
+If
+S
+is
+4
+: if the pot is a Desert Pot, drop 1–4 (
+1–7
+)
+Scarab Bombs
+.
+Otherwise, if the pot is above the Underworld, drop 1–4 (
+1–7
+) ordinary
+Bombs
+.
+Otherwise, try dropping ropes.
+If
+S
+is
+5
+: if not in Underworld layer and not in Hardmode, drops 20–40
+Ropes
+.
+Otherwise, drop money.
+If all else fails, the pot drops money. The value is heavily influenced by location and the kind of pot broken. All pots start off dropping
+80
+CC
+to
+3
+SC
+60
+CC
+, and the game applies the bonuses below to get the total money dropped.
+Criteria
+Money Modifier
+Pot is on the surface
+50%
+Pot is above the cavern layer
+75%
+Pot is in the bottom 250 tiles of the world.
+125%
+25% chance
+105% - 110%
+12.5% chance
+110% - 120%
+8.33% chance
+120% - 140%
+6.25% chance
+140% - 180%
+5% chance
+150% - 200%
+Expert Mode
+250%
+Expert Mode
+and 25% chance
+125%
+Expert Mode
+and 33.33% chance
+150%
+Expert Mode
+and 25% chance
+175%
+Repeat this step for each of the following defeated:
+Eye of Cthulhu
+,
+Eater of Worlds
+/
+Brain of Cthulhu
+,
+Skeletron
+,
+The Destroyer
+,
+The Twins
+,
+Skeletron Prime
+,
+Plantera
+,
+Queen Bee
+,
+Golem
+,
+Pirate Invasion
+,
+Goblin Invasion
+,
+Frost Legion
+110%
+Pot type
+Money Modifier
+Forest
+Pots
+100%
+Tundra
+Pots
+125%
+Jungle
+Pots
+175%
+Dungeon
+Pots
+190%
+Underworld
+Pots
+210%
+Corruption
+/
+Crimson
+Pots
+160%
+Spider Nest
+Pots
+350%
+Pyramid
+Pots
+1000%
+Lihzahrd
+Pots
+400%
+(Hardmode)
+/ 100%
+(pre-Hardmode)
+Marble Cave
+Pots
+200%
+Underground Desert
+Pots
+125%
+Notes
+[
+edit
+]
+The amount of items dropped is higher in
+Expert Mode
+.
+Wormhole Potions
+drop only in
+multiplayer
+.
+Pots' distribution in the different layers is about the following: Surface 4%, Underground 20%, Cavern 62% and Underworld 14%.
+Trivia
+[
+edit
+]
+The absolute least a pot can drop is
+40
+CC
+.
+With all bosses and events defeated, an Expert
+Jungle Temple
+Pot in the Underworld layer can drop up to
+28
+GC
+2
+SC
+69
+CC
+.
+However, through thorough calculations, despite Desert Pyramid pots being closer to the surface, the highest possible a pyramid pot can drop is
+46
+GC
+24
+SC
+44
+CC
+, easily doubling the previous competitor.
+Even more so, if this insanely rare pot somehow managed to summon a gold portal, this would add
+15
+GC
+to it, totaling at
+61
+GC
+24
+SC
+44
+CC
+Gallery
+[
+edit
+]
+All pot variants.
+Coin Portal in the
+Underworld
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Sprite updated. Old sprites were:
+Potion of Return
+can now also drop from pots in the
+Cavern
+layer.
+Desktop 1.4.0.1
+: Reduced the chance of coin portals by half.
+Desktop 1.3.0.1
+:
+Introduced Coin Portals.
+Pots now drop more money based on the type of Pot and drop an additional 10% more money for every boss and invasion you defeat.
+Desktop 1.2.4
+: Fixed bug: pots would not drop life or mana if the player had boosts in effect.
+Desktop 1.2.3.1
+: Fixed bug: altars/pots/chests spawned in bugged conditions.
+Desktop 1.2
+: Appearance and break sound now vary between
+biomes
+.
+Desktop 1.0.5
+:
+Graphic brightened for better visibility.
+Loot now varies based on
+layer
+.
+Desktop-Release
+: Introduced.
+Console version
+Console 1.0.933.1
+: Made changes from PS4's 1.0.750.0 update. (
+)
+Console 1.0.750.0
+: (
+)
+Introduced Coin Portals.
+Pots now drop more money based on the type of Pot and drop an additional 10% more money for every boss and invasion you defeat.
+Console 1.02
+: Appearance and break sound now vary between biomes.
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced with changes up to Desktop 1.3.0.1.
+Mobile version
+Mobile 1.4.0.5.0
+: Reduced the chance of coin portals by half.
+Mobile 1.3.0.7
+:
+Introduced Coin Portals.
+Pots now drop more money based on the type of Pot and drop an additional 10% more money for every boss and invasion you defeat.
+Mobile 1.2.6508
+: Appearance and break sound now vary between biomes.
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.2.3
+source code, method
+CheckPot()
+in
+WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

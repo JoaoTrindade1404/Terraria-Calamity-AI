@@ -1,0 +1,1559 @@
+Damage
+is the number of
+health
+points subtracted from an entity's current health. It can be inflicted by a multitude of entities, most prominently
+weapons
+,
+enemies
+, and
+NPCs
+(and all related
+projectiles
+). Furthermore, it can be caused by environmental hazards (such as
+thorny bushes
+,
+traps
+, or
+lava
+) and
+game mechanics
+(such as
+fall damage
+,
+drowning
+, or
+debuffs
+). Damage can generally only be inflicted on entities with a health statistic, i.e.,
+players
+, most enemies, and NPCs. Most damage sources additionally inflict
+knockback
+on the damaged entity and briefly render it
+invincible
+.
+When an entity receives damage, several calculations increasing or decreasing the amount of damage (depending on several factors; see
+below
+) are performed before the actual damage is applied to the entity. Therefore, the damage statistic of any damaging entity is usually only the
+average
+damage it inflicts. The actual damage of most hits will deviate from this average number.
+Damage inflicted by player-wielded weapons is categorized into four different types:
+melee
+,
+ranged
+,
+magic
+, and
+summon
+.
+Accessories
+,
+buffs
+, and other damage-boosting or damage-decreasing effects often only affect one of these damage types. A few weapons as well as all other damaging entities are not categorized into any of the four types.
+Contents
+1
+Damage types
+1.1
+Melee
+1.2
+Ranged
+1.3
+Magic
+1.4
+Summon
+2
+Calculations
+2.1
+Weapon damage
+2.1.1
+Example
+2.2
+Damage to entities
+2.2.1
+Melee weapons
+2.2.2
+Projectiles
+2.3
+Mounts
+2.3.1
+Minecarts
+3
+Max damage
+3.1
+Melee
+3.2
+Ranged
+3.3
+Magic
+3.4
+Summon
+4
+Notes
+5
+Trivia
+6
+See also
+7
+References
+Damage types
+[
+edit
+]
+"Classes" redirects here. For tips on playing as specific classes, see
+Guide:Class setups
+.
+Melee
+[
+edit
+]
+Melee weapons are weapons dealing melee damage that do not consume
+ammunition
+or
+mana
+upon use. Melee weapons are categorized into
+swords
+,
+spears
+,
+flails
+,
+boomerangs
+, and
+yoyos
+(Desktop, Console and Mobile versions)
+. There are several other melee weapons that do not fit into any of these types.
+In total, there are 196 different melee weapons.
+Ranged
+[
+edit
+]
+Ranged weapons are weapons dealing ranged damage that mostly require ammunition to be fired. Ranged weapons are categorized into
+bows
+,
+repeaters
+,
+guns
+,
+launchers
+, and
+consumable weapons
+. There are several other ranged weapons that do not fit into any of these types.
+In total, there are 112 different ranged weapons.
+Magic
+[
+edit
+]
+Magic weapons are weapons dealing magic damage that consume mana with each use. Magic weapons are categorized into
+wands
+,
+magic guns
+, and
+spell books
+. There are several other magic weapons that do not fit into any of these types.
+In total, there are 76 different magic weapons.
+Summon
+[
+edit
+]
+Summon weapons are weapons dealing summon damage. Summon weapons are categorized into
+minion-summoning weapons
+,
+sentry-summoning weapons
+, and
+whips
+.
+Minion- and sentry-summoning weapons spawn secondary characters that automatically attack enemies. Minions follow the player, while sentries are stationary. Before
+1.4.5
+, they would consume mana upon use.
+Whips swing in an arc, functioning similar to melee weapons though dealing summon damage. Whips set the target of minions and sentries on the hit enemy and often increase summon damage on the target.
+Before
+1.4.4
+(Desktop, Console and Mobile versions)
+, summon damage is referred to as "minion damage" in most tooltips.
+In total, there are 60 different summon weapons.
+Calculations
+[
+edit
+]
+Weapon damage
+[
+edit
+]
+For calculation about summon tag damage, see the
+Damage to entities - Projectiles
+section below.
+The damage of a player-wielded
+weapon
+or damaging
+consumables
+is determined as following:
+[
+1
+]
+First, apply the effect of the weapon's
+modifier
+:
+Weapon damage =  Base weapon damage × Modifier damage multiplier
+Then, all damage bonuses (from
+accessories
+,
+armor
+,
+buffs
+,
+modifiers
+from accessories,
+mounts
+, etc.) are added to the multiplier of the respective damage type (melee, ranged, magic, or summon). For general damage bonuses (i.e. "x% increased damage"), the bonus value is added to all damage types. The default damage multiplier is 1, meaning the weapon does 100% base damage without any bonuses.
+[
+2
+]
+Note that damage bonuses from the
+Archery Potion
+,
+Magic Quiver
+and its upgrades (
+(Old-gen console and 3DS versions)
+only), and
+Shroomite armor
+headpieces are treated separately and do not count into the damage multiplier above. See ranged damage calculation below for details about them.
+For example:
+Equipping the
+Ranger Emblem
+adds 0.15 to the ranged damage multiplier; activating the
+Clairvoyance
+buff adds 0.05 to the magic damage multiplier.
+Equipping the
+Destroyer Emblem
+adds 0.1 to melee, ranged, magic, and summon damage multipliers.
+The damage value is then calculated with the following formulas, rounded down.
+For melee, magic, and summon weapons:
+[
+3
+]
+Final damage = Weapon damage × Respective damage multiplier
+For ranged weapons, the weapon damage and ammo damage is calculated separately:
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+When calculating the weapon's damage, the ranged damage multiplier will first be modified by the bonuses of
+Shroomite armor
+helmets and
+Magic Quiver
+and its upgrades:
+[
+4
+]
+For weapons firing
+arrows
+or
+Stakes
+:
+Weapon ranged multiplier = (Ranged damage multiplier + Quiver bonus) × Shroomite bonus
+For weapons firing other ammos:
+Weapon ranged multiplier = Ranged damage multiplier × Shroomite bonus
+The
+Shroomite bonus
+is 1.15; the
+Magic Quiver
+,
+Molten Quiver
+, and
+Stalker's Quiver
+each grants 0.1
+Quiver bonus
+.
+Then the weapon damage is calculated:
+Final weapon damage = Weapon damage × Weapon ranged multiplier
+Old-gen console
+/
+3DS
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Old-gen console
+and
+3DS
+versions of
+Terraria
+.
+When calculating the weapon's damage, the ranged damage multiplier is directly applied first:
+[
+5
+]
+Boosted ranged damage = Ranged weapon damage × Ranged damage multiplier
+Then, the bonuses of
+Shroomite armor
+helmets and the
+Magic Quiver
+are applied:
+For weapons firing
+arrows
+or
+Stakes
+:
+Final weapon damage = Boosted ranged damage × (1 + Shroomite bonus + Quiver bonus)
+For weapons firing other ammos:
+Final weapon damage = Boosted ranged damage × (1 + Shroomite bonus)
+The
+Shroomite bonus
+is 0.15; the
+Magic Quiver
+grants 0.1
+Quiver bonus
+.
+If the ammo item used by the weapon deals more than 0 damage and deals ranged damage, the ranged damage multiplier will be directly used to calculate its damage:
+[
+6
+]
+Ammo damage = Base ammo damage × Ranged damage multiplier
+If the ammo deals 0 damage or less (i.e. has the default damage value of -1
+[
+7
+]
+) or does not deal ranged damage, the
+Ammo damage
+will be the damage value of the ammo item. As a result,
+Fallen Star
+,
+Gel
+, and
+Sand Blocks
+will actually reduce the final damage by 1.
+When checking the damage of the ammo item, some effects provides
+Additional damage
+that directly adds to the damage value:
+[
+8
+]
+For
+Sandgun
+, using
+Pearlsand
+,
+Ebonsand
+, or
+Crimsand
+provides 5 additional damage.
+When the
+Molten Quiver
+(Desktop, Console and Mobile versions)
+is equipped and the ammo is
+Wooden Arrow
+, 2 additional damage is provided.
+The final damage will be the sum of weapon damage, ammo damage, and additional damage. If the
+Archery
+buff is active and the ammo is arrows or Stake, it will be multiplied by
+1.1
+(Desktop, Console and Mobile versions)
+/
+1.2
+(Old-gen console and 3DS versions)
+:
+[
+8
+]
+Final damage = (Final weapon damage + Ammo damage + Additional damage) × Archery buff
+Additionally, the damage listed in ranged weapon's hover text has a different formula:
+[
+9
+]
+(Desktop, Console and Mobile versions)
+Damage in hover text = Weapon damage × Weapon ranged multiplier × Archery buff
+(Old-gen console and 3DS versions)
+Damage in hover text = Weapon damage × Ranged damage multiplier × (1 + Shroomite bonus + Quiver bonus) × Archery buff
+Example
+[
+edit
+]
+Example 1
+Godly
+Meowmere
+(Desktop, Console and Mobile versions)
+,
+Turtle armor
+,
+Menacing
+Warrior Emblem
+, Menacing
+Avenger Emblem
+, Menacing
+Destroyer Emblem
+, Menacing
+Mechanical Glove
+, Menacing
+Celestial Stone
+, and
+Well Fed
+buff.
+The base damage of the Meowmere is 200. The Godly modifier increases it to 230.
+Melee damage multiplier =
+1
++
+0.14
++
+0.2
++
+0.15
++
+0.12
++
+0.1
++
+0.12
++
+0.1
++
+0.05
+= 1.98
+Final damage =
+230
+×
+1.98
+= 455
+Example 2
+Godly
+Chlorophyte Shotbow
+and
+Wooden Arrow
+,
+Shroomite armor
+with
+Shroomite Headgear
+,
+Menacing
+Ranger Emblem
+, Menacing
+Avenger Emblem
+, Menacing
+Destroyer Emblem
+, Menacing
+Magic Quiver
+, and
+Archery
+buff.
+On the
+Desktop version
+,
+Console version
+, and
+Mobile version
+:
+The base damage of the Chlorophyte Shotbow is 34. The Godly modifier increases it to 39.
+Ranged damage multiplier =
+1
++
+0.13
++
+0.6
++
+0.16
++
+0.15
++
+0.12
++
+0.1
+= 2.26
+Final weapon damage =
+39
+× (
+2.26
++
+0.1
+) ×
+1.15
+= 105
+Ammo damage =
+5
+×
+2.26
+= 11
+The damage in the hover text of Chlorophyte Shotbow is
+39
+× (
+2.26
++
+0.1
+) ×
+1.15
+×
+1.1
+= 116
+Final damage = (
+105
++
+11
+) ×
+1.1
+= 127
+On the
+Old-gen console version
+and
+Nintendo
+3DS
+version
+:
+The base damage of the Chlorophyte Shotbow is 34. The Godly modifier increases it to 39.
+Ranged damage multiplier =
+1
++
+0.13
++
+0.6
++
+0.16
++
+0.15
++
+0.12
++
+0.1
+= 2.26
+Final weapon damage =
+39
+×
+2.26
+× (
+1
++
+0.15
++
+0.1
+) = 110
+Ammo damage =
+4
+×
+2.26
+= 9
+The damage in the hover text of Chlorophyte Shotbow is
+39
+×
+2.26
+× (
+1
++
+0.15
++
+0.1
+) ×
+1.2
+= 132
+Final damage = (
+110
++
+9
+) ×
+1.2
+= 142
+Damage to entities
+[
+edit
+]
+Apart from the weapon damage, the damage done to entities will be modified by various other factors: whether there is a related
+enemy banner
+nearby, the player's
+armor penetration
+, and the target's
+defense
+, etc. The following formulas are used in calculation:
+[
+10
+]
+Damage without a banner:
+Damage after banner = Final damage
+;
+Damage with a banner :
+Damage after banner = Factor × Final damage
+;
+In
+Classic Mode
+: Factor is 1.5 for normal enemies, and 1.1 for
+Old One's Army
+enemies.
+In
+Expert Mode
+: Factor is 2 for normal enemies, and 1.2 for
+Old One's Army
+enemies.
+The effect of defense when calculating damage:
+Defense damage reduction = ⌈Enemy defense/2⌉
+Calculate the random damage variance:
+Damage variance = Damage × Factor2
+, where
+Factor2
+is a random value between 0.85 and 1.15 (inclusive).
+The result is rounded to the nearest integer. If the fractional part is 0.5, round to the nearest even number instead.
+The game uses different methods to determine damage for melee weapons and projectiles.
+[
+11
+]
+Melee weapons
+[
+edit
+]
+Apply the banners' effects to get
+Damage after banner
+. The calculation uses
+Final damage
+calculated above.
+Apply the
+Striking Moment
+buff effect by multiplying
+Damage after banner
+by 5.
+Apply weapon effects on damage (e.g.
+(Desktop, Console and Mobile versions)
+The
+Breaker Blade
+'s effect).
+Apply the random damage variance.
+Apply the effect of
+armor penetration
+.
+(Old-gen console and 3DS versions)
+Apply the effect of
+Ichor debuff
+.
+Apply the effect of defense by subtracting
+Defense damage reduction
+from damage. If the result is less than 1, set the damage to 1.
+If the attack is a
+critical strike
+, multiply the damage by 2.
+If the target is a
+Selenian
+that is spinning, multiply the damage by 3.
+[
+12
+]
+Projectiles
+[
+edit
+]
+Calculate the base damage of the projectile, using
+Final damage
+calculated above. By default this equals to the
+Final damage
+, for minions that get stronger with extra summons (e.g.
+Stardust Dragon
+), the damage is calculated by the formula listed on their respective pages.
+For summon projectiles (including minions and
+sentries
+), if the target has any whip debuffs, add the summon tag damage from all these debuffs to the projectile's base damage.
+Apply the random damage variance.
+Apply the banners' effects to get
+Damage after banner
+.
+If the projectile is a melee projectile, apply the Striking Moment buff effect by multiplying
+Damage after banner
+by 5.
+Apply the effect of armor penetration.
+(Old-gen console and 3DS versions)
+Apply the effect of
+Ichor debuff
+.
+Apply the effect of defense by subtracting
+Defense damage reduction
+from damage. If the result is less than 1, set the damage to 1.
+If the attack is a critical strike, multiply the damage by 2.
+If the target is a Selenian that is spinning, multiply the damage by 3.
+[
+12
+]
+Mounts
+[
+edit
+]
+Some
+mounts
+have their own attack method (by firing projectiles). Their damage calculation is the same as
+projectiles'
+, however they do not benefit from damage type boosts, and instead only benefit from critical strike chance of a certain type. Projectiles that do not have damage type set will not be able to do critical hits.
+[
+13
+]
+Mount
+Base damage
+Damage type
+Minecart Upgrade Kit
+(Desktop, Console and Mobile versions)
+(any minecart)
+60
+n/a
+Scutlix Mount
+(Desktop, Console and Mobile versions)
+150
+n/a
+Santank Mount
+(Desktop, Console and Mobile versions)
+(bullet)
+100
+Ranged
+Santank Mount
+(Desktop, Console and Mobile versions)
+(rocket)
+120
+Ranged
+Certain
+mounts
+are able to deal damage to entities on contact. Their damage is calculated as following (certain formula is the same used
+above
+):
+[
+14
+]
+If affected, multiply
+Base damage
+with the player's
+summon damage
+.
+Apply the banners' effects.
+(Desktop, Console and Mobile versions)
+Apply the effect of
+armor penetration
+.
+(Old-gen console and 3DS versions)
+Apply the effect of
+Ichor debuff
+.
+Apply the effect of defense by subtracting
+Defense damage reduction
+from damage. If the result is less than 1, set the damage to 1.
+If the target is a
+Selenian
+that is spinning, multiply the damage by 3.
+[
+12
+]
+Note that no damage variance is applied, and these damage cannot do critical strikes.
+Mount
+Base damage
+Affected by
+summon damage
+Slime Mount
+(Desktop, Console, Old-gen console and Mobile versions)
+40
+✔️
+Winged Slime Mount
+(Desktop, Console and Mobile versions)
+Golf Cart
+(Desktop, Console and Mobile versions)
+(run into entities)
+Golf Cart
+(Desktop, Console and Mobile versions)
+(fall onto entities)
+40
+❌
+Painted Horse Mount
+(Desktop, Console and Mobile versions)
+30
+✔️
+Majestic Horse Mount
+(Desktop, Console and Mobile versions)
+Dark Horse Mount
+(Desktop, Console and Mobile versions)
+Unicorn Mount
+(Desktop, Console and Mobile versions)
+60
+✔️
+Goat Mount
+(Desktop, Console and Mobile versions)
+Pirate Ship Mount
+(Desktop, Console and Mobile versions)
+100
+✔️
+Tree Mount
+(Desktop, Console and Mobile versions)
+120
+✔️
+Basilisk Mount
+(Desktop, Console and Mobile versions)
+90
+✔️
+Minecarts
+[
+edit
+]
+The contact damage
+minecarts
+deals is calculated as following:
+[
+15
+]
+Calculate the base damage by formulas in
+Minecarts § Damage and knockback
+.
+Apply the random damage variance.
+Apply the banners' effects.
+(Desktop, Console and Mobile versions)
+Apply the effect of
+armor penetration
+.
+(Old-gen console and 3DS versions)
+Apply the effect of
+Ichor debuff
+.
+Apply the effect of defense by subtracting
+Defense damage reduction
+from damage. If the result is less than 1, set the damage to 1.
+If the attack is a critical strike, multiply the damage by 2.
+If the target is a
+Selenian
+that is spinning, multiply the damage by 3.
+[
+12
+]
+Max damage
+[
+edit
+]
+The max damage formula is (damage boosts) x (crit chance), with crit chance maxing out at 100.
+The max summon damage formula is ((damage boosts) x (number of minions) + (damage boosts) x (number of sentries)) x (crit chance). Summon crit chance can only come from certain whips.
+Although the Summon max damage boost looks obscenely high, it's important to take into account that summoners are far more reliant on boosts from their gear to be powerful. This means that the damage boost is boosting a much lower base dps than the other classes, so it ends up being at about the same level as ranger and mage.
+Melee
+[
+edit
+]
+The maximum melee damage output boost is 488.2%
+(Desktop, Console and Mobile versions)
+/ 482.2%
+(Old-gen console and 3DS versions)
+, comprised of 244.1%
+(Desktop, Console and Mobile versions)
+/ 241.1%
+(Old-gen console and 3DS versions)
+melee damage and 100% melee critical strike chance (+19% base crit from Legendary
+Zenith
+), achievable by combining the following:
+Damage
+Critical strike chance
+Source
++19%
+(Base)
+Zenith
+(Desktop, Console and Mobile versions)
+(Legendary)
++26%
+Solar Flare Helmet
+(Desktop, Console and Mobile versions)
++29%
+Solar Flare Breastplate
+(Desktop, Console and Mobile versions)
++20%
+Valhalla Knight's Greaves
+(Desktop, Console and Mobile versions)
++15.1%
++8%
+Celestial Shell
+(Desktop, Console and Mobile versions)
+(Lucky, during night when not touching water)
++19%
+Warrior Emblem
+(Menacing)
++16%
+(Desktop, Console and Mobile versions)
+Fire Gauntlet
+(Menacing)
++13%
+(Old-gen console and 3DS versions)
++16%
+Mechanical Glove
+(Menacing)
++16%
+Avenger Emblem
+(Menacing)
++14%
++8%
+Destroyer Emblem
+(Menacing)
++9%
++5%
+Putrid Scent
+(Desktop, Console and Mobile versions)
+(Menacing)
++10%
++4%
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
++10%
+Wrath
++10%
+Rage
++10%
++2%
+Tipsy
++15%
+Cute Fishron Mount
+(Desktop, Console and Mobile versions)
+(During rain or when below 50% health)
++20%
+Feral Bite
+(Desktop, Console and Mobile versions)
++45%
+Damage Nebula
+(Desktop, Console and Mobile versions)
+(3 stacks)
+Ranged
+[
+edit
+]
+The maximum ranged damage output is 637%, comprised of 311% ranged damage and 100% ranged critical strike chance (+9% base crit from Unreal
+Phantasm
+), achievable by combining the following:
+Damage
+Critical strike chance
+Source
++9%
+(Base)
+Phantasm
+(Desktop, Console and Mobile versions)
+(Unreal)
++16%
++7%
+Vortex Helmet
+(Desktop, Console and Mobile versions)
++12%
++12%
+Vortex Breastplate
+(Desktop, Console and Mobile versions)
++8%
++8%
+Vortex Leggings
+(Desktop, Console and Mobile versions)
++80%
++20%
+Vortex armor
+(Desktop, Console and Mobile versions)
+(By enabling Stealth Mode)
++14%
++2%
+Celestial Shell
+(Desktop, Console and Mobile versions)
+(Menacing)
++19%
+Ranger Emblem
+(Menacing)
++14%
++10%
+Recon Scope
+(Desktop, Console and Mobile versions)
+(Menacing)
++14%
++10%
+Sniper Scope
+(Menacing)
++16%
+Avenger Emblem
+(Menacing)
++14%
++8%
+Destroyer Emblem
+(Menacing)
++9%
++5%
+Putrid Scent
+(Desktop, Console and Mobile versions)
+(Menacing)
++10%
++4%
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
++10%
+Wrath
++10%
+Rage
++10%
+Archery
++20%
+Feral Bite
+(Desktop, Console and Mobile versions)
++45%
+Damage Nebula
+(Desktop, Console and Mobile versions)
+(3 stacks)
+Magic
+[
+edit
+]
+The maximum magic damage Output is 446%, comprised of 223% magic damage × 100% magic critical strike chance (+9% base crit from Mythical
+Lunar Flare
+), achievable by combining the following:
+Damage
+Critical strike chance
+Source
++9%
+(Base)
+Lunar Flare
+(Mythical)
++12%
++12%
+Hallowed Headgear
++9%
++9%
+Nebula Breastplate
++25%
+Dark Artist's Leggings
++10%
++6%
+Celestial Shell
+(Lucky)
++15%
++4%
+Sorcerer Emblem
+(Lucky)
++14%
+Celestial Emblem
+(Menacing)
++4%
++10%
+Eye of the Golem
+(Menacing)
++16%
+Avenger Emblem
+(Menacing)
++14%
++8%
+Destroyer Emblem
+(Menacing)
++9%
++5%
+Putrid Scent
+(Menacing)
++10%
++4%
+Exquisitely Stuffed
++10%
+Wrath
++10%
+Rage
++20%
+Magic Power
++15%
+Cute Fishron Mount
+(During rain or when below 50% health)
++20%
+Feral Bite
++5%
++2%
+Clairvoyance
++45%
+Damage Nebula
+(3 stacks)
+Summon
+[
+edit
+]
+The maximum summon damage output is 4729.32%, with the formula being (261% x 11 + 261% x 4) x 20.8% crit boost from
+Morning Star
+and
+Kaleidoscope
+, achievable by combining the following:
+Damage
+Minion/Sentry Slots
+Source
++22%
++2
+Stardust Helmet
++22%
++2
+Stardust Plate
++22%
++2
+Stardust Leggings
++4%
++1
+Pygmy Necklace
+(Menacing)
++19%
+Summoner Emblem
+(Menacing)
++19%
++1
+Papyrus Scarab
+(Menacing)
++19%
+Hercules Beetle
+(Menacing)
++16%
+Avenger Emblem
+(Menacing)
++14%
++1
+Necromantic Scroll
+(Menacing)
++14%
++1
+Squire's Shield
+(Menacing)
++10%
+Exquisitely Stuffed
++10%
+Wrath
++15%
+Cute Fishron Mount
+(During rain or when below 50% health)
++20%
+Feral Bite
++1
+Summoning
++1
+Bewitched
++1
+Strategist
++45%
+Damage Nebula
+(3 stacks)
+Notes
+[
+edit
+]
+Area-of-effect (AoE) attacks in
+Terraria
+deal the same damage everywhere in the area, no matter the distance from the center.
+Trivia
+[
+edit
+]
+There used to be a fifth damage type, "
+Throwing
+", between
+1.3.0.1
+and
+1.4.0.1
+. Weapons that used to have this damage type are classified as
+consumable ranged weapons
+today.
+See also
+[
+edit
+]
+Use time
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+Prefix()
+in
+Terraria.Item.cs
+,
+GetWeaponDamage()
+in
+Terraria.Player.cs
+,
+GrantArmorBenefits()
+in
+Terraria.Player.cs
+,
+GrantPrefixBenefits()
+in
+Terraria.Player.cs
+,
+ItemCheck_Shoot()
+in
+Terraria.Player.cs
+, and
+PickAmmo()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+UpdateEffects()
+in
+Terraria.Mount.cs
+,
+ApplyEquipFunctional()
+in
+Terraria.Player.cs
+,
+GrantArmorBenefits()
+in
+Terraria.Player.cs
+, and
+GrantPrefixBenefits()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+ItemCheck()
+in
+Terraria.Player.cs
+,
+GetWeaponDamage()
+in
+Terraria.Player.cs
+, and
+ItemCheck_OwnerOnlyCode()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+ItemCheck()
+in
+Terraria.Player.cs
+and
+GetWeaponDamage()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, methods
+ItemCheck()
+in
+Terraria.Player.cs
+and
+GetWeaponDamage()
+in
+Terraria.Player.cs
+.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+ItemCheck()
+in
+Terraria.Player.cs
+,
+GetWeaponDamage()
+in
+Terraria.Player.cs
+,
+ItemCheck_OwnerOnlyCode()
+in
+Terraria.Player.cs
+,
+ItemCheck_Shoot()
+in
+Terraria.Player.cs
+, and
+PickAmmo()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ResetStats()
+in
+Terraria.Item.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+8.0
+8.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+PickAmmo()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+MouseText_DrawItemTooltip_GetLinesInfo()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+ApplyDamageToNPC()
+in
+Terraria.Player.cs
+and
+StrikeNPC()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+ProcessHitAgainstNPC()
+in
+Terraria.Player.cs
+and
+Damage()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+12.0
+12.1
+12.2
+12.3
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI_003_Fighters()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+Damage()
+in
+Terraria.Projectile.cs
+,
+CastSuperCartLaser()
+in
+Terraria.Mount.cs
+, and
+UseAbility()
+in
+Terraria.Mount.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+JumpMovement()
+in
+Terraria.Player.cs
+and
+HorizontalMovement()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Update()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

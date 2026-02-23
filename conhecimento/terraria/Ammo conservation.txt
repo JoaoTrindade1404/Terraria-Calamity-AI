@@ -1,0 +1,420 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Ammo conservation
+.
+Ammo conservation
+is a mechanic which prevents
+ammunition items
+from being consumed, i.e. removed from the player's inventory, when fired. By default, every item of ammo fired will be consumed, but certain items add a chance to conserve ammo.
+Contents
+1
+Items with ammo conservation
+1.1
+Weapons and tools
+1.2
+Other items
+1.3
+Stacking
+2
+Notes
+3
+Tips
+4
+References
+Items with ammo conservation
+[
+edit
+]
+Weapons and tools
+[
+edit
+]
+The following
+weapons
+and
+tools
+have an inherent chance not to consume the ammunition fired from them.
+Item
+Chance
+Vortex Beater
+2/3 (66.67%)
+Celebration Mk2
+1/2 (50%)
+Phantasm
+2/3 (66.67%)
+Candy Corn Rifle
+1/3 (33.33%)
+Minishark
+1/3 (33.33%)
+Gatligator
+1/2 (50%)
+Megashark
+1/2 (50%)
+Chain Gun
+1/2 (50%)
+S.D.M.G.
+2/3 (66.67%)
+Terraformer
+1/3 (33.33%)
+Other items
+[
+edit
+]
+The following items grant a chance not to consume ammunition fired from any weapon.
+Item
+Chance
+Magic Quiver
+(for
+arrows
+and
+Stakes
+only)
+1/5 (20%)
+Ammo Box
+1/5 (20%)
+Ammo Reservation Potion
+1/5 (20%)
+Chlorophyte Helmet
+1/5 (20%)
+Shroomite Breastplate
+or
+Red Riding Dress
+or
+Fossil armor
+(set bonus)
+or
+Cobalt armor
+(set bonus)
+with Mask
+or
+Mythril armor
+(set bonus)
+with Hat
+1/5 (20%)
+Vortex Breastplate
+or
+Adamantite armor
+(set bonus)
+with Mask
+1/4 (25%)
+Crystal Assassin Shirt
+or
+Huntress's Jerkin
+1/10 (10%)
+Stacking
+[
+edit
+]
+All ammo conservation effects above stack with each other (unless they are in the same table row above). They are treated as
+independent events
+, which means that two ammo conservation chances are not simply added, but calculated with the following formula:
+[
+1
+]
+[math]\displaystyle{ p_{total} = p_1 + p_2 - p_1 \times p_2 }[/math]
+In other words, the ammo
+consumption
+chance can be calculated with the following formula:
+[math]\displaystyle{ p^{\prime}_{total} = (1-p_1)\times(1-p_2)\times\ldots\times(1-p_n) }[/math]
+For example, using a
+Minishark
+(
+[math]\displaystyle{ p_1 = \frac{1}{3} }[/math]
+) with an
+Ammo Box
+(
+[math]\displaystyle{ p_2 = \frac{1}{5} }[/math]
+) results in a total conservation chance of
+[math]\displaystyle{ p_{total} = \frac{7}{15} }[/math]
+(46.67%), or a total consumption chance of
+[math]\displaystyle{ p^{\prime}_{total} = \frac{8}{15} }[/math]
+(53.33%):
+[math]\displaystyle{ p_{total} = \frac{1}{3} + \frac{1}{5} - \frac{1}{3} \times \frac{1}{5} = \frac{7}{15} }[/math]
+[math]\displaystyle{ p^{\prime}_{total} = (1-\frac{1}{3})\times(1-\frac{1}{5}) = \frac{8}{15} }[/math]
+Notes
+[
+edit
+]
+Although
+bait
+shares some characteristics with ammunition, it is unaffected by ammo conservation. The only mechanic that has an effect on bait consumption is
+bait power
+.
+[
+2
+]
+Consumable ranged weapons
+benefit from ammo conservation. However, this is limited to ammo conservation bonuses provided by
+armor
+items – the
+Magic Quiver
+,
+Ammo Box
+, and
+Ammo Reservation Potion
+have no effect on consumable ranged weapons.
+[
+3
+]
+Tips
+[
+edit
+]
+Ammo conservation is highly useful when using weapons with expensive ammo, such as the
+Clentaminator
+or
+Super Star Shooter
+, or ammo-hungry weapons, such as the
+Hellwing Bow
+. The following combinations of items grant high ammo conservation values:
+57.33%
+(
+Pre-Hardmode
+, Minishark)
+Fossil armor
+(set bonus)
+Ammo Reservation Potion
+Minishark
+76%
+(Early
+Hardmode
+, Gatligator)
+Ammo Box
+Ammo Reservation Potion
+Adamantite armor
+(set bonus)
+with Mask
+Gatligator
+61.6%
+(Post-
+Moon Lord
+, any weapon)
+Ammo Box
+Ammo Reservation Potion
+Chlorophyte Helmet
+Vortex Breastplate
+89.76%
+(Post-Moon Lord, Phantasm)
+Ammo Box
+Ammo Reservation Potion
+Chlorophyte Helmet
+Vortex Breastplate
+Phantasm
+Magic Quiver
+This is the highest ammo conservation possible. On average, only 102 out of 1000 arrows will be consumed.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+PickAmmo()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ItemCheck_CheckFishingBobber_PickAndConsumeBait()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ItemCheck()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

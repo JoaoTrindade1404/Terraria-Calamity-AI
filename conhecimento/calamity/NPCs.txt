@@ -1,0 +1,1335 @@
+NPCs
+Statistics
+Type
+NPC
+The Calamity Mod adds four friendly NPCs to provide the player with many weapons and buffs throughout progression. These NPCs only move to the player's house once their requirements are met.
+Contents
+1
+NPCs
+1.1
+Pre-Hardmode
+1.2
+Hardmode
+1.3
+Post-Moon Lord
+1.4
+Living Preferences
+2
+Vanilla Changes
+2.1
+Nurse Price Scaling
+2.2
+Reforge System Rework
+2.3
+Angler Quest Rework
+2.4
+Stat Changes
+2.5
+Tax Collector Tax Scaling
+2.6
+Other Changes
+3
+Items sold
+4
+Quotes
+5
+Princess Happiness quotes
+6
+NPC Names
+7
+Trivia
+8
+See Also
+NPCs
+[
+edit
+]
+Pre-Hardmode
+[
+edit
+]
+NPC
+Description
+Spawn requirement
+Defending weapon
+Drops
+Sea King
+Sells a set of water-themed weapons and gear, provides helpful information, and grants the
+Amidias' Blessing
+buff
+.
+Giant Clam
+has been defeated.
+Snap Clam
+n/a
+Bandit
+Sells a variety of
+rogue
+weapons and equipment and has the ability to partially refund the player for their
+Goblin Tinkerer
+Reforge purchases.
+The player has defeated
+Skeletron
+and has at least
+1
+in their inventory.
+Cinquedea
+n/a
+Hardmode
+[
+edit
+]
+NPC
+Description
+Spawn requirement
+Defending weapon
+Drops
+Archmage
+Sells a set of ice-themed weapons and gear.
+Cryogen
+has been defeated.
+Dark Ice Crystal
+n/a
+Post-Moon Lord
+[
+edit
+]
+NPC
+Description
+Spawn requirement
+Defending weapon
+Drops
+Brimstone Witch
+Allows the player to
+enchant
+their weapons at a high cost, giving the weapons new abilities but with drawbacks.
+Supreme Witch, Calamitas
+has been defeated.
+Brimstone Hellblasts
+n/a
+Living Preferences
+[
+edit
+]
+The
+Princess
+is liked by all NPCs, and therefore is not put in every column for the sake of less clutter.
+NPC
+Biome preference
+Neighbor preference
+Likes/Loves
+Dislikes/Hates
+Loves
+Likes
+Dislikes
+Hates
+Sea King
+Likes
+Ocean
+Dislikes
+Desert
+None
+Pirate
+Demolitionist
+Angler
+Bandit
+Likes
+Desert
+Dislikes
+Jungle
+None
+Goblin Tinkerer
+Dryad
+None
+Archmage
+Likes
+Snow
+Dislikes
+Desert
+None
+Wizard
+Cyborg
+None
+Brimstone Witch
+Likes
+Forest
+Dislikes
+Brimstone Crag
+None
+Clothier
+Party Girl
+None
+Vanilla Changes
+[
+edit
+]
+Nurse Price Scaling
+[
+edit
+]
+In
+Death Mode
+, the price of healing is further doubled, on top of
+Expert Mode
+'s doubling. The price for healing will also be multiplied by 5 if any bosses are alive.
+Similar to vanilla, the price of the
+Nurse
+'s healing scales with progression based on which bosses have been defeated in the current world. The following bosses have been added to progression scaling:
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Reforge System Rework
+[
+edit
+]
+If the
+Remove Reforge RNG
+configuration option
+is enabled, the
+Goblin Tinkerer
+'s reforge system will be entirely reworked:
+All modifiers are grouped into categories that consist of 6 tiers, categories are determined by weapon damage type and ability to receive certain modifiers over others.
+Each time the player reforges an item, the tier gets higher until tier 6 is reached. Reforging an item past the max tier will give the max tier modifier forever.
+Rolling an item to tier 0 will grant a random modifier that weapon can receive.
+Modifiers get progressively more powerful the higher the tier. Rolling an item to tier 6 will always grant the best modifier possible for its category (For example, if the
+Crystalline
+is currently at tier 5, its next reforge would grant it the
+Flawless
+modifier).
+Weapons can no longer receive negative modifiers when reforging.
+If an accessory has the highest tier modifier it can obtain, only the highest tier modifier can be rolled if that item is reforged (For example, if the
+Coin of Deceit
+currently has the
+Silent
+modifier, its next reforge has the potential to roll the
+Lucky
+modifier, but can not roll the
+Spiked
+modifier).
+All weapons can now receive their class type's best modifier except for Flails, Spears, and Yoyos. Weapons that have no knockback cannot gain knockback increasing modifier bonuses. Ranged weapons that have a use time lower than 6 will not receive any speed-adjusting modifier bonuses. Mage weapons that have a mana cost lower than 5 will not receive any mana cost decreasing modifier bonuses.
+All reforge value costs have been decreased by 50%. This includes all modifiers introduced by the Calamity Mod.
+A full list of the categories and items associated with them can be found below:
+Accessories
+Tier 1: Hard, Jagged, Brisk, Wild, Quiet
+Tier 2: Guarding, Spiked, Precise, Fleeting, Rash, Cloaked
+Tier 3: Armored, Angry, Hasty, Intrepid, Arcane, Camouflaged
+Tiers 4, 5 and 6: Warding, Menacing, Quick, Violent, Lucky, Silent
+Melee weapons (except Swords)
+Tier 1: Keen, Forceful, Strong
+Tier 2: Hurtful, Zealous, Ruthless
+Tier 3: Demonic, Superior
+Tier 4, 5 and 6: Godly
+Melee weapons (Swords)
+Tier 1: Keen, Nimble, Nasty, Heavy, Light, Strong, Forceful
+Tier 2: Hurtful, Ruthless, Zealous, Quick, Pointy, Bulky
+Tier 3: Murderous, Agile, Large, Dangerous, Sharp
+Tier 4: Massive, Unpleasant Savage, Superior
+Tier 5: Demonic, Godly, Deadly
+Tier 6: Legendary (for tools, Light as well in both tiers 1 and 6)
+Ranged weapons
+Tier 1: Keen, Nimble, Nasty, Forceful, Strong, Powerful
+Tier 2: Hurtful, Ruthless, Zealous, Intimidating, Quick
+Tier 3: Agile, Murderous, Hasty, Staunch, Unpleasant
+Tier 4: Superior, Demonic, Sighted
+Tier 5: Godly, Rapid, Deadly (the ranged specific one)
+Tier 6: Unreal
+Magic weapons
+Tier 1: Keen, Nimble, Nasty, Furious, Strong, Forceful
+Tier 2: Hurtful, Zealous, Quick, Taboo, Manic, Ruthless
+Tier 3: Agile, Murderous, Adept, Celestial, Unpleasant
+Tier 4: Superior, Demonic, Mystic
+Tier 5: Godly, Masterful, Deadly
+Tier 6: Mythical
+Summon weapons
+Tier 1: Nimble, Furious
+Tier 2: Quick, Taboo, Manic, Forceful, Strong
+Tier 3: Adept, Celestial, Hurtful,
+Tier 4: Deadly, Mystic, Superior, Demonic
+Tier 5: Masterful, Godly
+Tier 6: Mythical, Ruthless
+Rogue weapons
+Tier 1: Keen, Nimble, Nasty, Forceful, Strong, Radical, Pointy
+Tier 2: Hurtful, Ruthless, Zealous, Quick, Sharp, Glorious
+Tier 3: Murderous, Agile, Unpleasant, Feathered, Sleek, Hefty
+Tier 4: Superior, Demonic, Mighty, Serrated
+Tier 5: Godly, Deadly, Vicious, Lethal
+Tier 6: Flawless
+Angler Quest Rework
+[
+edit
+]
+Most of the Angler's quest rewards are now guaranteed:
+Quest #
+Item
+Bait
+Coins
+1
+Spadefish
+Stinkbug
+(2-5)
+1
+2
+Stuffed Fish
+(4-9)
+3
+High Test Fishing Line
+4
+Fish Hook
+5
+Fuzzy Carrot
+Apprentice Bait
+(2-5)
+2
+50
+6
+Fisherman's Pocket Guide
+7
+Fish Costume set
+8
+Minecarp
+9
+Sailfish Boots
+10
+Angler armor
+Worm
+or
+Maggot
+(2-5)
+4
+11
+Weather Radio
+12
+Fishing Bobber
+13
+Mermaid set
+14
+Sextant
+15
+Tackle Box
+6
+16
+Super Absorbant Sponge
+Journeyman Bait
+(2-5)
+17
+Honey Absorbant Sponge
+18
+Magic Conch
+19
+Demon Conch
+20
+Angler Earring
+8
+21
+Lavaproof Fishing Hook
+Enchanted Nightcrawler
+or
+Buggy
+(2-5)
+22
+Hotline Fishing Hook
+23
+Frog Leg
+24
+Superheated Blood
+25
+Bottomless Water Bucket
+26
+Enchanted Sundial
+27
+Bottomless Honey Bucket
+Master Bait
+(2-5)
+28
+Golden Bug Net
+29
+Bottomless Lava Bucket
+30
+Golden Fishing Rod
+10
+31+
+n/a
+Grand Marquis Bait
+(2-5)
+Bottomless Lava Bucket, Demon Conch, Lavaproof Fishing Hook, Magic Conch, and Superheated Blood can now be randomly rewarded after obtaining their guaranteed reward for the first time.
+Angler armor, Angler Earring, Bottomless Honey Bucket, Bottomless Water Bucket, Fish Costume set, Fish Hook, Fishing Bobber, Fisherman's Pocket Guide, Golden Bug Net, Golden Fishing Rod, High Test Fishing Line, Honey Absorbant Sponge, Hotline Fishing Hook, Mermaid set, Minecarp, Sextant, Super Absorbant Sponge, Tackle Box, and Weather Radio can now only be randomly rewarded after obtaining their guaranteed reward for the first time.
+Fin Wings
+are still randomly rewarded in Hardmode after the 10th quest.
+Stat Changes
+[
+edit
+]
+All NPCs from both Calamity and Vanilla, as well as the
+Eternia Crystal
+are made immune to every debuff.
+All NPCs gain additional boosts to damage and defense after defeating certain bosses:
+Boss
+Defense
+Damage
+Moon Lord
++20
++60%
+Providence, the Profaned Goddess
++12
++20%
+Polterghast
++12
++20%
+The Devourer of Gods
++12
++20%
+Yharon, Dragon of Rebirth
++12
++20%
+Exo Mechs
++20
++60%
+Supreme Witch, Calamitas
++20
++60%
+Tax Collector Tax Scaling
+[
+edit
+]
+The
+Tax Collector
+'s taxes now scale throughout progression:
+Stage
+Tax per NPC
+Tax Limit
+Pre-Plantera
+1
+50
+Post-Plantera
+2
+1
+Post-Moon Lord
+8
+4
+Post-Devourer of Gods
+10
+5
+Other Changes
+[
+edit
+]
+All NPCs will have an
+exclamation mark icon above them when a new item is sold, which can only be removed by interacting with them. They can also be removed completely via
+configuration options
+.
+The
+Merchant
+will drop 20-30
+Gel
+, 30-50
+Rope
+, and 10-15
+Bombs
+if named "Morshu".
+Items sold
+[
+edit
+]
+Some vanilla NPCs have new items sold under certain conditions.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Quotes
+[
+edit
+]
+Vanilla NPCs will have new additional quotes that can be seen under certain conditions.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Princess Happiness quotes
+[
+edit
+]
+The
+Princess
+has additional happiness dialogue for each NPC in the Calamity Mod.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+NPC Names
+[
+edit
+]
+Vanilla NPCs can have new additional names in honor of certain Patreon donors.
+NPC
+New names
+Angler
+Bling Bling Boy
+Dazren
+Johnny Test
+RICE
+Arms Dealer
+Barney Calhoun
+Finchi
+Fire
+Heniek
+Jeffred
+Sagi
+Shark
+The Cooler Arthur
+XiaoEn0426
+Clothier
+Joeseph Jostar
+Magorfis Splunt the Greater Finklejim
+Perrin
+Storm Havik
+Cyborg
+Nemesis
+Sylux
+Univerze
+Demolitionist
+Fimmy
+John Helldiver
+Tavish DeGroot
+Dryad
+Cybil
+Izuna
+Jasmine
+Kanna
+Ruth
+Rythmi
+Goblin Tinkerer
+Bars Boldia
+Basel Raiden John Clive Fantasy 16
+Driser
+Eddie Spaghetti
+G'tok
+Gobby, Destroyer of Wallets
+Gormer
+Him
+Katto
+Neesh
+TingFlarg
+Tooshiboots
+Verth
+Guide
+Alfred Rend
+Baggute
+Ben Shapiro
+Cameron
+Danmaku
+Devin
+Dinkleberg
+Good Game Design
+Grylken
+Jacob Bryson
+Lapp
+Leeman
+Mihai
+Necroplasmic
+Outlaw
+Streakist
+Wamy
+Wilbur
+Woffle
+Mechanic
+Cobalt
+Curly
+Daawn
+Dizzetriya
+Lilly
+Robin
+Vodka
+Merchant
+Morshu
+Spamton G. Spamton
+Nurse
+Fanny
+Farsni
+Fiona
+Mausi
+Painter
+Bew
+Picasso
+Party Girl
+Arin
+Charlotte Linlin
+Typhäne
+Pirate
+Blunderbeard
+Cap'n Deek
+Captain Billy Bones
+Captain J. Crackers
+Gol D. Roger
+Hector Barbossa
+Tyler Van Hook
+Vergil Cyrus
+Yarrim
+Princess
+everquartz
+Gwynevere
+Hael
+Jade
+Misako Drevis
+Nyapano
+Nyavi Aceso
+Vela
+Yumesaki Mirrin
+Santa Claus
+Aoi Kurashiki
+Jank
+Skeleton Merchant
+Freakbob
+Mr. Bones
+Papyrus Undertale
+Sans Undertale
+Steampunker
+Angel
+Cathlyn
+Eira
+Eunice
+Kreutz
+Linn
+Mòrag Ladair
+Vorbis
+Stylist
+Amber
+Brio Scarlet
+Faith
+Hamis
+Lain
+Vanessa
+Xsiana
+Tavernkeep
+Brutus
+Sir Samuel Winchester Jenkins Kester II
+Sloth
+Tim Lockwood
+Tax Collector
+Bagman
+Emmett
+Town Bunny
+Any Town Bunny:
+Poco
+Puffer
+Town Cat
+Any Town Cat:
+Katsafaros
+Lucerne
+Milo
+Octo
+Smoogle
+The Meowurer of Gods
+Black:
+Bear
+Hognar the Wicked
+Maine
+Saffie
+Storm
+Willow
+Orange Tabby:
+Dali
+Felix
+Kiba
+Monkey
+Percy
+Tardo
+Siamese:
+Conductor
+Mr. Kitten
+Pudum
+Snickers
+Vivian
+Silver:
+Archie
+Hognar the Wicked
+Town Dog
+Any Town Dog:
+Brikwilla
+Miss Throws a Lot
+Ozymandias
+Beagle:
+Kendra
+Libby
+Luna
+Myles
+Husky:
+Franklin
+Yoshi
+Labrador:
+Madison
+Riley
+Silvie
+Pit Bull:
+Splinter
+Town Slime
+Nerdy:
+Big Blungus
+Rimuru Tempest
+Traveling Merchant
+Borgus
+Cosmoec
+Intergaze
+Junorism
+Postman Hiss
+Stan Pines
+Truffle
+Aldrimil
+Mad Lad
+Nokko
+Wonton
+Witch Doctor
+Aeroni
+Amnesia Wapers
+Mixcoatl
+Sok'ar
+Tequila
+Wizard
+Chris Tallballs
+Derin
+Habolo
+Inorim, son of Ivukey
+Jensen
+Merasmus
+Mike Cyclops
+Nextdoor Psycho
+Ortho
+Syethas
+Umbara
+Zoologist
+Daxie
+Fera
+Gwenhwyvar
+Kiriku
+Lacuna
+Mae Borowski
+Trivia
+[
+edit
+]
+Some added NPC quotes include references to other media.
+The Clothier's quote when Moon Lord is alive is a
+popular quote
+from the
+Apollo 13
+mission.
+The Clothier's other quote is a reference to the theme of the show
+Ghostbusters
+.
+The Cyborg's quote is a line from a famous monologue from the 1982 film
+Blade Runner
+.
+The Dye Trader's quote asking if the
+Archmage
+knows how to "let it go" is an obvious reference to the popular song "
+Let It Go
+".
+The Guide's quote related to the Astral Infection is a reference to Obi-Wan Kenobi's "Disturbance in the Force" quote from the original
+Star Wars
+film.
+The Merchant's quote involving lamps is a reference to the attraction of moths towards lamps as well as the "
+moth lamp
+" meme.
+The Painter's quote when in the Desert references a famous quote from the film
+Star Wars: Episode II - Attack of the Clones
+.
+Some patreon-requested NPC names are references to other media.
+The Angler's donator-requested names "Johnny Test" and "Bling Bling Boy" are references to characters of the same names from the television series,
+Johnny Test
+.
+The Arms Dealer's donator-requested name "Barney Calhoun" is a reference to
+a character of the same name
+from
+Half-Life
+.
+The same is the case for the name "Drifter", being a reference to
+the character of the same name
+from the game
+Destiny 2
+.
+The Clothier's donator-requested name "Joeseph Jostar" is a reference to
+a character of a similar name
+from
+JoJo's Bizarre Adventure
+.
+The Demolitionist's donator-requested name "Tavish DeGroot" is a reference to the real name of the
+Demoman
+from
+Team Fortress 2
+.
+The Merchant's donator-requested name "Morshu" is a reference to
+a character of the same name
+from the game,
+Link: The Faces of Evil
+.
+The special drops the Merchant gains while named Morshu are references to how Morshu sells lamp oil (replaced by
+Gel
+), rope, and bombs.
+The Merchant's donator-requested name "Spamton G. Spamton" is a reference to
+a character of the same name
+from the game
+Deltarune
+.
+The Skeleton Merchant's donator-request names "Papyrus Undertale", "Sans Undertale" and "Gaster Undertale" are references to the characters,
+Papyrus
+,
+Sans
+and
+W.D. Gaster
+respectively from the game
+Undertale
+.
+The Steampunker's donator-requested name "Mòrag Ladair" is a reference to
+a character of the same name
+from the game
+Xenoblade Chronicles 2
+.
+The Tavernkeep's donator-requested name "Tim Lockwood" is a reference to
+a character of the same name
+from the film adaptations of
+Cloudy with a Chance of Meatballs
+.
+The Travelling Merchant's donator-requested name "Junorism" is a reference to
+a character of the same name
+from the platform,
+Roblox
+.
+The Travelling Merchant's donator-requested name "Stan Pines" is a reference to
+a character of the same name
+from the television series,
+Gravity Falls
+.
+The Town Slime's donator-requested name "Rimuru Tempest" is a reference to
+a character of the same name
+from the anime,
+That Time I Got Reincarnated as a Slime
+.
+The Witch Doctor's donator-requested name "Mixcoatl" is a reference to
+Mixcoatl the Masked God
+from
+Realm of the Mad God
+.
+The Wizard's donator-requested name "Merasmus" is a reference to
+a character of the same name
+from
+Team Fortress 2
+.
+The
+Sea King
+, the Archmage and the Brimstone Witch were all recurring characters in the mod's
+lore
+for a long time, even before they were added as Town NPCs.
+The way that the Archmage drops from
+Cryogen
+is a reference to the lore.
+The internal variable for finding the Merchant's name is called "angelstatue".
+See Also
+[
+edit
+]
+NPCs
+on the vanilla wiki.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

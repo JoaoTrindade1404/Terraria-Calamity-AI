@@ -1,0 +1,299 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+"Boss Bar" redirects here. For boss health, see
+Bosses
+.
+The
+Eye of Cthulhu
+'s health bar without numeric health display.
+When a
+player
+is within the range of a
+boss
+or
+mini-boss
+, a red health bar will appear on their screen that represents the boss' total remaining
+health
+. On the
+Desktop version
+and
+Console version
+, the bar is displayed at the bottom of the player's screen, while on the
+Mobile version
+, it is displayed below the
+minimap
+. When there are multiple bosses in the player's range, only the most recent boss that had been damaged or the closest one in proximity to the player will be shown.
+[
+1
+]
+The boss health bar also has a togglable option that enables a numeric display for boss health called "Boss Health Bar Numbers" in the
+settings
+. The maximum and remaining health of the boss will be shown on the bar when the option is on.
+Contents
+1
+Notes
+2
+Trivia
+3
+History
+4
+References
+Notes
+[
+edit
+]
+Some bosses' health bars have special displays:
+The
+Eater of Worlds
+' health bar counts the total health of all segments.
+The
+Brain of Cthulhu
+'s health bar counts the total health of both the
+Creepers
+and the Brain itself.
+Skeletron
+and
+Skeletron Prime
+'s health bars only show the remaining health of the head.
+Retinazer
+and
+Spazmatism
+have individual health bars.
+Golem
+'s health bar shows the total health of the head and the body, but not the fists.
+The
+Martian Saucer
+'s health bar shows the total health of its four weapon parts
+and the core
+.
+All four
+Celestial Pillars
+have two bars, a blue-colored one for their shield and one for their actual health. The shield bar will overlay the health bar and shows the remaining enemy kills needed to destroy the shield on the bar if the numeric display is on.
+The
+Moon Lord
+'s health bar shows the total health of all of his damageable parts, including all three eyes and his core.
+The boss health bar will display on the bottom of the screen if the player is using a controller or keyboard and mouse.
+The boss health bar on the
+Mobile version
+.
+Note how it changes positions when swapping to touch controls.
+Trivia
+[
+edit
+]
+The icon on the left of the boss health bar is the map icon for that boss.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+: Added an option that displays the health of the boss in the middle of the bar.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.6
+source code, method
+TryFindingNPCToTrack()
+in
+Terraria.GameContent.UI.BigProgressBar.BigProgressBarSystem.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

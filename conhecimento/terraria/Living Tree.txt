@@ -1,0 +1,437 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Living Tree
+.
+See also:
+Living Mahogany Tree
+Map view of three Living Trees, two of which are interconnected with tunnels.
+Living Trees
+are large tree-shaped
+Forest
+structures. Unlike regular
+trees
+, Living Trees are constructed from solid
+Living Wood
+and
+Leaf Blocks
+, rather than being background objects that characters can pass through. Each one contains an internal tunnel leading downwards, which requires mining to access. Living Trees can generate in groups, having horizontal tunnels that connect to other Living Trees or lead outside of them. Chests can be generated within these tunnels. One of the trees' tunnels will lead to a treasure room containing Living Tree-themed
+furniture
+and a
+Living Wood Chest
+.
+Gnomes
+can also be found more often within Living Trees.
+Contents
+1
+Contents
+2
+Notes
+2.1
+Generation
+2.1.1
+Technical details
+3
+Tips
+4
+Trivia
+5
+Gallery
+6
+History
+7
+References
+Contents
+[
+edit
+]
+Characters
+Common:
+Gnome
+Unique Drops
+From terrain:
+Living Wood Chest
+Living Loom
+Living Wood Door
+Living Wood Table
+Living Wood Chair
+Living Wood Wall
+Living Wood Platform
+Unique Treasures
+From Chests:
+Leaf Wand
+Living Wood Wand
+Sunflower Minecart
+Ladybug Minecart
+Finch Staff
+Acorn Slingshot
+The Runic Pixie
+Notes
+[
+edit
+]
+The naturally generated
+Living Wood Walls
+are considered
+unsafe walls
+, thus they cannot be directly used for
+NPC
+housing
+.
+In
+drunk worlds
+, the regular
+Dungeon
+entrance is replaced by a Living Tree, with its tunnel leading to a underground room where the
+Old Man
+spawns. The tiles of the Living Tree are painted with
+Brown Paint
+.
+In
+Remix
+and
+Zenith
+worlds, Living Trees generate without Leaf Blocks.
+Generation
+[
+edit
+]
+Below are details about the creation of Living Trees during
+world generation
+.
+[
+1
+]
+Living Trees are generated in groups.
+Small worlds
+can have a maximum of 2 groups, medium worlds a maximum of 3 groups, and large worlds a maximum of 4 groups. In
+drunk worlds
+,
+Celebration Mk 10
+worlds, and
+Remix
+worlds, more groups of Living Trees can be generated.
+Each group of Living Trees has a "main" tree, with possible "secondary" Living Trees generated beside it. Main trees will have the treasure room, while secondary trees only generate horizontal tunnels. Each main tree can have 3 secondary trees on each side at most, so the maximum total number of Living Trees in a group is 7. In drunk worlds, Celebrationmk10 worlds, and Don't dig up worlds, more secondary Living Trees can be generated.
+Technical details
+[
+edit
+]
+When generating the world, the game will first determine the number of generation attempts of Living Tree groups; this number depends on
+world size
+and
+secret world seeds
+. The game will first set the default amount; if the default amount is 0, there is a
+1/2 (50%)
+chance for it to be increased by 1. Then the game checks for activated secret world seeds, and increases the attempt number based on world size.
+World size
+Attempts
+Default
+Secret world seeds
+activated
+[
+a
+]
+Drunk world
+Celebration Mk 10
+Remix
+Small
+0–2
++2
++3
++2
+Medium
+0–3
++3
++4
++3
+Large
+0–4
++4
++6
++4
+Examples of generation attempt amounts:
+A small world can have 0–2 attempts.
+A large
+Celebration Mk 10
+world can have 6–10 attempts.
+A large
+Zenith
+world can have 4–8 attempts.
+Then, the game will pick a location for each Living Tree. The horizontal coordinate is randomly chosen but will never be in either of the
+Ocean
+biomes.
+In
+Celebration Mk 10
+worlds, the horizontal coordinate is randomly chosen from the central 70% of the world. In other words, no Living Tree will be generated in the outer 15% on each side.
+If this horizontal coordinate is less than 200 tiles from the center of the world, the attempt is
+consumed
+without generating Living Trees.
+To determine the vertical coordinates of each Living Tree, the game starts at the top true
+world border
+at a tree's horizontal coordinate and moves down, ending at the
+surface
+layer.
+After reaching the first
+Dirt Block
+within this range, the tile above the Dirt Block is selected as the coordinate of generation.
+If this chosen tile meets any of the conditions below, the attempt is
+consumed
+without generating Living Trees:
+The tile is less than 150 tiles away from the top true world border.
+The tile is less than 50 tiles away from
+Mountain Caves
+.
+There are any of the following tiles within a 100×100-tile square centered on the tile:
+[
+b
+]
+Blue Brick
+Green Brick
+Pink Brick
+Cloud
+Rain Cloud
+Snow Cloud
+Cracked Blue Brick
+Cracked Green Brick
+Cracked Pink Brick
+Afterwards, the game will generate a Living Tree (the "main" Living Tree of a group) at this coordinate, and attempt to generate some "secondary" Living Trees beside it. The number of attempts on each side can be altered by activated secret world seeds.
+Attempts
+Default
+Secret world seeds
+activated
+[
+a
+]
+Drunk world
+Celebration Mk 10
+Remix
+0–3
++ (2–4)
++ (2–4)
++ (1–5)
+Examples of "secondary" Living Tree generation attempt numbers:
+0–3 attempts on each side by default, resulting in 7 Living Trees in a group at most (1 + 3 + 3).
+A
+Remix
+world can have 0–8 attempts on each side, resulting in 17 Living Trees in a group at most (1 + 8 + 8).
+A
+Zenith
+world can have 0–7 attempts on each side, resulting in 15 Living Trees in a group at most (1 + 7 + 7).
+Note that the numbers of attempts on each side are not necessarily equal. For example, it is possible for 2 attempts to be performed on the left side and 1 attempt to be performed on the right side.
+Secondary trees to the left of the main tree are generated first, then trees to the right of the main tree. On each side, secondary trees are generated from near to far. Similar to the main Living Tree, the generation of secondary Living Trees also use coordinates.
+The initial horizontal coordinate of the first secondary tree to be generated on each side start at the horizontal coordinate of the main tree.
+Then, for each secondary tree on the side, perform the following actions:
+Get the horizontal coordinate of the tree by subtracting/adding (determined by which side of the main tree the generation is performing at) a random value between 13 and 30 to the current horizontal coordinate.
+If this horizontal coordinate is less than 200 tiles from the center of the world, the attempt is
+consumed
+without generating Living Trees.
+Set the vertical coordinate to the vertical coordinate of the main tree. If the new coordinate is a solid tile, move upwards until an unoccupied tile is found; if the new coordinate is unoccupied, move downwards until a solid tile is found, then set the coordinate to the tile above the solid tile. This is the final tile the secondary Living Tree is generated at.
+Similar to the main Living Tree, if there are any of the following tiles within a 100×100-tile square centered on the tile,
+[
+b
+]
+the attempt is
+consumed
+without generating Living Trees:
+Blue Brick
+Green Brick
+Pink Brick
+Cloud
+Rain Cloud
+Snow Cloud
+Cracked Blue Brick
+Cracked Green Brick
+Cracked Pink Brick
+Tips
+[
+edit
+]
+During
+Hardmode
+, Living Trees act as natural barriers against the
+evil biomes
+' and
+Hallow
+'s increased rate of
+spreading
+, provided that the area beneath the tree is cleared.
+Living Trees can serve as high ground when fighting
+The Destroyer
+.
+Trivia
+[
+edit
+]
+Occasionally, Living Trees' internal tunnels can be replaced entirely by an
+Enchanted Sword Shrine
+.
+In
+small worlds
+, Living Trees can extend to
+Space
+.
+Gallery
+[
+edit
+]
+A group of 7 Living Trees.
+6 Living Trees generated together.
+A Living Tree with a treasure room, viewed with
+Terrafirma
+.
+The Living Tree painted with
+Brown Paint
+that acts as the entrance to the
+Dungeon
+in a
+drunk world
+.
+A Living Tree blocking the spread of
+The Crimson
+underground.
+A Living Tree generated prior to
+1.4.0.1
+.
+A pre-1.4.0.1 Living Tree that was generated without an underground portion.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Living Chests now have a chance to contain the
+Acorn Slingshot
+and
+The Runic Pixie
+.
+Desktop 1.4.0.1
+:
+Can now generate in groups of 2–7, with horizontal tunnels that can connect the trees of a group.
+Some trees can still stand alone like before.
+Gnomes
+now occasionally spawn in Living Trees.
+Living Trees' interior entrances are blocked off with Living Wood.
+The tops of Living Trees are rounder.
+The walls of the rooms in Living Trees are no longer considered valid for
+NPC
+housing
+.
+The treasure room now contains a placed
+Living Loom
+rather than a Living Wood Table.
+Desktop 1.3.0.1
+: Living Trees now spawn with Living Wood Platforms instead of Wood Platforms.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Added all features and changes from Desktop 1.4.0.1.
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GenerateWorld()
+in
+Terraria.WorldGen.cs
+. The related generation pass is
+Living Trees
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+1.0
+1.1
+Zenith
+worlds are considered as activating the drunk world seed.
+↑
+2.0
+2.1
+Range in all directions from the tile: 50 tiles up, 50 tiles to the left, 49 tiles down, 49 tiles to the right.
+View or edit this template
+Biomes
+and Structures
+Surface Layers
+Pure biomes
+Forest
+Space
+Desert
+Ocean
+Snow
+Jungle
+Glowing Mushroom
+Evil biome
+The Corruption
+The Crimson
+The Hallow
+Underground Layers
+Pure biomes
+Underground
+Cavern
+Dungeon
+Ice
+Underground Desert
+(Desktop, Console and Mobile versions)
+Underground Jungle
+Underground Mushroom
+Underground Corruption
+Underground Crimson
+Underground Hallow
+The Underworld
+Mini-Biomes
+The Aether
+(Desktop, Console and Mobile versions)
+Bee Hive
+Granite Cave
+(Desktop, Console and Mobile versions)
+Graveyard
+(Desktop, Console and Mobile versions)
+Jungle Temple
+Marble Cave
+(Desktop, Console and Mobile versions)
+Meteorite
+Oasis
+(Desktop, Console and Mobile versions)
+Spider Nest
+Structures and
+Other Biomes
+Chasm
+Enchanted Sword Shrine
+(Desktop, Console and Mobile versions)
+Floating Island
+Jungle Shrine
+Living Tree
+Living Mahogany Tree
+(Desktop, Console and Mobile versions)
+Pyramid
+Ruined House
+Underground Cabin

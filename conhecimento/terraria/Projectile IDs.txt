@@ -1,0 +1,5449 @@
+Main article:
+Data IDs
+This page contains a sortable list of
+projectile IDs
+that are used internally in
+Terraria
+'s
+game code to reference
+projectiles
+. This information can be useful for research purposes, or in the development of third-party software, like
+mods
+.
+Contents
+1
+ID list
+2
+Old-gen console/3DS version
+3
+History
+ID list
+[
+edit
+]
+Projectile
+Source
+ID
+Image
+Name
+Internal name
+1
+Wooden Arrow (friendly)
+WoodenArrowFriendly
+Any standard
+bow
+/
+repeater
+using
+Wooden Arrows
+or
+Endless Quiver
+,
+Guide
+during
+pre-Hardmode
+2
+Fire Arrow
+FireArrow
+Any standard
+bow
+/
+repeater
+using
+Flaming Arrows
+(or
+Wooden Arrows
+with
+Molten Quiver
+equipped),
+Guide
+during
+Hardmode
+, Wooden Arrows fired from
+Molten Fury
+3
+Shuriken
+Shuriken
+Shuriken
+(thrown)
+4
+Unholy Arrow
+UnholyArrow
+Any standard
+bow
+/
+repeater
+using
+Unholy Arrows
+5
+Jester's Arrow
+JestersArrow
+Any standard
+bow
+/
+repeater
+using
+Jester's Arrows
+6
+Enchanted Boomerang
+EnchantedBoomerang
+Enchanted Boomerang
+(thrown)
+7
+Vilethorn (base)
+VilethornBase
+Vilethorn
+8
+Vilethorn (tip)
+VilethornTip
+Vilethorn
+9
+Starfury
+Starfury
+Starfury
+10
+Purification Powder
+PurificationPowder
+Purification Powder
+(thrown)
+11
+Vile Powder
+VilePowder
+Vile Powder
+(thrown)
+12
+Falling Star
+FallingStar
+Star Cannon
+(
+(Old-gen console and 3DS versions)
+), Sky during
+night
+13
+Hook
+Hook
+Grappling Hook
+14
+Bullet
+Bullet
+Any standard
+gun
+using
+Musket Balls
+,
+Tungsten Bullets
+,
+(Old-gen console and 3DS versions)
+or
+Silver Bullets
+(Desktop, Console and Mobile versions)
+Arms Dealer
+,
+Pirate
+;
+Traveling Merchant
+during
+pre-Hardmode
+15
+Ball of Fire
+BallofFire
+Flower of Fire
+,
+(Desktop, Console and Mobile versions)
+Wizard
+16
+Magic Missile
+MagicMissile
+Magic Missile
+17
+Dirt Ball
+DirtBall
+Dirt Rod
+18
+Shadow Orb
+ShadowOrb
+Shadow Orb
+19
+Flamarang
+Flamarang
+Flamarang
+(thrown)
+20
+Green Laser
+GreenLaser
+Space Gun
+,
+Zapinator
+21
+Bone
+Bone
+Bone
+(thrown),
+Skeleton Merchant
+22
+Water Stream
+WaterStream
+Aqua Scepter
+23
+Harpoon
+Harpoon
+Harpoon
+24
+Spiky Ball
+SpikyBall
+Spiky Ball
+(thrown),
+Goblin Tinkerer
+25
+Ball 'O Hurt
+BallOHurt
+Ball O' Hurt
+26
+Blue Moon
+BlueMoon
+Blue Moon
+27
+Water Bolt
+WaterBolt
+Water Bolt
+28
+Bomb
+Bomb
+Bomb
+(thrown)
+29
+Dynamite
+Dynamite
+Dynamite
+(thrown)
+30
+Grenade
+Grenade
+Grenade
+(thrown),
+(Desktop, Console and Mobile versions)
+Demolitionist
+31
+Sand Ball
+SandBallFalling
+Sand
+(falling),
+Antlion
+firing Sand
+32
+Ivy Whip
+IvyWhip
+Ivy Whip
+33
+Thorn Chakram
+ThornChakram
+Thorn Chakram
+(thrown)
+34
+Flamelash
+Flamelash
+Flamelash
+35
+Sunfury
+Sunfury
+Sunfury
+36
+Meteor Shot
+MeteorShot
+Any standard
+gun
+using
+Meteor Shots
+37
+Sticky Bomb
+StickyBomb
+Sticky Bomb
+(thrown)
+38
+Harpy Feather
+HarpyFeather
+Harpies
+39
+Mud Ball
+MudBall
+Leftover from 1.0.5 from when
+Mud Blocks
+would fall, somewhat similarly to how
+Ash Blocks
+falls in
+For the Worthy
+Currently unspawnable
+40
+Ash Ball
+AshBallFalling
+(Desktop, Console and Mobile versions)
+When hitting nearby Ash Blocks in the
+For the Worthy
+seed
+41
+Hellfire Arrow
+HellfireArrow
+Any standard
+bow
+/
+repeater
+using
+Hellfire Arrows
+42
+Sand Ball
+SandBallGun
+Sandgun
+using
+Sand
+43
+Tombstone
+Tombstone
+Death
+of any player
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of any
+town NPC
+except for the
+Merchant
+and
+Tax Collector
+44
+Demon Sickle
+DemonSickle
+Demon
+,
+Voodoo Demon
+,
+Arch Demon
+(Old-gen console and 3DS versions)
+,
+Ocram
+(Old-gen console and 3DS versions)
+(Second Form)
+45
+Demon Scythe
+DemonScythe
+Demon Scythe
+46
+Dark Lance
+DarkLance
+Dark Lance
+47
+Trident
+Trident
+Trident
+48
+Throwing Knife
+ThrowingKnife
+Throwing Knife
+(thrown),
+(Desktop, Console and Mobile versions)
+Merchant
+49
+Spear
+Spear
+Spear
+50
+Glowstick
+Glowstick
+Glowstick
+(thrown)
+51
+Seed
+Seed
+Blowpipe
+,
+Blowgun
+52
+Wooden Boomerang
+WoodenBoomerang
+Wooden Boomerang
+(thrown)
+53
+Sticky Glowstick
+StickyGlowstick
+Sticky Glowstick
+(thrown)
+54
+Poisoned Knife
+PoisonedKnife
+Poisoned Knife
+(thrown)
+55
+Stinger
+Stinger
+All
+Hornet
+variants
+56
+Ebonsand Ball
+EbonsandBallFalling
+Ebonsand
+(falling)
+57
+Cobalt Chainsaw
+CobaltChainsaw
+Cobalt Chainsaw
+58
+Mythril Chainsaw
+MythrilChainsaw
+Mythril Chainsaw
+59
+Cobalt Drill
+CobaltDrill
+Cobalt Drill
+60
+Mythril Drill
+MythrilDrill
+Mythril Drill
+61
+Adamantite Chainsaw
+AdamantiteChainsaw
+Adamantite Chainsaw
+62
+Adamantite Drill
+AdamantiteDrill
+Adamantite Drill
+63
+The Dao of Pow
+TheDaoofPow
+Dao of Pow
+64
+Mythril Halberd
+MythrilHalberd
+Mythril Halberd
+65
+Ebonsand Ball
+EbonsandBallGun
+Sandgun
+using
+Ebonsand
+66
+Adamantite Glaive
+AdamantiteGlaive
+Adamantite Glaive
+67
+Pearlsand Ball
+PearlSandBallFalling
+Pearlsand
+(falling)
+68
+Pearlsand Ball
+PearlSandBallGun
+Sandgun
+using
+Pearlsand
+69
+Holy Water
+HolyWater
+Holy Water
+(thrown)
+70
+Unholy Water
+UnholyWater
+Unholy Water
+(thrown)
+71
+Silt Ball
+SiltBall
+Silt
+(falling)
+72
+Blue Fairy
+BlueFairy
+Fairy Bell
+73
+Dual Hook (blue)
+DualHookBlue
+Dual Hook
+74
+Dual Hook (red)
+DualHookRed
+Dual Hook
+75
+Happy Bomb
+HappyBomb
+Clown
+76
+Quarter Note
+QuarterNote
+Magical Harp
+77
+Eighth Note
+EighthNote
+Magical Harp
+78
+Tied Eighth Note
+TiedEighthNote
+Magical Harp
+79
+Rainbow
+RainbowRodBullet
+Rainbow Rod
+80
+Ice Block
+IceBlock
+Ice Rod
+81
+Wooden Arrow (hostile)
+WoodenArrowHostile
+Goblin Archer
+,
+Blue Cultist Archer
+82
+Flaming Arrow
+FlamingArrow
+Skeleton Archer
+,
+Pirate Crossbower
+,
+Elf Archer
+83
+Eye Laser
+EyeLaser
+Eyezor
+,
+Retinazer
+(First Form),
+Wall of Flesh
+,
+Ocram
+(Old-gen console and 3DS versions)
+(Second Form)
+84
+Pink Laser
+PinkLaser
+Gastropod
+,
+Probe
+85
+Flames
+Flames
+Flamethrower
+86
+Pink Fairy
+PinkFairy
+Fairy Bell
+87
+Green Fairy
+GreenFairy
+Fairy Bell
+88
+Purple Laser
+PurpleLaser
+Laser Rifle
+89
+Crystal Bullet
+CrystalBullet
+Any standard
+gun
+using
+Crystal Bullets
+90
+Crystal Shard
+CrystalShard
+Crystal Bullets
+91
+Holy Arrow
+HolyArrow
+Any standard
+bow
+/
+repeater
+using
+Holy Arrows
+92
+Hallow Star
+HallowStar
+Holy Arrows
+(Old-gen console and 3DS versions)
+only:
+Bee Cloak
+,
+Star Cloak
+,
+Star Veil
+93
+Magic Dagger
+MagicDagger
+Magic Dagger
+(thrown)
+94
+Crystal Storm
+CrystalStorm
+Crystal Storm
+95
+Cursed Flame (friendly)
+CursedFlameFriendly
+Cursed Flames
+96
+Cursed Flame (hostile)
+CursedFlameHostile
+Clinger
+,
+Spazmatism
+97
+Cobalt Naginata
+CobaltNaginata
+Cobalt Naginata
+98
+Poison Dart
+PoisonDart
+Dart Traps
+99
+Boulder
+Boulder
+Rolling
+Boulders
+100
+Death Laser
+DeathLaser
+Retinazer
+(Second Form),
+The Destroyer
+Body,
+Prime Laser
+,
+Ocram
+(Old-gen console and 3DS versions)
+(First Form)
+101
+Eye Fire
+EyeFire
+Spazmatism
+102
+Skeletron Prime Bomb
+BombSkeletronPrime
+Prime Cannon
+103
+Cursed Arrow
+CursedArrow
+Any standard
+bow
+/
+repeater
+using
+Cursed Arrows
+104
+Cursed Bullet
+CursedBullet
+Any standard
+gun
+using
+Cursed Bullets
+105
+Gungnir
+Gungnir
+Gungnir
+106
+Light Disc
+LightDisc
+Light Disc
+(thrown)
+107
+Hamdrax
+Hamdrax
+Drax
+108
+Explosives
+Explosives
+Explosives
+109
+Snow Ball (hostile)
+SnowBallHostile
+Snow Balla
+110
+Snowman Bullet
+BulletSnowman
+Snowman Gangsta
+111
+Bunny
+Bunny
+Carrot
+112
+Penguin
+Penguin
+Fish (item)
+113
+Ice Boomerang
+IceBoomerang
+Ice Boomerang
+(thrown)
+114
+Unholy Trident (friendly)
+UnholyTridentFriendly
+Unholy Trident
+115
+Unholy Trident (hostile)
+UnholyTridentHostile
+Red Devils
+116
+Sword Beam
+SwordBeam
+Beam Sword
+117
+Bone Arrow
+BoneArrow
+Marrow
+using any type of
+Arrows
+118
+Ice Bolt
+IceBolt
+Ice Blade
+119
+Frost Bolt
+FrostBoltSword
+Frostbrand
+120
+Frost Arrow
+FrostArrow
+Ice Bow
+using any type of
+Arrows
+121
+Amethyst Bolt
+AmethystBolt
+Amethyst Staff
+122
+Topaz Bolt
+TopazBolt
+Topaz Staff
+123
+Sapphire Bolt
+SapphireBolt
+Sapphire Staff
+124
+Emerald Bolt
+EmeraldBolt
+Emerald Staff
+125
+Ruby Bolt
+RubyBolt
+Ruby Staff
+126
+Diamond Bolt
+DiamondBolt
+Diamond Staff
+127
+Turtle
+Turtle
+Seaweed
+128
+Frost Blast (hostile)
+FrostBlastHostile
+Ice Elemental
+129
+Rune Blast
+RuneBlast
+Rune Wizard
+130
+Mushroom Spear
+MushroomSpear
+Mushroom Spear
+131
+Mushroom
+Mushroom
+Mushroom Spear
+,
+Hammush
+132
+Terra Beam
+TerraBeam
+Terra Blade
+133
+Grenade I
+GrenadeI
+Grenade Launcher
+using
+Rocket I
+'s,
+(Desktop, Console and Mobile versions)
+Cyborg
+134
+Rocket I
+RocketI
+Rocket Launcher
+using
+Rocket I
+'s,
+(Desktop, Console and Mobile versions)
+Cyborg
+135
+Proximity Mine I
+ProximityMineI
+Proximity Mine Launcher
+using
+Rocket I
+'s,
+(Desktop, Console and Mobile versions)
+Cyborg
+136
+Grenade II
+GrenadeII
+Grenade Launcher
+using
+Rocket II
+'s
+137
+Rocket II
+RocketII
+Rocket Launcher
+using
+Rocket II
+'s
+138
+Proximity Mine II
+ProximityMineII
+Proximity Mine Launcher
+using
+Rocket II
+'s
+139
+Grenade III
+GrenadeIII
+Grenade Launcher
+using
+Rocket III
+'s
+140
+Rocket III
+RocketIII
+Rocket Launcher
+using
+Rocket III
+'s
+141
+Proximity Mine III
+ProximityMineIII
+Proximity Mine Launcher
+using
+Rocket III
+'s
+142
+Grenade IV
+GrenadeIV
+Grenade Launcher
+using
+Rocket IV
+'s
+143
+Rocket IV
+RocketIV
+Rocket Launcher
+using
+Rocket IV
+'s
+144
+Proximity Mine IV
+ProximityMineIV
+Proximity Mine Launcher
+using
+Rocket IV
+'s
+145
+Pure Spray
+PureSpray
+Clentaminator
+using
+Green Solution
+146
+Hallow Spray
+HallowSpray
+Clentaminator
+using
+Blue Solution
+147
+Corrupt Spray
+CorruptSpray
+Clentaminator
+using
+Purple Solution
+148
+Mushroom Spray
+MushroomSpray
+Clentaminator
+using
+Dark Blue Solution
+149
+Crimson Spray
+CrimsonSpray
+Clentaminator
+using
+Red Solution
+150
+Nettle Burst Right
+NettleBurstRight
+Nettle Burst
+151
+Nettle Burst Left
+NettleBurstLeft
+Nettle Burst
+152
+Nettle Burst End
+NettleBurstEnd
+Nettle Burst
+153
+The Rotted Fork
+TheRottedFork
+The Rotted Fork
+154
+The Meatball
+TheMeatball
+The Meatball
+155
+Beach Ball
+BeachBall
+Beach Ball
+(thrown)
+156
+Light Beam
+LightBeam
+True Excalibur
+157
+Night Beam
+NightBeam
+True Night's Edge
+158
+Copper Coin
+CopperCoin
+Coin Gun
+using
+Copper Coins
+159
+Silver Coin
+SilverCoin
+Coin Gun
+using
+Silver Coins
+160
+Gold Coin
+GoldCoin
+Coin Gun
+using
+Gold Coins
+161
+Platinum Coin
+PlatinumCoin
+Coin Gun
+using
+Platinum Coins
+162
+Cannonball (friendly)
+CannonballFriendly
+Cannon
+using
+Cannonballs
+,
+(Desktop, Console and Mobile versions)
+Pirate
+163
+Flare
+Flare
+Flare Gun
+using Red
+Flares
+164
+Landmine
+Landmine
+Land Mine
+165
+Web
+WebSlingerHook
+Web Slinger
+166
+Snow Ball (friendly)
+SnowBallFriendly
+Snowball
+(thrown),
+Snowball Cannon
+,
+Snowball Launcher
+167
+Red Firework Rocket
+RocketFireworkRed
+Red Rocket
+,
+Celebration
+168
+Green Firework Rocket
+RocketFireworkGreen
+Green Rocket
+,
+Celebration
+169
+Blue Firework Rocket
+RocketFireworkBlue
+Blue Rocket
+,
+Celebration
+170
+Yellow Firework Rocket
+RocketFireworkYellow
+Yellow Rocket
+,
+Celebration
+171
+Rope Coil
+RopeCoil
+Rope Coil
+(thrown)
+172
+Frostburn Arrow
+FrostburnArrow
+Any standard
+bow
+/
+repeater
+using
+Frostburn Arrows
+173
+Enchanted Beam
+EnchantedBeam
+Enchanted Sword (item)
+174
+Ice Spike
+IceSpike
+Spiked Ice Slime
+175
+Baby Eater
+BabyEater
+Eater's Bone
+176
+Jungle Spike
+JungleSpike
+Spiked Jungle Slime
+177
+Icewater Spit
+IcewaterSpit
+Icy Merman
+178
+Confetti
+ConfettiGun
+Confetti Gun
+,
+Confetti Cannon
+179
+Slush Ball
+SlushBall
+Slush
+(falling)
+180
+Deadeye Bullet
+BulletDeadeye
+Pirate Deadeye
+,
+Tactical Skeleton
+,
+Pirate Captain
+,
+Santa-NK1
+,
+Elf Copter
+181
+Bee
+Bee
+Bee Gun
+,
+Bee Keeper
+,
+Beenade
+,
+Hive-Five
+,
+Honey Comb
+and its upgrades,
+The Bee's Knees
+182
+Possessed Hatchet
+PossessedHatchet
+Possessed Hatchet
+183
+Beenade
+Beenade
+Beenade
+(thrown)
+184
+Poison Dart
+PoisonDartTrap
+Super Dart Traps
+185
+Spiky Ball
+SpikyBallTrap
+Spiky Ball Traps
+186
+Spear
+SpearTrap
+Spear Traps
+187
+Flamethrower
+FlamethrowerTrap
+Flame Traps
+188
+Flames
+FlamesTrap
+Flame Traps
+189
+Wasp
+Wasp
+Wasp Gun
+190
+Mechanical Piranha
+MechanicalPiranha
+Piranha Gun
+191
+Pygmy 1
+Pygmy
+Pygmy Staff
+192
+Pygmy 2
+Pygmy2
+Pygmy Staff
+193
+Pygmy 3
+Pygmy3
+Pygmy Staff
+194
+Pygmy 4
+Pygmy4
+Pygmy Staff
+195
+Pygmy Spear
+PygmySpear
+Pygmies
+196
+Smoke Bomb
+SmokeBomb
+Smoke Bombs
+197
+Baby Skeletron Head
+BabySkeletronHead
+Bone Key
+198
+Baby Hornet
+BabyHornet
+Nectar
+199
+Tiki Spirit
+TikiSpirit
+Tiki Totem
+200
+Pet Lizard
+PetLizard
+Lizard Egg
+201
+Grave Marker
+GraveMarker
+Death
+of any player
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of any
+town NPC
+except for the
+Merchant
+and
+Tax Collector
+202
+Cross Grave Marker
+CrossGraveMarker
+Death
+of any player
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of any
+town NPC
+except for the
+Merchant
+and
+Tax Collector
+203
+Headstone
+Headstone
+Death
+of any player
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of any
+town NPC
+except for the
+Merchant
+and
+Tax Collector
+204
+Gravestone
+Gravestone
+Death
+of any player
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of any
+town NPC
+except for the
+Merchant
+and
+Tax Collector
+205
+Obelisk
+Obelisk
+Death
+of any player
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of any
+town NPC
+except for the
+Merchant
+and
+Tax Collector
+206
+Leaf
+Leaf
+Leaf Blower
+207
+Chlorophyte Bullet
+ChlorophyteBullet
+Any standard
+gun
+using
+Chlorophyte Bullets
+208
+Parrot
+Parrot
+Parrot Cracker
+209
+Truffle
+Truffle
+Strange Glowing Mushroom
+210
+Sapling
+Sapling
+Seedling
+211
+Wisp
+Wisp
+Wisp in a Bottle
+212
+Palladium Pike
+PalladiumPike
+Palladium Pike
+213
+Palladium Drill
+PalladiumDrill
+Palladium Drill
+214
+Palladium Chainsaw
+PalladiumChainsaw
+Palladium Chainsaw
+215
+Orichalcum Halberd
+OrichalcumHalberd
+Orichalcum Halberd
+216
+Orichalcum Drill
+OrichalcumDrill
+Orichalcum Drill
+217
+Orichalcum Chainsaw
+OrichalcumChainsaw
+Orichalcum Chainsaw
+218
+Titanium Trident
+TitaniumTrident
+Titanium Trident
+219
+Titanium Drill
+TitaniumDrill
+Titanium Drill
+220
+Titanium Chainsaw
+TitaniumChainsaw
+Titanium Chainsaw
+221
+Flower Petal
+FlowerPetal
+Orichalcum armor
+set bonus
+222
+Chlorophyte Partisan
+ChlorophytePartisan
+Chlorophyte Partisan
+223
+Chlorophyte Drill
+ChlorophyteDrill
+Chlorophyte Drill
+224
+Chlorophyte Chainsaw
+ChlorophyteChainsaw
+Chlorophyte Chainsaw
+225
+Chlorophyte Arrow
+ChlorophyteArrow
+Any standard
+bow
+/
+repeater
+using
+Chlorophyte Arrows
+226
+Crystal Leaf
+CrystalLeaf
+Chlorophyte armor
+set bonus
+227
+Crystal Leaf Shot
+CrystalLeafShot
+Chlorophyte armor
+set bonus
+228
+Spore Cloud
+SporeCloud
+Chlorophyte Saber
+,
+Chlorophyte Partisan
+229
+Chlorophyte Orb
+ChlorophyteOrb
+Chlorophyte Claymore
+230
+Amethyst Hook
+GemHookAmethyst
+Amethyst Hook
+231
+Topaz Hook
+GemHookTopaz
+Topaz Hook
+232
+Sapphire Hook
+GemHookSapphire
+Sapphire Hook
+233
+Emerald Hook
+GemHookEmerald
+Emerald Hook
+234
+Ruby Hook
+GemHookRuby
+Ruby Hook
+235
+Diamond Hook
+GemHookDiamond
+Diamond Hook
+236
+Baby Dino
+BabyDino
+Amber Mosquito
+237
+Rain Cloud Moving
+RainCloudMoving
+Nimbus Rod
+238
+Rain Cloud Raining
+RainCloudRaining
+Nimbus Rod
+239
+Rain (friendly)
+RainFriendly
+Nimbus Rod
+240
+Cannonball (hostile)
+CannonballHostile
+Pirate Captain
+241
+Crimsand Ball
+CrimsandBallFalling
+Crimsand
+(falling)
+242
+High Velocity Bullet
+BulletHighVelocity
+Any standard
+gun
+using
+High Velocity Bullets
+or
+Uzi
+,
+Sniper Rifle
+, or
+Venus Magnum
+using
+Silver
+/
+Tungsten Bullets
+or
+Musket Balls
+(Desktop, Console and Mobile versions)
+Steampunker
+243
+Blood Cloud Moving
+BloodCloudMoving
+Crimson Rod
+244
+Blood Cloud Raining
+BloodCloudRaining
+Crimson Rod
+245
+Blood Rain
+BloodRain
+Crimson Rod
+246
+Stynger
+Stynger
+Stynger
+247
+Flower Pow
+FlowerPow
+Flower Pow
+248
+Flower Pow Petal
+FlowerPowPetal
+Flower Pow
+249
+Stynger Shrapnel
+StyngerShrapnel
+Stynger
+250
+Rainbow Front
+RainbowFront
+Rainbow Gun
+251
+Rainbow Back
+RainbowBack
+Rainbow Gun
+252
+Chlorophyte Jackhammer
+ChlorophyteJackhammer
+Chlorophyte Jackhammer
+253
+Ball of Frost
+BallofFrost
+Flower of Frost
+254
+Magnet Sphere Ball
+MagnetSphereBall
+Magnet Sphere
+255
+Magnet Sphere Bolt
+MagnetSphereBolt
+Magnet Sphere
+256
+Skeletron Hand
+SkeletronHand
+Skeletron Hand
+(hook)
+257
+Frost Beam
+FrostBeam
+Ice Golem
+258
+Fireball
+Fireball
+Golem
+259
+Eye Beam
+EyeBeam
+Golem
+260
+Heat Ray
+HeatRay
+Heat Ray
+261
+Boulder
+BoulderStaffOfEarth
+Staff of Earth
+262
+Golem Fist
+GolemFist
+Golem Fist
+263
+Ice Sickle
+IceSickle
+Ice Sickle
+264
+Rain (hostile)
+RainNimbus
+Angry Nimbuses
+265
+Poison Fang
+PoisonFang
+Poison Staff
+266
+Baby Slime
+BabySlime
+Slime Staff
+267
+Poison Dart
+PoisonDartBlowgun
+Blowgun
+,
+Blowpipe
+,
+Dart Pistol
+or
+Dart Rifle
+using
+Poison Darts
+,
+(Desktop, Console and Mobile versions)
+Witch Doctor
+268
+Eye Spring
+EyeSpring
+Eye Spring
+269
+Baby Snowman
+BabySnowman
+Toy Sled
+270
+Skull
+Skull
+Book of Skulls
+(
+(Old-gen console and 3DS versions)
+),
+Skeletron
+271
+Boxing Glove
+BoxingGlove
+KO Cannon
+272
+Bananarang
+Bananarang
+Bananarang
+(thrown)
+273
+Chain Knife
+ChainKnife
+Chain Knife
+274
+Death Sickle
+DeathSickle
+Death Sickle
+275
+Seed
+SeedPlantera
+Plantera
+276
+Poison Seed
+PoisonSeedPlantera
+Plantera
+277
+Thorn Ball
+ThornBall
+Plantera
+278
+Ichor Arrow
+IchorArrow
+Any standard
+bow
+/
+repeater
+using
+Ichor Arrows
+279
+Ichor Bullet
+IchorBullet
+Any standard
+gun
+using
+Ichor Bullets
+280
+Golden Shower (friendly)
+GoldenShowerFriendly
+Golden Shower
+281
+Explosive Bunny
+ExplosiveBunny
+Bunny Cannon
+,
+Explosive Bunny
+282
+Venom Arrow
+VenomArrow
+Any standard
+bow
+/
+repeater
+using
+Venom Arrows
+283
+Venom Bullet
+VenomBullet
+Any standard
+gun
+using
+Venom Bullets
+284
+Party Bullet
+PartyBullet
+Any standard
+gun
+using
+Party Bullets
+285
+Nano Bullet
+NanoBullet
+Any standard
+gun
+using
+Nano Bullets
+286
+Explosive Bullet
+ExplosiveBullet
+Any standard
+gun
+using
+Exploding Bullets
+287
+Golden Bullet
+GoldenBullet
+Any standard
+gun
+using
+Golden Bullets
+288
+Golden Shower (hostile)
+GoldenShowerHostile
+Ichor Stickers
+289
+Confetti
+ConfettiMelee
+Flask of Party
+290
+Shadow Beam (hostile)
+ShadowBeamHostile
+Necromancer
+291
+Inferno Bolt (hostile)
+InfernoHostileBolt
+Diabolist
+292
+Inferno Blast (hostile)
+InfernoHostileBlast
+Diabolist
+293
+Lost Soul (hostile)
+LostSoulHostile
+Ragged Caster
+294
+Shadow Beam (friendly)
+ShadowBeamFriendly
+Shadowbeam Staff
+295
+Inferno Bolt (friendly)
+InfernoFriendlyBolt
+Inferno Fork
+296
+Inferno Blast (friendly)
+InfernoFriendlyBlast
+Inferno Fork
+297
+Lost Soul (friendly)
+LostSoulFriendly
+Spectre Staff
+298
+Spirit Heal
+SpiritHeal
+Spectre armor
+set bonus (with
+Spectre Hood
+)
+299
+Shadowflames
+Shadowflames
+Giant Cursed Skull
+300
+Paladin's Hammer (hostile)
+PaladinsHammerHostile
+Paladin
+301
+Paladin's Hammer (friendly)
+PaladinsHammerFriendly
+Paladin's Hammer
+302
+Sniper Bullet
+SniperBullet
+Skeleton Sniper
+303
+Rocket
+RocketSkeleton
+Skeleton Commando
+304
+Vampire Knife
+VampireKnife
+Vampire Knives
+305
+Vampire Heal
+VampireHeal
+Vampire Knives
+306
+Eater's Bite
+EatersBite
+Scourge of the Corruptor
+307
+Tiny Eater
+TinyEater
+Scourge of the Corruptor
+308
+Frost Hydra
+FrostHydra
+Staff of the Frost Hydra
+309
+Frost Blast (friendly)
+FrostBlastFriendly
+Frost Hydra
+310
+Blue Flare
+BlueFlare
+Flare Gun
+using Blue
+Flares
+311
+Candy Corn
+CandyCorn
+Candy Corn Rifle
+using
+Candy Corn
+312
+Jack 'O Lantern
+JackOLantern
+Jack 'O Lantern Launcher
+313
+Spider
+Spider
+Spider Egg
+314
+Squashling
+Squashling
+Magical Pumpkin Seed
+315
+Bat Hook
+BatHook
+Bat Hook
+316
+Bat
+Bat
+Bat Scepter
+317
+Raven
+Raven
+Raven Staff
+318
+Rotten Egg
+RottenEgg
+Rotten Egg
+(thrown)
+319
+Black Cat
+BlackCat
+Unlucky Yarn
+320
+Bloody Machete
+BloodyMachete
+Bloody Machete
+(thrown)
+321
+Flaming Jack
+FlamingJack
+The Horseman's Blade
+322
+Spooky Hook
+WoodHook
+Spooky Hook
+323
+Stake
+Stake
+Stake Launcher
+using
+Stakes
+324
+Cursed Sapling
+CursedSapling
+Cursed Sapling
+325
+Flaming Wood
+FlamingWood
+Mourning Wood
+326
+Greek Fire 1
+GreekFire1
+Mourning Wood
+327
+Greek Fire 2
+GreekFire2
+Mourning Wood
+328
+Greek Fire 3
+GreekFire3
+Mourning Wood
+329
+Flaming Scythe
+FlamingScythe
+Pumpking
+330
+Star Anise
+StarAnise
+Star Anise
+(thrown)
+331
+Candy Cane Hook
+CandyCaneHook
+Candy Cane Hook
+332
+Christmas Hook
+ChristmasHook
+Christmas Hook
+333
+Fruitcake Chakram
+FruitcakeChakram
+Fruitcake Chakram
+(thrown)
+334
+Puppy
+Puppy
+Dog Whistle
+335
+Ornament (friendly)
+OrnamentFriendly
+Christmas Tree Sword
+336
+Pine Needle (friendly)
+PineNeedleFriendly
+Razorpine
+337
+Blizzard
+Blizzard
+Blizzard Staff
+338
+Snowman Rocket I
+RocketSnowmanI
+Snowman Cannon
+using
+Rocket Is
+339
+Snowman Rocket II
+RocketSnowmanII
+Snowman Cannon
+using
+Rocket IIs
+340
+Snowman Rocket III
+RocketSnowmanIII
+Snowman Cannon
+using
+Rocket IIIs
+341
+Snowman Rocket IV
+RocketSnowmanIV
+Snowman Cannon
+using
+Rocket IVs
+342
+North Pole
+NorthPoleWeapon
+North Pole
+343
+North Pole Spear
+NorthPoleSpear
+North Pole
+344
+North Pole Snowflake
+NorthPoleSnowflake
+North Pole
+345
+Pine Needle (hostile)
+PineNeedleHostile
+Everscream
+346
+Ornament (hostile)
+OrnamentHostile
+Everscream
+347
+Ornament Shrapnel
+OrnamentHostileShrapnel
+Everscream
+348
+Frost Wave
+FrostWave
+Ice Queen
+349
+Frost Shard
+FrostShard
+Ice Queen
+350
+Missile
+Missile
+Santa-NK1
+351
+Present
+Present
+Santa-NK1
+352
+Spike
+Spike
+Santa-NK1
+353
+Baby Grinch
+BabyGrinch
+Baby Grinch's Mischief Whistle
+354
+Crimsand Ball
+CrimsandBallGun
+Sandgun
+using
+Crimsand
+355
+Venom Fang
+VenomFang
+Venom Staff
+356
+Spectre Wrath
+SpectreWrath
+Spectre armor
+set bonus (with
+Spectre Mask
+)
+357
+Pulse Bolt
+PulseBolt
+Pulse Bow
+using any type of
+Arrows
+,
+(Desktop, Console and Mobile versions)
+Traveling Merchant
+during
+Hardmode
+358
+Water Gun
+WaterGun
+Water Gun
+359
+Frost Bolt
+FrostBoltStaff
+Frost Staff
+360
+Bobber (Wood)
+BobberWooden
+Wood Fishing Pole
+361
+Bobber (Reinforced)
+BobberReinforced
+Reinforced Fishing Pole
+362
+Bobber (Fiberglass)
+BobberFiberglass
+Fiberglass Fishing Pole
+363
+Bobber (Fisher of Souls)
+BobberFisherOfSouls
+Fisher of Souls
+364
+Bobber (Golden)
+BobberGolden
+Golden Fishing Rod
+365
+Bobber (Mechanic's)
+BobberMechanics
+Mechanic's Rod
+366
+Bobber (Sitting Duck's)
+BobbersittingDuck
+Sitting Duck's Fishing Pole
+367
+Obsidian Swordfish
+ObsidianSwordfish
+Obsidian Swordfish
+368
+Swordfish
+Swordfish
+Swordfish
+369
+Sawtooth Shark
+SawtoothShark
+Sawtooth Shark
+370
+Love Potion
+LovePotion
+Love Potion
+(thrown)
+371
+Foul Potion
+FoulPotion
+Stink Potion
+(thrown)
+372
+Fish Hook
+FishHook
+Fish Hook
+373
+Hornet
+Hornet
+Hornet Staff
+374
+Hornet Stinger
+HornetStinger
+Hornet (minion)
+375
+Flying Imp
+FlyingImp
+Imp Staff
+376
+Imp Fireball
+ImpFireball
+Flying Imp (minion)
+377
+Spider Turret
+SpiderHiver
+Queen Spider Staff
+378
+Spider Egg
+SpiderEgg
+Spider Turret
+379
+Baby Spider
+BabySpider
+Spider Turret
+380
+Zephyr Fish
+ZephyrFish
+Zephyr Fish
+381
+Bobber (Fleshcatcher)
+BobberFleshcatcher
+Fleshcatcher
+382
+Bobber (Hotline)
+BobberHotline
+Hotline Fishing Hook
+383
+Anchor
+Anchor
+Anchor
+384
+Sharknado
+Sharknado
+Duke Fishron
+in first phase
+385
+Sharknado Bolt
+SharknadoBolt
+Duke Fishron
+386
+Cthulunado
+Cthulunado
+Duke Fishron
+in second phase
+387
+Retanimini
+Retanimini
+Optic Staff
+388
+Spazmamini
+Spazmamini
+Optic Staff
+389
+Mini Retina Laser
+MiniRetinaLaser
+Retanimini
+390
+Venom Spider
+VenomSpider
+Spider Staff
+391
+Jumper Spider
+JumperSpider
+Spider Staff
+392
+Dangerous Spider
+DangerousSpider
+Spider Staff
+393
+One Eyed Pirate
+OneEyedPirate
+Pirate Staff
+394
+Soulscourge Pirate
+SoulscourgePirate
+Pirate Staff
+395
+Pirate Captain
+PirateCaptain
+Pirate Staff
+396
+Slime Hook
+SlimeHook
+Slime Hook
+397
+Sticky Grenade
+StickyGrenade
+Sticky Grenade
+(thrown)
+398
+Faun
+MiniMinotaur
+Beguiling Lyre
+399
+Molotov Cocktail
+MolotovCocktail
+Molotov Cocktail
+(thrown)
+400
+Molotov Fire 1
+MolotovFire
+Molotov Cocktail
+401
+Molotov Fire 2
+MolotovFire2
+Molotov Cocktail
+402
+Molotov Fire 3
+MolotovFire3
+Molotov Cocktail
+403
+Track Hook
+TrackHook
+Mounting a
+Minecart Track
+404
+Flairon
+Flairon
+Flairoon
+405
+Flairon Bubble
+FlaironBubble
+Flairon
+,
+Flairoon
+406
+Slime Gun
+SlimeGun
+Slime Gun
+407
+Tempest
+Tempest
+Tempest Staff
+408
+Mini Sharkron
+MiniSharkron
+Tempest
+409
+Typhoon
+Typhoon
+Razorblade Typhoon
+410
+Bubble
+Bubble
+Bubble Gun
+411
+Copper Coins
+CopperCoinsFalling
+Falling
+Copper Coins
+412
+Silver Coins
+SilverCoinsFalling
+Falling
+Silver Coins
+413
+Gold Coins
+GoldCoinsFalling
+Falling
+Gold Coins
+414
+Platinum Coins
+PlatinumCoinsFalling
+Falling
+Platinum Coins
+415
+Red Firework Rocket
+RocketFireworksBoxRed
+Fireworks Box
+416
+Green Firework Rocket
+RocketFireworksBoxGreen
+Fireworks Box
+417
+Blue Firework Rocket
+RocketFireworksBoxBlue
+Fireworks Box
+418
+Yellow Firework Rocket
+RocketFireworksBoxYellow
+Fireworks Box
+419
+Firework Fountain Yellow
+FireworkFountainYellow
+Firework Fountain
+420
+Firework Fountain Red
+FireworkFountainRed
+Firework Fountain
+421
+Firework Fountain Blue
+FireworkFountainBlue
+Firework Fountain
+422
+Firework Fountain Rainbow
+FireworkFountainRainbow
+Firework Fountain
+423
+UFO
+UFOMinion
+Xeno Staff
+424
+Meteor 1
+Meteor1
+Meteor Staff
+425
+Meteor 2
+Meteor2
+Meteor Staff
+426
+Meteor 3
+Meteor3
+Meteor Staff
+427
+Vortex Chainsaw
+VortexChainsaw
+Vortex Chainsaw
+428
+Vortex Drill
+VortexDrill
+Vortex Drill
+429
+Nebula Chainsaw
+NebulaChainsaw
+Nebula Chainsaw
+430
+Nebula Drill
+NebulaDrill
+Nebula Drill
+431
+Solar Flare Chainsaw
+SolarFlareChainsaw
+Solar Flare Chainsaw
+432
+Solar Flare Drill
+SolarFlareDrill
+Solar Flare Drill
+433
+UFO Ray
+UFOLaser
+Xeno Staff
+,
+Martian Saucer
+434
+Scutlix Laser
+ScutlixLaserFriendly
+Brain Scrambler (item)
+435
+Electric Bolt
+MartianTurretBolt
+Tesla Turret
+436
+Brain Scrambling Bolt
+BrainScramblerBolt
+Brain Scrambler
+437
+Gigazapper Spearhead
+GigaZapperSpear
+Gigazapper
+438
+Laser Ray
+RayGunnerLaser
+Ray Gunner
+,
+Scutlix Gunner
+439
+Laser Machinegun
+LaserMachinegun
+Laser Machinegun
+440
+Laser
+LaserMachinegunLaser
+Laser Machinegun
+441
+Scutlix Crosshair
+ScutlixLaserCrosshair
+Scutlix Mount
+442
+Electrosphere Missile
+ElectrosphereMissile
+Electrosphere Launcher
+443
+Electrosphere
+Electrosphere
+Electrosphere Missile
+444
+Xenopopper
+Xenopopper
+Xenopopper
+445
+Laser Drill
+LaserDrill
+Laser Drill
+446
+Anti-Gravity Hook
+AntiGravityHook
+Anti-Gravity Hook
+447
+Martian Deathray
+SaucerDeathray
+Martian Saucer
+448
+Martian Rocket
+SaucerMissile
+Martian Saucer
+449
+Saucer Laser
+SaucerLaser
+Martian Saucer
+450
+Saucer Scrap
+SaucerScrap
+Martian Saucer
+451
+Influx Waver
+InfluxWaver
+Influx Waver
+452
+Phantasmal Eye
+PhantasmalEye
+Moon Lord
+453
+Drill Crosshair
+DrillMountCrosshair
+Drill Containment Unit
+454
+Phantasmal Sphere
+PhantasmalSphere
+Moon Lord
+455
+Phantasmal Deathray
+PhantasmalDeathray
+Moon Lord
+456
+Moon Leech
+MoonLeech
+Moon Lord
+457
+Phasic Warp Ejector
+PhasicWarpEjector
+n/a
+458
+Phasic Warp Disc
+PhasicWarpDisc
+n/a
+459
+Charged Blaster Orb
+ChargedBlasterOrb
+Charged Blaster Cannon
+460
+Charged Blaster Cannon
+ChargedBlasterCannon
+Charged Blaster Cannon
+461
+Charged Blaster Laser
+ChargedBlasterLaser
+Charged Blaster Cannon
+462
+Phantasmal Bolt
+PhantasmalBolt
+Moon Lord
+463
+Vicious Powder
+ViciousPowder
+Vicious Powder
+(thrown)
+464
+Ice Mist
+CultistBossIceMist
+Lunatic Cultist
+465
+Lightning Orb
+CultistBossLightningOrb
+Lunatic Cultist
+466
+Lightning Orb Arc
+CultistBossLightningOrbArc
+Lunatic Cultist
+467
+Fireball
+CultistBossFireBall
+Lunatic Cultist
+468
+Shadow Fireball
+CultistBossFireBallClone
+Lunatic Cultist
+469
+Bee Arrow
+BeeArrow
+The Bee's Knees
+using
+Wooden Arrows
+or
+Endless Quiver
+470
+Sticky Dynamite
+StickyDynamite
+Sticky Dynamite
+(thrown)
+471
+Bone
+SkeletonBone
+Skeleton
+472
+Web Spit
+WebSpit
+Black Recluse
+,
+(Desktop, Console and Mobile versions)
+Jungle Creeper
+473
+Spelunker Glowstick
+SpelunkerGlowstick
+Spelunker Glowstick
+(thrown)
+474
+Bone Arrow
+BoneArrowFromMerchant
+Any standard
+bow
+/
+repeater
+using
+Bone Arrows
+475
+Vine Rope Coil
+VineRopeCoil
+Vine Rope Coil
+(thrown)
+476
+Life Drain
+SoulDrain
+Life Drain
+477
+Crystal Dart
+CrystalDart
+Blowpipe
+,
+Blowgun
+,
+Dart Pistol
+or
+Dart Rifle
+using
+Crystal Darts
+478
+Cursed Dart
+CursedDart
+Blowpipe
+,
+Blowgun
+,
+Dart Pistol
+or
+Dart Rifle
+using
+Cursed Darts
+479
+Ichor Dart
+IchorDart
+Blowpipe
+,
+Blowgun
+,
+Dart Pistol
+or
+Dart Rifle
+using
+Ichor Darts
+480
+Cursed Dart Flame
+CursedDartFlame
+Blowpipe
+,
+Blowgun
+,
+Dart Pistol
+or
+Dart Rifle
+using
+Cursed Darts
+481
+Chain Guillotine
+ChainGuillotine
+Chain Guillotines
+482
+Cursed Flames
+ClingerStaff
+Clinger Staff
+483
+Seedler Nut
+SeedlerNut
+Seedler
+484
+Seedler Thorn
+SeedlerThorn
+Seedler
+485
+Hellwing
+Hellwing
+Hellwing Bow
+using any type of
+Arrows
+486
+Tendon Hook
+TendonHook
+Tendon Hook
+487
+Thorn Hook
+ThornHook
+Thorn Hook
+488
+Illuminant Hook
+IlluminantHook
+Illuminant Hook
+489
+Worm Hook
+WormHook
+Worm Hook
+490
+Lightning Ritual
+CultistRitual
+Lunatic Cultist
+491
+Flying Knife
+FlyingKnife
+Flying Knife
+492
+Magic Lantern
+MagicLantern
+Magic Lantern
+493
+Crystal Vile Shard Head
+CrystalVileShardHead
+Crystal Vile Shard
+494
+Crystal Vile Shard Shaft
+CrystalVileShardShaft
+Crystal Vile Shard
+495
+Shadowflame Arrow
+ShadowFlameArrow
+Shadowflame Bow
+using any type of
+Arrows
+496
+Shadowflame
+ShadowFlame
+Shadowflame Hex Doll
+497
+Shadowflame Knife
+ShadowFlameKnife
+Shadowflame Knife
+498
+Nail (hostile)
+Nail
+Nailhead
+499
+Baby Face Monster
+BabyFaceMonster
+Bone Rattle
+500
+Crimson Heart
+CrimsonHeart
+Crimson Heart (item)
+501
+Flask
+DrManFlyFlask
+Dr. Man Fly
+502
+Meowmere
+Meowmere
+Meowmere
+503
+Star Wrath
+StarWrath
+Star Wrath
+504
+Spark
+Spark
+Butcher's Chainsaw
+505
+Silk Rope Coil
+SilkRopeCoil
+Silk Rope Coil
+(thrown)
+506
+Web Rope Coil
+WebRopeCoil
+Web Rope Coil
+(thrown)
+507
+Javelin (friendly)
+JavelinFriendly
+Javelins
+(thrown)
+508
+Javelin (hostile)
+JavelinHostile
+Hoplites
+509
+Butcher's Chainsaw
+ButchersChainsaw
+Butcher's Chainsaw
+510
+Toxic Flask
+ToxicFlask
+Toxic Flask
+511
+Toxic Cloud 1
+ToxicCloud
+Toxic Flask
+512
+Toxic Cloud 2
+ToxicCloud2
+Toxic Flask
+513
+Toxic Cloud 3
+ToxicCloud3
+Toxic Flask
+514
+Nail (friendly)
+NailFriendly
+Nail Gun
+515
+Bouncy Glowstick
+BouncyGlowstick
+Bouncy Glowstick
+(thrown)
+516
+Bouncy Bomb
+BouncyBomb
+Bouncy Bomb
+(thrown)
+517
+Bouncy Grenade
+BouncyGrenade
+Bouncy Grenade
+(thrown)
+518
+Coin Portal
+CoinPortal
+Coin Portal
+519
+Bomb Fish
+BombFish
+Bomb Fish
+(thrown)
+520
+Frost Daggerfish
+FrostDaggerfish
+Frost Daggerfish
+(thrown),
+Angler
+521
+Crystal Charge 1
+CrystalPulse
+Crystal Serpent
+522
+Crystal Charge 2
+CrystalPulse2
+Crystal Serpent
+523
+Toxic Bubble
+ToxicBubble
+Toxikarp
+524
+Ichor Splash
+IchorSplash
+Bladetongue
+525
+Flying Piggy Bank
+FlyingPiggyBank
+Money Trough
+526
+Energy
+CultistBossParticle
+Mysterious Tablet
+527
+Golden Cross Grave Marker
+RichGravestone1
+Death
+of any player with
+10
+GC
+or more in their inventory
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of the
+Merchant
+or
+Tax Collector
+528
+Golden Tombstone
+RichGravestone2
+Death
+of any player with
+10
+GC
+or more in their inventory
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of the
+Merchant
+or
+Tax Collector
+529
+Golden Grave Marker
+RichGravestone3
+Death
+of any player with
+10
+GC
+or more in their inventory
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of the
+Merchant
+or
+Tax Collector
+530
+Golden Gravestone
+RichGravestone4
+Death
+of any player with
+10
+GC
+or more in their inventory
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of the
+Merchant
+or
+Tax Collector
+531
+Golden Headstone
+RichGravestone5
+Death
+of any player with
+10
+GC
+or more in their inventory
+(Desktop, Console and Mobile versions)
+or, in
+Hardcore
+, of the
+Merchant
+or
+Tax Collector
+532
+XBone
+BoneGloveProj
+Bone Glove
+533
+Deadly Sphere
+DeadlySphere
+Deadly Sphere Staff
+534
+Code 1
+Code1
+Code 1
+535
+Medusa Ray
+MedusaHead
+Medusa Head
+536
+Medusa Head Ray
+MedusaHeadRay
+Medusa Head
+537
+Stardust Laser
+StardustSoldierLaser
+Stargazer
+538
+Twinkle
+Twinkle
+Twinkle
+539
+Flow Invader
+StardustJellyfishSmall
+Flow Invader
+540
+Starmark
+StardustTowerMark
+Stardust Pillar
+541
+Wooden Yoyo
+WoodYoyo
+Wooden Yoyo
+542
+Malaise
+CorruptYoyo
+Malaise
+543
+Artery
+CrimsonYoyo
+Artery
+544
+Amazon
+JungleYoyo
+Amazon
+545
+Cascade
+Cascade
+Cascade
+546
+Chik
+Chik
+Chik
+547
+Code 2
+Code2
+Code 2
+548
+Rally
+Rally
+Rally
+549
+Yelets
+Yelets
+Yelets
+550
+Red's Throw
+RedsYoyo
+Red's Throw
+551
+Valkyrie Yoyo
+ValkyrieYoyo
+Valkyrie Yoyo
+552
+Amarok
+Amarok
+Amarok
+553
+Hel-Fire
+HelFire
+Hel-Fire
+554
+Kraken
+Kraken
+Kraken
+555
+The Eye of Cthulhu
+TheEyeOfCthulhu
+The Eye of Cthulhu
+556
+Black Counterweight
+BlackCounterweight
+Black Counterweight
+,
+Yoyo Bag
+557
+Blue Counterweight
+BlueCounterweight
+Blue Counterweight
+,
+Yoyo Bag
+558
+Green Counterweight
+GreenCounterweight
+Green Counterweight
+,
+Yoyo Bag
+559
+Purple Counterweight
+PurpleCounterweight
+Purple Counterweight
+,
+Yoyo Bag
+560
+Red Counterweight
+RedCounterweight
+Red Counterweight
+,
+Yoyo Bag
+561
+Yellow Counterweight
+YellowCounterweight
+Yellow Counterweight
+,
+Yoyo Bag
+562
+Format:C
+FormatC
+Format:C
+563
+Gradient
+Gradient
+Gradient
+564
+Valor
+Valor
+Valor
+565
+Brain of Confusion
+BrainOfConfusion
+Brain of Confusion
+566
+Giant Bee
+GiantBee
+Hive Pack
+567
+Spore Trap
+SporeTrap
+Spore Sac
+568
+Spore Trap 2
+SporeTrap2
+Spore Sac
+569
+Spore Gas
+SporeGas
+Spore Sac
+570
+Spore Gas 2
+SporeGas2
+Spore Sac
+571
+Spore Gas 3
+SporeGas3
+Spore Sac
+572
+Poison Spit
+SalamanderSpit
+Salamander
+573
+Nebula Piercer
+NebulaBolt
+Predictor
+574
+Nebula Eye
+NebulaEye
+Nebula Floater
+575
+Nebula Sphere
+NebulaSphere
+Evolution Beast
+576
+Nebula Laser
+NebulaLaser
+Nebula Floater
+577
+Vortex Laser
+VortexLaser
+Storm Diver
+578
+Vortex Lightning
+VortexVortexLightning
+Vortex Pillar
+,
+Vortexian
+579
+Vortex
+VortexVortexPortal
+Vortex Pillar
+580
+Vortex Lightning
+VortexLightning
+Portal from
+Vortex Pillar
+and
+Vortexian
+581
+Alien Goop
+VortexAcid
+Alien Queen
+582
+Mechanic's Wrench
+MechanicWrench
+Mechanic
+583
+Syringe
+NurseSyringeHurt
+Nurse
+584
+Syringe
+NurseSyringeHeal
+Nurse
+585
+Skull
+ClothiersCurse
+Clothier
+586
+Dryad's ward
+DryadsWardCircle
+Dryad
+587
+Paintball
+PainterPaintball
+Painter
+,
+Paintball Gun
+588
+Confetti Grenade
+PartyGirlGrenade
+Party Girl
+,
+Happy Grenade
+589
+Christmas Ornament
+SantaBombs
+Santa Claus
+590
+Truffle Spore
+TruffleSpore
+Truffle
+591
+Mechanical Cart Laser
+MinecartMechLaser
+Minecart Upgrade Kit
+592
+Laser Ray
+MartianWalkerLaser
+Martian Walker
+593
+Prophecy's End
+AncientDoomProjectile
+Ancient Doom
+594
+Blowup Smoke
+BlowupSmoke
+Flying Dutchman
+destroyed
+595
+Arkhalis
+Arkhalis
+Arkhalis
+596
+Desert Spirit's Curse
+DesertDjinnCurse
+Desert Spirit
+597
+Amber Bolt
+AmberBolt
+Amber Staff
+598
+Bone Javelin
+BoneJavelin
+Bone Javelin
+(thrown)
+599
+Bone Dagger
+BoneDagger
+Bone Throwing Knife
+(thrown)
+600
+Portal Gun
+PortalGun
+Portal Gun
+601
+Portal Bolt
+PortalGunBolt
+Portal Gun
+,
+Portal Gun Station
+602
+Portal Gate
+PortalGunGate
+Portal Bolt
+603
+Terrarian
+Terrarian
+Terrarian
+604
+Terrarian Beam
+TerrarianBeam
+Terrarian
+605
+Slime Spike
+SpikedSlimeSpike
+Spiked Slime
+606
+Scutlix Laser
+ScutlixLaser
+Scutlix Mount
+607
+Solar Flare
+SolarFlareRay
+n/a
+608
+Solar Radiance
+SolarCounter
+Solar Blaze
+609
+Stardust Drill
+StardustDrill
+Stardust Drill
+610
+Stardust Chainsaw
+StardustChainsaw
+Stardust Chainsaw
+611
+Solar Eruption
+SolarWhipSword
+Solar Eruption
+612
+Solar Explosion
+SolarWhipSwordExplosion
+Solar Eruption
+613
+Stardust Cell
+StardustCellMinion
+Stardust Cell Staff
+614
+Stardust Cell Shot
+StardustCellMinionShot
+Stardust Cell
+615
+Vortex Beater
+VortexBeater
+Vortex Beater
+616
+Vortex Rocket
+VortexBeaterRocket
+Vortex Beater
+617
+Nebula Arcanum
+NebulaArcanum
+Nebula Arcanum
+618
+Nebula Arcanum Subshot
+NebulaArcanumSubshot
+Nebula Arcanum
+619
+Nebula Arcanum Explosion Shot
+NebulaArcanumExplosionShot
+n/a
+620
+Nebula Arcanum Explosion Shot Shard
+NebulaArcanumExplosionShotShard
+Nebula Arcanum
+621
+Blood Water
+BloodWater
+Blood Water
+(thrown)
+622
+Blowup Smoke Moonlord
+BlowupSmokeMoonlord
+Moon Lord
+defeated
+623
+Stardust Guardian
+StardustGuardian
+Stardust armor
+set bonus
+624
+Starburst
+StardustGuardianExplosion
+n/a
+625
+Stardust Dragon 1
+StardustDragon1
+Stardust Dragon Staff
+626
+Stardust Dragon 2
+StardustDragon2
+Stardust Dragon Staff
+627
+Stardust Dragon 3
+StardustDragon3
+Stardust Dragon Staff
+628
+Stardust Dragon 4
+StardustDragon4
+Stardust Dragon Staff
+629
+Released Energy
+TowerDamageBolt
+Storm Diver
+,
+Vortexian
+,
+Alien Queen
+,
+Alien Hornet
+,
+Star Cell
+,
+Flow Invader
+,
+Twinkle Popper
+,
+Milkyway Weaver
+,
+Stargazer
+,
+Brain Suckler
+,
+Evolution Beast
+,
+Nebula Floater
+,
+Predictor
+,
+Corite
+,
+Crawltipede
+,
+Drakanian
+,
+Drakomire Rider
+,
+Selenian
+or
+Sroller
+defeated while its respective
+Celestial Pillar
+is alive
+630
+Phantasm
+Phantasm
+Phantasm
+631
+Phantasm Arrow
+PhantasmArrow
+Phantasm
+632
+Last Prism Laser
+LastPrismLaser
+Last Prism
+633
+Last Prism
+LastPrism
+Last Prism
+634
+Nebula Blaze
+NebulaBlaze1
+Nebula Blaze
+635
+Nebula Blaze Ex
+NebulaBlaze2
+Nebula Blaze
+636
+Daybreak
+Daybreak
+Daybreak
+637
+Bouncy Dynamite
+BouncyDynamite
+Bouncy Dynamite
+(thrown)
+638
+Luminite Bullet
+MoonlordBullet
+Any standard
+gun
+using
+Luminite Bullets
+639
+Luminite Arrow
+MoonlordArrow
+Any standard
+bow
+/
+repeater
+using
+Luminite Arrows
+640
+Luminite Arrow Trail
+MoonlordArrowTrail
+Luminite Arrows
+641
+Lunar Portal
+MoonlordTurret
+Lunar Portal Staff
+642
+Lunar Portal Laser
+MoonlordTurretLaser
+Lunar Portal
+643
+Rainbow Crystal
+RainbowCrystal
+Rainbow Crystal Staff
+644
+Rainbow Explosion
+RainbowCrystalExplosion
+Rainbow Crystal
+645
+Lunar Flare
+LunarFlare
+Lunar Flare
+646
+Lunar Hook Solar
+LunarHookSolar
+Lunar Hook
+647
+Lunar Hook Vortex
+LunarHookVortex
+Lunar Hook
+648
+Lunar Hook Nebula
+LunarHookNebula
+Lunar Hook
+649
+Lunar Hook Stardust
+LunarHookStardust
+Lunar Hook
+650
+Suspicious Looking Tentacle
+SuspiciousTentacle
+Suspicious Looking Tentacle
+651
+Wire Kite
+WireKite
+The Grand Design
+652
+Static Hook
+StaticHook
+Static Hook
+653
+Companion Cube
+CompanionCube
+Companion Cube
+654
+Geyser
+GeyserTrap
+Geyser
+655
+Bee Hive
+BeeHive
+Bee Hive
+656
+Ancient Storm (friendly)
+SandnadoFriendly
+Forbidden Sign
+657
+Ancient Storm (hostile)
+SandnadoHostile
+Sand Elemental
+658
+Ancient Storm Mark
+SandnadoHostileMark
+Sand Elemental
+659
+Spirit Flame
+SpiritFlame
+Spirit Flame
+660
+Sky Fracture
+SkyFracture
+Sky Fracture
+661
+Onyx Blaster
+BlackBolt
+Onyx Blaster
+662
+Javelin
+DD2JavelinHostile
+Etherian Javelin Thrower
+663
+Flameburst Tower (tier 1)
+DD2FlameBurstTowerT1
+Flameburst Rod
+664
+Flameburst Tower Shot (tier 1)
+DD2FlameBurstTowerT1Shot
+Flameburst Rod
+665
+Flameburst Tower (tier 2)
+DD2FlameBurstTowerT2
+Flameburst Cane
+666
+Flameburst Tower Shot (tier 2)
+DD2FlameBurstTowerT2Shot
+Flameburst Cane
+667
+Flameburst Tower (tier 3)
+DD2FlameBurstTowerT3
+Flameburst Staff
+668
+Flameburst Tower Shot (tier 3)
+DD2FlameBurstTowerT3Shot
+Flameburst Staff
+669
+Ale
+Ale
+Tavernkeep
+,
+Ale Tosser
+670
+Ogre's Stomp
+DD2OgreStomp
+Ogre
+671
+Drakin Shot
+DD2DrakinShot
+Drakin
+672
+Grim End
+DD2ElderWins
+Eternia Crystal
+destroyed
+673
+Dark Sigil
+DD2DarkMageRaise
+Dark Mage
+674
+Dark Sigil
+DD2DarkMageHeal
+Dark Mage
+675
+Dark Energy
+DD2DarkMageBolt
+Dark Mage
+676
+Ogre Spit
+DD2OgreSpit
+Ogre
+677
+Ballista (tier 1)
+DD2BallistraTowerT1
+Ballista Rod
+678
+Ballista (tier 2)
+DD2BallistraTowerT2
+Ballista Cane
+679
+Ballista (tier 3)
+DD2BallistraTowerT3
+Ballista Staff
+680
+Ballista Shot
+DD2BallistraProj
+Ballista Rod
+,
+Ballista Cane
+,
+Ballista Staff
+681
+Goblin Bomb
+DD2GoblinBomb
+Etherian Goblin Bomber
+682
+Withering Bolt
+DD2LightningBugZap
+Etherian Lightning Bug
+683
+Ogre's Stomp
+DD2OgreSmash
+Ogre
+684
+Hearty Slash
+DD2SquireSonicBoom
+Flying Dragon
+685
+Javelin
+DD2JavelinHostileT3
+Etherian Javelin Thrower
+686
+Betsy's Fireball
+DD2BetsyFireball
+Betsy
+687
+Betsy's Breath
+DD2BetsyFlameBreath
+Betsy
+688
+Lightning Aura (tier 1)
+DD2LightningAuraT1
+Lightning Aura Rod
+689
+Lightning Aura (tier 2)
+DD2LightningAuraT2
+Lightning Aura Cane
+690
+Lightning Aura (tier 3)
+DD2LightningAuraT3
+Lightning Aura Staff
+691
+Explosive Trap (tier 1)
+DD2ExplosiveTrapT1
+Explosive Trap Rod
+692
+Explosive Trap (tier 2)
+DD2ExplosiveTrapT2
+Explosive Trap Cane
+693
+Explosive Trap (tier 3)
+DD2ExplosiveTrapT3
+Explosive Trap Staff
+694
+Explosive Trap Explosion (tier 1)
+DD2ExplosiveTrapT1Explosion
+Explosive Trap Rod
+695
+Explosive Trap Explosion (tier 2)
+DD2ExplosiveTrapT2Explosion
+Explosive Trap Cane
+696
+Explosive Trap Explosion (tier 3)
+DD2ExplosiveTrapT3Explosion
+Explosive Trap Staff
+697
+Sleepy Octopod
+MonkStaffT1
+Sleepy Octopod
+698
+Pole Smash
+MonkStaffT1Explosion
+Sleepy Octopod
+699
+Ghastly Glaive
+MonkStaffT2
+Ghastly Glaive
+700
+Ghast
+MonkStaffT2Ghast
+Ghastly Glaive
+701
+Hoardagron
+DD2PetDragon
+Dragon Egg
+702
+Flickerwick
+DD2PetGhost
+Creeper Egg
+703
+Propeller Gato
+DD2PetGato
+Gato Egg
+704
+Whirlwind of Infinite Wisdom
+DD2ApprenticeStorm
+Tome of Infinite Wisdom
+705
+Phantom Phoenix
+DD2PhoenixBow
+Phantom Phoenix
+706
+Phantom Phoenix
+DD2PhoenixBowShot
+Phantom Phoenix
+707
+Sky Dragon's Fury
+MonkStaffT3
+Sky Dragon's Fury
+708
+Sky Dragon's Fury (alt)
+MonkStaffT3_Alt
+Sky Dragon's Fury
+709
+Sky Dragon's Fury (alt shot)
+MonkStaffT3_AltShot
+Sky Dragon's Fury
+710
+Aerial Bane
+DD2BetsyArrow
+Aerial Bane
+711
+Betsy's Wrath
+ApprenticeStaffT3Shot
+Betsy's Wrath
+712
+Tome of Infinite Wisdom
+BookStaffShot
+Tome of Infinite Wisdom
+713
+Victory!
+DD2Win
+Old One's Army
+defeated
+714
+Celebration Mk2
+Celeb2Weapon
+Celebration Mk2
+715
+Celebration Mk2
+Celeb2Rocket
+Celebration Mk2
+716
+Celebration Mk2 (explosive)
+Celeb2RocketExplosive
+Celebration Mk2
+717
+Celebration Mk2 (large)
+Celeb2RocketLarge
+Celebration Mk2
+718
+Celebration Mk2 (large explosive)
+Celeb2RocketExplosiveLarge
+Celebration Mk2
+719
+Queen Bee's Stinger
+QueenBeeStinger
+Queen Bee
+720
+Falling Star Spawner
+FallingStarSpawner
+Fallen Stars
+spawning
+721
+Golf Ball
+DirtGolfBall
+Golf Ball
+,
+Golfer
+722
+Golf Club
+GolfClubHelper
+Any
+Golf Club
+723
+Mana Cloak
+ManaCloakStar
+Any player wearing a
+Mana Cloak
+being hit by an
+enemy
+724
+Bee Cloak
+BeeCloakStar
+Any player wearing a
+Bee Cloak
+being hit by an
+enemy
+725
+Star Veil
+StarVeilStar
+Any player wearing a
+Star Veil
+being hit by an
+enemy
+726
+Star Cloak
+StarCloakStar
+Any player wearing a
+Star Cloak
+being hit by an
+enemy
+727
+Rolling Cactus
+RollingCactus
+Rolling Cactus
+728
+Super Star Cannon
+SuperStar
+Super Star Shooter
+729
+Super Star Cannon
+SuperStarSlash
+Super Star Shooter
+730
+Storm Spear
+ThunderSpear
+Storm Spear
+731
+Thunder Zapper
+ThunderStaffShot
+Thunder Zapper
+732
+Storm Spear Shot
+ThunderSpearShot
+Storm Spear
+733
+Toilet Effect
+ToiletEffect
+Toilet
+activated
+734
+Void Bag
+VoidLens
+Void Bag
+735
+Terragrim
+Terragrim
+Terragrim
+736
+Blue Dungeon Debris
+BlueDungeonDebris
+Cracked Blue Brick
+737
+Green Dungeon Debris
+GreenDungeonDebris
+Cracked Green Brick
+738
+Pink Dungeon Debris
+PinkDungeonDebris
+Cracked Pink Brick
+739
+Black Golf Ball
+GolfBallDyedBlack
+Black Golf Ball
+740
+Blue Golf Ball
+GolfBallDyedBlue
+Blue Golf Ball
+741
+Brown Golf Ball
+GolfBallDyedBrown
+Brown Golf Ball
+742
+Cyan Golf Ball
+GolfBallDyedCyan
+Cyan Golf Ball
+743
+Green Golf Ball
+GolfBallDyedGreen
+Green Golf Ball
+744
+Lime Golf Ball
+GolfBallDyedLimeGreen
+Lime Golf Ball
+745
+Orange Golf Ball
+GolfBallDyedOrange
+Orange Golf Ball
+746
+Pink Golf Ball
+GolfBallDyedPink
+Pink Golf Ball
+747
+Purple Golf Ball
+GolfBallDyedPurple
+Purple Golf Ball
+748
+Red Golf Ball
+GolfBallDyedRed
+Red Golf Ball
+749
+Sky Blue Golf Ball
+GolfBallDyedSkyBlue
+Sky Blue Golf Ball
+750
+Teal Golf Ball
+GolfBallDyedTeal
+Teal Golf Ball
+751
+Violet Golf Ball
+GolfBallDyedViolet
+Violet Golf Ball
+752
+Yellow Golf Ball
+GolfBallDyedYellow
+Yellow Golf Ball
+753
+Amber Hook
+AmberHook
+Amber Hook
+754
+Mystic Snake Coil
+MysticSnakeCoil
+Snake Charmer's Flute
+755
+Sanguine Bat
+BatOfLight
+Sanguine Staff
+756
+Blood Thorn
+SharpTears
+Blood Thorn
+757
+Drippler Crippler
+DripplerFlail
+Drippler Crippler
+758
+Vampire Frog
+VampireFrog
+Vampire Frog Staff
+759
+Finch
+BabyBird
+Finch Staff
+760
+Bobber (Bloody)
+BobberBloody
+Chum Caster
+761
+Paper Airplane
+PaperAirplaneA
+Paper Airplane
+762
+White Paper Airplane
+PaperAirplaneB
+White Paper Airplane
+763
+Rolling Cactus Spike
+RollingCactusSpike
+Rolling Cactus
+impact
+764
+Estee
+UpbeatStar
+Celestial Wand
+765
+Sugar Glider
+SugarGlider
+Eucalyptus Sap
+766
+Blue Kite
+KiteBlue
+Blue Kite
+767
+Blue and Yellow Kite
+KiteBlueAndYellow
+Blue and Yellow Kite
+768
+Red Kite
+KiteRed
+Red Kite
+769
+Red and Yellow Kite
+KiteRedAndYellow
+Red and Yellow Kite
+770
+Yellow Kite
+KiteYellow
+Yellow Kite
+771
+Wyvern Kite
+KiteWyvern
+Wyvern Kite
+772
+Geode
+Geode
+Geode
+(thrown)
+773
+Scarab Bomb
+ScarabBomb
+Scarab Bomb
+774
+Shark Pup
+SharkPup
+Shark Bait
+775
+Bobber (Scarab)
+BobberScarab
+Scarab Fishing Rod
+776
+Cluster Rocket I
+ClusterRocketI
+Rocket Launcher
+using
+Cluster Rocket I
+'s
+777
+Cluster Grenade I
+ClusterGrenadeI
+Grenade Launcher
+using
+Cluster Rocket I
+'s
+778
+Cluster Proximity Mine I
+ClusterMineI
+Proximity Mine Launcher
+using
+Cluster Rocket I
+'s
+779
+Cluster Fragments I
+ClusterFragmentsI
+Cluster Rocket I
+780
+Cluster Rocket II
+ClusterRocketII
+Rocket Launcher
+using
+Cluster Rocket II
+'s
+781
+Cluster Grenade II
+ClusterGrenadeII
+Grenade Launcher
+using
+Cluster Rocket II
+'s
+782
+Cluster Proximity Mine II
+ClusterMineII
+Proximity Mine Launcher
+using
+Cluster Rocket II
+'s
+783
+Cluster Fragments II
+ClusterFragmentsII
+Cluster Rocket II
+784
+Wet Rocket
+WetRocket
+Rocket Launcher
+using
+Wet Rockets
+785
+Wet Grenade
+WetGrenade
+Grenade Launcher
+using
+Wet Rockets
+786
+Wet Proximity Mine
+WetMine
+Proximity Mine Launcher
+using
+Wet Rockets
+787
+Lava Rocket
+LavaRocket
+Rocket Launcher
+using
+Lava Rockets
+788
+Lava Grenade
+LavaGrenade
+Grenade Launcher
+using
+Lava Rockets
+789
+Lava Proximity Mine
+LavaMine
+Proximity Mine Launcher
+using
+Lava Rockets
+790
+Honey Rocket
+HoneyRocket
+Rocket Launcher
+using
+Honey Rockets
+791
+Honey Grenade
+HoneyGrenade
+Grenade Launcher
+using
+Honey Rockets
+792
+Honey Proximity Mine
+HoneyMine
+Proximity Mine Launcher
+using
+Honey Rockets
+793
+Mini Nuke Rocket I
+MiniNukeRocketI
+Rocket Launcher
+using
+Mini Nuke I
+'s
+794
+Mini Nuke Grenade I
+MiniNukeGrenadeI
+Grenade Launcher
+using
+Mini Nuke I
+'s
+795
+Mini Nuke Proximity Mine I
+MiniNukeMineI
+Proximity Mine Launcher
+using
+Mini Nuke I
+'s
+796
+Mini Nuke Rocket II
+MiniNukeRocketII
+Rocket Launcher
+using
+Mini Nuke II
+'s
+797
+Mini Nuke Grenade II
+MiniNukeGrenadeII
+Grenade Launcher
+using
+Mini Nuke II
+'s
+798
+Mini Nuke Proximity Mine II
+MiniNukeMineII
+Proximity Mine Launcher
+using
+Mini Nuke II
+'s
+799
+Dry Rocket
+DryRocket
+Rocket Launcher
+using
+Dry Rockets
+800
+Dry Grenade
+DryGrenade
+Grenade Launcher
+using
+Dry Rockets
+801
+Dry Proximity Mine
+DryMine
+Proximity Mine Launcher
+using
+Dry Rockets
+802
+Gladius
+GladiusStab
+Gladius
+803
+Cluster Rocket I
+ClusterSnowmanRocketI
+Snowman Cannon
+using
+Cluster Rocket I
+'s
+804
+Cluster Rocket II
+ClusterSnowmanRocketII
+Snowman Cannon
+using
+Cluster Rocket II
+'s
+805
+Wet Rocket
+WetSnowmanRocket
+Snowman Cannon
+using
+Wet Rockets
+806
+Lava Rocket
+LavaSnowmanRocket
+Snowman Cannon
+using
+Lava Rockets
+807
+Honey Rocket
+HoneySnowmanRocket
+Snowman Cannon
+using
+Honey Rockets
+808
+Mini Nuke Rocket I
+MiniNukeSnowmanRocketI
+Snowman Cannon
+using
+Mini Nuke I
+'s
+809
+Mini Nuke Rocket II
+MiniNukeSnowmanRocketII
+Snowman Cannon
+using
+Mini Nuke II
+'s
+810
+Dry Rocket
+DrySnowmanRocket
+Snowman Cannon
+using
+Dry Rockets
+811
+Blood Shot
+BloodShot
+Hemogoblin Shark
+,
+Blood Squid
+812
+Shell Pile
+ShellPileFalling
+Shell Pile
+(falling)
+813
+Blood Tears
+BloodNautilusTears
+Dreadnautilus
+814
+Blood Nautilus Shot
+BloodNautilusShot
+Dreadnautilus
+815
+Lil' Harpy
+LilHarpy
+Birdie Rattle
+816
+Fennec Fox
+FennecFox
+Exotic Chew Toy
+817
+Glittery Butterfly
+GlitteryButterfly
+Bedazzled Nectar
+818
+Desert Tiger
+WhiteTigerPounce
+Desert Tiger
+(pounce attack)
+819
+Blood Rain
+BloodArrow
+Blood Rain Bow
+820
+Chum
+ChumBucket
+Chum Bucket
+(thrown)
+821
+Baby Imp
+BabyImp
+Slice of Hell Cake
+822
+Bone Serpent Kite
+KiteBoneSerpent
+Bone Serpent Kite
+823
+World Feeder Kite
+KiteWorldFeeder
+World Feeder Kite
+824
+Bunny Kite
+KiteBunny
+Bunny Kite
+825
+Baby Red Panda
+BabyRedPanda
+Bamboo Leaf
+826
+Pigron Kite
+KitePigron
+Pigron Kite
+827
+Man Eater Kite
+KiteManEater
+Man Eater Kite
+828
+Blue Jellyfish Kite
+KiteJellyfishBlue
+Blue Jellyfish Kite
+829
+Pink Jellyfish Kite
+KiteJellyfishPink
+Pink Jellyfish Kite
+830
+Shark Kite
+KiteShark
+Shark Kite
+831
+Desert Tiger (counter)
+StormTigerGem
+Desert Tiger Staff
+832
+Desert Tiger
+StormTigerAttack
+n/a
+833
+Desert Tiger (tier 1)
+StormTigerTier1
+Desert Tiger Staff
+used 1-3 times
+834
+Desert Tiger (tier 2)
+StormTigerTier2
+Desert Tiger Staff
+used 4-6 times
+835
+Desert Tiger (tier 3)
+StormTigerTier3
+Desert Tiger Staff
+used 7+ times
+836
+Dandelion Seed
+DandelionSeed
+Angry Dandelion
+837
+Skull
+BookOfSkullsSkull
+Book of Skulls
+838
+Sand Shark Kite
+KiteSandShark
+Sand Shark Kite
+839
+Corrupt Bunny Kite
+KiteBunnyCorrupt
+Corrupt Bunny Kite
+840
+Crimson Bunny Kite
+KiteBunnyCrimson
+Crimson Bunny Kite
+841
+Leather Whip
+BlandWhip
+Leather Whip
+842
+Ruler
+RulerStab
+Ruler
+843
+Goldfish Kite
+KiteGoldfish
+Goldfish Kite
+844
+Angry Trapper Kite
+KiteAngryTrapper
+Angry Trapper Kite
+845
+Koi Kite
+KiteKoi
+Koi Kite
+846
+Crawltipede Kite
+KiteCrawltipede
+Crawltipede Kite
+847
+Durendal
+SwordWhip
+Durendal
+848
+Morning Star
+MaceWhip
+Morning Star
+849
+Dark Harvest
+ScytheWhip
+Dark Harvest
+850
+Spectrum Kite
+KiteSpectrum
+Spectrum Kite
+851
+Dove
+ReleaseDoves
+Release Doves
+852
+Wandering Eye Kite
+KiteWanderingEye
+Wandering Eye Kite
+853
+Unicorn Kite
+KiteUnicorn
+Unicorn Kite
+854
+Plantero
+Plantero
+Mud Bud
+855
+Lantern
+ReleaseLantern
+Release Lantern
+856
+Stellar Tune
+SparkleGuitar
+Stellar Tune
+857
+First Fractal
+FirstFractal
+First Fractal
+858
+Dynamite Kitten
+DynamiteKitten
+Ball O' Fuse Wire
+859
+Baby Werewolf
+BabyWerewolf
+Full Moon Squeaky Toy
+860
+Shadow Mimic
+ShadowMimic
+Ornate Shadow Key
+861
+Football
+Football
+Football
+(thrown)
+862
+Cluster Fragments I
+ClusterSnowmanFragmentsI
+Snowman Cannon
+using
+Cluster Rocket I
+'s
+863
+Cluster Fragments II
+ClusterSnowmanFragmentsII
+Snowman Cannon
+using
+Cluster Rocket II
+'s
+864
+Enchanted Dagger
+Smolstar
+Blade Staff
+865
+Squirrel Hook
+SquirrelHook
+Squirrel Hook
+866
+Sergeant United Shield
+BouncingShield
+Sergeant United Shield
+(thrown)
+867
+Shroomerang
+Shroomerang
+Shroomerang
+(thrown)
+868
+Tree Globe
+TreeGlobe
+Tree Globe
+(thrown)
+869
+World Globe
+WorldGlobe
+World Globe
+(thrown)
+870
+Fairy Glowstick
+FairyGlowstick
+Fairy Glowstick
+(thrown)
+871
+Split Shot Core
+HallowBossSplitShotCore
+n/a
+872
+Everlasting Rainbow
+HallowBossLastingRainbow
+Empress of Light
+873
+Prismatic Bolt
+HallowBossRainbowStreak
+Empress of Light
+874
+Death Aurora
+HallowBossDeathAurora
+Empress of Light
+spawning animation
+875
+Volt Bunny
+VoltBunny
+Lightning Carrot
+876
+Zapinator
+ZapinatorLaser
+Gray Zapinator
+,
+Orange Zapinator
+877
+Jousting Lance
+JoustingLance
+Jousting Lance
+878
+Shadow Jousting Lance
+ShadowJoustingLance
+Shadow Jousting Lance
+879
+Hallowed Jousting Lance
+HallowJoustingLance
+Hallowed Jousting Lance
+880
+Strike (Green)
+ZoologistStrikeGreen
+Zoologist
+(normal)
+881
+Slime Prince
+KingSlimePet
+Royal Delight
+882
+Suspicious Eye
+EyeOfCthulhuPet
+Suspicious Grinning Eye
+883
+Eater of Worms
+EaterOfWorldsPet
+Writhing Remains
+884
+Spider Brain
+BrainOfCthulhuPet
+Brain in a Jar
+885
+Skeletron Jr.
+SkeletronPet
+Possessed Skull
+886
+Honey Bee
+QueenBeePet
+Sparkling Honey
+887
+Destroyer-Lite
+DestroyerPet
+Deactivated Probe
+888
+Rez and Spaz
+TwinsPet
+Pair of Eyeballs
+889
+Mini Prime
+SkeletronPrimePet
+Robotic Skull
+890
+Plantera Seedling
+PlanteraPet
+Plantera Seedling
+891
+Toy Golem
+GolemPet
+Toy Golem
+892
+Tiny Fishron
+DukeFishronPet
+Pork of the Sea
+893
+Phantasmal Dragon
+LunaticCultistPet
+Tablet Fragment
+894
+Moonling
+MoonLordPet
+Piece of Moon Squid
+895
+Fairy Princess
+FairyQueenPet
+Jewel of Light
+896
+Jack 'O Lantern
+PumpkingPet
+Pumpkin Scented Candle
+897
+Everscream Sapling
+EverscreamPet
+Shrub Star
+898
+Ice Queen
+IceQueenPet
+Frozen Crown
+899
+Alien Skater
+MartianPet
+Cosmic Skateboard
+900
+Baby Ogre
+DD2OgrePet
+Ogre's Club
+901
+Itsy Betsy
+DD2BetsyPet
+Betsy's Egg
+902
+Combat Wrench
+CombatWrench
+Combat Wrench
+903
+Wet Bomb
+WetBomb
+Wet Bomb
+(thrown)
+904
+Lava Bomb
+LavaBomb
+Lava Bomb
+(thrown)
+905
+Honey Bomb
+HoneyBomb
+Honey Bomb
+(thrown)
+906
+Dry Bomb
+DryBomb
+Dry Bomb
+(thrown)
+907
+Ornament
+OrnamentStar
+Christmas Tree Sword
+908
+Titanium Shard
+TitaniumStormShard
+Titanium armor
+set bonus
+909
+Rock
+RockGolemRock
+Rock Golem
+910
+Dirt Bomb
+DirtBomb
+Dirt Bomb
+(thrown)
+911
+Sticky Dirt Bomb
+DirtStickyBomb
+Sticky Dirt Bomb
+(thrown)
+912
+Cool Whip
+CoolWhip
+Cool Whip
+913
+Firecracker
+FireWhip
+Firecracker
+914
+Snapthorn
+ThornWhip
+Snapthorn
+915
+Kaleidoscope
+RainbowWhip
+Kaleidoscope
+916
+Reaping
+ScytheWhipProj
+Dark Harvest
+917
+Cool Flake
+CoolWhipProj
+Cool Whip
+918
+Firecracker
+FireWhipProj
+Firecracker
+919
+Ethereal Lance
+FairyQueenLance
+Empress of Light
+920
+Crystal Spike
+QueenSlimeMinionBlueSpike
+Crystal Slime
+921
+Bouncy Gel
+QueenSlimeMinionPinkBall
+Bouncy Slime
+922
+Queenly Smash
+QueenSlimeSmash
+Queen Slime
+923
+Sun Dance
+FairyQueenSunDance
+Empress of Light
+924
+Empress Hymn
+FairyQueenHymn
+n/a
+925
+Stardust Guardian Punch
+StardustPunch
+n/a
+926
+Regal Gel
+QueenSlimeGelAttack
+Queen Slime
+927
+Starlight
+PiercingStarlight
+Starlight
+928
+Drippler Crippler (extra ball)
+DripplerFlailExtraBall
+Drippler Crippler
+929
+Strike (Red)
+ZoologistStrikeRed
+Zoologist
+(werefox)
+930
+Santank Rocket
+SantankMountRocket
+Santank Mount
+931
+Nightglow
+FairyQueenMagicItemShot
+Nightglow
+932
+Twilight Lance
+FairyQueenRangedItemShot
+Eventide
+using
+Wooden Arrows
+933
+Zenith
+FinalFractal
+Zenith
+934
+Slime Princess
+QueenSlimePet
+Regal Delicacy
+935
+Hook of Dissonance
+QueenSlimeHook
+Hook of Dissonance
+936
+Sparkle Slime Balloon
+GelBalloon
+Sparkle Slime Balloon
+(thrown)
+937
+Volatile Gelatin
+VolatileGelatinBall
+Volatile Gelatin
+938
+Copper Shortsword
+CopperShortswordStab
+Copper Shortsword
+939
+Tin Shortsword
+TinShortswordStab
+Tin Shortsword
+940
+Iron Shortsword
+IronShortswordStab
+Iron Shortsword
+941
+Lead Shortsword
+LeadShortswordStab
+Lead Shortsword
+942
+Silver Shortsword
+SilverShortswordStab
+Silver Shortsword
+943
+Tungsten Shortsword
+TungstenShortswordStab
+Tungsten Shortsword
+944
+Gold Shortsword
+GoldShortswordStab
+Gold Shortsword
+945
+Platinum Shortsword
+PlatinumShortswordStab
+Platinum Shortsword
+946
+Terraprisma
+EmpressBlade
+Terraprisma
+947
+Mace
+Mace
+Mace
+948
+Flaming Mace
+FlamingMace
+Flaming Mace
+949
+The Torch God
+TorchGod
+The Torch God
+event
+950
+Royal Resonance
+PrincessWeapon
+Princess
+,
+Resonance Scepter
+951
+Flinx
+FlinxMinion
+Flinx Staff
+952
+Spinal Tap
+BoneWhip
+Spinal Tap
+953
+Solar Explosion
+DaybreakExplosion
+Daybreak
+954
+Spark
+WandOfSparkingSpark
+Wand of Sparking
+955
+Falling Star
+StarCannonStar
+Star Cannon
+956
+Bernie
+BerniePet
+Bernie's Button
+957
+Glommer
+GlommerPet
+Glommer's Flower
+958
+Deerclops
+DeerclopsPet
+Deerclops Eyeball
+959
+Pig Man
+PigPet
+Monster Meat
+960
+Chester
+ChesterPet
+Eye Bone
+961
+Ice Spike
+DeerclopsIceSpike
+Deerclops
+962
+Debris
+DeerclopsRangedProjectile
+Deerclops
+963
+Abigail
+AbigailMinion
+Abigail's Flower
+964
+Shadow Hand (friendly)
+InsanityShadowFriendly
+Bone Helm
+965
+Shadow Hand (hostile)
+InsanityShadowHostile
+Deerclops
+966
+Houndius Shootius
+HoundiusShootius
+Houndius Shootius
+967
+Houndius Shootius Fireball
+HoundiusShootiusFireball
+Houndius Shootius
+968
+Pew-Matic Stuff
+PewMaticHornShot
+Pew-matic Horn
+969
+Hurtnado
+WeatherPainShot
+Weather Pain
+970
+Abigail (counter)
+AbigailCounter
+Abigail's Flower
+971
+Tentacle Spike
+TentacleSpike
+Tentacle Spike
+972
+Night's Edge
+NightsEdge
+Night's Edge
+,
+True Night's Edge
+973
+True Night's Edge
+TrueNightsEdge
+True Night's Edge
+974
+Light's Bane
+LightsBane
+Light's Bane
+975
+Blood Butcherer
+BloodButcherer
+Blood Butcherer
+976
+Leaf Blade
+BladeOfGrass
+Blade of Grass
+977
+Muramasa
+Muramasa
+Muramasa
+978
+Volcano
+Volcano
+Volcano
+979
+Frost
+WandOfFrostingFrost
+Wand of Frosting
+980
+Venom Dart
+VenomDartTrap
+Venom Dart Trap
+981
+Bullet
+SilverBullet
+Silver Bullet
+982
+Excalibur
+Excalibur
+Excalibur
+,
+True Excalibur
+983
+True Excalibur
+TrueExcalibur
+True Excalibur
+984
+Terra Blade
+TerraBlade2
+Terra Blade
+985
+Terra Beam
+TerraBlade2Shot
+Terra Blade
+986
+Fishing Bobber
+FishingBobber
+Fishing Bobber
+987
+Glowing Fishing Bobber
+FishingBobberGlowingStar
+Glowing Fishing Bobber
+988
+Lava Moss Fishing Bobber
+FishingBobberGlowingLava
+Lava Moss Fishing Bobber
+989
+Krypton Moss Fishing Bobber
+FishingBobberGlowingKrypton
+Krypton Moss Fishing Bobber
+990
+Xenon Moss Fishing Bobber
+FishingBobberGlowingXenon
+Xenon Moss Fishing Bobber
+991
+Argon Moss Fishing Bobber
+FishingBobberGlowingArgon
+Argon Moss Fishing Bobber
+992
+Neon Moss Fishing Bobber
+FishingBobberGlowingViolet
+Neon Moss Fishing Bobber
+993
+Helium Moss Fishing Bobber
+FishingBobberGlowingRainbow
+Helium Moss Fishing Bobber
+994
+Junimo
+JunimoPet
+Stardrop
+995
+Jumino Stardrop Animation
+JuminoStardropAnimation
+When
+Joja Cola
+is "purified" by the
+Dryad
+996
+Moon Globe
+MoonGlobe
+Moon Globe
+997
+The Horseman's Blade
+TheHorsemansBlade
+The Horseman's Blade
+998
+Blue Chicken
+BlueChickenPet
+Blue Chicken Egg
+999
+Hive-Five
+HiveFive
+Hive-Five
+1000
+Trimarang
+Trimarang
+Trimarang
+1001
+Pumpkin Head
+HorsemanPumpkin
+Headless Horseman
+1002
+TNT Barrel
+TNTBarrel
+TNT Barrel
+1003
+Spiffo
+Spiffo
+Spiffo Plush
+1004
+Caveling Gardener
+CavelingGardener
+Glow Tulip
+1005
+Boulder
+MiniBoulder
+Boulders
+in
+For the Worthy
+worlds
+1006
+Shimmer Arrow
+ShimmerArrow
+Shimmer Arrow
+1007
+Gas Trap
+GasTrap
+Gas Trap
+1008
+Spelunker Flare
+SpelunkerFlare
+Spelunker Flare
+1009
+Cursed Flare
+CursedFlare
+Cursed Flare
+1010
+Rainbow Flare
+RainbowFlare
+Rainbow Flare
+1011
+Shimmer Flare
+ShimmerFlare
+Shimmer Flare
+1012
+Waffle
+Waffle
+Waffle's Iron
+1013
+Bouncy Boulder
+BouncyBoulder
+Bouncy Boulder
+1014
+Life Crystal Boulder
+LifeCrystalBoulder
+Life Crystal Boulder
+1015
+Sand Spray
+SandSpray
+Yellow Solution
+1016
+Snow Spray
+SnowSpray
+White Solution
+1017
+Dirt Spray
+DirtSpray
+Brown Solution
+1018
+The Dirtiest Block
+DirtiestBlock
+The Dirtiest Block
+1019
+Fertilizer
+Fertilizer
+Fertilizer
+1020
+Kwad Racer Drone
+JimsDrone
+Kwad Racer Drone
+1021
+Moon Boulder
+MoonBoulder
+Moon Lord
+in
+For the Worthy
+worlds
+1022
+Mushroom Boi
+DeadCellsMushroomBoiMinion
+Mushroom Staff
+1023
+Barrel
+DeadCellsBarrel
+Barrel Launcher
+1024
+Killing Card
+DeadCellsKillingDeckCard
+Killing Deck
+1025
+Barnacle
+DeadCellsBarnacle
+Barnacle Staff
+1026
+Barnacle
+DeadCellsBarnacleShot
+Barnacle Staff
+1027
+Swarm Worm
+DeadCellsSwarmBiter
+Swarm Grenade
+1028
+Cobwhip
+CobWhip
+Cobwhip
+1029
+Soulscourge
+CorruptWhip
+Soulscourge
+1030
+Vasculash
+CrimsonWhip
+Vasculash
+1031
+Starcrash
+MeteorWhip
+Starcrash
+1032
+Vulgar Display of Flower
+FlowerWhip
+Vulgar Display of Flower
+1033
+Electric Eel
+EelWhip
+Electric Eel
+1034
+Constellation
+ConstellationWhip
+Constellation
+1035
+Possession
+MoonLordWhip
+Possession
+1036
+Tiny Spider
+CobWhipSpider
+Cobwhip
+1037
+Asteroid
+MeteorWhipMeteor
+Starcrash
+1038
+Petal Storm
+FlowerWhipPetal
+Vulgar Display of Flower
+1039
+Shooting Star
+ConstellationStar
+Constellation
+1040
+Flint
+DeadCellsFlint
+Flint
+1041
+Flint
+DeadCellsFlintShot
+Flint
+1042
+Shimmer Stream
+ShimmerGunStream
+Shimmer Gun
+1043
+Flint
+DeadCellsFlintSlash
+Flint
+1044
+Mushroom Boi Explosion
+DeadCellsMushroomBoiMinionExplosion
+Mushroom Staff
+1045
+Possession
+MoonLordWhipProc
+Possession
+1046
+Pufferfish
+Pufferfish
+Puffer Shrimp
+1047
+Rainbow Boulder
+RainbowBoulder
+Rainbow Boulder
+1048
+Poo Boulder
+Poulder
+Poo Boulder
+1049
+Meteor
+MeteorStormMeteor
+Meteor rain
+1050
+Cenaxe
+AxeFairyPet
+Faecorn
+1051
+Infused Fertilizer
+SuperFertilizer
+Infused Fertilizer
+1052
+Axearang
+Axearang
+Axearang
+1053
+Lava Boulder
+LavaBoulder
+Lava Boulder
+1054
+Spider Boulder
+SpiderBoulder
+Spider Boulder
+1055
+Ghoulder
+Ghoulder
+Ghoulder
+1056
+Friendly Boulder
+BoulderPet
+Friendly Boulder
+1057
+Boulder
+BoulderThatSpawnsPet
+Rolling
+Boulder
+that will drop a
+Friendly Boulder
+item upon breaking
+1058
+Flairon
+FlaironFlail
+Flairon
+1059
+Blue Phaseblade
+BluePhaseblade
+Blue Phaseblade
+1060
+Red Phaseblade
+RedPhaseblade
+Red Phaseblade
+1061
+Green Phaseblade
+GreenPhaseblade
+Green Phaseblade
+1062
+Purple Phaseblade
+PurplePhaseblade
+Purple Phaseblade
+1063
+White Phaseblade
+WhitePhaseblade
+White Phaseblade
+1064
+Yellow Phaseblade
+YellowPhaseblade
+Yellow Phaseblade
+1065
+Blue Phasesaber
+BluePhasesaber
+Blue Phasesaber
+1066
+Red Phasesaber
+RedPhasesaber
+Red Phasesaber
+1067
+Green Phasesaber
+GreenPhasesaber
+Green Phasesaber
+1068
+Purple Phasesaber
+PurplePhasesaber
+Purple Phasesaber
+1069
+White Phasesaber
+WhitePhasesaber
+White Phasesaber
+1070
+Yellow Phasesaber
+YellowPhasesaber
+Yellow Phasesaber
+1071
+Orange Phaseblade
+OrangePhaseblade
+Orange Phaseblade
+1072
+Orange Phasesaber
+OrangePhasesaber
+Orange Phasesaber
+1073
+Poison Dart
+PoisonDartShotFromSlimes
+Dart Trap Slime
+1074
+Keybrand
+Keybrand
+Keybrand
+1075
+Pink Phaseblade
+PinkPhaseblade
+Pink Phaseblade
+1076
+Pink Phasesaber
+PinkPhasesaber
+Pink Phasesaber
+1077
+Freeze Bomb
+FreezeBomb
+Freeze Bomb
+1078
+Meteor
+MeteorOre
+Meteor rain
+1079
+Counterweight
+PinkCounterweight
+Strung Counterweight
+1080
+Bird Droppings
+BirdDroppings
+Birds
+1081
+Mud Ball
+MudBallPlayer
+Mud Ball
+1082
+Mandible Blade
+AntlionClaw
+Mandible Blade
+1083
+Stylish Scissors
+StylistKilLaKillScissorsIWish
+Stylish Scissors
+1084
+The Torch God
+TorchGodHelper
+Torch God's Flavor
+1085
+Pretty Mirror
+PrettyMirror
+Pretty Mirror
+1086
+Power Bomb
+SuperBomb
+Power Bomb
+1087
+Sticky Power Bomb
+SuperStickyBomb
+Sticky Power Bomb
+1088
+Acorn
+AcornSlingshotAcorn
+Acorn Slingshot
+1089
+Rainbow Glowstick
+RainbowGlowstick
+Rainbow Glowstick
+1090
+Rainbow Boulder
+RainbowBoulderPet
+Friendly Rainbow Boulder
+1091
+Lightning
+StormLightning
+Lightning
+1092
+Book
+LibrarianSkeletonBook
+Librarian Skeleton
+1093
+Cattiva
+PalworldMinionCattiva
+Cattiva
+1094
+Foxparks
+PalworldMinionFoxsparks
+Foxparks
+1095
+Chillet
+PalworldPetChillet
+Chillet
+1096
+Chillet Ignis
+PalworldPetChilletIgnis
+Chillet Ignis
+1097
+Foxparks Fireball
+PalworldMinionFoxsparksFireball
+Foxparks
+1098
+Digtoise
+PalworldDigtoise
+Digtoise
+1099
+RHRRRAAAAAAGGHHH!!!
+SoundGun
+n/a
+1100
+True Copper Shortsword
+TrueCopperShortsword
+True Copper Shortsword
+1101
+Rainbow Phaseblade
+RainbowPhaseblade
+Rainbow Phaseblade
+1102
+Rainbow Phasesaber
+RainbowPhasesaber
+Rainbow Phasesaber
+1103
+Slime Spear
+SlimeSpear
+Slime Spear
+1104
+Slime Whip
+SlimeWhip
+Slime Whip
+1105
+Wall Racer Car
+RemoteControlCar
+Wall Racer Car
+1106
+Foxparks Flames
+PalworldMinionFoxsparksFlames
+Foxparks
+1107
+Obsidian Fire
+ObsidianFire
+Obsidian Swordfish
+1108
+Obsidian Fire
+ObsidianFire2
+Obsidian Swordfish
+1109
+Obsidian Fire
+ObsidianFire3
+Obsidian Swordfish
+1110
+Electrosphere
+SkyDragonsFuryElectrosphere
+Sky Dragon's Fury
+Old-gen console/3DS version
+[
+edit
+]
+Projectile
+Source
+ID
+Image
+Name
+m1001
+Tonbogiri
+Tonbogiri
+m1002
+Spectral Arrow
+Sharanga
+, Any standard
+bow
+/
+repeater
+using
+Spectral Arrows
+m1003
+Vulcan Bolt
+Vulcan Repeater
+m1004
+Slime
+Petri Dish
+m1005
+Tiphia
+Beeswax
+m1006
+Bat
+Vial of Blood
+m1007
+Werewolf
+Wolf Fang
+m1008
+Zombie
+Brain
+m1009
+Elfa
+Holiday Bauble
+m1010
+Android
+Shiny Black Slab
+m1011
+Heart Arrow
+Any standard
+bow
+/
+repeater
+using
+Heart Arrows
+m1012
+Cupid
+Broken Heart
+m1013
+Rainbow piece
+n/a
+m1014
+Leprechaun o'Fyffe
+Pot o' Gold
+m1015
+Turtle
+Golden Seaweed
+m1016
+Egg
+Lepus
+m1017
+Worm
+Suspicious Looking Apple
+m1018
+Old lady
+Old Walking Stick
+m1019
+Holy Hand Grenade
+Holy Hand Grenade
+(thrown)
+m1020
+Worm tombstone
+Death
+of any player while the
+Worm Pet
+is active
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Added IDs 1022–1110.
+Desktop 1.4.4
+: Added IDs 972–1021.
+Desktop 1.4.3.2
+: Added ID 971.
+Desktop 1.4.3
+: Added IDs 956–970.
+Desktop 1.4.2
+: Added IDs 954–955.
+Desktop 1.4.1
+: Added IDs 950–953.
+Desktop 1.4.0.5
+: Added ID 949.
+Desktop 1.4.0.1
+: Added IDs 714–948.
+Desktop 1.3.4
+: Added IDs 662–713.
+Desktop 1.3.3
+: Added IDs 656–661.
+Desktop 1.3.1
+: Added IDs 651–655.
+Desktop 1.3.0.1
+: Added IDs 423–650.
+Desktop 1.2.4
+: Added IDs 360–422.
+Desktop 1.2.3
+: Added IDs 354–359.
+Desktop 1.2.2
+: Added IDs 330–353.
+Desktop 1.2.1
+: Added IDs 311–329.
+Desktop 1.2.0.2
+: Added ID 310.
+Desktop 1.2
+: Added IDs 112–309.
+Desktop 1.1.2
+: Added ID 111.
+Desktop 1.1.1
+: Added IDs 109–110.
+Desktop 1.1
+: Added IDs 56–108.
+Desktop 1.0.6
+: Added ID 55.
+Desktop 1.0.5
+: Added IDs 39–54.
+Desktop 1.0.4
+: Added ID 38.
+Desktop 1.0.2
+: Added ID 37.
+Desktop-Release
+: Introduced IDs 1–36.

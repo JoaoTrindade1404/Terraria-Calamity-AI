@@ -1,0 +1,944 @@
+Brimstone Flames
+Statistics
+Type
+Debuff
+Effects
+No health regeneration
+-15 health per second (if player)
+-30 health per second (if enemy)
+Tooltip
+Incinerating both body and mind
+Brimstone Flames
+is a
+debuff
+inflicted by many sources throughout the Calamity Mod. If inflicted on an enemy, they lose 30 health per second. If inflicted on the player, they instead lose 15 health per second. When inflicted, it causes the target to emit bright red particles.
+If the target is inflicted with
+Oiled
+, they lose 55 health per second instead of 30.
+Contents
+1
+Resistances
+2
+Causes
+2.1
+From player
+2.2
+From NPCs
+3
+Immune NPCs
+4
+History
+Resistances
+[
+edit
+]
+The player can become immune to Brimstone Flames by equipping the following items:
+Item
+Brimflame armor
+Fearmonger armor
+If the player has the
+Abaddon
+or
+Void of Extinction
+equipped they will lose 7.5 health per second instead of 15.
+Causes
+[
+edit
+]
+From player
+[
+edit
+]
+From
+Duration
+Chance
+Abaddon
+6 seconds (Explosion)
+100%
+Anarchy Blade
+5 seconds
+100%
+Animosity
+1.5 seconds (Normal bullet)
+5 seconds (Sniper round)
+100%
+Brimblade
+3 seconds
+100%
+Brimlance
+4 seconds (Explosion, Spark)
+100%
+Brimlash
+5 seconds (Contact)
+3 seconds (Bolts)
+100%
+Brimrose Staff
+2 seconds
+100%
+Brimstone Fury
+2 seconds
+100%
+Brimstone Sword
+5 seconds (Contact)
+3 seconds (Explosion, Thrown, Geyser)
+100%
+Burning Sea
+2 seconds (On Burn Out, to Player)
+100%
+Cinder Arrow
+1.5 seconds (Arrow)
+3 seconds (Shrapnel)
+100%
+Devil's Sunrise
+3 seconds
+100%
+Dormant Brimseeker
+3 seconds (Aura Ball)
+100%
+Dragoon Drizzlefish
+1 second (Main Red Fireball)
+0.5 seconds (Split Red Fireball)
+100%
+Entropy's Vigil
+2 seconds (Laser, Flamethrower)
+100%
+Fallen Paladin's Hammer
+3 seconds (Spectral Hammer)
+100%
+Flame-Licked Shell
+15 seconds (Brimstone Hellblast, Brimstone Darts)
+100%
+Flask of Brimstone
+2, 4, or 6 seconds (Melee, whip and rogue attacks)
+100%
+Havoc's Breath
+20 seconds
+100%
+Heart of the Elements
+4 seconds (Brimstone fireballs)
+100%
+Hydrothermic armor
+2 seconds (Inferno)
+1.5 seconds (Chaos Flares)
+100%
+Lashes of Chaos
+4 seconds
+100%
+Lava Chicken Broth
+25 minutes, 25 seconds
+100%
+Metastasis
+4 seconds (Dart)
+100%
+Oblivion
+4 seconds (Yoyo)
+2 seconds (Dart)
+100%
+Rose Stone
+4 seconds (Projectiles)
+100%
+Seething Discharge
+3 seconds (Hellblast)
+2 seconds (Dart)
+100%
+Vigilance
+3 seconds (Dart)
+100%
+Void of Calamity
+4 seconds (Brimstone Fire)
+100%
+Void of Extinction
+2, 4, or 6 seconds (Explosion)
+100%
+From NPCs
+[
+edit
+]
+From
+Duration
+Chance
+Blazing Eye of XB-∞ Hekate
+5 seconds (Orange Exothermal Beam)
+3 seconds (Orange Exo Pulse Laser)
+100%
+Blazing Eye of XB-∞ Hekate
+3 seconds (Orange Exo Pulse Laser)
+100%
+Brimling
+5 seconds (Hellfireballs)
+100%
+Brimstone Elemental
+2 seconds (Dart, Hellblast)
+4 seconds (Contact, Hellfireball, Ray)
+100%
+Calamitas Clone
+4 seconds (Brimstone Hellfireball, Contact)
+2 seconds (Brimstone Hellblast, Brimstone Dart)
+100%
+Calamity Eye
+2 seconds
+100%
+Cataclysmic Construct
+4 seconds (Brimstone Flamethrower)
+2 seconds (Contact)
+100%
+Catastrophic Construct
+2 seconds (Brimstone Fireball)
+2 seconds (Contact)
+100%
+Chaotic Puffer
+3 seconds
+100%
+Despair Stone
+3 seconds
+100%
+Heat Spirit
+1 second
+100%
+Infernal Congealment
+2 seconds
+100%
+Renegade Warlock
+2 seconds
+100%
+Scryllar
+3 seconds
+100%
+Scryllar
+2 seconds
+100%
+Soul Seeker
+3 seconds (Brimstone Dart)
+100%
+Soul Slurper
+1.5 seconds (Dart)
+1 seconds (Contact)
+100%
+Spine of XB-∞ Hekate Body
+3 seconds (Red Exo Pulse Laser)
+100%
+Spine of XB-∞ Hekate Head
+6 seconds (Gamma Disintegration Beam)
+100%
+Spine of XB-∞ Hekate Tail
+3 seconds (Red Exo Pulse Laser)
+100%
+The Torch God
+5 seconds
+20%
+/
+14.29%
+/
+11.11%
+XB-∞ Hekate
+3 seconds (Orange Exo Pulse Laser)
+100%
+XB-∞ Laser Cannon
+5 seconds (Exothermal Laser)
+3 seconds (Red Exo Pulse Laser)
+100%
+Immune NPCs
+[
+edit
+]
+NPC
+Brimling
+Brimstone Elemental
+Brimstone Heart
+Calamitas Clone
+Calamity Eye
+Cataclysm
+Cataclysmic Construct
+Catastrophe
+Catastrophic Construct
+Ceaseless Void
+Cosmic Guardian
+Cosmic Lantern
+Cosmic Mine
+Dark Energy
+Despair Stone
+Draedon
+Eidolist
+Emerald Jewel
+Flame Pillar
+Heat Spirit
+Infernal Congealment
+Lunatic Cultist
+Phantom
+Polterghast
+Polterghast Hook
+Probe
+Renegade Warlock
+Rock Pillar
+Ruby Jewel
+Sapphire Jewel
+Scryllar
+Sepulcher
+Skeletron
+Soul Seeker
+Soul Seeker
+Soul Slurper
+Spine of XB-∞ Hekate Body
+Spine of XB-∞ Hekate Head
+Spine of XB-∞ Hekate Tail
+Supreme Ultramage, Permafrost
+Supreme Witch, Calamitas
+Supreme Witch, Calamitas
+The Destroyer
+The Devourer of Gods Body
+The Devourer of Gods Body
+The Devourer of Gods Tail
+The Devourer of Gods Tail
+THE LORDE
+XM-05 Thanatos
+XM-05 Thanatos Body
+XM-05 Thanatos Head
+XM-05 Thanatos Tail
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.0.3.005
+:
+Increased damage against the player from 8 per second to 15.
+Added new visual effects when inflicted.
+2.0.2.001
+:
+Buffed damage to enemies from 20 damage per second to 30.
+Resprited. Previous sprite was
+1.5.1.001
+: Now reduces health by 46 per second instead of 25 if also inflicted with Oiled.
+1.4.4.002
+: Now has its damage increased by Oiled.
+1.4.3.001
+: Resprited. Previous sprite was
+1.4.2.107
+: Can now stack with Abyssal Flames.
+1.4.2.106
+: Now reduces both the player and NPCs' defense by 6.
+1.4.1.001
+: Death messages now have periods.
+1.3.4.001
+: Resprited. Previous sprite was
+1.2.4.101
+: Resprited dust.
+1.1.7.941
+: Now produces more dust when inflicted on enemies.
+1.1.7
+: Resprited. Previous sprite was
+1.1.6
+: Buffed the damage over time on enemies from 20 per second to 40.
+1.1.4.4
+: Fixed it being mixed up with Holy Light.
+1.1
+: Introduced.
+v
+·
+d
+·
+e
+Buffs/Debuffs:
+Buffs
+•
+Debuffs
+Buffs
+Potions
+Anechoic Coating
+•
+Astral Injection
+•
+Baguette
+•
+Bloodfin Boost
+•
+Bounding
+•
+Calcium
+•
+Ceaseless Hunger
+•
+Gravity Normalizer
+•
+Omniscience
+•
+Photosynthesis
+•
+Shadow
+•
+Soaring
+•
+Sulphurskin
+•
+Weapon Imbue: Brimstone
+•
+Weapon Imbue: Crumbling
+•
+Weapon Imbue: Holy Flames
+•
+Zen
+•
+Zerg
+Armor
+Abyssal Madness
+•
+Baby Slime God
+•
+Blood Frenzy
+•
+Brimflame Frenzy
+•
+Daedalus Crystal
+•
+Empyrean Wrath
+•
+Hydrothermic Vent
+•
+Lil' Plaguebringer
+•
+Reaver Rage
+•
+Red Devil
+•
+Sea Snail
+•
+Shellfish
+•
+Silva Crystal
+•
+Silva Immunity
+•
+Tarra Life
+•
+Tarragon Cloak
+•
+Tarragon Immunity
+•
+Valkyrie
+Accessories
+Abyssal Diving Suit
+•
+Afflicted
+•
+Anahita
+•
+Archer of Lunamoon
+•
+Baby Boomer
+•
+Brimstone Elemental
+•
+Chi
+•
+Cloud Elemental
+•
+Devotion
+•
+Divine Bless
+•
+Encased
+•
+Fungal Clump
+•
+Gladiator Swords
+•
+Hallowed Defense
+•
+Hallowed Power
+•
+Hallowed Regen
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Ice Shield
+•
+Ocean's Blessing
+•
+Phantomic Empowerment
+•
+Phantomic Regen
+•
+Phantomic Shield
+•
+Popo
+•
+Profaned Crystal Whip Empowerment
+•
+The Profaned Soul
+•
+Rare Sand Elemental
+•
+Sand Elemental
+•
+Spirit Defense
+•
+Spirit Power
+•
+Spirit Regen
+•
+Water Elemental
+Friendly NPCs
+Amidias' Blessing
+•
+Mushy
+Items and Environment
+Adrenaline Mode
+•
+Chaos Candle
+•
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+•
+Limber
+•
+Rage Mode
+•
+Resilience
+•
+Spite
+•
+Tranquility Candle
+•
+Trippy
+•
+Vigor
+Weapons
+Ancient Mineral Shark
+•
+Aquatic Star
+•
+Ares' Cannons
+•
+Astral Jelly
+•
+Astral Probe
+•
+Avertor Bonus
+•
+Baby Blood Crawler
+•
+Baby Stormlion
+•
+Belladonna Spirit
+•
+Black Hawk
+•
+Brimseeker
+•
+Brittle Star
+•
+Calamari
+•
+Caustic Dragon
+•
+Celestial Dragons
+•
+Cinder Blossom
+•
+Concentrated Void
+•
+Coral Symbiosis
+•
+Corroslime
+•
+Cosmic Energy
+•
+Cosmic Freeze
+•
+Cosmic Viper
+•
+Cosmilamp
+•
+Crimslime
+•
+Daedalus Golem
+•
+Dank Creeper
+•
+Dazzling Stabber
+•
+Legion of Celestia
+•
+Endo Cooper
+•
+Endo Hydra
+•
+Entropy's Vigil
+•
+Eye of Night
+•
+Fiery Draconid
+•
+Finality
+•
+Flesh Ball
+•
+Flowers of Mortality
+•
+Frost Blossom
+•
+Gamma Hydra
+•
+Gastric Aberration
+•
+Glacial Embrace
+•
+Grax Boost
+•
+Haste
+•
+Haunted Dishes
+•
+Hermit Crab
+•
+Herring
+•
+Ice Clasper
+•
+Igneous Blade
+•
+Magic Hat
+•
+Mechworm
+•
+Midnight Sun UFO
+•
+Mini Plaguebringer
+•
+Miniature Eye of Cthulhu
+•
+Mirror of Kalandra
+•
+Mounted Scanner
+•
+Perdition
+•
+Phantom
+•
+Plantation
+•
+Pole Warper
+•
+Raven
+•
+Resurrection Butterfly
+•
+Sage Spirit
+•
+Sandnado
+•
+Saros Possession
+•
+Sepulcher
+•
+Shellfish
+•
+Sirius
+•
+Skeletal Dragons
+•
+Small Skeleton
+•
+Snake Eyes
+•
+Solar Spirit
+•
+Soul Seeker
+•
+Star Swallower
+•
+Stellar Torus
+•
+Tactical Plague Engine
+•
+Tundra Flame Blossom
+•
+Vengeful Solar Spirit
+•
+Vile Feeder
+•
+Virid Vanguard
+•
+Virili
+•
+Wither Blossoms
+•
+Wulfrum Droid
+Pets
+Akato
+•
+Astrophage
+•
+Baby Ghost Bell
+•
+Bear
+•
+Blood Bound
+•
+Brimling
+•
+Chibii Devourer
+•
+Danny Devito
+•
+Dreamfog
+•
+Electric Troublemaker
+•
+The Father
+•
+Flak Hermit
+•
+Fox Pet
+•
+Furtastic Duo
+•
+Kendra
+•
+Levi
+•
+Little Light
+•
+Mini Mind
+•
+Ocean Spirit
+•
+Pineapple
+•
+Plaguebringer Bab
+•
+Radiator
+•
+Son of Yharon
+•
+Sparks
+•
+Supreme Calamitas
+•
+Third Sage
+Mounts
+Andromeda
+•
+Andromeda Small
+•
+Brimrose Mount
+•
+Bumbledoge
+•
+The Cart of Gods
+•
+Exo Chair
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator
+•
+Rimehound
+•
+Squishy Bean
+Debuffs
+Enemies
+Armor Crunch
+•
+Astral Infection
+•
+Boss Effects
+•
+Brain Rot
+•
+Brimstone Flames
+•
+Burning Blood
+•
+Clamity
+•
+Crush Depth
+•
+Dragonfire
+•
+Extreme Gravity
+•
+Fish Alert
+•
+Glacial State
+•
+God Slayer Inferno
+•
+Holy Flames
+•
+Holy Inferno
+•
+Icarus' Folly
+•
+Irradiated
+•
+Miracle Blight
+•
+Nightwither
+•
+NO U
+•
+Plague
+•
+Sulphuric Poisoning
+•
+Vulnerability Hex
+•
+Warped
+•
+Weak Petrification
+•
+Whispering Death
+Alcohols
+Alcohol Poisoning
+•
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fab
+•
+Fireball
+•
+Grape Beer
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Items and Environment
+Enraged
+•
+Frozen Lungs
+•
+Mana Burn
+•
+Noseless Popo
+•
+Searing Lava
+•
+Weak Brimstone Flames
+•
+Withered
+Player
+Banishing Fire
+•
+Clammed
+•
+Crumbling
+•
+Elemental Mix
+•
+Eutrophication
+•
+Galvanic Corrosion
+•
+Heavy Bleeding
+•
+Laceration
+•
+Marked for Death
+•
+Pearl Aura
+•
+Profaned Crystal Whip
+•
+Profaned Weakness
+•
+Riptide
+•
+Sage Poison
+•
+Shellfish Claps
+•
+Shred
+•
+Temporal Sadness
+•
+Time Distortion
+•
+Vaporfied
+•
+Wither
+Vanilla Debuffs
+Bleeding
+•
+Burning
+•
+Chilled
+•
+Confused
+•
+Cursed Inferno
+•
+Darkness
+•
+Daybroken
+•
+Electrified
+•
+Frostbite
+•
+Frostburn
+•
+Hellfire
+•
+Ichor
+•
+On Fire!
+•
+Slime
+•
+Slow
+•
+Weak
+•
+Webbed
+•
+Wet
+Calamity Augmented
+Acid Venom
+•
+Betsy's Curse
+•
+Chaos State
+•
+Oiled
+•
+Poisoned
+•
+Shadowflame
+•
+Water Candle

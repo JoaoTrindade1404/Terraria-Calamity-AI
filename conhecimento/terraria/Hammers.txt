@@ -1,0 +1,1421 @@
+Hammers
+are
+tools
+used to remove
+background walls
+and to create
+angled slopes and half-blocks
+. Some hammers can serve as both hammers and
+axes
+at the same time, known as
+hamaxes
+. Newly created
+characters
+spawn with an
+Iron Hammer
+in
+Journey Mode
+(Desktop, Console and Mobile versions)
+.
+Hammers are furthermore used to break
+Shadow Orbs
+and
+Crimson Hearts
+as well as
+Demon and Crimson Altars
+. Altars can only be broken using a
+Pwnhammer
+or better, and only in
+Hardmode
+. When attempting to destroy an altar with a underpowered hammer or in
+pre-Hardmode
+, the player will take half of their current health in damage and the altar will not be broken.
+When evaluating the practical efficiency of a hammer, two stats should be taken into consideration:
+hammer power
+and
+mining speed
+. Higher hammer power causes a hammer to deal more "damage" to walls per hit, and lower mining speed values mean that the hammer hits walls more frequently. The
+use time
+attribute can safely be disregarded, because it reflects the weapon swing/animation and is not related to the hits for mining.
+Contents
+1
+Types
+2
+Slopes and half-blocks
+3
+Hammer power
+4
+Notes
+5
+Achievements
+6
+Trivia
+7
+History
+8
+References
+Types
+[
+edit
+]
+There are 32 different types of hammers, 12 of which are
+Hardmode
+-exclusive.
+Name
+Hammer
+power
+Axe
+power
+Damage
+Bonus
+Use time
+Mining
+speed
+Knockback
+HM
+Rarity
+Sell
+Wooden Hammer
+Internal
+Item ID
+: 196
+25%
+-
+2
+−1 range
+37
+(Very slow)
+25
+5.5
+(Average)
+❌
+00*
+10
+CC
+Rich Mahogany Hammer
+Internal
+Item ID
+: 657
+35%
+-
+4
+-
+33
+(Slow)
+23
+5.5
+(Average)
+❌
+00*
+10
+CC
+Palm Wood Hammer
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2516
+35%
+-
+4
+-
+33
+(Slow)
+23
+5.5
+(Average)
+❌
+00*
+10
+CC
+Boreal Wood Hammer
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2746
+35%
+-
+4
+-
+33
+(Slow)
+23
+5.5
+(Average)
+❌
+00*
+10
+CC
+Copper Hammer
+Internal
+Item ID
+: 3505
+35%
+-
+4
+−1 range
+33
+(Slow)
+23
+5.5
+(Average)
+❌
+00*
+80
+CC
+Tin Hammer
+Internal
+Item ID
+: 3499
+38%
+-
+6
+-
+31
+(Slow)
+21
+5.5
+(Average)
+❌
+00*
+1
+SC
+20
+CC
+Iron Hammer
+Internal
+Item ID
+: 7
+40%
+-
+7
+-
+30
+(Average)
+20
+5.5
+(Average)
+❌
+00*
+3
+SC
+20
+CC
+Ebonwood Hammer
+Internal
+Item ID
+: 654
+40%
+-
+7
+-
+30
+(Average)
+20
+5.5
+(Average)
+❌
+00*
+10
+CC
+Shadewood Hammer
+Internal
+Item ID
+: 922
+40%
+-
+7
+-
+30
+(Average)
+20
+5.5
+(Average)
+❌
+00*
+10
+CC
+Lead Hammer
+Internal
+Item ID
+: 3493
+43%
+-
+8
+-
+29
+(Average)
+19
+5.5
+(Average)
+❌
+00*
+4
+SC
+80
+CC
+Ash Wood Hammer
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5283
+45%
+-
+9
+-
+30
+(Average)
+20
+5.5
+(Average)
+❌
+00*
+10
+CC
+Silver Hammer
+Internal
+Item ID
+: 3511
+45%
+-
+9
+-
+29
+(Average)
+19
+5.5
+(Average)
+❌
+00*
+8
+SC
+Tungsten Hammer
+Internal
+Item ID
+: 3487
+50%
+-
+9
+-
+28
+(Average)
+25
+5.5
+(Average)
+❌
+00*
+12
+SC
+Gold Hammer
+Internal
+Item ID
+: 3517
+55%
+-
+9
+-
+28
+(Average)
+23
+5.5
+(Average)
+❌
+00*
+16
+SC
+The Breaker
+Internal
+Item ID
+: 104
+55%
+-
+24
+-
+45
+(Very slow)
+19
+6
+(Average)
+❌
+01*
+30
+SC
+Pearlwood Hammer
+Internal
+Item ID
+: 660
+55%
+-
+10
+-
+29
+(Average)
+19
+5.5
+(Average)
+✔️
+00*
+10
+CC
+Flesh Grinder
+Internal
+Item ID
+: 797
+55%
+-
+23
+-
+40
+(Very slow)
+19
+6
+(Average)
+❌
+01*
+30
+SC
+Platinum Hammer
+Internal
+Item ID
+: 3481
+59%
+-
+10
+-
+27
+(Average)
+21
+5.5
+(Average)
+❌
+00*
+24
+SC
+Meteor Hamaxe
+Internal
+Item ID
+: 204
+60%
+100%
+20
+-
+30
+(Average)
+16
+7
+(Strong)
+❌
+01*
+30
+SC
+Rockfish
+Internal
+Item ID
+: 2320
+70%
+-
+24
+-
+24
+(Fast)
+14
+6
+(Average)
+❌
+03*
+1
+GC
+50
+SC
+Molten Hamaxe
+Internal
+Item ID
+: 217
+70%
+150%
+20
+-
+27
+(Average)
+14
+7
+(Strong)
+❌
+03*
+54
+SC
+Pwnhammer
+Internal
+Item ID
+: 367
+80%
+-
+26
+-
+27
+(Average)
+14
+7.5
+(Very strong)
+✔️
+04*
+78
+SC
+Haemorrhaxe
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4317
+80%
+150%
+30
+-
+27
+(Average)
+11
+7
+(Strong)
+✔️
+04*
+2
+GC
+Hammush
+Internal
+Item ID
+: 787
+85%
+-
+26
+-
+27
+(Average)
+14
+7.5
+(Very strong)
+✔️
+07*
+8
+GC
+Chlorophyte Warhammer
+Internal
+Item ID
+: 1234
+90%
+-
+80
++1 range
+35
+(Slow)
+14
+8
+(Very strong)
+✔️
+07*
+4
+GC
+32
+SC
+Chlorophyte Jackhammer
+Internal
+Item ID
+: 1262
+90%
+-
+45
+-
+15
+(Very fast)
+4
+5.2
+(Average)
+✔️
+07*
+4
+GC
+32
+SC
+Spectre Hamaxe
+Internal
+Item ID
+: 1507
+90%
+150%
+60
++3 range
+28
+(Average)
+8
+7
+(Strong)
+✔️
+08*
+4
+GC
+32
+SC
+Solar Flare Hamaxe
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3522
+100%
+150%
+60
++4 range
+28
+(Average)
+7
+7
+(Strong)
+✔️
+10*
+5
+GC
+Vortex Hamaxe
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3523
+100%
+150%
+60
++4 range
+28
+(Average)
+7
+7
+(Strong)
+✔️
+10*
+5
+GC
+Nebula Hamaxe
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3524
+100%
+150%
+60
++4 range
+28
+(Average)
+7
+7
+(Strong)
+✔️
+10*
+5
+GC
+Stardust Hamaxe
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3525
+100%
+150%
+60
++4 range
+28
+(Average)
+7
+7
+(Strong)
+✔️
+10*
+5
+GC
+The Axe
+Internal
+Item ID
+: 1305
+100%
+175%
+72
++1 range
+23
+(Fast)
+7
+7.25
+(Very strong)
+✔️
+08*
+10
+GC
+Slopes and half-blocks
+[
+edit
+]
+The shape of a block can be changed by using a hammer on it. Blocks are normally square but can be hammered into triangles ("slopes") and rectangles ("half-blocks").
+Hammered
+Stone Slabs
+atop a row of full-block Stone Slabs. From left to right:
+Full block
+Half-block
+Slope (floor) facing right
+Slope (floor) facing left
+Slope (ceiling) facing right
+Slope (ceiling) facing left
+Pressing the
+⚒
+Use / Attack
+button on a full block while a hammer is selected usually changes it to a half-block. Pressing the button again on that half-block usually changes it to a slope facing right, and further presses of
+⚒
+Use / Attack
+cause the block to cycle through the rest of the shapes listed below. The cycle repeats infinitely, so a sloped or half-block can be returned to the full-block shape eventually by hammering it a sufficient number of times. The order of the shapes listed below may vary depending on whether there are other blocks surrounding the hammered block.
+Full block:
+Square, occupies the full tile
+Half-block:
+Short rectangle, approximately the upper half of the tile is air
+Slope (floor) facing right:
+Right triangle, the top-right half of the tile is air
+Slope (floor) facing left:
+Right triangle, the top-left half of the tile is air
+Slope (ceiling) facing right:
+Right triangle, the bottom-right half of the tile is air
+Slope (ceiling) facing left:
+Right triangle, the bottom-left half of the tile is air
+Each tile can still only accommodate one block, so it is impossible to have, for instance, a Stone Block and a Dirt Block with opposite-facing slopes within the same tile – even though the space would allow it.
+Platforms
+can similarly be hammered into slanted stairs and a "bottom" position.
+See
+Platforms § Positioning platforms
+for details.
+Hammer power
+[
+edit
+]
+Hammer power dictates how many hits it takes for a hammer to destroy
+background walls
+.
+[
+1
+]
+All walls have 100 hit points each. Hitting a wall with a hammer subtracts 150 hit points multiplied by that hammer's hammer power, rounded down. The wall is destroyed once its hit points are reduced to 0 or below.
+Examples:
+Wooden Hammer
+(25% hammer power)
+[math]\displaystyle{ \left \lfloor 25\% * 150 \right \rfloor = 37 }[/math]
+Using the Wooden Hammer subtracts 37 hit points from a wall, therefore it takes 3 hits to destroy a wall with it.
+Rockfish
+(70% hammer power)
+[math]\displaystyle{ \left \lfloor 70\% * 150 \right \rfloor = 105 }[/math]
+Using the Rockfish subtracts 105 hit points from a wall, therefore it takes 1 hit to destroy a wall with it.
+These are the threshold hammer powers with regard to the number of hits required to destroy a wall:
+Hammer power
+Hits
+17% – 22%
+4
+23% – 33%
+3
+34% – 66%
+2
+≥ 67%
+1
+This reveals that higher hammer power values have no benefit beyond 67%.
+A minimum of 80% hammer power, however, is required for breaking
+Demon and Crimson Altars
+.
+Notes
+[
+edit
+]
+Hammers are also used to change the direction of fire of certain
+traps
+, such as
+Dart Traps
+.
+Furthermore, they are used to change the types of
+Minecart Track
+ends and intersections.
+When breaking background walls, the
+tool speed
+of a hammer is halved, rounded down.
+[
+2
+]
+The
+Chlorophyte Jackhammer
+is unaffected by this.
+Achievements
+[
+edit
+]
+Stop! Hammer Time!
+•
+“Obtain your first hammer via crafting or otherwise.”
+Obtain a
+hammer
+.
+(Desktop, Console and Mobile versions)
+Category:
+Collector
+Trivia
+[
+edit
+]
+All six
+Hardmode ores
+have no themed hammer or hamaxe available.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.3.0.1
+: Added four new hamaxes crafted using
+Luminite Bars
+and
+Celestial Fragments
+.
+Desktop 1.2.4
+: Fixed bug where the player would float when standing between a downwards slope and a halftile.
+Desktop 1.2.3
+: Added upside down slopes. Fixed two of the floating player bugs where the player is wildly off the surface they are standing on.
+Desktop 1.2
+:
+Hammers now produce half-blocks and slopes.
+Hammers no longer remove furniture or life crystals, which is now removed with pickaxes or drills.
+Desktop 1.0.6
+: Hammers now destroy blocks faster, walls about twice as fast as other objects.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ItemCheck_UseMiningTools_TryHittingWall()
+in
+Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ItemCheck_UseMiningTools_TryHittingWall()
+in
+Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Tools:
+Usual Tools
+Grappling Hooks
+Summoning Tools
+Other Tools
+Usual Tools
+Digging Tools
+Pickaxes
+Copper
+Tin
+Cactus
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Candy Cane
+(Desktop, Console, Old-gen console and Mobile versions)
+Platinum
+Fossil
+(Desktop, Console and Mobile versions)
+Reaver Shark
+Bone
+Nightmare
+Deathbringer
+Molten
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Spectre
+Luminite
+(Desktop, Console and Mobile versions)
+Drills
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Laser Drill
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Other
+Gravedigger's Shovel
+(Desktop, Console and Mobile versions)
+Cutting Tools
+Axes
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+War Axe of the Night
+Blood Lust Cluster
+Axe of Regrowth
+(Desktop, Console and Mobile versions)
+Lucy the Axe
+(Desktop, Console and Mobile versions)
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Chainsaws
+Sawtooth Shark
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Butcher's
+(Desktop, Console and Mobile versions)
+Other
+Axearang
+(Desktop, Console and Mobile versions)
+Hammers
+Wooden
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+The Breaker
+Flesh Grinder
+Rockfish
+Pwnhammer
+Hammush
+Chlorophyte
+Warhammer
+Jackhammer
+Multi-use Tools
+Pickaxe and Axe
+Pickaxe Axe
+Drax
+Shroomite Digging Claw
+(Desktop, Console, Old-gen console and Mobile versions)
+Picksaw
+Hammer and Axe
+Meteor
+Molten
+Haemorrhaxe
+(Desktop, Console and Mobile versions)
+Spectre
+Luminite
+(Desktop, Console and Mobile versions)
+The Axe
+Grappling Hooks
+Single Hooks
+Grappling
+Squirrel
+(Desktop, Console and Mobile versions)
+Amethyst
+Topaz
+Sapphire
+Emerald
+Ruby
+Diamond
+Candy Cane
+(Desktop, Console, Old-gen console and Mobile versions)
+Bat
+Dissonance
+(Desktop, Console and Mobile versions)
+Multi Hooks
+Web Slinger
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeletron Hand
+Fish
+Ivy Whip
+Dual
+Thorn
+(Desktop, Console and Mobile versions)
+Illuminant
+(Desktop, Console and Mobile versions)
+Worm
+(Desktop, Console and Mobile versions)
+Tendon
+(Desktop, Console and Mobile versions)
+Anti-Gravity
+(Desktop, Console and Mobile versions)
+Spooky
+Christmas
+Lunar
+(Desktop, Console and Mobile versions)
+Static
+(Desktop, Console and Mobile versions)
+Summoning Tools
+Pets
+Amber Mosquito
+Baby Grinch's Mischief Whistle
+Ball O' Fuse Wire
+(Desktop, Console and Mobile versions)
+Bamboo Leaf
+(Desktop, Console and Mobile versions)
+Bedazzled Nectar
+(Desktop, Console and Mobile versions)
+Beguiling Lyre
+Bernie's Button
+(Desktop, Console and Mobile versions)
+Betsy's Egg
+(Desktop, Console and Mobile versions)
+Birdie Rattle
+(Desktop, Console and Mobile versions)
+Blue Chicken Egg
+(Desktop, Console and Mobile versions)
+Bone Key
+Bone Rattle
+(Desktop, Console and Mobile versions)
+Brain in a Jar
+(Desktop, Console and Mobile versions)
+Carrot
+(Desktop and Mobile versions)
+Celestial Wand
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cosmic Skateboard
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+Deactivated Probe
+(Desktop, Console and Mobile versions)
+Deerclops Eyeball
+(Desktop, Console and Mobile versions)
+Digtoise
+(Desktop, Console and Mobile versions)
+Dog Whistle
+(Desktop, Console, Old-gen console and Mobile versions)
+Dragon Egg
+(Desktop, Console and Mobile versions)
+Eater's Bone
+Eucalyptus Sap
+(Desktop, Console and Mobile versions)
+Exotic Chew Toy
+(Desktop, Console and Mobile versions)
+Eye Bone
+(Desktop, Console and Mobile versions)
+Eye Spring
+Faecorn
+(Desktop, Console and Mobile versions)
+Fish
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Frozen Crown
+(Desktop, Console and Mobile versions)
+Full Moon Squeaky Toy
+(Desktop, Console and Mobile versions)
+Gato Egg
+(Desktop, Console and Mobile versions)
+Glommer's Flower
+(Desktop, Console and Mobile versions)
+Glow Tulip
+(Desktop, Console and Mobile versions)
+Lightning Carrot
+(Desktop, Console and Mobile versions)
+Lizard Egg
+Magical Pumpkin Seed
+Monster Meat
+(Desktop, Console and Mobile versions)
+Mud Bud
+(Desktop, Console and Mobile versions)
+Nectar
+Ogre's Club
+(Desktop, Console and Mobile versions)
+Ornate Shadow Key
+(Desktop, Console and Mobile versions)
+Pair of Eyeballs
+(Desktop, Console and Mobile versions)
+Parrot Cracker
+Piece of Moon Squid
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Pork of the Sea
+(Desktop, Console and Mobile versions)
+Possessed Skull
+(Desktop, Console and Mobile versions)
+Puffer Shrimp
+(Desktop, Console and Mobile versions)
+Regal Delicacy
+(Desktop, Console and Mobile versions)
+Resplendent Dessert
+(Desktop, Console and Mobile versions)
+Robotic Skull
+(Desktop, Console and Mobile versions)
+Royal Delight
+(Desktop, Console and Mobile versions)
+Seaweed
+Seedling
+Shark Bait
+(Desktop, Console and Mobile versions)
+Shrub Star
+(Desktop, Console and Mobile versions)
+Slice of Hell Cake
+(Desktop, Console and Mobile versions)
+Sparkling Honey
+(Desktop, Console and Mobile versions)
+Spider Egg
+Spiffo Plush
+(Desktop, Console and Mobile versions)
+Stardrop
+(Desktop, Console and Mobile versions)
+Strange Glowing Mushroom
+Suspicious Grinning Eye
+(Desktop, Console and Mobile versions)
+Swarm Grenade
+(Desktop, Console and Mobile versions)
+Tablet Fragment
+(Desktop, Console and Mobile versions)
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Tiki Totem
+Toy Sled
+Unlucky Yarn
+Writhing Remains
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+Brain
+(Old-gen console and 3DS versions)
+Broken Heart
+(3DS version)
+Beeswax
+(Old-gen console and 3DS versions)
+Cabbage
+(Old-gen console and 3DS versions)
+Golden Seaweed
+Holiday Bauble
+(3DS version)
+Old Walking Stick
+(3DS version)
+Petri Dish
+(Old-gen console and 3DS versions)
+Pot o' Gold
+(3DS version)
+Shiny Black Slab
+Suspicious Looking Apple
+(3DS version)
+Turkey feather
+(3DS version)
+Vial of Blood
+(Old-gen console and 3DS versions)
+Wolf Fang
+(Old-gen console and 3DS versions)
+Mounts
+Amulet of the Night
+(Desktop, Console and Mobile versions)
+Ancient Horn
+(Desktop, Console and Mobile versions)
+Black Studded Saddle
+(Desktop, Console and Mobile versions)
+Blessed Apple
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+(Desktop, Console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cosmic Car Key
+(Desktop, Console and Mobile versions)
+Cursed Piper Flute
+(Desktop, Console and Mobile versions)
+Dark Mage's Tome
+(Desktop, Console and Mobile versions)
+Drill Containment Unit
+(Desktop, Console and Mobile versions)
+Dusty Rawhide Saddle
+(Desktop, Console and Mobile versions)
+Enchanted Pixie Dust
+(Desktop, Console and Mobile versions)
+Fuzzy Carrot
+(Desktop, Console, Old-gen console and Mobile versions)
+Gelatinous Pillion
+(Desktop, Console and Mobile versions)
+Goat Skull
+(Desktop, Console and Mobile versions)
+Golf Cart Keys
+(Desktop, Console and Mobile versions)
+Hardy Saddle
+(Desktop, Console, Old-gen console and Mobile versions)
+Hexxed Branch
+(Desktop, Console and Mobile versions)
+Honeyed Goggles
+(Desktop, Console, Old-gen console and Mobile versions)
+Lilith's Necklace
+(Desktop, Console and Mobile versions)
+Mollusk Whistle
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Reindeer Bells
+Roller Skates
+(Desktop, Console and Mobile versions)
+Royal Gilded Saddle
+(Desktop, Console and Mobile versions)
+Scaly Truffle
+(Desktop, Console, Old-gen console and Mobile versions)
+Shrimpy Truffle
+(Desktop, Console and Mobile versions)
+Slasher's Mysterious Skull
+(Desktop, Console and Mobile versions)
+Slimy Saddle
+(Desktop, Console, Old-gen console and Mobile versions)
+Superheated Blood
+(Desktop, Console and Mobile versions)
+The Black Spot
+(Desktop, Console and Mobile versions)
+Toy Tank
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minecarts
+Wooden
+(Desktop, Console and Mobile versions)
+Minecart
+Mechanical
+(Desktop, Console and Mobile versions)
+Desert
+(Desktop, Console and Mobile versions)
+Minecarp
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console and Mobile versions)
+Sunflower
+(Desktop, Console and Mobile versions)
+Demonic Hellcart
+(Desktop, Console and Mobile versions)
+Shroom
+(Desktop, Console and Mobile versions)
+Amethyst
+(Desktop, Console and Mobile versions)
+Topaz
+(Desktop, Console and Mobile versions)
+Sapphire
+(Desktop, Console and Mobile versions)
+Emerald
+(Desktop, Console and Mobile versions)
+Ruby
+(Desktop, Console and Mobile versions)
+Diamond
+(Desktop, Console and Mobile versions)
+Amber
+(Desktop, Console and Mobile versions)
+Beetle
+(Desktop, Console and Mobile versions)
+Meowmere
+(Desktop, Console and Mobile versions)
+Party Wagon
+(Desktop, Console and Mobile versions)
+The Dutchman
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Coffin
+(Desktop, Console and Mobile versions)
+Digging Molecart
+(Desktop, Console and Mobile versions)
+Fart Kart
+(Desktop, Console and Mobile versions)
+Terra Fart Kart
+(Desktop, Console and Mobile versions)
+Light Pets
+Shadow Orb
+Crimson Heart
+(Desktop, Console and Mobile versions)
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Fairy Bell
+Creeper Egg
+(Desktop, Console and Mobile versions)
+Guardian Golem
+(Desktop, Console and Mobile versions)
+Jewel of Light
+(Desktop, Console and Mobile versions)
+Pumpkin Scented Candle
+(Desktop, Console and Mobile versions)
+Wisp in a Bottle
+Suspicious Looking Tentacle
+(Desktop, Console and Mobile versions)
+Portable storage
+Money Trough
+(Desktop, Console and Mobile versions)
+Void Bag
+(Desktop, Console and Mobile versions)
+Other Tools
+Exploration
+Binoculars
+Breathing Reed
+Magic Mirror
+Ice Mirror
+(Desktop, Console and Mobile versions)
+Cell Phone
+(Desktop, Console and Mobile versions)
+Shellphone
+(Desktop, Console and Mobile versions)
+Trident
+Portal Gun
+(Desktop, Console and Mobile versions)
+Rod of Discord
+Rod of Harmony
+(Desktop, Console and Mobile versions)
+Umbrella
+Tragic Umbrella
+(Desktop, Console and Mobile versions)
+Magic Conch
+(Desktop, Console and Mobile versions)
+Demon Conch
+(Desktop, Console and Mobile versions)
+Terrain affecting
+Wands
+Dirt Rod
+Sandcastle Bucket
+(Desktop, Console and Mobile versions)
+Staff of Regrowth
+Axe of Regrowth
+(Desktop, Console and Mobile versions)
+Clentaminator
+Terraformer
+(Desktop, Console and Mobile versions)
+Lawn Mower
+(Desktop, Console and Mobile versions)
+Rubblemaker
+(Desktop, Console and Mobile versions)
+Mitey-Titey
+(Desktop, Console and Mobile versions)
+Portable Kiln
+(Desktop, Console and Mobile versions)
+Wiring
+Wrench
+Blue
+Green
+Yellow
+(Desktop, Console and Mobile versions)
+Multicolor
+(Desktop, Console and Mobile versions)
+Wire Cutter
+The Grand Design
+(Desktop, Console and Mobile versions)
+Actuation Rod
+(Desktop, Console and Mobile versions)
+Painting
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintbrush
+Spectre
+Paint Roller
+Spectre
+Paint Scraper
+Spectre
+Other
+Bucket
+Bottomless Buckets
+(Desktop, Console and Mobile versions)
+Sponges
+(Desktop, Console and Mobile versions)
+Dirt Bomb
+(Desktop, Console and Mobile versions)
+Sticky
+(Desktop, Console and Mobile versions)
+Dry Bomb
+(Desktop, Console and Mobile versions)
+Honey
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Wet
+(Desktop, Console and Mobile versions)
+Freeze Bomb
+(Desktop, Console and Mobile versions)
+Bug Net
+Lavaproof
+(Desktop, Console and Mobile versions)
+Golden
+(Desktop, Console and Mobile versions)
+Sickle
+Bubble Wand
+Fishing poles
+Golf Clubs
+(Desktop, Console and Mobile versions)
+Golf Whistle
+(Desktop, Console and Mobile versions)
+Snake Charmer's Flute
+(Desktop, Console and Mobile versions)
+Rain Song
+(Desktop, Console and Mobile versions)
+Ivy
+(Desktop, Console and Mobile versions)
+Encumbering Stone
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Lucky Clover
+(Desktop, Console and Mobile versions)
+Wilted
+(Desktop, Console and Mobile versions)
+Raven Feather
+(Desktop, Console and Mobile versions)
+Guide to Critter Companionship
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Guide to Environmental Preservation
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Guide to Peaceful Coexistence
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Scrying Orb
+(Desktop, Console and Mobile versions)
+Shimmer Gun
+(Desktop, Console and Mobile versions)

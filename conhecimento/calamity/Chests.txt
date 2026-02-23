@@ -1,0 +1,796 @@
+Chests
+Statistics
+Type
+Furniture
+–
+Storage
+Placeable
+Dimensions
+2 wide × 2 high
+Use time
+15
+Average
+Map color
+Varies ●
+Rarity
+Varies
+Tile value
+500
+Sell
+No value
+Research
+1 required
+Placed Chests
+Chests
+are
+furniture
+items that are used to store items. The Calamity Mod currently adds 21 types of chests, most of which correspond to their
+specific set of furniture
+. Various chests such as
+Ancient Treasure Chests
+and
+Security Chests
+are generated within the world.
+Contents
+1
+Natural Chests
+2
+Crafted Chests
+3
+Trivia
+4
+History
+Natural Chests
+[
+edit
+]
+Chest
+Found In
+Notes
+Ancient Treasure Chest
+Abyss
+Skeletron
+must be defeated before opening.
+Ashen Chest
+Brimstone Crag
+Found in the Brimstone Crag unlocked.
+Astral Chest
+Dungeon
+Astrum Aureus
+must be defeated before opening.
+Rusty Chest
+Sulphurous Sea
+Found in the Sulphurous Sea unlocked.
+Security Chest
+Arsenal Lab
+Guarded by
+Lab Turrets
+.
+Crafted Chests
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Sacrilegious Chest
+Occult Brick
+(8)
+Any Iron Bar
+(2)
+Altar of the Accursed
+Ashen Chest
+Smooth Brimstone Slag
+(8)
+Any Iron Bar
+(2)
+Ashen Altar
+Cosmilite Chest
+Cosmilite Brick
+(8)
+Any Iron Bar
+(2)
+Cosmic Anvil
+Exo Chest
+Exo Plating
+(8)
+Any Iron Bar
+(2)
+Draedon's Forge
+Silva Chest
+Silva Crystal
+(8)
+Any Iron Bar
+(2)
+Glass Kiln
+Anodized Wulfrum Chest
+Rounded Anodized Wulfrum Panels
+(8)
+Any Iron Bar
+(2)
+Heavy Work Bench
+Aged Security Chest
+Rusted Plating
+(8)
+Any Iron Bar
+(2)
+Iron Anvil
+or
+Lead Anvil
+Rusty Chest
+Hardened Sulphurous Sandstone
+(8)
+Any Iron Bar
+(2)
+Security Chest
+Laboratory Plating
+(8)
+Any Iron Bar
+(2)
+Botanic Chest
+Uelibloom Brick
+(8)
+Any Iron Bar
+(2)
+Living Loom
+Plagued Chest
+Plagued Containment Brick
+(8)
+Any Iron Bar
+(2)
+Plague Infuser
+Profaned Chest
+Profaned Rock
+(8)
+Any Iron Bar
+(2)
+Profaned Crucible
+Statigel Chest
+Statigel Block
+(8)
+Any Iron Bar
+(2)
+Solidifier
+Abyss Chest
+Smooth Abyss Gravel
+(8)
+Any Iron Bar
+(2)
+Void Condenser
+Stratus Chest
+Stratus Brick
+(8)
+Any Iron Bar
+(2)
+Void Chest
+Smooth Voidstone
+(8)
+Any Iron Bar
+(2)
+Acidwood Chest
+Acidwood
+(8)
+Any Iron Bar
+(2)
+Work Bench
+Ancient Navystone Chest
+Ancient Smooth Navystone
+(8)
+Any Iron Bar
+(2)
+Driftwood Chest
+Driftwood
+(8)
+Any Iron Bar
+(2)
+Marnite Chest
+Polished Marnite Block
+(4)
+Any Iron Bar
+(2)
+Monolith Chest
+Astral Monolith
+(8)
+Any Iron Bar
+(2)
+Navystone Chest
+Smooth Navystone
+(8)
+Any Iron Bar
+(2)
+Otherworldly Chest
+Otherworldly Stone
+(8)
+Any Iron Bar
+(2)
+total: 23 row(s)
+Trivia
+[
+edit
+]
+The Sacrilegious Chest's top will glow and shake depending on the amount of its slots it has filled.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Introduced Anodized Wulfrum Chest, Driftwood Chest, Marnite Chest, and Navystone Chest.
+Renamed Eutrophic Chest to Ancient Navystone Chest.
+Ancient Navystone Chest now uses Ancient Smooth Navystone in its recipe instead of Navystone, and now requires a Work Bench to craft instead of a Eutrophic Shelf.
+Botanic Chest now requires a Living Loom to craft instead of a Botanic Planter.
+Monolith Chest now requires a Work Bench to craft instead of a Monolith Amalgam.
+Otherworldly Chest now requires a Work Bench to craft instead of an Ancient Manipulator.
+Silva Chest now requires a Glass Kiln to craft instead of a Silva Basin.
+Statigel Chest now requires a Solidifier to craft instead of a Static Refiner.
+Stratus Chest now requires a Void Condenser to craft instead of an Ancient Manipulator.
+Aged Security Chest and Security Chest now use the
+rarity instead of
+.
+Decreased Aged Security Chest and Security Chest's use time from 14 to 10.
+Fixed Exo Chest missing a row of pixels on its sprite.
+Fixed Exo Chest and Monolith Chest's glowmasks not updating based on the chest's animation.
+Fixed Exo Chest, Monolith Chest, and Sacrilegious Chest still drawing glowmasks while invisible through Echo Coating.
+Fixed a row of pixels on Security Chest's placed sprite not appearing.
+2.0.3.007
+: Fixed improper sprite cropping on Eutrophic Chest, Monolith Chest, Otherworldly Chest, and Silva Chest.
+2.0.3.005
+:
+Aged Security Chest now uses 8 Rusted Plating in its recipe instead of 10 Rusted Plating, 4 Dubious Plating, and 4 Mysterious Circuitry.
+Eutrophic Chest now uses 2 Any Iron Bars in its recipe instead of 1 Prism Shard.
+Otherworldly Chest now uses 2 Any Iron Bars in its recipe instead of 2 Cosmilite Bricks.
+Plagued Chest no longer use 2 Plague Cell Canisters in its recipe.
+Silva Chest now uses 2 Any Iron Bars instead of 1 Any Gold Bar.
+Fixed Acidwood Chest, Exo Chest, Monolith Chest, and Otherworldly Chest's item names being overridden in Journey Mode's research tab.
+2.0.3.002
+: Exo Chest and Sacrilegious Chest now use the
+rarity.
+2.0.1.002
+: Introduced Sacrilegious Chest.
+1.5.1.001
+: Introduced Acidwood Chest and Exo Chest.
+1.5.0.001
+:
+Aged Security Chest now uses 10 Rusted Plating and 2 Iron or Lead Bars in its recipe instead of 4 Iron or Lead Bars.
+Otherworldly Chest now requires an Ancient Manipulator to craft instead of a Draedon's Forge.
+Cosmilite Chest now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Resprited Statigel Chest, Stratus Chest, and Void Chest. Previous sprites were
+Fixed a rare bug where hovering over a Calamity Chest via the map would cause a game crash.
+1.4.5.003
+:
+Aged Security Chest now use the
+rarity.
+Fixed Cosmilite Chest sinking into the floor when opening it.
+1.4.5.001
+:
+Introduced Aged Security Chest.
+Renamed "Plagued Plate Chest" to "Plagued Chest".
+1.4.3.002
+: Fixed Profaned Chest playing its animation in reverse.
+1.4.3.001
+: Introduced Monolith Chest.
+1.4.2.106
+: Resprited Profaned Chest. Previous sprite was
+1.4.2.004
+: Fixed an oversight where Silva Chest could only be crafted with Gold Bars and not Platinum Bars.
+1.4.2.003
+:
+Introduced Botanic, Eutrophic, Otherworldly, Plagued Plate, Silva, and Stratus Chests.
+Changed the offset for the Cosmilite Chest.
+1.4.1.002
+: Resprited Cosmilite Chest. Previous sprite was
+1.3.4.101
+:
+Introduced Cosmilite, Profaned, Statigel, and Void Chests.
+Abyss Chest changes:
+Now uses 2 Iron or Lead Bars and 8 Smooth Abyss Gravel in its recipe instead of 2 Depth Cells, 8 Spooky Wood, and 2 Tenebris, and now requires a Void Condenser to craft instead of a Work Bench.
+Decreased sell value from
+50
+to
+5
+.
+Changed how the chest shines when placed.
+Changed map color from (
+#000046 ●
+) to (
+#C8C8C8 ●
+).
+Name now displays as "Abyss Chest" on the map instead of "Sunken Chest".
+Resprited. Previous sprite was
+1.3.0.001
+: Introduced Abyss Chest.
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

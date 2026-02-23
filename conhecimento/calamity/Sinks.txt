@@ -1,0 +1,739 @@
+Sinks
+Statistics
+Type
+Furniture
+–
+Crafting station
+Placeable
+Dimensions
+2 wide × 2 high
+Use time
+15
+Average
+Rarity
+Sell
+60
+Research
+1 required
+Placed Sinks
+Sinks
+are
+furniture
+items that also function as minor
+crafting stations
+. The Calamity Mod currently adds eighteen types of sinks to the game, each corresponding to specific
+sets of furniture
+.
+Contents
+1
+Crafting
+1.1
+Recipes
+2
+Notes
+3
+History
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Sacrilegious Sink
+Occult Brick
+(6)
+Water Bucket
+Honey Bucket
+Lava Bucket
+Altar of the Accursed
+Ancient Sink
+Brimstone Slag
+(6)
+Lava Bucket
+Ashen Altar
+Ashen Sink
+Smooth Brimstone Slag
+(6)
+Lava Bucket
+Cosmilite Sink
+Cosmilite Brick
+(6)
+Water Bucket
+Cosmic Anvil
+Exo Sink
+Exo Plating
+(6)
+Water Bucket
+Honey Bucket
+Lava Bucket
+Draedon's Forge
+Silva Sink
+Silva Crystal
+(6)
+Water Bucket
+Glass Kiln
+Anodized Wulfrum Sink
+Rounded Anodized Wulfrum Panels
+(6)
+Water Bucket
+Heavy Work Bench
+Wulfrum Sink
+Wulfrum Plating
+(6)
+Water Bucket
+Botanic Sink
+Uelibloom Brick
+(6)
+Honey Bucket
+Living Loom
+Plagued Sink
+Plagued Containment Brick
+(6)
+Water Bucket
+Plague Infuser
+Profaned Sink
+Profaned Rock
+(6)
+Lava Bucket
+Profaned Crucible
+Statigel Sink
+Statigel Block
+(6)
+Water Bucket
+Solidifier
+Abyss Sink
+Smooth Abyss Gravel
+(6)
+Water Bucket
+Void Condenser
+Stratus Sink
+Stratus Brick
+(6)
+Water Bucket
+Void Sink
+Smooth Voidstone
+(6)
+Water Bucket
+Acidwood Sink
+Acidwood
+(6)
+Water Bucket
+Work Bench
+Ancient Navystone Sink
+Ancient Smooth Navystone
+(6)
+Water Bucket
+Driftwood Sink
+Driftwood
+(6)
+Water Bucket
+Marnite Sink
+Polished Marnite Block
+(4)
+Water Bucket
+Monolith Sink
+Astral Monolith
+(6)
+Water Bucket
+Navystone Sink
+Smooth Navystone
+(6)
+Water Bucket
+Otherworldly Sink
+Otherworldly Stone
+(6)
+Water Bucket
+total: 22 row(s)
+Notes
+[
+edit
+]
+Ashen, Ancient and Profaned Sinks count as sources of
+lava
+; Botanic Sinks count as sources of
+honey
+; and Exo and Sacrilegious Sinks count as sources of
+water
+, lava and honey. The other sinks count as sources of water.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Introduced Anodized Wulfrum Sink, Driftwood Sink, Marnite Sink, and Navystone Sink.
+Renamed Eutrophic Sink to Ancient Navystone Sink.
+Ancient Sink now requires an Ashen Altar to craft instead of an Ancient Altar.
+Ancient Navystone Sink now uses Ancient Smooth Navystone in its recipe instead of Navystone, and now requires a Work Bench to craft instead of a Eutrophic Shelf.
+Botanic Sink now requires a Living Loom to craft instead of a Botanic Planter.
+Monolith Sink now requires a Work Bench to craft instead of a Monolith Amalgam.
+Otherworldly Sink now requires a Work Bench to craft instead of an Ancient Manipulator.
+Silva Sink now requires a Glass Kiln to craft instead of a Silva Basin.
+Statigel Sink now requires a Solidifier to craft instead of a Static Refiner.
+Stratus Sink now requires a Void Condenser to craft instead of an Ancient Manipulator.
+Wulfrum Sink now requires a Heavy Work Bench to craft instead of a Wulfrum Labstation.
+All Sinks now have a sell price of
+60
+.
+Fixed Exo Sink, Monolith Sink, and Wulfrum Sink still drawing glowmasks while invisible through Echo Coating.
+2.0.4.002
+:
+Fixed Ancient Sink, Ashen Sink, and Profaned Sink counting as a honey source instead of a lava source.
+Fixed Botanic Sink counting as a lava source instead of a honey source.
+2.0.3.007
+: Fixed improper sprite cropping on Ancient Sink, Ashen Sink, Botanic Sink, Otherworldly Sink, and Silva Sink.
+2.0.3.005
+:
+Plagued Sink no longer uses 2 Plague Cell Canisters in its recipe.
+Fixed Acidwood Sink, Exo Sink, Monolith Sink, and Otherworldly Sink's item names being overridden in Journey Mode's research tab.
+2.0.3.002
+: Ancient Sink, Ashen Sink, Exo Sink, and Sacrilegious Sink now use the
+rarity.
+2.0.2.002
+:
+Wulfrum Sink now uses 6 Wulfrum Plating and 1 Water Bucket in its recipe instead of 10 Wulfrum Metal Scraps.
+Changed the map icon color of Wulfrum Sink from
+#475F72 ●
+to
+#649964 ●
+.
+2.0.2.001
+: Introduced Wulfrum Sink.
+2.0.1.002
+: Introduced Sacrilegious Sink.
+1.5.1.001
+:
+Introduced Acidwood Sink and Exo Sink.
+All Calamity Sinks now share the same minimap icon names instead of being identical to their item names.
+1.5.0.001
+:
+Otherworldly Sink now requires an Ancient Manipulator to craft instead of a Draedon's Forge.
+Cosmilite Sink now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Resprited Statigel Sink, Stratus Sink, and Void Sink. Previous sprites were
+1.4.5.001
+: Renamed "Plagued Plate Sink" to "Plagued Sink".
+1.4.3.002
+:
+Ancient Sink, Ashen Sink, and Profaned Sink now count as a Lava source for crafting.
+Botanic Sink now counts as a Honey source for crafting.
+Fixed a sheeting error on Profaned Sink.
+1.4.3.001
+: Introduced Monolith Sink.
+1.4.2.106
+: Resprited Profaned Sink. Previous sprite was
+1.4.2.003
+:
+Introduced Botanic, Eutrophic, Otherworldly, Plagued Plate, Silva, and Stratus Sinks.
+Ancient Sink, Ashen Sink, and Profaned Sink's tooltips now state that they count as Lava sources for crafting.
+Profaned Sink now uses a Lava Bucket in its recipe instead of a Water Bucket.
+Fixed Calamity sinks not counting as sinks.
+1.4.1.002
+:
+Ancient and Ashen Sinks now use the
+rarity instead of
+.
+Ancient Sink can no longer be crafted with Ashen Sink and Essences of Chaos at an Ashen Altar.
+Ashen Sink can no longer be crafted with Ancient Sink and Unholy Cores at an Ancient Altar.
+Resprited Cosmilite Sink. Previous sprite was
+1.3.4.101
+: Introduced Abyss, Ancient, Ashen, Cosmilite, Profaned, Statigel, and Void Sinks.
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

@@ -1,0 +1,112 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Mole people
+Seed Information
+Code
+mole people
+Description
+The outside is so overrated... (World has no surface layer)
+Type
+Secret world seed
+Internal Name:  noSurface
+Mole people
+is a
+secret world seed
+. It has the following effects:
+The entire world is
+Underground
+.
+There is no surface layer at all.
+Meteorites spawn naturally in the outer parts of the world.
+Mana Crystals spawn naturally similar to
+Life Crystals
+.
+The player spawns in a random place in the world.
+The spawn location will never intersect the
+Dungeon
+, and is determined in a similar way to the
+Teleportation Potion
+.
+[
+1
+]
+Torches are generated in caverns around the player's spawn.
+Spawn
+Map view of a
+small
+Mole people world.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+RandomizeWorldSpawn()
+in
+Terraria.WorldGen.cs
+. Utilizes
+Terraria.Utils.CheckForGoodTeleportationSpot()
+with a long list of tiles to avoid. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Secret world seeds
+World paint
+Invisible plane
+Monochrome
+Negative infinity
+X-ray vision
+World generation
+Jagged rocks
+Mole people
+Planetoids
+Such great heights
+Waterpark
+Biome generation
+Arachnophobia
+Does that sparkle
+Fish Mox
+Purify this
+Sandy britches
+Toadstool
+Winter is coming
+Structure generation
+Abandoned manors
+Beam me up
+More traps please
+Pumpkin season
+Rainbow road
+Save the rainforest
+The Care Bears Movie
+Truck stop
+We don't even test for that
+Passive effects
+Bring a towel
+Hocus pocus
+Jingle all the way
+Spawn points
+How did I get here
+Royale with cheese
+Other seeds
+Dual Dungeons
+I am error
+Night of the Living Dead
+Too easy
+Vampirism

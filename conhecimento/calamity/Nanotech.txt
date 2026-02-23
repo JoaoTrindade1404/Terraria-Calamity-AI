@@ -1,0 +1,748 @@
+Nanotech
+Statistics
+Type
+Accessory
+Tooltip
+Rogue projectiles create nanoblades as they travel
+Stealth strikes summon nanobeams and sparks on enemy hits
+Stealth strikes have +15 armor penetration, deal 5% more damage, and heal for 2 HP
+15% increased rogue damage and 15% increased rogue velocity
+Stealth strikes grant 10% critical strike chance to non-stealth strikes for 5 seconds
+Rarity
+Sell
+40
+Research
+1 required
+Projectile created
+Nanoblade
+Sounds
+Stealth Strike Hit
+The
+Nanotech
+is a craftable post-
+Moon Lord
+rogue
+accessory
+that is a combination of the
+Rogue Emblem
+,
+Raider's Talisman
+,
+Moonstone Crown
+, and
+Electrician's Glove
+. It grants the following effects while equipped:
++15% rogue damage
++15% rogue projectile velocity
+Every 0.5 seconds, rogue projectiles release a homing nanoblade that deals 60 damage. Up to a maximum of five blades can exist at once.
+Performing a
+stealth strike
+releases three nano flares onto the hit target, dealing 110 damage each.
+This effect only triggers for the first three enemies hit and has a cooldown of one second.
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Notes
+3
+History
+Crafting
+[
+edit
+]
+For a full crafting tree, see
+here
+.
+Recipe
+[
+edit
+]
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Rogue Emblem
+1
+Moonstone Crown
+1
+Electrician's Glove
+1
+Ascendant Spirit Essence
+4
+Result
+Nanotech
+1
+Notes
+[
+edit
+]
+Effect can only occur when striking an enemy that has a damage stat of 5 or higher, that are not spawned from
+statues
+.
+The projectiles created by weapons like the
+Scarlet Devil
+and
+Gacruxian Mollusk
+also release nanoblades.
+This accessory can be considered the counterpart to the
+Eclipse Mirror
+, as that focuses more on the stealth aspect of the rogue class, whereas this accessory focuses more on the damage aspect.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed nano flare base damage from 120 to 110, and nano flares no longer explode for additional damage.
+No longer uses Raider's Talisman, 8 Luminite Bars, or 4 Galactica Singularities in its recipe.
+2.0.4.001
+:
+Nanoblades now home towards the closest enemy instead of the earliest enemy in the NPC array.
+Increased sell price from
+28
+to
+40
+.
+2.0.3.005
+:
+Nerfed nano flare damage from 125 to 120.
+Now procs stealth strike projectile effects on the first 3 hits of a projectile instead of the first 5.
+2.0.3.003
+: Buff nano flare damage from 120 to 125.
+2.0.1.003
+:
+Added new stealth strike sounds.
+Buffed stealth strike heal from 1 to 2.
+Nerfed stealth strike armor penetration boost from 20 to 15.
+2.0.1.002
+:
+Now increases non-stealth strike rogue critical strike chance by 12% after performing a stealth strike which decays over 5 seconds, instead of gradually increasing rogue damage after landing critical strikes which lasts until death.
+Fixed it applying armor penetration improperly.
+1.5.1.001
+: Projectile rain effect no longer stacks with Feather Crown or Moonstone Crown.
+1.5.0.001
+:
+Buffed rogue damage boost from 12% to 15%.
+Now rains 3 nano flares on stealth strikes instead of 6, and they now have a 1 second cooldown.
+Nano flares now deal rogue damage and have a base damage of 120.
+Now uses 4 Galactica Singularities and 8 Luminite Bars in its recipe, and now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Resprited. Previous sprite was
+Fixed an issue with it incorrectly displaying crit levels.
+1.4.5.003
+:
+Buffed the maximum rogue damage boost from 10% to 15%.
+Nanoblades now have a soft damage cap of 150.
+Frequency of nanoblades can no longer be influenced.
+No longer makes rogue attacks have a chance to instantly kill enemies.
+1.4.5.002
+: Now uses 4 Ascendant Spirit Essences in its recipe instead of 20 Nightmare Fuel, 20 Endothermic Energy, and 20 Phantoplasm.
+1.4.3.002
+:
+Buffed rogue damage boost from 5% to 12%.
+No longer increases rogue critical strike chance by 5%.
+Now uses the
+rarity instead of
+.
+1.4.3.001
+:
+Nerfed rogue damage boost from 10% to 5%. Nerfed the maximum damage stack boost from 25% to 10%, stealth strike armor penetration boost from 30 to 20, and stealth strike damage from 10% to 5%.
+Nerfed nanoblade projectile cap from 30 to 25 and damage from 15% to 10%.
+Added a cooldown of 0.5 seconds for the damage stacking effect.
+Now causes stealth strikes to spawn 6 nano flares which deal 1000 damage added by 5% of the initial projectile's damage, which is now independent from Moonstone Crown's effect.
+1.4.2.109
+: Can no longer affect projectiles fired from Town NPCs.
+1.4.2.108
+: Tooltip will now list the player's current stacked crit boost.
+1.4.2.107
+: Tooltip now mentions that it inherits Moonstone Crown's effects.
+1.4.2.106
+: Now uses Moonstone Crown in its recipe, and inherits its effects.
+1.4.2.105
+: Resprited it and nanoblades. Previous sprites were
+1.4.2.102
+:
+Nerfed rogue damage boost from 15% to 10%, and rogue critical strike chance boost from 10% to 5%.
+Now uses Raider's Talisman and Rogue Emblem in its recipe and inherits their effects.
+1.4.2.101
+: Decreased the damage of failed instakills from 5x to 3x.
+1.4.2.001
+:
+Buffed rogue critical strike chance boost from 5% to 10%.
+Nanoblades are now spawned every 0.5 seconds instead of 1.5.
+Nanoblades now deal 15% projectile damage instead of 33%.
+No longer boosts defense and damage reduction while a rogue weapon is held.
+1.4.1.001
+:
+Updated tooltip to reflect throwing being reworked into rogue.
+Buffed rogue damage and velocity boosts from 10% to 15%, nerfed rogue critical strike chance boost from 10% to 5%, and Nanoblades now deal 33% projectile damage instead of 100%.
+1.4.0.001
+:
+Nerfed throwing damage, velocity, and critical strike chance boosts from 15% to 10%.
+Nerfed the homing of homing blades.
+1.3.2.001
+: Nerfed defense boost from 30 to 15.
+1.3.0.001
+:
+Moved the mention of throwing critical strike chance boost on its tooltip to a new line.
+Nerfed throwing damage and velocity boosts from 20% to 15%.
+1.2.4.001
+: Nanoblades are no longer affected by gravity and can home in on enemies.
+1.2.3.001
+: Fixed it being blocked from instakilling Bumblebirb's clones instead of Yharon's Bumblebirbs.
+1.2.0.001
+: Resprited. Previous sprite was
+1.1.7.971
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

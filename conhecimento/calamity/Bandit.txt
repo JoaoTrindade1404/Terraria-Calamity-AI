@@ -1,0 +1,970 @@
+Bandit
+Map icon
+Statistics
+Type
+NPC
+Environment
+Valid house
+Max Life
+250
+Defense
+15
+KB
+Resist
+50%
+Sounds
+Hurt
+Killed
+The
+Bandit
+is an
+NPC
+vendor that provides a plethora of
+weapons
+and
+accessories
+that tailor to the
+Rogue
+class.
+The Bandit will move into an available NPC house if the following conditions have been met:
+There is an empty
+house
+.
+Skeletron
+has been defeated.
+The player has at least
+1
+in their inventory or personal storage items (such as the Piggy Bank). (This condition will not be required if the Bandit has moved in before on that world)
+When threatened by
+enemies
+, they will defend themselves with the
+Cinquedea
+.
+Contents
+1
+Items sold
+1.1
+Inventory
+2
+Refund
+3
+Living preferences
+4
+Names
+5
+Quotes
+5.1
+Interaction Quotes
+5.2
+Happiness Quotes
+6
+Notes
+7
+Trivia
+8
+History
+Items sold
+[
+edit
+]
+Inventory
+Item
+Cost
+Availability
+Cinquedea
+10
+Always available.
+Glaive
+10
+Always available.
+Old Die
+20
+Always available.
+Tiger Climbing Gear
+5
+Always available.
+Slick Cane
+35
+Always available.
+Thief's Dime
+1
+After the
+Pirate Invasion
+has been defeated.
+Momentum Capacitor
+50
+After all three Mechanical Bosses have been defeated.
+Deep Wounder
+45
+After
+Calamitas Clone
+has been defeated.
+Glove of Precision
+45
+After Plantera has been defeated.
+Glove of Recklessness
+45
+After Plantera has been defeated.
+Ethereal Extorter
+1
+After the
+Golem
+has been defeated.
+Celestial Reaper
+3
+After the
+Moon Lord
+has been defeated.
+Venerated Locket
+10
+After
+The Devourer of Gods
+has been defeated.
+Dragon Scales
+15
+After defeating
+Yharon, Dragon of Rebirth
+.
+Bear's Eye
+5
+Always available.
+Any Pylon
+10
+When in a specific
+biome
+and is
+happy
+enough.
+Refund
+[
+edit
+]
+When the player selects the Bandit's "Refund" option after
+reforging
+at the
+Goblin Tinkerer
+any number of times, the Bandit will return 1/5 of the money spent on those reforges. The Bandit can only return the money spent on reforges, and only in that world. The Bandit has three unique quotes when using this option.
+When refunding:
+"Want in on a little secret? Since [Name of Goblin Tinkerer] always gets so much cash from you, I've been stealing some of it as we go. I need you to keep quiet about it, so here."
+"Hey, if government officials can get tax, why can't I? The heck do you mean that these two things are nothing alike?"
+If no refund is available:
+"Sorry, I got nothing. Perhaps you could reforge something and come back later..."
+Living preferences
+[
+edit
+]
+Happiness Level
+Biome
+Neighbor
+Love
+n/a
+n/a
+Like
+Desert
+Goblin Tinkerer
+Dislike
+Jungle
+Dryad
+Hate
+n/a
+n/a
+Names
+[
+edit
+]
+The Bandit may have any of the following names:
+Altarca
+Amber
+Anne
+Bonnie
+Calder
+Diane
+Freakish
+Goose
+Hearn
+Hunter Jinx
+Indiana
+Ishmael
+Jackie
+Jade
+Jessica
+Jessie
+Kate
+Laura
+Maribel
+Marisa
+Mie
+Penelope
+Rowan
+Sarah
+Valerie
+Xplizzy
+Quotes
+[
+edit
+]
+Interaction Quotes
+[
+edit
+]
+Anytime:
+"Anything is a weapon if you throw it hard enough."
+"That's your chucking arm? You need to work out more."
+"Listen here. It's all in the wrist, the wrist! Oh, forget it."
+"Eh you know how it goes; steal from the rich, give to the poor, but I do take a cut of the profit."
+"Snakes! Why does it always have to be snakes!"
+"It's super nice you know, to just have everything you want. Some people never got that luxury."
+"It's not stealing! I'm just borrowing it until I die!"
+During
+night
+:
+"Hm, the stars are too bright tonight. Makes sneaking around a little more difficult."
+"You think those stars that fall occasionally would make good throwing weapons?"
+During a
+Blood Moon
+:
+"Oy, watch where you're going or I might just use you for dart practice."
+"Bet you'd look good as a pincushion, amiright?"
+"Zombies don't dodge very well. Maybe you'll do a bit better."
+"Hey, careful over there. I've rigged the place. One wrong step and you're going to get a knife in your forehead."
+During a
+Party
+:
+"Where is my party hat? Well, I stole it of course."
+If the Bandit's name is Laura:
+"The nice thing about maps is that I can track anything that has fallen."
+If the Bandit's name is Penelope:
+"Imagine how fast you could throw if you just had more hands."
+If the Bandit's name is Rowan:
+"Usually I only think of animals as food or target practice, but dragons are an exception."
+If the Bandit's name is Valerie:
+"I also take food for currency."
+While in the
+Jungle
+:
+"I'd rather not be here. This place has bad vibes, y'know? It brings back some unpleasant memories."
+If the Player has the
+Bone Glove
+in their inventory:
+"Wouldn't be the first time I used remains as weapons."
+If the world is in
+Hardmode
+:
+"All sorts of new weapons to be found and looted. Get to that, and I'll share some of my collection too!"
+"There's so much scrap around this land with valuable parts to them. Makes you wonder who could afford to leave em all around."
+"Crypts, tombs, dungeons, those're all just treasure troves to me. The dead are dead, they've got nothing to do with it."
+If the
+Moon Lord
+has been defeated:
+"If you find anything cool, make sure to drop by and show it to me, I promise I'll keep my hands off it."
+"So many new things to steal, I can't think of where to start!"
+"If I end up angering some deities or whatever, would you mind taking the blame for me?"
+If the Player has the
+Valediction
+in their inventory:
+"Oh man, did you rip that off a shark!? Now that's a weapon!"
+If the
+Merchant
+is present:
+"Don't tell [Name of Merchant], but I took some of his stuff and replaced it with Angel Statues."
+If the
+Brimstone Witch
+is present:
+"Hey, hey, has Calamitas seriously moved in here with us? Why???"
+If both the
+Arms Dealer
+and
+Nurse
+are present:
+"Don't tell [Name of Nurse] that I was responsible for [Name of Arms Dealer]'s injuries."
+Happiness Quotes
+[
+edit
+]
+When homeless:
+"You have a place to bunk? Sleeping on the ground makes me stiff and sore."
+When far from home:
+"I need to get back to my secret cache! What if someone got their hands on it while I was away!?"
+When in a sparse area:
+"Less people makes getting away with certain things easier."
+When overcrowded:
+"I don't like this, too many possible eyewitnesses."
+"Being around this many people makes me think I'M going to be robbed."
+When in the Desert:
+"I know that a lot of wealthy traders come through the desert at times. Makes it a great spot to nick their goods."
+When in the Jungle:
+"Too stifling, too humid. I get sluggish in these conditions, no good."
+When in an Evil Biome or the Dungeon:
+"No one lives here, and why would they?! This place is a dump!"
+When near the Goblin Tinkerer:
+<Name of Goblin Tinkerer> the Goblin Tinkerer doesn't only keep spiky balls in his pockets, he keeps a ton of cash! He's too absentminded to notice that I'm stealing from him too! I like that a lot!"
+When near the Princess:
+"I couldn't bear to steal anything from <Name of Princess> the Princess, she's so cute!"
+When near the Dryad:
+"What a goody two shoes, <Name of Dryad> the Dryad is! I dislike her out of principle! ...And because she has almost no material goods."
+When Happiness is neutral:
+"It's been going well!"
+Notes
+[
+edit
+]
+The Bandit can teleport to both the
+King Statue
+and
+Queen Statue
+when either are activated.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Bandit:
+"The bandit may have a bad habit of looting battlefields and taking what isn't theirs, but their actions are mostly motivated by their hatred of the obscenely rich who haven't truly earned the wealth they possess. Their methods are somewhat shady, but can always be relied upon to get a job done."
+The Bandit is the only NPC added by Calamity with more than one possible name.
+They are also the only added NPC with the normal NPC health of 250.
+The Bandit is canonically non-binary, which is the reason why they are capable of teleporting to both the King Statue and Queen Statue.
+The Bandit's name
+Marisa
+is a reference to the character
+Marisa Kirisame
+from the
+Touhou Project
+series.
+Their quote "I'm just borrowing it until I die!" refers to Marisa's habit of stealing from youkai with the justification that her human lifespan is shorter than theirs.
+The Bandit's names
+Maribel
+and
+Hearn
+are references to the character
+Maribel Hearn
+from the same series.
+The Bandit's name
+Indiana
+, and their quote regarding snakes is a reference to the character
+Indiana Jones
+from the
+Indiana Jones
+franchise.
+The Bandit's name
+Rowan
+is related to developer Lord Metarex. It is a nod to his real name if he were a girl.
+The quote "Don't tell [Name of Merchant], but I took some of his stuff and replaced it with Angel Statues." is a continuing reference to the well-known Angel Statue being absolutely useless.
+The Merchant selling Angel Statues while the Bandit is present is also a reference to this line.
+The Bandit's name-specific quotes are references to members of the Calamity dev team and community.
+During a Party, the Bandit will not wear a hat.
+In the mod's source files, the Bandit is referred to as 'THIEF'.
+This is a reference to the game
+The Legend of Zelda: Link's Awakening
+, in which the player's name is permanently changed to 'THIEF' if they ever steal from a shop.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Added the name "Orion".
+Buffed attack cooldown from 180 to 90, and random extra cooldown from 60 to 15.
+Increased buy price for Cinquedea and Glaive from
+9
+to
+10
+, Slick Cane from
+25
+to
+35
+, and Celestial Reaper from
+2
+to
+3
+.
+Decreased buy price for Old Die from
+40
+to
+20
+, Momentum Capacitor from
+60
+to
+50
+, Glove of Precision and Glove of Recklessness from
+48
+to
+45
+, Venerated Locket from
+25
+to
+10
+, and Dragon Scales from
+40
+to
+15
+.
+No longer sells Invisibility Potion, Night Owl Potion, Kylie, or Monkey Darts.
+Now vulnerable to cold, sickness, and heat debuffs.
+2.0.6.1
+: Added the names "Ariallis" and "Shade".
+2.0.5
+:
+Added the name "Ishmael".
+Fixed Invisibility Potion and Night Owl Potion not being sold in the Don't dig up seed.
+2.0.4.006
+: Fixed their refunding system not functioning properly in multiplayer.
+2.0.4.003
+: Fixed them not turning rainbow while under the effects of Odd Mushroom.
+2.0.4.002
+: Now always sells Slick Cane instead of only selling it in Hardmode.
+2.0.4.001
+: Added the name "Jackie".
+2.0.3.008
+: Added the name "Altarca".
+2.0.3.007
+: Fixed their bestiary entry using the wrong apostrophe.
+2.0.2.001
+: Added the names "Goose" and "Hunter Jinx".
+2.0.1.003
+: No longer sells Gel Darts.
+2.0.1.002
+:
+Now attacks three times as fast.
+Bestiary icon is now animated during interaction.
+2.0.1.001
+:
+Added the name "Calder".
+Fixed the Shop Alert icon appearing on her for removed items.
+1.5.0.002
+: Added a missing comma to one of the dialogs.
+1.5.0.001
+:
+Added the name "Freakish".
+Rewrote dialogue:
+"You know what's really cool? Watching the glint of throwing stars as they reflect the moon." has been replaced with "Hm, the stars are too bright tonight. Makes sneaking around a little more difficult."
+"Eh you know how it goes; steal from the rich, give to the poor. Of course, for a price." has been replaced with "Eh you know how it goes; steal from the rich, give to the poor, but I do take a cut of the profit."
+"Argh snakes. For some reason it's always snakes." was replaced with "Snakes! Why does it always have to be snakes!"
+""Maybe I'm bitter. It's been a long time, so whatever. Just do a good job out there."" has been replaced with "It's super nice you know, to just have everything you want. Some people never got that luxury."
+"Wouldn't be the first time I used my friends' remains as weapons." has been replaced with "Wouldn't be the first time I used remains as weapons."
+"With all of this new stuff cropping up, looks like we got some easy loot and new items to craft up, eh? Well, YOU craft them, I'll steal em." has been replaced with "All sorts of new weapons to be found and looted. Get to that, and I'll share some of my collection too!"
+"Draedon thinks he can build awesome machines, but he doesn't know how much crap I've stolen from him and sold by dismantling his drones." has been replaced with "There's so much scrap around this land with valuable parts to them. Makes you wonder who could afford to leave em all around."
+"Gramma always said never to invade ancient temples or you'll be cursed and die. Let's say both of us attest that is untrue. We're still alive. Somewhat." has been replaced with "Crypts, tombs, dungeons, those're all just treasure troves to me. The dead are dead, they've got nothing to do with it."
+"I heard that there's some really neat and awesome rogue items you can get. Show em to me if you ever get the time." has been replaced with "If you find anything cool, make sure to drop by and show it to me, I promise I'll keep my hands off it."
+"Providence HATES it when you take her stuff. I learned that the hard way." has been replaced with "So many new things to steal, I can't think of where to start!"
+"You think I can get away with looting from ghosts? It ain't like they can pick things up." has been replaced with "If I end up angering some deities or whatever, would you mind taking the blame for me?"
+Added new dialogue while the Brimstone Witch is present:
+"Hey, hey, has Calamitas seriously moved in here with us? Why???"
+Removed the following dialogue:
+"Statis' clan's got nothing on me. Mostly cause they're all dead."
+"I don't think Mom and Dad are proud of the job I have right now."
+"Want to hear about this one time I was stuck in a room with a rabid dog and a dead guy?"
+"I tried looting Storm Weaver's armor once. Before I could get a chunk of the stuff... well let's just say the bigger, fatter cosmic worm arrived and it didn't end well."
+Now sells Invisibility, Night Owl, and Dangersense Potion for
+1
+each.
+1.4.5.006
+:
+Fixed her not alerting players that Dragon Scales are available after defeating Yharon.
+Fixed a sprite error where her hat was still present for one frame on her hatless sprite.
+1.4.5.001
+:
+Added the name "Xplizzy".
+Now sells Tiger Climbing Gear.
+Now checks local storage units such as Piggy Bank for the requirements to move in.
+Fixed the thief system not working in multiplayer.
+Fixed grammar issues in some of her quotes.
+1.4.4.001
+: No longer requires extra spawn condition to be met to spawn after she has spawned once.
+1.4.3.002
+:
+Now sells Deep Wounder after defeating Calamitas instead of Plantera.
+Now sells Gel Darts after defeating the Slime God.
+1.4.3.001
+: Added punctuation to her quote during a party.
+1.4.2.108
+: Fixed a bug where she sold Bear's Eye randomly instead of when her name was Laura.
+1.4.2.107
+: Fixed her teleporting to King Statues.
+1.4.2.106
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

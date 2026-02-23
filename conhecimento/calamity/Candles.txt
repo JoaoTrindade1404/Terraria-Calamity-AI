@@ -1,0 +1,802 @@
+Candles
+Statistics
+Type
+Furniture
+–
+Light source
+Placeable
+Dimensions
+1 wide × 1 high
+Use time
+15
+Average
+Rarity
+Sell
+60
+(Most candles)
+1
+(Chaos and Tranquility candles)
+40
+(Wizard candles)
+Research
+1 required
+Placed Candles
+Candles
+are
+furniture
+items that emit light. The Calamity Mod currently adds twenty-five types of candles to the game, with nineteen corresponding to specific
+sets of furniture
+, two acting as upgrades to the
+Water Candle
+and
+Peace Candle
+, and the remaining four being purchasable from the
+Wizard
+.
+Ritual Candles come in two placed variants which can be selected by left or right clicking respectively.
+Contents
+1
+Crafting
+1.1
+Recipes
+2
+Purchased
+3
+Notes
+4
+History
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Large Ritual Candle
+Occult Brick
+(6)
+Torch
+Altar of the Accursed
+Ritual Candle
+Occult Brick
+(5)
+Torch
+Sacrilegious Candle
+Occult Brick
+(4)
+Torch
+Ashen Candle
+Smooth Brimstone Slag
+(4)
+Torch
+Ashen Altar
+Cosmilite Candle
+Cosmilite Brick
+(4)
+Torch
+Cosmic Anvil
+Exo Candle
+Exo Plating
+(4)
+Torch
+Draedon's Forge
+Silva Candle
+Silva Crystal
+(4)
+Torch
+Glass Kiln
+Anodized Wulfrum Desk Light
+Rounded Anodized Wulfrum Panels
+(4)
+Torch
+Heavy Work Bench
+Wulfrum Candle
+Wulfrum Plating
+(4)
+Torch
+Botanic Candle
+Uelibloom Brick
+(4)
+Torch
+Living Loom
+Plagued Candle
+Plagued Containment Brick
+(4)
+Torch
+Plague Infuser
+Profaned Candle
+Profaned Rock
+(4)
+Torch
+Profaned Crucible
+Statigel Candle
+Statigel Block
+(4)
+Torch
+Solidifier
+Abyss Candle
+Smooth Abyss Gravel
+(4)
+Torch
+Void Condenser
+Stratus Candle
+Stratus Brick
+(4)
+Torch
+Void Candle
+Smooth Voidstone
+(4)
+Torch
+Acidwood Candle
+Acidwood
+(4)
+Torch
+Work Bench
+Ancient Navystone Candle
+Ancient Smooth Navystone
+(4)
+Torch
+Chaos Candle
+Water Candle
+(3)
+Soul of Night
+(3)
+Essence of Havoc
+(2)
+Zerg Potion
+Driftwood Candle
+Driftwood
+(4)
+Torch
+Marnite Candle
+Polished Marnite Block
+(4)
+Torch
+Monolith Candle
+Astral Monolith
+(4)
+Torch
+Navystone Candle
+Smooth Navystone
+(4)
+Torch
+Otherworldly Candle
+Otherworldly Stone
+(4)
+Torch
+Tranquility Candle
+Peace Candle
+(3)
+Soul of Light
+(3)
+Essence of Eleum
+(2)
+Zen Potion
+total: 25 row(s)
+Purchased
+[
+edit
+]
+NPC
+Item
+Buy
+Sell
+Conditon
+Wizard
+Resilient Candle
+2
+40
+Always available
+Spiteful Candle
+2
+40
+Always available
+Vigorous Candle
+2
+40
+Always available
+Weightless Candle
+2
+40
+Always available
+Notes
+[
+edit
+]
+For the purpose of housing
+NPCs
+,
+Chaos
+,
+Tranquility
+and Wizard candles do not count as light sources.
+Additionally, the Wizard's candles cannot be toggled by
+wires
+, unlike all other candles.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Introduced Anodized Wulfrum Desk Light, Driftwood Candle, Marnite Candle, and Navystone Candle.
+Renamed Eutrophic Candle to Ancient Navystone Candle.
+Ancient Candle now requires an Ashen Altar to craft instead of an Ancient Altar.
+Ancient Navystone Candle now uses Ancient Smooth Navystone in its recipe instead of Navystone, and now requires a Work Bench to craft instead of a Eutrophic Shelf.
+Botanic Candle now requires a Living Loom to craft instead of a Botanic Planter.
+Monolith Candle now requires a Work Bench to craft instead of a Monolith Amalgam.
+Otherworldly Candle now requires a Work Bench to craft instead of an Ancient Manipulator.
+Silva Candle now requires a Glass Kiln to craft instead of a Silva Basin.
+Statigel Candle now requires a Solidifier to craft instead of a Static Refiner.
+Stratus Candle now requires a Void Condenser to craft instead of an Ancient Manipulator.
+Wulfrum Candle now requires a Heavy Work Bench to craft instead of a Wulfrum Labstation.
+All Candles now have a sell price of
+60
+.
+Fixed Large Ritual Candle and Ritual Candle not properly producing light, and map hover text not being able to be translated.
+Fixed Monolith Candle still drawing glowmasks while invisible through Echo Coating.
+2.0.3.007
+: Fixed improper sprite cropping on Ashen Candle and Cosmilite Candle.
+2.0.3.005
+:
+Abyss Candle now uses 1 Torch in its recipe instead of 1 Lumenyl.
+Ashen Candle now uses 1 Torch in its recipe instead of 1 Unholy Core.
+Botanic Candle now uses 1 Torch in its recipe instead of 1 Jungle Spores.
+Eutrophic Candle now uses 1 Torch in its recipe instead of 1 Sea Prism.
+Exo Candle now uses 1 Torch in its recipe instead of 1 Draedon Power Cell.
+Large Ritual Candle and Ritual Candle now use 1 Torch in their recipes instead of 1 Ashes of Calamity.
+Monolith Candle now uses 4 Astral Monolith and 1 Torch in its recipe instead of 12 Astral Monolith and 1 Stardust.
+Otherworldly Candle now uses 4 Otherworldly Stone and 1 Torch in its recipe instead of 12 Otherworldly Stone and 1 Cosmilite Brick.
+Plagued Candle now uses 1 Torch in its recipe instead of 2 Plague Cell Canisters and 1 Wire.
+Sacrilegious Candle now uses 1 Torch in its recipe instead of 1 Ashes of Calamity.
+Silva Candle now uses 1 Torch in its recipe instead of 1 Effulgent Feather.
+Stratus Candle now uses 1 Torch in its recipe instead of 1 Lumenyl.
+Void Candle now uses 1 Torch in its recipe instead of 1 Lumenyl.
+Fixed Acidwood Candle, Exo Candle, Monolith Candle, and Otherworldly Candle's item names being overridden in Journey Mode's research tab.
+2.0.3.002
+: Ashen Candle, Exo Candle, Large Ritual Candle, Ritual Candle, and Sacrilegious Candle now use the
+rarity.
+2.0.2.002
+:
+Wulfrum Candle now uses 4 Wulfrum Plating and 1 Torch in its recipe instead of 10 Wulfrum Metal Scraps.
+Changed the map icon color of Wulfrum Candle from
+#475F72 ●
+to
+#649964 ●
+.
+2.0.2.001
+: Introduced Wulfrum Candle.
+2.0.1.002
+: Introduced Large Ritual Candle, Ritual Candle, and Sacrilegious Candle.
+1.5.1.001
+:
+Introduced Acidwood Candle and Exo Candle.
+All Calamity Candles now share the same minimap icon names instead of being identical to their item names.
+All Calamity Candles now use the map icon color
+#FDDD03 ●
+instead of having distinct map icon colors per set.
+1.5.0.001
+:
+Otherworldly Candle now requires an Ancient Manipulator to craft instead of a Draedon's Forge.
+Cosmilite Candle now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Resprited Statigel Candle, Stratus Candle, and Void Candle. Previous sprites were
+1.4.5.001
+: Renamed "Plagued Plate Candle" to "Plagued Candle".
+1.4.3.002
+:
+Ashen Candle, Profaned Candle, and Statigel Candle now have new visual flame effects.
+Fixed Calamity Candles not being able to be broken by right clicking.
+1.4.3.001
+: Introduced Monolith Candle.
+1.4.2.106
+:
+Now count as light sources.
+Resprited Profaned Candle. Previous sprite was
+1.4.2.003
+:
+Introduced Botanic, Eutrophic, Otherworldly, Plagued Plate, Silva, and Stratus Candles.
+Changed the light color for Ashen Candle.
+Resprited placed Cosmilite Candle. Previous sprite was
+1.4.1.002
+: Resprited Cosmilite Candle. Previous sprite was
+1.3.4.101
+: Introduced Abyss, Ashen, Cosmilite, Profaned, Statigel, and Void Candles.
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

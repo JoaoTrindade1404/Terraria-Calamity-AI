@@ -1,0 +1,630 @@
+An introduction to hoiks by ZeroGravitas
+(
+YouTube
+, August 11, 2014)
+This article is about the structure created with hammered tiles. For block shapes created by hammers, see
+Hammers § Slopes and half-blocks
+. For platform shapes created by hammers, see
+Platforms § Positioning platforms
+.
+See also:
+HOIK! [Guide] - Rapid Player/NPC/Etc Transport Using Only Sloped Tiles
+A
+hoik
+is a sawtooth series of
+sloped
+blocks
+, sometimes referred to as
+teeth
+, which can rapidly move entities across distances. It is often used as a method of fast
+travel
+, but it also allows for the creation of
+mechanisms
+that may otherwise be impractical or impossible using standard game features, such as fast binary counters.
+When a character sprite shares space with a sloped block, the character is immediately displaced a couple of tiles in a predictable direction. By chaining these glitches together via a series of strategically-placed shaped blocks, entities can be moved rapidly in any direction over long distances. It becomes easy to achieve horizontal travel at
+82 mph
+(60 tiles/second) or
+164 mph
+(120 tiles/second), and vertical travel at
+245 mph
+(180 tiles/second), which is much faster than many other forms of travel.
+Hoiks have been possible since
+Terraria
+version
+1.2
+(which first introduced sloped tiles), though their utility to players was originally considered an exploited glitch. Since
+1.3.0.1
+(Desktop, Console and Mobile versions)
+,
+Re-Logic
+officially acknowledges hoiks as a game "feature,"
+[
+1
+]
+[
+2
+]
+meaning they are no longer considered an unintended benefit that might be repaired in future versions, and their functionality will remain in the game for the foreseeable future.
+[
+3
+]
+[
+4
+]
+[
+5
+]
+A
+forum thread
+by
+ZeroGravitas
+was responsible for making the
+hoik
+term and functionality known among
+Terraria
+players, though there had been previous lesser-known exploits of this functionality. Much of the material presented in this article is based on research by ZeroGravitas.
+Contents
+1
+Displacement in
+Terraria
+2
+Mounting a hoik
+3
+Vertical hoik examples
+3.1
+Upwards
+3.2
+Downwards and bi-directional
+4
+Horizontal hoik examples
+4.1
+Top (against ceiling)
+4.2
+Bottom (against floor)
+5
+Comparison to alternatives
+6
+Item hoiks
+7
+Alternative uses for hoiks
+7.1
+Horizontal one-way wall
+7.2
+Mount-compatible doorways
+7.3
+Vertical one-way wall
+7.4
+Hoik engines
+7.5
+Block-Swapped platform hoiks
+8
+Notes
+9
+Trivia
+10
+References
+Displacement in
+Terraria
+[
+edit
+]
+Hoiks are based on the game's displacement system. When an overlap of block and entity is detected, the entity is displaced in order to resolve the overlap. For sloped blocks, the displacement direction is indicated by the location of the slope within the tile.
+The game determines the displacement direction following these rules:
+If the slope is facing upwards, move the entity straight upwards (provided there are no blocks directly above the head).
+If the slope is facing downwards, move entity straight downwards (provided there are no blocks directly under the feet).
+If either of the above are blocked (by blocks directly above or below, respectively), then move the entity sideways (in the direction the slope faces) ignoring any solid blocks to side.
+Exception: upward-displacement is always the first choice for blocks at foot height. Blocks directly above the head (or
+▼ Down
+is held) negate this.
+This behavior is visualized in the diagram on the right. The diagram was created by
+actuating
+a sloped block into existence behind the player's sprite, having started by standing in the middle of the 2
+Glass Block
+base, in each case. Equally, the diagram shows the jump made by
+hammering
+a previously square tile into the depicted shape (while behind the player).
+Hoik-useable instances are highlighted in color.
+Complete displacements are helpful for hoiks:
+Vertical displacement:
+= up 3 (tiles),
+= up 2.
+Horizontal displacement:
+= right 2,
+= right 1,
+= right 1,
+= right 2.
+Unhelpful instances show incomplete displacements (
+,
+,
+), jams (
+,
+), no effect (
+,
+), or a single-tile rise which can not be strung onto further hoik steps (
+,
+,
+).
+Square blocks or half-tiles in any of the empty spaces behind the player, or to the sides, have no effects.
+Terraria
+detects collision every tick.
+[
+6
+]
+Thus, stringing together a series of these displacements, with each jump landing the player on top of another sloped tile, creates a "track" which is capable of moving an entity at the speed of 1 displacement per tick, i.e. 60 displacements per second. This is the quintessence of a hoik.
+Mounting a hoik
+[
+edit
+]
+A hoik is entered by positioning the (player) sprite in front of the first tooth. This can be achieved using the following methods:
+Stepping up onto a square block or a
+platform
+hammered into "half" position.
+Actuating the first tooth, positioning in front of it, and turning it back on.
+Placing a sloped platform, sloped inactive block, or inactive platform against the upright edge of the first tooth. The game's collision detection then ignores the adjacent horizontal surface.
+Teleporting
+onto the tooth.
+Constructing another hoik which leaves the player in front of the tooth.
+Grappling
+, in certain cases.
+Vertical hoik examples
+[
+edit
+]
+Upwards
+[
+edit
+]
+Examples of upward hoiks.
+Examples of upward hoiks without grid and wiring.
+Step-up mounted standard elevator. Jumps up 3 tiles per game tick.
+Sloped platform mounted hoik elevator.
+This elevator can be joined anywhere along its length. To bypass the sloped platforms (including avoiding fall damage),
+▼ Down
+needs to be held while falling.
+Inactive sloped tile mount.
+Actuated first tooth mount.
+Sectional elevator (up one section per click). For a two-way use in a two-block wide
+hellevator
+, all teeth need to be actuated. If used in a three-block wide shaft, only the first tooth at each mounting point needs to be actuated.
+Tooth spacing variations: A single gap can be left (e.g. to help adjusting the exact starting/ending points). One-tile gaps can only be used on alternate teeth, otherwise the entity's head will jam against the third tooth.
+Tooth width variants: Stepping up through entirely solid rows (up to two tiles thick) is possible, e.g. to hold
+water
+,
+lava
+, or
+NPCs
+in place.
+This hoik is mounted by walking past the entrance or holding
+▲ Up
+while walking left.
+Downwards and bi-directional
+[
+edit
+]
+Examples of downward and bi-directional hoiks.
+Examples of downward and bi-directional hoiks without grid and wiring.
+Downwards
+Hold
+▼ Down
+while walking slowly through the sloped platform. Continue holding
+▼ Down
+over the edge (otherwise the player will step up on top of the mounting tooth).
+Mid-run mounting. (There is no known way to walk through a down hoik, like
+in the diagram above, without actuating a tooth.)
+Walk in from the left. The hoik uses inactive sloped block and ceiling. Like upward hoiks, every other downward tooth can have 1 vertical space, instead of 2, but the first gap must be 2 tiles high.
+All tiles except the row directly below the each tooth can be filled in.
+Actuated mount. The first tooth comes in as a block/platform directly underneath and is actuated out. Must be a one-tile gap beneath, otherwise the player will just step down.
+Bi-directional
+Activate the
+Switch
+to move upwards/downwards. Actuated upward teeth (and mounting teeth) allow two-directional travel through a two-tile wide shaft.
+Standard three-tile wide up- and downward hoik. Hoiking downwards places the entity on the platform at the bottom.
+A four-tile wide shaft allows up- and downward hoiks to be entirely independent.
+Horizontal hoik examples
+[
+edit
+]
+While all entities are moved from left to right here, the layout can be inverted to enable right-to-left transport. As soon as the entity is mounted, all tiles except the teeth are irrelevant. This allows a horizontal track through entirely solid ground.
+Examples of horizontal hoiks.
+Examples of horizontal hoiks without grid and wiring.
+Top (against ceiling)
+[
+edit
+]
+All entities are moved along the ceiling, hence no floor is required. Actuated mounting variants are more space-efficient, thus shown first.
+Waist-height teeth variant, 1 tile/tick.
+Head-height variant, 2 tiles/tick. Actuated mount.
+Head-height, 2 tile/tick. Sloped platform 1-step elevator mount.
+Waist-height, 1 tile/tick. Step-up elevator mount. (An elevator section of any length can be used, provided the last step up puts the player's head directly under (against) the ceiling.
+Bottom (against floor)
+[
+edit
+]
+All entities are moved along the floor, hence no ceiling is required (except for specific mounting instances).
+Foot-height variant, 2 tiles/tick. To mount, hold
+▼ Down
+before reaching the sloped platform (will walk over the top otherwise).
+Waist-height teeth, 1 tile/tick. Inactive sloped block mount. Just walking towards it to mount is sufficient, as the block above prevents stepping up.
+Waist-height, 1 tile/tick. Actuated teeth mount variant. Waist-height is preferable over actuated foot-height which will push up the sprite (unless a ceiling is placed) and requires more precise positioning.
+Bi-directional, foot-height, 2 tiles/tick. Automatic mounting in either direction, just walk towards it.
+Bi-directional, foot-height, 2 tiles/tick. The absence of ceiling in the mounting area here requires to hold
+▼ Down
+while mounting, otherwise the player will just walk straight over the top, in either direction.
+Comparison to alternatives
+[
+edit
+]
+Minecart
+Hoiks have a higher top speed which is achieved immediately: 48.4 tiles/sec (regular Minecart); 60 or 120 tiles/sec (horizontal hoik).
+The track of hoiks is much less flexible and not intrinsically two-way (possible, but more fiddly).
+It is difficult to manually dismount a top hoik mid-run (but one can step out of the bottom hoik at any point, if there is no ceiling).
+Rope
+Hoiks have a higher top speed which is achieved immediately: 30.75 tiles/sec ascending, 38.25 tiles/sec descending (Rope); 180 tiles/sec (vertical hoik, both directions).
+At this speed, however, it is hard to dismount at the right point without inserting gaps.
+Mid-run entry and break points need to be engineered in.
+A hoik's foreground blocks possibly obstruct open space.
+Teleporter
+Hoiks are free and available at all points of game progression, whereas Teleporters require defeating
+(Desktop, Console and Mobile versions)
+Skeletron
+/
+(Old-gen console and 3DS versions)
+any
+mechanical boss
+.
+Using a hoik does not despawn the player, which means
+NPCs
+will not be auto-relocated.
+Hoiks do not require long wire routes that may interfere with other devices.
+Teleporters are faster in nearly all cases.
+Using a hoik discharges momentum, as each displacement counts as a collision with a tile, therefore running/Minecart speed cannot be carried over to the destination.
+Constructing a hoik is far more fiddly for any significant distance, especially for bi-directional travel.
+Hoiks are much less flexible.
+Item hoiks
+[
+edit
+]
+Dropped items can be hoiked, i.e. displaced due to overlap with sloped blocks, as well. While item transport is more limited than player and NPC transport, there are numerous common use cases, such as more efficient farms (e.g. an automated
+Fallen Star
+farm) or a
+Heart
+/
+Mana Star
+extractor for
+event
+fights.
+See the following forums thread for further reading:
+Item Hoiks! - [Guide + Video] Move & Seperate Drops, Trawl Fallen Stars and More...
+Something worth noting is that items cannot be hoiked from off-screen. The items that are being hoiked must be seen on-screen if the hoik is to function properly.
+Alternative uses for hoiks
+[
+edit
+]
+Although often used for player, enemy, or item transport, hoiks can also have other practical uses, such as one-way walls, enemy traps, and more. These often include one or a combination of the hoiks used for other purposes.
+Horizontal one-way wall
+[
+edit
+]
+Horizontal one-way wall created using platforms.
+A one-way wall can be created when one or more stair
+platforms
+are placed vertically on any block(s). This one-way wall can be used by any entity:
+The player must press the
+▼ Down
+key when walking through the one-way for the effect to work.
+Enemies
+must be pathing toward a target that is below them in order to use this hoik.
+One-way walls created this way are compatible with
+mounts
+, such as
+Minecarts
+.
+Mount-compatible doorways
+[
+edit
+]
+A mount-compatible door created using a one-way wall hoik, above the door, on both sides.
+A
+mount
+-compatible door can be created using a horizontal hoik one-way wall above a doorway. This offers an alternative to the use of
+Tall Gate
+or
+mechanisms
+such as
+Actuators
+and
+Pressure Plates
+, as it does not require defeating
+Skeletron
+. It is compatible with all mounts of any size; however, larger mounts will require more one-way hoiks above the door.
+Mount-compatible doorways using this method are not compatible with the
+Smart Doors
+setting, and the door must be manually opened before entering while riding a mount.
+Vertical one-way wall
+[
+edit
+]
+Vertical one-way wall created using platforms.
+A vertical one-way wall can be created to move an entity from below a set of blocks to above the set of blocks using at least one bottom platform, created by hammering a platform three times. For players, this allows one-way travel through up to three blocks, as the top row of blocks will prevent the player from jumping up when traveling through a ceiling that is four blocks thick.
+Some
+enemies
+may have trouble pathing out of certain arrangements of blocks.
+Hoik engines
+[
+edit
+]
+A hoik engine example.
+A pre-
+Skeletron
+wire
+engine
+, working as a faster
+timer
+, can be created using a hoik that loops onto itself. It can be created and used with naturally generated
+Wires
+and
+Pressure Plates
+found exploring. This can be especially useful for players wanting to farm creatures or items spawned using
+statues
+.
+The engine can be activated by players, NPCs, and some enemies. When used by the player, it moves the player continuously in opposite directions very quickly. The visual effect created by this movement may not be desirable or preferable to other engines, as some players may be sensitive to quick movement or flashing colors.
+Please use with caution.
+Block-Swapped platform hoiks
+[
+edit
+]
+A hoik line of invalid platforms created by
+Block Swap
+.
+Block Swapping
+upside-down
+slopes
+with platforms results in strange, invalid platforms with hoik-like properties. This can be used to make hoik lines that can be mounted freely without the need for Actuators or wiring.
+Notes
+[
+edit
+]
+If the player builds a hoik out of
+Echo Blocks
+, there will appear to be nothing moving them along.
+Regular hoiks can be used by players,
+enemies
+,
+NPCs
+, the
+Eternia Crystal
+, and the invisible
+Target Dummy
+entity.
+Mounted
+players can use hoiks as well, this includes
+minecarts
+. Since a mount increases the size of the player's sprite, the gaps between the teeth will need to be adjusted.
+Some hoiks may not work if the player is moving too fast.
+Trivia
+[
+edit
+]
+In
+cricket
+, a hoik is a wild hook shot played without style. The verb
+to
+hoik
+also means pulling, yanking, or hoisting something carelessly or with a sudden, jerking motion.
+References
+[
+edit
+]
+↑
+Cenx' message
+in #terraria-chat-1 on the
+official Terraria Discord server
+(
+link to message
+)
+Jul 30, 2018
+↑
+Cenx' message
+in #terraria-chat-1 on the
+official Terraria Discord server
+(
+link to message
+)
+Apr 05, 2019
+↑
+Yoraiz0r's message
+in #terraria-chat-1 on the
+official Terraria Discord server
+(
+link to message
+)
+Apr 12, 2019
+↑
+Cenx' message
+in #terraria-chat-1 on the
+official Terraria Discord server
+(
+link to message
+)
+Apr 13, 2020
+↑
+Redigit's message
+in #terraria-chat-1 on the
+official Terraria Discord server
+(
+link to message
+)
+May 11, 2020
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

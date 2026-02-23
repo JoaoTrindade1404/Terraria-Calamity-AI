@@ -1,0 +1,881 @@
+Holy Flames
+Statistics
+Type
+Debuff
+Effects
+No health regeneration
+-20 health per second (if player)
+-100 health per second (if enemy)
+Tooltip
+Dissolving from holy light
+Not to be confused with
+Holy Inferno
+, a debuff inflicted by
+Providence, the Profaned Goddess
+upon moving too far away from her.
+Holy Flames
+is a
+debuff
+inflicted by various sources. It causes the player to lose 20 health per second and emit glowing, yellow flames. If inflicted onto enemies, 150 health is lost per second instead.
+If the target is inflicted with
+Oiled
+, they lose 175 health per second instead of 150.
+Contents
+1
+Resistances
+2
+Causes
+2.1
+From player
+2.2
+From NPCs
+3
+Immune NPCs
+4
+History
+Resistances
+[
+edit
+]
+The player can become immune to Holy Flames by equipping the following items:
+Item
+Fearmonger armor
+The player also gains immunity to Holy Flames by equipping the
+Profaned Soul Crystal
+during the day.
+Causes
+[
+edit
+]
+From player
+[
+edit
+]
+From
+Duration
+Chance
+Aetherflux Cannon
+3 seconds
+100%
+Angelic Shotgun
+3 seconds (Laser)
+100%
+Blazing Core
+15 seconds (Holy Star)
+100%
+Blissful Bombardier
+5 seconds
+100%
+Burning Revelation
+4 seconds (Yoyo)
+100%
+Dazzling Stabber Staff
+3 seconds
+100%
+Divine Retribution
+3 seconds
+100%
+Earth
+4 seconds (Red meteor)
+100%
+Elysian Aegis
+5 seconds (Shield bash)
+100%
+Elysian Arrow
+3 seconds (Arrow)
+1.5 seconds (Light Slash)
+100%
+Exorcism
+1 second (Exorcism Star)
+100%
+Flask of Holy Flames
+3 seconds (Melee, whip and rogue attacks)
+100%
+Galactus Blade
+3 seconds (Comet)
+100%
+Holy Fire Bullet
+5 seconds
+100%
+Lava Chicken Broth
+25 minutes, 25 seconds
+100%
+Molten Amputator
+3 seconds (Scythe)
+1.5 seconds (Molten Glob)
+100%
+Pristine Fury
+20 seconds
+100%
+Profaned Partisan
+3 seconds (Spear)
+2 seconds (Explosion)
+100%
+Profaned Soul Artifact
+5 seconds (On minion hits)
+100%
+Profaned Soul Crystal
+10 seconds (On minion hits when empowered)
+100%
+Purge Guzzler
+3 seconds
+100%
+Sanctified Spark
+3 seconds (Sparks)
+100%
+Seeking Scorcher
+3 seconds
+100%
+Shattered Dawn
+3 seconds
+100%
+Telluric Glare
+3 seconds
+100%
+The Prince
+3 seconds (Fireball)
+1 second (Fire)
+100%
+From NPCs
+[
+edit
+]
+From
+Duration
+Chance
+Guardian Commander
+4 seconds (Holy Ray)
+3 seconds (Contact, Holy Blast)
+2 seconds (Holy Fire, Profaned Spear)
+100%
+Guardian Defender
+3 seconds (Contact)
+2 seconds (Holy Bomb, Holy Flare, Molten Blast, Molten Blob, Profaned Spear)
+100%
+Guardian Healer
+2 seconds (Cocoon Star)
+100%
+Impious Immolator
+2 seconds
+100%
+Profaned Energy
+2,67 seconds (Holy Bomb)
+2 seconds (Holy Flare)
+100%
+Profaned Rocks
+2 seconds (Contact)
+100%
+Providence, the Profaned Goddess
+4 seconds (Day Holy Ray)
+3 seconds (Day Holy Blast)
+2 seconds (Day Holy Bomb, Day Holy Flame, Day Holy Flare, Day Holy Spear, Day Molten Blast, Day Molten Blob)
+100%
+Scorn Eater
+3 seconds
+100%
+The Torch God
+5 seconds
+14.29%
+/
+11.11%
+Immune NPCs
+[
+edit
+]
+NPC
+Ceaseless Void
+Cosmic Guardian
+Cosmic Lantern
+Cosmic Mine
+Dark Energy
+Draedon
+Eidolist
+Emerald Jewel
+Empress of Light
+Empress of Light
+Flame Pillar
+Impious Immolator
+Lunatic Cultist
+Phantom
+Polterghast
+Polterghast Hook
+Probe
+Profaned Energy
+Profaned Guardians
+Profaned Rocks
+Providence Defender
+Providence Healer
+Providence Offense
+Providence, the Profaned Goddess
+Rock Pillar
+Ruby Jewel
+Sapphire Jewel
+Scorn Eater
+Sepulcher
+Skeletron
+Spine of XB-∞ Hekate Body
+Spine of XB-∞ Hekate Head
+Spine of XB-∞ Hekate Tail
+Sunskater
+The Destroyer
+The Devourer of Gods Body
+The Devourer of Gods Body
+The Devourer of Gods Tail
+The Devourer of Gods Tail
+THE LORDE
+XM-05 Thanatos
+XM-05 Thanatos Body
+XM-05 Thanatos Head
+XM-05 Thanatos Tail
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+: Buffed damage per second against enemies from 100 to 150.
+2.0.4.001
+: Resprited. Previous sprite was
+2.0.3.005
+:
+Increased damage against the player from 8 per second to 20.
+Added new visual effects when inflicted.
+2.0.2.001
+: Buffed damage to enemies from 25 damage per second to 100.
+1.5.1.001
+: Now reduces health by 57 per second instead of 31.5 if also inflicted with Oiled.
+1.4.5.001
+: Nerfed the damage over time on players from 10 per second to 8.
+1.4.4.003
+: Resprited. Previous sprite was
+1.4.4.002
+: Now has its damage increased by Oiled.
+1.4.2.106
+: Resprited. Previous sprite was
+1.4.1.001
+: Death messages now have periods.
+1.2.4.101
+: Resprited dusts.
+1.2.1.002
+: Resprited. Previous sprite was
+1.1.7.941
+: Now produces more dust when inflicted on enemies.
+1.1.7.805
+: Resprited. Previous sprite was
+1.1.6
+: Buffed the damage over time on enemies from 20 per second to 50.
+1.1.5.09
+: Renamed from "Holy Light" to "Holy Flames".
+1.1.4.4
+: Fixed it being mixed up with Brimstone Flames.
+1.1.4.3
+: Introduced.
+v
+·
+d
+·
+e
+Buffs/Debuffs:
+Buffs
+•
+Debuffs
+Buffs
+Potions
+Anechoic Coating
+•
+Astral Injection
+•
+Baguette
+•
+Bloodfin Boost
+•
+Bounding
+•
+Calcium
+•
+Ceaseless Hunger
+•
+Gravity Normalizer
+•
+Omniscience
+•
+Photosynthesis
+•
+Shadow
+•
+Soaring
+•
+Sulphurskin
+•
+Weapon Imbue: Brimstone
+•
+Weapon Imbue: Crumbling
+•
+Weapon Imbue: Holy Flames
+•
+Zen
+•
+Zerg
+Armor
+Abyssal Madness
+•
+Baby Slime God
+•
+Blood Frenzy
+•
+Brimflame Frenzy
+•
+Daedalus Crystal
+•
+Empyrean Wrath
+•
+Hydrothermic Vent
+•
+Lil' Plaguebringer
+•
+Reaver Rage
+•
+Red Devil
+•
+Sea Snail
+•
+Shellfish
+•
+Silva Crystal
+•
+Silva Immunity
+•
+Tarra Life
+•
+Tarragon Cloak
+•
+Tarragon Immunity
+•
+Valkyrie
+Accessories
+Abyssal Diving Suit
+•
+Afflicted
+•
+Anahita
+•
+Archer of Lunamoon
+•
+Baby Boomer
+•
+Brimstone Elemental
+•
+Chi
+•
+Cloud Elemental
+•
+Devotion
+•
+Divine Bless
+•
+Encased
+•
+Fungal Clump
+•
+Gladiator Swords
+•
+Hallowed Defense
+•
+Hallowed Power
+•
+Hallowed Regen
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Ice Shield
+•
+Ocean's Blessing
+•
+Phantomic Empowerment
+•
+Phantomic Regen
+•
+Phantomic Shield
+•
+Popo
+•
+Profaned Crystal Whip Empowerment
+•
+The Profaned Soul
+•
+Rare Sand Elemental
+•
+Sand Elemental
+•
+Spirit Defense
+•
+Spirit Power
+•
+Spirit Regen
+•
+Water Elemental
+Friendly NPCs
+Amidias' Blessing
+•
+Mushy
+Items and Environment
+Adrenaline Mode
+•
+Chaos Candle
+•
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+•
+Limber
+•
+Rage Mode
+•
+Resilience
+•
+Spite
+•
+Tranquility Candle
+•
+Trippy
+•
+Vigor
+Weapons
+Ancient Mineral Shark
+•
+Aquatic Star
+•
+Ares' Cannons
+•
+Astral Jelly
+•
+Astral Probe
+•
+Avertor Bonus
+•
+Baby Blood Crawler
+•
+Baby Stormlion
+•
+Belladonna Spirit
+•
+Black Hawk
+•
+Brimseeker
+•
+Brittle Star
+•
+Calamari
+•
+Caustic Dragon
+•
+Celestial Dragons
+•
+Cinder Blossom
+•
+Concentrated Void
+•
+Coral Symbiosis
+•
+Corroslime
+•
+Cosmic Energy
+•
+Cosmic Freeze
+•
+Cosmic Viper
+•
+Cosmilamp
+•
+Crimslime
+•
+Daedalus Golem
+•
+Dank Creeper
+•
+Dazzling Stabber
+•
+Legion of Celestia
+•
+Endo Cooper
+•
+Endo Hydra
+•
+Entropy's Vigil
+•
+Eye of Night
+•
+Fiery Draconid
+•
+Finality
+•
+Flesh Ball
+•
+Flowers of Mortality
+•
+Frost Blossom
+•
+Gamma Hydra
+•
+Gastric Aberration
+•
+Glacial Embrace
+•
+Grax Boost
+•
+Haste
+•
+Haunted Dishes
+•
+Hermit Crab
+•
+Herring
+•
+Ice Clasper
+•
+Igneous Blade
+•
+Magic Hat
+•
+Mechworm
+•
+Midnight Sun UFO
+•
+Mini Plaguebringer
+•
+Miniature Eye of Cthulhu
+•
+Mirror of Kalandra
+•
+Mounted Scanner
+•
+Perdition
+•
+Phantom
+•
+Plantation
+•
+Pole Warper
+•
+Raven
+•
+Resurrection Butterfly
+•
+Sage Spirit
+•
+Sandnado
+•
+Saros Possession
+•
+Sepulcher
+•
+Shellfish
+•
+Sirius
+•
+Skeletal Dragons
+•
+Small Skeleton
+•
+Snake Eyes
+•
+Solar Spirit
+•
+Soul Seeker
+•
+Star Swallower
+•
+Stellar Torus
+•
+Tactical Plague Engine
+•
+Tundra Flame Blossom
+•
+Vengeful Solar Spirit
+•
+Vile Feeder
+•
+Virid Vanguard
+•
+Virili
+•
+Wither Blossoms
+•
+Wulfrum Droid
+Pets
+Akato
+•
+Astrophage
+•
+Baby Ghost Bell
+•
+Bear
+•
+Blood Bound
+•
+Brimling
+•
+Chibii Devourer
+•
+Danny Devito
+•
+Dreamfog
+•
+Electric Troublemaker
+•
+The Father
+•
+Flak Hermit
+•
+Fox Pet
+•
+Furtastic Duo
+•
+Kendra
+•
+Levi
+•
+Little Light
+•
+Mini Mind
+•
+Ocean Spirit
+•
+Pineapple
+•
+Plaguebringer Bab
+•
+Radiator
+•
+Son of Yharon
+•
+Sparks
+•
+Supreme Calamitas
+•
+Third Sage
+Mounts
+Andromeda
+•
+Andromeda Small
+•
+Brimrose Mount
+•
+Bumbledoge
+•
+The Cart of Gods
+•
+Exo Chair
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator
+•
+Rimehound
+•
+Squishy Bean
+Debuffs
+Enemies
+Armor Crunch
+•
+Astral Infection
+•
+Boss Effects
+•
+Brain Rot
+•
+Brimstone Flames
+•
+Burning Blood
+•
+Clamity
+•
+Crush Depth
+•
+Dragonfire
+•
+Extreme Gravity
+•
+Fish Alert
+•
+Glacial State
+•
+God Slayer Inferno
+•
+Holy Flames
+•
+Holy Inferno
+•
+Icarus' Folly
+•
+Irradiated
+•
+Miracle Blight
+•
+Nightwither
+•
+NO U
+•
+Plague
+•
+Sulphuric Poisoning
+•
+Vulnerability Hex
+•
+Warped
+•
+Weak Petrification
+•
+Whispering Death
+Alcohols
+Alcohol Poisoning
+•
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fab
+•
+Fireball
+•
+Grape Beer
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Items and Environment
+Enraged
+•
+Frozen Lungs
+•
+Mana Burn
+•
+Noseless Popo
+•
+Searing Lava
+•
+Weak Brimstone Flames
+•
+Withered
+Player
+Banishing Fire
+•
+Clammed
+•
+Crumbling
+•
+Elemental Mix
+•
+Eutrophication
+•
+Galvanic Corrosion
+•
+Heavy Bleeding
+•
+Laceration
+•
+Marked for Death
+•
+Pearl Aura
+•
+Profaned Crystal Whip
+•
+Profaned Weakness
+•
+Riptide
+•
+Sage Poison
+•
+Shellfish Claps
+•
+Shred
+•
+Temporal Sadness
+•
+Time Distortion
+•
+Vaporfied
+•
+Wither
+Vanilla Debuffs
+Bleeding
+•
+Burning
+•
+Chilled
+•
+Confused
+•
+Cursed Inferno
+•
+Darkness
+•
+Daybroken
+•
+Electrified
+•
+Frostbite
+•
+Frostburn
+•
+Hellfire
+•
+Ichor
+•
+On Fire!
+•
+Slime
+•
+Slow
+•
+Weak
+•
+Webbed
+•
+Wet
+Calamity Augmented
+Acid Venom
+•
+Betsy's Curse
+•
+Chaos State
+•
+Oiled
+•
+Poisoned
+•
+Shadowflame
+•
+Water Candle

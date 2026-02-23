@@ -1,0 +1,3484 @@
+“
+The world is filled to the brim with the most outlandish kinds of fish!
+—
+The
+Angler
+Fishing in action.
+Fishing
+is an activity accomplished by using a
+fishing pole
+at a body of
+liquid
+(
+water
+,
+honey
+, or
+lava
+) while having
+bait
+in the player's
+inventory
+. Pressing the
+⚒
+Use / Attack
+button will cast a fishing line along with the bobber, which only functions when the bobber is thrown into liquid. Pressing the button again when the bobber moves up and down will reel in the line and often an item will come up with the line. The
+Angler
+NPC provides daily fishing quests and rewards their completion with an assortment of equipment, coins, potions, and vanity items.
+Fishing provides an assortment of game resources: Crafting materials for
+potions
+and
+food
+, a variety of very useful
+accessories
+such as mobility improvements like the
+Frog Leg
+or
+Balloon Pufferfish
+, and even pets such as the
+Zephyr Fish
+. Some fish can even be used as
+tools
+or
+weapons
+. Through
+crates
+, fishing also provides an alternative source for
+ores
+,
+coins
+, many
+chest
+items, and some exclusive specialties such as the
+Falcon Blade
+,
+Sailfish Boots
+(Desktop, Console and Mobile versions)
+,
+Tsunami in a Bottle
+(Desktop, Console and Mobile versions)
+, and
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+.
+While fishing is not strictly necessary for game progression, some of the Angler's quest rewards (the
+Fish Finder
+components) are required to complete the
+Shellphone
+(Desktop, Console and Mobile versions)
+. Fishing is also required to summon and fight
+Duke Fishron
+.
+For pre-Hardmode players, fishing can be a good way of obtaining
+money
+and equipment; by mid-Hardmode, it is less competitive with
+other money-making options
+, enemy drops, and advancing equipment.
+Contents
+1
+Requirements
+2
+Fishing quests
+3
+Factors
+3.1
+Luck
+4
+Fishing poles
+5
+Bait
+6
+Catches
+6.1
+Fish
+6.2
+Quest fish
+6.3
+Usable items
+6.4
+Crates
+6.5
+Junk
+6.6
+Enemies
+6.7
+Town pet
+7
+Crafting
+7.1
+Used in
+8
+Mechanics
+8.1
+Catch frequency
+8.2
+Biomes
+8.2.1
+Notes
+8.3
+Layers
+8.3.1
+Notes
+8.4
+Catch quality
+8.5
+Crate mechanics
+8.6
+Stack sizes
+9
+Notes
+10
+Achievements
+11
+Tips
+11.1
+General
+11.2
+Angler quests
+11.3
+Session timing
+11.4
+Lava fishing
+12
+Maximum Fishing Power
+12.1
+Minimum Fishing Power
+12.2
+When to stop fishing
+13
+Trivia
+14
+History
+15
+References
+Requirements
+[
+edit
+]
+Assume the bobber is located on the liquid surface (marked by the
+Golden Fishing Rod
+). To determine lake size, the width of the liquid surface is determined first (green rectangle), then the area extends downwards from the surface tiles (arrows). Tiles falling outside the originally calculated surface width are not counted (red areas).
+75 connected tiles of liquid are required (1,001 for
+Oceans
+, 50 for
+honey
+[
+1
+]
+) in order for fishing to work, and 300 or more tiles to be optimal (1,001 for Oceans, 200 for honey
+[
+1
+]
+). The width of the top row of continuous liquid tiles (the row where the fishing bobber sits) determines the calculated pond width, and then the depth directly below those is counted. If the pond becomes wider at lower depths, that additional width is
+not
+counted. The player may successfully fish in a 1-tile-wide pond, as long as it is 75 tiles deep. The distance of the bobber to the shoreline does not matter. These tile requirements (75 required, 300 optimal) are identical for
+lava fishing
+.
+On
+Desktop version
+,
+Console version
+, and
+Mobile version
+, it is possible to fish while partially submerged in liquid, as long as the player's arms are above the bobber.
+On
+Old-gen console version
+and
+Nintendo
+3DS
+version
+, it is not possible to fish when the player is submerged in liquid, even partially, and even within a completely disconnected body of water.
+Fishing can, however, be done while moving, flying, while
+grappled
+to blocks, sitting on a
+chair
+, while floating on liquid with the
+Slime Mount
+, or while standing on top of the surface of the liquid, e.g. using
+Water Walking Boots
+.
+Fishing can be done in
+lava
+, but will only work with the
+Hotline Fishing Hook
+, a
+Lavaproof Tackle Bag
+(Desktop, Console and Mobile versions)
+, a
+Lavaproof Fishing Hook
+(Desktop, Console and Mobile versions)
+, or by using a
+Magma Snail
+(Desktop, Console and Mobile versions)
+,
+Lavafly
+(Desktop, Console and Mobile versions)
+, or
+Hell Butterfly
+(Desktop, Console and Mobile versions)
+as bait. It can take much longer to get a bite in lava due to the smaller drop table, but the chances increase with at least two of these sources; see the
+Catch frequency
+section below for details.
+Fishing in
+Shimmer
+is impossible. As soon as the fishing pole's bobber touches the liquid, the player is inflicted with the
+Shimmering
+debuff and fishing is instantly canceled.
+Fishing quests
+[
+edit
+]
+"Quest" redirects here. For the Strange Plant quest, see
+Dye Trader § Strange Plant quests
+.
+For a list of quest fish, see
+Angler § Quest list
+.
+Catching a quest fish for the
+Angler
+NPC
+requires fishing in the proper
+biome
+and
+height
+for the day's current quest, which can be determined by talking to the Angler. The Angler gives out
+special rewards
+when the correct quest fish is turned in. Quest fish cannot be caught if the player already has that particular quest fish in their inventory, if the quest fish was already turned in that day, or if the angler is not alive. However, if the player puts the quest fish in a
+storage item
+, or simply drop it on the ground, then they may catch another quest fish to store it for later. This saves time and effort, in case the same quest is repeated afterwards. The Angler changes his quest every day at dawn (4:30 AM). Although there is no other way of knowing where the quest fish is, the player does not
+need
+to speak with him beforehand.
+Factors
+[
+edit
+]
+Given the prerequisites for fishing are fulfilled, some factors influence the quality/rarity of the caught item. There is a variety of relevant equipment:
+Certain
+accessories
+and items. They can stack with each other, and most of them are rewarded from
+Angler
+quests
+. (
+Lavaproof Tackle Bag
+,
+Tackle Bag
+, and
+Angler Earring
+stack with each other for a combined total of +30 fishing power).
+Buffs
+from certain
+potions
+help with fishing, all of which can be crafted or rewarded by the Angler.
+Fishing poles
+can be crafted, received as Angler rewards, bought from other NPCs, or found in
+chests
+.
+Bait
+comes from multiple sources: captured
+critters
+, Angler rewards,
+crates
+, and
+even crafting
+.
+Chum Buckets
+(Desktop, Console and Mobile versions)
+can be dropped by enemies spawned by Blood Moon fishing.
+The
+Gummy Worm
+(Desktop, Console and Mobile versions)
+gives a permanent boost of 3 to fishing power.
+Sitting on any
+chair
+or
+toilet
+increases fishing power by 5.
+All the factors are combined into a total
+Fishing Power
+that determines the chances of higher-quality catches. Fishing Power is calculated by starting with adding these three basic factors:
+[
+2
+]
+The Fishing Power of the fishing pole used.
+The bait power of the bait used.
+[
+fb 1
+]
+Effects from items and potions.
+After the above three kinds of factors are added, bonuses (or penalties) are applied, as follows:
+The
+time
+the player is fishing, as a multiplicative factor applied to the previous factors. These factors are listed in the "time" table below and stacked multiplicatively (e.g. when fishing during Full Moon and between 6:00 PM – 7:30 PM, the factor would be 1.3×1.1=1.43).
+[
+3
+]
+(Desktop, Console and Mobile versions)
+The number of Chum Buckets used on the liquid's surface, as a flat bonus.
+The size of the lake. Lakes with fewer than 300 tiles (200 for honey
+[
+1
+]
+) incur a Fishing Power penalty, as a multiplicative percentage applied to the previous factors.
+When fishing
+without
+the
+High Test Fishing Line
+,
+Lavaproof Tackle Bag
+(Desktop, Console and Mobile versions)
+, or
+Angler Tackle Bag
+(Desktop, Console and Mobile versions)
+, there is always a
+1/7 (14.29%)
+chance that the fishing line will break on reel-in, forfeiting the caught item. Chances of consuming bait remain the same even if the line breaks. With one of the three accessories equipped, the line never breaks.
+Amounts in the tables below that influence fishing power are marked
+green
+or
+red
+. Because some of the bonus factors are multiplicative, the fishing power amounts given by any of the three basic factors can seem to vary depending on, e.g., time of day or weather (For example, when fishing during rain, the
+Angler Earring
+can appear to provide more than just +10 Fishing Power).
+Fishing Power boost gear and items
+Item
+Effect
+Angler Tackle Bag
+(Desktop, Console and Mobile versions)
++10
+Fishing Power
+Lavaproof Tackle Bag
+(Desktop, Console and Mobile versions)
++10
+Fishing Power
+Angler Earring
++10
+Fishing Power
+Angler armor
+or
+Captain armor
+(Desktop, Console and Mobile versions)
++5
+Fishing Power per piece
+Fishing Potion
++15
+Fishing Power (8 minutes)
+Chum Bucket
+(Desktop, Console and Mobile versions)
++11/+17/+20
+Fishing Power
+[
+fb 2
+]
+(10 uses)
+Fishing Bobbers
+(Desktop, Console and Mobile versions)
++10
+Fishing Power
+Gummy Worm
+(Desktop, Console and Mobile versions)
++3
+Fishing Power
+(permanent after consumed)
+Inner Tube
+(Desktop, Console and Mobile versions)
+or
+Mollusk Whistle
+(Desktop, Console and Mobile versions)
++5
+Fishing Power
+(as long as the player touches the liquid)
+Tipsy
+(
+(Desktop, Console and Mobile versions)
+only)
++5
+Fishing Power
+Any Toilet
+(
+(Desktop, Console and Mobile versions)
+only, except
+Golden Toilet
+)
+Any Chair
++5
+Fishing Power
+(when the player is sitting on it)
+Other effects from fishing gear and items
+Item
+Effect
+High Test Fishing Line
+Line never breaks
+Tackle Box
+−5% bait consumption chance
+Crate Potion
++150%
+Crate
+chance (1/10 to 1/4) (4 minutes)
+Sonar Potion
+Shows hooked item name
+before reel-in (8 minutes)
+Angler Tackle Bag
+(Desktop, Console and Mobile versions)
+Effect of High Test Fishing Line and Tackle Box
+Fisherman's Pocket Guide
+(Desktop, Console and Mobile versions)
+Shows current Fishing Power
+Weather Radio
+(Desktop, Console and Mobile versions)
+Displays current weather
+Sextant
+(Desktop, Console and Mobile versions)
+Shows
+moon phase
+Fish Finder
+(Desktop, Console and Mobile versions)
+Shows weather, moon phase, fishing power
+Lavaproof Fishing Hook
+(Desktop, Console and Mobile versions)
+Allows fishing in lava regardless of bait or rod used.
+Lavaproof Tackle Bag
+(Desktop, Console and Mobile versions)
+Effect of High Test Fishing Line, Tackle Box, and Lavaproof Fishing Hook
+Weather
+Factor
+Effect
+Cloudy or Overcast
+[
+fb 3
+]
+×1.1
+Rain
+×1.2
+Time
+Factor
+Effect
+4:30 AM – 6:00 AM
+×1.3
+9:00 AM – 3:00 PM
+×0.8
+6:00 PM – 7:30 PM
+×1.3
+9:18 PM – 2:42 AM
+×0.8
+Moon
+Factor
+Effect
+Full
+moon
+×1.1
+Gibbous moon
+×1.05
+Crescent moon
+×0.95
+New moon
+×0.9
+Blood Moon
+×1.1
+[
+fb 4
+]
+Lake size
+[
+fb 5
+]
+Water tiles
+Effect
+75
+−75%
+100
+−66.6%
+125
+−58.3%
+150
+−50%
+175
+−41.6%
+200
+−33.3%
+225
+−25%
+250
+−16.6%
+275
+−8.3%
+300+
+no penalty
+↑
+% Bait Power also means % Fishing Power, and is combined with all other Fishing Power factors, such as the Fishing Pole's power and the Time factor, etc. Bait Power
+additionally
+determines the chances that the Bait item will be consumed from the player's inventory. Items with higher Bait Powers will tend to last through more fishing attempts: Higher Bait Power means
+lower
+chance of consumption.
+↑
+Chum Bucket bonuses are determined by how many are present on the water at once. One bucket used will give +11, two for +17 and three for a max of +20. These bonuses are not affected by previous factors (i.e. armor, accessories, potions, bait, pole, time, or weather), and are only affected by lake size. Also note that reeling in nothing or having the line break counts towards one of the 10 uses.
+↑
+This stacks with the Rain bonus, which means the Fishing Power bonus is more than ×1.2 during raining due to the cloudiness.
+↑
+On
+Desktop
+,
+Console
+, and
+Mobile
+, fishing during a Blood Moon has a significant chance of spawning any of several exclusive and difficult enemies. See the
+Enemies
+section for more details.
+↑
+Lake sizes listed here are example numbers to illustrate the lake size effect, and are not thresholds. The penalty is actually determined by the equation
+(tiles / (n * atmo)) × Fishing Power
+where n = 300 for water and 200 for honey, and atmo is usually 1 except
+(Desktop, Console and Mobile versions)
+at very high altitudes. Any increase or decrease in total tiles between 75 and 300 (200) will alter the lake size penalty. To be exact, atmo is either always 1 (on
+Old-gen console version
+and
+Nintendo
+3DS
+version
+) or else determined by the equation
+max(0.25, min(1, ((maxY - Y) - (60 + 10 * WF)) / (maxY / 6)))
+(if above the Surface on
+Desktop version
+,
+Console version
+, and
+Mobile version
+, where Y is the bobber's altitude above the surface measured in
+tiles
+, maxY is the maximum altitude in the world measured in tiles, and WF is either 1 for
+Small and Medium worlds
+or else 4 for Large worlds).
+Luck
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+The player's
+luck
+statistic affects their Fishing Power. This effect is hidden, i.e. it never affects the numbers displayed in the UI by the Fisherman's Pocket Guide or related accessories.
+If the player has bad (negative) luck, there is a chance (determined once every catch attempt) that their Fishing Power will be reduced. Similarly, good (positive) luck gives a chance of increasing their Fishing Power.
+If a player has total luck less than zero, then there is a
+(−100 × luck)% chance
+per catch attempt that the player's Fishing Power will be reduced by
+−10%
+to
+−40%
+.
+If a player has total luck greater than zero, then there is a
+(100 × luck)% chance
+per catch attempt that the player's Fishing Power will be increased by
++10%
+to
++40%
+.
+Actual fishing catches are not influenced by luck beyond fishing power.
+The chance of catching
+crates
+is
+not
+affected by luck, although which kind of crate is caught
+is
+affected. This is because crates have a flat percentage chance of being caught, which is not affected by Fishing Power or luck, but if a crate is caught, the
+kind
+of crate is determined by Fishing Power. See the
+Crate mechanics
+section below for further details.
+[
+4
+]
+[
+5
+]
+Fishing poles
+[
+edit
+]
+Fishing poles
+are used with
+bait
+for fishing. Some are craftable, while others are either sold by
+NPCs
+, found in
+chests
+, or are awarded by the
+Angler
+.
+Fishing pole
+Source
+Fishing
+Power
+Velocity
+Sell
+Rarity
+Notes
+Projectile
+created
+Wood Fishing Pole
+Internal
+Item ID
+: 2289
+8
+( @
+)
+5%
+9
+60
+CC
+00*
+Bobber (Wood)
+Internal
+Projectile ID
+: 360
+Reinforced Fishing Pole
+Internal
+Item ID
+: 2291
+8
+( @
+/
+)
+15%
+11
+24
+SC
+00*
+Bobber (Reinforced)
+Internal
+Projectile ID
+: 361
+Fisher of Souls
+Internal
+Item ID
+: 2293
+8
+( @
+/
+)
+20%
+13
+2
+GC
+40
+SC
+01*
+Bobber (Fisher of Souls)
+Internal
+Projectile ID
+: 363
+Fleshcatcher
+Internal
+Item ID
+: 2421
+8
+( @
+/
+)
+22%
+13.5
+3
+GC
+12
+SC
+01*
+Bobber (Fleshcatcher)
+Internal
+Projectile ID
+: 381
+Chum Caster
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4325
+25%
+15
+2
+GC
+02*
+Has a
+1/8 (12.5%)
+chance of being dropped by
+Wandering Eye Fish
+and
+Zombie Mermen
+.
+Doubles the chances to fish up enemies during a
+Blood Moon
+from
+1/6 (16.67%)
+to
+1/3 (33.33%)
+.
+Not to be confused with
+Chum Bucket
+.
+Bobber (Bloody)
+Internal
+Projectile ID
+: 760
+Scarab Fishing Rod
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4442
+30%
+15
+2
+GC
+01*
+Has a
+1/8 (12.5%)
+chance of being obtained from
+Oasis
+and
+Mirage Crates
+.
+Bobber (Scarab)
+Internal
+Projectile ID
+: 775
+Fiberglass Fishing Pole
+Internal
+Item ID
+: 2292
+(Desktop, Console and Mobile versions)
+(Desktop, Console and Mobile versions)
+30%
+14
+1
+GC
+02*
+Has a
+49/750 (6.53%)
+chance of being obtained from
+Ivy Chests
+, and a
+19/100 (19%)
+chance of being obtained from
+Jungle
+and
+Bramble Crates
+.
+Bobber (Fiberglass)
+Internal
+Projectile ID
+: 362
+Mechanic's Rod
+Internal
+Item ID
+: 2295
+Mechanic
+(
+20
+GC
+)
+35%
+15
+4
+GC
+02*
+Sold only when
+Angler
+is present.
+Sold during these
+moon phases
+:
+Bobber (Mechanic's)
+Internal
+Projectile ID
+: 365
+Sitting Duck's Fishing Pole
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2296
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+(
+35
+GC
+)
+40%
+16
+7
+GC
+02*
+Sold only after
+Skeletron
+has been defeated.
+Bobber (Sitting Duck's)
+Internal
+Projectile ID
+: 366
+Hotline Fishing Hook
+Internal
+Item ID
+: 2422
+1/100 (1%)
+chance of being obtained during
+Hardmode
+from the Angler after 25 quests
+45%
+16.5
+10
+GC
+03*
+Can fish in
+lava
+.
+When used in lava alongside the
+Lavaproof Fishing Hook
+or
+Lavaproof Tackle Bag
+, this item increases catch frequency by more than 50%.
+Can be obtained only in Hardmode, but quests finished before also count toward the requirement of 25.
+Bobber (Hotline)
+Internal
+Projectile ID
+: 382
+Golden Fishing Rod
+Internal
+Item ID
+: 2294
+Angler
+reward after exactly 30 quests, or
+1/250 (0.4%)
+chance after 75 quests
+50%
+17
+20
+GC
+03*
+Bobber (Golden)
+Internal
+Projectile ID
+: 364
+Bait
+[
+edit
+]
+This content is transcluded from
+Bait § Types
+.
+There are 46 different types of bait items, 2 of which are
+Hardmode
+-exclusive.
+Bait
+Power
+Rarity
+Sell
+Research
+Apprentice Bait
+Internal
+Item ID
+: 2674
+15%
+01*
+1
+SC
+5 required
+Journeyman Bait
+Internal
+Item ID
+: 2675
+30%
+02*
+3
+SC
+5 required
+Master Bait
+Internal
+Item ID
+: 2676
+50%
+03*
+10
+SC
+5 required
+Black Dragonfly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4334
+20%
+01*
+10
+SC
+5 required
+Black Scorpion
+Internal
+Item ID
+: 2156
+15%
+01*
+15
+SC
+5 required
+Blue Dragonfly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4335
+20%
+01*
+10
+SC
+5 required
+Blue Jellyfish
+Internal
+Item ID
+: 2436
+20%
+01*
+3
+GC
+50
+SC
+3 required
+Buggy
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3194
+40%
+02*
+10
+SC
+5 required
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3191
+35%
+02*
+20
+SC
+5 required
+Firefly
+Internal
+Item ID
+: 1992
+20%
+01*
+(Desktop, Console and Mobile versions)
+00*
+(Old-gen console and 3DS versions)
+3
+SC
+(Desktop, Console and Mobile versions)
+No value
+(Old-gen console and 3DS versions)
+5 required
+Glowing Snail
+Internal
+Item ID
+: 2007
+15%
+01*
+50
+SC
+5 required
+Gold Butterfly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2891
+50%
+03*
+10
+GC
+3 required
+Gold Dragonfly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4340
+50%
+03*
+10
+GC
+3 required
+Gold Grasshopper
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2893
+50%
+03*
+10
+GC
+3 required
+Gold Ladybug
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4362
+50%
+03*
+10
+GC
+3 required
+Gold Water Strider
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4419
+50%
+03*
+10
+GC
+3 required
+Gold Worm
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2895
+50%
+03*
+10
+GC
+3 required
+Grasshopper
+Internal
+Item ID
+: 2740
+10%
+00*
+2
+SC
+50
+CC
+5 required
+Green Dragonfly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4336
+20%
+01*
+10
+SC
+5 required
+Green Jellyfish
+Internal
+Item ID
+: 2437
+20%
+01*
+3
+GC
+50
+SC
+3 required
+Grubby
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3192
+15%
+01*
+2
+SC
+50
+CC
+5 required
+Hell Butterfly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4845
+15%
+01*
+20
+SC
+5 required
+Julia Butterfly
+Internal
+Item ID
+: 2001
+25%
+01*
+30
+SC
+5 required
+Ladybug
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4361
+17%
+01*
+10
+SC
+5 required
+Lavafly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4847
+25%
+01*
+20
+SC
+5 required
+Lightning Bug
+Internal
+Item ID
+: 2004
+35%
+02*
+5
+SC
+5 required
+Maggot
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4363
+22%
+01*
+5
+SC
+5 required
+Magma Snail
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4849
+35%
+02*
+50
+SC
+5 required
+Monarch Butterfly
+Internal
+Item ID
+: 1994
+5%
+00*
+5
+SC
+5 required
+Orange Dragonfly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4337
+20%
+01*
+10
+SC
+5 required
+Pink Jellyfish
+Internal
+Item ID
+: 2438
+20%
+01*
+3
+GC
+50
+SC
+3 required
+Purple Emperor Butterfly
+Internal
+Item ID
+: 1995
+35%
+02*
+75
+SC
+5 required
+Red Admiral Butterfly
+Internal
+Item ID
+: 1996
+30%
+02*
+40
+SC
+5 required
+Red Dragonfly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4338
+20%
+01*
+10
+SC
+5 required
+Scorpion
+Internal
+Item ID
+: 2157
+10%
+00*
+15
+SC
+5 required
+Sluggy
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3193
+25%
+01*
+5
+SC
+5 required
+Snail
+Internal
+Item ID
+: 2006
+10%
+00*
+10
+SC
+5 required
+Stinkbug
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5132
+10%
+00*
+10
+SC
+5 required
+Sulphur Butterfly
+Internal
+Item ID
+: 1998
+10%
+00*
+10
+SC
+5 required
+Tree Nymph Butterfly
+Internal
+Item ID
+: 1999
+50%
+03*
+1
+GC
+5 required
+Truffle Worm
+Internal
+Item ID
+: 2673
+666%
+03*
+10
+GC
+3 required
+Ulysses Butterfly
+Internal
+Item ID
+: 1997
+20%
+01*
+20
+SC
+5 required
+Water Strider
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4418
+17%
+01*
+10
+SC
+5 required
+Worm
+Internal
+Item ID
+: 2002
+25%
+01*
+5
+SC
+5 required
+Yellow Dragonfly
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4339
+20%
+01*
+10
+SC
+5 required
+Zebra Swallowtail Butterfly
+Internal
+Item ID
+: 2000
+15%
+01*
+15
+SC
+5 required
+Catches
+[
+edit
+]
+Fish
+[
+edit
+]
+These items can be caught at any time. Most can serve as
+crafting materials
+for
+food
+(
+Cooked Fish
+and
+Sashimi
+) and other
+potions
+. Some can also craft other item types. Jellyfish can be used as bait. Most can be sold to
+NPCs
+. Note that the height requirements are mostly split between "Surface and above" versus "Underground and below". Of these items, only three items cannot be caught in either the Surface or Underground layers: The Damselfish (Sky only) and the Blue or Green Jellyfish (Cavern or Underworld only).
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Quest fish
+[
+edit
+]
+Quest fish are items that can be caught only when their particular quest is active and serve no purpose other than acquiring
+quest rewards
+. The player can determine the day's quest by speaking to the
+Angler
+NPC
+. There are 41 distinctive variants of quest fish.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Usable items
+[
+edit
+]
+These items can be used directly without further crafting. Most are
+tools
+or
+weapons
+, many of which are best-in-class for large parts of the game. There are also a couple of
+accessories
+offering jump boosts, an improvement on Healing Potions, a
+pet
+, and in
+Hardmode
+, a
+mount
+. The
+Angler
+'s rewards fill out the set somewhat, with an
+early mount
+, a top-tier (
+pre-Hardmode
+)
+grappling hook
+, and several items to help with fishing.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Crates
+[
+edit
+]
+Crates
+are stackable grab-bag type items that each contain random loot, including
+potions
+,
+bait
+, useful items,
+coins
+,
+metal bars
+, and even
+ores
+. Rarer crate types contain more valuable loot. The biome crates can provide items otherwise found only in the matching biome chests, including
+Crimson Hearts
+/
+Shadow Orbs
+and the items found in Dungeon chests. Not all biomes or special chests have matching crates, however. Crates are one of the major sources of "alternate" metals and ores.
+This content is transcluded from
+Crates § Types
+.
+Pre-Hardmode type
+Hardmode type
+Sell
+Rarity
+Biome
+Catch quality
+Wooden Crate
+Internal
+Item ID
+: 2334
+Pearlwood Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3979
+10
+SC
+01*
+Any
+Plentiful
+Iron Crate
+Internal
+Item ID
+: 2335
+Mythril Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3980
+50
+SC
+02*
+Any
+Uncommon
+Golden Crate
+Internal
+Item ID
+: 2336
+Titanium Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3981
+2
+GC
+03*
+Any
+Very Rare /
+Extremely Rare
+Jungle Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3208
+Bramble Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3987
+1
+GC
+02*
+Jungle
+Rare
+Sky Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3206
+Azure Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3985
+1
+GC
+02*
+Sky
+Rare
+Corrupt Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3203
+Defiled Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3982
+1
+GC
+02*
+Corruption
+Rare
+Crimson Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3204
+Hematic Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3983
+1
+GC
+02*
+Crimson
+Rare
+Hallowed Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3207
+Divine Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3986
+1
+GC
+02*
+Hallow
+Rare
+Dungeon Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3205
+Stockade Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3984
+1
+GC
+02*
+Dungeon
+Rare
+Frozen Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4405
+Boreal Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4406
+1
+GC
+02*
+Snow
+/
+Ice
+Rare
+Oasis Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4407
+Mirage Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4408
+1
+GC
+02*
+Desert
+Rare
+Obsidian Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4877
+Hellstone Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4878
+1
+GC
+02*
+Any (caught in
+Lava
+)
+Plentiful
+[
+6
+]
+Ocean Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5002
+Seaside Crate
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5003
+1
+GC
+02*
+Ocean
+Rare
+Junk
+[
+edit
+]
+These items generally have no use (except the
+Joja Cola
+(Desktop, Console and Mobile versions)
+) and no
+coin
+value. They can each be stacked up to
+9999
+(Desktop, Console and Mobile versions)
+/
+99
+(Old-gen console and 3DS versions)
+in a single inventory slot. The player will only "catch" these if a lake is too small or if their Fishing Power is too low. When a lake is at least 300 tiles (200 for honey
+[
+1
+]
+) in size or the player's total fishing power is at least 50, the player will no longer catch junk.
+Type
+Value
+Rarity
+Height
+Biome
+Old Shoe
+Internal
+Item ID
+: 2337
+No value
+-1*
+Any
+Any
+Seaweed
+Internal
+Item ID
+: 2338
+No value
+-1*
+Any
+Any
+Tin Can
+Internal
+Item ID
+: 2339
+No value
+-1*
+Any
+Any
+Joja Cola
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5275
+25
+CC
+00*
+Any
+Any
+On the
+Desktop version
+,
+Console version
+, and
+Mobile version
+, junk items that have a rarity of
+-1*
+can be used in an
+Extractinator
+or
+Chlorophyte Extractinator
+to obtain low-level bait.
+This content is transcluded from
+Extractinator
+.
+Joja Cola
+(Desktop, Console and Mobile versions)
+can be purified at the
+Dryad
+to obtain a
+Stardrop
+(Desktop, Console and Mobile versions)
+.
+Enemies
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+During a
+Blood Moon
+event
+, fishing in water can cause several Blood Moon-themed
+enemies
+to spawn. These enemies are:
+Pre-Hardmode
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Hardmode
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+Blood Eel
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Upon retracting the line during a Blood Moon, there is a
+1/6 (16.67%)
+chance (
+1/3 (33.33%)
+with the
+Chum Caster
+) that one of these enemies will spawn.
+[
+7
+]
+Note that
+fishing power
+has no effect on this mechanic, nor does the use of Chum Buckets.
+If the player is using a
+Sonar Potion
+, the spawn will be shown with the enemy's name in red, giving players a second or two to prepare for the oncoming attack. In pre-Hardmode, the only enemies that can appear are the Zombie Merman and the Wandering Eye Fish, with an equal chance of each. In Hardmode, the Dreadnautilus has a
+1/10 (10%)
+chance of appearing, and the other four enemies have equal remaining chances of appearing (
+9/40 (22.5%)
+).
+Town pet
+[
+edit
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This
+section's
+information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+During a
+Blood Moon
+event
+, fishing in water can also spawn an exclusive
+town pet
+: the
+Surly Slime
+.
+If the Surly Slime is not obtained in the world, upon retracting the line during a Blood Moon, there is a
+1/5 (20%)
+chance for each fishing enemy spawn to be replaced with the Surly Slime.
+[
+7
+]
+Note that
+fishing power
+has no effect on this mechanic, nor does the use of Chum Buckets.
+Once the Surly Slime is fished up, it will respawn naturally if killed, without the need to fish up another, and fishing during Blood Moon will not produce new Surly Slimes.
+Crafting
+[
+edit
+]
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Blue Jellyfish Jar
+Blue Jellyfish (bait)
+Bottled Water
+By Hand
+Green Jellyfish Jar
+Green Jellyfish (bait)
+Bottled Water
+Pink Jellyfish Jar
+Pink Jellyfish (bait)
+Bottled Water
+Puffer Shrimp
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+5
+Shrimp
+10
+Blackened Fish
+(Desktop, Console and Mobile versions)
+Red Snapper
+Campfire
+Tuna
+Salmon
+Neon Tetra
+Flounder
+(Desktop, Console and Mobile versions)
+Atlantic Cod
+Trout
+Bass
+Cooked Fish
+Bass
+Cooking Pot
+or
+Cauldron
+Trout
+Atlantic Cod
+only:
+Cooked Fish
+Tuna
+Salmon
+Red Snapper
+Cooked Shrimp
+Shrimp
+Lobster Tail
+(Desktop, Console and Mobile versions)
+Rock Lobster
+(Desktop, Console and Mobile versions)
+Seafood Dinner
+(Desktop, Console and Mobile versions)
+Neon Tetra
+2
+Hemopiranha
+2
+Armored Cavefish
+2
+Chaos Fish
+2
+Crimson Tigerfish
+2
+Damselfish
+2
+Double Cod
+2
+Flarefin Koi
+2
+Ebonkoi
+2
+Obsidifish
+2
+Princess Fish
+2
+Prismite
+2
+Specular Fish
+2
+Stinkfish
+2
+Variegated Lardfish
+2
+Frost Minnow
+2
+Ammo Reservation Potion
+Bottled Water
+Double Cod
+Moonglow
+Placed Bottle
+or
+Alchemy Table
+(Desktop, Console and Mobile versions)
+or
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Calming Potion
+Bottled Water
+Damselfish
+Daybloom
+Endurance Potion
+Bottled Water
+Armored Cavefish
+Blinkroot
+only:
+Heartreach Potion
+Bottled Water
+Crimson Tigerfish
+Daybloom
+Inferno Potion
+Bottled Water
+Flarefin Koi
+Obsidifish
+2
+Fireblossom
+Lifeforce Potion
+Bottled Water
+Prismite
+Moonglow
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Waterleaf
+Love Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Bottled Water
+Princess Fish
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Potion of Return
+(Desktop, Console and Mobile versions)
+Recall Potion
+Obsidifish
+Rage Potion
+Bottled Water
+Hemopiranha
+Deathweed
+only:
+Recall Potion
+Bottled Water
+Specular Fish
+Daybloom
+only:
+Stink Potion
+2
+Bottled Water
+2
+Stinkfish
+Deathweed
+Summoning Potion
+Bottled Water
+Variegated Lardfish
+Moonglow
+Teleportation Potion
+Bottled Water
+Chaos Fish
+Fireblossom
+Warmth Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Bottled Water
+Frost Minnow
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Wormhole Potion
+(Desktop, Console and Mobile versions)
+3
+Bottled Water
+3
+Specular Fish
+Blinkroot
+Wrath Potion
+Bottled Water
+Ebonkoi
+Deathweed
+only:
+Heartreach Potion
+Bottled Water
+Crimson Tigerfish
+Daybloom
+Moonglow
+Placed Bottle
+only:
+Recall Potion
+Bottled Water
+Specular Fish
+Deathweed
+only:
+Stink Potion
+Bottled Water
+Stinkfish
+Deathweed
+Sashimi
+Tuna
+Work Bench
+Salmon
+Red Snapper
+Flounder
+(Desktop, Console and Mobile versions)
+only:
+Sashimi
+Trout
+Mechanics
+[
+edit
+]
+Catch frequency
+[
+edit
+]
+When fishing, there is a hidden
+catch counter
+which tracks the player's progress toward making a catch. The counter normally starts at 0 and increases over time. When it exceeds 660, there is a ((75 + fishing power) / 2) % chance that a fish will bite, capping out at 125 fishing power. The counter then resets to 0, regardless of whether or not there was a bite.
+When fishing in lava with at least two of the following item kinds in use, the counter resets to 240 instead (
+if
+there was no bite): lava bait, a
+Hotline Fishing Hook
+, and/or a lava-proof accessory (either
+Lavaproof Fishing Hook
+(Desktop, Console and Mobile versions)
+or
+Lavaproof Tackle Bag
+(Desktop, Console and Mobile versions)
+). Using all three has the same effect as using only two
+[
+8
+]
+.
+The catch counter increases every tick
+[
+9
+]
+according to these factors:
+1–2 points by default (average 1.5 points per tick)
+A 1 in 60 chance of 60 points (average 1 point per tick)
+Fishing power / 30 points per tick (e.g. 1.667 points per tick at 50 fishing power)
+A (fishing power / 3) % chance of increasing an additional 1–2 points (1.5 × fishing power / 300 points per tick)
+Therefore, a formula for the average catch rate would look like this:
+[math]\displaystyle{ {\frac{660\times\frac{points}{bite}}{\left(1.5+1+\frac{fishing\ power}{30}+1.5\times\frac{fishing\ power}{300}\right)\times\frac{points}{tick}}\div60\times\frac{ticks}{second}} }[/math]
+or simply:
+[math]\displaystyle{ {\frac{11}{2.5+\frac{23}{600}\times{fishing\ power}}\times\frac{seconds}{bite}} }[/math]
+For example, with a fishing power of 125, the player can expect to catch a fish around once every 1.5 seconds:
+[math]\displaystyle{ {\frac{11}{2.5+\frac{23}{600}\times125}\times\frac{seconds}{bite}\approx1.5\times\frac{seconds}{bite}} }[/math]
+Biomes
+[
+edit
+]
+When fishing in lava or honey, the player can only get fishing catches from that specific liquid, regardless of the location of the lake.
+When fishing in water, a player can be eligible for catching fish from multiple
+biomes
+at once if they are in a
+hybrid biome
+. However, certain biomes take priority over others. The priority order is listed in the following table.
+[
+5
+]
+If a player is in multiple biomes but the higher priority biome does not generate a fish, the game will proceed to check for fish in subsequent biomes.
+Desert
+and
+Ocean
+will block all catches from lower priority biomes due to having plentiful catches.
+Specially, when fishing in the Ocean, the game checks for the bobber's location instead of the player's location. The bobber has to be located in the Ocean biome and above
+surface
+to yield Ocean catches.
+Items that can only be caught in "pure" biomes (Forest biome in all layers, from top of the world to bottom they are:
+Space
+/Sky, regular surface
+Forest
+, pure
+Underground
+, pure
+Cavern
+) would require the biome not overlapping with any other biomes. Otherwise, the player can only get fishing catches from the overlapping biomes.
+Remix
+and
+Zenith
+worlds have some special rules about "pure" biomes, see
+Notes
+section below for details.
+Biome
+Standard priority
+Crate priority
+Lava
+1
+1
+Honey
+2
+n/a
+Dungeon
+3
+2
+Corruption
+4
+[
+bp 1
+]
+[
+5
+]
+4
+Crimson
+4
+[
+bp 1
+]
+4
+Hallow
+5
+[
+bp 2
+]
+[
+5
+]
+5
+Glowing Mushroom
+6
+n/a
+Snow
+7
+[
+bp 3
+]
+[
+5
+]
+7
+Jungle
+7
+[
+bp 3
+]
+6
+Ocean
+8
+3
+Desert
+(
+Oasis
+(Desktop, Console and Mobile versions)
+)
+9
+[
+bp 2
+]
+8
+Forest (
+Space/Sky
+)
+10
+[
+bp 4
+]
+9
+Forest (
+Underground
+/
+Cavern
+)
+11
+[
+bp 4
+]
+n/a
+Forest
+(
+Surface
+)
+12
+[
+bp 4
+]
+n/a
+[
+bp 5
+]
+↑
+1.0
+1.1
+When in both Corruption and Crimson, there is a 50% chance of each, both crates and other loots are affected.
+↑
+2.0
+2.1
+When in both Hallow and Desert, there is a 50% chance of each, this only applies for non-crate drops.
+↑
+3.0
+3.1
+When in both Snow and Jungle, there is a 50% chance of each, this only applies for non-crate drops.
+↑
+4.0
+4.1
+4.2
+Pure biome, should not overlap with other biomes, otherwise no fishing catches from this biome can be acquired. Also see
+Notes
+section for special rules in
+Remix
+and
+Zenith
+worlds.
+↑
+No crate is caught solely or especially in the Forest biome, however, there are crates which can be caught in any biome (including Forest). See the
+Crate Mechanics
+section below for further details.
+Notes
+[
+edit
+]
+The background and music playing have a different priority order, and will not necessarily match which
+biome
+is used for generating fish; for example, if Glowing Mushroom music is playing but there is enough Ebonstone nearby, the player will not be able to find Glowing Mushroom quest fish and will get Corruption catches instead.
+(Old-gen console and 3DS versions)
+Additionally,
+Glowing Mushroom biome
+catches require 200 Glowing Mushroom tiles nearby, which is more than is needed to display the Glowing Mushroom biome background and music.
+In
+Not the Bees
+(Desktop, Console and Mobile versions)
+worlds, there is a
+1/2 (50%)
+chance for a fishing attempt not to be considered as a
+Jungle
+attempt and a
+1/2 (50%)
+chance for fishing attempts in honey to be considered as in water instead. The latter also applies to
+Zenith
+(Desktop, Console and Mobile versions)
+worlds.
+In
+Remix
+(Desktop, Console and Mobile versions)
+and
+Zenith
+(Desktop, Console and Mobile versions)
+worlds:
+When fishing in the
+Cavern
+layer (see
+below
+for details about layers), if the fishing attempt yields
+surface
+crates
+, there is a
+1/2 (50%)
+chance for it to be changed to yield
+Ocean
+crates. If the fishing attempt yields other surface catches, there is a
+1/3 (33.33%)
+chance for it to be changed to yield
+Ocean
+catches.
+When fishing in the
+Space
+layer, the player is never considered in the
+Corruption
+or
+Crimson
+.
+Layers
+[
+edit
+]
+When built at the border of the Surface and Underground layers, for example, a setup like this could allow the player to catch Underground fish from the left pool and Surface fish from the right pool.
+See also:
+Layers
+The height requirement (Sky/Surface/Underground/Cavern) is set by the height of the surface of the water, not by the position of the player.
+[
+8
+]
+This can be taken advantage of by creating two adjacent pools of water on different layers. This allows the player to fish in either while standing at the same spot.
+There are five height zones for fishing, with different IDs:
+ID
+Zone
+Height
+0
+Sky
+Fishing surface
+> 50% above Surface Level to the top of the world
+[
+lp 1
+]
+1
+Surface
+Surface Level <
+fishing surface
+≤ 50% above Surface Level
+[
+lp 1
+]
+2
+Underground
+Cavern layer <
+fishing surface
+≤ Surface Level
+3
+Cavern
+300 tiles above world bottom <
+fishing surface
+≤ Cavern layer
+4
+Underworld
+Fishing surface
+≤ 300 tiles from the world bottom
+↑
+1.0
+1.1
+see
+Space § Notes
+Notes
+[
+edit
+]
+In
+Remix
+(Desktop, Console and Mobile versions)
+and
+Zenith
+(Desktop, Console and Mobile versions)
+worlds, the height conditions for the Underground and Caverns zone (ID 2 and 3) are swapped (i.e. catches exclusive to the Cavern layer in a regular world are now exclusive to the Underground layer). Furthermore, if the zone ID for the current fishing attempt is 2 (i.e. attempt in the Cavern layer), then the zone ID has a
+1/2 (50%)
+chance to be set to 1 (i.e. makes the current attempt a
+surface
+attempt).
+Catch quality
+[
+edit
+]
+Chance of successful roll for each catch quality slot at a given displayed Fishing Power. Sharp changes are due to integer rounding.
+There are 6 different catch quality slots for catches, each with its own associated probability:
+[
+4
+]
+Catch quality
+Probability
+Chance at 100
+FP
+[
+cq 1
+]
+Chance at 300
+FP
+[
+cq 1
+]
+Plentiful
+Default catch
+Common
+fishing power / 150, capped at
+1/2
+1/2 (50%)
+1/2 (50%)
+Uncommon
+fishing power / 300, capped at
+1/3
+1/3 (33.33%)
+1/3 (33.33%)
+Rare
+fishing power / 1050, capped at
+1/4
+1/10 (10%)
+1/4 (25%)
+Very Rare
+fishing power / 2250, capped at
+1/5
+1/22 (4.55%)
+1/7 (14.29%)
+Extremely Rare
+[
+cq 2
+]
+fishing power / 4500, capped at
+1/6
+1/45 (2.22%)
+1/15 (6.67%)
+↑
+1.0
+1.1
+Displayed
+Fishing Power. All examples assume that
+luck
+(Desktop, Console and Mobile versions)
+is 0.
+↑
+Also known as "Legendary" in the source code. Information taken from the
+Desktop
+1.4.4.9
+source code, field
+legendary
+in
+Terraria.DataStructures.FishingAttempt.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+The denominators are rounded down. A fishing power of 85, for example, would have a
+1/52 (1.92%)
+chance of an Extremely Rare catch.
+When a new fish is generated, each different catch quality is checked for success, separately from one another. For example, the Uncommon, Rare, and Very Rare rolls might all succeed, while the Common and Extremely Rare rolls fail. Then, depending on which roll(s) succeed as well as factors such as height and biome, the game will generate a fish.
+With some exceptions, the highest catch quality roll that succeeded will take priority over lower catch quality slots in determining which fish a player receives. However, not every catch quality slot will contain a fish that can be caught; in that case, the game will move on to checking lower catch qualities. Success at the higher catch quality roll will
+not
+carry down to lower quality slots. For example, if the Rare roll succeeded but there is no Rare fish available to be caught, the game will move on to checking whether or not the Uncommon roll succeeded; if the Uncommon roll failed, it will move on to checking Common.
+Each biome has a list of available biome-specific fish that can be caught there, based on the catch quality rolls and other factors. If no biome-specific fish is generated, the game will move on to checking subsequent, lower priority biomes. Many of the fish available in catch quality slots vary based on randomness, so succeeding at a catch quality roll in a specific biome does not guarantee that the player will get a specific fish of that quality or any fish of that quality at all. If no fish is selected for the slot, the game will proceed to check more common slots instead and move on to subsequent biomes if and only if none of those slots contain fish either.
+When fishing in the water, a successful Extremely Rare roll will always check for a special catch first (
+Advanced Combat Techniques
+(Desktop, Console and Mobile versions)
+,
+Dread of the Red Sea
+(Desktop, Console and Mobile versions)
+,
+Frog Leg
+,
+Balloon Pufferfish
+, and
+Zephyr Fish
+, in that order). If none of these checks succeed, the game will then check for biome-specific fish.
+All quest fish occupy the Uncommon slot,
+(Old-gen console and 3DS versions)
+except the Mirage Fish and Pixiefish, which are Rare.
+There are only four Plentiful fish:
+Bass
+,
+Trout
+,
+Flounder
+(Desktop, Console and Mobile versions)
+, and
+Rock Lobster
+(Desktop, Console and Mobile versions)
+. If all other checks fail and the player is fishing in the water, they will catch one of these by default: Trout if fishing in the
+Ocean
+, Flounder or Rock Lobster if fishing in the
+Desert
+or
+Oasis
+(Desktop, Console and Mobile versions)
+on
+Desktop version
+,
+Console version
+, and
+Mobile version
+(with Rock Lobster being half as common as Flounder), and Bass otherwise.
+Crate mechanics
+[
+edit
+]
+There is a separate roll to determine if a
+crate
+is caught, defaulting to 10% (or 25% with a
+Crate Potion
+active). A Rare catch will generate a biome crate if available, then if that fails or isn't applicable, an Extremely Rare or Very Rare catch will generate a Golden Crate, an Uncommon catch will generate an Iron Crate, and a Wooden Crate otherwise. In Hardmode on the
+Desktop version
+,
+Console version
+, and
+Mobile version
+, the crate will be the Hardmode-equivalent crate.
+Fishing in honey will never generate a crate. Fishing in lava can only generate crates on the
+Desktop version
+,
+Console version
+, and
+Mobile version
+, and those crates will be either
+Obsidian Crates
+or
+Hellstone Crates
+.
+Stack sizes
+[
+edit
+]
+Stackable fish (i.e.,
+Bomb Fish
+and
+Frost Daggerfish
+) generate in stacks that vary based on the player's fishing power. These can vary significantly, with higher fishing power levels generating higher minimum stack sizes as well as significantly higher maximum stack sizes.
+Notes
+[
+edit
+]
+There are a total of 16 different fishing locations that can yield distinct catches.
+The number of completed quests is tied to the character, rather than the world. The minimum number required for a particular reward can be accrued by completing quests in multiple worlds. The number of completed quests for the purposes of achievements is instead a running total for all characters in all worlds, so multiple characters can contribute to earning achievements.
+There is no overlap between "fishable" fish and critters or enemies: The player may fish up a Golden Carp or Tropical Barracuda, but never a
+Goldfish
+or
+Piranha
+. Even if the player can see a Goldfish in the water, they need a
+Bug Net
+rather than a fishing pole to capture it.
+The bobber will move two or three times per bite, after which the fish will go away, but the line will remain cast. As long as the reel-in occurs before this animation ends, the timing of the click does not affect the quality of the catch.
+It is possible to catch a day's quest fish without having asked the
+Angler
+about it.
+Time must pass naturally from 4:29 AM to 4:30 AM (the start of a new day) before another quest begins.
+Sleeping
+(Desktop, Console and Mobile versions)
+will make time accelerate. This will make completing more quests easier.
+With an
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+, the player can get a new quest immediately.
+(Old-gen console and 3DS versions)
+Crate contents are determined upon opening them. Crates caught in pre-Hardmode can, therefore, yield
+Hardmode
+items if opened during Hardmode. Stocking up on crates before Hardmode can let the player get an early supply of Hardmode ores without breaking
+altars
+.
+Ocean
+-only catches, including quest fish, cannot be caught from a Hallowed or Corrupted/Crimson Ocean. They may be catchable further out towards the map edge, where biome Sand Blocks are farther from the water surface. When the Ocean biome music plays, Ocean fish can be caught.
+On the
+Nintendo
+3DS
+version
+, the player can catch many different fish in the Ocean biome, even those not native to it.
+The minimum height for Sky fishing in all world sizes is higher than that for generating floating lakes. Because of this, a floating lake can be generated too low to be counted as Sky, and will only yield surface fish and crates.
+Fishing can be done on reverse gravity (using the
+Gravitation Potion
+or the
+Gravity Globe
+); the bobber would fall "upwards" into the water, and fish can be caught as usual.
+Weapons
+and
+accessories
+obtained through fishing will never have any
+modifiers
+.
+Despite being used in the crafting recipe, the Angler Earring's fishing power bonus stacks with the Angler Tackle Bag, which again stacks with the Lavaproof Tackle Bag.
+Achievements
+[
+edit
+]
+Hot Reels!
+•
+“Drop a lure in a pool of lava for a pre-fried haul!”
+Catch something in
+lava
+using any
+fishing pole
+.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Tips
+[
+edit
+]
+For tips about efficiently collecting bait, see
+Bait § Tips
+.
+General
+[
+edit
+]
+Standing on the left of the lake enables Glowing Mushroom fishing, while standing on the right enables Forest fishing.
+Building a lake that is suitable for fishing in various biomes can be helpful for getting both biome-exclusive loots and quest fish.
+Buckets
+can be used to duplicate liquids for quick lake building.
+A single lake can be shared between multiple biomes; what matters is what biome(s) the player is in. In the image, the lake can be used for both Forest and Glowing Mushroom biome fishing, as there are not enough Glowing Mushroom biome tiles when standing on the right of the lake.
+Unless intending to summon
+Duke Fishron
+, the
+Truffle Worm
+should not be the upper-leftmost bait item when fishing in the
+Ocean
+.
+Bait
+is used from top-left to bottom-right, meaning that the Truffle Worm should be in the bottom-right square for regular fishing or the top-left square to summon Duke Fishron. Having the Truffle Worm anywhere else will prevent the player from using any bait that follows it in the inventory lineup, leaving them unable to fish.
+The player can defend themselves while fishing without breaking the line using any of the following: a
+Shield of Cthulhu
+(Desktop, Console and Mobile versions)
+, any
+summon
+(as long as it is summoned before the player throws out their line),
+Solar Flare armor's
+(Desktop, Console and Mobile versions)
+explosions, mounts capable of attacking, or any thorns effect such as a
+Thorns Potion
+.
+Considering the difficulty of obtaining
+Chum Buckets
+(Desktop, Console and Mobile versions)
+early on and the lowered bonus given by the second and third buckets, using a single bucket might be preferable in the early game.
+Sonar Potions
+allow players to reel in only their chosen catches.
+For honey or lava, this is hardly worth it, as the player only has a few possibilities, and all of them useful and saleable.
+Otherwise, using Sonar Potions can be more bait-efficient but slower: The additional time spent waiting for undesirable catches to change (with a Sonar Potion) can be longer than the time between bites (without a Sonar Potion).
+If a player is well-stocked on bait and is interested in catching more than just a specific few possibilities, it could be significantly faster (especially with high
+Fishing Power
+) to forego Sonar Potions.
+Alternatively, a player can respond to an unwanted catch by quickly switching to another hotbar slot and back. This quickly rejects the catch without risking the bait.
+On the other hand, bait is only consumed on whichever catches the player actually wants, and the player does not use inventory space on low-value fish.
+Fishing for
+Scaly Truffles
+remains a decent money-maker into Hardmode, and even after getting or beating all the fishable equipment, the player may still need to restock potion ingredients and (via crates) ores/metals.
+Angler quests
+[
+edit
+]
+The Angler gives six different accessories as rewards, but with the
+Tinkerer's Workshop
+, those can be combined into one functional and one informational accessory:
+The
+Tackle Box
+,
+High Test Fishing Line
+, and
+Angler Earring
+combine into the
+Angler Tackle Bag
+(Desktop, Console and Mobile versions)
+.
+The Angler Tackle Bag can later be upgraded to a
+Lavaproof Tackle Bag
+(Desktop, Console and Mobile versions)
+by combining it with a
+Lavaproof Fishing Hook
+(Desktop, Console and Mobile versions)
+.
+The Angler Tackle Bag's fishing power bonus will stack with another Angler Earring and/or a Lavaproof Tackle Bag. All three items together will give a total bonus of 30%.
+The
+Fisherman's Pocket Guide
+(Desktop, Console and Mobile versions)
+,
+Weather Radio
+(Desktop, Console and Mobile versions)
+, and
+Sextant
+(Desktop, Console and Mobile versions)
+combine into the
+Fish Finder
+(Desktop, Console and Mobile versions)
+.
+The Fish Finder later combines with other items to craft a
+PDA
+(Desktop, Console and Mobile versions)
+, which is used to craft the
+Cell Phone
+(Desktop, Console and Mobile versions)
+and eventually the
+Shellphone
+(Desktop, Console and Mobile versions)
+.
+A quest fish cannot be fished
+[
+10
+]
+or picked up
+[
+11
+]
+when the player already has one in inventory, but it is easy enough to stash the fish in a
+storage item
+or even the trash slot (though it is easy to lose the fish this way) and collect multiples.
+Saved quest fish can be turned in the next time that quest fish comes up.
+Similarly, the same daily quest fish will be asked of all players on a world, so one player can supply the day's quest fish for the others. However, if a player of the same name as the one who has already turned in a quest tries to turn in a quest, they will be rejected.
+Note that quest fish do not stack, but 3 chests will suffice to hold 3 copies of each quest fish.
+A player cannot catch more of a quest fish after having turned one in for the day
+[
+10
+]
+.
+Session timing
+[
+edit
+]
+Fishing in long stretches can be tedious and is also not very efficient. It is better to fish in smaller stretches and cherry-pick the times (moon, weather,
+luck
+(Desktop, Console and Mobile versions)
+) when the player has bonuses:
+Any time 3:00 AM or 3:00 PM approaches, the player should check conditions: With overcast/rain, a full moon, or a lucky event (
+Ladybug
+(Desktop, Console and Mobile versions)
+swarm or
+Lantern Night
+(Desktop, Console and Mobile versions)
+), if the other two factors are at least neutral, then it is worth trying for a fishing session.
+Even if the player is not primarily fishing for
+crates
+, the 4-minute duration of a
+Crate Potion
+makes a good benchmark. Even one potion will usually give more than enough time to collect several crates and several copies of a quest fish if one is available.
+Starting a fishing session between 3:00 AM and 4:30 AM or 4:30 PM and 6:00 PM will allow the Crate Potion's duration to cover one of the positive period noted
+above
+while avoiding the following negative period. If conditions are still good when the first potion runs out, a second potion may be worthwhile even if it runs into negative period, and it may even be worth finishing out the Sonar Potion's duration.
+A
+Loadout
+(Desktop, Console and Mobile versions)
+or a
+portable storage
+item allows a quick-change into and out of fishing gear, including swapping
+armor
+for the
+Angler armor
+or
+Captain armor
+.
+Lava fishing
+[
+edit
+]
+See also:
+Lava § Fishing
+Lava
+fishing can begin
+pre-Hardmode
+but can get easier in Hardmode. The player needs at least one out of three factors (bait, pole, accessory), and having two of them will drastically speed up catches:
+In Hardmode, the Angler can award the
+Hotline Fishing Hook
+, a fishing pole that allows lava fishing with any bait.
+(Desktop, Console and Mobile versions)
+Even before Hardmode, lava bait can be caught in
+the Underworld
+. If the player does not have a
+Golden Bug Net
+, they will need to make a
+Lavaproof Bug Net
+.
+(Desktop, Console and Mobile versions)
+Either of the above will allow catching
+Obsidian Crates
+(
+Hellstone Crates
+in Hardmode) in search of a
+Lavaproof Fishing Hook
+. This accessory will allow using any bait and fishing pole to fish in lava. There will also be other useful and/or saleable items caught and found in the crates; if the player has no
+Shadow Key
+, they can save the
+Obsidian Lock Boxes
+until they get one (from the
+Dungeon
+). As noted above, the Lavaproof Fishing Hook can be combined with an Angler Tackle Bag to make a Lavaproof Tackle Bag.
+Having any two of the three (lava bait, Hotline Fishing Hook, or Lavaproof Fishing Hook/Lavaproof Tackle Bag) will produce catches much faster. This will be especially useful when fishing for the rare
+Lava Charm
+.
+Using all three
+lava
+fishing enablers (
+Hotline Fishing Hook
+,
+Lavaproof Fishing Hook
+, lava critter bait) will  give an additional bonus when fishing in lava.
+Maximum Fishing Power
+[
+edit
+]
+The maximum possible Fishing Power is 374.
+Item bonuses add to 188:
++50 for
+Golden Fishing Rod
++50 for
+bait
+(e.g.
+Master Bait
+)
++15 for
+Fishing Potion
++15 for
+Angler armor
+or
+Captain armor
++5 for Angler Hat or Captain Hat
++5 for Angler Vest or Captain Vest
++5 for Angler Pants or Captain Pants
++10 for
+Angler Earring
++10 for
+Angler Tackle Bag
+(Desktop, Console and Mobile versions)
++10 for
+Lavaproof Tackle Bag
+(Desktop, Console and Mobile versions)
++10 for
+Fishing Bobber
+(Desktop, Console and Mobile versions)
+(Desktop, Console and Mobile versions)
++5 for having
+Tipsy
+(Desktop, Console and Mobile versions)
++5 for sitting on a
+Toilet
+/
+Chair
+, and +5 for the
+Inner Tube
+This can be done by using any item that provides underwater mobility (
+Flipper Potion
+,
+Neptune's Shell
+,
+Fishron Wings
+, etc.). This will disable the floating effect of the Inner Tube, making sitting in water possible.
++3 for
+Gummy Worm
+(Desktop, Console and Mobile versions)
+The
+weather
+and
+moon phase
+bonuses multiply that:
+30% for fishing at dawn or dusk: 188 × 1.3 = 244.4
+20% for Rain: 244.4 × 1.2 = 293.28
+10% for cloudiness: 293.28 × 1.1 = 322.608
+10% for Full moon: 322.608 × 1.1 = 354.8688 ≈ 354
+The
+Chum Bucket
+(Desktop, Console and Mobile versions)
+adds further bonuses:
++11 for the first bucket: 354 + 11 = 365
++6 for the second bucket: 365 + 6 = 371
++3 for the third bucket: 371 + 3 = 374
+Luck
+(Desktop, Console and Mobile versions)
+has the potential to further increase Fishing Power: with positive luck and under perfect circumstances, 374 Fishing Power can randomly become up to 523 Fishing Power for any given cast.
+Minimum Fishing Power
+[
+edit
+]
+The minimum Fishing Power a player can achieve is 1 by using the
+Wood Fishing Pole
+and
+Monarch Butterfly
+, both of which add +5 fishing power.
+The
+weather
+,
+moon phase
+and the lake penalties can decrease that further:
+-10% for New moon: 10 × 0.9 = 9
+-20% for fishing at midnight or midday: 9 * 0.8 = 7.2
+-75% for fishing in a lake that has a size of 75 tiles: 7.2 * 0.25 = 1.8  = 1
+As with the maximum Fishing Power, having negative luck may decrease it down to 0.
+When to stop fishing
+[
+edit
+]
+Once a player has their
+Golden Bug Net
+(Desktop, Console and Mobile versions)
+,
+Golden Fishing Rod
+,
+Fish Finder
+(Desktop, Console and Mobile versions)
+,
+Bottomless Water Bucket
+(Desktop, Console and Mobile versions)
+and
+Super Absorbant Sponge
+(Desktop, Console and Mobile versions)
+for water handling,
+Bottomless Honey Bucket
+(Desktop, Console and Mobile versions)
+and
+Honey Absorbant Sponge
+(Desktop, Console and Mobile versions)
+for honey handling, and an
+Angler Tackle Bag
+(Desktop, Console and Mobile versions)
+(or even two Angler Tackle Bags, and/or a spare
+Angler Earring
+), the Angler can give them little else. Fishing without the Angler can still be profitable, notably by collecting crates and other special catches.
+On the
+Old-gen console version
+and
+Nintendo
+3DS
+version
+, Angler reward chances generally rise over time, but after the 150th Angler quest, most of the reward chances go back to their initial odds and stay there. Once the player has obtained the important pre-Hardmode rewards, they should leave off Angler quests until Hardmode, and hopefully avoid hitting the deadline before getting the Hardmode rewards. On these versions, it is also helpful to stockpile crates before Hardmode, which can be opened in Hardmode for an early source of Hardmode ores and metals.
+After Hardmode, there are only a couple more weapons and a mount to catch (
+Toxikarp
+(Desktop, Console and Mobile versions)
+or
+Bladetongue
+(Desktop, Console and Mobile versions)
+,
+Crystal Serpent
+(Desktop, Console and Mobile versions)
+,
+Scaly Truffle
+(Desktop, Console, Old-gen console and Mobile versions)
+). The Angler only has two additional rewards to provide:
+Fin Wings
+for mobility on par with some early Hardmode Wings, and the
+Hotline Fishing Hook
+for fishing in lava (which can likely become redundant if the player has already obtained the
+Lavaproof Fishing Hook
+(Desktop, Console and Mobile versions)
+or
+Lavaproof Tackle Bag
+(Desktop, Console and Mobile versions)
+or they have huge quantities of Underworld critters). Once a player has all of these items, they are done with Angler quests. Fishing can still provide potion resupply, metals (especially the alternates), several items that can be obtained without going to the respective biomes (i.e.
+Divine Crate
+is able to give the player
+Souls of Light
+and
+Crystals
+,
+Hematic Crate
+can give
+Ichor
+and
+Souls of Night
+and generally the Hardmode crates can provide a player with Hardmode ores and bars without needing to smash the
+Demon
+/
+Crimson Altars
+and going to mine them) and money (the Scaly Truffle is a good target), but the post-Plantera stage adds nothing new.
+Trivia
+[
+edit
+]
+(Old-gen console and 3DS versions)
+The
+Neon Tetra
+has no use, aside from its coin value of
+15
+SC
+.
+The
+Double Cod
+is required to make an
+Ammo Reservation Potion
+, possibly a reference to the acronym for the first-person shooter video game franchise
+Call of Duty
+.
+The Seaweed junk and the
+Seaweed
+pet-summoning item is one of the three pairs of items that share the same name. The other pairs of items are: the
+Princess Dress
+from
+Goodie Bags
+and the
+Princess Dress
+from Clothier; Corrupt and Crimson
+Deathweed Planter Boxes
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Added
+Captain armor
+.
+Added a splash sound when catching a fish.
+Fish
+now visually appear in the
+water
+while you are fishing.
+Sitting on
+Chairs
+now grant the same +5 fishing power as
+Toilets
+.
+Using all three
+lava
+fishing enablers (
+Hotline Fishing Hook
+,
+Lavaproof Fishing Hook
+, lava critter bait) will now give you an additional bonus when fishing in lava.
+Advanced Combat Techniques
+drop chance increased by ~33%.
+Bewitching Table
+now available as a drop when fishing in the
+Dungeon
+.
+Barnacle Staff
+now available as a drop when fishing in the
+Jungle
+during
+Hardmode
+.
+3 new
+paintings
+are now available by fishing.
+Desktop 1.4.4
+:
+It is now possible to fish while partially submerged in water, as long as the player's arms are above the bobber.
+When fishing in a Hallowed Oasis, it is now possible to obtain both Hallowed or Oasis fish. This same rule does not apply to the more invasive Corruption/Crimson.
+Touching liquid when the
+Inner Tube
+or
+Mollusk Whistle
+is active now grants +5 fishing power.
+Sitting on Toilets now grants +5 fishing power.
+Tipsy
+debuff now grants +5 fishing power.
+Added
+Fishing Bobbers
+.
+Added
+Surly Slime
+, which can be fished in water during a Blood Moon.
+Desktop 1.4.1
+:
+Removed downscaling effect on high Fishing Powers introduced in 1.4.0.1.
+Adjusted Mirage Fish and Pixiefish to be "uncommon" instead of "rare", to match other quest fish.
+Desktop 1.4.0.5
+:
+Ammo
+slots are now prioritized when selecting bait to use.
+Dungeon
+fishing now prioritizes Dungeon loot over overlapping
+biomes
+.
+Desktop 1.4.0.1
+:
+Added
+Desert
+(including
+Oasis
+) as a fishing biome.
+Added
+Blood Moon
+fishing: 5 new enemies can now be fished in water during a Blood Moon.
+Added
+Flounder
+and
+Rock Lobster
+.
+Added
+Chum Caster
+and
+Scarab Fishing Rod
+.
+Added
+Water Strider
+,
+Gold Water Strider
+,
+Maggot
+,
+Ladybug
+,
+Gold Ladybug
+,
+Magma Snail
+,
+Lavafly
+,
+Hell Butterfly
+,
+Black Dragonfly
+,
+Blue Dragonfly
+,
+Green Dragonfly
+,
+Orange Dragonfly
+,
+Red Dragonfly
+,
+Yellow Dragonfly
+, and
+Gold Dragonfly
+as baits.
+Added
+Frozen Crate
+,
+Oasis Crate
+,
+Obsidian Crate
+, and
+Ocean Crate
+along with
+Hardmode variants
+to all the crates.
+Added
+Chum Bucket
+.
+Added two additional ways to fish in lava:
+Lavaproof Fishing Hook
+and
+Underworld
+bait.
+Pre-Hardmode crates no longer give Hardmode ores.
+Angler quest rewards no longer drop off after 150 quests.
+Fishing Power is now affected by
+Luck
+.
+Now high Fishing Powers will be scaled down. The higher the Fishing Power is, the stronger will the scaling effect be.
+Desktop 1.3.0.5
+: Fixed a bug where the
+Seedler
+could be obtained through fishing.
+Desktop 1.3.0.4
+: Loot from fishing is now properly highlighted in the new items highlight system.
+Desktop 1.3.0.1
+:
+Added
+Jungle Crate
+,
+Sky Crate
+,
+Corrupt Crate
+,
+Crimson Crate
+,
+Hallowed Crate
+, and
+Dungeon Crate
+.
+Sky Quest Fish can no longer be caught on the Surface.
+Reduced the number of water tiles needed to fish successfully in the sky.
+Desktop 1.2.4.1
+:
+Fixed bug where repeated clicks after your line broke would nevertheless produce a catch.
+Fixed bug causing
+Seaweed (junk)
+to turn into
+Seaweed
+(pet item) if in the inventory of a dying
+Mediumcore
+character (the Seaweed now simply disappears).
+Desktop 1.2.4
+: Introduced.
+Console version
+Console 1.0.933.1
+: Made changes from PS4’s 1.0.750.0 update. (
+)
+Console 1.0.750.0
+: (
+)
+Added Jungle, Sky, Corrupt, Crimson, Hallowed, and Dungeon Crates.
+Sky Quest Fish can no longer be caught on the Surface.
+Reduced the number of water tiles needed to fish successfully in the sky.
+Console 1.07
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+:
+Bobber mechanics updated to match Desktop 1.3.0.1.
+Added Jungle, Sky, Corrupt, Crimson, Hallowed, and Dungeon Crates.
+Sky Quest Fish can no longer be caught on the Surface.
+Reduced the number of water tiles needed to fish successfully in the sky.
+Mobile 1.2.11212
+: Introduced, with different bobber mechanics.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+1.2
+1.3
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GetFishingPondState()
+in
+Terraria.Projectile.cs
+. The number of connected tiles of honey will be multiplied by 1.5 (rounded down), so actual tile count for honey can be calculated by multiplying the requirement by 2/3 (rounded up). There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+GetFishingConditions()
+in
+Terraria.Player.cs
+and
+FishingCheck()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Fishing_GetPowerMultiplier()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+4.0
+4.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+FishingCheck_RollDropLevels()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+5.0
+5.1
+5.2
+5.3
+5.4
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+FishingCheck_RollItemDrop()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Obsidian Crates
+and
+Hellstone Crates
+are technically a Plentiful catch, but occur only 1 in 5 successful crate catches. This makes the lava crates technically 5× rarer than other crates, but because there are no lava catches in the Plentiful, Common, or Uncommon quality slots, lava crates are not actually much more rare than (and, depending on the player's
+Fishing Power
+, they could be much
+more
+common than) other crates in their respective environments.
+↑
+7.0
+7.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+FishingCheck_RollEnemySpawns()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+8.0
+8.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+FishingCheck()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+↑
+10.0
+10.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+FishingCheck_ProbeForQuestFish()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GetItem()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

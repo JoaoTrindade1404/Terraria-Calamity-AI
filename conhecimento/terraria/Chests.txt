@@ -1,0 +1,3166 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Chests
+.
+Chests
+Statistics
+Type
+Furniture
+Storage
+Crafting material
+Placeable
+✔️
+(2 wide × 2 high)
+Use time
+15
+(Very fast)
+Rarity
+00*
+Buy
+3
+GC
+(Golf Chest)
+Research
+1 required
+Internal
+Item ID
+:
+48
+Internal
+Tile ID
+:
+21, 467
+“
+I hear there's a secret treasure... oh never mind.
+—
+The
+Merchant
+For inventory management functions and renaming, see
+Storage item § Functions
+.
+Chests
+are
+storage items
+. They are accessed using
+⚷
+Open / Activate
+and can store up to 40 item stacks in rows of
+10×4 /
+8×5. In addition to being craftable, a number of Chests are placed in random locations during world generation. The loot contained in these Chests is determined during world generation, and will not change if the world enters
+Hardmode
+.
+Chests cannot be broken with items inside (the
+blocks
+a filled Chest is placed on would also have this trait). However, the
+Block Swap
+feature allows the player to change the type of a Chest without having to destroy it. Some types of Chests can be locked by the player using a
+Chest Lock
+. When doing so, they will require a
+key
+to open again.
+When a chest receives a signal from
+Wire
+, it will attempt to pick up dropped items within a 12×12-tile rectangle centered on the chest. Upon successfully picking up an item, an animation of the item flying into the chest will be played, and items in that chest will be sorted (as if the
+Sort Items
+function is used on it).
+[
+1
+]
+There are 22 varieties of naturally-occurring Chests (6 of which cannot be crafted), 48 craftable ones and 1 purchasable Chest, plus the
+Barrel
+and
+Trash Can
+, for a total of 55 Chest types and 57 placed storage items overall (besides
+Dressers
+and
+portable storage
+items).
+Contents
+1
+Natural Chests
+2
+Other Chests
+3
+Crafting
+3.1
+Trapped Chests
+3.2
+Shimmer transmutation
+4
+Surface loot
+5
+Underground loot
+5.1
+Underground
+5.2
+Cavern
+5.3
+Dungeon
+5.4
+Pyramid
+6
+Tips
+7
+Trivia
+8
+History
+9
+References
+Natural Chests
+[
+edit
+]
+Placed Chests, with other storage items. Click the image to view a summary of each row.
+Type
+Found in
+Notes
+Sell
+Chest
+Internal
+Item ID
+: 48
+Surface
+Basic crafted Chest.
+To craft, see the
+Craftable Chests section
+below.
+For its loot, see the
+Surface loot section
+.
+1
+SC
+Gold Chest
+Internal
+Item ID
+: 306
+Underground
+(unlocked)
+Dungeon
+(locked)
+Locked Gold Chests require one
+Golden Key
+each.
+10
+SC
+Frozen Chest
+Internal
+Item ID
+: 681
+Ice biomes
+To craft, see the
+Craftable Chests section
+below.
+10
+SC
+Ivy Chest
+Internal
+Item ID
+: 680
+Jungle Shrines
+Living Mahogany Trees
+10
+SC
+Lihzahrd Chest
+Internal
+Item ID
+: 1142
+Jungle Temple
+To craft, see the
+Craftable Chests section
+below.
+1
+SC
+Living Wood Chest
+Internal
+Item ID
+: 831
+Living Trees
+To craft, see the
+Craftable Chests section
+below.
+10
+SC
+Mushroom Chest
+Internal
+Item ID
+: 2544
+Glowing Mushroom biomes
+To craft, see the
+Craftable Chests section
+below.
+1
+SC
+Rich Mahogany Chest
+Internal
+Item ID
+: 626
+Underground Jungle
+To craft, see the
+Craftable Chests section
+below.
+1
+SC
+Sandstone Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4267
+Underground Desert
+To craft, see the
+Craftable Chests section
+below.
+1
+SC
+Skyware Chest
+Internal
+Item ID
+: 838
+Floating Islands
+To craft, see the
+Craftable Chests section
+below.
+10
+SC
+Water Chest
+Internal
+Item ID
+: 1298
+Oceans
+, and, rarely, other water bodies
+To craft, see the
+Craftable Chests section
+below.
+(Desktop, Console and Mobile versions)
+1
+SC
+Web Covered Chest
+Internal
+Item ID
+: 952
+Spider Nests
+1
+SC
+Granite Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3125
+Granite Caves
+To craft, see the
+Craftable Chests section
+below.
+1
+SC
+Marble Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3181
+Marble Caves
+To craft, see the
+Craftable Chests section
+below.
+1
+SC
+Shadow Chest
+Internal
+Item ID
+: 328
+Underworld
+Requires the
+Shadow Key
+.
+10
+SC
+Golden Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3885
+Pirate Invasion
+2
+GC
+Corruption Chest
+Internal
+Item ID
+: 1529
+Dungeon
+Requires one
+Corruption Key
+.
+Plantera
+must be defeated before opening.
+5
+SC
+Crimson Chest
+Internal
+Item ID
+: 1530
+Dungeon
+Requires one
+Crimson Key
+.
+Plantera
+must be defeated before opening.
+5
+SC
+Hallowed Chest
+Internal
+Item ID
+: 1531
+Dungeon
+Requires one
+Hallowed Key
+.
+Plantera
+must be defeated before opening.
+5
+SC
+Ice Chest
+Internal
+Item ID
+: 1532
+Dungeon
+Requires one
+Frozen Key
+.
+Plantera
+must be defeated before opening.
+5
+SC
+Jungle Chest
+Internal
+Item ID
+: 1528
+Dungeon
+Requires one
+Jungle Key
+.
+Plantera
+must be defeated before opening.
+5
+SC
+Desert Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4712
+Dungeon
+Requires one
+Desert Key
+.
+Plantera
+must be defeated before opening.
+5
+SC
+Dead Man's Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3988
+Traps
+Rigged with a large variety of
+traps
+when found.
+Functions as a
+mechanism
+.
+1
+SC
+Other Chests
+[
+edit
+]
+Type
+Source
+Sell
+Golf Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4265
+Purchased from the
+Golfer
+for
+3
+GC
+with a
+golf score
+over 500.
+60
+SC
+Crafting
+[
+edit
+]
+All crafted Chests can be sold for
+1
+SC
+, except the Dynasty Chest, Steampunk Chest and Honey Chest, which all sell for
+64
+CC
+.
+Result
+Ingredients
+Crafting station
+Nebula Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4195
+Nebula Brick
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Solar Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4153
+Solar Brick
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Stardust Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4216
+Stardust Brick
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Vortex Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4174
+Vortex Brick
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Bone Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2615
+Bone
+8
+Any Iron Bar
+2
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Gothic Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5745
+Gothic Brick
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Librarian Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6005
+Librarian Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Bookcase
+Lesion Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3965
+Lesion Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2617
+Flesh Block
+8
+Any Iron Bar
+2
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2748
+Glass
+8
+Any Iron Bar
+2
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Boulder Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6118
+Boulder Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Stone Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5886
+Gray Brick
+8
+Any Iron Bar
+2
+Honey Chest
+Internal
+Item ID
+: 2249
+Honey Block
+8
+Any Iron Bar
+2
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+only:
+Frozen Chest
+Internal
+Item ID
+: 681
+Ice Block
+8
+Any Iron Bar
+2
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Snow Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5805
+Snow Block
+8
+Any Iron Bar
+2
+only:
+Lihzahrd Chest
+Internal
+Item ID
+: 1142
+Lihzahrd Brick
+8
+Any Iron Bar
+2
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Feywood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5697
+Feywood
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+only:
+Living Wood Chest
+Internal
+Item ID
+: 831
+Wood
+8
+Any Iron Bar
+2
+Cloud Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5962
+Cloud
+8
+Any Iron Bar
+2
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Duskware Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5982
+Moonplate Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Harpy Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5939
+Harpy Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+only:
+Skyware Chest
+Internal
+Item ID
+: 838
+Sunplate Block
+8
+Any Iron Bar
+2
+Slime Chest
+Internal
+Item ID
+: 2574
+Slime Block
+8
+Any Iron Bar
+2
+Solidifier
+Steampunk Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2250
+Cog
+8
+Any Iron Bar
+2
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Aetherium Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5556
+Aetherium Brick
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Work Bench
+Ash Wood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5198
+Ash Wood
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Balloon Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5177
+Any Balloon
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Bamboo Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4574
+Bamboo
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Blue Dungeon Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2614
+Blue Brick
+8
+Any Iron Bar
+2
+Boreal Wood Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2559
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+8
+Any Iron Bar
+2
+Cactus Chest
+Internal
+Item ID
+: 2616
+Cactus
+8
+Any Iron Bar
+2
+Chest
+Internal
+Item ID
+: 48
+Wood
+8
+Any Iron Bar
+2
+Crimtane Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5784
+Crimtane Brick
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Crystal Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3884
+Crystal Block
+(Desktop, Console and Mobile versions)
+20
+Any Iron Bar
+2
+Demonite Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5763
+Demonite Brick
+8
+Any Iron Bar
+2
+Dynasty Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2230
+Dynasty Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+8
+Any Iron Bar
+2
+Easter Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5865
+Easter Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Ebonwood Chest
+Internal
+Item ID
+: 625
+Ebonwood
+8
+Any Iron Bar
+2
+Fallen Star Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5609
+Fallen Star Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Fancy Hallowed Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5720
+Hallowed Brick
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Flinx Fur Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5826
+Flinx Fur Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Forbidden Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6074
+Forbidden Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Granite Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3125
+Smooth Granite Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Green Dungeon Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2612
+Green Brick
+8
+Any Iron Bar
+2
+Jellyfish Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5905
+Jellyfish Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Marble Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3181
+Smooth Marble Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Martian Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2814
+Martian Conduit Plating
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Meteorite Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3180
+Meteorite Brick
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Mushroom Chest
+Internal
+Item ID
+: 2544
+Glowing Mushroom
+8
+Any Iron Bar
+2
+Obsidian Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2618
+Obsidian
+6
+Hellstone
+2
+Any Iron Bar
+2
+Office Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6051
+Office Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Palm Wood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2526
+Palm Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+8
+Any Iron Bar
+2
+Pearlwood Chest
+Internal
+Item ID
+: 627
+Pearlwood
+8
+Any Iron Bar
+2
+Pine Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5846
+Pine Wood
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Pine Tree Block
+(Desktop, Console, Old-gen console and Mobile versions)
+8
+Any Iron Bar
+2
+Pink Dungeon Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2613
+Pink Brick
+8
+Any Iron Bar
+2
+Pumpkin Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2619
+Pumpkin
+8
+Any Iron Bar
+2
+Reef Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5156
+Reef Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Rich Mahogany Chest
+Internal
+Item ID
+: 626
+Rich Mahogany
+8
+Any Iron Bar
+2
+Sandstone Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4267
+Smooth Sandstone
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Shadewood Chest
+Internal
+Item ID
+: 914
+Shadewood
+8
+Any Iron Bar
+2
+Spider Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3939
+Spider Nest Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Spike Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6028
+Spike Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Spooky Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 2620
+Spooky Wood
+8
+Any Iron Bar
+2
+Water Chest
+Internal
+Item ID
+: 1298
+Aquarium Block
+(Desktop, Console and Mobile versions)
+8
+Any Iron Bar
+2
+Trapped Chests
+[
+edit
+]
+Most Chests can be crafted into
+Trapped Chests
+, losing their storage capability in exchange of making them a
+mechanism
+.
+Result
+Ingredients
+Crafting station
+Trapped Aetherium Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5567
+Aetherium Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Trapped Ash Wood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5209
+Ash Wood Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Balloon Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5188
+Balloon Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Bamboo Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4585
+Bamboo Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Blue Dungeon Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3693
+Blue Dungeon Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Wire
+10
+Trapped Bone Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3694
+Bone Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Boreal Wood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3689
+Boreal Wood Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Wire
+10
+Trapped Boulder Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6131
+Boulder Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Cactus Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3695
+Cactus Chest
+Wire
+10
+Trapped Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3665
+Chest
+Wire
+10
+Trapped Cloud Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5974
+Cloud Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Corruption Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3680
+Corruption Chest
+Wire
+10
+Trapped Crimson Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3681
+Crimson Chest
+Wire
+10
+Trapped Crimtane Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5797
+Crimtane Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Crystal Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3886
+Crystal Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Demonite Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5776
+Demonite Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Desert Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4713
+Desert Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Duskware Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5995
+Duskware Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Dynasty Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3684
+Dynasty Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Easter Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5878
+Easter Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Ebonwood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3668
+Ebonwood Chest
+Wire
+10
+Trapped Fallen Star Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5620
+Fallen Star Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Fancy Hallowed Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5731
+Fancy Hallowed Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Feywood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5708
+Feywood Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Flesh Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3696
+Flesh Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Flinx Fur Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5839
+Flinx Fur Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Forbidden Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6087
+Forbidden Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Frozen Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3672
+Frozen Chest
+Wire
+10
+Trapped Glass Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3700
+Glass Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Gold Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3666
+Gold Chest
+Wire
+10
+Trapped Golden Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3887
+Golden Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Golf Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4266
+Golf Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Gothic Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5754
+Gothic Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Granite Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3703
+Granite Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Green Dungeon Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3691
+Green Dungeon Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Wire
+10
+Trapped Hallowed Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3682
+Hallowed Chest
+Wire
+10
+Trapped Harpy Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5952
+Harpy Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Honey Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3685
+Honey Chest
+Wire
+10
+Trapped Ice Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3683
+Ice Chest
+Wire
+10
+Trapped Ivy Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3671
+Ivy Chest
+Wire
+10
+Trapped Jellyfish Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5918
+Jellyfish Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Jungle Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3679
+Jungle Chest
+Wire
+10
+Trapped Lesion Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3976
+Lesion Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Librarian Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6018
+Librarian Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Lihzahrd Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3677
+Lihzahrd Chest
+Wire
+10
+Trapped Living Wood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3673
+Living Wood Chest
+Wire
+10
+Trapped Marble Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3704
+Marble Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Martian Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3701
+Martian Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Meteorite Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3702
+Meteorite Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Mushroom Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3688
+Mushroom Chest
+Wire
+10
+Trapped Nebula Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4206
+Nebula Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Obsidian Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3697
+Obsidian Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Wire
+10
+Trapped Office Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6064
+Office Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Palm Wood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3687
+Palm Wood Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Pearlwood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3670
+Pearlwood Chest
+Wire
+10
+Trapped Pine Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5857
+Pine Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Pink Dungeon Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3692
+Pink Dungeon Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Wire
+10
+Trapped Pumpkin Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3698
+Pumpkin Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Reef Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5167
+Reef Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Rich Mahogany Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3669
+Rich Mahogany Chest
+Wire
+10
+Trapped Sandstone Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4268
+Sandstone Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Shadewood Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3675
+Shadewood Chest
+Wire
+10
+Trapped Shadow Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3667
+Shadow Chest
+Wire
+10
+Trapped Skyware Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3674
+Skyware Chest
+Wire
+10
+Trapped Slime Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3690
+Slime Chest
+Wire
+10
+Trapped Snow Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5818
+Snow Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Solar Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4164
+Solar Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Spider Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3950
+Spider Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Spike Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 6041
+Spike Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Spooky Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3699
+Spooky Chest
+(Desktop, Console, Old-gen console and Mobile versions)
+Wire
+10
+Trapped Stardust Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4227
+Stardust Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Steampunk Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3686
+Steampunk Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Stone Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5897
+Stone Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Vortex Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4185
+Vortex Chest
+(Desktop, Console and Mobile versions)
+Wire
+10
+Trapped Water Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3678
+Water Chest
+Wire
+10
+Trapped Web Covered Chest
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3676
+Web Covered Chest
+Wire
+10
+Shimmer transmutation
+[
+edit
+]
+Shimmer
+(Desktop, Console and Mobile versions)
+Output
+Input
+Corruption Chest
+Corruption Key
+Crimson Chest
+Crimson Key
+Desert Chest
+(Desktop, Console and Mobile versions)
+Desert Key
+(Desktop, Console and Mobile versions)
+Hallowed Chest
+Hallowed Key
+Ice Chest
+Frozen Key
+Jungle Chest
+Jungle Key
+Surface loot
+[
+edit
+]
+Ordinary Chests that occur naturally on the
+Surface
+contain various loot that the player can take and place in their own inventory. Each Chest contains a single "rare item" and an assortment of randomly chosen common items.
+Primary items
+(only one)
+Item
+Quantity
+Chance
+Spear
+1
+1/10 (10%)
+Blowpipe
+1
+1/10 (10%)
+Wooden Boomerang
+1
+1/10 (10%)
+Aglet
+1
+1/10 (10%)
+Climbing Claws
+1
+1/10 (10%)
+Umbrella
+1
+1/10 (10%)
+Guide to Plant Fiber Cordage
+(Desktop, Console and Mobile versions)
+1
+1/10 (10%)
+Wand of Sparking
+(Desktop, Console and Mobile versions)
+1
+1/10 (10%)
+Radar
+(Desktop, Console and Mobile versions)
+1
+1/10 (10%)
+Step Stool
+(Desktop, Console and Mobile versions)
+1
+1/10 (10%)
+Secondary items
+Item
+Quantity
+Chance
+Glowstick
+(in regular worlds)
+Rainbow Glowstick
+(Desktop, Console and Mobile versions)
+(in
+Celebration Mk 10
+or
+Rainbow road
+worlds)
+40–75
+1/6 (16.67%)
+Throwing Knife
+150–300
+1/6 (16.67%)
+Herb Bag
+(Desktop, Console and Mobile versions)
+1–4
+1/6 (16.67%)
+Can Of Worms
+(Desktop, Console and Mobile versions)
+1–4
+1/6 (16.67%)
+Grenade
+3–5
+1/3 (33.33%)
+Copper Bar
+3–10
+1/2 (50%)
+Tin Bar
+Iron Bar
+3–10
+1/2 (50%)
+Lead Bar
+Rope
+50–100
+1/2 (50%)
+Wooden Arrow
+25–50
+2/3 (66.67%)
+Shuriken
+Lesser Healing Potion
+3–5
+1/2 (50%)
+Recall Potion
+3–5
+2/3 (66.67%)
+Ironskin Potion
+1–2
+2/3 (66.67%)
+Shine Potion
+Night Owl Potion
+Swiftness Potion
+Mining Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Builder Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Torch
+10–20
+1/2 (50%)
+Bottle
+Silver Coin
+10–29
+1/2 (50%)
+Wood
+50–99
+1/2 (50%)
+Balloony Beads
+(Desktop, Console and Mobile versions)
+1
+1/12 (8.33%)
+Cat Chime
+(Desktop, Console and Mobile versions)
+Chicken Charm
+(Desktop, Console and Mobile versions)
+Cow Bell
+(Desktop, Console and Mobile versions)
+Crow's Beak
+(Desktop, Console and Mobile versions)
+Dog Collar
+(Desktop, Console and Mobile versions)
+Fairy Choker
+(Desktop, Console and Mobile versions)
+Froggy Neckband
+(Desktop, Console and Mobile versions)
+Goat's Tuft
+(Desktop, Console and Mobile versions)
+Grim Old Barb
+(Desktop, Console and Mobile versions)
+Mean Goblin's Spikes
+(Desktop, Console and Mobile versions)
+Old Companion Locket
+Turkey Wattle Necklace
+(Desktop, Console and Mobile versions)
+Vampire Pendant
+(Desktop, Console and Mobile versions)
+Note:
+A Chest can only contain one type of bar, and only the types of which the ore is generated naturally in the world.
+The column Chance is the probability of the items to be contained in the chest. The quantity of some specific items is not uniformly distributed.
+Secondary items are generated in the order shown in the table, so their relative order in the chest is the same as in the table above.
+Underground loot
+[
+edit
+]
+This content is transcluded from
+Gold Chest § Loot
+.
+The loot for any given chest is determined by the location in which it is found. Each chest contains a single primary item and an assortment of randomly chosen common items. The primary item is first placed in the chest, then each "set" of common items is checked to see whether or not it will be added. If a set is chosen to be added, a single item from the list is added to the chest.
+Sets are displayed in the list below divided by horizontal borders. For example, the
+Wooden Arrow
+and the
+Shuriken
+both reside in the same set, so they will never both appear in the same chest.
+Underground
+[
+edit
+]
+Primary items
+(only one)
+Item
+Quantity
+Chance
+Band of Regeneration
+1
+1/6 (16.67%)
+Magic Mirror
+1
+1/6 (16.67%)
+Cloud in a Bottle
+1
+1/6 (16.67%)
+Hermes Boots
+1
+1/6 (16.67%)
+Mace
+1
+1/6 (16.67%)
+Shoe Spikes
+1
+1/6 (16.67%)
+Common items
+Item
+Quantity
+Chance
+Extractinator
+1
+1/20 (5%)
+Flare Gun
++
+Flare
+(25–50)
+19/400 (4.75%)
+Bomb
+10–19
+1/3 (33.33%)
+Angel Statue
+1
+1/5 (20%)
+Rope
+50–100
+1/3 (33.33%)
+Iron Bar
+(in worlds with Iron)
+Lead Bar
+(in worlds with Lead)
+5–14
+1/2 (50%)
+Silver Bar
+(in worlds with Silver)
+Tungsten Bar
+(in worlds with Tungsten)
+Wooden Arrow
+25–49
+1/2 (50%)
+Shuriken
+Lesser Healing Potion
+3–5
+1/2 (50%)
+Regeneration Potion
+1–2
+2/3 (66.67%)
+Shine Potion
+Night Owl Potion
+Swiftness Potion
+Archery Potion
+Gills Potion
+Hunter Potion
+Mining Potion
+Dangersense Potion
+Recall Potion
+2–4
+2/3 (66.67%)
+Torch
+10–20
+1/2 (50%)
+Silver Coin
+50–89
+1/2 (50%)
+Balloony Beads
+1
+1/12 (8.33%)
+Cat Chime
+Chicken Charm
+Cow Bell
+Crow's Beak
+Dog Collar
+Fairy Choker
+Froggy Neckband
+Goat's Tuft
+Grim Old Barb
+Mean Goblin's Spikes
+Old Companion Locket
+Turkey Wattle Necklace
+Vampire Pendant
+Cavern
+[
+edit
+]
+Gold Chests that are generated within 250 tiles of the bottom of the world contain the same common items as
+Shadow Chests
+.
+The
+Lava Charm
+can only be found in Gold Chests that are in the "
+lava
+layer", i.e. the lower parts of the Caverns where lava pools appear.
+This condition affects the rest of the loot pool, slightly reducing the chances of the other items.
+Primary items
+(only one)
+(above the "lava layer")
+Item
+Quantity
+Chance
+Extractinator
+1
+1/15 (6.67%)
+Band of Regeneration
+1
+2/15 (13.33%)
+Magic Mirror
+1
+2/15 (13.33%)
+Cloud in a Bottle
+1
+2/15 (13.33%)
+Hermes Boots
+1
+2/15 (13.33%)
+Mace
+1
+2/15 (13.33%)
+Shoe Spikes
+1
+2/15 (13.33%)
+Flare Gun
++
+Flare
+(25–50)
+1
+2/15 (13.33%)
+Primary items
+(only one)
+(in the "lava layer")
+Item
+Quantity
+Chance
+Lava Charm
+1
+1/20 (5%)
+Extractinator
+1
+19/300 (6.33%)
+Band of Regeneration
+1
+19/150 (12.67%)
+Magic Mirror
+1
+19/150 (12.67%)
+Cloud in a Bottle
+1
+19/150 (12.67%)
+Hermes Boots
+1
+19/150 (12.67%)
+Mace
+1
+19/150 (12.67%)
+Shoe Spikes
+1
+19/150 (12.67%)
+Flare Gun
++
+Flare
+(25–50)
+1
+19/150 (12.67%)
+Common items
+Item
+Quantity
+Chance
+Suspicious Looking Eye
+1
+1/5 (20%)
+Dynamite
+1
+1/3 (33.33%)
+Jester's Arrow
+25–50
+1/4 (25%)
+Silver Bar
+(in worlds with Silver)
+Tungsten Bar
+(in worlds with Tungsten)
+3–10
+1/2 (50%)
+Gold Bar
+(in worlds with Gold)
+Platinum Bar
+(in worlds with Platinum)
+Flaming Arrow
+25–50
+1/2 (50%)
+Throwing Knife
+Healing Potion
+3–5
+1/2 (50%)
+Spelunker Potion
+1–2
+2/3 (66.67%)
+Featherfall Potion
+Night Owl Potion
+Water Walking Potion
+Archery Potion
+Gravitation Potion
+Thorns Potion
+1–2
+1/3 (33.33%)
+Invisibility Potion
+Hunter Potion
+Dangersense Potion
+Teleportation Potion
+Titan Potion
+Recall Potion
+2–4
+1/2 (50%)
+Torch
+15–29
+1/2 (50%)
+Glowstick
+(in regular worlds)
+Rainbow Glowstick
+(in
+Celebration Mk 10
+and
+Rainbow road
+worlds)
+Gold Coin
+1–2
+1/2 (50%)
+Balloony Beads
+1
+1/12 (8.33%)
+Cat Chime
+Chicken Charm
+Cow Bell
+Crow's Beak
+Dog Collar
+Fairy Choker
+Froggy Neckband
+Goat's Tuft
+Grim Old Barb
+Mean Goblin's Spikes
+Old Companion Locket
+Turkey Wattle Necklace
+Vampire Pendant
+In
+Celebration Mk 10
+worlds, the Lava Charm is more common, making the other primary items rarer.
+Primary items
+(only one)
+(in the "lava layer",
+Celebration Mk 10
+)
+Item
+Quantity
+Chance
+Lava Charm
+1
+1/15 (6.67%)
+Extractinator
+1
+14/225 (6.22%)
+Band of Regeneration
+1
+28/225 (12.44%)
+Magic Mirror
+1
+28/225 (12.44%)
+Cloud in a Bottle
+1
+28/225 (12.44%)
+Hermes Boots
+1
+28/225 (12.44%)
+Mace
+1
+28/225 (12.44%)
+Shoe Spikes
+1
+28/225 (12.44%)
+Flare Gun
++
+Flare
+(25–50)
+1
+28/225 (12.44%)
+Dungeon
+[
+edit
+]
+Gold Chests in the Dungeon are locked and require one
+Golden Key
+each to be opened.
+Regular Wooden Chests in the Dungeon will always spawn with one Golden Key, along with height-dependent common items.
+Each Gold Chest in the Dungeon always contains one primary item, and can potentially contain multiple secondary items, or none at all. In addition, it can contain one or more of the common Gold Chest items listed above, depending on the height in which it was found:
+Underground
+or
+Caverns
+.
+See the
+talk page
+for information on the distribution of the primary items among all Gold Chests in the Dungeon.
+Primary items
+(only one)
+Item
+Quantity
+Chance
+Muramasa
+1
+1/7 (14.29%)
+Cobalt Shield
+1
+1/7 (14.29%)
+Aqua Scepter
+(in regular worlds)
+Bubble Gun
+(in
+Remix
+and
+Zenith
+worlds)
+1
+1/7 (14.29%)
+Blue Moon
+1
+1/7 (14.29%)
+Magic Missile
+1
+1/7 (14.29%)
+Valor
+1
+1/7 (14.29%)
+Handgun
+1
+1/7 (14.29%)
+Secondary items
+Item
+Quantity
+Chance
+Shadow Key
+1
+1/3 (33.33%)
+Ram Rune
+1
+1/8 (12.5%)
+Bone Welder
+1
+1/8 (12.5%)
+Moon Lord Torso
+(in
+For the Worthy
+worlds)
+1
+1/5 (20%)
+Pyramid
+[
+edit
+]
+Aside from the primary items listed here, Gold Chests in the Pyramid will also contain common secondary Gold Chest items listed above, depending on the height in which they were found:
+Underground
+or
+Caverns
+.
+Primary items
+(only one)
+Item
+Quantity
+Chance
+Pharaoh's set
+(full set with both pieces)
+1
+1/9 (11.11%)
+Flying Carpet
+1
+4/9 (44.44%)
+Sandstorm in a Bottle
+1
+4/9 (44.44%)
+In
+Celebration Mk 10
+worlds, Gold Chests in the Pyramid are guaranteed to contain the Pharaoh's set. In addition, they always contain either a Flying Carpet or a Sandstorm in a Bottle. They are always more likely to contain a Flying Carpet.
+Primary items
+(only two)
+(
+Celebration Mk 10
+)
+Item
+Quantity
+Chance
+Pharaoh's set
+(full set with both pieces)
+1
+100%
+Flying Carpet
+1
+5/9 (55.56%)
+Sandstorm in a Bottle
+4/9 (44.44%)
+Tips
+[
+edit
+]
+See also:
+Mimics § Tips
+Relocating natural Chests can minimize confusion when re-exploring and lower the chance to get caught off-guard by Mimics.
+Trivia
+[
+edit
+]
+The Golf Chest is the only Chest that can be directly bought.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Added
+Aetherium
+,
+Boulder
+,
+Cloud
+,
+Crimtane
+,
+Demonite
+,
+Duskware
+,
+Easter
+,
+Fallen Star
+,
+Feywood
+,
+Flinx Fur
+,
+Forbidden
+,
+Gothic
+,
+Hallowed
+,
+Harpy
+,
+Jellyfish
+,
+Librarian
+,
+Office
+,
+Pine
+,
+Snow
+,
+Spike
+, and
+Stone
+Chests.
+The Reef Chest now has a more appropriate map color.
+The Water Chest is now craftable.
+When Chests receive a
+wire
+signal they now pick up all nearby dropped items.
+Chests can now contain one of 12
+Vanity Accessories
+that change the player's hurt and death sounds.
+Desktop 1.4.4
+:
+Added Ash Wood, Balloon and Reef Chests.
+All Lockable Chests can now be re-locked using
+Chest Locks
+.
+Throwing Knives
+/
+Glowsticks
+no longer act as primary loot, changing the primary loot pool size from 12 to 10. These items are now secondary loot.
+Desktop 1.4.1.1
+: Fixed an issue when renaming chests that prevented the player from exiting their inventory easily.
+Desktop 1.4.0.5
+: Fixed bug where chests and other
+furniture
+items would crash the world when placed on non-solid tiles.
+Desktop 1.4.0.1
+:
+Chest limit increased from 1000 to 8000.
+Gold chests now generate outside of Underground Cabins like in
+1.2.4.1
+.
+Living Wood, Skyware, Frozen, and Lihzahrd Chests are now craftable.
+Spider, Lesion,
+Sandstone
+, Bamboo, Golf, Solar, Vortex, Nebula, Stardust, Desert and
+Dead Man's Chests
+added.
+Desktop 1.3.5
+:
+Crystal and Golden Chests are now obtainable.
+Virtual Keypad for renaming no longer appears unless a gamepad is used.
+Desktop 1.3.2.1
+:
+Fixed bad Chest button cycling in Gamepads.
+Fixed items being equipped when the player opens a chest with
+autopause
+on under certain circumstances.
+Desktop 1.3.2
+: The sort feature can now be used with chests.
+Desktop 1.3.1
+:
+Can now be crafted into
+Trapped Chests
+.
+Golden and Crystal Chests added but unobtainable.
+Desktop 1.3.0.4
+: Fixed 'quick stack to all chests' potentially eating loot in old/modded worlds.
+Desktop 1.3.0.3
+: The player can now move items between chests and the inventory by using
+⇧ Left Shift
+, which will not trash the items.
+Desktop 1.3.0.1
+:
+Added Meteorite,
+Granite
+,
+Marble
+, and Martian Chests.
+Gold chests no longer generate outside of
+Underground Cabins
+, except in the Dungeon.
+Chests now have opening and closing animations.
+NPCs
+now avoid sitting near chests.
+The player can now
+craft
+items from a chest while it is open without having to place its contents in the inventory beforehand.
+Added an inventory button to Quick Stack to All Nearby Chests, making inventory management much quicker.
+Quick stacking items from player's inventory creates new stacks in the chests if applicable.
+Added ability to
+favorite items by pressing Alt+Left Click
+. Favorited items cannot be quick-trashed, quick-stacked, or deposited.
+Dressers
+can now act as chests.
+Desktop 1.2.4.1
+:
+Pink, Blue, and Green Dungeon Chests have recipes.
+Right-clicking to open a chest,
+Piggy Bank
+or
+Safe
+will no longer pick up an item from the stack where the cursor is.
+Added Glass Chest.
+Desktop 1.2.4
+:
+Added Palm Wood,
+Mushroom
+, Boreal Wood, Slime, Dungeon (Blue, Green, Pink), Bone, Cactus, Flesh, Obsidian, Pumpkin, and Spooky Chests.
+Fixed the crash when a chest is placed above but not directly on a Boulder.
+Desktop 1.2.3.1
+:
+Fixed a bug where Chests could not be placed on 2×1 tiles. There had to be a solid tile to the right of the chest to place it.
+Fixed bug where opening a chest with a
+sign
+open would lock the
+inventory
+.
+Fixed the problem with
+altars
+/
+pots
+/chests spawning in bugged conditions.
+Chests should no longer lose their names in multiplayer.
+Desktop 1.2.3
+:
+Added Dynasty, Honey, and Steampunk Chests.
+Shadewood, Ebonwood, Rich Mahogany, and Pearlwood Chest sprites updated.
+Placed chests can now be renamed (Maximum of 20 characters). Hovering the mouse cursor over a renamed chest will show its name. The default chest is shown for ANY chest (even ones that were renamed) called "Chest".
+Boulders
+with Chests on them no longer crash the game if the boulder is hit.
+Fixed bug where chests could be placed in bad positions (e.g.
+Ice Blocks
+or sloped blocks in world generation).
+Fixed a crash when destroying a
+Teleporter
+with a chest on top.
+Desktop 1.2.1.2
+: Opening a chest can no longer grab items from it automatically on a small screen.
+Desktop 1.2.0.3
+: People playing on small screens should no longer auto equip an item from a chest or pick it up.
+Desktop 1.2.0.2
+: Chests,
+Crystal Hearts
+, and
+statues
+should no longer spawn on ice (
+Thin Ice
+).
+Desktop 1.2
+:
+Now broken with a
+pickaxe
+.
+All chests have doubled capacity
+Music box
+/chest duplicating no longer works.
+Active
+blocks will no longer become inactive with a chest on them.
+Chests now have larger loot tables.
+Added craftable Ebonwood, Rich Mahogany, Pearlwood, and Shadewood Chests.
+Added non-craftable
+Ivy
+,
+Ice
+,
+Living Wood
+,
+Skyware
+(which replace locked Gold Chests on
+Floating Islands
+),
+Web Covered
+,
+Lihzahrd
+,
+Water
+, and biome chests:
+Jungle
+,
+Corruption
+,
+Crimson
+,
+Hallowed
+and
+Frozen
+(all biome chests need a
+Biome Key
+to open).
+Desktop 1.1.1
+: Fixed an issue that caused stacked
+coins
+to go missing from chests during
+multiplayer
+.
+Desktop 1.0.6.1
+: No longer contain stacks of empty item.
+Desktop 1.0.6
+:
+All wooden Chests generated in the
+Dungeon
+now contain
+Gold Keys
+, needed to open the locked Gold Chests.
+Added
+Shadow Chest
+.
+Desktop 1.0.5
+:
+Chests now spawn on the
+Surface
+, containing items to help new players survive.
+Chests now contain loot based on the level they spawn in.
+Gold Chests
+added, replacing most of the pre-generated chests.
+Desktop 1.0.1
+:
+Sand
+directly under a chest no longer falls due to gravity.
+Desktop-Release
+: Introduced regular Chest.
+Console version
+Console 1.08
+: Added Chest naming, Quick Stack, and Restock.
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.1096.2
+: The sort feature can now be used with chests.
+Switch 1.0.711.6
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.5
+source code, method
+Hopper()
+in
+Terraria.Wiring.cs
+and field
+HopperGrabHitboxSize
+in
+Terraria.Wiring.cs
+.
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

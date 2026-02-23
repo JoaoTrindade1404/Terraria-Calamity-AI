@@ -1,0 +1,805 @@
+It has been suggested that this article or section be merged with
+Expert Mode
+.
+[
+discuss
+]
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Expert and Master Mode-Only Content
+: This information applies
+only
+to
+Expert Mode
+,
+Master Mode
+, and worlds with these modes.
+In
+Expert Mode
+, most
+enemies
+can pick up dropped
+coins
+. They will emit a sound (
+) when doing so. Enemies holding dropped coins emit a sparkle effect based on the color of the best coin they are holding.
+Contents
+1
+Details
+2
+Enemy saving
+2.1
+Enemy respawning
+2.2
+Save removal
+3
+History
+4
+References
+Details
+[
+edit
+]
+When the hitbox of an enemy intersects with the hitbox of a stack of dropped coins, the enemy will try to pick up some coins from the stack. An enemy can only pick up coins if the following conditions are fulfilled:
+[
+1
+]
+The total value of the coins the enemy is already holding is less than the total value of the stack of coins.
+The sum of the value of the coins the enemy is already holding and the value of the stack of coins is less than 999000000, or
+999
+PC
+.
+The amount of coins picked up by the enemy is then calculated by multiplying the stack amount and a factor, rounded down, with a minimal amount of 1 coin and a maximum amount of the full stack. The factor is a random value in [0.5, 0.75] (with an increment of 0.01), and will be increased with the following conditions:
+If the coin type is a
+Copper Coin
+: a random value in [0, 0.5] (with an increment of 0.01) is added to the factor.
+If the coin type is a
+Silver Coin
+: a random value in [0, 0.25] (with an increment of 0.01) is added to the factor.
+For example, if a stack of
+25
+SC
+is dropped, an enemy holding
+30
+SC
+will not pick up coins from it. An enemy not holding any coins can take
+[math]\displaystyle{ [ 25\times(0.5+0), 25\times(0.75+0.25)] }[/math]
+, resulting 12–
+25
+SC
+after rounding.
+Invulnerable enemies will never pick up coins. See below for a list of other enemies that never pick up coins.
+[
+2
+]
+Golem Body
+Golem Head
+Left Golem Fist
+Flying Dutchman
+Dutchman Cannon
+Free Golem Head
+Lunatic Cultist
+Prime Cannon
+Prime Saw
+Prime Vice
+Bubble Shield
+Dungeon Guardian
+Martian Saucer
+Martian Saucer Turret
+Martian Saucer Cannon
+Crystal Slime
+Heavenly Slime
+Pirate's Curse
+Probe
+Moon Leech Clot
+Ghost (enemy)
+Tortured Soul
+Prime Laser
+True Eye of Cthulhu
+Moon Lord's Hand
+Right Golem Fist
+Twinkle Popper
+Twinkle
+Moon Lord's Head
+Statue (enemy)
+Bouncy Slime
+Spiked Slime
+Mothron Egg
+Creeper
+Enemy saving
+[
+edit
+]
+Several enemies saved on the
+minimap
+.
+There is also a "revenge" mechanic, which saves the info about an enemy that holds coins and respawns it when the player gets near the location. The enemy's health percentage, location, and amount of coins they are holding when they despawn are saved. The location will be displayed on the
+minimap
+by coin icons, and hovering the cursor over the icon displays the amount of coins.
+An enemy must fulfill all the following conditions to be saved.
+[
+3
+]
+The enemy picked up more than
+10
+SC
+.
+[
+4
+]
+The enemy is more than 41 tiles away from the top and left world border, and more than 42 tiles away from the bottom and right world border.
+These borders refer to the real-world border that cannot be seen in-game, so as long as the enemy is within the visible world border, it can be saved.
+The enemy is not a
+boss
+.
+The enemy's "
+rarity
+" is
+not higher than
+0.
+[
+5
+]
+This makes the following enemies inapplicable.
+Blood Eel
+Bone Lee
+Clown
+Cochineal Beetle
+Corrupt Mimic
+Crimson Mimic
+Cyan Beetle
+Doctor Bones
+Dreadnautilus
+Dungeon Slime
+Eyezor
+Gnome
+Goblin Scout
+Goblin Warlock
+Golden Slime
+Hallowed Mimic
+Hemogoblin Shark
+Ice Golem
+Ice Mimic
+Jungle Mimic
+Lac Beetle
+Lost Girl
+Martian Probe
+Medusa
+Mimic
+Moth
+Mothron
+Nymph
+Paladin
+Pinky
+Pirate Captain
+Rainbow Slime
+Rune Wizard
+Sand Elemental
+Sea Snail
+Skeleton Commando
+Skeleton Sniper
+Squid
+Tactical Skeleton
+The Bride
+The Groom
+Tim
+Tortured Soul
+Undead Miner
+Voodoo Demon
+Wandering Eye Fish
+Zombie Merman
+Enemy respawning
+[
+edit
+]
+When a saved location enters a 163×115-tile rectangular area centered on a player's center
+[
+6
+]
+, the saved enemy is respawned. The respawned enemy's health will be restored to 50% if it is lower than 50%.
+[
+7
+]
+However, there are several special circumstances in which an enemy can or cannot respawn.
+[
+8
+]
+If the player approaches the saved location while the enemy cannot respawn, the saved enemy is removed and the coins are lost forever.
+Demon Eyes
+and
+Wandering Eyes
+cannot respawn during
+daytime
+, or the saved location is above the
+surface
+or not in a
+Graveyard
+.
+Certain worms cannot respawn if the saved location is above the surface. This includes the
+Giant Worm
+,
+Bone Serpent
+,
+Digger
+,
+Leech
+, and
+Dune Splicer
+.
+Tomb Crawlers
+cannot respawn if the saved location is not in the
+Underground Desert
+.
+Reapers
+can only respawn during a
+Solar Eclipse
+.
+Dripplers
+cannot respawn during daytime.
+Wall Creepers
+and
+Black Recluses
+can always respawn in
+The Constant
+and
+Zenith
+worlds.
+Certain
+Fighter AI
+enemies cannot respawn during the daytime if the saved location is above the surface. See below for a list of these enemies.
+Additionally, Fighter AI enemies from certain
+events
+can only respawn when their respective event is active. This includes the
+Frost Moon
+,
+Goblin Army
+,
+Pirate Invasion
+, and
+Martian Madness
+.
+Yeti
+Elf Archer
+Goblin Peon
+Goblin Thief
+Goblin Warrior
+Goblin Archer
+Pirate Deckhand
+Pirate Corsair
+Pirate Deadeye
+Pirate Crossbower
+Brain Scrambler
+Ray Gunner
+Martian Officer
+Gray Grunt
+Martian Engineer
+Gigazapper
+Scutlix
+Martian Walker
+Angry Bones
+Corrupt Bunny
+Crab
+Armored Skeleton
+Mummy
+Dark Mummy
+Light Mummy
+Blood Mummy
+Skeleton Archer
+Chaos Elemental
+Corrupt Penguin
+Face Monster
+Snow Flinx
+Lihzahrd
+Icy Merman
+Blood Crawler
+Spore Zombie
+Anomura Fungus
+Mushi Ladybug
+Blue Cultist Archer
+Vicious Bunny
+Vicious Penguin
+Predictor
+Stargazer
+Twinkle Popper
+Storm Diver
+Vortexian
+Alien Hornet
+Alien Larva
+Antlion Charger
+Antlion Larva
+Giant Antlion Charger
+Drakomire
+Selenian
+Ghoul
+Vile Ghoul
+Tainted Ghoul
+Dreamer Ghoul
+Light Lamia
+Dark Lamia
+Sand Poacher
+Basilisk
+Save removal
+[
+edit
+]
+Enemy saves do not exist permanently. The game will remove invalid and expired enemy saves and the coins will then be lost forever.
+[
+9
+]
+Certain types of saved enemies will become invalid under certain conditions:
+[
+10
+]
+Enemies from the following events will become invalid when their respective event is not active:
+Goblin Army
+,
+Frost Legion
+,
+Pirate Invasion
+,
+Martian Madness
+, and
+Old One's Army
+.
+Enemies from a
+Frost Moon
+and
+Pumpkin Moon
+will become invalid at
+daytime
+.
+Enemies from a
+Solar Eclipse
+will become invalid at
+nighttime
+or when a Solar Eclipse is not active.
+Goblin Army
+Goblin Peon
+Goblin Thief
+Goblin Warrior
+Goblin Sorcerer
+Goblin Archer
+Shadowflame Apparition
+Frost Legion
+Snowman Gangsta
+Mister Stabby
+Snow Balla
+Pirate Invasion
+Pirate Deckhand
+Pirate Corsair
+Pirate Deadeye
+Pirate Crossbower
+Martian Madness
+Brain Scrambler
+Ray Gunner
+Martian Officer
+Gray Grunt
+Martian Engineer
+Martian Drone
+Gigazapper
+Scutlix Gunner
+Scutlix
+Old One's Army
+Including variants from any tier of the event
+Betsy
+Etherian Lightning Bug
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Wyvern
+Etherian Javelin Thrower
+Dark Mage
+Old One's Skeleton
+Wither Beast
+Drakin
+Kobold
+Kobold Glider
+Ogre
+Frost Moon
+Zombie Elf
+Beard Zombie Elf
+Girl Zombie Elf
+Present Mimic
+Gingerbread Man
+Yeti
+Everscream
+Ice Queen
+Santa-NK1
+Elf Copter
+Nutcracker
+Elf Archer
+Pumpkin Moon
+Scarecrow
+Headless Horseman
+Mourning Wood
+Splinterling
+Pumpking
+Hellhound
+Poltergeist
+Solar Eclipse
+Vampire Bat
+Vampire
+Frankenstein
+Swamp Thing
+Reaper
+Butcher
+Creature from the Deep
+Fritz
+Nailhead
+Psycho
+Deadly Sphere
+Dr. Man Fly
+The Possessed
+Baby Mothron
+Enemy saves will expire after a certain amount of time. The expiration time of a saved enemy is determined by the amount of coins picked up by it.
+[
+11
+]
+Note that coin values are converted to raw Copper values (
+v
+in the following table) in the calculation (e.g.
+1
+PC
+2
+GC
+3
+SC
+4
+CC
+is converted to 1020304).
+Raw value
+(
+v
+)
+Expiration time
+(ticks
+[
+12
+]
+)
+v
+<10000
+[math]\displaystyle{ 54000+72000\times\frac{\text{Raw value}-{100}}{9900} }[/math]
+10000≤
+v
+<1000000
+[math]\displaystyle{ 126000+108000\times\frac{\text{Raw value}-{100}}{9900} }[/math]
+v
+≥1000000
+450000
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4.3
+: The
+Tortured Soul
+can no longer pick up coins in Expert Mode.
+Desktop 1.4.0.1
+: Enemies that picked up enough coins in Expert Mode are now saved to a location when they despawn.
+Desktop 1.3.0.4
+: Fixed air items being left over when enemies pick up coins in Expert Mode.
+Desktop 1.3.0.1
+: Introduced.
+Console version
+Console 1.0.933.1
+: Introduced. (
+)
+Console 1.0.750.0
+: Introduced. (
+)
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GetPickedUpByMonsters_Money()
+in
+Terraria.Item.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, field
+Sets.CantTakeLunchMoney
+in
+Terraria.ID.NPCID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+CacheEnemy()
+in
+Terraria.GameContent.CoinLossRevengeSystem.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, field
+MinimumCoinsForCaching
+in
+Terraria.GameContent.CoinLossRevengeSystem.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Note that this rarity stat is the one used by the
+Lifeform Analyzer
+, not the rarity stat in the
+Bestiary
+. Summarily, enemies detectable by the Lifeform Analyzer are inapplicable.
+↑
+The player's center is determined by the center of their hitbox, which is 42 pixels high and 20 pixels wide. If we consider the player takes up a 2-tile-wide×3-tile-high area, the player's center will be located at the middle tile in the left column of the 2×3 area when the player is standing exactly at the center of 2 tiles.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+CheckRespawns()
+in
+Terraria.GameContent.CoinLossRevengeSystem.cs
+and
+SpawnEnemy()
+in
+Terraria.GameContent.CoinLossRevengeSystem.RevengeMarker.cs
+and field
+_playerBoxSizeOuter
+in
+Terraria.GameContent.CoinLossRevengeSystem.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+CheckRespawns()
+in
+Terraria.GameContent.CoinLossRevengeSystem.cs
+and
+WouldNPCBeDiscouraged()
+in
+Terraria.GameContent.CoinLossRevengeSystem.RevengeMarker.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+IsInvalid()
+in
+Terraria.GameContent.CoinLossRevengeSystem.RevengeMarker.cs
+and
+IsExpired()
+in
+Terraria.GameContent.CoinLossRevengeSystem.RevengeMarker.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+IsInvalid()
+in
+Terraria.GameContent.CoinLossRevengeSystem.RevengeMarker.cs
+and
+GetNPCInvasionGroup()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+CalculateExpirationTime()
+in
+Terraria.GameContent.CoinLossRevengeSystem.RevengeMarker.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

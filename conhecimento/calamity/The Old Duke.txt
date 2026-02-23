@@ -1,0 +1,1490 @@
+The Old Duke
+Map icon
+Statistics
+Type
+Boss
+Environment
+Sulphurous Sea
+Damage
+140 /
+280
+/
+420
+(Contact in Phase 1)
+154 /
+308
+/
+462
+(Contact in Phase 2)
+168 /
+336
+/
+504
+(Contact in Phase 3)
+110 /
+220
+/
+330
+(Gore)
+210 /
+420
+/
+630
+(Vortex)
+Max Life
+400,000 /
+640,000
+/
+960,000
+/
+816,000
+/
+1,224,000
+Defense
+90 (attacking in Phase 1)
+70 (attacking in Phase 2)
+50 (attacking in Phase 3)
+0 (exhausted)
+DR
+50% (attacking)
+0% (exhausted)
+KB
+Resist
+100%
+Inflicts
+debuff
+Irradiated
+100% chance
+Debuff duration
+10 seconds (Contact Phase 3, Vortex)
+8 seconds (Contact Phase 2)
+6 seconds (Contact Phase 1)
+3 seconds (Gore)
+Debuff tooltip
+Your skin is burning off
+Inflicts
+debuff
+Heavy Bleeding
+100% chance
+Debuff duration
+5 seconds (Contact Phase 3)
+4 seconds (Contact Phase 2)
+3 seconds (Contact Phase 1)
+Debuff tooltip
+That's gonna need stitches
+Immune to
+Resistances
+Cold
+-
+Water
+Resistant
+Sickness
+Resistant
+Electricity
+Vulnerable
+Heat
+Resistant
+Drops
+Coins
+1
+50
+Item
+(Quantity)
+Rate
+The Old Reaper
+10%
+At least one of the following 7 items will always drop:
+Mutated Truffle
+25% /
+33.33%
+Insidious Impaler
+25% /
+33.33%
+Fetid Emesis
+25% /
+33.33%
+Septic Skewer
+25% /
+33.33%
+Vitriolic Viper
+25% /
+33.33%
+Cadaverous Carrion
+25% /
+33.33%
+Toxicant Twister
+25% /
+33.33%
+Supreme Healing Potion
+(5-15)
+100%
+Old Duke Mask
+14.29%
+Elden Diorama
+10%
+Old Duke Trophy
+10%
+The Old Duke (Lore)
+(Always on first kill)
+100%
+Treasure Bag
+(The Old Duke)
+•
+Old Duke's Scales
+100%
+Old Duke Relic
+(In
+Master
+or
+Revengeance Mode
+only)
+100%
+/
+100%
+Thank You
+1%
+Sounds
+Hurt
+Killed
+Roar
+Vomit
+Huff
+Vortex
+"One must wonder what goes through the mind of a fading legend."
+The Old Duke
+is a post-
+Moon Lord
+boss
+that can be fought in the
+Sulphurous Sea
+biome
+. While it is optional, it is recommended to be fought after
+Polterghast
+and before
+The Devourer of Gods
+.
+Contents
+1
+Spawning
+2
+Behavior
+2.1
+Attacks
+2.1.1
+Phase 1
+2.1.2
+Phase 2
+2.1.3
+Phase 3
+2.2
+In Revengeance Mode
+2.3
+In Death Mode
+2.4
+On the For the worthy seed
+3
+Summons
+4
+Resistances
+5
+Aftermath
+6
+Tips
+7
+Trivia
+8
+History
+Spawning
+[
+edit
+]
+The Old Duke can be spawned by finishing the
+Acid Rain
+event after Polterghast is defeated, appearing from a giant sulphurous tornado. It can also be summoned by
+fishing
+in the Sulphurous Sea with a
+Bloodworm
+after defeating the
+Moon Lord
+.
+Behavior
+[
+edit
+]
+The Old Duke behaves similarly to
+Duke Fishron
+at its core, though most of its attacks are entirely unique and it features distinct differences in behavior. When the Old Duke charges at the player, the direction it charges in takes the player's velocity at the time the charge began into account, aiming toward the player's predicted destination and potentially catching them off-guard.
+The Old Duke is normally very resilient, with high defense and DR. However, every 10 attacks, it runs out of stamina and becomes exhausted, pausing for 5 seconds before resuming its attacks. While exhausted, the Old Duke's defense and DR are reduced to zero, leaving it vulnerable to attack.
+If the player exits the Sulphurous Sea or Ocean (edge 338 tiles / 676 feet of the world), the Old Duke becomes enraged and charges at a much greater speed and distance.
+Attacks
+[
+edit
+]
+Phase 1
+[
+edit
+]
+The Old Duke's attacks function on a set cycle, being performed in this repeating order:
+Charges three times with short breaks in between, with the charge direction accounting for player's velocity at the time the charge began.
+Spits five invulnerable
+Tooth Balls
+which target the player for 8 seconds, before turning themselves vulnerable and stationary after 10 seconds.
+Killing the Tooth Ball, contacting it, or letting it live for 15 seconds will cause the Tooth Ball to erupt into 6 gravity-affected
+Tooth Ball Spikes
+in an even ring, along with a
+sulphur cloud
+at the center of the explosion.
+Charges three more times, again accounting for the player's velocity.
+Pulses, and fires 2 groups of 5 vulnerable
+Sulphurous Sharkrons
+, one group from the left and the other from right. These Sharkrons will track the player's position for a few seconds.
+Phase 2
+[
+edit
+]
+Transitions at 50% /
+70%
+/
+80%
+health, briefly gaining 25% DR and firing 6 Sulphurous Sharkrons upward as it does so. It gains a yellow glow in its eyes and some parts of his body, its charges and movement speed are faster, and its attack cycle is now modified:
+Charges twice.
+Flies in quick loops, spitting 5 Tooth Balls and forming a massive circular
+Sulphurous Vortex
+which draws the player into and around it. The vortex lingers for a significant amount of time after this attack.
+Charges twice again.
+Summons 2 groups of 5 Sulphurous Sharkrons along with vomiting a large amount of gravity-affected Sulphurous Gore chunks.
+Phase 3
+[
+edit
+]
+Transitions at
+20%
+/
+35%
+/
+50%
+health. The Old Duke will become more translucent and green, gaining 25% DR during the phase transition.
+Its attack cycle during Phase 3 is the same as Phase 2, though its charges and movement speed are even faster. It also gains the ability to teleport to a location nearby the player before it starts its charge series. The teleports do not count towards the Old Duke losing stamina. Additionally, the Old Duke charges three times before summoning the Sulphurous Vortex instead of twice.
+In
+Revengeance Mode
+[
+edit
+]
+Switches between its attacks faster and has increased movement speed.
+Charges are faster in velocity and occur more frequently.
+In
+Death Mode
+[
+edit
+]
+Switches between its attacks even faster and has further increased movement speed.
+Charges are even faster in velocity and occur even more frequently.
+On the
+For the worthy
+seed
+[
+edit
+]
+Spawns twice as many Sulphurous Sharkrons.
+Vomits 40 Sulphurous Gore instead of 20 with higher spread.
+Sulphurous Sharkrons explode into 2 damaging
+Sulphurous Gore
+chunks when killed or upon tile contact.
+Summons
+[
+edit
+]
+Sulphurous Sharkron
+Statistics
+Type
+Enemy
+Environment
+Sulphurous Sea
+Damage
+120 /
+240
+/
+360
+(Contact)
+110 /
+220
+/
+330
+(Gore)
+Max Life
+8000 /
+16,000
+/
+24,000
+Defense
+100
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+-
+Water
+Resistant
+Sickness
+Resistant
+Electricity
+Vulnerable
+Heat
+Resistant
+Sounds
+Hurt
+Killed
+Spawn
+Explode
+Tooth Ball
+Old Duke
+Statistics
+Type
+Enemy
+Environment
+Sulphurous Sea
+Damage
+120 /
+240
+/
+360
+(Contact)
+110 /
+220
+/
+330
+(Trilobite Spike)
+140 /
+280
+/
+420
+(Sand Poison Cloud)
+Max Life
+5000 /
+10,000
+/
+15,000
+Defense
+0
+KB
+Resist
+100%
+Inflicts
+debuff
+Irradiated
+100% chance
+Debuff duration
+8 seconds (Cloud)
+6 seconds (Spike)
+Debuff tooltip
+Your skin is burning off
+Immune to
+Sounds
+Hurt
+Killed
+Explode
+Resistances
+[
+edit
+]
+The Old Duke takes 80% damage from
+Time Bolt
+.
+Aftermath
+[
+edit
+]
+The
+Sea King
+will start selling
+Bloodworms
+.
+Tips
+[
+edit
+]
+For elaborate strategies on defeating The Old Duke, including
+Weapon
+and Arena recommendations, see
+Guide:The Old Duke strategies
+.
+Although the Old Duke
+is
+vulnerable during its attacks, it takes greatly reduced damage compared to the damage it takes while it is exhausted. Burst damage options such as
+Adrenaline
+and
+Rage
+in
+Revengeance Mode
+should be saved for when it runs out of stamina.
+If the Old Duke is off-screen, listen for the distinct "huffing" sounds it makes while it is exhausted.
+Dashing after the Old Duke's charges instead of before them can help significantly with dodging them, as this will cause it to incorrectly predict the player's movement.
+Trivia
+[
+edit
+]
+The
+theme
+that plays during the Old Duke's battle is
+Toxic Wisdom
+, which was composed by the artist
+DM DOKURO
+.
+The Old Duke was inspired by the
+Old King
+from
+Enter the Gungeon
+.
+The Old Duke is sometimes referred to as "Boomer Duke" in the mod's files and the
+Get fixed boi
+seed, referencing the
+meme
+in which older people are referred to as "
+boomers
+".
+If the player attempts to summon the Old Duke using a multi-lined hook, such as the
+Early Bloom Rod
+, it will lead to multiple Old Dukes spawning in at once.
+This is an homage to an oversight in vanilla Terraria, where multiple Duke Fishrons could be summoned using a fishing exploit.
+The tornado which appears when The Old Duke is summoned at the end of the Acid Rain is referred to as 'OverlyDramaticDukeSummoner' in the mod's files.
+The Old Duke is currently the only boss without a lore entry on the mod's official forum page.
+The Old Duke was released on April 1st (April Fools Day) because Duke Fishron was also released on that day.
+If the
+Boss Checklist Mod
+is installed, his unique despawn message will be "The old duke retreats further into the acidic downpour."
+The
+Bestiary
+entry for the The Old Duke:
+"One of the original draconic offshoots who were born in the Draconic Era. Dragons who were born after all the auric souls had been gifted to their kind were forced to make do without, forever outside of the cycle of rebirth. Yet in a twist of fate, the auric dragons' age would end, and those rejected would be the survivors in this new world."
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.1
+: Now drops Elden Diorama at a 10% chance.
+2.1.0
+:
+Nerfed health from 500,000 /
+800,000
+/
+960,000
+/
+1,020,000
+/
+1,224,000
+to 400,000 /
+640,000
+/
+960,000
+/
+816,000
+/
+1,224,000
+.
+Nerfed phase 1 contact damage from 192 /
+288
+/
+324
+/
+360
+/
+567
+to 140 /
+280
+/
+420
+, phase 2 contact damage from 211 /
+316
+/
+356
+/
+396
+/
+623
+to 154 /
+308
+/
+462
+, and phase 3 contact damage from 230 /
+345
+/
+388
+/
+432
+/
+680
+to 168 /
+336
+/
+504
+.
+Nerfed Tooth Ball and Sulphurous Sharkron's damage from 192 /
+288
+/
+328
+/
+368
+/
+576
+to 120 /
+240
+/
+360
+, tooth spike and gore damage from 170 /
+296
+/
+324
+/
+352
+/
+510
+to 110 /
+220
+/
+330
+, toxic cloud damage from 180 /
+316
+/
+348
+/
+380
+/
+540
+to 140 /
+280
+/
+420
+, and sulphurous vortex damage from 280 /
+420
+/
+460
+/
+500
+/
+840
+to 210 /
+420
+/
+630
+.
+Tornado summoner in the Acid Rain event no longer deals damage.
+Changed spawn animation to appear faster and roar before attacking.
+Added a constant nuclear torrent background effect to the fight, which gets stronger in later phases. This effect can be toggled by the
+Bosses Stop Weather
+configuration option.
+Now always deals contact damage except during the spawn animation, while exhausted, and when fading out, instead of only dealing contact damage while charging.
+Added new visual effects to all projectiles and charge attacks in the fight. Added visual huffing steam when exhausted.
+Changed Irradiated duration on contact from 8 seconds at all times to 6 seconds in phase 1, 8 seconds in phase 2, and 10 seconds in phase 3.
+Now inflicts Heavy Bleeding on contact for 3 seconds in phase 1, 4 seconds in phase 2, and 5 seconds in phase 3.
+Now becomes exhausted every 12 attacks instead of 10, and stays exhausted for 6 seconds instead of 5.
+Tooth Balls and spikes now have a glowing green outline.
+Tooth Balls, Sulphurous Sharkrons, and gores no longer inflict Irradiated.
+Increased Irradiated duration from Tooth Ball spikes from 2 seconds to 6, and from toxic clouds from 4 seconds to 8.
+No longer spawns dust when hit.
+Increased charge speed and charging being performed in a rapid chain now occur in Get fixed boi instead of Legendary Mode.
+Decreased coin drop value from
+4
+to
+1
+50
+.
+Old Duke's Scales now only drop in Expert Mode.
+Fixed tornado summoner being able to play sounds on the main menu.
+Fixed it not being able to be fished up when holding the fishing pole on the cursor.
+2.0.4.006
+:
+No longer starts rain in Boss Rush.
+Fixed him being permanently enraged in the Don't dig up seed.
+2.0.4.002
+: No longer deals contact damage in the brief downtime between charges.
+2.0.4.001
+:
+Now properly scales health in Master Mode. This should result in lower health overall.
+Buffed contact damage from 160 /
+288
+/
+324
+/
+342
+/
+432
+to 192 /
+288
+/
+324
+/
+360
+/
+567
+, and Tooth Ball and Sulphurous Sharkron's damage from 180 /
+288
+/
+328
+/
+344
+/
+432
+to 192 /
+288
+/
+328
+/
+368
+/
+576
+.
+Buffed spike and gore damage from 170 /
+296
+/
+324
+/
+340
+/
+462
+to 170 /
+296
+/
+324
+/
+352
+/
+510
+, toxic cloud damage from 180 /
+316
+/
+348
+/
+364
+/
+492
+to 180 /
+316
+/
+348
+/
+380
+/
+540
+, and vortex damage from 280 /
+400
+/
+440
+/
+464
+/
+660
+to 280 /
+420
+/
+460
+/
+500
+/
+840
+.
+No longer uses a global scaling contact damage formula based on boss velocity.
+No longer deals contact damage while not charging.
+Increased the volume of the huffing sound when tired by 25%.
+No longer takes 40% damage from The Last Mourning's projectiles.
+Tooth Balls and Sulphurous Sharkrons now have 25% less health and 10% less damage in Master Mode.
+Nerfed Tooth Ball's knockback resistance from 100% to 80%.
+Added a glowmask to Tooth Ball's toxic cloud projectiles.
+2.0.3.007
+:
+Now deals no contact damage during phase transitions.
+Tooth Balls and Sulphurous Sharkrons can no longer be homed in on.
+Fixed its bestiary entry using the wrong apostrophe.
+Fixed Mutated Truffle still being guaranteed to drop from the Treasure Bag.
+2.0.3.005
+: Decreased Mutated Truffle drop rate from 100% to 25% /
+33%
+.
+2.0.3.002
+:
+Sulphurous Sharkron and Tooth Ball are now affected by the
+Boss Health Boost Percentage
+configuration option.
+Changed the words "Auric Dragons" and "Auric Soul" in its bestiary entry to be lower case.
+2.0.3.001
+:
+Buffed health from 495,000 /
+792,000
+/
+950,400
+/
+1,188,000
+/
+1,425,600
+to 500,000 /
+800,000
+/
+960,000
+/
+1,200,000
+/
+1,440,000
+.
+Removed Sulphurous Sharkron's bestiary entry.
+2.0.2.002
+:
+Changed Boss Checklist Mod despawn message from "The old duke disappears amidst the acidic downpour." to "The old duke retreats further into the acidic downpour."
+It and Sulphurous Sharkron now properly display vanilla debuff colors and Hunter Potion effects.
+2.0.2.001
+:
+Sulphurous Sharkron and Tooth Ball now have gores.
+Changed Bestiary entry from "Despite appearing old and decrepit, it clings to life. It does not seem native to the polluted sea, yet it has taken its place as its apex predator." to "One of the first descendants of the Dragons, its reign as the apex sea monster has been long forgotten. However, its power is still immense due to its heritage."
+2.0.1.003
+: Now has 99% damage reduction during phase transitions during Boss Rush.
+2.0.1.002
+: Increased vortex pull strength by 25% but it can no longer affect vertical movement.
+2.0.0.001
+:
+Now plays "Duke Fishron" instead of "Boss 1" if the Calamity Music Mod is disabled.
+Tooth Balls now burst into 6 gravity-affected spikes identical to ones spawned by Trilobite instead of 4 homing teeth identical to ones spawned by Aquatic Scourge.
+Decreased fall acceleration of Trilobite Spikes by 60%.
+1.5.1.003
+:
+Now drops
+4
+.
+Buffed health from 412,500 /
+660,000
+/
+792,000
+to 495,000 /
+792,000
+/
+950,400
+.
+No longer becomes invulnerable while transitioning between phases, and instead gains 25% damage reduction.
+Fixed its health bar functioning incorrectly in Malice Mode.
+1.5.1.001
+:
+Buffed phase 1 contact damage from 160 /
+224
+/
+280
+/
+294
+to 160 /
+288
+/
+324
+/
+342
+.
+Changed phase 2 contact damage from 192 /
+268
+/
+336
+/
+352
+to 176 /
+316
+/
+356
+/
+376
+.
+Changed phase 3 contact damage from 208 /
+291
+/
+364
+/
+382
+to 192 /
+345
+/
+388
+/
+410
+.
+Buffed The Old Duke's gore damage from 140 /
+220
+/
+240
+/
+256
+to 170 /
+296
+/
+324
+/
+340
+.
+Buffed Sulphurous Sharkron damage from 180 /
+270
+/
+300
+/
+315
+to 180 /
+288
+/
+328
+/
+344
+.
+Buffed Sulphurous Sharkron's gore damage from 140 /
+220
+to 170 /
+296
+/
+324
+/
+340
+.
+Buffed Tooth Ball damage from 180 /
+270
+/
+300
+/
+315
+to 180 /
+288
+/
+328
+/
+344
+.
+Buffed Tooth Ball's tooth damage from 140 /
+220
+to 170 /
+296
+/
+324
+/
+340
+and cloud damage from 140 /
+220
+to 180 /
+316
+/
+348
+/
+364
+.
+It, Sulphurous Sharkrons, and Tooth Balls are now vulnerable to electricity debuffs, but resistant to water, sickness, and heat debuffs.
+Now drops Mutated Truffle regardless of world difficulty.
+1.5.0.001
+:
+Nerfed health from 750,000 /
+1,200,000
+/
+1,600,000
+to 412,500 /
+660,000
+/
+792,000
+.
+Nerfed Boss Rush health from 4,000,000 /
+6,400,000
+to 400,000 /
+640,000
+.
+No longer immune to any debuffs except Confused, Pearl Aura, Irradiated, and Sulphuric Poisoning.
+Will now look in the direction that it is about to dash instead of directly at the player when telegraphing its dash.
+The tired sound effect can now only be heard by the player that it has targeted.
+Tooth Balls, Gas Clouds, and Teeth projectiles now use the same immunity frame timers.
+Toxic cloud projectiles now use a circular hitbox.
+Tooth Balls no longer drop Hearts in Revengeance or Malice Mode.
+Can no longer be color adjusted through external means.
+Increased despawn range by 50 blocks for a total range of 550 blocks.
+Now deals 75% less contact damage while tired.
+Now takes 80% damage from Time Bolt and 40% damage from The Last Mourning's projectiles.
+Now drops
+70
+instead of
+75
+.
+Now inflicts Irradiated for 8 seconds and can no longer inflict Bleeding, Feral Bite, and Poisoned. Toxic cloud projectiles now inflict Irradiated for 4 seconds instead of Venom for 5 seconds.
+Tooth Balls now inflict Irradiated for 4 seconds and can no longer inflict Bleeding, Feral Bite, and Poisoned.
+Sulphurous Sharkrons now inflict Irradiated for 4 seconds and can no longer inflict Bleeding, Feral Bite, and Poisoned.
+Now drops Supreme Healing Potions.
+1.4.5.006
+: Toned down aggression in Boss Rush.
+1.4.5.004
+:
+Now spends less time preparing to dash during phase 3 and now dashes more aggressively while enraged instead of becoming invulnerable.
+Significantly decreased pre-charge velocity and acceleration.
+Now takes 55% damage from Crescent Moon's flail instead of 20%.
+Sulphur clouds no longer have increased duration in Death Mode.
+Fixed desyncs and infinite spinning in multiplayer.
+1.4.5.003
+:
+Nerfed phase 1 contact damage from 200 /
+320
+/
+352
+/
+371
+to 200 /
+224
+/
+280
+/
+294
+.
+Nerfed phase 2 contact damage from 288 /
+461
+/
+507
+/
+534
+to 192 /
+268
+/
+336
+/
+352
+.
+Nerfed phase 3 contact damage from 264 /
+422
+/
+464
+/
+489
+to 208 /
+291
+/
+364
+/
+382
+.
+Nerfed Sulphurous Sharkron damage from 180 /
+360
+/
+396
+/
+417
+to 180 /
+270
+/
+300
+/
+315
+.
+Nerfed Tooth Ball damage from 180 /
+360
+/
+396
+/
+417
+to 180 /
+270
+/
+300
+/
+315
+.
+Now teleports a bit further away from the player in phase 3.
+Now has increased attack delay and no longer transitions to phase 2 at the start of the fight in Death Mode.
+1.4.5.001
+:
+Nerfed base damage reduction from 60% to 50% and base defense from 140 to 100.
+Now has 0% damage reduction and 0 defense while tired instead of 15% and 35 respectively.
+Tooth Balls now speed up when farther from the player.
+No longer takes 20% damage from Galileo Gladius projectiles.
+Fixed a mod conflict that caused him to fire an absurd amount of projectiles.
+Fixed an issue that prevented him from being affected by the
+Boss Health Percentage Boost
+configuration slider.
+1.4.4.004
+: Now forces the rain to stop.
+1.4.4.002
+:
+Tooth Ball teeth now have less lifespan.
+Sulphurous Sharkrons no longer deal damage until fully visible.
+Updated resistances:
+Now takes 20% damage from Galileo Gladius instead of 40%.
+Now takes 20% damage from Crescent Moon instead of 60%.
+Now takes 60% damage from Soul Edge instead of 75%.
+1.4.4.001
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

@@ -1,0 +1,739 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Expert and Master Mode-Only Content
+: This information applies
+only
+to
+Expert Mode
+,
+Master Mode
+, and worlds with these modes.
+“
+Fortune & Glory, Kid.
+”
+Not to be confused with
+Hardmode
+, which is triggered by defeating the
+Wall of Flesh
+, or
+Master Mode
+, which is another difficulty option for world generation.
+Selection of Expert Mode on
+Mobile
+1.3.0.7
+, showing a
+Corrupt Bunny
+instead of a regular Bunny to illustrate the increased difficulty.
+Expert Mode
+is a
+difficulty option
+that can be selected during
+world
+creation. It greatly increases the difficulty of the game, as well as the quantity and quality of drops and the chances to obtain rare items. Furthermore, it offers certain
+exclusive content
+. Expert Mode begins the moment the Expert Mode world is created, and cannot be altered after that by the player. In
+Journey Mode
+, Expert Mode can be toggled using the
+Enemy Difficulty Slider
+.
+All Expert Mode changes also apply to
+Master Mode
+, including increased drop chances, modified
+AIs
+, etc. All Expert-exclusive content is available in Master Mode.
+Contents
+1
+General
+2
+Enemies
+2.1
+Generic changes
+2.2
+Coin pickup
+2.3
+New enemy attacks
+2.4
+Bosses
+3
+Items
+4
+Player
+5
+Expert-exclusive items
+6
+Trivia
+7
+History
+8
+References
+General
+[
+edit
+]
+The player's normal
+respawn
+time is increased from 10 seconds to 15 seconds. In
+multiplayer
+, if a
+boss
+is within 250 tiles from the player's location when the death occurs, the respawn time is increased from 20 seconds to 30 seconds.
+[
+1
+]
+Slime Rain
+can occur without its usual criteria, spawn rates are 15% higher, and
+Green
+/
+Purple Slimes
+have a higher spawn chance.
+The
+Traveling Merchant
+has a 50% chance to sell an additional item.
+Classic (Softcore)
+players drop 75% of their
+coins
+upon death instead of 50%.
+Enemies
+[
+edit
+]
+Generic changes
+[
+edit
+]
+Most enemies have twice as much health, do about twice as much damage, and receive 10% less
+knockback
+.
+Weaker enemies (e.g.
+pre-Hardmode
+enemies), excluding
+bosses
+and their minions, may get an additional multiplier to the above stats upon entering
+Hardmode
+and another after
+Plantera
+has been defeated.
+Specific enemies (such as bosses) have additional multipliers to their stats.
+Enemies and bosses have new
+AIs
+with higher difficulty attack patterns.
+Enemies can spawn near
+NPCs
+, although they still will not spawn in front of placed
+background walls
+.
+Enemies drop more loot, including higher chances (usually 50% or 100% extra chance) to drop certain items.
+Some enemies inflict additional
+debuffs
+, or have an increased chance to inflict a debuff that they already inflict.
+Killing
+Pumpkin
+/
+Frost Moon
+enemies progress the event twice as fast as they do in Classic Mode.
+Coin pickup
+[
+edit
+]
+Main article:
+Coin pickup in Expert Mode
+Most enemies can pick up dropped
+coins
+. They will emit a sound (
+) when doing so. Enemies holding dropped coins emit a sparkle effect based on the color of the best coin they are holding.
+New enemy attacks
+[
+edit
+]
+Bats
+and
+Duke Fishron
+have a chance to inflict the
+Feral Bite
+debuff
+.
+Some
+Zombies
+carry a
+Zombie Arm
+, causing them to have an extended attack range and higher damage.
+Spiked Slimes
+can shoot up to 6 spikes at once in a small area around them.
+Some
+Skeletons
+can throw
+Bones
+.
+Lava Slimes
+leave behind a block of
+lava
+when killed.
+Jellyfish
+gain a new shock attack in which they move in a straight line and take no damage. Hitting them with a swung
+melee weapon
+,
+whip
+, or
+tool
+will incur damage to the player.
+Black Recluses
+and
+Jungle Creepers
+gain an additional spit attack which renders the player unable to move for a short duration.
+Granite Elementals
+can shield themselves from attacks, similar to
+Granite Golems
+, but will only do so if they have less than 50% health.
+Bosses
+[
+edit
+]
+Bosses
+in Expert Mode have increased health. Their health is boosted even further in
+multiplayer
+, with more health added for each player.
+Each boss has their own
+boost factor
+, which is a decimal number greater than 1. For example,
+Skeletron
+has a boost factor of 2.0 and
+Plantera
+has a boost factor of 1.4.
+In single player, Expert boss health follows this formula:
+Expert Mode Health = Classic Mode Health × Boost Factor
+In multiplayer, Expert bosses multiply their health further based on the number of players:
+Expert Mode Health = Classic Mode Health × BoostFactor × MultiplayerFactor
+The
+multiplayer factor
+is increased incrementally for each player:
+MultiplayerFactor = 1 + HealthAdded[2] + HealthAdded[3] + ...
+The base amount of health added per player is 35%. That is,
+HealthAdded[2] = 0.35
+.
+Each consecutive player adds more health than the last:
+HealthAdded[n+1] = HealthAdded[n] + (1 - HealthAdded[n]) ÷ 3
+If there are ten or more players, the
+multiplayer factor
+is modified using this formula:
+MultiplayerFactor = (MultiplayerFactor × 2 + 8) ÷ 3
+The
+multiplayer factor
+cannot exceed 1,000. This limit is never reached in practice because it requires 1,498 players, and Terraria servers cannot have more than 255 players.
+The multiplayer factor can mathematically also be summarized as
+[math]\displaystyle{ f(n) = n - \frac{39}{20} + \frac{39}{20} \left(\frac 2 3\right)^{n - 1}, \textit{MultiplayerFactor} = \min\left\{f(n), \frac{f(n) \cdot 2 + 8} 3, 1000\right\} }[/math]
+Boss health is determined at the time the boss is spawned. If a player joins the server after the boss has spawned, the boss's health will not update to account for the additional player.
+Most bosses gain a new attack or movement pattern which makes them more difficult. For example,
+Duke Fishron
+gains a third stage.
+When defeated, each boss (except for the
+Lunatic Cultist
+,
+Dark Mage
+, and
+Ogre
+) drops an Expert-exclusive
+Treasure Bag
+unique to that boss. Each Treasure Bag contains a greater quantity of the boss's usual drops from Classic Mode, along with unique
+Expert Mode-exclusive items
+. These items can all be used in non-Expert Mode worlds, with the exception of the
+Demon Heart
+.
+Hardmode bosses
+' Treasure Bags have an additional 6.25% chance to contain one random set of
+developer items
+(with the exception of
+Queen Slime
+). Treasure Bags can be opened in any difficulty.
+In multiplayer, all players that dealt damage to the boss will receive a Treasure Bag.
+Items
+[
+edit
+]
+Enemies drop 2.5× as many
+coins
+.
+Pots
+drop more
+items
+when broken, and have higher chances to drop rare items.
+Fishing
+quest
+rewards
+give more money, and also have higher chances for better loot.
+Enemy banners
+offer more powerful buffs when placed.
+Hardmode, post-Plantera Dungeon
+enemies have enhanced drop tables, and can drop two items at once.
+Pumpkin Moon
+and
+Frost Moon
+mini-bosses start to have a chance of dropping trophies on wave 10.
+Verify
+Player
+[
+edit
+]
+Health regeneration
+is half as effective (three-quarters with
+Shiny Stone
+) without the
+Well Fed
+buff
+.
+Vampire Knives
+and
+Spectre armor
+healing is slightly less effective.
+The
+defense
+stat is more effective, 50% more effective than in Classic Mode.
+[
+2
+]
+When touching
+water
+or
+shimmer
+in a
+Snow biome
+, the player is inflicted the
+Chilled
+debuff
+for as long as they stay in the liquid, and for five seconds after getting out.
+The following debuffs last twice as long when inflicted on players:
+[
+3
+]
+Acid Venom
+Blackout
+Bleeding
+Broken Armor
+Chilled
+Confused
+Cursed
+Cursed Inferno
+Darkness
+Frostburn
+Frozen
+Ichor
+On Fire!
+Poisoned
+Silenced
+Slow
+Weak
+A sixth
+accessory
+slot can be obtained by consuming a
+Demon Heart
+, which is an Expert-only item. The slot is permanent, but will only be active if a player is in an Expert or
+Master Mode
+world.
+Expert-exclusive items
+[
+edit
+]
+See also:
+Expert-exclusive content
+Expert Mode-exclusive items are found inside
+Treasure Bags
+dropped by
+bosses
+and generally have the
+12*
+rarity
+. While these items can only be obtained via an Expert Mode world, they still function in Classic worlds, excluding the
+Demon Heart
+.
+Boss
+Items
+Usage
+King Slime
+Royal Gel
+Most
+slimes
+become friendly and deal no damage to the player.
+Eye of Cthulhu
+Shield of Cthulhu
+Double tap the
+◀ Left
+or
+▶ Right
+keys to perform a
+dash
+attack, which deals 30 damage and grants momentary
+invincibility
+upon hitting enemies.
+Eater of Worlds
+Worm Scarf
+Reduces
+all damage taken by 17%.
+Brain of Cthulhu
+Brain of Confusion
+Grants a chance to
+confuse
+nearby enemies after being struck, and a
+1/6 (16.67%)
+chance to
+dodge
+incoming damage, which increases
+critical strike chance
+and
+summon damage
+by 10% for 4 seconds if successful.
+Queen Bee
+Hive Pack
+Increases the strength of friendly bees by granting a
+1/2 (50%)
+chance to replace them with larger, more damaging ones.
+Skeletron
+Bone Glove
+Throws ricocheting crossbones when the player attacks, dealing 25 damage each.
+Deerclops
+Bone Helm
+Summons homing Shadow Hand projectiles to damage nearby enemies, dealing 18 damage each.
+Wall of Flesh
+Demon Heart
+Permanently increases the number of
+accessory
+slots by one.
+Can only be used once. Only usable and takes effect in Expert and
+Master Mode
+.
+Queen Slime
+Volatile Gelatin
+Fires bouncing Volatile Gelatin balls at nearby enemies, dealing 65 damage each.
+The Twins
+Mechanical Wheel Piece
+Used to craft the
+Minecart Upgrade Kit
+.
+The Destroyer
+Mechanical Wagon Piece
+Used to craft the
+Minecart Upgrade Kit
+.
+Skeletron Prime
+Mechanical Battery Piece
+Used to craft the
+Minecart Upgrade Kit
+.
+Plantera
+Spore Sac
+Summons spores that hover around the player and travel toward nearby enemies before exploding, dealing 70 damage and inflicting the
+Poisoned
+debuff
+for 5–10 seconds.
+Golem
+Shiny Stone
+Greatly increases
+health regeneration
+at an exponential rate from 10 to 40 health per second when not moving.
+Empress of Light
+Soaring Insignia
+Grants infinite flight time while increasing flight speed, movement speed, acceleration, and jump mobility.
+Duke Fishron
+Shrimpy Truffle
+Summons a
+mount
+with infinite flight time and gains a significant movement speed bonus when submerged in
+liquid
+, during
+rain
+, or when the rider is below half health.
+Mourning Wood
+Witch's Broom
+Summons a
+mount
+with infinite flight time and hovering.
+Moon Lord
+Gravity Globe
+Allows the holder to reverse
+gravity
+, which can be toggled in midair.
+Suspicious Looking Tentacle
+Summons a
+light pet
+that detects nearby enemies, treasure, and ores.
+Celestial Starboard
+A
+wing
+that allows hovering and quick upward ascension. Highest mobility among wings.
+Trivia
+[
+edit
+]
+Expert Mode's descriptive text, "
+Fortune & Glory, Kid.
+", is a quote from the 1984 American action-adventure film
+Indiana Jones and the Temple of Doom
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.3
+: Added
+Bone Helm
+,
+Deerclops
+'s exclusive Expert Mode accessory.
+Desktop 1.4.0.1
+:
+Added
+Soaring Insignia
+,
+Empress of Light
+'s exclusive Expert Mode accessory.
+Added
+Volatile Gelatin
+,
+Queen Slime
+'s exclusive Expert Mode accessory.
+Added
+Witch's Broom
+,
+Mourning Wood
+'s exclusive Expert Mode mount.
+Added
+Celestial Starboard
+,
+Moon Lord
+'s third exclusive Expert Mode item.
+Enemies that picked up enough coins in Expert Mode are now saved to a location when they despawn.
+0x33's Aviators
+no longer drop from Treasure Bags opened by
+Hardcore
+characters in Expert Mode, but instead drop from Eye of Cthulhu normally in Master Mode.
+Desktop 1.3.0.4
+:
+Fixed hittable enemy projectiles not scaling in Expert Mode.
+Fixed air items being left over when enemies pick up coins in Expert Mode.
+Desktop 1.3.0.1
+: Introduced. Bosses now drop special Expert Mode-only items.
+Console version
+Console 1.0.933.1
+: Introduced. (
+)
+Console 1.0.750.0
+: Introduced. (
+)
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GetRespawnTime()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+The increased defense is still less effective than Classic Mode, because enemy damage is multiplied by about 2 while damage reduction is only multiplied by 1.5. As a result, the player will take more than twice as much damage from enemies given the same amount of defense. For example, assuming the player is wearing full melee
+Adamantite armor
+(50 defense) with no other defense bonuses and gets hit by a
+Giant Bat
+(45 damage in Classic Mode). In Classic Mode, they get 25 damage reduction from 45 damage and take 20 damage. In Expert Mode, they get 38 damage reduction from 90 damage and take 52 damage.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AddBuff_DetermineBuffTimeToAdd()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

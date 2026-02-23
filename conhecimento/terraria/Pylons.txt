@@ -1,0 +1,1496 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Pylons
+Statistics
+Placeable
+✔️
+(3 wide × 4 high)
+Use time
+15
+(Very fast)
+Tooltip
+Teleport to another pylon when 2 villagers are nearby
+You can only place one per type and in the matching biome
+Rarity
+01*
+Buy
+10
+GC
+(Universal:
+1
+PC
+)
+Sell
+2
+GC
+(Universal:
+20
+GC
+)
+Research
+1 required
+Sounds
+Teleport
+Internal
+Item ID
+:
+4875, 4876, 4916–4921, 4951, 5652, 5653
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+:
+597
+Two pylons being used.
+Pylons
+are placeable
+furniture
+items that appear as a large crystal hovering and rotating above a
+biome
+-themed stand. With two or more pylons placed in the world, the player can teleport from one pylon to another one. The system they form is referred to as the
+Pylon Network
+.
+When the player is near a pylon, they can teleport to another pylon by doing any of the following:
+Pressing
+⚷
+Open / Activate
+on the pylon, which opens the
+full-screen map
+, and selecting another pylon on the map.
+Pressing
+Toggle Full Map
+to open the full-screen map, and selecting another pylon on the map.
+Selecting ANY pylon (including the pylon in the player's vicinity) on the
+overlay-mode minimap
+.
+Selecting ANY pylon (including the pylon in the player's vicinity) on the
+Portrait-mode minimap
+. (note: there is a limit to how much can be zoomed out in the portrait-mode minimap)
+However, to let pylons be able to teleport players, the pylons must meet the following conditions (with the exception of the
+Universal Pylon
+):
+[
+1
+]
+There must be two or more
+housed
+NPCs
+(including the
+Old Man
+and
+town pets
+) within a rectangular area of 169×124 tiles centered on each of the two pylons.
+More precisely, the
+home tile
+of the NPC (
+Dungeon point
+in the case of the Old Man) must be within this rectangle, and the NPC must be less than 100 tiles away from their home tile.
+The pylons must be placed in their respective biome.
+[
+a
+]
+Also, the following restrictions apply to all pylons (including the Universal Pylon):
+Only one of each type of pylon may be placed in a world.
+Pylons can only function when the
+minimap
+is enabled in the
+settings
+.
+The player must be within 60 tiles of a pylon to use it.
+[
+2
+]
+Contents
+1
+Types
+2
+Crafting
+2.1
+Shimmer transmutation
+3
+Status messages
+4
+Notes
+5
+Tips
+6
+Trivia
+7
+History
+8
+References
+Types
+[
+edit
+]
+Pylon
+Placed
+[
+3
+]
+Tile ID
+Minimap
+icon
+Price
+Usable
+[
+a
+]
+Forest Pylon
+Internal
+Item ID
+: 4876
+597
+10
+GC
+When above the
+surface
+layer
+and not in any other biome.
+[
+b
+]
+In
+Remix
+and
+Zenith
+worlds, it must be below the
+Cavern
+layer and at least 350 tiles above the bottom true
+world edge
+(about 310 tiles above the visible world edge), and not in any other biome.
+[
+c
+]
+[
+4
+]
+Snow Pylon
+Internal
+Item ID
+: 4920
+597 (6)
+10
+GC
+When in the
+Snow biome
+.
+Desert Pylon
+Internal
+Item ID
+: 4919
+597 (5)
+10
+GC
+When in the
+Desert biome
+.
+Jungle Pylon
+Internal
+Item ID
+: 4875
+597 (1)
+10
+GC
+When in the
+Jungle biome
+.
+Cavern Pylon
+Internal
+Item ID
+: 4917
+597 (3)
+10
+GC
+When below the surface (excluding
+the Underworld
+).
+Underworld Pylon
+Internal
+Item ID
+: 5652
+597 (9)
+10
+GC
+When in
+the Underworld
+.
+Ocean Pylon
+Internal
+Item ID
+: 4918
+597 (4)
+10
+GC
+When in the
+Ocean biome
+.
+In
+Remix
+and
+Zenith
+worlds, it can be anywhere when the following conditions are fulfilled:
+[
+4
+]
+Not in the horizontal central 14% of the world.
+Not in
+Space
+(must be below 65% altitude; see
+Space § Notes
+).
+Not in the
+underground
+layer.
+At least 350 tiles above the bottom true
+world edge
+(about 310 tiles above the visible world edge).
+Hallow Pylon
+Internal
+Item ID
+: 4916
+597 (2)
+10
+GC
+When in the
+Hallow biome
+.
+Mushroom Pylon
+Internal
+Item ID
+: 4921
+597 (7)
+10
+GC
+When in the
+Glowing Mushroom biome
+.
+In
+Remix
+and
+Zenith
+worlds, cannot be in
+the Underworld
+.
+[
+4
+]
+Aether Pylon
+Internal
+Item ID
+: 5653
+597 (10)
+-
+When in
+the Aether
+.
+[
+d
+]
+Not purchasable; obtained by
+shimmering
+any other pylon.
+Universal Pylon
+Internal
+Item ID
+: 4951
+597 (8)
+1
+PC
+Anywhere.
+Crafting
+[
+edit
+]
+Shimmer transmutation
+[
+edit
+]
+Shimmer
+(Desktop, Console and Mobile versions)
+Output
+Input
+Aether Pylon
+Jungle Pylon
+(Desktop, Console and Mobile versions)
+Forest Pylon
+(Desktop, Console and Mobile versions)
+Hallow Pylon
+(Desktop, Console and Mobile versions)
+Cavern Pylon
+(Desktop, Console and Mobile versions)
+Ocean Pylon
+(Desktop, Console and Mobile versions)
+Desert Pylon
+(Desktop, Console and Mobile versions)
+Snow Pylon
+(Desktop, Console and Mobile versions)
+Mushroom Pylon
+(Desktop, Console and Mobile versions)
+Universal Pylon
+(Desktop, Console and Mobile versions)
+Underworld Pylon
+(Desktop, Console and Mobile versions)
+Status messages
+[
+edit
+]
+Some
+status messages
+will display when pylons are not properly used.
+This content is transcluded from
+Status messages § Pylons
+.
+Message
+Trigger
+"
+You are not close enough to a pylon to teleport with the pylon network
+"
+The player is more than 60 tiles away from any pylon.
+"
+There are not enough villagers living near that pylon to access it
+"
+There are fewer than 2
+NPCs
+near the destination biome pylon.
+"
+There are not enough villagers living near the current pylon
+"
+There are fewer than 2 NPCs near the biome pylon near the player.
+"
+This pylon is not in the correct biome to use
+"
+A biome pylon is not in its respective biome.
+"
+Ancient forces prevent you from accessing this location...
+"
+A pylon is in front of
+unsafe
+Lihzahrd Brick Walls
+before
+Plantera
+has been defeated.
+Additionally, no special status message will be shown if the player attempts to place a second pylon of the same type in a world. Instead, the pylon will simply not be able to be placed, and its
+Placement Preview
+will be fully red.
+Notes
+[
+edit
+]
+Pylons emit faint light of their respective color.
+When purchasing most pylons (except the
+Universal Pylon
+) from an NPC, the following restrictions apply:
+The NPC must be a "vendor" that normally sells items, other than the
+Tavernkeep
+, the
+Traveling Merchant
+, and the
+Skeleton Merchant
+:
+Arms Dealer
+Clothier
+Cyborg
+Demolitionist
+Dryad
+Dye Trader
+Goblin Tinkerer
+Golfer
+Mechanic
+Merchant
+Painter
+Party Girl
+Pirate
+Princess
+Santa Claus
+Steampunker
+Stylist
+Truffle
+Witch Doctor
+Wizard
+Zoologist
+There must be another NPC near the vendor NPC.
+The player is not in an
+evil biome
+(
+Corruption
+or
+Crimson
+).
+A
+hybrid biome
+can result in multiple pylons appearing in an NPC's inventory, except the
+Forest
+and
+Cavern
+, which are mutually exclusive and only available when not in the Snow, Desert, Ocean, Jungle, Hallow, or Glowing Mushroom biomes.
+As with all
+biome-specific vendor items
+, NPCs sell pylons based on the biome the player is in, not the biome the NPC is in.
+Similarly, pylons function based on the biome the pylon is in, not the biome the NPCs allowing it to function are in.
+NPCs will not sell pylons if there is no available space in their shop. One example is the
+Tavernkeep
+after
+Golem
+is defeated, who will stop selling pylons due to his shop inventory being entirely filled with unique offerings.
+The
+Universal Pylon
+is a post-
+Moon Lord
+item, since obtaining it requires a full
+Bestiary
+, which includes having to defeat the Moon Lord.
+It is possible to purchase a pylon without
+placing
+it down. Therefore, it can be worthwhile to move an NPC into a location long enough to buy the pylon, then move them out to a preferred location.
+Since the hovering crystals are not part of the actual tile, but rather merely graphics placed on top of it, they cannot be
+painted
+. The actual tile of a pylon only consists of its stand, which can be painted.
+It is not strictly necessary to interact with a pylon to use it; opening the map any other way while being close enough to a working pylon also allows teleportation.
+Tips
+[
+edit
+]
+Pylons can be used during the
+Lunar Events
+to traverse the world to combat the various pillars, allowing the player to choose the order they want to fight each pillar more easily.
+The Pylon Network can also be supplemented by several other forms of teleportation or transportation:
+Each player can use a
+Recall Potion
+or
+Magic Mirror
+or its upgrades to teleport to their own
+spawn point
+.
+The
+Shellphone
+and
+Magic Conch
+give access to both
+Oceans
+.
+The Shellphone and
+Demon Conch
+give access to the center of the Underworld (it may be necessary to build a platform there, especially in
+drunk worlds
+).
+Each pylon plus the three Shellphone landing points can be used as the hub of local
+rail
+networks. Once the
+Mechanic
+is rescued, they can also be used as
+Teleporter
+hubs.
+Since the area that the Cavern Pylon can be used in is very large, there are several possible use cases for it:
+Creating a Cavern Pylon town immediately outside the
+Dungeon
+has many benefits, the most obvious being near-instant access to a deeper part of the Dungeon once
+Skeletron
+is defeated.
+It is still possible to build a
+town
+prior to defeating Skeletron, as the
+Dungeon Guardian
+will not spawn unless a player is actually
+inside
+the Dungeon (more specifically, when the player is in front of
+unsafe
+Dungeon Brick Walls
+).
+Since the Dungeon is right next to the Ocean, this means both Oceans can be conveniently accessed, so long as the Ocean Pylon is at the opposite Ocean from the Dungeon.
+If there are at least three NPCs, part of the Dungeon may be considered part of the town instead. While it is not likely to be a large part, it can provide a relatively safe place to deal with enemies without more immediately spawning (Note that this effect is provided by the town, which does not require a pylon).
+Later in the game, the player will not have to worry about accidentally triggering a battle with the
+Lunatic Cultist
+, as it is more likely they enter the Dungeon via their own entrance than the naturally-spawned one.
+Aside from the practical benefits, it also provides unique scenery for both the town and the Dungeon.
+This setup is not recommended in
+multiplayer
+games, where a player in the Dungeon can potentially cause Dungeon enemies to spawn within range to teleport to or attack players in the town.
+Alternately, building the Cavern Pylon at the top of the
+Underground
+layer near the player's main base may be convenient, especially in multiplayer or when all players have some form of Magic Mirror. This allows the player to convert their base area to
+The Hallow
+without reshuffling pylons, if desired. A Dungeon town can then use the pylon of whatever
+surface
+biome it is located in, often
+Forest
+, allowing quicker access to the Ocean but still quick access to the Dungeon.
+Another use for the Cavern Pylon is to put it in or near the Underworld, providing a viable alternative to a conventional
+Hellevator
+in the earlier stages. Once players can comfortably defend themselves, creating a town inside the Underworld allows purchasing of an underworld Pylon, freeing the Cavern Pylon for other uses.
+When the
+overlay-mode minimap
+is opened, the player can place down
+wires
+by holding
+the Grand Design
+and clicking a pylon icon on the map when near another pylon. This will immediately place down a line of wire from the tile overlapping with the map icon to the tile at the same location on screen at the destination pylon.
+The Universal Pylon uniquely works anywhere, and perhaps more usefully, does not require NPCs nearby. It can effectively be a free infinite-use
+Potion of Return
+for a player carrying it.
+A third-party
+world-editing program
+can be used to circumvent the one-of-each-pylon rule. Additional pylons will function normally, as long as enough NPCs are present.
+With the increased range from which you can now use pylon (change in 1.4.4), it is now possible to use pylons to access closed area/builds (eg. closed house for villagers safety)  from a distance without having to break blocks, as long as pylon use conditions are verified.
+Trivia
+[
+edit
+]
+While pylons will still hover and rotate when the game is paused, they will only hover when the game is "tabbed out".
+Pylons resemble the
+building of the same name
+constructed by the alien race
+protoss
+in the 1998 military science fiction real-time strategy game
+StarCraft
+.
+This is also referenced in the
+Universal Pylon
+'s tooltip.
+Pylons can be used when the game is paused if accessed through the
+minimap
+.
+In the 2016 simulation role-playing video game
+Stardew Valley
+, a secret crossover item called the
+Far Away Stone
+appears identical to the Forest Pylon's crystal.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.4
+: The
+Tavernkeep
+no longer sells Pylons in order to accommodate his fully-stocked shop.
+Desktop 1.4.5.3
+: Pylons no longer attract lightning.
+Desktop 1.4.5.0
+:
+Added a network visual effect that connects all pylons on the map when interacting with a pylon to open the fullscreen map.
+The minimum required happiness for NPCs to sell pylons has been removed entirely.
+Added
+Underworld
+and
+Aether
+pylons.
+Status message about nearby
+NPCs
+now clarifies NPCs need to live near the pylons, not just be located near them.
+Pylons now take priority over
+Wormhole Potions
+when clicking on either to teleport on the map.
+Pylons can now be used during
+boss
+fights and
+invasions
+.
+Fixed a multiplayer crash related with pylons.
+Desktop 1.4.4
+:
+Increased the maximum range where pylons are usable from (it should be impossible to be in range of opening a pylon and not be able to teleport with it).
+Can be used during Moon Lord's summoning sequence.
+Desktop 1.4.3.3
+:
+Pylons now require a minimum of two NPCs under all conditions to be sold.
+The minimum required happiness for NPCs to sell pylons has been decreased from 0.85 to 0.9 (i.e. the required price modifier changed from 85% to 90%). This means that it is now easier to make NPCs happy enough to sell a pylon.
+Desktop 1.4.1
+:
+Fixed an issue where pylon NPC detection only checked for the housing flag, and not the actual NPCs being present near their home.
+Now works during the
+Lunar Events
+.
+Desktop 1.4.0.5
+:
+Fixed a bug where the
+Ocean
+Pylon could be sold
+underground
+despite it not working there.
+The Tavernkeep will no longer sell pylons when his unique shop is full.
+The
+Forest
+Pylon can now be used in the sky as well.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced with changes up to Desktop 1.4.0.5.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced with changes up to Desktop 1.4.0.5.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced with changes up to Desktop 1.4.0.5.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, method
+HandleTeleportRequest()
+in
+Terraria.GameContent.TeleportPylonsSystem.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.2
+source code, struct
+TileReachCheckSettings.Pylons
+in
+Terraria.DataStructures.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+The depictions here do not accurately represent the in-game appearance: In-game, the "crystal" part of a pylon will hover up and down 4 pixels. It moves in a sine-wave pattern, i.e. 4 pixels down from the base displayed here, 4 pixels up again, 4 more pixels up, and 4 pixels down again. It takes 5 seconds to complete a cycle, therefore the crystal moves by 1 pixel every 312.5 milliseconds. Additionally, the crystal emits a very faint glow which increases and decreases in volume in the same sine pattern. Information taken from the
+Desktop
+1.4.0.5
+source code, method
+DrawTeleportationPylons()
+in
+Terraria.GameContent.Drawing.TileDrawing.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+4.0
+4.1
+4.2
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DoesPylonAcceptTeleportation()
+in
+Terraria.GameContent.TeleportPylonsSystem.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+1.0
+1.1
+The biome of a pylon is determined by performing a
+biome existence requirement
+check, measured from the center of the middle tile at the bottom of the pylon instead of the player's center.
+↑
+The Forest Pylon only works when not in or above the Ocean biome, when not in the Jungle, Snow/Ice, Desert, Glowing Mushroom, Hallow, Corruption, or Crimson biomes, and when not below the surface.
+↑
+For the biome requirement, the Forest Pylon only works when placed at least 380 tiles from the left and right true
+world edges
+, when not in the Jungle, Snow/Ice, Desert, Glowing Mushroom, Hallow, Corruption, or Crimson biomes.
+↑
+Since the only requirement for using the Aether pylon is 300 tiles of shimmer in the vicinity, it can actually be used outside of the underground/cavern layers to which the Aether biome is restricted.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size
+View or edit this template
+Shimmering Exclusive Items
+(Desktop, Console and Mobile versions)
+These items can only be obtained through
+shimmer
+transmutation.
+Permanent Upgrades
+Vital Crystal
+Arcane Crystal
+Aegis Fruit
+Ambrosia
+Gummy Worm
+Galaxy Pearl
+Advanced Combat Techniques: Volume Two
+Peddler's Satchel
+Ancient Bricks
+Ancient Dungeon Bricks
+Blue
+Green
+Pink
+Copper
+Silver
+Gold
+Obsidian
+Hellstone
+Cobalt
+Mythril
+Walls
+Infested Spider Wall
+Treacherous Hardened Sand Wall
+Treacherous Sandstone Wall
+Cursed Dungeon Walls
+Brick
+Slab
+Tiled
+Brick
+Slab
+Tiled
+Brick
+Slab
+Tiled
+Forbidden Lihzahrd Brick Wall
+Overgrown Living Wood Wall
+Natural Dirt Wall
+Luminite Brick
+Variants
+Heavenforge
+Lunar Rust
+Astra
+Dark Celestial
+Mercury
+Star Royale
+Cryocore
+Cosmic Ember
+Dull
+Team Blocks
+Red
+Green
+Blue
+Yellow
+Pink
+White
+Post-
+Moon Lord
+Rod of Harmony
+Terraformer
+Bottomless Shimmer Bucket
+Furniture
+Aether Monolith
+Enchanted Moondial
+Aether Pylon
+Aether Torch
+Aether Campfire
+Magic Shimmer Dropper
+Music Box (Alt Queen Bee)
+Music Box (Alt Torch God)
+Alchemy Flask
+Others
+Chromatic Cloak
+Shimmer Arrow
+Shimmer Flare
+Shimmerfall Block
+Moonplate Block
+Helium Moss
+Gas Trap
+Wilted Clover
+Axearang
+Shimmer Gun
+Infused Fertilizer
+Friendly Rainbow Boulder
+True Copper Shortsword
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

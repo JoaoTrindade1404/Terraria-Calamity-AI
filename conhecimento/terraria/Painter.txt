@@ -1,0 +1,1823 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Painter
+.
+Painter
+Map icon
+Dialogue portrait
+Classic
+Expert
+Master
+Statistics
+Type
+NPC
+Environment
+Valid house
+AI Type
+Passive AI
+Damage
+8
+12
+14
+›
+10
+15
+17
+(
+Paintball Gun
+)
+[
+1
+]
+Max Life
+250
+Defense
+15
+KB
+Resist
+50%
+Drops
+Item
+(Quantity)
+Rate
+Paintball Gun
+(Desktop, Console and Mobile versions)
+10%
+Jim's Cap
+(Only if name is Jim)
+100%
+Projectile created
+Projectile created
+Projectile created
+Paintball
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+227
+Internal
+Projectile ID
+:
+587
+“
+I know the difference between turquoise and blue-green. But I won't tell you.
+—
+The
+Painter
+The
+Painter
+is an
+NPC
+vendor who sells
+paint
+and
+painting tools
+, as well as
+paintings
+and
+wallpapers
+. He will move in once the following criteria have been met:
+There is an available vacant
+house
+.
+8 other town NPCs are in the world. Note that while the
+Old Man
+,
+Traveling Merchant
+, and
+town pets
+count towards this total, the
+Skeleton Merchant
+does not.
+[
+2
+]
+The Painter's shop inventory changes based on external factors. The biome in which he is talked to, the
+moon phase
+, and
+seasonal events
+all determine which paintings and wallpapers are available.
+He has two shop menus: one is the default "
+Shop
+", where paint and painting tools are sold; the other is "
+Decor
+", where paintings and wallpapers are sold. If any
+pylon
+is available, it is sold in both shop menus.
+The Painter will defend himself against nearby
+enemies
+with his
+Paintball Gun
+. He deals 8 /
+12
+/
+14
+damage during
+pre-Hardmode
+, which increases to 10 /
+15
+/
+17
+damage during
+Hardmode
+, and gains
+various stat boosts
+as the player progresses.
+[
+1
+]
+The Painter also has a
+1/10 (10%)
+chance of dropping the Paintball Gun upon death.
+Contents
+1
+Items sold
+1.1
+Shop
+1.2
+Decor
+2
+Living preferences
+3
+Shimmered form
+4
+Notes
+5
+Tips
+6
+Names
+7
+Quotes
+7.1
+Interaction quotes
+7.2
+Happiness quotes
+8
+Trivia
+9
+History
+10
+References
+Items sold
+[
+edit
+]
+Shop
+[
+edit
+]
+Note:
+All item prices can be decreased by equipping a
+Discount Card
+or
+Greedy Ring
+(Desktop, Console and Mobile versions)
+. Prices can also be higher or lower based on the NPC's
+happiness level
+.
+Inventory
+Item
+Cost
+Availability
+Paintbrush
+1
+GC
+Always available.
+Paint Roller
+1
+GC
+Always available.
+Paint Scraper
+1
+GC
+Always available.
+Red Paint
+25
+CC
+Always available.
+Orange Paint
+25
+CC
+Always available.
+Yellow Paint
+25
+CC
+Always available.
+Lime Paint
+25
+CC
+Always available.
+Green Paint
+25
+CC
+Always available.
+Teal Paint
+25
+CC
+Always available.
+Cyan Paint
+25
+CC
+Always available.
+Sky Blue Paint
+25
+CC
+Always available.
+Blue Paint
+25
+CC
+Always available.
+Purple Paint
+25
+CC
+Always available.
+Violet Paint
+25
+CC
+Always available.
+Pink Paint
+25
+CC
+Always available.
+Black Paint
+25
+CC
+Always available.
+Gray Paint
+25
+CC
+Always available.
+White Paint
+25
+CC
+Always available.
+Brown Paint
+25
+CC
+Always available.
+Shadow Paint
+50
+CC
+In
+Hardmode
+.
+Negative Paint
+75
+CC
+In
+Hardmode
+.
+Illuminant Coating
+2
+SC
+In a
+Graveyard
+.
+Echo Coating
+2
+SC
+In a
+Graveyard
+if the
+Mechanic
+is present.
+Available regardless of the Mechanic's presence after
+Plantera
+has been defeated.
+Any Pylon
+10
+GC
+When in a specific
+biome
+and near another NPC.
+Decor
+[
+edit
+]
+Note:
+If a
+pylon
+is available, it is also sold in this shop menu.
+Inventory
+Item
+Cost
+Availability
+Daylight
+1
+GC
+Outside of a
+Graveyard
+.
+First Encounter
+1
+GC
+Outside of a
+Graveyard
+during a
+full moon
+or a waning gibbous:
+Good Morning
+1
+GC
+Outside of a
+Graveyard
+during a
+third quarter
+or a waning crescent:
+Underground Reward
+1
+GC
+Outside of a
+Graveyard
+during a
+new moon
+or a waxing crescent:
+Through the Window
+1
+GC
+Outside of a
+Graveyard
+during a
+first quarter
+or a waxing gibbous:
+Purity
+1
+GC
+In the
+Forest
+.
+Deadland Comes Alive
+1
+GC
+In
+The Crimson
+.
+Lightless Chasms
+1
+GC
+In
+The Corruption
+.
+The Land of Deceiving Looks
+1
+GC
+In
+The Hallow
+.
+Do Not Step on the Grass
+1
+GC
+In a
+Jungle
+.
+Cold Waters in the White Land
+1
+GC
+In a
+Snow biome
+.
+Winter At Varingskollen
+5
+GC
+In a
+Snow biome
+.
+Secret of the Sands
+1
+GC
+In a
+Desert
+.
+Evil Presence
+1
+GC
+During a
+Blood Moon
+.
+Place Above the Clouds
+1
+GC
+In
+Space
+(above
+65% altitude
+of the surface).
+Sky Guardian
+1
+GC
+In
+Hardmode
+, in
+Space
+(above
+65% altitude
+of the surface).
+Thunderbolt
+1
+GC
+During a
+Thunderstorm
+.
+Nevermore
+1
+GC
+In a
+Graveyard
+.
+Reborn
+1
+GC
+In a
+Graveyard
+.
+Graveyard (item)
+1
+GC
+In a
+Graveyard
+.
+Ghost Manifestation
+1
+GC
+In a
+Graveyard
+.
+Wicked Undead
+1
+GC
+In a
+Graveyard
+.
+Hail to the King
+1
+GC
+In a
+Graveyard
+.
+Bloody Goblet
+1
+GC
+In a
+Graveyard
+.
+Still Life
+1
+GC
+In a
+Graveyard
+.
+Inventory
+Item
+Cost
+Availability
+Bubble Wallpaper
+75
+CC
+Always available.
+Copper Pipe Wallpaper
+75
+CC
+Always available.
+Ducky Wallpaper
+75
+CC
+Always available.
+Fancy Gray Wallpaper
+75
+CC
+Always available.
+Ice Floe Wallpaper
+75
+CC
+Always available.
+Music Wallpaper
+75
+CC
+Always available.
+Purple Rain Wallpaper
+75
+CC
+Always available.
+Rainbow Wallpaper
+75
+CC
+Always available.
+Sparkle Stone Wallpaper
+75
+CC
+Always available.
+Starlit Heaven Wallpaper
+75
+CC
+Always available.
+Inventory
+Item
+Cost
+Availability
+Christmas Tree Wallpaper
+75
+CC
+During
+Christmas
+.
+Candy Cane Wallpaper
+75
+CC
+During
+Christmas
+.
+Stars Wallpaper
+75
+CC
+During
+Christmas
+.
+Snowflake Wallpaper
+75
+CC
+During
+Christmas
+.
+Bluegreen Wallpaper
+75
+CC
+During
+Christmas
+.
+Ornament Wallpaper
+75
+CC
+During
+Christmas
+.
+Festive Wallpaper
+75
+CC
+During
+Christmas
+.
+Squiggles Wallpaper
+75
+CC
+During
+Christmas
+.
+Krampus Horn Wallpaper
+75
+CC
+During
+Christmas
+.
+Grinch Finger Wallpaper
+75
+CC
+During
+Christmas
+.
+Living preferences
+[
+edit
+]
+Biome
+Neighbor
+Loves
+n/a
+Dryad
+Likes
+Jungle
+Princess
+(Desktop, Console and Mobile versions)
+Party Girl
+Dislikes
+Forest
+Cyborg
+Truffle
+Hates
+n/a
+n/a
+For more information, see
+NPC happiness
+.
+Shimmered form
+[
+edit
+]
+Shimmered Painter
+Map icon
+Portrait
+When submerged in
+Shimmer
+, the Painter will transform into his Shimmered form. This has no impact on gameplay or dialogue and is only a visual change. He can be returned to his classic look by submerging him in Shimmer again.
+Notes
+[
+edit
+]
+(Desktop version)
+The required NPC names are hard-coded strings when checking condition for name-based NPC drops.
+[
+3
+]
+As a result, the game's translation and
+Resource Packs
+both affect name-based item drops: the Painter will not be able to drop
+Jim's Cap
+if the name
+Jim
+is translated or changed to something else; if a Resource Pack changes any of the applicable names of Painter to
+Jim
+, he will drop Jim's Cap when that name is chosen.
+Since the Painter has two shop menus, wares are split between them to prevent his wares from being locked out of purchase due to too many items being in one shop.
+If the Painter is talked to in a converted
+Snow biome
+or
+Desert
+biome, he will sell two biome-exclusive paintings at once. For example: If the Painter is talked to in a
+Hallowed Desert
+, he will sell the paintings "The Land of Deceiving Looks" and "Secrets of the Sands" at once.
+Tips
+[
+edit
+]
+It is possible to use
+Teleporters
+or the
+King Statue
+to teleport him to different biomes in order to obtain all of his paintings. Alternatively, one can
+change the biome
+he is currently staying in.
+Another method is to build a small
+house
+in each biome and wait until
+night
+. Having an NPC and their house off-screen at night will make the NPC teleport into the house. After that, simply backtrack to the house, buy the painting, and repeat in as many biomes as desired.
+The
+Crimson
+and
+Corruption
+make this difficult due to
+house validity
+requirements. The easiest way is to build valid housing on Corruptible blocks such as Dirt, Stone or Sand, then use the
+Clentaminator
+with
+solutions
+to spray the area around the house until the Painter begins selling the painting. Once bought, the player can use Green Solution to purify the area again. This can also be done in pre-Hardmode with the evil
+Thrown Powders
+.
+This method can also be used for other biomes that have corresponding solutions.
+Names
+[
+edit
+]
+The Painter may have any of the following names:
+Bruno
+Carlo
+Darren
+Enzo
+Esreadel
+Guido
+Jim
+Leonardo
+Lorenzo
+Luca
+Luciano
+Ludo
+Luigi
+Marco
+Mario
+Martino
+Mauro
+Raphael
+Stefano
+Quotes
+[
+edit
+]
+Interaction quotes
+[
+edit
+]
+"
+I know the difference between turquoise and blue-green. But I won't tell you.
+"
+"
+I'm all out of titanium white, so don't even ask.
+"
+"
+Try swirly pink and purple, it works, I swear!
+"
+"
+No, no, no... There's TONS of different grays! Don't get me started...
+"
+"
+I hope it doesn't rain again until this paint dries. That would be a disaster!
+"
+When
+Party Girl
+is present:
+"
+Check out <name of Party Girl>. Now that's a girl who can paint the town red!
+"
+During
+Hardmode
+:
+"
+Once you enter hallowed land, you will see a rainbow in the sky. I can help you with painting that if you want.
+"
+During a
+Party
+:
+"
+I tried having a paintball fight, but everyone wanted food and decorations instead.
+"
+During
+Rain
+:
+"
+Rain is my worst nightmare. It literally rinses out all my hard work!
+"
+"
+I painted a mural on this wall just a moment ago. Shoulda bought a weather radio!
+"
+During a
+Thunderstorm
+:
+"
+When the thunder rolls, and the lightning strikes... it really brings out the colors on the furniture.
+"
+"
+Blink and you'll miss it. The brightest colors stand out when the lightning flashes.
+"
+During a
+Windy Day
+:
+"
+Feel that draft coming through? It's wafting paint fumes all over the place.
+"
+"
+This wind storm just blew all the fresh paint right off the wall!
+"
+When in a
+Graveyard
+:
+"
+I paint walls and furniture, not bones! It isn't Dia de Muertos!
+"
+"
+What a dreary place... it sure could use a splash of color, huh?
+"
+Happiness quotes
+[
+edit
+]
+When homeless:
+"
+I ain't got a place to stay!
+"
+When far from home:
+"
+I need more paint, but my flat is too far, ya?
+"
+When in a sparse area:
+"
+This serene living space has all the quiet I need to focus on my mural.
+"
+When overcrowded:
+"
+I don't like all these people around makin' noise when I'm painting.
+"
+"
+I hate noisy crowds, when will I get some peace and quiet?
+"
+When in the
+Jungle
+:
+"
+There are many ingredients for mixin' new paint in the Jungle, and the pretty view don't hurt either!
+"
+When in a
+Forest
+:
+"
+Why don't I like the Forest? Because it's borin'. Green? Brown? That's it?
+"
+When in an
+Evil biome
+or the
+Dungeon
+:
+"
+Woah, the Corruption/Crimson/Dungeon is disgusting, get me outta here!
+"
+When near the
+Dryad
+:
+"
+I would really love to paint <name of Dryad>... because of the vivid colors, of course!
+"
+When near the
+Party Girl
+:
+"
+<Name of Party Girl> and I like the same shade of pink! That's a friend, in my book!
+"
+When near the
+Cyborg
+:
+"
+<Name of Cyborg> is just too bland for my tastes, I dislike associating with dull types.
+"
+When near the
+Truffle
+:
+"
+<Name of Truffle> is just too bland for my tastes, I dislike associating with dull types.
+"
+When near the
+Princess
+:
+"
+<Name of Princess> commissioned me to paint a mural on the roof of her throne room!
+"
+When neutral:
+"
+Yeah, I might be in a good mood. What's it to ya?
+"
+Trivia
+[
+edit
+]
+The Painter was sprited by former
+Terraria
+spriter
+Waffles
+.
+The Painter is most likely of Italian origin, considering most of his names are typical Italian names.
+Some of the Painter's names may be references to Italian painters:
+Guido:
+Guido Reni
+.
+Leonardo:
+Leonardo da Vinci
+.
+Raphael:
+Raphael
+.
+The name Jim is a reference to one of
+Terraria's
+sprite artists,
+Jimmarn
+.
+The names
+Mario
+and
+Luigi
+are the names of the two main characters from the
+Mario
+franchise
+.
+The name Darren is a reference to a letter sent to
+Redigit
+by a person whose friend named Darren passed away. Redigit then added Darren as one of the possible names for Painter.
+Verify
+The quote "
+I'm all out of titanium white, so don't even ask.
+" is a direct reference to the American painter, art instructor, and television host
+Bob Ross
+.
+The quote "
+No, no, no... There's TONS of different grays! Don't get me started...
+" may be a reference to the novel
+Fifty Shades of Grey
+.
+The quote "
+When the thunder rolls, and the lightning strikes... it really brings out the colors on the furniture.
+" may be a reference to the song "
+The Thunder Rolls
+" by
+Garth Brooks
+.
+The quote "
+Once you enter hallowed land, you will see a rainbow in the sky. I can help you with painting that if you want.
+" refers to the painting
+The Land of Deceiving Looks
+.
+The Painter's happiness quote regarding the
+Dryad
+may suggest that he has a crush on her, similar to the
+Arms Dealer
+.
+The Painter without a hat.
+The Painter is completely bald, as evidenced from the source files for NPCs without head wear.
+Even with
+Blood and Gore
+turned off, the Painter's paintbrush and paint bucket will always drop when he dies, as if they were body parts.
+The Painter's Shimmered form shares a resemblance with and may be a reference to the Dutch Post-Impressionist painter
+Vincent van Gogh
+.
+The
+Bestiary
+entry for the Painter:
+"
+The Painter can talk about all the different shades of colors with which one can paint the walls. He'll sell but a handful of them!
+"
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Now already sells
+Echo Coating
+prior to defeating
+Plantera
+, provided the
+Mechanic
+is present.
+Now sells
+Winter At Varingskollen
+when spoken to in a
+Snow
+or
+Ice biome
+.
+Desktop 1.4.4
+:
+Now has two shop menus: "Shop" and "Decor".
+In the "Shop" menu, he sells his paint, and paint tools.
+In the "Decor" menu, he sells his wallpaper, and paintings.
+Now sells 3 new paintings.
+Now has a chance to be named "Jim".
+Now drops
+Jim's Cap
+upon death if named Jim.
+Desktop 1.4.0.1
+: Now sells Illuminant Paint and several new paintings when in a
+Graveyard
+.
+Desktop 1.3.1
+: Now has a chance to be named "Esreadel".
+Desktop 1.3.0.1
+:
+Now attacks enemies with a
+Paintball Gun
+, and has a chance to drop it if killed.
+The Painter now shows up after 8 other
+NPCs
+have moved in, instead of 4. The
+Skeleton Merchant
+is excluded from NPC count for move-in requirement.
+Sprite updated.
+Desktop 1.2.3
+:
+Now sells Brown Paint and various wallpapers.
+Now sells Shadow Paint and Negative Paint in Hardmode worlds.
+Desktop 1.2.2
+: Now sells Christmas-themed
+wallpapers
+during
+Christmas
+.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+Information taken from the
+Desktop
+1.4.0.5
+source code, method
+AI_007_TownEntities()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.1.2
+source code, method
+UpdateTime_SpawnTownNPCs()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+RegisterTownNPCDrops()
+in
+Terraria.GameContent.ItemDropRules.ItemDropDatabase.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

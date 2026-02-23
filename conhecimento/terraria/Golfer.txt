@@ -1,0 +1,1637 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Golfer
+Map icon
+Dialogue portrait
+Statistics
+Type
+NPC
+Environment
+Valid house
+AI Type
+Passive AI
+Damage
+10
+Max Life
+250
+Defense
+15
+KB
+Resist
+50%
+Projectile created
+Golf Ball
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+588
+Internal
+Projectile ID
+:
+721
+Golfer
+Golfer Rescue
+Statistics
+Type
+NPC
+Environment
+Underground Desert
+AI Type
+No AI
+Damage
+10
+Max Life
+250
+Defense
+15
+KB
+Resist
+50%
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+589
+“
+An early bird catches the worm, but an early hole catches the birdie.
+—
+The
+Golfer
+The
+Golfer
+is an
+NPC
+vendor who sells
+golfing
+-related items. More items will be unlocked as the player's
+golf score
+increases, including
+clubs
+,
+trophies
+, and
+paintings
+. He will move in once the following criteria are met:
+There is an available vacant
+house
+.
+Rescuing him as the
+Golfer Rescue
+, who can be rarely encountered in the
+Underground Desert
+. Interacting with him in this state with
+⚷
+Open / Activate
+will free him. If the stationary Golfer is killed, he will still be able to respawn afterwards; if the Golfer NPC is killed, he will move in again after some time as long as there are vacant
+houses
+.
+The Golfer will attack nearby
+enemies
+with his golf balls to defend himself.
+He is one of the few entities that can be detected by the
+Lifeform Analyzer
+or its upgrades.
+Contents
+1
+Items sold
+2
+Living preferences
+3
+Shimmered form
+4
+Notes
+5
+Tips
+6
+Names
+7
+Quotes
+7.1
+Interaction quotes
+7.2
+Happiness quotes
+7.3
+Golf score quotes
+8
+Trivia
+9
+History
+10
+References
+Items sold
+[
+edit
+]
+Note:
+All item prices can be decreased by equipping a
+Discount Card
+or
+Greedy Ring
+(Desktop, Console and Mobile versions)
+. Prices can also be higher or lower based on the NPC's
+happiness level
+.
+Inventory
+Item
+Cost
+Availability
+Worn Golf Club (Iron)
+10
+SC
+Always available.
+Worn Golf Club (Driver)
+10
+SC
+Always available.
+Worn Golf Club (Wedge)
+10
+SC
+Always available.
+Worn Golf Club (Putter)
+10
+SC
+Always available.
+White Pin Flag
+20
+SC
+Always available.
+Red Pin Flag
+20
+SC
+Always available.
+Green Pin Flag
+20
+SC
+Always available.
+Blue Pin Flag
+20
+SC
+Always available.
+Yellow Pin Flag
+20
+SC
+Always available.
+Purple Pin Flag
+20
+SC
+Always available.
+Golf Tee
+1
+GC
+Always available.
+Golf Ball
+1
+GC
+Always available.
+Golf Whistle
+10
+GC
+Always available.
+Golf Cup
+1
+GC
+Always available.
+Arrow Sign
+20
+SC
+Always available.
+Painted Arrow Sign
+20
+SC
+Always available.
+Country Club Cap
+2
+GC
+50
+SC
+Always available.
+Country Club Visor
+2
+GC
+50
+SC
+Always available.
+Country Club Vest
+2
+GC
+50
+SC
+Always available.
+Country Club Trousers
+2
+GC
+50
+SC
+Always available.
+Lawn Mower
+1
+GC
+Always available.
+Golf Cart Keys
+50
+GC
+Golf score
+over 2000 and
+Skeletron
+has been defeated
+The Rolling Greens
+1
+GC
+Golf score
+over 1999, during a
+full moon
+or a waning gibbous:
+Study of a Ball at Rest
+1
+GC
+Golf score
+over 1999, during a
+third quarter
+or a waning crescent:
+Fore!
+1
+GC
+Golf score
+over 1999, during a
+new moon
+or a waxing crescent:
+The Duplicity of Reflections
+1
+GC
+Golf score
+over 1999, during a
+first quarter
+or a waxing gibbous:
+Golf Club (Iron)
+1
+GC
+Golf score
+over 500
+Golf Club (Driver)
+1
+GC
+Golf score
+over 500
+Golf Club (Wedge)
+1
+GC
+Golf score
+over 500
+Golf Club (Putter)
+1
+GC
+Golf score
+over 500
+Golf Chest
+3
+GC
+Golf score
+over 500
+Bronze Golf Trophy
+1
+GC
+Golf score
+over 500
+Fancy Golf Club (Iron)
+10
+GC
+Golf score
+over 1000
+Fancy Golf Club (Driver)
+10
+GC
+Golf score
+over 1000
+Fancy Golf Club (Wedge)
+10
+GC
+Golf score
+over 1000
+Fancy Golf Club (Putter)
+10
+GC
+Golf score
+over 1000
+Silver Golf Trophy
+1
+GC
+Golf score
+over 999
+Premium Golf Club (Iron)
+25
+GC
+Golf score
+over 2000
+Premium Golf Club (Driver)
+25
+GC
+Golf score
+over 2000
+Premium Golf Club (Wedge)
+25
+GC
+Golf score
+over 2000
+Premium Golf Club (Putter)
+25
+GC
+Golf score
+over 2000
+Gold Golf Trophy
+1
+GC
+Golf score
+over 1999
+Any Pylon
+10
+GC
+When in a specific
+biome
+and near another NPC.
+Living preferences
+[
+edit
+]
+Biome
+Neighbor
+Loves
+n/a
+Angler
+Likes
+Forest
+Princess
+Painter
+Zoologist
+Dislikes
+Underground
+Cavern
+The Underworld
+Pirate
+Hates
+n/a
+Merchant
+For more information, see
+NPC happiness
+.
+Shimmered form
+[
+edit
+]
+Shimmered Golfer
+Map icon
+Portrait
+When submerged in
+Shimmer
+, the Golfer will transform into his Shimmered form. This has no impact on gameplay or dialogue and is only a visual change. He can be returned to his classic look by submerging him in Shimmer again.
+Notes
+[
+edit
+]
+In
+multiplayer
+, the Golfer's shop unlocks are per player, so everyone must golf in order to purchase his full inventory.
+Like all Underground Desert entities, the Golfer Rescue only requires any
+unsafe
+variant of
+Sandstone Wall
+or
+Hardened Sand Wall
+to spawn, instead of an actual Underground Desert biome
+(see
+Underground Desert § Spawning mechanics
+for details)
+.
+[
+1
+]
+Tips
+[
+edit
+]
+Finding the Golfer in the
+Underground Desert
+can prove somewhat difficult if there is no proper cave system, even with the Lifeform Analyzer. A
+Hunter Potion
+can help to locate him.
+Due to the much more dangerous enemies spawning in the Underground Desert in
+Hardmode
+, it is safer to find the Golfer in
+pre-Hardmode
+. This is also one of the few ways to easily get an
+Ocean Pylon
+early, as he loves the
+Angler
+.
+The Golfer can be a lot harder to rescue in
+Expert
+and
+Master Mode
+, so his position should be reached as fast as possible if the hurt sound is heard or the damage indicator is seen.
+It is possible for the Golfer to spawn in a world generated pre-
+1.3.0.1
+by manually creating an Underground Desert. All it needs is to build a few blocks where enemies can spawn, then place 50 tiles high
+Treacherous Sandstone Walls
+upwards, starting at behind the spawning blocks.
+This can also be achieved with regular
+Sandstone Walls
+by converting them into their
+Corruption
+,
+Crimson
+, or
+Hallow
+variants (e.g. use the
+Clentaminator
+; converting them back to pure walls is not necessary). This causes the background walls to turn into "naturally generated" walls, which allow biome-specific enemies to spawn, including the Golfer.
+A golf score of 2000 can be reached quickly by putting into a
+hellevator
+with a
+Golf Cup
+at the bottom and
+Cobweb
+at the top.
+Names
+[
+edit
+]
+The Golfer may have any of the following names:
+Arnie Palmfrond
+Billy Bones
+Gunner McLovin
+Harry Madison
+Jake Nicklelisp
+Jim Mulligan
+Lion Pines
+William
+Quotes
+[
+edit
+]
+Interaction quotes
+[
+edit
+]
+"
+I'm not the type to scream and thrash around just because my ball lands in the water. I stay calm, and collected, and focus on the next shot.
+"
+"
+Huh? You eat WHAT for breakfast?
+"
+"
+An early bird catches the worm, but an early hole catches the birdie.
+"
+"
+Lick your finger and hold it to the wind. Golf balls are lightweight and easily influenced by a breeze.
+"
+"
+If sand is causing you nightmares, your wedge is your dreamcatcher.
+"
+"
+To strike high, strike far, or to get unstuck? It's all about the club you use. Choose wisely!
+"
+"
+When I offer you to go clubbing, I don't mean downtown. I mean like, with a five iron?
+"
+"
+In this game, only losers go for that high score.
+"
+"
+Landscapers must make a lot of green off us golfers. Heh!
+"
+"
+If you land on the green, use a putter! Don't let your balls go flying away when you're THAT close.
+"
+"
+Don't go chasing water hazards, please stick to the fairways and greens that you're used to.
+"
+When first meeting:
+"
+Thank you for the rescue. If I were trapped out here any longer, I could have come down with a heat stroke!
+"
+"
+Why, thank you! I've been stuck in this sand pit for days. Good thing you can get water out of a cactus.
+"
+When
+Arms Dealer
+is present:
+"
+<Name of Arms Dealer> has mistaken my golf balls as ammo for his musket on several occasions.
+"
+When
+Dryad
+is present:
+"
+According to <name of Dryad>, I'm murdering a lot of her friends when I mow the lawn. I gotta have a fairway for my course!
+"
+When
+Angler
+is present:
+"
+Should I take up fishing? Bribing <name of Angler> to fetch my balls out of the water is emptying my wallet!
+"
+During a
+Blood Moon
+:
+"
+The blood stains on my club? Have you seen the zombies outside?!
+"
+"
+I don't know what's scarier, a Blood Moon or my sister during a Blood Moon!
+"
+During a
+Party
+:
+"
+I'm having trouble concentrating on this swing because of the obnoxious party going on around me.
+"
+"
+I hit a hole in one! That's a good reason for us all to celebrate. Time to put my club down and have a margarita.
+"
+During
+Rain
+:
+"
+Golfing in THIS weather?! Only if you like swinging around a giant lightning rod!
+"
+"
+Golfing in the rain is less fun. Everything is all slippery!
+"
+"
+Water hazards are a lot larger when it rains, making it that much harder to reach the green!
+"
+During a
+Thunderstorm
+:
+"
+I don't think so, <name of player>.
+"
+"
+The odds of being struck by lightning are the same as the lottery. Going outside swinging an iron is a winning ticket!
+"
+During a
+Windy Day
+:
+"
+This wind makes for a very difficult course.
+"
+"
+A strong gale adds challenge to a game of golf, but this is rather excessive.
+"
+When in a
+Graveyard
+:
+"
+Graveyards creep me out. I don't like practicing my swings on top of my family and friends.
+"
+"
+Don't play golf in a cemetery. The grass grows too efficiently and makes the entire course rough.
+"
+Happiness quotes
+[
+edit
+]
+When homeless:
+"
+I need a place to hang up my clubs.
+"
+When far from home:
+"
+I think I've wandered off course. That is not a smart move.
+"
+When in a sparse area:
+"
+Nothing better than having all this space to yourself.
+"
+When overcrowded:
+"
+Golf is a sport best enjoyed solo. I dislike my life not being the same way.
+"
+"
+Hate to say it, but I rather hate all the foot traffic here.
+"
+When in the
+Forest
+:
+"
+I like the Forest. It has all the necessary features for golfing.
+"
+When in the
+Caverns
+:
+"
+Tell me something. How am I supposed to golf in a place like the Underground?
+"
+When in an
+Evil biome
+or the
+Dungeon
+:
+"
+I especially think it's unwise to hang around a place like the Corruption/Crimson/Dungeon.
+"
+When near the
+Angler
+:
+"
+Unpopular opinion: I quite love having <name of Angler> around. I get my water hazards returned to me!
+"
+When near the
+Painter
+:
+"
+It's always fun to hang out with <name of Painter>. Good people.
+"
+When near the
+Zoologist
+:
+"
+It's always fun to hang out with <name of Zoologist>. Good people.
+"
+When near the
+Pirate
+:
+"
+I dislike being around <name of Pirate>. Makes me feel uneasy.
+"
+When near the
+Merchant
+:
+"
+I hate <name of Merchant>'s greedy attitude. It's pretty unnecessary in a world like this.
+"
+When near the
+Princess
+:
+"
+I tried to teach <name of Princess> a few slick golf tricks, but she schooled me instead! I like her.
+"
+When neutral:
+"
+I'm doing fine!
+"
+Golf score quotes
+[
+edit
+]
+When the player's golf score is lower than 500:
+"
+If you keep swinging like that, you'll end up hurting someone... or yourself!
+"
+"
+You're going to need a lot of practice, I strongly recommend padding.
+"
+"
+That poor bird. Duck is tasty, however, so don't give up!
+"
+When the player's golf score is between 500 and 999:
+"
+You're getting better! I am not fearing for my life anymore.
+"
+"
+Those are rather mediocre swings. Almost par for the course, if I must say.
+"
+"
+Not quite champion level, but you'll do.
+"
+When the player's golf score is between 1000 and 1999:
+"
+I'm impressed. Statistically, you are a wedge above the rest!
+"
+"
+You're doing a good job out there! Should I be worried?
+"
+"
+Your courses are well below par. That's a good thing!
+"
+When the player's golf score is 2000 or greater:
+"
+You are a God walking among mere mortals! A spectacular golfer!
+"
+"
+If I had a trophy to give for your amazing swings, I'd give you ten!
+"
+"
+What a breathtaking golfer! You may be at the top, but never stop reaching for it!
+"
+Trivia
+[
+edit
+]
+Several names of the Golfer are references to fictional and real-world professional golfers:
+Lion Pines –
+Tiger Woods
+Arnie Palmfrond –
+Arnold Palmer
+Jake Nicklelisp –
+Jack Nicklaus
+Gunner McLovin –
+Shooter McGavin
+Billy Bones –
+Bobby Jones
+The name Harry Madison and Gunner McLovin (Replacement for Shooter McGavin) is a reference to
+Happy Madison Productions
+, an American film company which takes its name from the comedy films
+Happy Gilmore
+from 1996, and
+Billy Madison
+from 1995.
+The name Jim Mulligan is a reference to the
+mulligan
+, a stroke that is replayed from the spot of the previous stroke without a penalty.
+The surname McLovin as a replacement for McGavin may be a reference to the 2007 teen comedy movie
+Superbad
+.
+The Golfer's quote "
+Huh? You eat WHAT for breakfast?
+" is a reference to the 1996 American sports comedy movie
+Happy Gilmore
+.
+His quote "
+Don't go chasing water hazards, please stick to the fairways and greens that you're used to.
+" is a reference to the song "
+Waterfalls
+" by
+TLC
+.
+The quote "
+I'm not the type to scream and thrash around just because my ball lands in the water. I stay calm, and collected, and focus on the next shot.
+" could be a reference to the fact that many golfers have suffered a brief bout of anger due to a misplaced shot.
+Though the Golfer's quotes suggest that golf balls are influenced by wind speed, this is not the case in
+Terraria
+.
+The Golfer is loosely inspired by the real-world professional golfer Tiger Woods and was introduced because there was a need for an NPC who sells golf-related items.
+[
+2
+]
+The fact that he is found in the Underground Desert is likely a reference to a
+bunker
+or "sand trap", a common golf course hazard that also bears resemblance to sand pits made by
+antlions
+.
+The Golfer was first shown off in the
+Town Night spoiler video
+released by Re-Logic on YouTube on October 1, 2018.
+Once the player has a golf score of 2000 or higher, he will sell a total of 39 items at a time. If he is happy enough, he will also sell a
+pylon
+, rounding up his stock to 40 items. He is tied with the
+Tavernkeep
+for the most items sold by any NPC.
+However, the NPC with the most items sold at any time, without certain pre-conditions, is
+Santa Claus
+at 39 items.
+Any items sold to the Golfer cannot be bought back once his shop has 39 items or more.
+According to
+Redigit
+, the Golfer is the
+Zoologist
+'s older brother, referenced by some of his quotes.
+[
+3
+]
+As stated when he is spoken to in a
+Graveyard
+, the Golfer's friends and family (aside from the Zoologist) are deceased.
+The Golfer's Shimmered form transforms him into an anthropomorphic dog. This is also a reference to the Zoologist, who is a werefox.
+Unlike the Zoologist, the Shimmered Golfer continues to talk normally and is in his dog form regardless of the current time or moon phase. This makes it unclear if the Golfer is a lycanthrope in his Shimmered form.
+Even though kinship between him and the Zoologist may be seen as the origin of this phenomenon, it is explained in his sister's Bestiary entry that her condition was caused by a cursed bite. Thus, each of the siblings were cursed separately, that is if the Shimmered Golfer is cursed.
+The
+Bestiary
+entry for the Golfer:
+"
+The Golfer is a wise, middle-aged man who sells all sorts of golfing equipment. He's got game and knows how to score.
+"
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SpawnNPC()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Terraria's 10th Anniversary: We are Re-Logic, Ask Us Anything!
+May 17, 2021
+↑
+Redigit's message in #journeys-end-chat on the
+official Terraria Discord server
+(
+link to message
+)
+May 19, 2020
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

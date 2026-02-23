@@ -1,0 +1,2019 @@
+It has been suggested that this page/section be rewritten.
+[
+discuss
+]
+Reason: "
+table should actually list their effects instead of a vague description, also missing a lot of newer debuffs
+"
+Debuffs
+are negative status effects inflicted on a player or
+enemy
+during combat or through various items or the environment. Active debuffs are shown as icons below the
+hotbar
+, along with their remaining duration. Debuffs are almost universally negative or at least malign effects, in contrast with
+buffs
+, over which the player has much more control.
+In general, damaging debuffs will stack: If a player is both
+Poisoned
+and
+On Fire!
+, they will take damage from both debuffs.
+Death
+always cancels any active debuffs.
+Unlike buffs, debuffs cannot be canceled by right-clicking their icons. The
+Nurse
+can cancel debuffs at a cost that varies from
+2
+SC
+50
+CC
+to
+3
+GC
+per active debuff, depending on some factors (see
+Nurse § Price increases
+for more details). This does not apply to the
+Potion Sickness
+debuff, which cannot be canceled.
+Contents
+1
+From enemies
+2
+From items and environment
+3
+Other debuffs
+4
+Unobtainable debuffs
+5
+Notes
+6
+Trivia
+7
+History
+8
+References
+From enemies
+[
+edit
+]
+Icon
+Name
+Effect
+Tooltip
+Duration
+Bleeding
+Internal
+Buff ID
+: 30
+Prevents the player from regenerating life naturally. Items like the
+Band of Regeneration
+or the set bonus of the
+Palladium armor
+ignore this debuff.
+(Old-gen console and 3DS versions)
+Since enemies cannot regenerate life naturally, they will lose life instead when they have the debuff.
+Cannot regenerate life
+5–45 seconds
+6–90 seconds
+7.5–112.5 seconds
+Poisoned
+Internal
+Buff ID
+: 20
+Target turns green and cannot regenerate Life.
+For players, take
+2
+damage per second. For enemies, take
+6
+DPS.
+Slowly losing life
+2–20 seconds
+2–40 seconds
+2.5–50 seconds
+On Fire!
+Internal
+Buff ID
+: 24
+Target is engulfed in flames and cannot regenerate Life.
+For all entities, take
+4
+damage per second.
+Slowly losing life
+0.5–15 seconds
+1–30 seconds
+1.25–37.5 seconds
+Acid Venom
+Internal
+Buff ID
+: 70
+Target turns purple and cannot regenerate Life.
+For players, take
+15
+damage per second. For enemies, take
+30
+DPS.
+Losing life
+4 seconds
+8 seconds
+10 seconds
+Darkness
+Internal
+Buff ID
+: 22
+Players turn blue, and light brightness is lowered.
+Decreased light vision
+15 seconds
+3–30 seconds
+3.75–37.5 seconds
+Blackout
+Internal
+Buff ID
+: 80
+Severely lowers the brightness of light, making it nearly impossible to see.
+Light vision severely reduced
+2–6 seconds
+4–12 seconds
+5–15 seconds
+Silenced
+Internal
+Buff ID
+: 35
+Prevents the player from using anything that requires mana.
+Cannot use items that require mana
+7 seconds
+1.5–14 seconds
+1.87–17.5 seconds
+Cursed
+Internal
+Buff ID
+: 23
+Prevents the player from using anything.
+Cannot use any items
+4 seconds
+0.73–8 seconds
+0.92–10 seconds
+Confused
+Internal
+Buff ID
+: 31
+Game controls
+are switched.
+Movement is reversed
+5–14 seconds
+1.5–28 seconds
+1.87–35 seconds
+Slow
+Internal
+Buff ID
+: 32
+Slows down the player's speed.
+Movement speed is reduced
+5–16 seconds
+0.5–32 seconds
+0.63–40 seconds
+Oozed
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 197
+Player speed is severely reduced.
+Movement is significantly reduced
+15 seconds
+15 seconds
+15 seconds
+Weak
+Internal
+Buff ID
+: 33
+Causes the player's physical abilities to decrease. (-4
+defense
+, -5.1%
+melee damage
+, -5.1%
+melee speed
+, -10%
+movement speed
+)
+Physical abilities are decreased
+60–300 seconds
+11.23–600 seconds
+14.03–750 seconds
+Broken Armor
+Internal
+Buff ID
+: 36
+Halves the player's
+defense
+.
+Defense is cut in half
+2–10 seconds
+4–20 seconds
+5–25 seconds
+Withered Armor
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 195
+Halves the player's
+defense
+.
+Your armor is lowered!
+While within 25 tiles of a
+Wither Beast
+Withered Weapon
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 196
+Reduces all player–inflicted damage by 50%.
+Your attacks are weaker!
+5 seconds
+5 seconds
+5 seconds
+Horrified
+Internal
+Buff ID
+: 37
+Causes the player to die if they escape
+the Underworld
+.
+You have seen something nasty, there is no escape.
+While fighting
+Wall of Flesh
+The Tongue
+Internal
+Buff ID
+: 38
+Pulls the player, through tiles, directly in front of the
+Wall of Flesh
+.
+You are being sucked into the mouth
+While in contact with
+The Tongue
+Cursed Inferno
+Internal
+Buff ID
+: 39
+Target is engulfed in cursed flames and cannot regenerate Life.
+For players, take
+12
+damage per second. For enemies, take
+24
+DPS and receive
+10%
+extra knockback.
+Losing life
+2–7 seconds
+4–14 seconds
+5–17.5 seconds
+Ichor
+Internal
+Buff ID
+: 69
+Causes the player to glow yellow along with the loss of
+(Desktop, Console and Mobile versions)
+15 /
+(Old-gen console and 3DS versions)
+20 defense.
+Reduced defense
+7–15 seconds
+14–30 seconds
+17.5–37.5 seconds
+Frostburn
+Internal
+Buff ID
+: 44
+Target cannot regenerate Life.
+For all entities, take
+8
+damage per second.
+It's either really hot or really cold. Either way it REALLY hurts
+6 seconds
+12 seconds
+15 seconds
+Chilled
+Internal
+Buff ID
+: 46
+Slows down the player's speed.
+Your movement speed has been reduced
+5–45 seconds
+10–90 seconds
+12.5–112.5 seconds
+Frozen
+Internal
+Buff ID
+: 47
+Prevents the player from moving or using any item.
+You can't move!
+0.33–2 seconds
+0.67–4 seconds
+0.83–5 seconds
+Webbed
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 149
+Causes the player to be stuck in the spot where they were hit. Players are still allowed to use items while this effect is ongoing.
+You are stuck
+0.5–2.5 seconds
+0.5–2.5 seconds
+Stoned
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 156
+Prevents the player from moving horizontally or using any item. The player will take increased fall damage, which will not be negated by any accessories, with the exception of
+Djinn's Curse
+, or if the player is under the effects of a
+Featherfall Potion
+.
+You are completely petrified!
+1–4 seconds
+1–4 seconds
+1–4 seconds
+Distorted
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 164
+Causes the player to float upwards and downwards based on their position.
+Gravity around you is distorted
+6–12 seconds
+5–9 seconds
+5–9 seconds
+Obstructed
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 163
+Darkens the screen almost completely, except for a small area around the player and causes the player to
+bleed
+.
+You can't see!
+While being attacked by a
+Brain Suckler
+Electrified
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 144
+Causes the player to take significant damage when moving and a smaller amount of damage when not moving.
+Moving hurts!
+4–8 seconds
+4–8 seconds
+4–8 seconds
+Feral Bite
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 148
+Increases player damage but decreases health regeneration and applies other random debuffs.
+Increased damage, Decreased life regen, Causes status effects
+3–90 seconds
+3–90 seconds
+Moon Bite
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 145
+Prevents the player from healing via
+Vampire Knives
+or
+Spectre Hood
+.
+You are unable to absorb healing effects
+14 seconds
+16 seconds
+16 seconds
+From items and environment
+[
+edit
+]
+Icon
+Name
+Effect
+Tooltip
+Duration
+Mana Sickness
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Buff ID
+: 94
+Magic damage is reduced by 25%, the amount of damage reduced is reduced by 1% every 1/5 second.
+Magic damage reduced by
+5–10 seconds
+Potion Sickness
+Internal
+Buff ID
+: 21
+Prevents the player from drinking
+healing potions
+and restoration potions.
+Cannot consume anymore healing items
+1 minute (45 seconds with a
+Philosopher's Stone
+or
+Charm of Myths
+)
+Chaos State
+Internal
+Buff ID
+: 88
+Causes the player to lose
+health
+equal to
+(Desktop, Console and Mobile versions)
+1/7th /
+(Old-gen console and 3DS versions)
+1/6th of their maximum health if they use the
+Rod of Discord
+again while the debuff is active.
+Using the Rod of Discord will take life
+6 seconds
+Suffocation
+Internal
+Buff ID
+: 68
+Inflicts
+20
+damage per second.
+Losing life
+While buried under fallen
+Silt
+,
+Sand
+, and
+Slush
+.
+Burning
+Internal
+Buff ID
+: 67
+Players are engulfed in flames.
+Inflicts
+30
+damage per second and causes players to move
+50%
+slower.
+Losing life and slowed movement
+While in contact with
+Meteorite
+,
+Hellstone
+, or
+Hellstone Brick
+Tipsy
+Internal
+Buff ID
+: 25
+Players appear tired while Tipsy.
+Loses
+4
+Defense in exchange for
++10%
+melee damage,
++10%
+melee speed,
++2%
+melee critical strike chance, and
++5
+Fishing Power.
+Increased melee abilities, lowered defense
+2 minutes
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Buff ID
+: 119
+Affected entities emit cosmetic red hearts.
+You are in love!
+30 seconds
+Stinky
+Internal
+Buff ID
+: 120
+Green fumes appear around the player, a purely visual effect.
+You smell terrible
+30 seconds
+Water Candle
+Internal
+Buff ID
+: 86
+Increases the spawn rate and max number of enemies on screen.
+Increased monster spawn rate
+When near a placed
+Water Candle
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 350
+Nullifies the enemy spawn reduction benefits of
+towns
+in the area.
+Dispels the peace of towns
+When near a placed
+Shadow Candle
+Mighty Wind
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 194
+Pushed based on
+wind
+direction.
+The wind moves you around!
+Infinite while in a
+Sandstorm
+Creative Shock
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 199
+Cannot build or break blocks.
+You have lost the power of creation!
+Infinite during the
+Old One's Army
+event
+Peckish
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 332
+No actual effect.
+You could eat, but it's not so bad.
+While in the first stage of
+Hunger
+, for 5 minutes.
+Hungry
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 333
+Decrease the player's stats.
+You are quite hungry and feeling weak.
+While in the second stage of Hunger, for 5 minutes.
+Starving
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 334
+Decrease the player's stats. Health is lost equal to 2% of the player's maximum health every second.
+You are starving to death! Eat immediately!
+While in the third stage of Hunger, until food is eaten or the player dies.
+Cerebral Mindtrick
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 321
+Increases the player's
+critical strike chance
+and
+summon damage
+by 10%. Cannot use
+Brain of Confusion
+to dodge.
+Increased critical chance and minion damage
+4 seconds
+Shimmering
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 353
+Causes the player to phase through all blocks until they reach an opening.
+You've gone insubstantial!
+Lasts until the player has reached an opening or when
+▲ Up
+,
+◀ Left
+,
+▼ Down
+, or
+▶ Right
+is pressed after 20 seconds have passed.
+Other debuffs
+[
+edit
+]
+Icon
+Name
+Effect
+Tooltip
+Duration
+Midas
+Internal
+Buff ID
+: 72
+Causes affected enemies to drop more coins than usual on death.
+Drop more money on death
+2 seconds
+Oiled
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 204
+Fires are more effective.
+Taking more damage from being on fire
+4–9 seconds
+Stunned
+(3DS version)
+Internal
+Buff ID
+: m200
+Completely immobilizes affected enemies.
+Paralyzed by love
+5–7 seconds
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Buff ID
+: 103
+Target drips water. Clears any existing
+On Fire!
+,
+Hellfire
+, and
+Burning
+debuffs and grants an immunity to them.
+You are dripping water
+30 seconds
+Slime
+Internal
+Buff ID
+: 137
+Target drips blue goo. Damage from
+On Fire!
+,
+Hellfire
+,
+Cursed Inferno
+,
+Frostburn
+,
+Frostbite
+, and
+Shadowflame
+debuffs is doubled.
+You are slimy and sticky
+3 seconds
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 320
+Target drips pink goo and sparkles, a purely visual effect.
+You are slimy and sparkly
+30 seconds
+Shadowflame
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 153
+Deals 15 damage per second to the target.
+Losing life
+5–8 seconds
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 203
+Defense reduced by 40.
+Defense is lowered
+5 seconds
+Penetrated
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 169
+Causes affected enemies lasting damage for up to 15 seconds.
+Bleeding Out
+15 seconds
+Daybroken
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 189
+Causes affected enemies lasting damage for up to 5 seconds.
+Incinerated by solar rays
+5 seconds
+Celled
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 183
+Causes affected enemies lasting damage.
+being eaten by cells
+6–9 seconds
+Dryad's Bane
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 186
+Causes affected enemies lasting damage.
+The power of nature compells you
+While in
+Dryad
+'s leaf shield.
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 344
+Causes affected enemies lasting damage for up to 9 seconds.
+Bleeding out rapidly
+9 seconds
+Unobtainable debuffs
+[
+edit
+]
+Icon
+Name
+Effect
+Tooltip
+Notes
+Dazed
+(Desktop, Console and Mobile versions)
+Internal
+Buff ID
+: 160
+Move at one third speed horizontally. Reduced jump height.
+Movement is greatly slowed
+Unobtainable during normal gameplay
+Notes
+[
+edit
+]
+The duration of the following debuffs, if inflicted on players, is increased by 100% in
+Expert Mode
+(Desktop, Console and Mobile versions)
+(i.e. doubled) and by 150% in
+Master Mode
+(Desktop, Console and Mobile versions)
+:
+[
+1
+]
+Acid Venom
+Blackout
+Bleeding
+Broken Armor
+Chilled
+Confused
+Cursed
+Cursed Inferno
+Darkness
+Frostburn
+Frozen
+Ichor
+On Fire!
+Poisoned
+Silenced
+Slow
+Weak
+Furthermore, players in Expert worlds are inflicted with the Chilled debuff when they enter
+water
+or
+shimmer
+in a
+Snow biome
+. The Chilled debuff lasts for as long as the player is in the liquid plus 5 seconds after getting out.
+Enemies can be inflicted with
+(Desktop, Console and Mobile versions)
+20 /
+(Old-gen console and 3DS versions)
+5 active debuffs at the same time at most.
+Most
+whips
+inflict a special debuff on struck enemies, "tagging" them.
+Minions
+and
+sentries
+deal increased damage to tagged enemies and may have additional effects, depending on the whip. For instance, enemies tagged by the
+Firecracker
+cause a small explosion when taking damage from minions or sentries.
+Players can inflict the
+Acid Venom
+,
+Betsy's Curse
+,
+Bleeding
+,
+Blood Butchered
+,
+Broken Armor
+,
+Celled
+,
+Confused
+,
+Cursed Inferno
+,
+Daybroken
+,
+Frostbite
+,
+Frostburn
+,
+Hellfire
+,
+Hemorrhage
+,
+Ichor
+,
+Lovestruck
+,
+Midas
+,
+Oiled
+,
+On Fire!
+,
+Penetrated
+,
+Poisoned
+,
+Shadowflame
+,
+Shimmering
+,
+Slime
+,
+Sparkle Slime
+,
+Stinky
+, and
+Wet
+debuffs on most enemies. The following items inflict these debuffs:
+Item
+Debuff
+Flask of Venom
+Acid Venom
+Pygmy Staff
+Acid Venom
+Queen Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Acid Venom
+Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Acid Venom
+Venom Arrow
+Acid Venom
+Venom Bullet
+Acid Venom
+Venom Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Acid Venom
+Betsy's Wrath
+(Desktop, Console and Mobile versions)
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Bloody Machete
+Bleeding
+Harpoon
+Bleeding
+Stylish Scissors
+(Desktop, Console and Mobile versions)
+Bleeding
+Blood Butcherer
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Paladin's Hammer
+Broken Armor
+Stardust Cell Staff
+(Desktop, Console and Mobile versions)
+Celled
+(Desktop, Console and Mobile versions)
+Anchor
+Confused
+Bee Keeper
+Confused
+Brain of Confusion
+(Desktop, Console and Mobile versions)
+Confused
+Dao of Pow
+Confused
+Flask of Nanites
+Confused
+Golem Fist
+Confused
+Nano Bullet
+Confused
+Purple Clubberfish
+Confused
+Clinger Staff
+(Desktop, Console and Mobile versions)
+Cursed Inferno
+Cursed Arrow
+Cursed Inferno
+Cursed Bullet
+Cursed Inferno
+Cursed Dart
+(Desktop, Console and Mobile versions)
+Cursed Inferno
+Cursed Flames
+Cursed Inferno
+Cursed Flare
+(Desktop, Console and Mobile versions)
+Cursed Inferno
+Flask of Cursed Flames
+Cursed Inferno
+Daybreak
+(Desktop, Console and Mobile versions)
+Daybroken
+(Desktop, Console and Mobile versions)
+Solar Eruption
+(Desktop, Console and Mobile versions)
+Daybroken
+(Desktop, Console and Mobile versions)
+Amarok
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Cool Whip
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Elf Melter
+Frostbite
+(Desktop, Console and Mobile versions)
+Flower of Frost
+Frostbite
+(Desktop, Console and Mobile versions)
+Frost Staff
+Frostbite
+(Desktop, Console and Mobile versions)
+Frost armor
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostbrand
+Frostbite
+(Desktop, Console and Mobile versions)
+Staff of the Frost Hydra
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostburn Arrow
+Frostburn
+Ice Boomerang
+Frostburn
+Wand of Frosting
+(Desktop, Console and Mobile versions)
+Frostburn
+Brand of the Inferno
+(Desktop, Console and Mobile versions)
+Hellfire
+(Desktop, Console and Mobile versions)
+Butcher's Chainsaw
+(Desktop, Console and Mobile versions)
+Hellfire
+(Desktop, Console and Mobile versions)
+Fire Gauntlet
+Hellfire
+(Desktop, Console and Mobile versions)
+Firecracker
+(Desktop, Console and Mobile versions)
+Hellfire
+(Desktop, Console and Mobile versions)
+Flameburst Cane
+(Desktop, Console and Mobile versions)
+Hellfire
+(Desktop, Console and Mobile versions)
+Flameburst Staff
+(Desktop, Console and Mobile versions)
+Hellfire
+(Desktop, Console and Mobile versions)
+Flamethrower
+Hellfire
+(Desktop, Console and Mobile versions)
+Hel-Fire
+(Desktop, Console and Mobile versions)
+Hellfire
+(Desktop, Console and Mobile versions)
+Inferno Fork
+Hellfire
+(Desktop, Console and Mobile versions)
+Inferno Potion
+Hellfire
+(Desktop, Console and Mobile versions)
+Magma Stone
+Hellfire
+(Desktop, Console and Mobile versions)
+Obsidian Swordfish
+Hellfire
+(Desktop, Console and Mobile versions)
+Phantom Phoenix
+(Desktop, Console and Mobile versions)
+Hellfire
+(Desktop, Console and Mobile versions)
+Waffle's Iron
+(Desktop, Console and Mobile versions)
+Hellfire
+(Desktop, Console and Mobile versions)
+Piranha Gun
+Hemorrhage
+(Desktop, Console and Mobile versions)
+Possessed Hatchet
+Hemorrhage
+(Desktop, Console and Mobile versions)
+Bladetongue
+(Desktop, Console and Mobile versions)
+Ichor
+Flask of Ichor
+Ichor
+Golden Shower
+Ichor
+Ichor Arrow
+Ichor
+Ichor Bullet
+Ichor
+Ichor Dart
+(Desktop, Console and Mobile versions)
+Ichor
+Love Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Flask of Gold
+Midas
+Golden Bullet
+Midas
+Explosive Trap sentry summons
+(
+Huntress armor
+/
+Red Riding armor
+)
+Oiled
+(Desktop, Console and Mobile versions)
+Blue Flare
+On Fire!
+Cascade
+(Desktop, Console and Mobile versions)
+On Fire!
+Flamarang
+On Fire!
+Flameburst Rod
+(Desktop, Console and Mobile versions)
+On Fire!
+Flamelash
+On Fire!
+Flaming Arrow
+On Fire!
+Flaming Mace
+(Desktop, Console and Mobile versions)
+On Fire!
+Flare
+On Fire!
+Flask of Fire
+On Fire!
+Flower of Fire
+On Fire!
+Foxparks
+(Desktop, Console and Mobile versions)
+On Fire!
+Imp Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+On Fire!
+Molotov Cocktail
+(Desktop, Console, Old-gen console and Mobile versions)
+On Fire!
+Molten Hamaxe
+On Fire!
+Molten Pickaxe
+On Fire!
+Rainbow Flare
+(Desktop, Console and Mobile versions)
+On Fire!
+Shimmer Flare
+(Desktop, Console and Mobile versions)
+On Fire!
+Slime Whip
+(Desktop, Console and Mobile versions)
+On Fire!
+Spelunker Flare
+(Desktop, Console and Mobile versions)
+On Fire!
+Sunfury
+On Fire!
+Volcano
+On Fire!
+Wand of Sparking
+(Desktop, Console and Mobile versions)
+On Fire!
+Bone Javelin
+(Desktop, Console and Mobile versions)
+Penetrated
+(Desktop, Console and Mobile versions)
+Barnacle Staff
+(Desktop, Console and Mobile versions)
+Poisoned
+Blade of Grass
+Poisoned
+Flask of Poison
+Poisoned
+Gas Trap
+(Desktop, Console and Mobile versions)
+Poisoned
+Hornet Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Poisoned
+Poison Dart
+Poisoned
+Poison Staff
+Poisoned
+Poisoned Knife
+Poisoned
+Snapthorn
+(Desktop, Console and Mobile versions)
+Poisoned
+Spore Sac
+(Desktop, Console and Mobile versions)
+Poisoned
+Thorn Chakram
+Poisoned
+Toxikarp
+(Desktop, Console and Mobile versions)
+Poisoned
+Dark Lance
+Shadowflame
+(Desktop, Console and Mobile versions)
+Shadowflame Bow
+(Desktop, Console and Mobile versions)
+Shadowflame
+(Desktop, Console and Mobile versions)
+Shadowflame Hex Doll
+(Desktop, Console and Mobile versions)
+Shadowflame
+(Desktop, Console and Mobile versions)
+Shadowflame Knife
+(Desktop, Console and Mobile versions)
+Shadowflame
+(Desktop, Console and Mobile versions)
+Shimmer Gun
+(Desktop, Console and Mobile versions)
+Shimmering
+(Desktop, Console and Mobile versions)
+Slime Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Slime Spear
+(Desktop, Console and Mobile versions)
+Slime
+Slime Whip
+(Desktop, Console and Mobile versions)
+Slime
+Sparkle Slime Balloon
+(Desktop, Console and Mobile versions)
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Flymeal
+(Desktop, Console and Mobile versions)
+Stinky
+Stink Potion
+Stinky
+Water Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Trivia
+[
+edit
+]
+Internally, the
+Tentacle Spike
+inflicts a debuff on enemies, which inflicts the weapon's damage over time. Because it cannot be inflicted on players, it does not have a name nor tooltip and uses the icon of
+Distorted
+as a placeholder. Its
+buff ID
+is 337.
+(Desktop, Console and Mobile versions)
+The maximum possible
+DPS
+that can be inflicted on an enemy with damaging debuffs is 1217. This can be achieved by consuming a
+Flask of Cursed Flames
+, wearing
+Huntress armor
+/
+Red Riding armor
+and a
+Magma Stone
+, firing a
+Venom Dart Trap
+, and using the
+Daybreak
+,
+Shadowflame Hex Doll
+,
+Blood Butcherer
+,
+Ice Boomerang
+,
+Bone Javelins
+and
+Tentacle Spike
+,while having an
+Imp Staff
+and a
+Stardust Cell Staff
+minion, and an
+Explosive Trap
+and
+Frost Hydra
+active, against a target that has been
+Oiled
+(due to the Explosive Trap), and within the range of the
+Dryad
+'s aura in a
+Master Mode
+world with all bosses defeated.
+[
+2
+]
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Hemorrhage
+added.
+Desktop 1.4.4
+:
+Player buff/debuff maximum increased from 22 to 44.
+Enemy debuff maximum increased from 5 to 20.
+Shadow Candle
+added.
+Desktop 1.4.1
+:
+Hellfire
+and
+Frostbite
+added.
+Desktop 1.3.4
+:
+Betsy's Curse
+,
+Creative Shock
+,
+Withered Weapon
+, and
+Withered Armor
+added.
+Desktop 1.3.3
+:
+Mighty Wind
+added.
+Desktop 1.3.0.5
+: Fixed bug that caused
+Distorted
+to freeze players instead of changing their movement pattern.
+Desktop 1.3.0.1
+:
+Stoned
+,
+Shadowflame
+,
+Distorted
+, and
+Feral Bite
+added.
+Desktop 1.2.3.1
+:
+Mana Sickness
+added.
+Desktop 1.2.1.2
+:
+Added
+Chaos State
+and
+Water Candle
+debuffs.
+Fixed a bug that was causing monsters to only show one debuff on multiplayer.
+Monsters that transform now correctly keep their debuffs.
+Desktop 1.2
+:
+Burning
+,
+Blackout
+,
+Chilled
+,
+Frozen
+,
+Venom
+,
+Frostburn
+,
+Ichor Debuff
+and
+Suffocation
+debuffs added.
+Desktop 1.1
+:
+Bleeding
+,
+Broken Armor
+,
+Confused
+,
+Cursed Inferno
+,
+Horrified
+,
+Silenced
+,
+Slow
+,
+The Tongue
+, and
+Weak
+debuffs added.
+Desktop 1.0.6
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced with changes up to Desktop 1.3.0.1.
+Mobile version
+Mobile 1.3.0.7
+: Damaging debuffs no longer deal percentage-based damage.
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AddBuff_DetermineBuffTimeToAdd()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Total DPS calculation includes 24 from Cursed Inferno, 15 from Hellfire, 30 from Acid Venom, 800 from Daybroken, 15 from Shadowflame, 20 from Blood Butchered, 8 from Frostburn, 18 from Penetrated, 15 from TentacleSpike, 4 from On Fire!, 200 from Celled, 25 from Frostbite, 25 from Oiled, 18 from Dryad's Bane on Master Mode with all bosses defeated.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size
+View or edit this template
+Status Effects:
+Buffs
+Debuffs
+Buffs
+Regeneration
+Cozy Fire
+Heart Lamp
+Hearty Meal
+(Desktop, Console and Mobile versions)
+Honey
+Life Drain
+(Desktop, Console and Mobile versions)
+Life Nebula
+(Desktop, Console and Mobile versions)
+Mana Nebula
+(Desktop, Console and Mobile versions)
+Mana Regeneration
+Rapid Healing
+Regeneration
+Star in a Bottle
+Attack
+A Nice Buff
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Ammo Reservation
+Archery
+Ballista Panic!
+(Desktop, Console and Mobile versions)
+Banner
+Battle
+Beetle Might
+Bewitched
+(Desktop, Console and Mobile versions)
+Clairvoyance
+Damage Nebula
+(Desktop, Console and Mobile versions)
+Durendal's Blessing
+(Desktop, Console and Mobile versions)
+Harvest Time
+(Desktop, Console and Mobile versions)
+Jungle's Fury
+(Desktop, Console and Mobile versions)
+Leaf Crystal
+Magic Power
+Rage
+Sharpened
+(Desktop, Console and Mobile versions)
+Solar Blaze
+(Desktop, Console and Mobile versions)
+Strategist
+(Desktop, Console and Mobile versions)
+Striking Moment
+(Desktop, Console and Mobile versions)
+Summoning
+Thorns
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Werewolf
+Defense
+Beetle Endurance
+Calm
+Drunk
+Endurance
+Happy!
+(Desktop, Console and Mobile versions)
+Heartreach
+Holy Protection
+(Desktop, Console and Mobile versions)
+Ice Barrier
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Paladin's Shield
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Dodge
+(Old-gen console and 3DS versions)
+Stardust Guardian
+(Desktop, Console and Mobile versions)
+The Bast Defense
+(Desktop, Console and Mobile versions)
+Titanium Barrier
+(Desktop, Console and Mobile versions)
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Exploration
+and Movement
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Featherfall
+Flipper
+Gills
+Gravitation
+Hunter
+Merfolk
+Night Owl
+Obsidian Skin
+Panic!
+Shine
+Spelunker
+Swiftness
+Water Walking
+Flasks
+Confetti
+Cursed Flames
+Fire
+Gold
+Ichor
+Nanites
+Poison
+Venom
+Summoning
+Pets
+Alien Skater
+(Desktop, Console and Mobile versions)
+Baby Dinosaur
+Baby Eater
+Baby Grinch
+Baby Hornet
+Baby Imp
+(Desktop, Console and Mobile versions)
+Baby Ogre
+(Desktop, Console and Mobile versions)
+Baby Penguin
+Baby Red Panda
+(Desktop, Console and Mobile versions)
+Baby Skeletron Head
+Baby Snowman
+Baby Truffle
+Baby Werewolf
+(Desktop, Console and Mobile versions)
+Bernie
+(Desktop, Console and Mobile versions)
+Black Cat
+Caveling Gardener
+(Desktop, Console and Mobile versions)
+Cenaxe
+(Desktop, Console and Mobile versions)
+Chester
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Destroyer-Lite
+(Desktop, Console and Mobile versions)
+Dynamite Kitten
+(Desktop, Console and Mobile versions)
+Eater of Worms
+(Desktop, Console and Mobile versions)
+Estee
+(Desktop, Console and Mobile versions)
+Everscream Sapling
+(Desktop, Console and Mobile versions)
+Eyeball Spring
+Faun
+Fennec Fox
+(Desktop, Console and Mobile versions)
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Glittery Butterfly
+(Desktop, Console and Mobile versions)
+Glommer
+(Desktop, Console and Mobile versions)
+Hoardagron
+(Desktop, Console and Mobile versions)
+Honey Bee
+(Desktop, Console and Mobile versions)
+Ice Queen
+Itsy Betsy
+(Desktop, Console and Mobile versions)
+Junimo
+(Desktop, Console and Mobile versions)
+Lil' Harpy
+(Desktop, Console and Mobile versions)
+Mini Prime
+(Desktop, Console and Mobile versions)
+Moonling
+(Desktop, Console and Mobile versions)
+Pet Bunny
+(Desktop and Mobile versions)
+Pet Lizard
+Pet Parrot
+Pet Sapling
+Pet Spider
+Pet Turtle
+Phantasmal Dragon
+(Desktop, Console and Mobile versions)
+Pig
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Plantero
+(Desktop, Console and Mobile versions)
+Propeller Gato
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Puppy
+(Desktop, Console, Old-gen console and Mobile versions)
+Rez and Spaz
+(Desktop, Console and Mobile versions)
+Shadow Mimic
+Shark Pup
+(Desktop, Console and Mobile versions)
+Skeletron Jr.
+(Desktop, Console and Mobile versions)
+Slime Prince
+(Desktop, Console and Mobile versions)
+Slime Princess
+(Desktop, Console and Mobile versions)
+Slime Royals
+(Desktop, Console and Mobile versions)
+Spider Brain
+(Desktop, Console and Mobile versions)
+Spiffo
+(Desktop, Console and Mobile versions)
+Squashling
+Suspicious Eye
+(Desktop, Console and Mobile versions)
+Swarm Biter
+(Desktop, Console and Mobile versions)
+Tiki Spirit
+Tiny Deerclops
+(Desktop, Console and Mobile versions)
+Tiny Fishron
+(Desktop, Console and Mobile versions)
+Volt Bunny
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+(Old-gen console and 3DS versions)
+Pets
+Pet Bat
+Pet Cupid
+Pet Elfa
+Pet Guinea Pig
+Pet Old Lady
+Pet Slime
+Pet Tiphia
+Pet Turkey
+Pet Werewolf
+Pet Worm
+Pet Zombie
+Light Pets
+Crimson Heart
+Fairy
+(Desktop, Console and Mobile versions)
+Fairy Princess
+(Desktop, Console and Mobile versions)
+Flickerwick
+(Desktop, Console and Mobile versions)
+Jack 'O Lantern
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Shadow Orb
+Suspicious Looking Eye
+Toy Golem
+(Desktop, Console and Mobile versions)
+Wisp
+Mounts
+Basilisk
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console, Old-gen console and Mobile versions)
+Blessing of the Moon
+(Desktop, Console and Mobile versions)
+Book
+(Desktop, Console and Mobile versions)
+Bunny
+(Desktop, Console, Old-gen console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cute Fishron
+(Desktop, Console and Mobile versions)
+Curse of the Bat
+(Desktop, Console and Mobile versions)
+Dark Horse
+(Desktop, Console and Mobile versions)
+Drill
+(Desktop, Console and Mobile versions)
+Flamingo
+(Desktop, Console and Mobile versions)
+Form of the Fae
+(Desktop, Console and Mobile versions)
+Goat
+(Desktop, Console and Mobile versions)
+Golf Cart
+(Desktop, Console and Mobile versions)
+Instinct of the Raptor
+(Desktop, Console and Mobile versions)
+Lava Shark
+(Desktop, Console and Mobile versions)
+Majestic Horse
+(Desktop, Console and Mobile versions)
+Minecart
+Nature of the Rat
+(Desktop, Console and Mobile versions)
+Painted Horse
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Ship
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Roller Skates
+(Desktop, Console and Mobile versions)
+Rudolph
+Tree
+(Desktop, Console and Mobile versions)
+Santank
+(Desktop, Console and Mobile versions)
+Scutlix
+(Desktop, Console and Mobile versions)
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Turtle
+(Desktop, Console, Old-gen console and Mobile versions)
+UFO
+(Desktop, Console and Mobile versions)
+Unicorn
+(Desktop, Console and Mobile versions)
+Winged Slime
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minions
+Baby Finch
+(Desktop, Console and Mobile versions)
+Baby Slime
+Cattiva
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Desert Tiger
+(Desktop, Console and Mobile versions)
+Enchanted Daggers
+(Desktop, Console and Mobile versions)
+Flinx
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet
+Imp
+Pirate
+Pygmies
+Ravens
+Sanguine Bat
+(Desktop, Console and Mobile versions)
+Sharknado
+Spider
+Stardust Cell
+(Desktop, Console and Mobile versions)
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Twins
+UFO
+(Desktop, Console and Mobile versions)
+Vampire Frog
+(Desktop, Console and Mobile versions)
+Other
+Well Fed
+Plenty Satisfied
+(Desktop, Console and Mobile versions)
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
+Alchemic Enhancement
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Crate
+Dryad's Blessing
+(Desktop, Console and Mobile versions)
+Fishing
+Lucky
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Sonar
+Sugar Rush
+(Desktop, Console and Mobile versions)
+Torch Blessing
+(Desktop, Console and Mobile versions)
+Debuffs
+Damaging
+Acid Venom
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Burning
+Cursed Inferno
+Daybroken
+(Desktop, Console and Mobile versions)
+Dryad's Bane
+(Desktop, Console and Mobile versions)
+Electrified
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostburn
+Hellfire
+(Desktop, Console and Mobile versions)
+Hemorrhage
+(Desktop, Console and Mobile versions)
+On Fire!
+Penetrated
+(Desktop, Console and Mobile versions)
+Poisoned
+Shadowflame
+(Desktop, Console and Mobile versions)
+Suffocation
+Combat
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Bleeding
+Broken Armor
+Cerebral Mindtrick
+(Desktop, Console and Mobile versions)
+Ichor
+Mana Sickness
+(Desktop, Console, Old-gen console and Mobile versions)
+Oiled
+(Desktop, Console and Mobile versions)
+Tipsy
+Water Candle
+Weak
+Withered Armor
+(Desktop, Console and Mobile versions)
+Withered Weapon
+(Desktop, Console and Mobile versions)
+Movement
+Chilled
+Confused
+Distorted
+(Desktop, Console and Mobile versions)
+Frozen
+Mighty Wind
+(Desktop, Console and Mobile versions)
+Oozed
+(Desktop, Console and Mobile versions)
+Shimmering
+(Desktop, Console and Mobile versions)
+Slow
+Stoned
+(Desktop, Console and Mobile versions)
+Webbed
+(Desktop, Console and Mobile versions)
+Abilities
+Blackout
+Chaos State
+Creative Shock
+(Desktop, Console and Mobile versions)
+Cursed
+Darkness
+Obstructed
+(Desktop, Console and Mobile versions)
+Potion Sickness
+Silenced
+Visual
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Stinky
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Feral Bite
+(Desktop, Console and Mobile versions)
+Midas
+Moon Bite
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Horrified
+The Tongue
+Cannot be
+Inflicted
+Dazed
+(Desktop, Console and Mobile versions)

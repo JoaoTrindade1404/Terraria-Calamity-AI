@@ -1,0 +1,234 @@
+This page describes software not developed by Re-Logic.
+Software listed on this page has not been tested and is not endorsed by Terraria Wiki, wiki.gg, Re-Logic, or their respective employees. Use it at your own risk.
+By downloading any third party software, you acknowledge that you cannot hold
+anyone
+responsible for any adverse effects to your devices, your game, or your online accounts.
+An
+inventory editor
+is a third-party program that allows adding or removing items from the
+inventory
+of a local character, and in many cases, edit other character data.
+Inventory editors are primarily designed for the
+Desktop version
+of
+Terraria
+. It is strongly advised to back up the character files before proceeding to use any kind of inventory editor.
+Contents
+1
+Terrasavr
+2
+TManager
+3
+Terra Plr Edit
+4
+TR Save Editor
+5
+WinTerrEdit
+6
+Terraria InvEdit
+7
+References
+Terrasavr
+[
+edit
+]
+Terrasavr
+Author
+YellowAfterlife
+Platform
+All (web-based)
+Compatible with
+Terraria
+1.4.4.9
+Download
+yal.cc (web version)
+itch.io
+Terrasavr is an inventory and character editor in a web-based app which includes a user-friendly interface.
+[
+1
+]
+It is completely safe to use, since it does not interact with the files in the local
+Terraria
+directory in any way. Note that when saving a character file, it will have to be renamed to
+<name of choice>
+.plr
+to be used in-game.
+This inventory editor can also be used on
+Mobile
+devices since the
+1.3.0.7
+update. The character files should be located in:
+/sdcard/Android/data/com.and.games505.TerrariaPaid/Players
+or
+/storage/emulated/0/Android/data/com.and.games505.TerrariaPaid/Players
+.
+Browse > On My (device) > Terraria > Players
+.
+One might want to use the editor in landscape mode on
+Mobile
+so that interface elements are not chopped up.
+TManager
+[
+edit
+]
+TManager
+Author
+Jbro129
+Platform
+Latest version
+1.5.2
+Compatible with
+Terraria
+1.4.4.9
+Download
+Google Play Store
+TManager is a mobile app where users can explore and download world and players.
+[
+2
+]
+TManager has recently introduced a full-featured inventory editor which supports editing character's details, inventory,
+Piggy Bank
+,
+Safe
+,
+Tools
+,
+Forge
+,
+Void
+,
+Buffs
+, and
+Journey
+items. By interfacing directly with Terraria's files, thus tool is reccomended for devices that deny access to system files.
+Terra Plr Edit
+[
+edit
+]
+Terra Plr Edit
+Author
+Fili_pk
+Platform
+All (web-based)
+Latest version
+0.1.0
+Compatible with
+Terraria
+1.4.4.9
+Download
+terra-conv.gitlab.io/terra-plr-edit-page (web version)
+GitLab (source code)
+Terra Plr Edit is a web-based editor of inventory and player data.
+[
+3
+]
+It supports all
+Desktop versions
+of
+Terraria
+and facilitates recovering corrupted players.
+The source code is available on
+GitLab
+.
+TR Save Editor
+[
+edit
+]
+TR Save Editor
+Author
+aaa1115910
+Platform
+Latest version
+4.8
+Compatible with
+Terraria
+1.4.3.6
+Download
+Google Play Store
+Coolapk
+TR Save Editor is a mobile app that supports editing almost all character data and some world data.
+WinTerrEdit
+[
+edit
+]
+WinTerrEdit
+Author
+Knedit
+Platform
+Latest version
+1.10.5
+Compatible with
+Terraria
+1.4.1.1
+Download
+GitHub
+WinTerrEdit is a Windows-based inventory and character editor.
+[
+4
+]
+It works as a standalone executable without any dependencies. It was tested mostly on
+Terraria
+versions after
+Journey's End
+, but works on versions as far back as
+1.3.0.1
+.
+It supports editing character details, inventory,
+Piggy Bank
+,
+Safe
+, and miscellaneous items.
+Its source code is in the
+official GitHub page
+.
+Terraria InvEdit
+[
+edit
+]
+Terraria InvEdit
+Author
+Shoot
+Platform
+Latest version
+7.0.0
+Compatible with
+Terraria
+1.3.5.3
+Download
+GitHub (source code)
+Terraria InvEdit is a Windows-based inventory and character editor, designed to be compatible with Steam. The author appears to have abandoned it.
+[
+5
+]
+The
+source code
+of the application was released to the public and can be used to update the editor to work with newer versions of
+Terraria
+, should someone wish to pick it up.
+References
+[
+edit
+]
+↑
+[1.4.4] Terrasavr, web-based inventory editor
+↑
+TManager - Your Terraria Tool for Android
+↑
+Terraria player editor
+↑
+WinTerrEdit - An up-to-date inventory / player editor
+↑
+[1.3.5.3] Terraria Inventory Editor (ABANDONED)
+Aug 29, 2018
+View or edit this template
+Terraria-related software
+Servers
+(
+TShock
+)
+Map viewers
+Inventory editors
+Mods
+(
+tModLoader
+)

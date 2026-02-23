@@ -1,0 +1,781 @@
+Great Sand Shark
+Map icon
+Statistics
+Type
+Miniboss
+Environment
+Desert
+–
+Sandstorm
+Damage
+100 /
+160
+/
+240
+(Contact)
+40 /
+60
+/
+75
+(Sand Blast)
+Max Life
+9200 /
+14720
+/
+17600
+/
+22080
+/
+26400
+Defense
+40
+DR
+25%
+KB
+Resist
+100%
+Inflicts
+debuff
+Heavy Bleeding
+100% chance
+Debuff duration
+3 seconds (Contact)
+Debuff tooltip
+That's gonna need stitches
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+-
+Drops
+Coins
+10
+Item
+(Quantity)
+Rate
+Grand Scale
+(1)
+(
++1 extra
+)
+100%
+33.33%
+Forbidden Fragment
+100%
+Light Shard
+50%
+Dark Shard
+50%
+Great Sand Shark Trophy
+10%
+Great Sand Shark Relic
+(In
+Master
+or
+Revengeance Mode
+only)
+100%
+/
+100%
+Sounds
+Hurt
+Killed
+Roar
+Sand Blast
+“
+The desert sand shifts intensely!
+‌
+For the vanilla enemies, see
+Sand Sharks
+.
+The
+Great Sand Shark
+is a
+Hardmode
+mini boss
+that spawns after killing 10
+Sand Sharks
+during a
+Sandstorm
+event
+after
+Plantera
+has been defeated. Alternatively, it can be summoned manually by using a
+Sandstorm's Core
+in a
+Desert
+at any time. While it swims through sand like the more common Sand Shark, it has a much greater variety of attacks on top of its increased size, speed, health and damage, making it a dangerous foe.
+It typically performs horizontal leaps towards the player's direction, but it may also perform a vertical leap aiming straight for the player. When it leaps out of the sand, it may also cause an eruption of
+Sand Blasts
+. It is also capable of redirecting itself while in a leap and executing a charge in midair. If the player strays too far away from it, it will perform a series of very long charges until it returns to their vicinity.
+When at 50% /
+75%
+health, it will begin to periodically summon Sand Sharks.
+Contents
+1
+Summons
+2
+Notes
+3
+Trivia
+4
+History
+Summons
+[
+edit
+]
+Image
+Name
+Condition
+Sand Shark
+When at 50% /
+75%
+health.
+Notes
+[
+edit
+]
+All Sand Shark
+alternate variants
+will also count towards spawning the Great Sand Shark, including
+Fusion Feeders
+.
+Even Sand Sharks that are summoned by the Great Sand Shark itself will count towards spawning one in, so if the player wanted to fight another one, they can let the Great Sand Shark live for a while and kill some of the Sand Sharks it spawns.
+Despite being intended to be fought after Plantera, the Great Sand Shark can be fought earlier if the
+Ravager
+has been defeated earlier than intended.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Great Sand Shark:
+"These intelligent predators once swam the shores of the upper Ilmeran Sea, with many being trained to hold back Yharim's forces. Yet when the day came, the sand sharks were barely even a distraction for the Supreme Witch, with this particular specimen surviving only by making a hasty retreat."
+The Great Sand Shark and its associated items (with the exceptions of the
+Sandslasher
+and
+Sand Shark Tooth Necklace
+), were implemented based on a community suggestion made by ijones72 and ThatGuy on the mod's Discord server.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The apex predator of the sands disappears between the dunes..."
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+No longer has 25% damage reduction.
+Sand Shark kill count for natural spawn now resets when leaving the world.
+Now inflicts Heavy Bleeding for 3 seconds on contact instead of Bleeding for 10 seconds.
+Improved the balance and frequency of its roar, hit, and death sounds.
+No longer drops Desert Key.
+2.0.4.001
+:
+No longer deals
+15%
+/
+24%
+more damage.
+Nerfed sand blast damage from 40 /
+80
+/
+120
+to 40 /
+60
+/
+75
+.
+2.0.3.007
+:
+Added new roar, hit, and death sounds.
+Fixed its bestiary entry using the wrong apostrophe.
+2.0.2.002
+:
+Changed "into" to "between" and replaced the ellipsis with a period for its Boss Checklist Mod despawn message.
+Now properly displays vanilla debuff colors and Hunter Potion effects.
+2.0.2.001
+: Now drops its Relic at 100% chance instead of 25%.
+1.5.1.001
+: Now vulnerable to cold, water, and sickness debuffs.
+1.5.0.001
+:
+Nerfed defense from 60 to 40.
+Increased Bleeding duration from 4 seconds to 5, but it no longer inflicts Feral Bite.
+Increased minimum coin drop amount from
+5
+to
+10
+.
+1.4.5.001
+: No longer immune to War Cleave.
+1.4.4.002
+: Fixed lag issues in Multiplayer.
+1.4.3.002
+: No longer immune to Astral Infection, Celled, Dryad's Bane, God Slayer Inferno, or Oiled.
+1.4.3.001
+:
+Now has a map icon.
+Nerfed contact damage from 100 /
+180
+/
+225
+/
+258
+to 100 /
+180
+/
+206
+/
+223
+.
+Nerfed blast damage from 80 /
+160
+/
+200
+/
+229
+to 80 /
+160
+/
+184
+/
+198
+.
+Fusion Feeder kills no longer spawn it.
+Now drops 1 Forbidden Fragment at 100% chance.
+Added
+Boss Checklist
+support for defeating it.
+1.4.2.109
+: Any variants of the Sand Shark will now count for summoning it.
+1.4.2.108
+: No longer immune to Frostburn.
+1.4.2.105
+:
+Decreased the size of sand blast explosions.
+Can now only spawn after defeating Plantera instead of either Calamitas or Plantera.
+1.4.2.103
+: Sand blasts now have afterimages.
+1.4.2.102
+: Fixed subsequent boss natural spawns taking significantly quicker to activate.
+1.4.2.001
+: Now has afterimages.
+1.4.1.001
+:
+Now able to send a barrage of sand blasts into the air every few seconds, and no longer takes 50% damage from Crystal Bullet shards and Holy Arrow stars.
+Lowered the amount of Sand Sharks that need to be killed to summon it from 20 to 10, however, subsequent summons will still require 20.
+1.4.0.001
+:
+Buffed health from 8000 /
+12,800
+/
+16,000
+/
+22,400
+to 8000 /
+12,800
+/
+17,600
+/
+25,600
+.
+Nerfed damage reduction from 40% to 25%.
+Now has a unique roar instead of using Mauler's.
+1.3.4.001
+: Now takes 50% damage from Crystal Bullet shards and Holy Arrow stars.
+1.3.3.011
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

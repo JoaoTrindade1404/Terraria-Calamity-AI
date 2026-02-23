@@ -1,0 +1,1913 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Cages
+.
+v
+·
+d
+·
+e
+This article has open info requests.
+The following is a list of requests for additions or changes to this article. See
+Category:Article info requests
+for all current requests across Terraria Wiki.
+Missing placed animations and sizes for the 1.4 cages.
+When a request is fulfilled, edit this page and remove it. When all requests are fulfilled, remove the {{
+info request
+}} template from this page.
+This article is about critters in Terrariums. For other critters, see
+Bottle (disambiguation) § Critters
+.
+Cages
+Statistics
+Type
+Furniture
+Placeable
+✔️
+Use time
+15
+(Very fast)
+Research
+1 required
+Cages
+are placeable decorative
+furniture
+items that display animated
+critters
+. A critter caught with the
+Bug Net
+,
+Lavaproof Bug Net
+(Desktop, Console and Mobile versions)
+, or
+Golden Bug Net
+(Desktop, Console and Mobile versions)
+is combined with a
+Terrarium
+to craft a cage. By throwing a cage into
+shimmer
+, it can be converted back into its ingredients, gaining back the caged critter as an item.
+Gold cages
+are regular cages containing
+gold critters
+. Aside from their higher sell value and
+rarity
+, they are the same as regular cages.
+Placed cages are partially transparent. They can be stacked on top of each other, but no other types of furniture can be placed on a cage. Players can stand on top of cages like
+platforms
+, even though they are otherwise background furniture.
+Contents
+1
+Types
+2
+Crafting
+2.1
+Recipes
+3
+Action patterns
+3.1
+Bunny Cage
+3.2
+Squirrel Cage
+,
+Red Squirrel Cage
+3.3
+Mallard Duck Cage
+,
+Duck Cage
+3.4
+Bird Cage
+,
+Blue Jay Cage
+,
+Cardinal Cage
+3.5
+Worm Cage
+3.6
+Penguin Cage
+3.7
+Scorpion Cage
+,
+Black Scorpion Cage
+3.8
+Snail Cage
+,
+Glowing Snail Cage
+,
+Magma Snail Cage
+4
+Notes
+5
+Tips
+6
+Trivia
+7
+Gallery
+8
+History
+9
+References
+Types
+[
+edit
+]
+There are 63 different cages, 10 of which are gold variants.
+Cage
+Placed
+Tile ID
+Dimensions
+Sell
+Rarity
+Tooltip
+Amber Bunny Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4888
+605
+6 wide × 3 high
+No value
+00*
+-
+Amber Squirrel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4895
+612
+6 wide × 3 high
+No value
+00*
+-
+Amethyst Bunny Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4882
+599
+6 wide × 3 high
+No value
+00*
+-
+Amethyst Squirrel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4889
+606
+6 wide × 3 high
+No value
+00*
+-
+Bird Cage
+Internal
+Item ID
+: 2166
+279
+6 wide × 3 high
+No value
+00*
+-
+Black Scorpion Cage
+Internal
+Item ID
+: 2187
+297
+6 wide × 3 high
+No value
+00*
+-
+Blue Jay Cage
+Internal
+Item ID
+: 2167
+280
+6 wide × 3 high
+No value
+00*
+-
+Blue Macaw Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5301
+640
+6 wide × 3 high
+No value
+00*
+-
+Buggy Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3255
+392
+3 wide × 2 high
+No value
+00*
+-
+Bunny Cage
+Internal
+Item ID
+: 2162
+275
+6 wide × 3 high
+No value
+00*
+-
+Cardinal Cage
+Internal
+Item ID
+: 2168
+281
+6 wide × 3 high
+No value
+00*
+-
+Diamond Bunny Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4887
+604
+6 wide × 3 high
+No value
+00*
+-
+Diamond Squirrel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4894
+611
+6 wide × 3 high
+No value
+00*
+-
+Duck Cage
+Internal
+Item ID
+: 2165
+278
+6 wide × 3 high
+No value
+00*
+-
+Emerald Bunny Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4885
+602
+6 wide × 3 high
+No value
+00*
+-
+Emerald Squirrel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4892
+609
+6 wide × 3 high
+No value
+00*
+-
+Enchanted Nightcrawler Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3254
+391
+3 wide × 2 high
+No value
+00*
+-
+Frog Cage
+Internal
+Item ID
+: 2190
+298
+3 wide × 2 high
+No value
+00*
+-
+Glowing Snail Cage
+Internal
+Item ID
+: 2175
+286
+3 wide × 2 high
+No value
+00*
+-
+Gold Bird Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3070
+358
+6 wide × 3 high
+10
+GC
+03*
+-
+Gold Bunny Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3071
+359
+6 wide × 3 high
+10
+GC
+03*
+-
+Gold Frog Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3073
+361
+3 wide × 2 high
+10
+GC
+03*
+-
+Gold Grasshopper Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3074
+362
+3 wide × 2 high
+10
+GC
+03*
+-
+Gold Ladybug Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4399
+544
+3 wide × 2 high
+10
+GC
+03*
+-
+Gold Mouse Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3075
+363
+3 wide × 2 high
+10
+GC
+03*
+-
+Gold Seahorse Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4483
+559
+6 wide × 3 high
+10
+GC
+03*
+-
+Gold Squirrel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3566
+414
+6 wide × 3 high
+10
+GC
+03*
+-
+Gold Water Strider Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4476
+556
+3 wide × 2 high
+10
+GC
+03*
+-
+Gold Worm Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3076
+364
+3 wide × 2 high
+10
+GC
+03*
+-
+Grasshopper Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 2741
+339
+3 wide × 2 high
+No value
+00*
+-
+Gray Cockatiel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5316
+645
+6 wide × 3 high
+No value
+00*
+-
+Grebe Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4473
+553
+6 wide × 3 high
+No value
+00*
+-
+Grubby Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3256
+393
+3 wide × 2 high
+No value
+00*
+-
+Jungle Turtle Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4462
+551
+6 wide × 3 high
+No value
+00*
+-
+Ladybug Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4380
+538
+3 wide × 2 high
+No value
+00*
+-
+Maggot Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4364
+532
+3 wide × 2 high
+No value
+00*
+-
+Magma Snail Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4850
+582
+3 wide × 2 high
+No value
+00*
+-
+Mallard Duck Cage
+Internal
+Item ID
+: 2164
+277
+6 wide × 3 high
+No value
+00*
+-
+Mouse Cage
+Internal
+Item ID
+: 2191
+299
+3 wide × 2 high
+No value
+00*
+-
+Owl Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4396
+542
+6 wide × 3 high
+No value
+00*
+-
+Penguin Cage
+Internal
+Item ID
+: 2206
+309
+6 wide × 3 high
+No value
+00*
+-
+Pufferfish Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5512
+710
+X wide × X high
+No value
+00*
+-
+Rat Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4376
+533
+3 wide × 2 high
+No value
+00*
+-
+Red Squirrel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3565
+413
+6 wide × 3 high
+No value
+00*
+-
+Ruby Bunny Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4886
+603
+6 wide × 3 high
+No value
+00*
+-
+Ruby Squirrel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4893
+610
+6 wide × 3 high
+No value
+00*
+-
+Sapphire Bunny Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4884
+601
+6 wide × 3 high
+No value
+00*
+-
+Sapphire Squirrel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4891
+608
+6 wide × 3 high
+No value
+00*
+-
+Scarlet Macaw Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5213
+632
+6 wide × 3 high
+No value
+00*
+-
+Scorpion Cage
+Internal
+Item ID
+: 2186
+296
+6 wide × 3 high
+No value
+00*
+-
+Seagull Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4474
+554
+6 wide × 3 high
+No value
+00*
+-
+Seahorse Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4481
+558
+6 wide × 3 high
+No value
+00*
+-
+Sluggy Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 3257
+394
+3 wide × 2 high
+No value
+00*
+-
+Snail Cage
+Internal
+Item ID
+: 2174
+285
+3 wide × 2 high
+No value
+00*
+-
+Squirrel Cage
+Internal
+Item ID
+: 2163
+276
+6 wide × 3 high
+No value
+00*
+-
+Stinkbug Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5133
+629
+3 wide × 2 high
+No value
+00*
+-
+Topaz Bunny Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4883
+600
+6 wide × 3 high
+No value
+00*
+-
+Topaz Squirrel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4890
+607
+6 wide × 3 high
+No value
+00*
+-
+Toucan Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5314
+643
+6 wide × 3 high
+No value
+00*
+-
+Truffle Worm Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4963
+619
+3 wide × 2 high
+No value
+00*
+'Won't be running away now...'
+Turtle Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4461
+550
+6 wide × 3 high
+No value
+00*
+-
+Water Strider Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4475
+555
+3 wide × 2 high
+No value
+00*
+-
+Worm Cage
+Internal
+Item ID
+: 2207
+310
+3 wide × 2 high
+No value
+00*
+-
+Yellow Cockatiel Cage
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5315
+644
+6 wide × 3 high
+No value
+00*
+-
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Amber Bunny Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Amber Bunny
+(Desktop, Console and Mobile versions)
+By Hand
+Amber Squirrel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Amber Squirrel
+(Desktop, Console and Mobile versions)
+Amethyst Bunny Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Amethyst Bunny
+(Desktop, Console and Mobile versions)
+Amethyst Squirrel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Amethyst Squirrel
+(Desktop, Console and Mobile versions)
+Bird Cage
+Terrarium
+Bird
+Black Scorpion Cage
+Terrarium
+Black Scorpion
+Blue Jay Cage
+Terrarium
+Blue Jay
+Blue Macaw Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Blue Macaw
+(Desktop, Console and Mobile versions)
+Buggy Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny Cage
+Terrarium
+Bunny
+Cardinal Cage
+Terrarium
+Cardinal
+Diamond Bunny Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Diamond Bunny
+(Desktop, Console and Mobile versions)
+Diamond Squirrel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Diamond Squirrel
+(Desktop, Console and Mobile versions)
+Duck Cage
+Terrarium
+Duck
+Emerald Bunny Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Emerald Bunny
+(Desktop, Console and Mobile versions)
+Emerald Squirrel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Emerald Squirrel
+(Desktop, Console and Mobile versions)
+Enchanted Nightcrawler Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Frog Cage
+Terrarium
+Frog
+Glowing Snail Cage
+Terrarium
+Glowing Snail
+Gold Bird Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Bird
+(Desktop, Console and Mobile versions)
+Gold Bunny Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Bunny
+(Desktop, Console and Mobile versions)
+Gold Frog Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Frog
+(Desktop, Console and Mobile versions)
+Gold Grasshopper Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Grasshopper
+(Desktop, Console and Mobile versions)
+Gold Ladybug Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Ladybug
+(Desktop, Console and Mobile versions)
+Gold Mouse Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Mouse
+(Desktop, Console and Mobile versions)
+Gold Seahorse Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Seahorse
+(Desktop, Console and Mobile versions)
+Gold Squirrel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Squirrel
+(Desktop, Console and Mobile versions)
+Gold Water Strider Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Water Strider
+(Desktop, Console and Mobile versions)
+Gold Worm Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gold Worm
+(Desktop, Console and Mobile versions)
+Grasshopper Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Grasshopper
+Gray Cockatiel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Gray Cockatiel
+(Desktop, Console and Mobile versions)
+Grebe Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Grebe
+(Desktop, Console and Mobile versions)
+Grubby Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Grubby
+(Desktop, Console and Mobile versions)
+Jungle Turtle Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Jungle Turtle
+(Desktop, Console and Mobile versions)
+Ladybug Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Ladybug
+(Desktop, Console and Mobile versions)
+Maggot Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Maggot
+(Desktop, Console and Mobile versions)
+Magma Snail Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Magma Snail
+(Desktop, Console and Mobile versions)
+Mallard Duck Cage
+Terrarium
+Mallard Duck
+Mouse Cage
+Terrarium
+Mouse
+Owl Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Owl
+(Desktop, Console and Mobile versions)
+Penguin Cage
+Terrarium
+Penguin
+Pufferfish Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Pufferfish
+(Desktop, Console and Mobile versions)
+Rat Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Rat
+(Desktop, Console and Mobile versions)
+Red Squirrel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Red Squirrel
+(Desktop, Console and Mobile versions)
+Ruby Bunny Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Ruby Bunny
+(Desktop, Console and Mobile versions)
+Ruby Squirrel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Ruby Squirrel
+(Desktop, Console and Mobile versions)
+Sapphire Bunny Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Sapphire Bunny
+(Desktop, Console and Mobile versions)
+Sapphire Squirrel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Sapphire Squirrel
+(Desktop, Console and Mobile versions)
+Scarlet Macaw Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Scarlet Macaw
+(Desktop, Console and Mobile versions)
+Scorpion Cage
+Terrarium
+Scorpion
+Seagull Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Seagull
+(Desktop, Console and Mobile versions)
+Seahorse Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Seahorse
+(Desktop, Console and Mobile versions)
+Sluggy Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail Cage
+Terrarium
+Snail
+Squirrel Cage
+Terrarium
+Squirrel
+Stinkbug Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Stinkbug
+(Desktop, Console and Mobile versions)
+Topaz Bunny Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Topaz Bunny
+(Desktop, Console and Mobile versions)
+Topaz Squirrel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Topaz Squirrel
+(Desktop, Console and Mobile versions)
+Toucan Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Toucan
+(Desktop, Console and Mobile versions)
+Truffle Worm Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Truffle Worm
+Turtle Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Turtle
+(Desktop, Console and Mobile versions)
+Water Strider Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Water Strider
+(Desktop, Console and Mobile versions)
+Worm Cage
+Terrarium
+Worm
+Yellow Cockatiel Cage
+(Desktop, Console and Mobile versions)
+Terrarium
+Yellow Cockatiel
+(Desktop, Console and Mobile versions)
+Action patterns
+[
+edit
+]
+The behavior of a caged critter is described by its action pattern. This pattern, while seemingly random, is based on certain rules and chances.
+[
+1
+]
+These are visualized below.
+Bunny Cage
+[
+edit
+]
+Blink (left)
+Blink (right)
+12 / 21
+Jump to left
+8 / 21
+Lasts for 0.5 to 15 seconds
+4 / 21
+Lasts for 0.5 to 15 seconds
+2 / 21
+Swing ears
+2 / 21
+Jump to right
+1 / 3
+1 / 3
+Squirrel Cage
+,
+Red Squirrel Cage
+[
+edit
+]
+Blink (left)
+Blink (right)
+8 / 21
+Run to left
+8 / 21
+Lasts for 0.5 to 15 seconds
+2 / 21
+Lasts for 0.5 to 15 seconds
+1 / 3
+1 / 3
+2 / 21
+Run to right
+1 / 5
+4 / 21
+1 / 5
+4 / 21
+Wash face (left)
+Wash face (right)
+4 / 5
+4 / 5
+Mallard Duck Cage
+,
+Duck Cage
+[
+edit
+]
+4 / 5
+1 / 3
+4 / 5
+Lasts for 0.75 to 45 seconds
+Walk to left
+1 / 9
+Lasts for 0.75 to 45 seconds
+10 / 27
+plume (right)
+1 / 9
+1 / 5
+5 / 27
+1 / 18
+1 / 30
+1 / 30
+1 / 18
+5 / 27
+plume (left)
+10 / 27
+Lasts for 0.75 to 45 seconds
+Walk to right
+Lasts for 0.75 to 45 seconds
+1 / 9
+1 / 5
+1 / 9
+4 / 5
+1 / 3
+4 / 5
+Bird Cage
+,
+Blue Jay Cage
+,
+Cardinal Cage
+[
+edit
+]
+43 / 54
+Fly to right
+1 / 3
+Lasts for 0.5 to 45 seconds
+1 / 9
+Lasts for 0.5 to 45 seconds
+2 / 9
+Lasts for at least 15 seconds
+[
+2
+]
+Fly to left
+8 / 27
+5 / 54
+4 / 27
+Fly from ground to left
+Fly from ground to right
+Fly to ground from left
+Fly to ground from right
+Lasts for 1/12 to 10 seconds
+19 / 400
+1 / 20
+361 / 400
+Peck
+Worm Cage
+[
+edit
+]
+Wriggle like "0"
+[
+3
+]
+1 / 2
+Wriggle like "8"
+[
+3
+]
+1 / 2
+1 / 2
+1 / 2
+Penguin Cage
+[
+edit
+]
+The Penguin in a Penguin Cage may follow the following patterns randomly:
+Move from one side to the other of the cage.
+Briefly move its head up and down.
+Blink in its place.
+Look around to the left and right.
+Scorpion Cage
+,
+Black Scorpion Cage
+[
+edit
+]
+The Scorpion in a Scorpion or Black Scorpion Cage may follow the following patterns randomly:
+Run from one side to the other of the cage
+Submerge in sand
+Stab with its stinger for a few times
+Wave its stinger
+Snip with its chelae
+Snail Cage
+,
+Glowing Snail Cage
+,
+Magma Snail Cage
+[
+edit
+]
+The Snail in a Snail, Glowing Snail, or Magma Snail Cage may follow the following patterns randomly:
+Hide inside its shell
+Try to climb up to the ceiling of the cage, but fail and fall down again
+Make a whole loop around its cage successfully
+Notes
+[
+edit
+]
+Instead of the
+Terrarium
+;
+Butterflies
+,
+Dragonflies
+,
+Fireflies
+,
+Lavaflies
+,
+Lightning Bugs
+, and
+Faelings
+must be combined with a
+Bottle
+to create bottled variants.
+Bottled Water
+can be combined with
+Goldfish
+or
+Pupfish
+to make
+Fish Bowls
+, or with
+fished Jellyfish
+to make
+Jellyfish Jars
+. Light-providing insects in bottles can be used as valid
+light sources
+for
+housing
+.
+Tips
+[
+edit
+]
+Gold critters inside Terrariums sell for the same price as without one, so it may be desirable to sell the animal without a Terrarium.
+Some critters that have a sell price have no value when placed in a Terrarium.
+Trivia
+[
+edit
+]
+Gold cages have a unique sprite with golden lids and bottoms. So do cages for gem critters, with silver lids and bottoms.
+The Penguin's sprite in the Penguin Cage resembles the
+Penguin pet
+, rather than the Penguin used to craft it. This may be due to resolution constraints, which would make it difficult to draw a proper penguin inside the cage's borders.
+The Truffle Worm Cage's tooltip alludes to the fact that the
+Truffle Worm
+can burrow away from the player.
+Gallery
+[
+edit
+]
+Placed Bunny Cages
+Placed Gemstone Bunny Cages
+Placed Bird Cages
+Placed Squirrel Cages
+Placed Gemstone Squirrel Cages
+Placed Duck Cages
+Placed Macaw Cages
+Placed Scorpion Cages
+Placed Cockatiel Cages
+Placed Worm Cages
+Placed Jungle Bug Cages
+Placed Grasshopper Cages
+Placed Snail Cages
+Placed Frog Cages
+Placed Mouse Cages
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Added Yellow Cockatiel, Gray Cockatiel, Toucan, Stinkbug, Blue Macaw, and Scarlet Macaw Cages.
+Critter cages can now be stacked and stood on like platforms.
+Desktop 1.4.0.3
+: Fixed a bug where
+Gold Seahorses
+were caught as Seahorse Cages.
+Desktop 1.4.0.1
+: Added Amber Bunny, Amber Squirrel, Amethyst Bunny, Amethyst Squirrel, Diamond Bunny, Diamond Squirrel, Emerald Bunny, Emerald Squirrel, Ruby Bunny, Ruby Squirrel, Sapphire Bunny, Sapphire Squirrel, Topaz Bunny, Topaz Squirrel, Ladybug, Seahorse, Grebe, Turtle, Jungle Turtle, Maggot, Magma Snail, Owl, Rat, Truffle Worm, Gold Ladybug, Gold Seahorse, and Gold Water Strider Cages.
+Desktop 1.3.0.1
+: Added Grubby, Sluggy, Buggy, Red Squirrel, Enchanted Nightcrawler, Gold Bird, Gold Bunny, Gold Frog, Gold Grasshopper, Gold Mouse, Gold Squirrel, and Gold Worm Cages.
+Desktop 1.2.3.1
+: Fixed non-animating critter cages.
+Desktop 1.2.3
+: Introduced.
+Console version
+Console 1.0.933.1
+: Added recipes from PS4's 1.0.750.0 update. (
+)
+Console 1.0.750.0
+: Added Grubby, Sluggy, Buggy, Red Squirrel, Enchanted Nightcrawler, Gold Bird, Gold Bunny, Gold Frog, Gold Grasshopper, Gold Mouse, Gold Squirrel, and Gold Worm Cages. (
+)
+Console 1.08
+: Added the Mallard Duck Cage.
+Console 1.07
+: Introduced all Desktop 1.2.3 Cages except the Mallard Duck Cage.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.11212
+: Introduced all Desktop 1.2.3 cages.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced all Desktop 1.2.3 cages.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.3.2
+source code, method
+AnimateTiles_CritterCages()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+After that, every tick there is a chance to leave this state, and the chance increases from 0 with the passage of time, reaching the maximum of 1/3 per tick after 300 seconds.
+↑
+3.0
+3.1
+Every 0.5 to 91/60 seconds, the chance of updating the currently playing animation frame is only
+1/4 (25%)
+. Thus, on average, an animation frame will last for 121/30 seconds.
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

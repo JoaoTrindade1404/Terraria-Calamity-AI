@@ -1,0 +1,727 @@
+Bloodfire Arrow
+Statistics
+Type
+Ammunition
+Damage
+19
+Ranged
+Knockback
+3.5
+(Weak)
+Velocity
+10
+Velocity Multiplier
+7x
+Tooltip
+High-velocity arrows with a blood soaked tip
+Firing these arrows will drain your health and boost the arrow damage by 30%
+Accelerates your natural life regen and heals you on hit
+Rarity
+Sell
+24
+Research
+99 required
+Bloodfire Arrows
+are craftable post-
+Moon Lord
+arrows
+. They drain 1 HP from the player when fired, travel at a noticeably higher speed than most arrows, and are not affected by gravity. When hitting an enemy, they deal 1.3x damage and will increase the player's
+health regeneration
+and
+heal
+the player for 1-4 HP depending on their missing health.
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Notes
+3
+Trivia
+4
+History
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Bloodstone Core
+1
+Result
+Bloodfire Arrow
+333
+Notes
+[
+edit
+]
+Bloodfire Arrows increase the player's
+lifeRegenTime
+variable by 2 frames per enemy hit.
+The variable represents the number of frames since the last time the player has been hit, with a maximum of 3600 frames, or 60 seconds. The higher the number, the higher the regeneration. An exact formula of the regeneration rate which depends on this variable can be found
+here
+.
+Trivia
+[
+edit
+]
+If the player is killed by Bloodfire Arrows' self-damage, the death messages
+"<PlayerName> fired one too many careless shots."
+or
+"<PlayerName> had no blood left to give."
+will display.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed damage from 30 to 19, but arrows now deal 1.3x damage if not converted.
+Decreased how much it increments the lifesteal cooldown.
+Now requires a Hardmode Anvil to craft instead of an Ancient Manipulator.
+2.0.4.003
+: Fixed it not removing health when fired during the lifesteal cooldown.
+2.0.4.002
+: Now ignores the lifesteal cooldown.
+2.0.4.001
+:
+Reworked:
+Buffed damage from 29 to 30, and arrows now have 6 extra updates.
+No longer has a chance to heal 1 health on hit.
+Now removes 1 health from the player for each arrow fired, but arrows increase natural life regeneration on hit and provide lifesteal which scales based on the player's missing health, up to 4 health.
+Improved dust visuals and added new particle visuals.
+2.0.2.001
+: No longer inflicts Brimstone Flames.
+1.5.1.001
+:
+Decreased Brimstone Flames duration from 6 seconds to 3.
+Decreased sell price from
+80
+to
+24
+.
+1.5.0.001
+: Nerfed damage from 40 to 29.
+1.4.5.003
+:
+Recipe now yields 333 instead of 250.
+Decreased sell price from
+4
+to
+80
+.
+1.4.3.002
+: Resprited. Previous sprite was
+1.4.2.104
+: Projectiles now make sounds upon hitting blocks.
+1.4.2.103
+: Now has afterimages.
+1.4.2.001
+:
+Can no longer heal off of enemies with the canGhostHeal tag set to false.
+Now has a 33% chance to heal the player instead of a 50% chance.
+1.4.1.001
+:
+Buffed damage from 30 to 40.
+Fixed projectile not being internally counted as an arrow.
+1.4.0.002
+: Now has a 50% chance to heal the player instead of a 100% chance.
+1.4.0.001
+: Now has new dust visuals for projectiles.
+1.2.4.001
+: Resprited. Previous sprite was
+1.2.1.001
+: Now heals the player for 1 health instead of 2.
+1.1.7.921
+: Now uses the
+rarity instead of
+.
+1.1.7.901
+: On hit effects no longer activate on Target Dummies.
+1.1.7.861
+: Introduced.
+v
+·
+d
+·
+e
+Bloodstone
+Bloodstone
+•
+Core
+Bloodfire Arrow
+•
+Bloodfire Bullet
+•
+Supreme Healing Potion
+The Mutilator
+•
+Lacerator
+•
+Claret Cannon
+•
+Arterial Assault
+•
+Blood Boiler
+•
+Sanguine Flare
+•
+Viscera
+•
+Dragonblood Disgorger
+•
+Bloodsoaked Crasher
+Bloodflare armor
+•
+Bloodflare Dye
+v
+·
+d
+·
+e
+Consumables:
+Potions
+(
+Buff Potions
+) •
+Ammunition
+•
+Materials
+(
+Drops
+•
+Ores
+•
+Bars
+) •
+Miscellaneous
+Potions
+Recovery Potions
+Aureus Cell
+•
+Bloodfin
+•
+Hadal Stew
+•
+Omega Healing
+•
+Supreme Healing
+•
+Supreme Mana
+Food
+Baguette
+•
+Barberry
+•
+Blasphemous Donut
+•
+Cometfruit
+•
+Delicious Meat
+•
+Hadal Stew
+•
+Jackfruit
+•
+Lava Chicken Broth
+•
+Lotus
+•
+Mangosteen
+•
+Salak
+•
+Shroom Bowl
+Alcohols
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fireball
+•
+Grape Beer
+•
+Manhattan
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Purple Haze
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Permanent Power-ups
+Health
+Miracle Fruit
+•
+Sacred Strawberry
+•
+Sanguine Tangerine
+•
+Tainted Cloudberry
+Mana
+Comet Shard
+•
+Enchanted Starfish
+•
+Ethereal Core
+•
+Phantom Heart
+Rage Meter
+Infernal Blood
+•
+Mushroom Plasma Root
+•
+Red Lightning Container
+Adrenaline Meter
+Ectoheart
+•
+Electrolyte Gel Pack
+•
+Starlight Fuel Cell
+Other
+Celestial Onion
+Other
+Hair Dyes
+•
+Odd Mushroom
+Buff Potions
+Offense
+Aureus Cell
+•
+Photosynthesis
+•
+Shadow
+Flasks
+Flask of Brimstone
+•
+Flask of Crumbling
+•
+Flask of Holy Flames
+Detection and Vision
+Anechoic Coating
+•
+Potion of Omniscience
+Movement
+Bounding
+•
+Calcium
+•
+Gravity Normalizer
+•
+Soaring
+Other
+Astral Injection
+•
+Ceaseless Hunger
+•
+Sulphurskin
+•
+Zen
+•
+Zerg
+Ammunition
+Arrows
+Bloodfire
+•
+Cinder
+•
+Elysian
+•
+Icicle
+•
+Sprouting
+•
+Vanquisher
+•
+Verium Bolt
+Bullets
+Bloodfire
+•
+Bubonic Round
+•
+Dryad's Tear
+•
+Flash Round
+•
+God Slayer Slug
+•
+Hailstorm
+•
+Hallow-Point Round
+•
+Holy Fire
+•
+Hyperius
+•
+Marksman Round
+•
+Mortar Round
+•
+Rubber Mortar Round
+Miscellaneous
+Astral Solution
+•
+Blood Rune
+Materials
+Crafted
+Anodized Wulfrum Metal
+•
+Ascendant Spirit Essence
+•
+Bloodstone Core
+•
+Core of Calamity
+•
+Galactica Singularity
+•
+Lab Seeking Mechanism
+•
+Miracle Matter
+•
+Sea Remains
+•
+Unholy Core
+Fished
+Aldebaran Alewife
+•
+Coastal Demonfish
+•
+Crag Bullhead
+•
+Prismatic Guppy
+•
+Procyonid Prawn
+•
+Shadowfish
+•
+Sunken Sailfish
+•
+Twinkling Pollox
+Found
+Dubious Plating
+•
+Mysterious Circuitry
+•
+Prototype Plasma Drive Core
+•
+Suspicious Scrap
+Drops
+Pre-Hardmode
+Ancient Bone Dust
+•
+Blighted Gel
+•
+Blood Orb
+•
+Energy Core
+•
+Pearl Shard
+•
+Prism Shard
+•
+Purified Gel
+•
+Stormlion Mandible
+•
+Sulphuric Scale
+•
+Wulfrum Metal Scrap
+Hardmode
+Ashes of Calamity
+•
+Aureus Cell
+•
+Corroded Fossil
+•
+Depth Cells
+•
+Essence of Eleum
+•
+Essence of Havoc
+•
+Essence of Sunlight
+•
+Grand Scale
+•
+Infected Armor Plating
+•
+Living Shard
+•
+Lumenyl
+•
+Meld Blob
+•
+Mollusk Husk
+•
+Plague Cell Canister
+•
+Solar Veil
+•
+Starblight Soot
+•
+Titan Heart
+Post-
+Moon Lord
+Armored Shell
+•
+Ashes of Annihilation
+•
+Bloodstone
+•
+Dark Plasma
+•
+Darksun Fragment
+•
+Divine Geode
+•
+Effulgent Feather
+•
+Endothermic Energy
+•
+Exo Prism
+•
+Nightmare Fuel
+•
+Necroplasm
+•
+Reaper Tooth
+•
+Ruinous Soul
+•
+Twisting Nether
+•
+Unholy Essence
+•
+Yharon Soul Fragment
+Ores and Bars
+Pre-Hardmode
+Ores
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Bars
+Aerialite Bar
+Hardmode
+Ores
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Bars
+Astral Bar
+•
+Cryonic Bar
+•
+Life Alloy
+•
+Meld Construct
+•
+Perennial Bar
+•
+Scoria Bar
+Post-
+Moon Lord
+Ores
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Bars
+Auric Bar
+•
+Cosmilite Bar
+•
+Miracle Matter
+•
+Shadowspec Bar
+•
+Uelibloom Bar
+Miscellaneous
+Summoning
+Boss
+Abombination
+•
+Ashes of Calamity
+•
+Astral Chunk
+•
+Blessed Phoenix Egg
+•
+Bloody Worm Food
+•
+Ceremonial Urn
+•
+Charred Idol
+•
+Cosmic Worm
+•
+Cryo Key
+•
+Death Whistle
+•
+Decapodita Sprout
+•
+Desert Medallion
+•
+Eidolon Tablet
+•
+Exotic Pheromones
+•
+Eye of Desolation
+•
+Mark of Providence
+•
+Naiad's Warhorn
+•
+Necroplasmic Beacon
+•
+NO
+•
+Overloaded Sludge
+•
+Portabulb
+•
+Profaned Core
+•
+Profaned Shard
+•
+Sandstorm's Core
+•
+Seafood
+•
+Starcore
+•
+Teratoma
+•
+Titan Heart
+Event
+Arid Artifact
+•
+Caustic Tear
+•
+Martian Distress Remote
+•
+Terminus
+•
+Torrential Tear
+Other
+Super Dummy
+Grab bags
+Abyssal Treasure
+•
+Crates
+(
+Astral
+•
+Brimstone
+•
+Eutrophic
+•
+Hydrothermal
+•
+Monolith
+•
+Prism
+•
+Slag
+•
+Sulphurous
+) •
+Fish of Flight
+•
+Fleshy Geode
+•
+Glimmering Gemfish
+•
+Gorecodile
+•
+Necromantic Geode
+•
+Starter Bag
+•
+Stuffed Fish
+•
+Sulphuric Treasure
+•
+Treasure Bag
+Bait
+Arcturus Astroidean
+•
+Baby Ghost Bell
+•
+Bloodworm
+•
+Grand Marquis Bait
+•
+Sea Minnow
+•
+Twinkler
+Fishing Drops
+Charred Lasher
+•
+Greenwave Loach
+Seeds
+Astral Grass Seeds
+•
+Cinder Blossom Seeds
+•
+Small Spine
+Other
+Coldheart Icicle
+•
+Draedon's Logs
+•
+Draedon Power Cell
+•
+Lore items
+•
+Schematics
+•
+Wulfrum Digging Turtle

@@ -1,0 +1,964 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Defense
+.
+See also:
+Damage reduction
+Defense
+is a statistic that determines the change in
+damage
+taken per hit. A positive defense stat will
+reduce
+the damage taken, while a negative defense stat will
+increase
+the damage taken. The damage dealt to an entity will always be at least 1, regardless of defense.
+[
+1
+]
+[
+a
+]
+The player's defense can be increased by wearing
+armor
+and
+accessories
+, and temporarily boosted/decreased by various
+buffs
+/
+debuffs
+. Players always have a positive defense stat; their defense cannot be reduced to below 0.
+[
+2
+]
+Non-player entities (
+enemies
+,
+critters
+,
+town NPCs
+, etc.) also have a defense statistic, but it can only be changed by the entity's own mechanics. Some items have the ability of
+armor penetration
+, which, in most cases, allows them to ignore some or all of the entity's defense when calculating damage.
+Some forms of damage are impossible to reduce through defense, e.g. damage over time from
+debuffs
+like
+Cursed Inferno
+or damage from
+drowning
+in
+water
+. Damage taken from
+lava
+, however,
+can
+be reduced through defense.
+Contents
+1
+Players
+1.1
+Examples
+1.2
+Notes
+2
+Non-player entities
+2.1
+Examples
+3
+Boosts
+3.1
+Armor and accessories
+3.2
+Buffs and debuffs
+3.3
+Other
+4
+Armor penetration
+4.1
+Examples
+5
+Maximum defense
+5.1
+Pre-Hardmode
+5.2
+Hardmode
+6
+History
+7
+References
+Players
+[
+edit
+]
+Defense gives a flat reduction in damage, i.e. damage is reduced by a fixed amount per hit (as opposed to a multiplicative
+damage reduction
+, which reduces damage by a percentage and is applied after defense comes into effect). It is calculated after the general ±15% damage randomization.
+The formula is as follows:
+[
+3
+]
+[math]\displaystyle{ \text{net damage} = \left\lfloor \text{attack damage} - \text{defense} \cdot f \right\rfloor }[/math]
+The factor
+[math]\displaystyle{ f }[/math]
+depends on
+world difficulty
+: 0.5 /
+0.75
+/
+1
+.
+Defense
+Difficulty
+Icon
+In-game description
+Journey
+<Defense value>
+Defense
+Reduces hit damage by <Defense value × 0.5>
+Classic
+Expert
+<Defense value>
+Defense
+Reduces hit damage by <Defense value × 0.75>
+Expert
+Master
+<Defense value>
+Defense
+Reduces hit damage by <Defense value × 1>
+Master
+Legendary
+<Defense value>
+Defense
+Reduces hit damage by <Defense value × 1>
+Legendary
+Examples
+[
+edit
+]
+Atk.
+dmg
+Def.
+Net damage
+Classic
+Expert
+Master
+40
+20
+30
+⌊40 − 20 × 0.5⌋
+25
+⌊40 − 20 × 0.75⌋
+20
+⌊40 − 20 × 1⌋
+40
+30
+25
+⌊40 − 30 × 0.5⌋
+17
+⌊40 − 30 × 0.75⌋
+10
+⌊40 − 30 × 1⌋
+75
+20
+65
+⌊75 − 20 × 0.5⌋
+60
+⌊75 − 20 × 0.75⌋
+55
+⌊75 − 20 × 1⌋
+75
+30
+60
+⌊75 − 30 × 0.5⌋
+52
+⌊75 − 30 × 0.75⌋
+45
+⌊75 − 30 × 1⌋
+Notes
+[
+edit
+]
+Defense is more effective in higher
+difficulties
+because of the higher factor
+[math]\displaystyle{ f }[/math]
+in the formula. However, the damage dealt by enemies is generally higher as well, lessening the benefit. In fact, the increased effectiveness of defense is usually not enough to counter the increased damage, and the player still takes more damage.
+For example, the damage of most enemies in Expert Mode is about twice as high as in Classic Mode, whereas the effectiveness of the player's defense is only 1.5 times as high. As a result, the player will take more than twice as much damage from enemies compared to Classic Mode, given the same amount of defense. For instance, assuming a player with 50 defense (e.g. from wearing
+Adamantite armor
+with the helmet) is hit by a
+Giant Bat
+:
+In Classic Mode, the Giant Bat's damage of 45 is reduced by 25 and the player takes 20 damage (⌊45 − 50 × 0.5⌋).
+In Expert Mode, the Giant Bat's damage of 90 is reduced by 38 and the player takes 52 damage (⌊90 − 50 × 0.75⌋). This is 2.6 times as much damage as in Classic Mode.
+In
+PvP
+, although the actual damage taken is calculated with the formula above, damage values for triggering certain set bonuses (
+Beetle Might
+increase rate and
+lifesteal
+from
+Spectre Hood
+) are calculated with the factor
+[math]\displaystyle{ f }[/math]
+being 0.5:
+[
+4
+]
+[math]\displaystyle{ \text{damage value} = \left\lfloor \text{attack damage} - \text{defense} \times 0.5 \right\rfloor }[/math]
+In other words, these set bonuses will calculate damage as if the world is in
+Classic Mode
+when
+PvP
+is enabled in
+Expert Mode
+or above.
+Non-player entities
+[
+edit
+]
+Non-player entities have a defense statistic just like players do, but they do not gain more protection from defense in Expert Mode or Master Mode. They will always change incoming damage by 50% of their defense:
+[math]\displaystyle{ \text{net damage} = \left\lfloor \text{attack damage} - \frac{\text{defense}}{2} \right\rfloor }[/math]
+Like with players, defense is calculated after the general ±15% damage randomization.
+Examples
+[
+edit
+]
+Target
+Net damage
+Gold Broadsword
+15 damage
+Meowmere
+200 damage
+Green Slime
+0 defense
+15
+⌊15 − 0 ÷ 2⌋
+200
+⌊200 − 0 ÷ 2⌋
+Chaos Elemental
+30 defense
+1
+(0)
+⌊15 − 30 ÷ 2⌋
+185
+⌊200 − 30 ÷ 2⌋
+Paladin
+50 defense
+1
+(−10)
+⌊15 − 50 ÷ 2⌋
+175
+⌊200 − 50 ÷ 2⌋
+Sharkron
+100 defense
+1
+(−35)
+⌊15 − 100 ÷ 2⌋
+150
+⌊200 − 100 ÷ 2⌋
+Eye of Cthulhu
+(Expert Mode, low health)
+−30 defense
+30
+⌊15 − (−30) ÷ 2⌋
+215
+⌊200 − (−30) ÷ 2⌋
+Boosts
+[
+edit
+]
+Armor and accessories
+[
+edit
+]
+A player's defense score can be increased by equipping
+armor
+and
+accessories
+. Armor usually consists of three items, granting an additional bonus if all pieces match, the set bonus, which may increase the defense score further. Some accessories grant direct defense boosts (see the following table), but all accessories can also be reforged to have defense-increasing
+modifiers
+.
+See
+Armor
+for detailed defense information about every piece of armor.
+Item
+Accessory defense
+Cobalt Shield
+1
+Obsidian Skull
+1
+Shackle
+1
+Obsidian Shield
+2
+Shield of Cthulhu
+2
+Moon Charm
+3
+(only during the
+night
+)
+Moon Shell
+3
+(only during the
+night
+)
+Ankh Shield
+4
+Moon Stone
+4
+(only during the
+night
+)
+Sun Stone
+4
+(only during the
+day
+)
+Celestial Stone
+4
+Celestial Shell
+4
+(during the
+day
+)
+7
+(during the
+night
+)
+Frozen Shield
+6
+Paladin's Shield
+6
+Berserker's Glove
+8
+Flesh Knuckles
+8
+Hero Shield
+10
+Modifier
+Defense
+Hard
+1
+Guarding
+2
+Armored
+3
+Warding
+4
+Buffs and debuffs
+[
+edit
+]
+Buffs
+and
+debuffs
+can temporarily alter a player's or an enemy's defense. The defense of enemies cannot be increased, only decreased.
+Buff
+Buff defense
+Well Fed
+2
+Plenty Satisfied
+3
+Exquisitely Stuffed
+4
+The Bast Defense
+5
+Dryad's Blessing
+8
+Ironskin
+8
+Debuff
+Debuff defense
+Tipsy
+−4
+Weak
+−4
+Ichor
+−15
+(only on players)
+Broken Armor
+−50%
+Withered Armor
+−50%
+Other
+[
+edit
+]
+These miscellaneous effects increase the player's defense.
+Item
+Defense
+Aegis Fruit
+4
+(permanently)
+Brand of the Inferno
+20
+(while guarding)
+Sergeant United Shield
+20
+(while guarding)
+Minecart Upgrade Kit
+2-7
+(while on
+minecarts
+, increasing with speed)
+Armor penetration
+[
+edit
+]
+Armor penetration
+is a hidden player statistic that determines the effective amount of the entity's defense portion that is ignored when dealing damage to it. This stat only works against non-player entities; it has no effect in
+PvP
+. It works by increasing the damage dealt as follows:
+[
+5
+]
+If the player's total armor penetration is
+greater than
+the enemy's defense and the enemy has positive defense, then the damage is increased by half of the enemy's defense. This means that the entirety of the enemy's defense is effectively ignored (as the enemy's damage reduction by half its defense – see
+above
+– is canceled out).
+If the player's total armor penetration is
+lower than
+or
+equal to
+the enemy's defense (or if the enemy has negative defense), then the damage is increased by half of the armor penetration value. This means that any amount between nearly none and all of the enemy's defense is effectively ignored, depending on the specific values.
+See
+below
+for examples.
+All following armor penetration values are stackable with each other, and all decimals are rounded down in damage calculations.
+The following debuffs increase armor penetration when calculating damage towards affected entities:
+Debuff
+Armor penetration
+Ichor
+15
+Broken Armor
+20
+Betsy's Curse
+40
+The following items grant armor penetration:
+Item
+Armor penetration
+Shark Tooth Necklace
+5
+Stinger Necklace
+5
+Hive Pack
+5
+(Only for
+Wasp Gun
+)
+Sharpening Station
+12
+(Only for melee attacks and projectiles)
+In addition, the projectiles of certain weapons and accessories have an own armor penetration stat, which is added to the player's armor penetration when inflicting damage upon an enemy with them:
+[
+6
+]
+Item
+Armor penetration
+Light's Bane
+(slash of darkness)
+5
+Muramasa
+(slash)
+5
+Foxparks
+(flamethower)
+5
+Crystal Vile Shard
+10
+Nettle Burst
+10
+Wasp Gun
+10
+Weather Pain
+10
+Flamethrower
+15
+Elf Melter
+15
+Blade of Grass
+(projectile)
+20
+Arkhalis
+20
+Bone Helm
+20
+Bubble Gun
+(In
+Remix
+worlds)
+20
+Bone Glove
+25
+Star Cloak
+(and upgrades)
+25
+Blade Staff
+25
+Cool Whip
+(snowflake)
+30
+Cobwhip
+(spider)
+30
+Dark Harvest
+("Reaping")
+50
+Vulgar Display of Flower
+(petals)
+50
+Possession
+(vision beam)
+50
+Examples
+[
+edit
+]
+Enemy
+Player
+AP
+Increased
+damage
+Explanation
+Green Slime
+0 defense
+0
+→
+0
+AP
+≤ defense, so increase is
+AP
+/2
+10
+→
+0
+AP
+> defense, so increase is defense/2
+Chaos Elemental
+30 defense
+0
+→
+0
+AP
+≤ defense, so increase is
+AP
+/2 (0% of defense ignored)
+10
+→
+5
+AP
+≤ defense, so increase is
+AP
+/2 (33.33% of defense ignored)
+40
+→
+15
+AP
+> defense, so increase is defense/2 (100% of defense ignored)
+Sharkron
+100 defense
+5
+→
+2
+AP
+≤ defense, so increase is
+AP
+/2 (4% of defense ignored)
+10
+→
+5
+AP
+≤ defense, so increase is
+AP
+/2 (10% of defense ignored)
+40
+→
+20
+AP
+≤ defense, so increase is
+AP
+/2 (40% of defense ignored)
+100
+→
+50
+AP
+≤ defense, so increase is
+AP
+/2 (100% of defense ignored)
+(This is a theoretical example, as it is possible but impractical to maintain 100
+AP
+.)
+Maximum defense
+[
+edit
+]
+The highest possible defense can be attained using the setups described in the following sections.
+Pre-Hardmode
+[
+edit
+]
+The maximum possible defense is 75 /
+77
+/
+81
+:
+Armor
+(25 defense)
+Molten Helmet
+Molten Breastplate
+Molten Greaves
+Accessories
+(25 /
+27
+/
+31
+defense)
+Obsidian Shield
+Cobalt Shield
+Obsidian Skull
+Shackle
+Any
+accessory
+or
+Shield of Cthulhu
+(Expert/Master)
+Any
+accessory
+(Master)
+Warding
+modifiers
+on all accessories
+Buffs
+(25 defense)
+Ironskin
+Exquisitely Stuffed
+Dryad's Blessing
+The Bast Defense
+Hardmode
+[
+edit
+]
+The maximum possible defense is 190 /
+200
+/
+208
+:
+Armor
+(82 defense)
+Solar Flare Helmet
+or
+Hallowed Mask
+Solar Flare Breastplate
+Valhalla Knight's Greaves
+Accessories
+(59 /
+69
+/
+77
+defense)
+Hero Shield
+Flesh Knuckles
+Berserker's Glove
+Celestial Shell
+Frozen Shield
+Paladin's Shield
+(Expert/Master)
+Ankh Shield
+(Master)
+At
+night
+, when not submerged in
+water
+Warding
+modifiers
+on all accessories
+Buffs
+(25 defense)
+Ironskin
+Exquisitely Stuffed
+Dryad's Blessing
+The Bast Defense
+Other
+(24 defense)
+Guarding with the
+Brand of the Inferno
+or
+Sergeant United Shield
+Consuming an
+Aegis Fruit
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+The defense counter now has a tooltip showing how much damage it effectively blocks. Its appearance now changes based on world
+difficulty
+.
+Sprite updated for the defense icon in Classic difficulty. Old sprite was
+.
+Desktop 1.4.4
+: Non-player entities can now have a negative defense stat. Previously, negative defense would be set to 0.
+Desktop-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+StrikeNPC()
+in
+Terraria.NPC.cs
+,
+CalculateDamageNPCsTake()
+in
+Terraria.Main.cs
+, and
+CalculateDamagePlayersTake()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Update()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+CalculateDamagePlayersTake()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+CalculateDamagePlayersTakeInPVP()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.5
+source code, method
+checkArmorPenetration()
+in
+Terraria.NPC.cs
+.
+↑
+Information taken from the
+Desktop
+1.4.2.1
+source code, method
+Damage()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+The only exception to this is a player whose
+multiplayer
+teammate is wearing a
+Paladin's Shield
+. If the player would normally take 1 damage from an attack, but this damage gets split with their shield-wearing teammate, then they will take 0 damage.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

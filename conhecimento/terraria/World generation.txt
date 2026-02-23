@@ -1,0 +1,745 @@
+v
+·
+d
+·
+e
+This article has open info requests.
+The following is a list of requests for additions or changes to this article. See
+Category:Article info requests
+for all current requests across Terraria Wiki.
+Requires more info about each generation pass, including what is being generated and how these are generated
+Detail about debug mode world generation.
+When a request is fulfilled, edit this page and remove it. When all requests are fulfilled, remove the {{
+info request
+}} template from this page.
+The
+generation
+of a new random
+world
+follows the process outlined on this page.
+[
+1
+]
+While it is ongoing, various texts appear over the loading bar, showing what is being generated in the world. In
+Not the Bees
+(Desktop, Console and Mobile versions)
+worlds, all texts are replaced with "
+Generating bees
+".
+Contents
+1
+Debug
+2
+Generation process
+3
+History
+4
+References
+Debug
+[
+edit
+]
+If
+debug commands
+are enabled, pressing
+F5
+during world generation enters the debug mode of world generation, allowing the player to view and control the world generation process.
+Function
+In-game description
+Notes
+Delete all snapshots
+Click to clear all snapshots
+Estimated Disk Usage: <file size>MB
+Must be paused to manipulate snapshots
+Reset
+Must be paused to reset
+Step Back
+Hotkey: Up/Left
+Pause/Play
+Hotkey: Space
+Step Forward
+Hotkey: Down/Right
+Toggle Map
+Left click to toggle the map display
+Toggle Chat
+Left click to toggle the chat log
+Create snapshots
+Has three modes:
+Manually,
+Automatically, and
+After every pass
+Pause on gen pass change
+Stop the generator when the output of a pass is different to
+the last time it was run in the save, or current session
+Save current settings to /quickload-regen
+Future launches of the game will automatically load the world
+from the most recent snapshot, and run to the current pass
+Controls
+Space to pause/resume
+R to rerun current step
+Up/Down or Left/Right to step back/forward
+H to hide UI
+M to toggle map
+C to hide chat log
+Cancel
+Generation process
+[
+edit
+]
+Generation pass
+[
+a
+]
+Text
+Notes
+Reset
+n/a
+Initializes the world generator at the start of the generation of each world.
+Terrain
+Generating world terrain
+Generates the shape of the world's terrain. At this point, the world only consists of
+Dirt
+(Surface and Underground) and
+Stone Blocks
+(Cavern layer).
+Skyblock
+Generating floating islands
+Only in
+Skyblock
+worlds, which also deny all other world generation.
+Dunes
+Adding sand
+Generates
+Dunes
+.
+Ocean Sand
+Generating ocean sand
+Generates areas of sand underneath the
+Oceans
+.
+Sand Patches
+Generating sand patches
+Generates patches of sand in the
+Underground
+layer.
+Tunnels
+Generating surface tunnels
+Generates floating strips of dirt close to the surface, creating tunnels.
+Mount Caves
+Generating hills
+Generates hills across the surface.
+Mountain Caves
+will be generated starting at these hills later.
+Dirt Wall Backgrounds
+Putting dirt behind dirt
+Covers the
+Surface
+layer with
+Dirt Walls
+.
+Rocks In Dirt
+Placing rocks in the dirt
+Adds
+Stone Blocks
+to the
+Underground
+layer.
+Dirt In Rocks
+Placing dirt in the rocks
+Adds
+Dirt Blocks
+to the
+Cavern
+layer.
+Clay
+Adding clay
+Generates patches of
+Clay
+throughout the Underground layer.
+Small Holes
+Making random holes
+Generates random openings throughout the Underground and Cavern layers. Some of these will be filled with liquid, either
+Water
+or
+Lava
+depending on the height.
+Dirt Layer Caves
+Generating small caves
+Generates caves in the
+Underground
+layer.
+Rock Layer Caves
+Generating large caves
+Generates caves in the
+Cavern
+layer. These are larger than the caves generated in the previous step.
+Surface Caves
+Generating surface caves
+Generates caves in the
+Surface
+layer. These are generally straight or zig-zagging tunnels.
+Wavy Caves
+Generating wavy caves
+Only in
+The Constant
+(Desktop, Console and Mobile versions)
+seed.
+Generate Ice Biome
+Adding snow
+Converts Dirt to
+Snow
+and Stone to
+Ice
+within a trapezoidal shape, creating the
+Snow
+and
+Ice biomes
+.
+Grass
+n/a
+Adds random specks of
+Grass
+to dirt blocks in the Surface layer.
+Jungle
+Generating jungle
+Converts Dirt and Stone to
+Mud
+and adds
+Jungle Walls
+behind most blocks. At this point, the caves in the
+Jungle
+still have the same shape as those in other biomes.
+Mud Caves To Grass
+Adding more grass
+Adds
+Jungle Grass
+to caves in the Jungle.
+Full Desert
+Desertification
+Generates the main
+Desert
+biome and the
+Underground Desert
+biome below it.
+Mushroom Patches
+Adding mushroom patches
+Generates
+Glowing Mushroom biomes
+.
+Marble
+Chiseling marble
+Generates
+Marble Caves
+.
+Granite
+Growing granite
+Generates
+Granite Caves
+.
+Floating Islands
+Generating floating islands
+Generates
+Floating Islands
+and
+Floating Lakes
+.
+Dirt To Mud
+Placing mud in the dirt
+Adds random patches of Mud throughout the world.
+Silt
+Adding silt
+Adds random patches of
+Silt
+throughout the Cavern layer.
+Shinies
+Adding shinies
+Generates pre-Hardmode
+Ores
+.
+Webs
+Adding webs
+Generates random patches of
+Cobweb
+.
+Underworld
+Creating underworld
+Generates the
+Underworld
+terrain, lava, and
+Ruined Houses
+. All liquid in the world is also settled, including outside the Underworld.
+Corruption
+Making the world evil
+[
+b
+]
+Making the world bloody
+[
+c
+]
+Generates areas of the
+evil biome
+across the surface, along with
+Chasms
+underground.
+Lakes
+Adding water bodies
+Adds random lakes across the surface.
+Slush
+n/a
+Silt and Mud blocks in the Ice biome are converted to
+Slush Blocks
+.
+Dual Dungeons Dither Snake
+Generating dungeon biome areas
+Only in
+Dual Dungeons
+worlds.
+Dungeon
+n/a
+Generates the entire Dungeon, along with all of its structures.
+Mountain Caves
+Generating mountain caves
+Properly adds Mountain Caves to the hills generated earlier in the
+Mount Caves
+stage.
+Beaches
+Creating beaches
+Generates the water in the Oceans. Contrary to its name, this does not generate the sand found in the beaches, that was generated in the
+Ocean Sand
+stage.
+Gems
+Adding gems
+Generates
+Gems
+embedded in Stone.
+Gravitating Sand
+Gravitating sand
+All floating
+Sand Blocks
+are allowed to fall.
+Create Ocean Caves
+Forming the depths
+Has a 1/3 chance of generating an
+Ocean cave
+.
+Shimmer
+n/a
+Generates the
+Aether
+.
+Clean Up Dirt
+Cleaning up dirt backgrounds
+Some Dirt Walls are removed from Surface cave openings.
+Pyramids
+n/a
+See
+Pyramid § Generation
+for details.
+Dirt Rock Wall Runner
+n/a
+Living Trees
+Generating giant trees
+See
+Living Tree § Generation
+for details.
+Wood Tree Walls
+Generating giant trees
+Altars
+Placing altars
+Wet Jungle
+n/a
+Jungle Temple
+Creating jungle ruins
+Hives
+Creating hornet nests
+Jungle Chests
+n/a
+Settle Liquids
+Settling liquids
+Remove Water From Sand
+n/a
+Oasis
+n/a
+Shell Piles
+n/a
+Smooth World
+Smoothing the world
+Waterfalls
+Creating waterfalls
+Ice
+n/a
+Wall Variety
+Weathering caverns
+Life Crystals
+Placing life crystals
+Statues
+Placing statues
+Buried Chests
+Hiding treasure
+Surface Chests
+Hiding more treasure
+Jungle Chests Placement
+Hiding jungle treasure
+Water Chests
+Hiding water treasure
+Spider Caves
+Growing spider caves
+Gem Caves
+Growing spider caves
+[
+sic
+]
+Moss
+Mossification
+Temple
+n/a
+Cave Walls
+Making cave walls
+Jungle Trees
+Growing rich mahogany
+Floating Island Houses
+n/a
+Quick Cleanup
+n/a
+Pots
+Placing breakables
+Hellforge
+Placing hellforges
+Places
+Hellforges
+in
+The Underworld
+. Will attempt to place 21 (
+small worlds
+) / 32 (medium worlds) / 42 (large worlds)  Hellforges, though the resulting number can be lower if some placement attempts fail.
+Spreading Grass
+Spreading grass
+Surface Ore and Stone
+n/a
+Place Fallen Log
+Felling trees
+Traps
+Placing traps
+[
+d
+]
+Not placing traps
+[
+e
+]
+Piles
+Placing objects
+Spawn Point
+n/a
+Sets the
+world spawn point
+near the horizontal center of the world.
+See
+Spawn § World generation
+for details.
+Grass Wall
+n/a
+Guide
+n/a
+Spawns the starting
+NPC
+, the
+Guide
+, at the world spawn point.
+Sunflowers
+Planting sunflowers
+Planting Trees
+Planting trees
+Herbs
+Planting herbs
+Dye Plants
+n/a
+Webs And Honey
+n/a
+Weeds
+Planting weeds
+Places
+wild grass plants
+and
+Mushrooms
+/
+Vile Mushrooms
+/
+Vicious Mushrooms
+on pure, Corrupt, Crimson, and Ash
+grass
+.
+Places
+Pumpkins
+if it is
+Halloween
+and advances their growth to a random growth stage.
+Glowing Mushrooms and Jungle Plants
+n/a
+Jungle Plants
+n/a
+Vines
+Growing vines
+Flowers
+Planting flowers
+Mushrooms
+Planting mushrooms
+Gems In Ice Biome
+n/a
+Random Gems
+n/a
+Moss Grass
+n/a
+Muds Walls In Jungle
+n/a
+Larva
+n/a
+Settle Liquids Again
+Settling liquids
+Cactus, Palm Trees, & Coral
+Growing cacti
+Tile Cleanup
+Clean up
+Lihzahrd Altars
+n/a
+Micro Biomes
+Generating structures
+Water Plants
+Growing water plants
+Stalac
+n/a
+Remove Broken Traps
+Disarming broken traps
+Final Cleanup
+Final clean up
+Finalizing world
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+The world creation progress bar's accuracy and messages have been improved.
+When generating a world with a random evil, the progress bar is now neutral to avoid spoiling which evil is being generated.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GenerateWorld()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Each "generation pass" handles a specific portion of the world's structures during the world generation process. The names shown here are the internal identifiers for the generation passes. Most generation passes will display a respective text to show what is being generated. Those processed without a text are marked with
+n/a
+.
+↑
+In worlds with
+Corruption
+.
+↑
+In worlds with
+Crimson
+.
+↑
+In worlds that do not have the
+No Traps
+(Desktop, Console and Mobile versions)
+secret world seed.
+↑
+In
+No Traps
+(Desktop, Console and Mobile versions)
+worlds.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

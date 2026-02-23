@@ -1,0 +1,1044 @@
+This page describes
+old mod content that was removed or replaced
+.
+The information here does not apply to the current version of the Calamity Mod.
+Armageddon
+Statistics
+Type
+Tool
+Use time
+45
+Extremely Slow
+Tooltip
+Enables/disables Armageddon, can be used in any difficulty mode
+While active, any hit while a boss is alive will instantly kill you
+If you defeat a boss for the first time with this mode active, they will drop 5 extra treasure bags
+These extra bags will drop even if you are not in Expert Mode
+Right click with this item to toggle whether your dodges are disabled
+Dodges can be disabled independently of whether or not Armageddon is not enabled
+Rarity
+Sell
+No value
+Armageddon Indicator
+The Armageddon Icon as shown in the Difficulity Indicator UI.
+Armageddon
+was an item that could be obtained from the
+Starter Bag
+. It could be activated and deactivated. When active, it had multiple effects on gameplay:
+While a
+boss
+was alive (either from Calamity Mod or vanilla), any damage to the player (such as enemy or projectile contact, fall damage, or
+Grenades
+) would result in instant death.
+The player's respawn time was much shorter.
+Bosses would drop an additional 5
+Treasure Bags
+even in Normal Mode if said boss had never been defeated previously in the world.
+Right clicking with the item toggled whether or not dodges bypass the mode's instant death effect.
+It could be crafted at an
+Altar
+and did not have any ingredients.
+While active, the Armageddon icon would be shown on the bottom-right side of the Difficulty Indicator.
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Notes
+3
+Trivia
+4
+History
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Demon Altar
+or
+Crimson Altar
+Ingredient(s)
+Amount
+(none)
+Result
+Armageddon
+hist
+1
+Notes
+[
+edit
+]
+The instant death effect while the item was active bypassed
+revival effects
+from
+God Slayer armor
+,
+Silva armor
+and
+Auric Tesla armor
+, as well as the
+Invincible
+buff from
+Purified Jam
+.
+Debuffs
+such as
+Holy Inferno
+would not kill the player instantly. They decreased the health as usual.
+Attempting to use Armageddon while a boss was alive would have no effect, and displayed a status message that reads, "You cannot change the rules now."
+Only bosses from Calamity and Vanilla that dropped Treasure Bags normally, were affected by the Armageddon Treasure Bag drop increase.
+This was the only way to obtain treasure bags in Normal Mode.
+This allowed the player to obtain Expert Mode exclusive items in Normal Mode.
+If a boss from a different mod was alive, the insta-kill effect still applied, but no extra treasure bags would be dropped.
+Killing the
+Wall of Flesh
+with Armageddon enabled would not cause it to drop treasure bags in normal mode, to prevent players from obtaining the
+Demon Heart
+.
+Trivia
+[
+edit
+]
+Whenever the player died while under the effects of this item, the
+death message
+would always be "<PlayerName> failed the challenge at hand.", regardless of the actual cause of death.
+This item used a similar palette to the
+Astrageldon Slime
+, a removed boss. This is because the boss was a reference to the
+Armageddon Slime
+from the
+Exxo Avalon
+mod, which this item shared its name with.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+1.5.1.003
+: Fixed it still saving its data in the world despite its removal.
+1.5.1.001
+: Removed.
+1.5.0.003
+: Fixed right click dodge toggle not disabling Titanium armor's set bonus.
+1.5.0.002
+: Fixed a typo in its tooltip.
+1.5.0.001
+:
+Now only drops its bonus 5 /
+6
+Treasure Bags on the first boss defeat.
+Can now be right-clicked to toggle dodge effects.
+1.4.5.006
+: Can no longer be toggled while a boss is alive. If the player attempts to use it while a boss is alive, a custom status message will be displayed, and nothing will happen.
+1.4.2.107
+: Can no longer be used during the countdown to The Devourer of Gods' second phase.
+1.4.2.106
+: Added custom death message:
+"<PlayerName> failed the challenge at hand."
+1.4.2.001
+: Now causes bosses to drop 5 extra Treasure Bags instead of 10.
+1.4.0.001
+: Fixed tooltip saying bosses drop 9 Treasure Bags in Normal Mode, and 10 in Expert Mode instead of 10 and 11 respectively.
+1.3.3.011
+: Using Rod of Discord no longer instantly kills the player if it is active.
+1.3.3.002
+:
+Tooltip now mentions that bosses instantly despawn if the player dies.
+The player now respawns quicker if it is on.
+Fixed it and Astral Chunk having their sprites switched.
+1.3.3.001
+: Introduced.
+v
+·
+d
+·
+e
+Historical Content
+Items
+Armor
+and
+Accessories
+Arcanum of the Void
+•
+Astral Bulwark
+•
+Burden Breaker
+•
+Cirrus' Dress
+•
+Coco's Feather
+•
+Crystal Heart Vodka
+•
+Determination Breaker
+•
+Frigid Bulwark
+•
+Fungal Carapace
+•
+Gehenna
+•
+Lead Core
+•
+Legacy Reaver headpieces
+•
+Legacy Wulfrum headpieces
+•
+Level Meters
+•
+lul
+•
+Plague Hive
+•
+Psychotic Amulet
+•
+Sea Shell
+•
+Shroomite Visage
+Crafting Materials
+Ancient Feather
+•
+Beetle Juice
+•
+Blighted Lens
+•
+Bloodletting Essence
+•
+Brimstone Fish
+•
+Chaos Serpent Shard
+•
+Cloaking Gland
+•
+Coralskin Foolfish
+•
+Crystallite
+•
+Diamond Dust
+•
+Desert Feather
+•
+Enchanted Metal
+•
+Ectoblood
+•
+Energy Orb
+•
+Fetid Essence
+•
+Frigid Bar
+•
+Gypsy Powder
+•
+Hadarian Membrane
+•
+IOU an item
+•
+Living Dew Droplet
+•
+Maneater Bulb
+•
+Murky Sludge
+•
+Tenebris
+•
+Twisted Tendril
+Furniture
+Aquatic Aberration Banner
+•
+Aquatic Parasite Banner
+•
+Aquatic Seeker Banner
+•
+Astrageldon Slime Trophy
+•
+Blighted Eye Banner
+•
+Cirrus Couch
+•
+Cosmic Elemental Banner
+•
+Dungeon Wall Unsafe
+•
+Giant Clam Banner
+•
+Great Sand Shark Banner
+•
+Locked Ashen Chest
+•
+Mauler Banner
+•
+Parasea Banner
+•
+Particle Accelerator
+•
+Phantom Debris Banner
+•
+Sand Tortoise Banner
+•
+Sun Bat Banner
+•
+Water Leech Banner
+•
+Wulfrum Slime Banner
+Weapons
+and
+Ammunition
+Acceleration Round
+•
+Ancient Crusher
+•
+Ancient Shiv
+•
+Animus
+•
+Aquatic Dissolution
+•
+Arctic Arrow
+•
+Bazooka
+•
+Bittercold Staff
+•
+Blade of Enmity
+•
+Blood Clot Staff
+•
+Bloody Edge
+•
+Bloody Rupture
+•
+Bouncing Betty
+•
+Brimlash Buster
+•
+Brimstone Flameblaster
+•
+Carnage Ray
+•
+Charged Dart Blaster
+•
+Conclave Crossfire
+•
+Corrupted Crusher Blade
+•
+Crimsaber
+•
+Crimson Crusher Blade
+•
+Crystal Blade
+•
+Crystal Flare Staff
+•
+Demonic Pitchfork
+•
+Divine Retribution
+•
+Dodu's Handcannon
+•
+Dualpoon
+•
+Elephant Killer
+•
+Enhanced Nano Round
+•
+Eutrophic Shank
+•
+Excalibur Shortsword
+•
+Exo Gladius
+•
+Explosive Shotgun Shell
+•
+Flameburst Shortsword
+•
+Frostspark Bullet
+•
+Fulguration Halberd
+•
+Glacial Crusher
+•
+Golden Gun
+•
+Grand Dad
+•
+Grenade Shell
+•
+Hadopelagic Echo
+•
+Heart Rapier
+•
+Hell Burst
+•
+Holiday Halberd
+•
+Impaler
+•
+Latcher Mine
+•
+Lazinator
+•
+Lead Wizard
+•
+Leeching Dagger
+•
+Lightning Hawk
+•
+Magnum
+•
+Magnum Round
+•
+Mandible Bow
+•
+Mandible Claws
+•
+Mariana
+•
+Marked Magnum
+•
+Marnite Bayonet
+•
+Marnite Spear
+•
+Night's Stabber
+•
+Phantom Lance
+•
+Phoenix Blade
+•
+Proporse Pistol
+•
+Quasar
+•
+Raider's Glory
+•
+Seared Pan
+•
+Shadowdrop Staff
+•
+Skullmasher
+•
+Spectre Rifle
+•
+Spore Knife
+•
+Star Cannon EX
+•
+Stratus Sphere
+•
+Superball Bullet
+•
+Sylvan Slasher
+•
+Temporal Floe Sword
+•
+Terra Edge
+•
+Terra Shiv
+•
+Terra-cotta
+•
+Trinity
+•
+Triploon
+•
+True Bloody Edge
+•
+True Excalibur Shortsword
+•
+True Night's Stabber
+•
+Verdant
+•
+Waraxe
+•
+Warblade
+•
+Wulfrum Axe
+•
+Wulfrum Hammer
+•
+Yanmei's Knife
+Miscellaneous
+Alicorn on a Stick
+•
+Armageddon
+•
+Ashen Key
+•
+Astrageldon Slime (Lore)
+•
+Blood Fountain of Revengeance
+•
+Blood Relic
+•
+Brimstone Key
+•
+Cadance Potion
+•
+Calamity Spawner
+•
+Charger Test Item
+•
+Daylight
+•
+Defiled Feather
+•
+Demon Trophy
+•
+Draconic Elixir
+•
+Draedon's Remote
+•
+Iron Heart
+•
+Moonlight
+•
+Penumbra Potion
+•
+Princess Spirit in a Bottle
+•
+Profaned Rage Potion
+•
+Purified Jam
+•
+Revivify Potion
+•
+Rusty Lockpick
+•
+Satanic Scepter of Death
+•
+Scarred Angelfish
+•
+Shattering Potion
+•
+Spectral Feather
+•
+Titan Scale Potion
+•
+Tormented Mind of Malice
+•
+Treasure Bag (Astrageldon Slime)
+•
+Triumph Potion
+•
+Wyvern Feather
+•
+Yharim's Stimulants
+Other
+Buffs
+and
+Debuffs
+Absolute Rage
+•
+Abyssal Diving Suit Plates Broken
+•
+Abyssal Evade Cooldown
+•
+Abyssal Flames
+•
+Abyssal Madness Cooldown
+•
+Alicorn
+•
+Armor Shattering
+•
+Backfire
+•
+Blood Frenzy Cooldown
+•
+Bloodflare Soul Cooldown
+•
+Bloody Boost
+•
+Brimflame Frenzy Cooldown
+•
+Burnt Out
+•
+Concoction Cooldown
+•
+Demon Flames
+•
+Divine Recharge
+•
+Draconic Surge Cooldown
+•
+Eclipse Evade Cooldown
+•
+Elysian Guard
+•
+Energy Shell Cooldown
+•
+Evasion Scarf Boost
+•
+Evasion Scarf Cooldown
+•
+Exo Freeze
+•
+Flesh Totem Cooldown
+•
+Freezing Weather
+•
+God Slayer Cooldown
+•
+Heat Exhaustion
+•
+Horror
+•
+Ice Shield Cooldown
+•
+Ink Bomb Cooldown
+•
+Invincible
+•
+Kami Flu
+•
+Kami Injection
+•
+Molten
+•
+Plague Blackout Cooldown
+•
+Polaris Boost
+•
+Prismatic Cooldown
+•
+Resilience Cooldown
+•
+Revivify
+•
+Sand Cloak Cooldown
+•
+Scarf Boost
+•
+Scarf Cooldown
+•
+Shell Speed Boost
+•
+Silva Stun
+•
+Squirrel Squire
+•
+Tarragon Cloak Cooldown
+•
+Tarragon Immunity Cooldown
+•
+Universe Splitter Cooldown
+•
+War Cleave
+Enemies
+Angery Flame
+•
+Aquatic Parasite
+•
+Aquatic Seeker
+•
+Astrageldon Slime
+•
+Astral Head
+•
+Astrum Deus Probe
+•
+Blighted Eye
+•
+Chaos Slime
+•
+Cosmic Elemental
+•
+Cryocore
+•
+Detonating Flame
+•
+Devourer Spawn
+•
+Dried Seeker
+•
+Future bosses
+•
+Life Seeker
+•
+Parasea
+•
+Perforator Mini
+•
+Phantom Debris
+•
+Phantom Turret
+•
+Sand Tortoise
+•
+Siren Clone
+•
+Stasis Probe
+•
+Sun Bat
+•
+Ungodly Serpent
+•
+Water Leech
+•
+Wulfrum Slime
+Game mechanics
+Challenge items
+•
+Legendary items
+•
+Malice Mode
+•
+Prepare to Die\Cry
+•
+Proficiency
+•
+Rare item variants
+•
+Stress
+•
+Timed Aggression
+NPCs
+Drunk Princess
+Structures
+Cavern Shrine
+•
+Ice Tomb
+•
+Underworld Shrine
+Tiles and
+Walls
+Field Generator
+•
+Locked Rusty Chest
+•
+Mossy Gravel Wall
+v
+·
+d
+·
+e
+Tools
+:
+Usual Tools •
+Summoning Tools •
+Other Tools
+Usual Tools
+Pickaxes
+Astral Pickaxe
+•
+Beastial Pickaxe
+•
+Blossom Pickaxe
+•
+Crystyl Crusher
+•
+Gelpick
+•
+Genesis Pickaxe
+•
+Greatbay Pickaxe
+•
+Shardlight Pickaxe
+•
+Skyfringe Pickaxe
+•
+Spadefish
+Drills
+Marnite Obliterator
+•
+Wulfrum Drill
+Axes
+Axe of Purity
+•
+Berserker Waraxe
+•
+Feller of Evergreens
+•
+Inferna Cutter
+•
+Tectonic Truncator
+Chainsaws
+Photon Ripper
+•
+Respiteblock
+Hammers
+Abyssal Warhammer
+•
+Acidwood Hammer
+•
+Driftwood Hammer
+•
+Hydraulic Volt Crasher
+•
+Marnite Deconstructor
+•
+Monolith Hammer
+Multi-use Tools
+Hammer and Axe
+Aerial Hamaxe
+•
+Astral Hamaxe
+•
+Grax
+•
+Reefclaw Hamaxe
+Pickaxe and Hammer
+Seismic Hampick
+Fishing Poles
+The Devourer of Cods
+•
+Early Bloom Rod
+•
+Feral Double Rod
+•
+Heron Rod
+•
+Navy Fishing Rod
+•
+Rift Reeler
+•
+Slurper Pole
+•
+Verstaltite Fishing Rod
+•
+Wulfrum Fishing Pole
+Hooks
+Bobbit Hook
+•
+Serpent's Bite
+Summoning Tools
+Pets
+Abyss Shell Fossil
+•
+Astrophage
+•
+Bear's Eye
+•
+Bloody Vein
+•
+Brimstone Jewel
+•
+Charred Relic
+•
+Cosmic Plushie
+•
+The Etomer
+•
+Forgotten Dragon Egg
+•
+Fox Drive
+•
+Geyser Shell
+•
+Hermit's Box of One Hundred Medicines
+•
+Joyful Heart
+•
+Levi
+•
+McNuggets
+•
+Pineapple
+•
+Plague Caller
+•
+Primrose Keepsake
+•
+Romajeda Orchid
+•
+Rotting Eyeball
+•
+Trash Can
+Light Pets
+Burrower Beacon
+•
+Chromatic Orb
+•
+Enchanted Butterfly
+•
+Frosty Bat Bottle
+•
+Little Light
+•
+Radiating Crystal
+•
+Rusted Jingle Bell
+•
+Strange Orb
+•
+Suspicious Looking NO U
+•
+Thief's Dime
+•
+Toasty Bat Bottle
+Mounts
+Brimrose
+•
+The Cart of Gods
+•
+Exo Armaments Kit
+•
+Exo Box
+•
+Folly Feed
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator Key
+•
+Suspicious Looking Jelly Bean
+•
+Tundra Leash
+Other Tools
+Combat
+Ball and Chain
+•
+Relic of Convergence
+•
+Relic of Resilience
+Informative
+Brimstone Locus
+•
+Seeking Mechanisms
+•
+Wulfrum Treasure Pinger
+Spawn Blockers
+Anti-Cyst Ointment
+•
+Anti-Tumor Ointment
+•
+Bleach Ball
+•
+Broken Water Filter
+•
+Sirenproof Earmuffs
+•
+Voodoo Demon Voodoo Doll
+Movement
+Momentum Capacitor
+•
+Normality Relocator
+Miscellaneous
+Androomba
+•
+Bakidon
+•
+Cosmolight
+•
+Disgusting Meat
+•
+Wulfrum Digging Turtle
+•
+Wulfrum Scaffold Kit
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

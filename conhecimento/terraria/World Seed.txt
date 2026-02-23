@@ -1,0 +1,536 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+This article is about the feature. For the ammunition, see
+Seed
+. For seeds that can be planted, see
+Seeds
+.
+A world in the world selection menu on
+Desktop
+. Hovering over the button reveals the world's seed; clicking it copies it to the clipboard.
+The
+World Seed
+is a string of numbers that determines the way a
+Terraria
+world
+is
+randomly generated
+. It can be entered when creating a new world and can be viewed and copied anytime thereafter in the world selection menu with the
+Copy Seed button. Two worlds with the same seed are almost identical.
+[
+a
+]
+Contents
+1
+Special world seeds
+2
+Secret world seeds
+3
+Seed Menu
+4
+Format
+5
+Input
+6
+Worlds created prior to 1.3.4
+7
+Trivia
+8
+History
+9
+References
+Special world seeds
+[
+edit
+]
+Main article:
+Special world seeds
+Special world seeds cause worlds with unusual and unique features as
+Easter eggs
+. They can be selected in the
+Seed Menu
+.
+Secret world seeds
+[
+edit
+]
+Main article:
+Secret world seeds
+Secret world seeds generate a modified world when used. They are initially hidden, and requires the player to input certain seed to "unlock".
+Seed Menu
+[
+edit
+]
+Clicking/tapping the world seed icon in the world creation menu opens the Seed Menu. The player can toggle special world seeds (and secret world seeds, if any were found) or randomize the seed in this menu.
+Option
+In-game description
+Notes
+Randomize
+Randomize your world's seed.
+Normal
+Welcome to Terraria! Embark on your adventures with the original Terraria experience and gameplay.
+Deactivated if any special seed is active, and activated if no special seed is active.
+Not the Bees
+Enter a land oozing with syrupy honey, where the buzzing of wings and the threat of venomous stingers awaits around every turn!  (Wicker helmet not included)
+Drunk
+Crimson & Corruption? Together? Madness. This is the land of world generation gone wild, leading to a Terraria adventure like no other! Go home worldgen, you’re drunk!
+Celebration Mk 10
+10 years of Terraria! Join the party in this colorful world of whimsy – who knows, maybe the team left some gifts behind for you to open.
+The Constant
+Bringing the Don’t Starve Together adventure into Terraria, can you survive persistent hunger as you seek to save Terraria? Oh, and don’t forget to stay in the light!
+For the Worthy
+Are you Worthy? This is a world of no mercy. Forget what you know and sharpen your skills, lest you be weighed, measured, and found wanting...
+No Traps
+Whoa, Traps. Ya hate ‘em, right? I hate them myself! This world has definitely been stripped of any and all traps... we think. Maybe.
+Remix
+A land where up is down and down is up. Turn Terraria on its head in this inverted adventure. Will you be brave enough to explore The Up?
+Zenith
+For the Worthy wasn’t enough? Featuring aspects of every other world seed combined with some brand new surprises, this world is here to break you. Get fixed, boi!
+Automatically toggles all other special seeds (except Skyblock) when toggled.
+Skyblock
+Enter a realm floating in the sky. With little to start with, you must build up your world from humble beginnings.
+Secret Seeds
+(A list of all activated secret world seeds)
+Is only shown after discovering at least one
+secret world seed
+.
+See
+Secret world seeds
+for in-game description of all secret seeds.
+Format
+[
+edit
+]
+A World Seed consists of five numbers, separated by periods:
+[size].[difficulty].[evil biome].[special world seeds].[identifier]
+.
+World size
+(possible values:
+1
+through
+3
+)
+1
+Small
+2
+Medium
+3
+Large
+World difficulty
+(possible values:
+1
+through
+4
+)
+1
+Classic
+2
+Expert
+3
+Master
+4
+Journey
+Evil biome
+(possible values:
+1
+or
+2
+)
+1
+Corruption
+2
+Crimson
+Special world seeds
+(possible values:
+0
+through
+126
+,
+255
+through
+382
+, or
+511
+)
+1
+Drunk world
+2
+Not the Bees
+4
+For the Worthy
+8
+Celebration Mk 10
+16
+The Constant
+32
+Remix
+64
+No Traps
+128
+Zenith
+256
+Skyblock
+A world generated with no special world seeds has value 0. For worlds with multiple world seeds, the values for the enabled world seeds are added. For example, a Celebration Mk 10 world combined with a Remix world will be given the value 32 (Remix) + 8 (Celebration Mk 10) =
+40
+. The Zenith seed cannot be enabled without also enabling all other special world seeds (excluding Skyblock), therefore a Zenith world will always have value
+255
+(or
+511
+if Skyblock is also enabled).
+Identifier, i.e. the actual unique
+random seed
+(possible values:
+0000000000
+through
+2147483647
+)
+If any
+secret world seeds
+were used in generating the world, they are included in front of the identifier in plain text, separated by pipes (
+|
+)
+For example, a world with the seed
+3.1.2.73.night of the living dead|1399440699
+is a large world in Classic Mode with Crimson and its identifier is
+1399440699
+. The Drunk, Celebration Mk 10, and No Traps special world seeds are enabled, and the
+Night of the Living Dead
+secret world seed is enabled.
+Input
+[
+edit
+]
+The field for entering the World Seed is below the name field. In this example, an identifier of
+1718168399
+is entered.
+During
+world creation
+, the seed can be entered by the player in the "
+Seed:
+" field, with a maximum length of 40 characters.
+[
+1
+]
+The input will be used as the identifier part in the full seed. Leaving the field empty will randomize the identifier.
+Alternatively, the player can enter the full seed as four parts separated by periods. The game will automatically select the settings for world size, difficulty, and evil biome based on the first three parts and will leave the fourth part in the "
+Seed:
+" field as the identifier.
+[
+2
+]
+With the correct format, this effectively limits the length of the identifier part to 34 characters.
+If the format is correct but any of the first three parts contain inappropriate values, the respective settings will be unchanged. If the format is incorrect, the entire input will be used as the identifier. For example:
+Inputting
+1.4.1.123456
+sets the settings to small world, Journey Mode, Corruption and the identifier to
+123456
+.
+Inputting
+1.4.5.123456
+sets the settings to small world, Journey Mode and the identifier to
+123456
+, while not changing the currently selected evil biome.
+Inputting
+1.4.1.
+sets the settings to small world, Journey Mode, Corruption and leaves the identifier empty.
+Inputting
+1.4.1.1.23456
+sets the identifier to
+1.4.1.1.23456
+and does not change any settings.
+The identifier entered by the player (using whichever method) may contain characters other than just numbers, such as letters or symbols. In this case, the identifier is internally converted to a number using the
+CRC-32 algorithm
+.
+[
+3
+]
+Otherwise, if the identifier is a number already, it is used as-is. For example, the identifier
+terraria1234
+is converted to
+122398367
+. Both identifiers are equivalent, thus they result in identical worlds being created – provided the rest of the parameters (world size and evil biome) are identical.
+Worlds created prior to 1.3.4
+[
+edit
+]
+Worlds generated prior to
+1.3.4
+do not have a viewable seed. While they were generated with a random seed, that information was only used during world creation, and was not stored in the world file.
+Worlds generated in 1.3.4 or later always have a World Seed. In 1.3.4, an
+experimental feature setting
+was added on the
+Desktop version
+to allow players to see, copy, and input the World Seed.
+Since
+1.4.0.1
+, World Seeds can always be viewed, copied, and entered, regardless of the experimental feature setting.
+Trivia
+[
+edit
+]
+Chat tags in the World Seed. The identifier in this example is
+[c/FF0000:Red] [i:1] [g:2]
+.
+The same world from above, in the world selection menu.
+Chat tags
+can be properly displayed when entered into the World Seed.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.4
+: Unlocked
+secret world seeds
+can now be toggled on and off via a new menu, accessed through the "
+Secret Seeds
+" button.
+Desktop 1.4.5.0
+:
+Added secret world seeds.
+Reworked the mechanics of special world seeds, so that the player can enable multiple special world seeds together and generate identical worlds with special seeds active.
+Added the Seed Menu, where the player can select special world seeds.
+Desktop 1.4.2
+: Fixed an issue where seeds would not always generate identical worlds.
+Desktop 1.4.0.3
+: Copy Seed feature is no longer experimental.
+Desktop 1.4.0.1
+:
+Officially implemented in the game.
+Added
+special world seeds
+.
+Made the world seed also contain the info on the initial settings of a world.
+Fixed an issue where different operating systems would see slightly different world seed results.
+Desktop 1.3.5
+: Fixed an issue where auto-creating a world from the server caused it to always use the same seed.
+Desktop 1.3.4
+: Introduced as an experimental feature.
+Console version
+Console 1.4.0.5.4.1
+: Introduced with changes from Desktop 1.3.5 to Desktop 1.4.0.3.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced with changes from Desktop 1.3.5 to Desktop 1.4.0.3.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced with changes from Desktop 1.3.5 to Desktop 1.4.0.3.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Click_SetSeed()
+in
+Terraria.GameContent.UI.States.UIWorldCreation.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ProcessSeed()
+in
+Terraria.GameContent.UI.States.UIWorldCreation.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SetSeed()
+in
+Terraria.IO.WorldFileData.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Minor differences may still be present due to randomizations that are not based on the seed.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

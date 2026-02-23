@@ -1,0 +1,779 @@
+Rampart of Deities
+Statistics
+Type
+Shield
+–
+Accessory
+Defense
+8
+Tooltip
+Grants immunity to knockback
+Releases a blast of homing star-bees, increases movement speed, and drenches you in
+Honey
+after taking damage
+Increases the length of invincibility, with it increasing even more when at low health or taking high damage attacks
+Reduces damage taken by 25% when below 50% life
+Absorbs 25% of damage done to players on your team when you are above 25% life
+Shift-
+Right Click
+this item in your inventory to toggle
+Panic Necklace's effect
+Grants
+Buff
+Ice Barrier
+Buff duration
+Infinite (while under 50% life)
+Buff tooltip
+Damage taken is reduced by 15%
+Grants
+Buff
+Paladin's Shield
+Buff duration
+Infinite (while conditions are met, and only to other players)
+Buff tooltip
+25% of damage taken will be redirected to another player
+Rarity
+Sell
+48
+Research
+1 required
+Projectile created
+Star
+Sounds
+Star
+The
+Rampart of Deities
+is a craftable post-
+Moon Lord
+shield
+accessory
+and the direct upgrade to the
+Frozen Shield
+and
+Deific Amulet
+. It grants the following effects while equipped:
++8 defense
++40
+immunity frames
+(~0.67 seconds)
+Additional immunity frames depending on player health; +10 at 100% HP to +40 at 25% or less HP
+12 white stars fall around the player when hit, each dealing 130 /
+260
+/
+390
+typeless damage
+If the player gets hit, they gain increased movement speed and the
+Honey
+buff.
+Immunity to
+knockback
+While the player is below 50% life, they are granted the
+Ice Barrier
+buff, which provides +25%
+damage reduction
+While the player is above 25% life, nearby teammates are granted the
+Paladin's Shield
+buff
+, causing 25% of damage inflicted onto them to be redirected onto the player instead
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Notes
+3
+Trivia
+4
+History
+Crafting
+[
+edit
+]
+For a full crafting tree, see
+here
+.
+Recipe
+[
+edit
+]
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Frozen Shield
+1
+Deific Amulet
+1
+Auric Bar
+5
+Ascendant Spirit Essence
+4
+Result
+Rampart of Deities
+1
+Notes
+[
+edit
+]
+Using the
+Hive Pack
+can increase the pierce of the homing star-bees.
+The immunity frame bonus does not stack with the other accessories in its line.
+Because it is a shield-type item with an equipped visual, it can be used with the
+Brand of the Inferno
+.
+If the player activates all of this accessory's i-frame granting effects at their maximum, by taking over 200 damage in one hit when under 25% health, they will be granted a total of 150 i-frames (80 + 40 + 30), which is 2.5 seconds.
+This is exactly equal to the i-frame cap in
+Revengeance Mode
+.
+Trivia
+[
+edit
+]
+A
+rampart
+is a defensive wall either created by excavated earth, masonry, or a combination of the two.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed defense boost from 12 to 8, but buffed damage reduction boost when below 50% health from 15% to 25%.
+Buffed star base damage from 130 to 130 /
+260
+/
+390
+. Best-class scaling damage now excludes damage from rogue stealth when determining the best class.
+Increased number of stars spawned from 3 to 12. Stars now have 1 extra update and can home in on enemies, and wearing Hive Pack increases the pierce of stars. Stars no longer trigger from non-enemy damage sources such as spikes or lava.
+Now grants Sweetheart Necklace's increased movement speed and Honey buff after taking damage; the movement buff can be toggled by right-clicking the item in the inventory while holding Shift.
+2.0.4.003
+: Nerfed defense boost from 18 to 12.
+2.0.4.001
+:
+No longer grants 1 life regeneration or Philosopher's Stone's reduced healing potion cooldown.
+Now gives a scaling immunity frame boost based on missing health after damage is taken, up to 40 extra immunity frames when below 25% health.
+Taking over 200 damage now grants an additional 30 extra immunity frames.
+Increased sell price from
+30
+to
+48
+.
+2.0.3.003
+:
+Now uses 5 Auric Bars in its recipe instead of 10 Divine Geodes and 10 Cosmilite Bars.
+Now uses the
+rarity instead of
+.
+2.0.2.001
+: No longer uses 5 Galactica Singularities in its recipe.
+2.0.0.001
+: Now uses Frozen Shield in its recipe instead of Frigid Bulwark.
+1.5.1.001
+:
+Buffed defense boost from 12 to 18.
+Now increases life regeneration by 1.
+1.5.0.001
+:
+Now has an equipped sprite.
+No longer inherits the effects of Shark Tooth Necklace, Jellyfish Necklace, or Panic Necklace.
+Now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Resprited. Previous sprite was
+1.4.5.002
+:
+Changed tooltip from:
+"Taking damage makes you move very fast for a short time"
+"Increases armor penetration by 20 and immune time after being struck"
+"Provides light underwater and provides a small amount of light in the abyss"
+"Causes stars to fall when damaged"
+"Absorbs 25% of damage done to players on your team"
+"Only active above 25% life"
+"Grants immunity to knockback and reduces the cooldown of healing potions"
+"Puts a shell around the owner when below 50% life that reduces damage"
+"The shell becomes more powerful when below 15% life and reduces damage even further"
+to:
+"Taking damage grants boosted movement speed for a short time"
+"Causes stars to fall and gives increased immune time when damaged"
+"Increases armor penetration by 20 and reduces the cooldown of healing potions"
+"Provides light underwater and provides a small amount of light in the abyss"
+"Absorbs 25% of damage done to players on your team"
+"This effect is only active above 25% life"
+"Grants immunity to knockback"
+"Puts a shell around the owner when below 50% life that reduces damage"
+"The shell becomes more powerful when below 15% life and reduces damage even further"
+"Provides heat and cold protection in Death Mode"
+1.4.3.002
+: Now has a tooltip stating it provides heat and cold immunity in Death Mode.
+1.4.2.106
+: Now inherits Jellyfish Necklace's abilities.
+1.4.2.105
+: Nerfed armor penetration boost from 50 to 20.
+1.4.2.102
+: Now inherits the Charm of Myths effect instead of Celestial Cuffs.
+1.4.0.001
+: First damage reduction boost now activates when below 50% health instead of 30%.
+1.3.2.001
+: Now uses 10 Divine Geodes in its recipe.
+1.2.0.001
+:
+Defense boost now activates when below 33% health instead of 50%.
+Extra defense boost now activates when below 10% health instead of 15%.
+Nerfed base defense from 15 to 12.
+1.1.7.971
+:
+Now requires a Draedon's Forge to craft instead of an Ancient Manipulator.
+Decreased immunity frame boost.
+1.1.7.961
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

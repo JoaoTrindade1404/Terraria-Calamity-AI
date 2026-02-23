@@ -1,0 +1,976 @@
+Teleporter
+Statistics
+Type
+Furniture
+Mechanism
+Placeable
+✔️
+(3 wide × 1 high)
+Use time
+15
+(Very fast)
+Tooltip
+Transports creatures to a connected teleporter when signalled
+Rarity
+00*
+Buy
+2
+GC
+50
+SC
+Sell
+50
+SC
+Research
+1 required
+Sounds
+Teleport
+Internal
+Item ID
+:
+1263
+Internal
+Tile ID
+:
+235
+A Teleporter in action.
+The
+Teleporter
+is a travel
+mechanism
+purchased from the
+(Desktop, Console and Mobile versions)
+Mechanic
+/
+(Old-gen console and 3DS versions)
+Steampunker
+for
+2
+GC
+50
+SC
+. When two Teleporters are
+wired
+together with a triggering mechanism, they can exchange players,
+NPCs
+, and most
+enemies
+between them. Teleporting is always instantaneous, has no load time or cooldown, no
+Mana
+or
+coin
+cost, and no limit on distance.
+Unlike most
+furniture
+, Teleporters are
+foreground objects
+. They consist of three inseparable
+blocks
+which, like all block types, can individually be shaped with a
+hammer
+or
+actuated
+.
+Contents
+1
+Usage
+1.1
+Limitations
+2
+Notes
+3
+Algorithms determining destination Teleporter
+3.1
+Present
+3.2
+Prior to 1.2.3
+4
+Tips
+5
+Trivia
+6
+Gallery
+6.1
+Relative location
+7
+See also
+8
+History
+Usage
+[
+edit
+]
+The two Teleporters to be transported between must be placed on a surface of solid blocks or
+platforms
+and connected by Wire, along with a trigger mechanism, such as a
+Switch
+or
+Pressure Plate
+. When the trigger is activated, all players, all NPCs, and most enemies touching the 3×3-tile area above it are instantly transported to the other Teleporter. A character standing a maximum of three tile heights above the Teleporter can still be transported, and burying a Teleporter two tiles deep can still transport players walking on the surface. Similarly, placing an actuated, hammered to half-tile height Teleporter on platforms and standing one tile below the platforms will also transport the player. Entities retain their location relative to the Teleporter within the 3×3 area when teleporting. For instance, players using a Teleporter two tiles above its surface will arrive two tiles above the surface of the destination Teleporter. See the
+gallery below
+for example images.
+Teleporting is always two-way: when a connection is activated, both ends will
+exchange
+all players, NPCs, and enemies that are at least partially occupying any square of the 3×3-tile rectangle. Players should keep this in mind when constructing Teleporter paths, as enemies could unintentionally be brought into a base, for example.
+Limitations
+[
+edit
+]
+On the
+Desktop version
+,
+Console version
+, and
+Mobile version
+, there is no limit on wire lengths or distance between Teleporters.
+On the
+Old-gen console version
+and
+Nintendo
+3DS
+version
+, the distance that entities can be teleported is limited.
+Verify
+Similarly, wires connecting two Teleporters can only transmit a signal up to 2,000 tiles away.
+Teleporters will not transport
+worm enemies
+,
+bosses
+, other enemies that travel through blocks,
+critters
+,
+liquids
+, dropped items, projectiles (which includes
+pets
+and light pets as well as
+Boulders
+and
+Rolling Cacti
+(Desktop, Console and Mobile versions)
+), any enemy from the
+Old One's Army
+(Desktop, Console and Mobile versions)
+event
+, or placed
+furniture
+.
+A Teleporter will not work if it is placed in front of
+unsafe
+Lihzahrd Brick Walls
+and
+Plantera
+has not yet been defeated.
+Teleporters will not teleport players if activated via a
+Logic Sensor (Player Above)
+.
+Notes
+[
+edit
+]
+An eight-pass Teleporter array with four Teleporters connected by four different colored wires at the ends of the middle Teleporter.
+A single Teleporter can be wired to multiple destinations. With access to only a single wire color, each end of a Teleporter pad can be wired to one destination each, for a total of two possible destinations (each must have its own triggering mechanism). Using all four wire colors, each end of the Teleporter can be wired to four destinations each, for a total of eight possible destinations (two red, two blue, two green, and
+(Desktop, Console and Mobile versions)
+two yellow).
+On the
+Old-gen console version
+and
+Nintendo
+3DS
+version
+, which only have three wire colors, each end of the Teleporter can be wired to three destinations each, for a total of six possible destinations (two red, two blue, and two green).
+With more than one Teleporter, the number of possible destinations from one spot becomes even larger. Seven Teleporters, for example, can facilitate a total of 36 different destinations. See the
+gallery below
+for example setups.
+The three blocks composing the Teleporter can be shaped using a
+hammer
+. This does not affect the Teleporter's function, except that the 3×3 area to be teleported and the position of the teleported entity are both relative to the Teleporter's surface, i.e. if the Teleporter is flattened to half blocks, they will both move down half a block (if the three blocks are different shapes, the height is determined by the first block encountered in the
+algorithm described below
+). Note that pressure plates can only be placed on full blocks.
+Other blocks or furniture can be placed on Teleporters. These will not be teleported, nor will they "block" teleportation of entities above them, as long as the entities are still within the 3×3 area of effect.
+Due to the length of the wire, only the Teleporters on the left and in the center will be activated. The one on the right will always be inactive.
+If three or more Teleporters are connected with the same colored wire, a player (or NPC or enemy) will be teleported to whichever is farthest. This distance is measured in the most direct wire distance, not physical distance (a wire looping around takes more space than a direct straight connection). This distance is also measured from the triggering mechanism (Switch, Pressure Plate, etc.), not the entity being teleported. With multiple triggers, certain Teleporter combinations may thus result in failure to teleport.
+(Desktop, Console and Mobile versions)
+Teleporting releases all
+hooks
+.
+Unlike most forms of player movement, Teleporters are
+server
+-sided. This means that they are not instantaneous in
+Multiplayer
+worlds.
+Algorithms determining destination Teleporter
+[
+edit
+]
+When a wire network (single color) with more than two Teleporters is activated, an algorithm determines which pair will activate. This algorithm was rather naive prior to the
+1.2.3
+update and was improved afterward. Both versions are described below.
+Both algorithms are
+deterministic
+(i.e., their result can be predicted ahead of time), so a fixed wiring layout will always activate the same Teleporters. Therefore, the wiring layout can be designed to target the desired Teleporter.
+Present
+[
+edit
+]
+Starting from the tile of the trigger mechanism (e.g. Switch or Pressure Plate), the length of the wire to each Teleporter is measured (using a variant of
+Dijkstra's algorithm
+).
+The Teleporter closest to the source (in terms of total wiring route length) and the Teleporter farthest away are each activated. All other Teleporters remain inactive, even if a player is standing there.
+When the wiring lengths are exactly the same, the direction of the wiring connection is considered (closest to furthest; first to last): down, up, right, left.
+This allows selection of different destination pads on the same wire, by using different activations sources that each have different furthest pads. (Requires careful attention to wire lengths.)
+Prior to 1.2.3
+[
+edit
+]
+Starting from the tile of the trigger mechanism, the network is explored one tile at a time; moving to an adjacent unexplored wire if one is available,
+backtracking
+otherwise (in other words, performing a
+depth-first search
+).
+When there is a choice of adjacent wires to explore, the first one to explore is the tile to the left, then right, then up, then down.
+The order in which the Teleporters on the network are first encountered is kept track of (in other words, they are ordered by preorder).
+The first and last Teleporter in this order are activated. All other Teleporters remain inactive.
+Tips
+[
+edit
+]
+A
+Pressure Plate
+can be placed directly on top of a Teleporter as the triggering mechanism, along with a short Wire connection, to allow activation by simply walking onto it.
+To avoid the Teleporter simultaneously activating
+Traps
+while underground, one can use a wire color different from red (since all traps out of the
+Jungle Temple
+exclusively use red colored wire) to connect Teleporters.
+If a Pressure Plate is placed to the left or right of the center and then alternated on the connecting Teleporter, the player can walk back and forth between locations without instantly triggering the destination plate.
+Teleporters will work if the player is riding a
+Minecart
+, allowing discontinuous track systems to be connected easily (e.g. to bypass an obstacle). The above two points still apply, though with
+Pressure Plate Tracks
+.
+Teleporters can be used to create entrances into sealed bases. If Pressure Plates are used, those that can only be activated by players (gray, brown, blue) should be used, to ensure that
+enemies
+cannot inadvertently activate them and teleport inside.
+Teleporters with Pressure Plate triggers can be useful in
+boss
+arenas
+, as they enable instantaneous dodging by moving to a remote location. A player can jump between them continuously while firing
+ranged
+or
+magic weapons
+.
+(Desktop, Console and Mobile versions)
+Teleporting at
+night
+to a destination at least one screen away will cause
+NPCs
+that have not moved into their assigned housing to instantly do so.
+Teleporters can be used to place furniture mid-air that usually require a surface under them. Stack two Teleporters, place the furniture on the upper Teleporter, and then break the lower Teleporter. The lower Teleporter breaking will deconstruct the upper Teleporter, but the furniture on top will not deconstruct. This can be handy for creative aesthetic building, such as placing things atop the column statue. Note that placing any block next to the "floating" furniture will break it.
+(Desktop, Console and Mobile versions)
+The same "floating" effect can be achieved legitimately by using
+Echo Blocks
+, which are bought from the
+Cyborg
+when he is in a
+Graveyard
+,
+Echo Platforms
+, crafted with Echo Blocks, and
+Echo Coating
+, which is bought from the
+Painter
+when he is in a Graveyard.
+Trivia
+[
+edit
+]
+The
+sound effect
+when activating a Teleporter is shared with the
+Magic Mirrors
+.
+Gallery
+[
+edit
+]
+Two-minute video guide to creating a basic four-destination Teleporter system using
+Logic Gates
+(Desktop, Console and Mobile versions)
+.
+Basic four-destination Teleporter system from the video.
+Transfer to 28 different locations via 6 Teleporters.
+Transfer to 28 different locations via 5 Teleporters. One is unused.
+Transfer to 36 different locations via 7 Teleporters. Three are unused. The two Teleporters at the top are hammered to half-height.
+Relative location
+[
+edit
+]
+The following images demonstrate the "relative-location-retaining" property of Teleporters described
+above
+.
+See also
+[
+edit
+]
+Guide:Teleporter network
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Stack limit increased from 99 to 9999.
+No longer produces flickering light.
+Now sold by the
+Mechanic
+instead of the
+Steampunker
+.
+Desktop 1.3.1
+: Sprite updated. Old sprite was
+Desktop 1.3.0.1
+: Teleporting to a location on the same screen now pans the screen view smoothly from one to the other, instead of flashing the new location instantly. Teleporters used farther apart retain the flash-
+Magic Mirror
+-like effect.
+Desktop 1.2.3
+:
+Distance limit between Teleporters removed.
+Using a Teleporter tile releases all
+grapples
+.
+Fixed a crash when the player destroys a Teleporter with a chest on top.
+Desktop 1.2.1.2
+: The player can no longer teleport into the Jungle Temple before defeating
+Plantera
+.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+View or edit this template
+Wiring
+Tools
+Wire
+Wrenches
+Wire Cutter
+Multicolor Wrench
+(Desktop, Console and Mobile versions)
+The Grand Design
+(Desktop, Console and Mobile versions)
+Actuation Rod
+(Desktop, Console and Mobile versions)
+Accessories
+Mechanical Lens
+(Desktop, Console and Mobile versions)
+Presserator
+(Desktop, Console and Mobile versions)
+Triggers
+Lever
+Switch
+Pressure Plates
+Pressure Plate Track
+Timers
+Detonator
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Dead Man's Chest
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Logic Sensors
+(Desktop, Console and Mobile versions)
+Golf Cup
+(Desktop, Console and Mobile versions)
+Devices
+Active/Inactive Stone Block
+Actuator
+Announcement Box
+(Desktop, Console and Mobile versions)
+Doors
+Trap Door
+(Desktop, Console and Mobile versions)
+Tall Gate
+(Desktop, Console and Mobile versions)
+Pumps
+Grate
+(Desktop, Console and Mobile versions)
+Teleporter
+Functional Statues
+Light sources
+Gemspark Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large Volcano
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Logic Gates
+(Desktop, Console and Mobile versions)
+Logic Gate Lamps
+(Desktop, Console and Mobile versions)
+Traps
+Dart
+Venom Dart
+(Desktop, Console and Mobile versions)
+Super Dart
+Spear
+Spiky Ball
+Flame
+Explosives
+Geyser
+(Desktop, Console and Mobile versions)
+Land Mine
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

@@ -1,0 +1,2004 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Angler
+.
+Angler
+Map icon
+Dialogue portrait
+Classic
+Expert
+Master
+Statistics
+Type
+NPC
+Environment
+Ocean
+Valid house
+AI Type
+Passive AI
+Damage
+10
+15
+17
+(
+Frost Daggerfish
+)
+[
+1
+]
+Max Life
+250
+Defense
+15
+KB
+Resist
+50%
+Projectile created
+Projectile created
+Projectile created
+Frost Daggerfish
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+369
+Internal
+Projectile ID
+:
+520
+Sleeping Angler
+Statistics
+Type
+NPC
+Environment
+Ocean
+AI Type
+No AI
+Max Life
+250
+Defense
+15
+KB
+Resist
+50%
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+376
+“
+Psst! I might have a job for you. Don't think you can say no, either!
+—
+The
+Angler
+Not to be confused with
+Angler Fish
+.
+The
+Angler
+is a unique
+NPC
+concerned exclusively with
+fishing
+. He does not sell anything, but rather assigns
+quests
+to players. Quest objectives generally involve catching him
+rare fish
+from particular
+biomes
+or
+layers
+, for which he offers various rewards. He will move in once the following criteria have been met:
+There is an available vacant
+house
+.
+He has been rescued as the
+Sleeping Angler
+, who can be encountered randomly in the
+Ocean
+biome on
+Sand Blocks
+or on the surface of the
+water
+. Interacting with him in this state with
+⚷
+Open / Activate
+will wake him. If the Sleeping Angler is killed, he will still be able to respawn afterwards; if the Angler NPC is killed, he will move in again after some time as long as there is a vacant
+house
+.
+The Angler will defend himself against nearby
+enemies
+by throwing
+Frost Daggerfish
+. He deals 10 /
+15
+/
+17
+damage at the start of the game, and gains
+various stat boosts
+as the player progresses.
+[
+1
+]
+The Sleeping Angler is one of the few entities that can be detected by the
+Lifeform Analyzer
+(Desktop, Console and Mobile versions)
+or its upgrades.
+Contents
+1
+Initiating a quest
+2
+Quest list
+3
+Quest rewards
+3.1
+Reward lists
+3.1.1
+Main rewards
+3.1.2
+Furniture rewards
+3.1.3
+Bait reward
+4
+Living preferences
+5
+Shimmered form
+6
+Notes
+7
+Achievements
+8
+Tips
+9
+Names
+10
+Quotes
+10.1
+Interaction quotes
+10.2
+Happiness quotes
+11
+Trivia
+12
+History
+13
+References
+Initiating a quest
+[
+edit
+]
+The day's quest is determined at 4:30 AM each day, regardless of whether or not the Angler has been spoken to.
+In order to find out where to find the quest fish, the player needs to speak to the Angler and select his "
+Quest
+" option.
+The location of a given quest fish is stated directly underneath the Angler's quote.
+Note that this step is not strictly required, and the quest fish can be caught without talking to the Angler, but the chance of choosing the right location is low.
+The player will need a
+fishing pole
+,
+bait
+, and a sizeable amount of
+liquid
+(see
+fishing
+) to catch the quest fish.
+The item will only be catchable while its quest is in effect (from 4:30 AM of that day until 4:30 AM of the next day, and before the player's daily catch has been turned in).
+The quest fish can only be caught if it is not already in the player's
+inventory
+. It can be caught multiple times if it is placed in the player's trash slot, in a container, or on the ground.
+Speaking to the Angler with the quest fish will remove it from the player's inventory and reward them with items.
+Quest list
+[
+edit
+]
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Quest rewards
+[
+edit
+]
+After a quest has been completed, the Angler will reward the player with one item, a number of
+coins
+, and possibly some
+bait
+.
+Rarity reduction:
+The chance of a functional item being given depends on two factors. Each possible item has a base rarity, ranging from 1/30 for Fish Finder components to 1/250 for Golden Fishing Rod. The denominator of this base rarity is multiplied by a "rarity reduction" number. The rarity reduction starts at 1 and changes based on how many quests have been completed and the current happiness of the Angler. After happiness and completed quests are taken into account the rarity reduction is multiplied by an additional 0.9. This makes the chances of functional, non-
+potion
+items gradually increase from their base rates (shown below) with the number of quests completed: they become more likely (and others less likely) as more quests are completed.
+With less than 51 quests completed, the rarity reduction starts at 1 and is reduced by 0.01 for every quest completed.
+With less than 101 quests completed, the rarity reduction starts at 0.5 and is reduced by 0.005 for every completed quest past 50.
+With less than 150 quests completed, the rarity reduction starts at 0.25 and is reduced by 0.002 for every completed quest past 100.
+With over 150 quests completed the rarity reduction is fixed at 0.15.
+After accounting for the number of completed quests the rarity reduction is further multiplied by a fixed 0.9 and a multiplier based on happiness. See
+#References
+for the happiness formula used.
+As an example, Golden Fishing Rod as a random reward is available at 75 completed quests, with a base rarity of 1 in 250. With 75 completed quests the rarity reduction before happiness is taken into account is 0.375, meaning the actual chance is 1 in (250 * 0.375, rounded down to the next integer) or
+1/93 (1.08%)
+, much higher than the original
+1/250 (0.4%)
+.
+Coin quantity:
+The number of coins awarded increases with the number of quests completed, and is rounded down to the nearest Gold Coin (or Silver Coin, if less than
+1
+GC
+), up to a maximum of
+10
+GC
+. The average coin reward is approximately
+70
+SC
+, plus
+1
+SC
+50
+CC
+per completed quest, before rounding. These values are doubled in
+Expert Mode
+. Additionally, these values are doubled in Hardmode, although still capped at
+10
+GC
+.
+Bait chances:
+The Angler may additionally reward the player with an amount of bait, with chances scaling from
+50.51%
+on the first completed quest to 100% by the 50th quest. The average quality and amount of bait given similarly increases with the number of completed quests, up to a maximum of 7
+Master Baits
+.
+Notes:
+The Angler's
+happiness
+affects his rewards: At 100% (neutral) happiness, the rates of rewards (affecting the chance of items
+and
+the chance and type of bait) are actually
+increased
+to 111.11% of their base values. The reward rates vary based on happiness within the range of 88.89% (at maximum unhappiness, 150% price multiplier) to 126.98% (at maximum happiness, 75% price multiplier).
+[
+2
+]
+His rewards will not include duplicates of the info accessories or of the fishing utility accessories already in the player's inventory or
+portable storage
+items, unless the player already has all of the respective set, or has one of those set's combined forms. The specific items which meet these requirements are noted in the table below.
+If a player is interested in obtaining duplicates of these restricted accessories, moving owned accessories out of the inventory or portable storage before collecting a reward from the Angler will suffice. Viable options include placing accessories into an external storage which is
+not
+player-specific (e.g. an ordinary
+Chest
+), or throwing accessories onto the ground. Doing so after obtaining all accessories will be more efficient, as this enables the player to freely choose what accessories can be awarded.
+Reward lists
+[
+edit
+]
+Only one of the following special rewards may be obtained. The chances listed are affected by the number of quests completed and the Angler's happiness. Chances are rolled in the order given by the list below, starting from the top. This means rewards near the bottom have a slightly lowered chance of being obtained than what is listed. These chances are not affected by
+luck
+.
+Main rewards
+[
+edit
+]
+Fixed
+Item
+Notes
+Fuzzy Carrot
+Guaranteed on the 5th quest.
+Angler Hat
+Guaranteed on the 10th quest.
+Angler Vest
+Guaranteed on the 15th quest.
+Angler Pants
+Guaranteed on the 20th quest.
+Bottomless Water Bucket
+Guaranteed on the 25th quest.
+Also available on other quests; see next table.
+Golden Fishing Rod
+Guaranteed on the 30th quest.
+Also available on other quests; see next table.
+Random
+Item
+Base rarity
+Notes
+Honey Absorbant Sponge
+1/4 (25%)
+Pre-Hardmode
+1/2 (50%)
+Hardmode
+If the quest fish was
+Bumblebee Tuna
+.
+Chances not affected by the number of quests and Angler's happiness.
+Bottomless Honey Bucket
+1/4 (25%)
+Pre-Hardmode
+1/2 (50%)
+Hardmode
+If the quest fish was
+Bumblebee Tuna
+.
+Chances not affected by the number of quests and Angler's happiness.
+Golden Fishing Rod
+1/250 (0.4%)
+Available after the 75th quest.
+Also guaranteed on the 30th quest.
+Hotline Fishing Hook
+1/100 (1%)
+Hardmode
+only.
+Available after the 25th quest.
+Fin Wings
+1/70 (1.43%)
+Hardmode only.
+Available after the 10th quest.
+Bottomless Water Bucket
+1/70 (1.43%)
+Available after the 10th quest.
+Also guaranteed on the 25th quest.
+Super Absorbant Sponge
+1/70 (1.43%)
+Available after the 10th quest.
+Golden Bug Net
+1/80 (1.25%)
+Fish Hook
+1/60 (1.67%)
+Minecarp
+1/60 (1.67%)
+Mermaid set
+1/80 (1.25%)
+All 3 pieces rewarded at once.
+Fish Costume set
+1/80 (1.25%)
+All 3 pieces rewarded at once.
+High Test Fishing Line
+1/40 (2.5%)
+[
+rw 1
+]
+Only if no duplicates in possessions,
+[
+rw 2
+]
+this includes craftable items which contain this item in its
+crafting tree
+.
+Angler Earring
+1/40 (2.5%)
+[
+rw 1
+]
+Only if no duplicates in possessions,
+[
+rw 2
+]
+this includes craftable items which contain this item in its crafting tree.
+Tackle Box
+1/40 (2.5%)
+[
+rw 1
+]
+Only if no duplicates in possessions,
+[
+rw 2
+]
+this includes craftable items which contain this item in its crafting tree.
+Fisherman's Pocket Guide
+1/30 (3.33%)
+[
+rw 1
+]
+Only if no duplicates in possessions,
+[
+rw 2
+]
+this includes craftable items which contain this item in its crafting tree.
+Weather Radio
+1/30 (3.33%)
+[
+rw 1
+]
+Only if no duplicates in possessions,
+[
+rw 2
+]
+this includes craftable items which contain this item in its crafting tree.
+Sextant
+1/30 (3.33%)
+[
+rw 1
+]
+Only if no duplicates in possessions,
+[
+rw 2
+]
+this includes craftable items which contain this item in its crafting tree.
+Fishing Bobber
+1/25 (4%)
+[
+rw 1
+]
+Only if no duplicates in possessions,
+[
+rw 2
+]
+this includes craftable items which contain this item in its crafting tree.
+Fishing Potion
+(2–5)
+1/3 (33.33%)
+If no other drop was given.
+Sonar Potion
+(2–5)
+1/3 (33.33%)
+If no other drop was given.
+Crate Potion
+(2–5)
+1/3 (33.33%)
+If no other drop was given.
+↑
+1.0
+1.1
+1.2
+1.3
+1.4
+1.5
+1.6
+The game combines the chance of all 7 accessories into one single roll, if that roll succeeds, the game checks which accessories the player is missing and selects one with equal probability to the one rolled. This chance is likely made to ensure the overall probability of getting accessories does not decrease when the player possesses some of them. Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GetAnglerReward_MainReward()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+2.0
+2.1
+2.2
+2.3
+2.4
+2.5
+2.6
+Possessions include inventory and equipped accessories (in all three
+loadouts
+), along with the 4 types of
+portable storage
+. Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DropAnglerAccByMissing()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+Furniture rewards
+[
+edit
+]
+The player is also sometimes rewarded with a random piece of furniture from the list below, similarly to the main pool. The furniture is guaranteed after having completed at least 100 quests (100th quest included).
+Life Preserver
+Ship's Wheel
+Compass Rose
+Wall Anchor
+Pillagin' Me Pixels
+Treasure Map
+Goldfish Trophy
+Bunnyfish Trophy
+Swordfish Trophy
+Sharkteeth Trophy
+Ship in a Bottle
+Seaweed Planter
+Not So Lost In Paradise
+Crustography
+What Lurks Below
+Fangs
+Couch Gag
+Silent Fish
+The Duke
+Bait reward
+[
+edit
+]
+If bait is being rewarded, the chances of getting which type are in the order listed below. The chances listed are affected by the number of quests completed and the Angler's happiness. As noted above, the chance of obtaining any bait at all ranges from 50% to 100% (at base happiness).
+Item
+Base chance
+Master Bait
+1/15 (6.67%)
+Journeyman Bait
+1/5 (20%)
+Apprentice Bait
+Default
+The amount of bait obtained is determined randomly, with a minimum of 1 and maximum of 7 and with the average amount depending on to the number of quests completed. Six independent rolls are performed, with chances N-in-25, N-in-50, N-in-100, N-in-150, N-in-200, and N-in-250 (where N is the number of quests completed
+plus one
+), and those rolls which succeed increase the amount of bait by 1 each. Thus, the amount will usually vary randomly between 1 and 7 bait, until maxing out at the 249th quest.
+[
+3
+]
+A few examples of average bait amounts for different quest completion totals are as follows:
+# of quests completed
+Average bait amount
+1
+1.17 bait
+25
+3.19 bait
+50
+4.31 bait
+100
+5.58 bait
+150
+6.36 bait
+200
+6.80 bait
+249+
+7 bait (always)
+Living preferences
+[
+edit
+]
+Biome
+Neighbor
+Loves
+n/a
+n/a
+Likes
+Ocean
+Princess
+Party Girl
+Demolitionist
+Tax Collector
+Dislikes
+Desert
+n/a
+Hates
+n/a
+Tavernkeep
+For more information, see
+NPC happiness
+.
+Shimmered form
+[
+edit
+]
+Shimmered Angler
+Map icon
+Portrait
+When submerged in
+Shimmer
+, the Angler will transform into his Shimmered form. This has no impact on gameplay or dialogue and is only a visual change. He can be returned to his classic look by submerging him in Shimmer again.
+Notes
+[
+edit
+]
+The Angler is one of the few town NPCs that can be obtained regardless of the current stage of game progression (the others being the
+Guide
+,
+Stylist
+, and
+Golfer
+).
+The Sleeping Angler spawns randomly, like the other bound NPCs. It is not guaranteed that he will initially spawn on either shore. The player may need to wait a while at a shore before he appears.
+The Sleeping Angler is able to float on both
+water
+and
+honey
+.
+If a quest is not completed before the next day begins (4:30 AM the following day), a new quest begins, whether or not the Angler is spoken to.
+It is possible to catch quest fish before the Angler has spawned in a world. However, most quest fish require fishing in a specific environment, making this an unlikely catch.
+The Angler will never assign quests that require the player to catch fish from the
+Crimson
+in a
+Corruption
+world, or from the Corruption in a Crimson world.
+No quest fish will be caught if the day's quest catch already exists in the player's
+inventory
+. It is possible to catch more than one quest fish in a day if the player drops previously-caught quest fish on the ground, or stores them in a
+Chest
+or other
+storage item
+. For this case, a fish in the player's "trash slot" does not count, so putting the first one there allows picking up a second quest fish. Holding the item in the air with a cursor does not count as holding. Quest fish are stackable, meaning if the player keeps adding the newest quest fish caught to a stack in the trash slot, there is no maximum number of quest fish in a player's
+inventory
+.
+If the Angler is killed after being saved, and there is no suitable
+house
+for him to live in, he will settle in as soon as one becomes free, like any other NPC.
+The number of completed quests is tied to the character, rather than the world. The minimum number required for a particular reward can be accrued by completing quests in multiple worlds. The number of completed quests for the purposes of
+achievements
+is instead a running total for all characters in all worlds, so multiple characters can contribute to earning achievements.
+The current fishing quest for a world's in-game day is tied to the name of the characters. It is, for example, impossible to have two characters with the same name claim rewards in the same world.
+The Angler provides all three components of the
+Fish Finder
+, which is one of the sub-assemblies of the
+Cell Phone
+. Three more of his gifts can be combined into the
+Angler Tackle Bag
+, which is required to craft the
+Lavaproof Tackle Bag
+.
+Achievements
+[
+edit
+]
+Servant-in-Training
+•
+“Complete your 1st quest for the angler.”
+Complete 1
+Angler
+quest.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Good Little Slave
+•
+“Complete your 10th quest for the angler.”
+Complete 10
+Angler
+quests.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Trout Monkey
+•
+“Complete your 25th quest for the angler.”
+Complete 25
+Angler
+quests.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Fast and Fishious
+•
+“Complete your 50th quest for the angler.”
+Complete 50
+Angler
+quests.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Supreme Helper Minion!
+•
+“Complete a grand total of 200 quests for the angler.”
+Complete 200
+Angler
+quests.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Glorious Golden Pole
+•
+“Obtain a golden fishing rod.”
+Obtain the
+Golden Fishing Rod
+from the
+Angler
+.
+(Desktop, Console and Mobile versions)
+Category:
+Collector
+Tips
+[
+edit
+]
+In
+multiplayer
+, advancing the day forward to dawn using console commands does not reset the quest cooldown; the player still needs to wait another 24 minutes (24 in-game hours) for a new quest. However, advancing the day to midnight and waiting 4.5 minutes until dawn does work.
+If the game does not save after the player turns in the daily quest, the game can be closed without saving to turn in the quest again with different rewards. This can be done multiple times to attain desired rewards without having to wait 24 minutes for a new quest.
+Building mini-biomes is useful for quick access for fishing biome-specific fish, as some biomes such as the
+Jungle
+,
+Corruption
+, or
+Crimson
+may be more time-consuming and/or dangerous to travel to.
+When attempting to get new accessories from fishing (e.g. to gain the ingredients for the
+Fish Finder
+), the player should hold accessories they already have gained from quest fishing in their inventory, to avoid receiving duplicates. Alternatively, players can use the
+Shimmer
+to cycle between the three accessories. However, if all of them have been obtained already, then only two of them should be held in the inventory in order to minimize the chances of receiving another. Completing quests in
+pre-Hardmode
+also increases the chances of getting one of them.
+Doing the achievements can be more easily done on
+Journey Mode
+by skipping the day cycle using the Time menu and using the Duplication menu for the quest fish.
+Catching multiple quest fish of the same type and keeping those in storage saves a lot of time if the same fish is required in future quests. Note that the player has to move the quest fish out of their inventory before being able to catch the same fish again.
+Names
+[
+edit
+]
+The Angler may have any of the following names:
+Adam
+Bart
+Billy
+Bobby
+Charles
+Danny
+Grayson
+Ivan
+Izzy
+Jey
+Jimmy
+Johnny
+Matty
+Miles
+Nathan
+Phillip
+Sammy
+Simon
+Spencer
+Timmy
+Tyler
+Quotes
+[
+edit
+]
+Interaction quotes
+[
+edit
+]
+When woken up:
+"
+Thanks, I guess, for saving me or whatever. You'd be a great helper minion!
+"
+"
+Wha? Who might you be? I totally wasn't just drowning or anything!
+"
+"
+You saved me! You're awful nice, I could use you... er, I mean, totally hire you to do some awesome stuff for me!
+"
+Any time:
+"
+Did you know I have <number of quests completed> amazingly awesome fish now!? That's because as far as errand monkeys go, you're actually a bit useful!
+"
+"
+Wooow! You've bothered me, like, <number of quests completed> times! If I didn't have a cool fish for each time, I would be really mad!
+"
+When a quest is available:
+"
+Psst! I might have a job for you. Don't think you can say no, either!
+"
+"
+I want a fish and you're going to find me one! Ask me about it!
+"
+"
+<Name of Angler> wants YOU as the official <name of world> errand monkey!
+"
+"
+Hey! Just the sacrifi- I mean competent fishing master that I've been looking for!
+"
+After turning in a quest fish to complete a quest:
+"
+Oh! Thanks for the fish I asked for, now scram!
+"
+"
+You make a great errand monkey! Now go away!
+"
+"
+Muahahahahaha! You did it! You're still in one piece though, how boring!
+"
+"
+Woah!? You actually did what I asked, and survived! Nice, hand it over and beat it!
+"
+"
+Awesome catch! It's all going according to plan! He he he!
+"
+When the "
+Quest
+" option is selected after the daily quest has been completed:
+"
+I have enough fish! I don't need your help right now!
+"
+"
+You have entertained me enough for today, go.
+"
+"
+I don't have anything for you to do right now.
+"
+"
+Only one fish a day, please go away!
+"
+"
+I haven't even used the last fish you gave me.  I don't need another.
+"
+"
+You are done, the grand <name of Angler> dismisses you!
+"
+When at least one quest has been completed:
+"
+I'm bummed out! There's probably been fish that have gone extinct before I even was born, and that's not fair!
+"
+"
+Whaaaat?! Can't you see I'm winding up fishing line??
+"
+"
+There's no chefs in all of <name of world>, so I have to cook all this fish myself!
+"
+"
+I don't have a mommy or a daddy, but I have a lot of fish! It's close enough!
+"
+"
+Let a kid give you some advice, never touch your tongue to an ice block! Wait, forget what I said, I totally want to see you do it!
+"
+"
+Ever heard of a barking fish?! I haven't, I'm just wondering if you did!
+"
+"
+Hey! Watch it! I'm setting up traps for my biggest prank ever! No one will see it coming! Don't you dare tell anyone!
+"
+"
+<Name of world> is filled to the brim with the most outlandish kinds of fish!
+"
+When
+Dryad
+is present when a quest has been completed:
+"
+Heh heh, you shoulda seen the look on <name of Dryad>'s face when I stuck that piranha tooth in the chair!
+"
+When
+Tavernkeep
+is present when a quest has been completed:
+"
+How come <name of Tavernkeep> won't sell me any ale? I want to try some! What a grouch!
+"
+During a
+Party
+:
+"
+What, you think I like parties because I am a kid? Well, you're right, so get to partying!
+"
+During a
+Blood Moon
+, when a quest is available:
+"
+I have a request for you! No, I don't care that there's a zombie apocalypse right now!
+"
+"
+Hurry up and listen! I need you to catch something for me right now!
+"
+"
+You know, super scary things lurk in the water during a Blood Moon! You should totally go try it! I'll watch from here!
+"
+During a Blood Moon, when a quest has been completed:
+"
+Blood Moon is the worst time to fish! The fish bite, yes, but so do the zombies!
+"
+"
+There's a bajillion monsters running around out there right now!
+"
+"
+I hate Blood Moons! I stay up all night because of all the scary noises!
+"
+"
+You should try fishing when the water is all bloody! It's to die for!
+"
+During
+Rain
+:
+"
+I always go fishing in the rain! It's why I wear this hat!
+"
+"
+Yes! It's raining! Now I can watch you get soaking wet while you fish for me!
+"
+During a
+Thunderstorm
+:
+"
+This one time at fishing camp, lightning struck the lake! Suddenly, all the fish floated up to the surface for free!
+"
+"
+Thunderstorms are the best time to go fishing! Also the most dangerous! That's why I'll send you to do it for me!
+"
+During a
+Windy Day
+:
+"
+Is this some kinda hurricane!? I almost got hit by a dolphin!
+"
+"
+Wind is usually a great time to fish, but this is too much! I almost hooked my eye out!
+"
+When in a
+Graveyard
+:
+"
+How can I fish out there?! Are you crazy, or just stupid!?
+"
+"
+I'm totally scared right now! It is all YOUR fault!
+"
+Happiness quotes
+[
+edit
+]
+When homeless:
+"
+I'm a kid, you need to give me a house! Are you dumb!?
+"
+When far from home:
+"
+I left my fishing pole at home, and it's waaaaay over there! Drat!
+"
+When in a sparse area:
+"
+Yes! I get to be alone with all my fish!
+"
+When overcrowded:
+"
+I don't like all these people scaring my fish, so make them go away!
+"
+"
+I hate all these strangers - they scared all my fish half to death!
+"
+When in the
+Ocean
+:
+"
+Why is the Ocean my favorite place to go? It has tons of cool fish, duh!
+"
+When in the
+Desert
+:
+"
+Did you hit your head? Duh, the Desert doesn't have fish!
+"
+When in an
+Evil biome
+or the
+Dungeon
+:
+"
+Hey stupid, the fish here in the Corruption/Crimson/Dungeon are all trying to kill me!
+"
+When near the
+Princess
+:
+"
+<Name of Princess> the Princess is not a fish, yet she doesn't annoy me! That's really cool!
+"
+When near the
+Demolitionist
+:
+"
+<Name of Demolitionist> the Demolitionist actually knows what they're doing, unlike some OTHER people! I kinda like that!
+"
+When near the
+Party Girl
+:
+"
+<Name of Party Girl> the Party Girl actually knows what they're doing, unlike some OTHER people! I kinda like that!
+"
+When near the
+Tax Collector
+:
+"
+<Name of Tax Collector> the Tax Collector actually knows what they're doing, unlike some OTHER people! I kinda like that!
+"
+When near the
+Tavernkeep
+:
+"
+I hate <name of Tavernkeep> the Tavernkeep, and anyone else who treats me like a child!
+"
+When neutral:
+"
+I'm good, now fetch me a fish!
+"
+Trivia
+[
+edit
+]
+The Angler is a child, similar to the
+Princess
+. He has a shorter sprite compared to most other NPCs' sprites.
+The Angler is not allowed to try
+Ale
+from the
+Tavernkeep
+as seen in the quote "
+How come <name of Tavernkeep> won't sell me any ale? I want to try some! What a grouch!
+". This refers to the fact that the Angler is presumably below the
+legal drinking age
+.
+This is also confirmed by several of his quotes:
+"
+Let a kid give you some advice, never touch your tongue to an ice block! Wait, forget what I said, I totally want to see you do it!
+"
+"
+What, you think I like parties because I am a kid? Well, you're right, so get to partying!
+"
+"
+I'm a kid, you need to give me a house! Are you dumb!?
+"
+While most NPCs die via the usual death animation, the Angler simply vanishes in a puff of smoke. He also has a unique death message: Instead of "
+<Name of Angler> was slain...
+" the message reads "
+<Name of Angler> has left!
+". This is likely due to rating concerns, as depictions of children being killed tend to result in an "Adults Only" rating from the
+ESRB
+, which might have limited the game's distribution.
+He seems to be an orphan, judging by his quote "
+I don't have a mommy or a daddy, but I have a lot of fish! It's close enough!
+".
+The Angler is allergic to bees, as shown by his dialogue about the
+Bumblebee Tuna
+.
+The Angler often seems to disregard the player's safety, as shown by his quotes, for instance "
+Hey! Just the sacrifi- I mean competent fishing master that I've been looking for!
+"
+Despite his professed love of fishing, he is never himself seen fishing, and the only fish he provides to the player are mounted as trophies.
+The
+Pirate
+is seen holding one of his quest fish in the
+credits
+, but this might have been provided by the player.
+The credits cutscene about the Angler and the Pirate.
+The quote "
+<Name of Angler> wants YOU as the official <name of world> errand monkey!
+" is a reference to the famous World War I U.S. propaganda poster featuring
+Uncle Sam
+with the caption saying "I want you for U.S. Army".
+This content is transcluded from
+Angler/Quests § Trivia
+.
+The Angler makes several references in his quotes about certain quest fish:
+Batfish: The 1960s American live action television series
+Batman
+starring the eponymous fictional superhero. Besides its theme song, the show was known for prefixing all the hero's equipment with the word
+bat
+.
+Bumblebee Tuna: The real-life brand
+Bumble Bee Foods, LLC
+, a company that produces canned tuna, salmon, other seafoods, and chicken under the brand name "Bumble Bee", among others. Bumble Bee Tuna is one of their products.
+Clownfish: The 2003 American computer-animated adventure film
+Finding Nemo
+.
+Pengfish: The fictional superhero
+Superman
+.
+The Angler always mentions the Demolitionist in the Dynamite Fish quote, even if he has not moved in.
+The quests for the Dynamite Fish and the Pengfish are the only two quests whose quote does not end with exclamation marks.
+The Angler incorrectly refers to
+The Hungry
+as "the Hunger" when talking about the Hungerfish.
+Like all other quest fish, the Jewelfish is worth nothing when sold, despite the Angler's quest dialogue claiming that it will make him rich.
+It is possible to give the Angler a
+Bunnyfish
+and receive a
+Bunnyfish Trophy
+as a reward, suggesting he immediately gave it back.
+The Angler's quote referencing the act of touching one's tongue to an ice block references the fact that very cold objects, such as ice blocks, cause the saliva in the tongue to freeze inside the pores of the tongue, causing the tongue to become stuck to the ice.
+Despite his dislike of the
+Desert
+for its apparent lack of fish, several fish can be caught in the Desert, including two quest fish.
+The Angler's Shimmered form is a
+kappa
+, a turtle-like creature from Japanese folklore. Its Japanese name "河童" translates to
+river-child
+which makes sense with the Angler being a child and fisherman.
+The
+Bestiary
+entry for the Angler:
+"
+The Angler, a rude fishing genius, sends others to find weird, rare fish. He rewards random items, entertained by any misfortunes.
+"
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4.6
+:
+The Angler's Accessory Drop Duplicate Protection has been adjusted to make it more flexible and player friendly.
+Instead of only selectively applying duplicate protection to the 2 triple sets of accessories independently, he now applies the duplicate protection to all 7 accessories, including the
+Fishing Bobber
+.
+If the player has any of the 7 accessories (either in their individual form or their tinkered forms) in their inventory, the Angler will always give a non-duplicate accessory whenever he rolls to drop an accessory at all. He will only begin dropping duplicates again once the player has all 7 in their inventory.
+This will also result in a general increase in the number of accessories he drops.
+The Mermaid and Fish Costumes have been moved to be before Accessories in priority order since Accessories will be more common.
+Desktop 1.4.4
+:
+Angler Quests now give 2x as much
+coins
+in
+Hardmode
+.
+Angler no longer drops
+furniture
+items as part of his regular drop pool. Instead, he now has a chance to give a bonus furniture drop when completing quests. The odds of getting a bonus furniture drop increase as completed Quests count increases.
+Bottomless Water Bucket is now guaranteed on the 25th quest completed.
+Bottomless Water Bucket can now be obtained in pre-Hardmode.
+Desktop 1.4.0.1
+:
+Removed "Bryce" as a possible name.
+Angler's Quest rewards are now more likely to give
+informational accessories
+.
+Additionally, he will not give the player duplicates of an accessory they have in their inventory, unless they already have them all.
+Added 2 new quotes, informing the player of the number of quests they have completed.
+Fixed some inconsistent or inaccurate Fishing Quest dialogue text.
+Desktop 1.3.4.2
+: Now correctly shows up on the
+Lifeform Analyzer
+.
+Desktop 1.3.0.1
+:
+Sprite updated.
+Angler's quests now always give gold coins.
+Added
+Fisherman's Pocket Guide
+,
+Weather Radio
+,
+Sextant
+and
+Golden Bug Net
+.
+Quests now tell where to find the quest fish.
+Golden Fishing Rod
+only requires 30 completed quests now (instead of 50).
+Several drop chances changed.
+Desktop 1.2.4.1
+:
+Fixed bug where "Wyverntail" was named "Whyverntail".
+Angler's quests now show when using other languages.
+Fixed bug where Sleeping Angler would move slowly on tiles if attacked by enemies.
+Desktop 1.2.4
+: Introduced.
+Console version
+Console 1.07
+: Introduced
+fishing
+on Console editions, including the Angler NPC, fishing quests, and their rewards.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.11212
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+Information taken from the
+Desktop
+1.4.0.5
+source code, method
+AI_007_TownEntities()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+GetAnglerReward()
+in
+Terraria.Player.cs
+. The exact formula is
+actualRate = baseRate / (0.9 * ((1 + priceModifier) / 2))
+, where
+priceModifier
+is the Angler's otherwise-hidden price modifier determined by his happiness in the same manner as with other NPCs. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+GetAnglerReward_Bait()
+in
+Terraria.Player.cs
+. The way in which bait amounts are rolled has remained unchanged since
+1.2.4
+(method
+GetAnglerReward()
+in
+Terraria.Player.cs
+). There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

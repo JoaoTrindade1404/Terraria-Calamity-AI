@@ -1,0 +1,386 @@
+Desktop
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+version of
+Terraria
+.
+The Camera Mode icon next to the housing icon.
+The Camera Mode menu.
+Camera Mode
+is a special interface which allows taking screenshots of a
+Terraria
+world, providing controls to capture images of selected areas of the
+minimap
+or screen. Camera Mode is activated by pressing
+F4
+or left-clicking the camera icon above the armor dye slots in the
+inventory
+, which replaces the gameplay interface with a specialized image capture interface. While Camera Mode is active, mouse control is used to frame the picture, and the player can neither build nor use items. Selecting an item on the
+hotbar
+, using the number keys, or pressing
+Esc
+will cancel Camera Mode.
+Unrevealed sections of the world will not be uncovered by Camera Mode, represented as black swaths similar to ordinary unexplored areas on the minimap.
+Contents
+1
+Features
+1.1
+Screenshots
+1.2
+Snapshots
+1.3
+Open Folder
+1.4
+Settings
+2
+Notes
+3
+Trivia
+4
+History
+Features
+[
+edit
+]
+Screenshots
+[
+edit
+]
+The most basic utility provided by Camera Mode, the screenshot, takes a full-size picture of the screen. The interface is hidden in screenshots taken using this function. The produced image is the same size as the viewable window, meaning that the size of produced images will change if the game window is resized.
+Snapshots
+[
+edit
+]
+Frame mode.
+Camera Mode frame pins.
+The primary function of Camera Mode is its ability to capture selected areas of the screen by using the frame functions:
+Using
+Pin Frame
+, left and right clicking will set the two opposing corners of the rectangular capture area highlighted in white.
+Set Frame
+allows the player to drag the edges to expand the frame.
+Reset Frame
+removes the frame entirely.
+Take Snapshot
+produces a complete image of the region inside the frame. Frames can also be set from the
+minimap
+, which can be accessed by pressing
+M
+or selecting the
+Open Map
+function.
+Open Folder
+[
+edit
+]
+Both snapshots and screenshots are saved to the
+Captures
+folder and can be accessed by using the "
+Open Folder
+" function. This only functions in windowed mode.
+On Windows Vista and later,
+%USERPROFILE%\Documents\My Games\Terraria\Captures
+On Windows XP,
+%USERPROFILE%\My Documents\My Games\Terraria\Captures
+On Mac, open Finder and press "Go" on the top. Then press "Go to folder...". Type in
+~/Library/Application Support/Terraria/Captures
+On Linux,
+$XDG_DATA_HOME/Terraria/Captures
+This is typically
+~/.local/share/Terraria
+Settings
+[
+edit
+]
+Camera Mode settings window.
+Prior to taking a picture, several options can be selected to modify the camera's output.
+Image Packing
+: When taking a snapshot larger than the screen, Image Packing causes it to be compressed into a single continuous image, during which the completed image is "zoomed out". Disabling this feature instead produces a folder containing several exact replicas which the player will need to stitch together in an external image editor. This process is also slower to complete, but produces a 1:1 replica of the captured area.
+Capture Entities
+: If disabled, the final image will not include the player, any
+pets
+,
+projectiles
+,
+minions
+,
+NPCs
+, or
+enemies
+.
+Capture Background
+: If disabled, the final image will be presented on a transparent background.
+Biome Pick
+: The thirteen biome icons at the bottom of the Settings menu allow for the changing of the displayed
+biome background
+and water color; for example, a picture of the
+Crimson
+could include the
+Hallow
+'s bright purple water and pastel
+tree
+backgrounds. This background will be applied to the entirety of the image, even if it spans multiple biomes.
+Filter
+Description
+Automatic
+Displays background and water color of the biome the player currently is in.
+Purity
+Displays current Forest background and blue water.
+The Corruption
+Displays current Corruption background and purple water.
+The Jungle
+Displays current Jungle background and teal water.
+The Hallow
+Displays current Hallow background and magenta water.
+Snow
+Displays current Snow biome background and light blue water.
+Oasis
+Displays current
+Desert
+background and turquoise water.
+Underground
+Always displays Forest background of the left part of a world (due to a bug) and dark blue water from the Underground layer.
+Caverns
+Always displays Forest background of the left part of a world and murky purple water from the Cavern layer.
+The Crimson
+Displays current Crimson background and pinkish water color.
+Desert
+Displays current Desert background and yellow water from the
+Underground Desert
+.
+Ocean
+Displays current Ocean background and blue water.
+Glowing Mushroom Fields
+Displays current surface Glowing Mushroom background and dark blue water. Screenshot is set in darkness, as in an actual surface Glowing Mushroom biome.
+Notes
+[
+edit
+]
+The game is likely to crash if a too large snapshot with windy environment on is taken, particularly if there are more than 9000 tiles of a given type of dynamic tile (like
+pylons
+,
+relics
+, or tiles that react to wind) displayed at the same time.
+Trivia
+[
+edit
+]
+Camera Mode was previously present in the
+Mobile version
+of
+Terraria
+, although it was not fully functional – images were not stored anywhere and the game sometimes froze completely.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Camera Mode screenshots now only capture blocks that are fully on screen, which fixes some visual issues.
+Certain visual effects that previously did not appear in Camera Mode snapshots now do appear if the entire snapshotted area is also on screen.
+Camera Mode captures can now capture the
+Space
+sky and stars if the center of the capture is in Space.
+Desktop 1.4.4.8
+: Biome Style buttons on the biome setting interface now have mouseover text showing what biome they represent.
+Desktop 1.4.4
+: Changed hotkey from
+F1
+to
+F4
+.
+Desktop 1.4.0.3
+: Added protections against crashes when taking large snapshots.
+Desktop 1.4.0.1
+: Revamped biome filter icons. Added 4 new filters.
+Desktop 1.3.0.6
+: Pictures of
+wiring
+can now be taken if the player is holding a
+mechanical
+item.
+Desktop 1.3.0.4
+: Fixed a bug causing
+walls
+to not frame properly in snapshots.
+Desktop 1.3.0.3
+: Unexplored areas will now show up in black.
+Desktop 1.3.0.1
+: Introduced.
+Mobile version
+Mobile 1.4.3.2.0
+: Removed.
+Mobile 1.3.0.7
+: Introduced, but not fully functional.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

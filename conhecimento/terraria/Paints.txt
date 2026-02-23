@@ -1,0 +1,1419 @@
+Desktop
+/
+Console
+/
+Old-gen console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+,
+Old-gen console
+, and
+Mobile
+versions of
+Terraria
+.
+Paints
+Statistics
+Type
+Consumable
+Rarity
+00*
+Research
+100 required
+Wood
+shown painted all available colors.
+The effect of all paints on all woods and metals.
+Every paint applied to
+Diamond Gemspark Blocks
+and
+walls
+with Illuminant Coating, during day and night.
+Paint
+is used to modify the color of objects. Nearly anything can be painted, including
+blocks
+,
+background walls
+, and
+furniture
+, along with non-collectable environment
+objects
+like
+trees
+, tall grass, flowers, and other ambient growth. Basic paint is purchased from the
+Painter
+NPC
+. Two of the same color can be combined at a
+Dye Vat
+to create "deep" color versions, which apply their color more vividly and are required in order to paint certain objects.
+Coating
+(Desktop, Console and Mobile versions)
+is used to apply a special effect over a block and can be applied in tandem with paint and other coatings. It is purchased from the Painter NPC.
+Paint and coatings are applied to blocks and furniture with the
+Paintbrush
+, and to walls with the
+Paint Roller
+, with each tile consuming one item of paint/coating. The
+Paint Sprayer
+will automatically paint items when placing them. Paint and coatings can be removed with the
+Paint Scraper
+, although they will never be retrieved upon doing so. Destroying a painted block will not drop the paint item either.
+If more than one type of paint or coating is present in the player's inventory, the paint or coating in the earliest inventory slot is used first (starting from the top-left slot).
+Contents
+1
+Types
+1.1
+Basic and deep paints
+1.2
+Special paints and coatings
+2
+Tools
+3
+Notes
+4
+Tips
+5
+See also
+6
+History
+7
+References
+Types
+[
+edit
+]
+Basic and deep paints
+[
+edit
+]
+The basic paint items are purchased for
+25
+CC
+per bucket. The deep paints are crafted from two of the respective basic paint at a
+Dye Vat
+. All of these paint items can be sold for
+5
+CC
+each.
+Basic
+Deep
+Red Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1073
+Deep Red Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1085
+Orange Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1074
+Deep Orange Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1086
+Yellow Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1075
+Deep Yellow Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1087
+Lime Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1076
+Deep Lime Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1088
+Green Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1077
+Deep Green Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1089
+Teal Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1078
+Deep Teal Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1090
+Cyan Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1079
+Deep Cyan Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1091
+Sky Blue Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1080
+Deep Sky Blue Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1092
+Blue Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1081
+Deep Blue Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1093
+Purple Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1082
+Deep Purple Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1094
+Violet Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1083
+Deep Violet Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1095
+Pink Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1084
+Deep Pink Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1096
+Black Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1097
+n/a
+Gray Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1099
+n/a
+White Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1098
+n/a
+Brown Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1966
+n/a
+Special paints and coatings
+[
+edit
+]
+Item
+Tooltip
+Buy
+Sell
+Notes
+Shadow Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1967
+-
+50
+CC
+10
+CC
+Only sold in
+Hardmode
+.
+Darkens tiles further than Black Paint.
+They do not become silhouettes, however. They are just very dark. Some tiles have brighter details that are still slightly visible when painted with Shadow Paint.
+Negative Paint
+(Desktop, Console, Old-gen console and Mobile versions)
+Internal
+Item ID
+: 1968
+-
+75
+CC
+15
+CC
+Only sold in
+Hardmode
+.
+Turns tiles the opposite of their natural color.
+Does not affect lighting.
+Illuminant Coating
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 4668
+Fully illuminates the coated object
+Can be combined with any other paint or coating
+'What a bright idea!'
+2
+SC
+40
+CC
+Only sold in a
+Graveyard
+.
+Makes tiles unaffected by lighting. Tiles are always as bright as possible, even in total darkness.
+Echo Coating
+(Desktop, Console and Mobile versions)
+Internal
+Item ID
+: 5344
+Renders coated objects visible only with Echo Sight
+Can be combined with any other paint or coating
+'It's all clear to me now.'
+2
+SC
+40
+CC
+Only sold in a
+Graveyard
+while the
+Mechanic
+is present.
+After
+Plantera
+has been defeated, it is available regardless of the Mechanic's presence.
+Makes tiles invisible, unless wearing
+Spectre Goggles
+or near an
+Echo Chamber
+.
+Breaking a tile with the Echo Coating applied will normally drop it, instead of dropping an
+Echo Block
+.
+Tools
+[
+edit
+]
+The following tools can be used to apply or remove paint:
+Regular
+(purchased from the
+Painter
+)
+Spectre (+3 range)
+(crafted)
+Paintbrush
+Spectre Paintbrush
+Paint Roller
+Spectre Paint Roller
+Paint Scraper
+Spectre Paint Scraper
+In addition, the
+Paint Sprayer
+accessory and its upgrades allow automatically applying paint to placed blocks, walls, and objects. It can be purchased from the
+Traveling Merchant
+.
+Notes
+[
+edit
+]
+Painting a
+light source
+will not change the color of the light.
+Deep paint is a more vivid version of its base color, and is also required in order to paint certain objects. These include
+statues
+,
+trees
+, and certain
+background walls
+(e.g.
+Cloud Walls
+), except in the case of White, Gray and Brown Paint which do not have a deep variety, as they already function as deep paint. Objects which are normally white, gray or brown (e.g.
+Switches
+) will be at best very faintly colored, unless deep paints are used.
+Regular and deep paint appear to apply their color differently – regular paint appears to "re-tint" objects, changing existing colors to the new color, while deep paint seems to apply its color on top of the object. The inability to paint "monochrome"-colored objects like
+Gray Bricks
+with normal paint seems to be a result of this behavior.
+Some tiles have specific defined regions which will be painted with regular paint, even if other parts of the tile have color.
+If painted
+grass
+spreads to adjacent
+Dirt
+/
+Mud Blocks
+, it will spread the paint too. Tall grass and flowers growing on painted grass will also inherit the same paint. An
+Acorn
+planted on painted grass will grow into a painted
+tree
+with the same paint; likewise for a
+Gemcorn
+on painted stone. (If the
+sapling
+is painted, the tree will be unaffected.)
+If any gravity-affected block (e.g. a
+Sand Block
+) is painted, it will lose that paint the moment it enters into its falling state.
+The following types of
+slimes
+change their color when resting on a painted
+block
+(with the exception of Negative Paint and coatings):
+[
+1
+]
+Baby Slime
+Black Slime
+Blue Slime
+Green Slime
+Jungle Slime
+Pinky
+Purple Slime
+Red Slime
+Yellow Slime
+They take on the color of the block's paint. This is purely a visual change – the slime's type,
+AI
+, and stats are unaffected. It lasts until the slime comes into contact with another painted block, is hit by the projectile of the
+Paintball Gun
+, or dies.
+Tips
+[
+edit
+]
+Painted blocks and walls will show up on the
+minimap
+, allowing to "mark" the map by painting an area with a distinct color.
+Painting
+doors
+requires only 3 paint, even though they occupy 6 tiles when opened. Closing and re-opening a door applies the paint to the entire six tiles.
+It is also possible to apply paint to 3 random spots of an open door, close it, and re-open it. This will also paint the entire door.
+See also
+[
+edit
+]
+Paint and coating IDs
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Echo Coating is now already sold prior to defeating
+Plantera
+, provided the
+Mechanic
+is present in the world.
+Certain types of
+slimes
+now take on the color of painted blocks they rest on.
+Desktop 1.4.4
+:
+Added Echo Coating.
+Renamed Illuminant Paint to Illuminant Coating, updated its sprite and changed behavior. Old sprite was
+.
+Desktop 1.4.0.1
+:
+Added Illuminant Paint.
+Sprites updated.
+Desktop 1.2.4
+: Painted walls show up properly on the map.
+Desktop 1.2.3
+: Added Shadow Paint, Brown Paint, and Negative Paint.
+Desktop 1.2.0.3.1
+: Fixed a problem with painted tiles not being painted in multiplayer.
+Desktop 1.2.0.3
+: Fixed a bug that would cause tiles to be painted on multiplayer when they should not be.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.06
+: Introduced Shadow Paint, Brown Paint, and Negative Paint.
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.11212
+: Introduced Shadow Paint, Brown Paint, and Negative Paint.
+Mobile 1.2.8631
+: Fixed a critical issue with painting.
+Verify
+(
+)
+Mobile 1.2.6508
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.5
+source code, method
+AI_001_Slimes()
+in
+Terraria.NPC.cs
+. The relevant part is the
+if (type == 1)
+block.
+View or edit this template
+Consumables
+:
+Potions
+(
+Buff potions
+)
+Weapons
+Ammunition
+Seeds
+Materials
+(
+Drops
+Ores
+Bars
+)
+Other
+Potions
+Health
+Lesser Healing
+Healing
+Greater Healing
+Super Healing
+(Desktop, Console and Mobile versions)
+Mushroom
+Bottled Water
+Bottled Honey
+Eggnog
+(Desktop, Console, Old-gen console and Mobile versions)
+Honeyfin
+Jungle Juice
+Restoration
+Strange Brew
+(Desktop, Console and Mobile versions)
+Horn o' plenty
+(3DS version)
+Mana
+Lesser Mana
+Mana
+Greater Mana
+Super Mana
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Gender Change
+(Desktop, Console and Mobile versions)
+Recall
+Teleportation
+Return
+(Desktop, Console and Mobile versions)
+Wormhole
+(Desktop, Console and Mobile versions)
+Lesser Restoration
+Buff Potions
+Attack
+Ammo Reservation
+Archery
+Battle
+Magic Power
+Rage
+Summoning
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Defense
+Calming
+Endurance
+Heartreach
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Mana Regeneration
+Regeneration
+Thorns
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Wiesnbräu
+(3DS version)
+Tipsy
+Ale
+Sake
+(Desktop, Console, Old-gen console and Mobile versions)
+Movement
+Featherfall
+Flipper
+(Desktop, Console, Old-gen console and Mobile versions)
+Gills
+Gravitation
+Obsidian Skin
+Swiftness
+Water Walking
+Detection
+and Vision
+Biome Sight
+(Desktop, Console and Mobile versions)
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Hunter
+Night Owl
+Shine
+Spelunker
+Fishing
+Fishing
+Sonar
+Crate
+Luck
+(Desktop, Console and Mobile versions)
+Greater Luck
+Luck
+Lesser Luck
+Other
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Love
+(Desktop, Console, Old-gen console and Mobile versions)
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Red
+(Desktop, Console and Mobile versions)
+Stink
+Torch God's Flavor
+(Desktop, Console and Mobile versions)
+Food
+Apple Pie
+(Desktop, Console and Mobile versions)
+Bacon
+(Desktop, Console and Mobile versions)
+Banana Split
+(Desktop, Console and Mobile versions)
+BBQ Ribs
+(Desktop, Console and Mobile versions)
+Bowl of Soup
+Bunny Stew
+(Desktop, Console and Mobile versions)
+Burger
+(Desktop, Console and Mobile versions)
+Carton of Milk
+(Desktop, Console and Mobile versions)
+Chicken Nugget
+(Desktop, Console and Mobile versions)
+Chocolate Chip Cookie
+(Desktop, Console and Mobile versions)
+Christmas Pudding
+(Desktop, Console, Old-gen console and Mobile versions)
+Coffee
+(Desktop, Console and Mobile versions)
+Cooked Marshmallow
+Cream Soda
+(Desktop, Console and Mobile versions)
+Escargot
+(Desktop, Console and Mobile versions)
+Fishing foods
+Fried Egg
+(Desktop, Console and Mobile versions)
+Fries
+(Desktop, Console and Mobile versions)
+Froggle Bunwich
+(Desktop, Console and Mobile versions)
+Fruits
+(Desktop, Console and Mobile versions)
+Apple
+Apricot
+Banana
+Blackcurrant
+Blood Orange
+Cherry
+Coconut
+Dragon Fruit
+Elderberry
+Grapefruit
+Lemon
+Mango
+Peach
+Pineapple
+Plum
+Pomegranate
+Rambutan
+Spicy Pepper
+Star Fruit
+Fruit Juice
+Fruit Salad
+Apple Juice
+Bloody Moscato
+Frozen Banana Daiquiri
+Lemonade
+Peach Sangria
+Piña Colada
+Prismatic Punch
+Smoothie of Darkness
+Tropical Smoothie
+Gingerbread Cookie
+(Desktop, Console, Old-gen console and Mobile versions)
+Golden Delight
+(Desktop, Console and Mobile versions)
+Grapes
+(Desktop, Console and Mobile versions)
+Grape Juice
+(Desktop, Console and Mobile versions)
+Grilled Squirrel
+(Desktop, Console and Mobile versions)
+Grub Soup
+(Desktop, Console and Mobile versions)
+Hotdog
+(Desktop, Console and Mobile versions)
+Ice Cream
+(Desktop, Console and Mobile versions)
+Joja Cola
+(Desktop, Console and Mobile versions)
+Milkshake
+(Desktop, Console and Mobile versions)
+Monster Lasagna
+(Desktop, Console and Mobile versions)
+Nachos
+(Desktop, Console and Mobile versions)
+Pad Thai
+(Desktop, Console, Old-gen console and Mobile versions)
+Pizza
+(Desktop, Console and Mobile versions)
+Pho
+(Desktop, Console, Old-gen console and Mobile versions)
+Potato Chips
+(Desktop, Console and Mobile versions)
+Pumpkin Pie
+Roasted Bird
+(Desktop, Console and Mobile versions)
+Roasted Duck
+(Desktop, Console and Mobile versions)
+Rock Candy
+(Desktop, Console and Mobile versions)
+Sauteed Frog Legs
+(Desktop, Console and Mobile versions)
+Shrimp Po' Boy
+(Desktop, Console and Mobile versions)
+Shucked Oyster
+(Desktop, Console and Mobile versions)
+Spaghetti
+(Desktop, Console and Mobile versions)
+Steak
+(Desktop, Console and Mobile versions)
+Sugar Cookie
+(Desktop, Console, Old-gen console and Mobile versions)
+Teacup
+(Desktop, Console and Mobile versions)
+Flasks
+Poison
+Fire
+Venom
+Gold
+Ichor
+Cursed Flames
+Nanites
+Party
+Weapons
+Consumable
+Ranged Weapons
+Paper Airplanes
+(Desktop, Console and Mobile versions)
+Snowball
+Mud Ball
+Rotten Egg
+Shuriken
+Grenade
+Sticky
+(Desktop, Console, Old-gen console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Happy
+(Desktop, Console and Mobile versions)
+Beenade
+Throwing Knife
+Bone
+(Desktop, Console and Mobile versions)
+Poisoned
+Star Anise
+(Desktop, Console, Old-gen console and Mobile versions)
+Spiky Ball
+Frost Daggerfish
+(Desktop, Console and Mobile versions)
+Javelin
+(Desktop, Console and Mobile versions)
+Bone Javelin
+Bone
+Molotov Cocktail
+(Desktop, Console, Old-gen console and Mobile versions)
+Explosives
+Bomb
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Scarab
+(Desktop, Console and Mobile versions)
+Fish
+(Desktop, Console and Mobile versions)
+Power
+(Desktop, Console and Mobile versions)
+Sticky Power
+(Desktop, Console and Mobile versions)
+Dynamite
+Sticky
+(Desktop, Console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Land Mine
+Holy Hand Grenade
+(3DS version)
+Other Consumable
+Weapons
+Holy Water
+Unholy Water
+Blood Water
+(Desktop, Console and Mobile versions)
+Pretty Mirror
+(Desktop, Console and Mobile versions)
+Ammunition
+Arrows
+Normal
+Wooden
+Endless Quiver
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Flaming
+Frostburn
+Unholy
+Jester's
+Hellfire
+Shimmer
+(Desktop, Console and Mobile versions)
+Holy
+Cursed
+Ichor
+Chlorophyte
+Venom
+Luminite
+(Desktop, Console and Mobile versions)
+Spectral
+(Old-gen console and 3DS versions)
+Vulcan Bolt
+(Old-gen console and 3DS versions)
+Heart
+(3DS version)
+Other
+Stake
+Bullets
+Normal
+Musket Ball
+Endless Musket Pouch
+(Desktop, Console and Mobile versions)
+Crystal
+Silver
+Tungsten
+(Desktop, Console and Mobile versions)
+Meteor Shot
+Party
+Golden
+High Velocity
+Nano
+Exploding
+Chlorophyte
+Cursed
+Ichor
+Venom
+Luminite
+(Desktop, Console and Mobile versions)
+Other
+Candy Corn
+Rockets
+Normal
+Rocket I
+Rocket II
+Rocket III
+Rocket IV
+Mini Nuke I
+(Desktop, Console and Mobile versions)
+Mini Nuke II
+(Desktop, Console and Mobile versions)
+Cluster Rocket I
+(Desktop, Console and Mobile versions)
+Cluster Rocket II
+(Desktop, Console and Mobile versions)
+Dry Rocket
+(Desktop, Console and Mobile versions)
+Honey Rocket
+(Desktop, Console and Mobile versions)
+Lava Rocket
+(Desktop, Console and Mobile versions)
+Wet Rocket
+(Desktop, Console and Mobile versions)
+Other
+Stynger Bolt
+Explosive Jack 'O Lantern
+Nail
+(Desktop, Console and Mobile versions)
+Miscellaneous
+Flares
+Red
+Blue
+Spelunker
+(Desktop, Console and Mobile versions)
+Cursed
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Shimmer
+(Desktop, Console and Mobile versions)
+Darts
+Seed
+Crystal
+(Desktop, Console and Mobile versions)
+Cursed
+(Desktop, Console and Mobile versions)
+Ichor
+(Desktop, Console and Mobile versions)
+Poison
+Sand
+Ebonsand
+Crimsand
+Pearlsand
+Solutions
+Green
+Yellow
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Brown
+(Desktop, Console and Mobile versions)
+Blue
+Purple
+Dark Blue
+Red
+Ale
+Gel
+Fallen Star
+Snowball
+Cannonball
+Explosive Bunny
+Coins
+Seeds
+Grass Seeds
+Grass
+Jungle
+Mushroom
+Ash
+(Desktop, Console and Mobile versions)
+Corrupt
+Crimson
+(Desktop, Console, Old-gen console and Mobile versions)
+Hallowed
+Plant Seeds
+Blinkroot
+Daybloom
+Moonglow
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Waterleaf
+Fireblossom
+Deathweed
+Other Seeds
+Acorns
+Gemcorns
+(Desktop, Console and Mobile versions)
+Pumpkin
+Flower
+(Desktop, Console and Mobile versions)
+Sakura Sapling
+(Desktop, Console and Mobile versions)
+Yellow Willow Sapling
+(Desktop, Console and Mobile versions)
+Materials
+Found
+Book
+Cactus
+Cobweb
+Coral
+Crystal Shard
+Fallen Star
+Fish
+Jungle Spores
+Mushroom
+Glowing
+Vicious
+(Desktop, Console and Mobile versions)
+Vile
+Pearls
+(Desktop, Console and Mobile versions)
+Pumpkin
+Wood
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Bought
+Empty Bullet
+Empty Dropper
+(Desktop, Console and Mobile versions)
+Cog
+Confetti
+Explosive Powder
+Gold Dust
+Nanites
+Vial of Venom
+Bell
+Harp
+Dynasty Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Illegal Gun Parts
+Marshmallow
+Spell Tome
+Crafted
+Chain
+Black Thread
+Green
+(Desktop, Console and Mobile versions)
+Pink
+Purple
+(Old-gen console and 3DS versions)
+White
+Leather
+Sturdy Fossil
+(Desktop, Console and Mobile versions)
+Terrarium
+Silk
+Pine Wood
+(Desktop, Console and Mobile versions)
+Feywood
+(Desktop, Console and Mobile versions)
+Gems
+Amber
+Amethyst
+Topaz
+Sapphire
+Emerald
+Ruby
+Diamond
+Herbs
+Blinkroot
+Daybloom
+Moonglow
+Shiverthorn
+(Desktop, Console, Old-gen console and Mobile versions)
+Waterleaf
+Fireblossom
+Deathweed
+Dyes
+(Desktop, Console, Old-gen console and Mobile versions)
+Red
+(Desktop, Console, Old-gen console and Mobile versions)
+Orange
+Yellow
+Lime
+Green
+Teal
+Cyan
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Blue
+Blue
+Purple
+(Desktop, Console, Old-gen console and Mobile versions)
+Violet
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+Black
+(Desktop, Console, Old-gen console and Mobile versions)
+Drops
+Pre-Hardmode
+Antlion Mandible
+Bee Wax
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone
+Flinx Fur
+(Desktop, Console and Mobile versions)
+Gel
+Hook
+Lens
+Black
+Rotten Chunk
+Vertebra
+Shadow Scale
+Tissue Sample
+Shark Fin
+Stinger
+Tattered Cloth
+Vine
+Worm Tooth
+Pink Gel
+(Desktop, Console and Mobile versions)
+Hardmode
+Ancient Cloth
+(Desktop, Console and Mobile versions)
+Beetle Husk
+Broken Hero Sword
+Cursed Flame
+Ichor
+Ectoplasm
+Forbidden Fragment
+(Desktop, Console and Mobile versions)
+Frost Core
+(Desktop, Console, Old-gen console and Mobile versions)
+Light Shard
+Dark
+Mechanical Pieces
+(Desktop, Console and Mobile versions)
+Battery
+Wagon
+Wheel
+Pixie Dust
+Spider Fang
+(Desktop, Console, Old-gen console and Mobile versions)
+Solar Tablet Fragment
+(Desktop, Console and Mobile versions)
+Spooky Wood
+Turtle Shell
+Unicorn Horn
+Wings
+Black Fairy Dust
+Broken Bat Wing
+Butterfly Dust
+Feather
+Bone
+Fire
+Giant Harpy
+Ice
+Tattered Bee Wing
+Spooky Twig
+Souls
+Light
+Night
+Flight
+Sight
+Might
+Fright
+Blight
+(Old-gen console and 3DS versions)
+Lunar Fragments
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Ores and Bars
+Ores
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Demonite
+Crimtane
+Meteorite
+Obsidian
+Hellstone
+Hardmode
+Ores
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Luminite
+(Desktop, Console and Mobile versions)
+Bars
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Demonite
+Crimtane
+Meteorite
+Hellstone
+Hardmode Bars
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Hallowed
+Chlorophyte
+Shroomite
+Spectre
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Other
+Summoning
+Boss
+Slime Crown
+Suspicious Looking Eye
+Worm Food
+Bloody Spine
+Abeemination
+Deer Thing
+(Desktop, Console and Mobile versions)
+Gelatin Crystal
+(Desktop, Console and Mobile versions)
+Mechanical
+Eye
+Worm
+Skull
+Ocram's Razor
+(Desktop, Console and Mobile versions)
+Lihzahrd Power Cell
+Celestial Sigil
+(Desktop, Console and Mobile versions)
+Suspicious Looking Skull
+(Old-gen console and 3DS versions)
+Suspicious Looking Egg
+(3DS version)
+Cursed stuffing
+(3DS version)
+Event
+Goblin Battle Standard
+Snow Globe
+Pirate Map
+Pumpkin Moon Medallion
+Naughty Present
+Solar Tablet
+(Desktop, Console and Mobile versions)
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Bloody Tear
+(Desktop, Console and Mobile versions)
+Keys
+Golden
+Shadow
+Temple
+Biome
+Frozen
+Jungle
+Corruption
+Crimson
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Night
+(Desktop, Console and Mobile versions)
+Light
+(Desktop, Console and Mobile versions)
+Grab bags
+Can Of Worms
+(Desktop, Console and Mobile versions)
+Golden Lock Box
+(Desktop, Console and Mobile versions)
+Goodie Bag
+Herb Bag
+(Desktop, Console and Mobile versions)
+Huge Dragon Egg
+(Desktop, Console and Mobile versions)
+Obsidian Lock Box
+(Desktop, Console and Mobile versions)
+Oyster
+(Desktop, Console and Mobile versions)
+Present
+Treasure Bag
+(Desktop, Console and Mobile versions)
+Pre-Hardmode
+Crates
+Wooden
+Iron
+Golden
+Jungle
+(Desktop, Console and Mobile versions)
+Sky
+(Desktop, Console and Mobile versions)
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Dungeon
+(Desktop, Console and Mobile versions)
+Frozen
+(Desktop, Console and Mobile versions)
+Oasis
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console and Mobile versions)
+Ocean
+(Desktop, Console and Mobile versions)
+Hardmode
+Crates
+(Desktop, Console and Mobile versions)
+Pearlwood
+Mythril
+Titanium
+Bramble
+Azure
+Defiled
+Hematic
+Divine
+Stockade
+Boreal
+Mirage
+Hellstone
+Seaside
+Permanent
+Power-Ups
+Life Crystal
+Life Fruit
+Mana Crystal
+Demon Heart
+(Desktop, Console and Mobile versions)
+Peddler's Satchel
+(Desktop, Console and Mobile versions)
+Advanced Combat Techniques
+(Desktop, Console and Mobile versions)
+Advanced Combat Techniques: Volume Two
+(Desktop, Console and Mobile versions)
+Minecart Upgrade Kit
+(Desktop, Console and Mobile versions)
+Artisan Loaf
+(Desktop, Console and Mobile versions)
+Torch God's Favor
+(Desktop, Console and Mobile versions)
+Vital Crystal
+(Desktop, Console and Mobile versions)
+Arcane Crystal
+(Desktop, Console and Mobile versions)
+Aegis Fruit
+(Desktop, Console and Mobile versions)
+Ambrosia
+(Desktop, Console and Mobile versions)
+Galaxy Pearl
+(Desktop, Console and Mobile versions)
+Gummy Worm
+(Desktop, Console and Mobile versions)
+Power-Ups
+Heart
+Candy Apple
+Candy Cane
+Star
+Soul Cake
+Sugar Plum
+Damage Booster
+(Desktop, Console and Mobile versions)
+Life Booster
+(Desktop, Console and Mobile versions)
+Mana Booster
+(Desktop, Console and Mobile versions)
+Miscellaneous
+Coins
+Defender Medal
+(Desktop, Console and Mobile versions)
+Bait
+Etherian Mana
+(Desktop, Console and Mobile versions)
+Paints
+(Desktop, Console, Old-gen console and Mobile versions)
+Hair Dyes
+(Desktop, Console, Old-gen console and Mobile versions)
+Wire
+Ropes
+Chain
+Streamers
+(Desktop, Console and Mobile versions)
+Rope Coils
+Silk
+(Desktop, Console and Mobile versions)
+Vine
+(Desktop, Console and Mobile versions)
+Web
+(Desktop, Console and Mobile versions)
+Marshmallow on a Stick
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Vile Powder
+Vicious Powder
+(Desktop, Console and Mobile versions)
+Purification Powder
+Smoke Bomb
+Sparkle Slime Balloon
+(Desktop, Console and Mobile versions)
+Confetti Gun
+Licenses
+(Desktop, Console and Mobile versions)
+Cat
+Dog
+Bunny
+Chum Bucket
+(Desktop, Console and Mobile versions)
+Fertilizer
+(Desktop, Console and Mobile versions)
+Infused
+(Desktop, Console and Mobile versions)
+Geode
+(Desktop, Console and Mobile versions)
+Chest Lock
+(Desktop, Console and Mobile versions)
+World Globe
+(Desktop, Console and Mobile versions)
+Tree Globe
+(Desktop, Console and Mobile versions)
+Moon Globe
+(Desktop, Console and Mobile versions)
+Gas Trap
+(Desktop, Console and Mobile versions)

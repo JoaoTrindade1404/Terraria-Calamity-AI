@@ -1,0 +1,1570 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Skeletron Prime
+.
+Skeletron Prime
+Hardmode exclusive
+Map icon
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Skeletron Prime Head AI
+Damage
+47
+/
+80
+/
+120
+(contact)
+94
+160
+240
+(while spinning)
+[
+1
+]
+9999
+(during
+day
+)
+[
+1
+]
+Max Life
+28000
+/
+42000
+/
+53550
+Defense
+24
+48
+(while spinning)
+[
+1
+]
+9999
+(during
+day
+)
+[
+1
+]
+KB
+Resist
+100%
+Immune to
+Drops
+Coins
+12
+GC
+30
+GC
+Item
+(Quantity)
+Rate
+Soul of Fright
+(25–40)
+100%
+Hallowed Bar
+(15–30)
+100%
+Greater Healing Potion
+(5–15)
+100%
+Skeletron Prime Mask
+14.29%
+Skeletron Prime Trophy
+10%
+Treasure Bag
+(Desktop, Console and Mobile versions)
+(Skeletron Prime)
+100%
+Mechanical Battery Piece
+(Desktop, Console and Mobile versions)
+100%
+Skeletron Prime Mask
+14.29%
+Soul of Fright
+(25–40)
+100%
+Hallowed Bar
+(20–35)
+100%
+Gold Coin
+(
+12
+)
+100%
+Robotic Skull
+(Desktop, Console and Mobile versions)
+25%
+Skeletron Prime Relic
+(Desktop, Console and Mobile versions)
+100%
+Sounds
+Hurt
+Killed
+Spawn
+or
+Entering spinning phase
+Internal
+NPC ID
+:
+127
+“
+The air is getting colder around you...
+”
+Not to be confused with
+Skeletron
+, the pre-Hardmode boss.
+Skeletron Prime
+is a
+Hardmode
+mechanical boss
+which is essentially a more difficult version of
+Skeletron
+. It consists of a head and four limbs, but, similarly to Skeletron, only the head needs to be defeated to defeat the boss.
+While Skeletron Prime is alive, its exclusive music
+Skeletron Prime
+will play. When
+Otherworldly music
+(Desktop, Console and Mobile versions)
+is enabled, the track
+Boss 2 (Otherworldly)
+will play instead.
+Contents
+1
+Summoning and spawning
+2
+Arms
+3
+Behavior
+4
+Notes
+5
+Achievements
+6
+Tips
+7
+Trivia
+8
+See also
+9
+History
+10
+References
+Summoning and spawning
+[
+edit
+]
+Skeletron Prime can be summoned manually using a
+Mechanical Skull
+at
+night
+(7:30 PM to 4:30 AM).
+It also has a
+1/10 (10%)
+chance to spawn naturally at dusk (7:30 PM) during Hardmode once a
+Demon or Crimson Altar
+has been destroyed, as long as it has not yet been defeated at least once in the current world. When spawning naturally, its arrival is announced by the
+status message
+"
+The air is getting colder around you...
+"
+.
+If Skeletron Prime is not defeated by dawn (4:30 AM), it will enrage and permanently behave much like a
+Dungeon Guardian
+. It will cease using its limbs and instead charge at the player at extremely high speeds, dealing usually lethal damage upon contact.
+Arms
+[
+edit
+]
+Prime Cannon
+Classic
+Expert
+Master
+Statistics
+Type
+Boss Part
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Prime Cannon AI
+Damage
+30
+/
+51
+/
+76
+(contact)
+80
+160
+240
+(
+Bomb
+)
+[
+2
+]
+Max Life
+7000
+/
+10500
+/
+13387
+Defense
+23
+KB
+Resist
+100%
+Immune to
+Projectile created
+Projectile created
+Projectile created
+Skeletron Prime Bomb
+Sounds
+Hurt
+Killed
+Bomb launch
+Bomb explosion
+Internal
+NPC ID
+:
+128
+Internal
+Projectile ID
+:
+102
+Prime Saw
+Classic
+Expert
+Master
+Statistics
+Type
+Boss Part
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Prime Saw AI
+Damage
+56
+/
+95
+/
+143
+Max Life
+9000
+/
+13500
+/
+17212
+Defense
+38
+KB
+Resist
+100%
+Immune to
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+129
+Prime Vice
+Classic
+Expert
+Master
+Statistics
+Type
+Boss Part
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Prime Vice AI
+Damage
+52
+/
+88
+/
+133
+Max Life
+9000
+/
+13500
+/
+17212
+Defense
+34
+KB
+Resist
+100%
+Immune to
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+130
+Prime Laser
+Classic
+Expert
+Master
+Statistics
+Type
+Boss Part
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Prime Laser AI
+Damage
+29
+/
+49
+/
+74
+(contact)
+50
+100
+150
+(
+Death Laser
+)
+[
+3
+]
+Max Life
+6000
+/
+9000
+/
+11475
+Defense
+20
+KB
+Resist
+100%
+Immune to
+Projectile created
+Projectile created
+Projectile created
+Death Laser
+Sounds
+Hurt
+Killed
+Attack
+Internal
+NPC ID
+:
+131
+Internal
+Projectile ID
+:
+100
+Behavior
+[
+edit
+]
+Skeletron Prime's appearance during the spinning phase.
+Skeletron Prime's head constantly endeavors to remain between 31.5 and 12.5 tiles above the player and within 6.25 tiles of either side of the player. It can accelerate infinitely in order to move back into this area. The head does not actively attempt to make contact with the player.
+[
+1
+]
+Skeletron Prime's four limbs all have unique attacks:
+Prime Cannon fires bombs every 2.33 seconds that do not destroy tiles
+[
+4
+]
+, usually up into the air rather than directly at the player. It usually stays above the player.
+Prime Saw usually remains under the player, moving up and down.
+Prime Vice will swipe around wildly, making occasional lunges at the player. It usually remains diagonal to the player.
+Prime Laser shoots red Death Lasers every 3.33 seconds, similar to those of
+Retinazer
+and
+The Destroyer
+, and is always pointed at a player. It usually stays horizontal to the player.
+Every 10 seconds, Skeletron Prime will enter a spinning phase for 6.67 seconds, in which its attacks become more aggressive:
+Skeletron Prime's head will grow spikes and start spinning towards the player at
+10 mph
+, exactly like how its pre-Hardmode counterpart
+Skeletron
+does. Damage and defense are doubled to 94 /
+160
+/
+240
+damage and 48 defense.
+[
+1
+]
+In
+Expert Mode
+(Desktop, Console and Mobile versions)
+, the base spinning speed is
+31 mph
+and is increased the further the player is away, up to a maximum of
+76 mph
+at a distance of 37.5 tiles.
+Prime Cannon will aim at the player directly and decrease its cooldown between firing to 0.67 seconds.
+Prime Saw will begin homing directly towards the player's location.
+Prime Vice becomes more aggressive and frequently lunges towards the player.
+Prime Laser will fire lasers every 1.33 seconds.
+Skeletron Prime lets out a
+roar
+every time it enters the spinning phase.
+If Skeletron Prime is not killed before
+dawn
+(4:30 AM), it will enrage and permanently behave like a faster Dungeon Guardian, increasing its velocity
+[
+5
+]
+and usually killing the player instantly upon contact: its damage and defense is increased to 9,999.
+[
+1
+]
+It will remain in this state until defeated, even if it becomes night again. Killing Skeletron Prime in this form still counts as defeating it and it will drop its items normally.
+If the player is more than 375 tiles away, Skeletron Prime will start moving downwards and will quickly despawn.
+[
+1
+]
+Notes
+[
+edit
+]
+This content is transcluded from
+Mechanical bosses § Notes
+.
+When spawning naturally, a mechanical boss spawns exactly 81 in-game minutes (at 8:51 PM) after the status message has appeared. Being in a layer lower than the
+Surface
+at that moment, or, in singleplayer, exiting the world during that timespan, will prevent the boss from spawning naturally.
+With the
+1/10 (10%)
+chance of spawning naturally at dusk, the resulting chance for each mechanical boss is initially
+1/30 (3.33%)
+. Once one of them has been defeated, the remaining two have a resulting
+1/20 (5%)
+chance of spawning naturally, and after defeating the second one, the last one has the full chance of
+1/10 (10%)
+.
+An
+Eye of Cthulhu
+naturally spawning will take precedence over a mechanical boss naturally spawning.
+[
+6
+]
+A
+Lantern Night
+(Desktop, Console and Mobile versions)
+occurring will prevent a mechanical boss from naturally spawning. However, summoning a mechanical boss using one of the summon items will cancel out the Lantern Night, just like any other boss summon.
+In worlds that combine the
+For the Worthy
+(Desktop, Console and Mobile versions)
+and
+Remix
+(Desktop, Console and Mobile versions)
+seeds, the player cannot summon the mechanical bosses separately, they have to summon the
+Mechdusa
+instead.
+It is possible to summon a mechanical boss in
+pre-Hardmode
+if the summoning item is brought in from another world. However, if the Wall of Flesh has not been defeated,
+Plantera's Bulbs
+will not start spawning.
+The Bombs fired by the Prime Cannon explode upon contact with
+platforms
+as well as
+Planter Boxes
+.
+Achievements
+[
+edit
+]
+Buckets of Bolts
+•
+“Defeat the three nocturnal mechanical menaces: the Twins, the Destroyer, and Skeletron Prime.”
+Defeat all three
+mechanical bosses
+.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Mecha Mayhem
+•
+“Do battle against the Twins, the Destroyer, and Skeletron Prime simultaneously and emerge victorious.”
+Summon all three
+mechanical bosses
+simultaneously and defeat all of them.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Slayer of Worlds
+•
+“Defeat every boss in Terraria.”
+Defeat every
+boss
+in the game.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Tips
+[
+edit
+]
+For more elaborate strategies on defeating Skeletron Prime, including
+weapon
+and
+arena
+recommendations, see
+Guide:Skeletron Prime strategies
+.
+Unhindered movement is crucial when Skeletron Prime's head starts spinning, as it deals double the regular damage.
+Wings
+greatly aid in moving vertically, and flattened terrain or a
+sky bridge
+are convenient for horizontal movement.
+Although it is a little more time-consuming, focusing on the arms first is very rewarding. Once Skeletron Prime's head is no longer shielded by anything, the fight becomes a lot easier. Prioritize damage on the arm which is causing the most damage or disruption, so it can be destroyed and removed from the fight as quick as possible.
+A good idea is to focus on the Prime Laser first, as it is harder to dodge than the other limbs.
+Due to Skeletron Prime's overall high defense, inflicting it with
+Ichor
+is effective, as it is not immune to it. Note that most Ichor weapons lack in damage compared to other weapons, so they should only be used periodically for inflicting the debuff.
+Trivia
+[
+edit
+]
+Skeletron Prime's head, arms, and all four limbs.
+Skeletron Prime will open and shut its mouth for the entire duration of the battle, except for when its head is spinning. This is a purely cosmetic effect.
+Skeletron Prime's joints that connect its arms and head continuously emit fire and smoke particles in a similar manner to that of Skeletron's joints.
+It is the only mechanical boss whose name contains the
+pre-Hardmode
+boss's name. Furthermore, it used to be the only mechanical boss that shared boss music with its pre-Hardmode variant. Additionally, its name does not begin with the word
+The
+, unlike the other two mechanical bosses.
+Unlike
+Skeletron
+, Skeletron Prime's defense doubles when its head is spinning.
+Although Skeletron Prime's head is immune to
+Penetrated
+(Desktop, Console and Mobile versions)
+, its limbs are not.
+Normally, Skeletron Prime's head has 2000 less health than
+Plantera
+, but in
+Expert Mode
+(Desktop, Console and Mobile versions)
+and
+Master Mode
+(Desktop, Console and Mobile versions)
+, they both have the same amount.
+Skeletron Prime is the only boss with more than two arms.
+The sprite file for Skeletron Prime's arms is named
+Arm_Bone_2
+.
+– According to the
+Terraria
+lore pages
+, Skeletron Prime was one of the three mechanical recreations of Cthulhu's missing organs. It is a recreation of part of Cthulhu's skeleton.
+The
+Bestiary
+entry for  Skeletron Prime:
+"
+Mechanically reconstructed for reviving Cthulhu, this Skeletron has more arms than ever before, and a variety of fierce weapons.
+"
+See also
+[
+edit
+]
+The Destroyer
+The Twins
+Mechdusa
+History
+[
+edit
+]
+For changes which affect all the mechanical bosses, see
+mechanical bosses history
+.
+Desktop version
+Desktop 1.4.5.0
+:
+Daytime damage increased from 1000 to 9999.
+Can no longer be dodged via accessories when enraged during daytime.
+The
+Paladin's Shield
+can no longer deflect any instant-kill damage from Skeletron Prime.
+Fixed Prime Laser not firing properly.
+Fixed Prime Cannon's bombs appearing in the wrong position after exploding in multiplayer.
+Changed boss track to
+Skeletron Prime
+. Previously played
+Boss 1
+.
+Desktop 1.4.1.2
+: Prime Cannon's Bombs will now explode on contact with
+Planter Boxes
+.
+Desktop 1.4.1
+: Skeletron Prime is now vulnerable to Cursed Inferno.
+Desktop 1.4.0.1
+:
+Skeletron Prime AI overhaul: will now act similar to Skeletron and spin faster in
+Expert Mode
+.
+Prime Cannon's Bombs now explode on platforms rather than going through them.
+Added two Master Mode drops,
+Robotic Skull
+and
+Skeletron Prime Relic
+.
+Desktop 1.3.5
+: Sprite updated. Old sprite was
+.
+Desktop 1.3.0.1
+: Added an Expert Mode drop,
+Mechanical Battery Piece
+.
+Desktop 1.2.3
+:
+Increased health, damage and defense of most parts.
+Now drops
+Skeletron Prime Mask
+.
+Fixed bug where the player could defeat Skeletron Prime by destroying the Prime Cannon hand and not Skeletron Prime itself.
+Desktop 1.2
+:
+Now has a chance to spawn naturally at dusk with the message: "
+The air is getting colder around you...
+".
+Will now drop 20–40
+Souls of Fright
+, instead of 20–30.
+Now drops
+Skeletron Prime Trophy
+.
+Reduced health, damage and defense of all parts and head.
+Desktop 1.1
+: Introduced.
+Console version
+Console 1.0.933.1
+: Added Expert mode drop, Mechanical Battery Piece. (
+)
+Console 1.0.750.0
+: Added Expert mode drop, Mechanical Battery Piece. (
+)
+Console-Release
+: Introduced.
+Mobile version
+Mobile 1.1.5536
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+1.2
+1.3
+1.4
+1.5
+1.6
+1.7
+Information taken from the
+Desktop
+1.4.5.5
+source code, method
+AI()
+in
+Terraria.NPC.cs
+. The relevant part is the
+aiStyle == 32
+block.
+↑
+Information taken from the
+Desktop
+1.4.0.5
+source code, methods
+AI_106()
+in
+Terraria.Projectile.cs
+and
+Kill()
+in
+Terraria.Projectile.cs
+. The relevant parts are under
+type == 102
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3
+source code, method
+AI()
+in
+Terraria.NPC.cs
+. The relevant part is the
+aiStyle == 36
+block. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+In
+For the Worthy
+(Desktop, Console and Mobile versions)
+, the Bombs
+do
+destroy tiles.
+↑
+Skeletron Prime's velocity is based on its distance to the player, following this formula:
+[math]\displaystyle{ \text{velocity}_{\text{mph}} = \frac{9}{11} * \text{distance}_{\text{tiles}} + \frac{1125}{22} }[/math]
+It ranges from
+51 mph
+at a distance of zero tiles to
+164 mph
+at a distance of 137.5 tiles, where it is capped.
+Information taken from the
+Desktop
+1.4.1.2
+source code, method
+AI()
+in
+Terraria.NPC.cs
+. The relevant part is the
+aiStyle == 32
+block. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+UpdateTime()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

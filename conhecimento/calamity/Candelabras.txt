@@ -1,0 +1,728 @@
+Candelabras
+Statistics
+Type
+Furniture
+–
+Light source
+Placeable
+Dimensions
+2 wide × 2 high
+Use time
+15
+Average
+Rarity
+Sell
+3
+Research
+1 required
+Placed Candelabras
+Placed animated Candelabras
+Candelabras
+are
+furniture
+items that emit light. The Calamity Mod currently adds seventeen types of candelabras to the game, each corresponding to specific
+sets of furniture
+.
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Sacrilegious Candelabra
+Occult Brick
+(5)
+Torch
+(3)
+Altar of the Accursed
+Ashen Candelabra
+Smooth Brimstone Slag
+(5)
+Torch
+(3)
+Ashen Altar
+Cosmilite Candelabra
+Cosmilite Brick
+(5)
+Torch
+(3)
+Cosmic Anvil
+Exo Candelabra
+Exo Plating
+(5)
+Torch
+(3)
+Draedon's Forge
+Silva Candelabra
+Silva Crystal
+(5)
+Torch
+(3)
+Glass Kiln
+Wulfrum Candelabra
+Wulfrum Plating
+(5)
+Torch
+(3)
+Heavy Work Bench
+Botanic Candelabra
+Uelibloom Brick
+(5)
+Torch
+(3)
+Living Loom
+Plagued Candelabra
+Plagued Containment Brick
+(5)
+Torch
+(3)
+Plague Infuser
+Profaned Candelabra
+Profaned Rock
+(5)
+Torch
+(3)
+Profaned Crucible
+Statigel Candelabra
+Statigel Block
+(5)
+Torch
+(3)
+Solidifier
+Abyss Candelabra
+Smooth Abyss Gravel
+(5)
+Torch
+(3)
+Void Condenser
+Stratus Candelabra
+Stratus Brick
+(5)
+Torch
+(3)
+Void Candelabra
+Smooth Voidstone
+(5)
+Torch
+(3)
+Acidwood Candelabra
+Acidwood
+(5)
+Torch
+(3)
+Work Bench
+Ancient Navystone Candelabra
+Ancient Smooth Navystone
+(5)
+Torch
+(3)
+Driftwood Candelabra
+Driftwood
+(5)
+Torch
+(3)
+Marnite Candelabra
+Polished Marnite Block
+(4)
+Torch
+(3)
+Monolith Candelabra
+Astral Monolith
+(5)
+Torch
+(3)
+Navystone Candelabra
+Smooth Navystone
+(5)
+Torch
+(3)
+Otherworldly Candelabra
+Otherworldly Stone
+(5)
+Torch
+(3)
+total: 20 row(s)
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Introduced Driftwood Candelabra, Marnite Candelabra, and Navystone Candelabra.
+Renamed Eutrophic Candelabra to Ancient Navystone Candelabra.
+Ancient Navystone Candelabra now uses Ancient Smooth Navystone in its recipe instead of Navystone, and now requires a Work Bench to craft instead of a Eutrophic Shelf.
+Botanic Candelabra now requires a Living Loom to craft instead of a Botanic Planter.
+Monolith Candelabra now requires a Work Bench to craft instead of a Monolith Amalgam.
+Otherworldly Candelabra now requires a Work Bench to craft instead of an Ancient Manipulator.
+Silva Candelabra now requires a Glass Kiln to craft instead of a Silva Basin.
+Statigel Candelabra now requires a Solidifier to craft instead of a Static Refiner.
+Stratus Candelabra now requires a Void Condenser to craft instead of an Ancient Manipulator.
+Wulfrum Candelabra now requires a Heavy Work Bench to craft instead of a Wulfrum Labstation.
+All Candelabras now have a sell price of
+3
+.
+Fixed Monolith Candelabra still drawing glowmasks while invisible through Echo Coating.
+2.0.3.007
+: Fixed improper sprite cropping on Ashen Candelabra.
+2.0.3.006
+: Fixed Stratus Candelabra missing flame and spark effects.
+2.0.3.005
+:
+Abyss Candelabra now uses 3 Torches in its recipe instead of 3 Lumenyl.
+Ashen Candelabra now uses 3 Torches in its recipe instead of 3 Unholy Cores.
+Botanic Candelabra now uses 3 Torches in its recipe instead of 3 Jungle Spores.
+Eutrophic Candelabra now uses 3 Torches in its recipe instead of 3 Sea Prisms.
+Exo Candelabra now uses 3 Torches in its recipe instead of 3 Draedon Power Cells.
+Monolith Candelabra now uses 5 Astral Monolith and 3 Torches in its recipe instead of 15 Astral Monolith and 3 Stardust.
+Otherworldly Candelabra now uses 5 Otherworldly Stone and 3 Torches in its recipe instead of 15 Otherworldly Stone and 3 Cosmilite Bricks.
+Plagued Candelabra now uses 3 Torches in its recipe instead of 2 Plague Cell Canisters and 3 Wires.
+Sacrilegious Candelabra now uses 3 Torches in its recipe instead of 3 Ashes of Calamity.
+Silva Candelabra now uses 3 Torches in its recipe instead of 3 Effulgent Feathers.
+Stratus Candelabra now uses 3 Torches in its recipe instead of 3 Lumenyl.
+Void Candelabra now uses 3 Torches in its recipe instead of 3 Lumenyl.
+Fixed Acidwood Candelabra, Exo Candelabra, Monolith Candelabra, and Otherworldly Candelabra's item names being overridden in Journey Mode's research tab.
+2.0.3.002
+: Ashen Candelabra, Exo Candelabra, and Sacrilegious Candelabra now use the
+rarity.
+2.0.2.002
+:
+Wulfrum Candelabra now uses 5 Wulfrum Plating and 3 Torches in its recipe instead of 10 Wulfrum Metal Scraps.
+Changed the map icon color of Wulfrum Candelabra from
+#475F72 ●
+to
+#649964 ●
+.
+2.0.2.001
+: Introduced Wulfrum Candelabra.
+2.0.1.002
+: Introduced Sacrilegious Candelabra.
+1.5.1.001
+:
+Introduced Acidwood Candelabra and Exo Candelabra.
+No longer count as torches.
+All Calamity Candelabras now share the same minimap icon names instead of being identical to their item names.
+All Calamity Candelabras now use the map icon color
+#FDDD03 ●
+instead of having distinct map icon colors per set.
+1.5.0.001
+:
+Otherworldly Candelabra now requires an Ancient Manipulator to craft instead of a Draedon's Forge.
+Cosmilite Candelabra now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Resprited Statigel Candelabra, Stratus Candelabra, and Void Candelabra. Previous sprites were
+1.4.5.001
+: Renamed "Plagued Plate Candelabra" to "Plagued Candelabra".
+1.4.3.002
+: Ashen Candelabra, Profaned Candelabra, and Statigel Candelabra now have new visual flame effects.
+1.4.3.001
+: Introduced Monolith Candelabra.
+1.4.2.106
+: Resprited Profaned Candelabra. Previous sprite was
+1.4.2.003
+:
+Introduced Botanic, Eutrophic, Otherworldly, Plagued Plate, Silva, and Stratus Candelabras.
+Changed the light color for Ashen Candelabra.
+Fixed a sheeting error on Profaned Candelabra.
+1.4.1.002
+: Resprited Cosmilite Candelabra. Previous sprite was
+1.3.4.101
+: Introduced Abyss, Ashen, Cosmilite, Profaned, Statigel, and Void Candelabras.
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

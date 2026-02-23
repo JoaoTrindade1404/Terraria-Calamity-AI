@@ -1,0 +1,747 @@
+Elysian Aegis
+Statistics
+Type
+Shield
+–
+Accessory
+–
+Crafting material
+Defense
+5
+Tooltip
+Grants immunity to knockback
+Allows the ability to dash, empowered by holy fire
+This dash can ram through enemies without taking damage
+'Blessed by the Profaned Flame'
+Inflicts
+Debuff
+Holy Flames
+100% chance
+Debuff duration
+5 seconds (Shield bash)
+Debuff tooltip
+Dissolving from holy light
+Rarity
+Sell
+30
+Research
+1 required
+Sounds
+Ram Explosion
+Dropped by
+Entity
+Quantity
+Rate
+Providence, the Profaned Goddess
+1
+100%
+The
+Elysian Aegis
+is a post-
+Moon Lord
+shield
+accessory
+that is dropped by
+Providence, the Profaned Goddess
+. It grants the following effects while equipped:
++5
+defense
+Immunity to
+knockback
+The ability to perform a holy ram
+dash
+by double-tapping the
+◀ Left
+or
+▶ Right
+keys, with a base distance of 28 blocks. Hitting enemies with the dash deals 500 melee damage, causes an explosion for an additional 500 typeless damage, inflicts the
+Holy Flames
+debuff, and grants the player 12
+immunity frames
+for each enemy hit. The dash itself is affected by melee damage bonuses, while the explosion is affected by all damage stats.
+Contents
+1
+Crafting
+1.1
+Used in
+2
+Trivia
+3
+History
+Crafting
+[
+edit
+]
+Used in
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Asgardian Aegis
+Asgard's Valor
+Elysian Aegis
+Cosmilite Bar
+(10)
+Ascendant Spirit Essence
+(4)
+Cosmic Anvil
+total: 1 row(s)
+Trivia
+[
+edit
+]
+Aegis
+is the name of Athena's and Zeus' shield from Greek mythology.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed defense boost from 10 to 5, and ram explosion damage from 500 to 100. Explosion best-class scaling damage now excludes damage from rogue stealth when determining the best class.
+No longer grants immunity to any debuffs.
+Can now only ram enemies in the first 16 frames of the dash.
+2.0.4.003
+: Nerfed defense boost from 16 to 10.
+2.0.4.001
+: Increased sell price from
+24
+to
+30
+.
+2.0.3.008
+:
+Buffed shield bash damage from 250 to 500 and explosion damage from 120 to 500, but nerfed defense boost from 18 to 16.
+No longer increases max health by 30.
+Increased the size of its bash explosion, and it now additionally grants immunity to Brimstone Flames, Cursed Inferno, Daybroken, Hellfire, and Shadowflame.
+Improved the dust visuals of its dash, and added screenshake and a particle effect for its explosion.
+2.0.3.007
+: Removed a redundant line in its tooltip.
+2.0.3.002
+: Can no longer receive the Elysian Guard buff by pressing the
+Elysian Guard
+key.
+2.0.2.001
+:
+No longer creates holy eruptions on hit.
+Now inflicts Holy Flames for 5 seconds upon bashing an enemy.
+1.5.1.001
+:
+Buffed defense boost from 8 to 18.
+Now grants immunity to On Fire!.
+Eruptions now inflict Holy Flames for 4 seconds instead of 5.
+1.5.0.001
+:
+Nerfed hit cooldown on shield bash geysers from 2 to 10.
+Shield bashes now grant 6 immunity frames instead of 4.
+Shield bashes no longer give immunity frames if the player already has immunity frames.
+Nerfed dash length from 29 blocks to 28 and max health boost from 40 to 30. It no longer grants 2 life regeneration.
+Nerfed explosion damage from 210 to 160 and holy eruption damage from 140 to 105.
+1.4.5.003
+: Removed the ability to toggle its dash by changing visibility.
+1.4.5.001
+: Nerfed dash damage from 500 to 350, explosion damage from 500 to 210, and eruption damage from 380 to 140.
+1.4.3.002
+: Added the line "Blessed by the Profaned Flame" to tooltip.
+1.4.3.001
+:
+Now drops for each player.
+Now grants immunity to Holy Flames.
+Fixed dash not benefitting from increased all-class damage.
+Explosion and eruption now function in PvP.
+1.4.2.104
+: Now uses the
+rarity instead of
+.
+1.4.2.003
+: Resprited equipped sprite.
+1.4.2.001
+:
+Buffed Elysian Guard damage boost from 10% to 15%, but nerfed defense boost from 25 to 20.
+Can no longer be dropped with Elysian Wings at the same time, with it taking priority.
+1.4.1.001
+: Nerfed life regeneration boost from 3 to 2.
+1.3.2.001
+:
+Nerfed max health boost from 100 to 40, and defense boost from 10 to 8.
+Resprited. Previous sprite was
+1.2.4.205
+: Fixed tooltip erroneously stating that the player must double tap down to activate Elysian Guard instead of using its dedicated hotkey.
+1.2.4.202
+: Now has a dedicated hotkey to toggle buff instead of being toggled with visibility.
+1.2.4.002
+: Fixed a bug which prevented the player from dashing again if they held the movement key down after dashing.
+1.2.4.001
+: Increased dash speed.
+1.2.3.001
+: Can now have its dash toggled by visibility and reduced its velocity.
+1.2.1.002
+: Nerfed Elysian Guard's damage, critical strike chance, and defense boosts by 50%.
+1.2.0.004
+: Nerfed damage and critical strike chance boosts from Elysian Guard from 8% to 4%, and defense boost from 20% to 10%.
+1.1.7.941
+: Guard now increases damage and critical strike chance by 8% instead of 4%, defense by 20% instead of 10%, decreases movement speed by 25% instead of 50%, and now decreases acceleration and run speed by 60%.
+1.1.7.861
+: Explosions now hit every 4 frames.
+1.1.7.855
+: Holy eruptions now hit every 2 frames.
+1.1.7.809
+: Now internally uses the
+rarity, meaning it can no longer be destroyed in Lava.
+1.1.7.56
+: Fixed Elysian Guard not activating properly.
+1.1.7
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

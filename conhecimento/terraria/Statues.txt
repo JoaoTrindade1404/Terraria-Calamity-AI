@@ -1,0 +1,2415 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Statues
+.
+Statues
+Statistics
+Type
+Furniture
+Placeable
+✔️
+(2 wide × 3 high)
+Use time
+15
+(Very fast)
+Rarity
+00*
+Sell
+60
+CC
+Research
+1 required
+Internal
+Item ID
+:
+52, 360, 438–478, 1152–1154, 2672, 2702–2737, 3651–3662, 3708–3720, 4342, 4355, 4360, 4397, 4466, 5317–5319
+Internal
+Tile ID
+:
+105 (normal), 337 (text), 349 (Mushroom), 531 (Boulder)
+For the enemy, see
+Statue (enemy)
+.
+“
+Angel Statue you say? I'm sorry, I'm not a junk dealer.
+—
+The
+Merchant
+Statues
+are
+furniture
+items. While some are purely decorative, others have a functional effect when connected to
+wires
+and activated: Depending on the statue, upon activation it may spawn
+enemies
+, drop
+items
+, or teleport an
+NPC
+to the statue's location. Most statues can be found already
+placed
+in any area
+underground
+(most frequently in the
+Dungeon
+,
+Underground Cabins
+, and
+Cavern
+level), though Angel Statues also appear in
+Chests
+. Like all furniture, a
+pickaxe
+, a
+drill
+, or
+explosives
+are used to collect them.
+There are a total of 117 different statues: 25 decoration statues, 36 text and numerical statues, and 56 functional
+mechanisms
+.
+Contents
+1
+Functional statues
+1.1
+Enemy statues
+1.2
+Critter statues
+1.3
+Other statues
+2
+Decorative statues
+3
+Text statues
+4
+Spawn limits
+5
+Notes
+6
+Tips
+7
+Trivia
+8
+History
+9
+References
+Functional statues
+[
+edit
+]
+See also:
+Guide:Wiring
+The 56 functional statues can be further categorized into 3 subtypes: 26 enemy statues, 22 critter statues, and 9 other statues. These statues can be
+wired
+and activated to spawn
+enemies
+or
+critters
+, drop items, teleport a random
+NPC
+to their location, or cause other unique effects.
+Enemy statues
+[
+edit
+]
+See
+Spawn limits
+below for limitations that apply to these functional statues.
+Wire
+connecting a
+1 Second Timer
+to two
+Slime Statues
+submerged in
+lava
+for harvesting
+Gel
+.
+Enemies spawned by statues usually drop items when defeated, making them suitable for
+farming
+. The following restrictions apply:
+Statue-spawned enemies never drop any
+coins
+or
+food
+items, or any of the other
+non-specific drops
+(
+souls
+,
+Biome Keys
+, etc.).
+Since they do not drop coins, statue-spawned enemies will never spawn a
+Dungeon Spirit
+when defeated.
+The other usual item drops of an enemy have a significantly reduced rate, with a set factor per enemy type. Moreover, the player must deal damage to the enemy in order for it to drop its loot. No loot will be dropped if the enemy is killed solely with damage from
+traps
+,
+NPCs
+, and/or
+lava
+. Damage dealt by
+minions
+and
+sentries
+counts as player damage.
+There are four exceptions which have no drop rate factor:
+Armed Zombie
+,
+Crab
+,
+Slime
+, and
+Wall Creeper Statues
+. Enemies spawned by these statues drop their loot at the normal rates and regardless of player interaction.
+Hearts
+and
+Stars
+are subject to the same drop rate reduction, with the same four aforementioned exceptions.
+Defeating statue-spawned enemies is registered by the
+Tally Counter
+(and its upgrades) and counts as progress towards the
+banner
+and
+Bestiary
+counters, granting the player their respective banner every 50
+[
+a
+]
+kills. Again, this requires the player to deal damage to the enemy before it dies.
+[
+b
+]
+Certain types of enemy statues can be generated wired to a
+Pressure Plate
+, forming a
+statue trap
+.
+[
+1
+]
+Other statues can be accidentally wired to Pressure Plates if they happen to overlap with other
+traps
+.
+Spawn enemies
+Statue
+Enemy
+Factor
+[
+2
+]
+Requires player kill
+[
+3
+]
+Notes
+Armed Zombie Statue
+Internal
+Item ID
+: 3719
+Armed Zombie
+n/a
+No
+Bat Statue
+Internal
+Item ID
+: 443
+Cave Bat
+0.2
+Yes
+Cave Bats can inflict the
+Feral Bite
+debuff in
+Expert Mode
+.
+Can appear in
+statue traps
+.
+Blood Zombie Statue
+Internal
+Item ID
+: 3720
+Blood Zombie
+0.05
+Yes
+Does not drop
+Bloody Tears
+.
+Bone Skeleton Statue
+Internal
+Item ID
+: 3712
+Skeleton
+(
+Expert Mode
+variant)
+0.2
+Yes
+Can appear in
+statue traps
+.
+Chest Statue
+Internal
+Item ID
+: 463
+Mimic
+0
+n/a
+Does not drop loot.
+Spawned Mimics resemble the appropriate Chest type for the current
+biome
+.
+Chest Statues can still spawn Mimics in
+pre-Hardmode
+.
+Corrupt Statue
+Internal
+Item ID
+: 466
+Eater of Souls
+0.05
+Yes
+Crab Statue
+Internal
+Item ID
+: 454
+Crab
+n/a
+n/a
+Can appear in
+statue traps
+.
+Does not have items to drop. The
+Shrimp Po' Boy
+is a food item and can therefore never be dropped by statue-spawned enemies.
+Drippler Statue
+Internal
+Item ID
+: 3710
+Drippler
+0.05
+Yes
+Does not drop
+Bloody Tears
+.
+Eyeball Statue
+Internal
+Item ID
+: 471
+Demon Eye
+0.05
+Yes
+Goblin Statue
+Internal
+Item ID
+: 441
+Goblin Scout
+0.01
+Yes
+Granite Golem Statue
+Internal
+Item ID
+: 3718
+Granite Golem
+0.2
+Yes
+Harpy Statue
+Internal
+Item ID
+: 3715
+Harpy
+0.05
+Yes
+Hoplite Statue
+Internal
+Item ID
+: 3717
+Hoplite
+0.05
+Yes
+Hornet Statue
+Internal
+Item ID
+: 452
+Hornet
+0.05
+Yes
+Imp Statue
+Internal
+Item ID
+: 449
+Fire Imp
+0.05
+Yes
+Jellyfish Statue
+Internal
+Item ID
+: 459
+Blue Jellyfish
+0.2
+Yes
+Medusa Statue
+Internal
+Item ID
+: 3714
+Medusa
+0.05
+Yes
+Spawnable in
+pre-Hardmode
+but will not drop loot.
+Pigron Statue
+Internal
+Item ID
+: 3716
+Pigron
+(Any)
+0.05
+Yes
+Spawnable in
+pre-Hardmode
+but will not drop loot.
+Needs an area 6 tiles wide and 3 tiles high to spawn (otherwise produces merely a puff of smoke).
+Spawns in a random color.
+Piranha Statue
+Internal
+Item ID
+: 478
+Piranha
+0.2
+Yes
+Shark Statue
+Internal
+Item ID
+: 2672
+Shark
+0.2
+Yes
+Needs an area 7 tiles wide and 3 tiles high to spawn (otherwise produces merely a puff of smoke).
+Skeleton Statue
+Internal
+Item ID
+: 446
+Skeleton
+0.2
+Yes
+Slime Statue
+Internal
+Item ID
+: 440
+Blue Slime
+n/a
+No
+Can appear in
+statue traps
+.
+Undead Viking Statue
+Internal
+Item ID
+: 3713
+Undead Viking
+0.25
+Yes
+Unicorn Statue
+Internal
+Item ID
+: 3709
+Unicorn
+0.05
+Yes
+Spawnable in
+pre-Hardmode
+but will not drop loot.
+Needs an area 6 tiles wide and 3 tiles high to spawn (otherwise produces merely a puff of smoke).
+Wall Creeper Statue
+Internal
+Item ID
+: 3708
+Wall Creeper
+n/a
+n/a
+Wraith Statue
+Internal
+Item ID
+: 3711
+Wraith
+0.05
+Yes
+Spawnable in
+pre-Hardmode
+but will not drop loot.
+Critter statues
+[
+edit
+]
+See
+Spawn limits
+below for limitations that apply to these functional statues.
+Critters
+spawned from these statues cannot be caught with the
+Bug Net
+,
+Lavaproof Bug Net
+, or
+Golden Bug Net
+. Attempting to do so will cause the critter to disappear in a puff of smoke.
+All critter statues are crafted at a
+Heavy Assembler
+where
+Ecto Mist
+is present.
+Spawn critters
+Statue
+Critter
+Recipe
+Notes
+Bird Statue
+Internal
+Item ID
+: 464
+Bird
+Cardinal
+Blue Jay
+Stone Block
+50
+Any Bird
+5
+Produces
+Bird
+when decrafted via
+Shimmer
+.
+Buggy Statue
+Internal
+Item ID
+: 3662
+Grubby
+Sluggy
+Buggy
+Stone Block
+50
+Any Jungle Bug
+5
+Produces
+Grubby
+when decrafted via Shimmer.
+Bunny Statue
+Internal
+Item ID
+: 445
+Bunny
+Stone Block
+50
+Bunny
+5
+Bunnies spawned during a
+Blood Moon
+will instantly transform into
+Corrupt Bunnies
+or
+Vicious Bunnies
+.
+Corrupt and Vicious Bunnies do not count as statue-spawned, so they are not affected by the
+spawn limit
+and drop loot as normal.
+Bunnies spawned in
+For the Worthy
+worlds will be transformed into
+Explosive Bunnies
+that do
+no
+damage when they explode.
+Butterfly Statue
+Internal
+Item ID
+: 3652
+Butterfly
+(Any)
+Stone Block
+50
+Any Butterfly
+5
+Produces
+Monarch Butterfly
+when decrafted via Shimmer.
+Cockatiel Statue
+Internal
+Item ID
+: 5319
+Yellow Cockatiel
+Gray Cockatiel
+Stone Block
+50
+Any Cockatiel
+5
+Produces
+Yellow Cockatiel
+when decrafted via Shimmer.
+Dragonfly Statue
+Internal
+Item ID
+: 4342
+Dragonfly
+(Any)
+Stone Block
+50
+Any Dragonfly
+5
+Produces
+Black Dragonfly
+when decrafted via Shimmer.
+Duck Statue
+Internal
+Item ID
+: 3659
+Duck
+Mallard Duck
+Stone Block
+50
+Any Duck
+5
+Produces
+Duck
+when decrafted via Shimmer.
+Firefly Statue
+Internal
+Item ID
+: 3654
+Firefly
+Lightning Bug
+Stone Block
+50
+Any Firefly
+5
+Produces
+Firefly
+when decrafted via Shimmer.
+Fish Statue
+Internal
+Item ID
+: 444
+Goldfish
+Stone Block
+50
+Goldfish
+5
+When
+raining
+, Goldfish will start walking, ignoring the spawn cap.
+Goldfish spawned during a
+Blood Moon
+will instantly transform into
+Corrupt Goldfish
+or
+Vicious Goldfish
+.
+Corrupt and Vicious Goldfish do not count as statue-spawned, so they are not affected by the
+spawn limit
+.
+Frog Statue
+Internal
+Item ID
+: 3661
+Frog
+Stone Block
+50
+Frog
+5
+Grasshopper Statue
+Internal
+Item ID
+: 3657
+Grasshopper
+Stone Block
+50
+Grasshopper
+5
+Macaw Statue
+Internal
+Item ID
+: 5317
+Scarlet Macaw
+Blue Macaw
+Stone Block
+50
+Any Macaw
+5
+Produces
+Scarlet Macaw
+when decrafted via Shimmer.
+Mouse Statue
+Internal
+Item ID
+: 3658
+Mouse
+Stone Block
+50
+Mouse
+5
+Owl Statue
+Internal
+Item ID
+: 4397
+Owl
+Stone Block
+50
+Owl
+5
+Penguin Statue
+Internal
+Item ID
+: 3660
+Penguin
+Blue Penguin
+Stone Block
+50
+Penguin
+5
+Penguins spawned during a
+Blood Moon
+will instantly transform into
+Corrupt Penguins
+or
+Vicious Penguins
+.
+Corrupt and Vicious Penguins do not count as statue-spawned, so they are not affected by the
+spawn limit
+and drop loot as normal.
+Produces
+Penguin
+when decrafted via Shimmer.
+Scorpion Statue
+Internal
+Item ID
+: 3655
+Scorpion
+Black Scorpion
+Stone Block
+50
+Any Scorpion
+5
+Produces
+Scorpion
+when decrafted via Shimmer.
+Seagull Statue
+Internal
+Item ID
+: 4360
+Seagull
+Stone Block
+50
+Seagull
+5
+Snail Statue
+Internal
+Item ID
+: 3656
+Snail
+(
+80%
+)
+Glowing Snail
+(
+20%
+)
+Stone Block
+50
+Any Snail
+5
+Produces
+Snail
+when decrafted via Shimmer.
+Squirrel Statue
+Internal
+Item ID
+: 3651
+Squirrel
+Stone Block
+50
+Any Squirrel
+5
+Produces
+Squirrel
+when decrafted via Shimmer.
+Toucan Statue
+Internal
+Item ID
+: 5318
+Toucan
+Stone Block
+50
+Toucan
+5
+Turtle Statue
+Internal
+Item ID
+: 4466
+Turtle
+Jungle Turtle
+Stone Block
+50
+Any Turtle
+5
+Produces
+Turtle
+when decrafted via Shimmer.
+Worm Statue
+Internal
+Item ID
+: 3653
+Worm
+Stone Block
+50
+Worm
+5
+Other statues
+[
+edit
+]
+See
+Spawn limits
+below for limitations that apply to these functional statues.
+King and Queen Statues can only teleport NPCs that are currently alive and have been rescued.
+Teleport NPC
+Statue
+Effect
+Affected NPCS
+King Statue
+Internal
+Item ID
+: 476
+Teleports a random male
+NPC
+to the statue's location
+Guide
+Merchant
+Demolitionist
+Dye Trader
+Angler
+Painter
+Golfer
+Arms Dealer
+Tavernkeep
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Wizard
+Tax Collector
+Truffle
+Pirate
+Cyborg
+Santa Claus
+Traveling Merchant
+Queen Statue
+Internal
+Item ID
+: 477
+Teleports a random female
+NPC
+to the statue's location
+Nurse
+Zoologist
+Dryad
+Stylist
+Mechanic
+Party Girl
+Steampunker
+Princess
+Drop items
+Statue
+Drops
+Bomb Statue
+Internal
+Item ID
+: 453
+Bomb
+Heart Statue
+Internal
+Item ID
+: 473
+Heart
+Star Statue
+Internal
+Item ID
+: 438
+Star
+Other effects
+Statue
+Effect
+Mushroom Statue
+Internal
+Item ID
+: 470
+Emits blue glow similar to
+Mushroom grass
+.
+(not a valid
+light source
+for NPC
+houses
+)
+Boulder Statue
+Internal
+Item ID
+: 4355
+Spawns a moving
+Boulder
+, identical to the one a player can place, and only placeable on the underside of blocks.
+Can be crafted:
+50
++ 5
+( @
+&
+Ecto Mist
+)
+Bast Statue
+Internal
+Item ID
+: 4276
+Provides
+The Bast Defense
+buff
+to players in its vicinity, which grants +5 defense.
+Angel Statue
+Internal
+Item ID
+: 52
+Sometimes found in
+Chests
+.
+Turns into an
+Aether Monolith
+when thrown into
+Shimmer
+, and can be dropped from the
+Jungle Mimic
+which only spawns in
+Celebration Mk 10
+and
+Zenith
+worlds.
+Decorative statues
+[
+edit
+]
+Decorative statues have no function and only serve as decoration. They are generally found placed
+underground
+. The three Lihzahrd statues are only found in the
+Jungle Temple
+, and are the only statues that do not appear to be made of stone. The Armor Statue can also be crafted with
+50
+at a
+Work Bench
+.
+Anvil Statue
+Internal
+Item ID
+: 468
+Armor Statue
+Internal
+Item ID
+: 360
+Axe Statue
+Internal
+Item ID
+: 465
+Boomerang Statue
+Internal
+Item ID
+: 461
+Boot Statue
+Internal
+Item ID
+: 462
+Bow Statue
+Internal
+Item ID
+: 460
+Cross Statue
+Internal
+Item ID
+: 458
+Gargoyle Statue
+Internal
+Item ID
+: 450
+Gloom Statue
+Internal
+Item ID
+: 451
+Hammer Statue
+Internal
+Item ID
+: 455
+Pickaxe Statue
+Internal
+Item ID
+: 469
+Pillar Statue
+Internal
+Item ID
+: 472
+Pot Statue
+Internal
+Item ID
+: 474
+Potion Statue
+Internal
+Item ID
+: 456
+Reaper Statue
+Internal
+Item ID
+: 447
+Shield Statue
+Internal
+Item ID
+: 442
+Spear Statue
+Internal
+Item ID
+: 457
+Sunflower Statue
+Internal
+Item ID
+: 475
+Sword Statue
+Internal
+Item ID
+: 439
+Tree Statue
+Internal
+Item ID
+: 467
+Woman Statue
+Internal
+Item ID
+: 448
+Lihzahrd Statue
+Internal
+Item ID
+: 1152
+Lihzahrd Guardian
+Statue
+Internal
+Item ID
+: 1154
+Lihzahrd Watcher
+Statue
+Internal
+Item ID
+: 1153
+Text statues
+[
+edit
+]
+These are crafted at the
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+with
+50
+each.
+'A' Statue
+Internal
+Item ID
+: 2712
+'B' Statue
+Internal
+Item ID
+: 2713
+'C' Statue
+Internal
+Item ID
+: 2714
+'D' Statue
+Internal
+Item ID
+: 2715
+'E' Statue
+Internal
+Item ID
+: 2716
+'F' Statue
+Internal
+Item ID
+: 2717
+'G' Statue
+Internal
+Item ID
+: 2718
+'H' Statue
+Internal
+Item ID
+: 2719
+'I' Statue
+Internal
+Item ID
+: 2720
+'J' Statue
+Internal
+Item ID
+: 2721
+'K' Statue
+Internal
+Item ID
+: 2722
+'L' Statue
+Internal
+Item ID
+: 2723
+'M' Statue
+Internal
+Item ID
+: 2724
+'N' Statue
+Internal
+Item ID
+: 2725
+'O' Statue
+Internal
+Item ID
+: 2726
+'P' Statue
+Internal
+Item ID
+: 2727
+'Q' Statue
+Internal
+Item ID
+: 2728
+'R' Statue
+Internal
+Item ID
+: 2729
+'S' Statue
+Internal
+Item ID
+: 2730
+'T' Statue
+Internal
+Item ID
+: 2731
+'U' Statue
+Internal
+Item ID
+: 2732
+'V' Statue
+Internal
+Item ID
+: 2733
+'W' Statue
+Internal
+Item ID
+: 2734
+'X' Statue
+Internal
+Item ID
+: 2735
+'Y' Statue
+Internal
+Item ID
+: 2736
+'Z' Statue
+Internal
+Item ID
+: 2737
+'0' Statue
+Internal
+Item ID
+: 2702
+'1' Statue
+Internal
+Item ID
+: 2703
+'2' Statue
+Internal
+Item ID
+: 2704
+'3' Statue
+Internal
+Item ID
+: 2705
+'4' Statue
+Internal
+Item ID
+: 2706
+'5' Statue
+Internal
+Item ID
+: 2707
+'6' Statue
+Internal
+Item ID
+: 2708
+'7' Statue
+Internal
+Item ID
+: 2709
+'8' Statue
+Internal
+Item ID
+: 2710
+'9' Statue
+Internal
+Item ID
+: 2711
+Spawn limits
+[
+edit
+]
+Entities within range count towards spawn limit.
+Functional statues have two kinds of spawn limits: input cooldown and number limit.
+The 6 tiles (2×3) a statue occupies can all be used as wire inputs, and the statue will enter a cooldown period upon activating. During this cooldown, activations from any
+trigger devices
+(
+Switches
+,
+timers
+,
+Pressure Plates
+, etc.) will be ignored. All six inputs share the cooldown with each other.
+Activation of a spawning statue will
+not
+produce an item/character if a certain quantity of that entity already exists within a certain range. The range boundary is a circle, centered on the statue's spawning point.
+Statue type
+Spawn limits
+Input cooldown
+[
+4
+]
+Number limit
+[
+5
+]
+Distance (D) to Range Boundary
+Enemy and critter statues
+0.5 seconds
+3
+12.5 tiles (200 pixels)
+6
+37.5 tiles (600 pixels)
+10
+Anywhere in the world
+Bomb
+,
+Heart
+, and
+Star Statue
+10 seconds
+3
+18.75 tiles (300 pixels)
+6
+50 tiles (800 pixels)
+10
+Anywhere in the world
+King
+and
+Queen Statue
+5 seconds
+n/a
+n/a
+Boulder Statue
+15 seconds
+n/a
+n/a
+Example:
+A new
+Bunny
+will not be spawned by an activated
+Bunny Statue
+if 3 or more Bunnies already exist within a 200-pixel radius.
+Creatures spawned by Bunny,
+Fish
+, and
+Penguin Statues
+during a
+Blood Moon
+will immediately turn into their evil forms:
+Corrupt
+/
+Vicious Bunny
+,
+Corrupt
+/
+Vicious Goldfish
+, and
+Corrupt
+/
+Vicious Penguin
+, respectively. These evil forms do not count against the spawn limits, making it possible to spawn large numbers of these enemies from statues. The same is true of Goldfish which start walking during
+rain
+, and Explosive Bunnies from Bunny Statues in
+For the Worthy
+worlds. Another exception is the
+Bomb Statue
+, since
+Bombs
+may group together into stacks of up to 9999 and each stack counts as a single entity.
+Bunny and
+Squirrel Statues
+will spawn their usual
+critters
+in a
+Cavern
+town, not their
+gem
+versions (e.g. regular
+Bunny
+instead of
+Amethyst Bunny
+).
+Notes
+[
+edit
+]
+The
+Old Man
+,
+Skeleton Merchant
+& all
+Town pets
+cannot be teleported with either NPC Statue.
+Statue-spawned enemies and critters will not be transformed in
+shimmer
+and will despawn instead.
+The Horseman's Blade
+'s Flaming Jacks cannot be summoned from hitting statue-spawned enemies or critters.
+All functional and decorative statues (except
+Turtle Statues
+,
+Owl Statues
+,
+Boulder Statues
+,
+Bast Statues
+, and
+Lihzahrd Statues
+) have a chance to be found already placed underground and inside
+Underground Cabins
+.
+Worlds contain up to 2, 3, or 4 of each type of pre-placed statues, depending on the
+world size
+. Underground Cabins can contain additional ones.
+Already placed
+Slime Statues
+,
+Bat Statues
+,
+Skeleton Statues
+, and
+Crab Statues
+are always
+trapped
+.
+Despite its name, the
+Armor Statue
+cannot be used to display
+armor
+. Instead, armor is showcased using
+Mannequins
+and
+Womannequins
+.
+Tips
+[
+edit
+]
+Some statues can be used to create useful mechanisms due to the stats or
+AI
+of the spawned entity:
+Statues that spawn weak enemies (e.g.
+Slime Statue
+) can be used to create
+invulnerability
+mechanisms to shield against heavy-damage attacks.
+Bird
+and
+Crab Statues
+can be used to make
+Bird and Crab engines
+, respectively.
+When spawning weak enemies into lava, it is most efficient to use a
+1/2 Second Timer
+. This is just the amount of time it takes for them to be killed by the lava, meaning they will be killed as fast as they can be spawned.
+The
+Metal Detector
+can help find statues, indirectly, by detecting the
+Chest
+within
+Underground Cabins
+, which sometimes contain statues. Note that
+Hardmode ores
+,
+Life Crystals
+, and
+Life Fruits
+have priority over Chests, making this more difficult in Hardmode.
+Spelunker Potions
+can also be used to the same effect.
+Slimes spawned by the Slime Statue during the
+Slime Rain
+event can help add to the number required to summon the
+King Slime
+.
+Statue-spawned
+Armed Zombies
+,
+Blue Slimes
+,
+Crabs
+, and
+Wall Creepers
+drop
+Hearts
+and
+Stars
+as usual when killed, if the player is not at maximum
+health
+or
+mana
+respectively. They do so even if the player does not deal damage to them. If their statues are set up with a timer and lava near a player arena, this can provide a fairly steady supply of mana and health restoration.
+On the one hand, this bypasses the Heart and Star Statues' tight limits on nearby spawns; on the other, the Hearts and Stars do not spawn in advance, only when the player is below their respective maximums.
+Since the effects of the
+Life Drain
+work on statue-spawned enemies, the player can build a pit with any
+timer
+spawning weak enemies to recover health during a boss fight.
+Bunny
+,
+Fish
+, and
+Penguin Statues
+are suitable for farming
+Bunny Hoods
+during a
+Blood Moon
+, since the evil forms of the spawned critters do not have a spawning limit.
+Boulder Statues can be used to create hovering objects. This can be done by placing down the Boulder Statue and using
+Block Swap
+to swap the ceiling (i.e. the blocks the statue is hanging from) to gravity-affected blocks (
+Sand
+,
+Silt
+,
+Slush
+, etc.), then placing down the desired object (e.g.
+furniture
+) on top of those blocks, and finally removing the Boulder Statue. This will make the gravity-affected blocks fall and leave the object placed on them suspended in midair.
+Trivia
+[
+edit
+]
+Sprite comparisons
+Sword Statue and old Copper Broadsword
+Shield Statue and Cobalt Shield
+The placed sprites of the
+Sword
+and
+Shield Statues
+resemble the
+Copper Broadsword
+(prior to its resprite in
+1.3.0.1
+) and
+Cobalt Shield
+, respectively.
+The
+Pillar Statue
+is the only statue that does not have a base. In addition, pillars are already commonly made of stone making the name a bit redundant: any statue of a pillar would just be a regular pillar.
+The
+Corrupt Statue
+does not have a
+Crimson
+counterpart.
+The two unimplemented statues introduced in the
+1.3.2
+update.
+Tile sprites for the
+Seagull
+and
+Owl Statues
+were added to the game files in
+1.3.2
+, but the items that place them were not implemented until
+1.4.0.1
+.
+Before the
+1.1
+update, the
+Angel Statue
+could be neither placed nor sold, and had no apparent use in the game. It is the subject of a running in-game joke, whereby
+NPCs
+will make reference to its useless nature, though after
+1.4.4
+it was finally given a purpose.
+Redigit
+confirmed that it was originally intended to function as a
+double-jump
+item, but it was later replaced with the
+Cloud in a Bottle
+further in the game's development.
+[
+6
+]
+Vases
+and Statues share the same
+sprite sheet
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Stack limit increased from 99 to 9999.
+Added Cockatiel, Macaw, and Toucan Statues.
+The Angel Statue is now used to craft the
+Aether Monolith
+via
+shimmer
+.
+Desktop 1.4.3.3
+: Heart and Star Statues are now twice as likely to be placed during
+world generation
+compared to other statues.
+Desktop 1.4.2.3
+: Angel Statues can now be dropped by
+Jungle Mimics
+.
+Desktop 1.4.1
+: All statues can now spawn in any world, regardless of difficulty, removing the Expert/Master Mode exclusivity of the Armed Zombie Statue and the Bone Skeleton Statue.
+Desktop 1.4.0.1
+:
+The two unused statue textures are now obtainable, and are called the Seagull Statue and the Owl Statue.
+Added a drop rate reduction factor to Bone Throwing Skeletons, Cave Bats, Piranhas, Sharks, and Skeletons (all 0.2) as well as Hoplites (0.05) spawned by statues.
+As a result, these enemies now also require some form of player damage to drop their loot.
+Corrupt, Eyeball, Goblin, Hornet, and Imp Statues now spawn their respective enemies.
+All of the enemies spawned by these statues have a drop rate reduction factor of 0.05 (except for Goblin Scouts, which have a factor of 0.01) and therefore require some form of player damage to drop their loot.
+Added a drop rate reduction factor of 0.2 to Granite Golems and Jellyfish. As a result, these enemies now also require some form of player damage to drop their loot.
+Pigrons spawned from statues no longer drop Bacon.
+Critter statues are now placed during world generation.
+Critter statues now also require
+Ecto Mist
+to be present nearby in order to craft them.
+Desktop 1.3.4.1
+: Fixed
+Tavernkeep
+not reacting to the King Statue.
+Desktop 1.3.2
+:
+Added two new unused statue textures.
+Walking
+Goldfish
+spawned from statues can no longer be captured with
+Bug Nets
+.
+Desktop 1.3.1.1
+: Fixed Grasshopper Statue having no recipe.
+Desktop 1.3.1
+:
+Added Armed Zombie, Blood Zombie, Bone Skeleton, Drippler, Granite Golem, Harpy, Hoplite, Medusa, Pigron, Undead Viking, Unicorn, Wall Creeper, and Wraith Statues.
+Blood Zombies, Dripplers, Harpies, Medusas, Pigrons, Unicorns, and Wraiths spawned by these statues have their drop rates reduced by a factor of 0.05. Undead Vikings spawned by their statue have their drop rates reduced by a factor of 0.25.
+Statue-spawned enemies which have a drop rate reduction factor now require some form of player damage to drop their loot (even if the killing blow is done with lava, traps, etc.).
+Some
+Verify
+enemies spawned by new statues are non-aggressive during the daytime.
+Added Buggy, Butterfly, Duck, Firefly, Frog, Grasshopper, Mouse, Penguin, Scorpion, Snail, Squirrel, and Worm Statues.
+All critter statues can now be crafted.
+Critters spawned from statues can no longer be captured with Bug Nets (except walking Goldfish).
+Old statue sprites updated:
+Functional
+Bat Statue
+Bird Statue
+Bomb Statue
+Bunny Statue
+Chest Statue
+Crab Statue
+Fish Statue
+Heart Statue
+Jellyfish Statue
+King Statue
+Piranha Statue
+Queen Statue
+Shark Statue
+Skeleton Statue
+Slime Statue
+Star Statue
+Decorative
+Angel Statue
+Anvil Statue
+Armor Statue
+Axe Statue
+Boomerang Statue
+Boot Statue
+Bow Statue
+Corrupt Statue
+Cross Statue
+Eyeball Statue
+Gargoyle Statue
+Gloom Statue
+Goblin Statue
+Hammer Statue
+Hornet Statue
+Imp Statue
+Mushroom Statue
+Pickaxe Statue
+Pillar Statue
+Pot Statue
+Potion Statue
+Reaper Statue
+Shield Statue
+Spear Statue
+Sunflower Statue
+Sword Statue
+Tree Statue
+Woman Statue
+Text
+'A' Statue
+'B' Statue
+'C' Statue
+'D' Statue
+'E' Statue
+'F' Statue
+'G' Statue
+'H' Statue
+'I' Statue
+'J' Statue
+'K' Statue
+'L' Statue
+'M' Statue
+'N' Statue
+'O' Statue
+'P' Statue
+'Q' Statue
+'R' Statue
+'S' Statue
+'T' Statue
+'U' Statue
+'V' Statue
+'W' Statue
+'X' Statue
+'Y' Statue
+'Z' Statue
+'0' Statue
+'1' Statue
+'2' Statue
+'3' Statue
+'4' Statue
+'5' Statue
+'6' Statue
+'7' Statue
+'8' Statue
+'9' Statue
+Desktop 1.3.0.1
+:
+Skeleton Statues can now generate as part of
+statue traps
+.
+Chest Statues can now be found in generated houses in Underground Deserts.
+All of the six tiles of a functional statue now share the same cooldown, preventing the use of multiple
+timers
+to spawn six times as many enemies or items.
+Mimics
+and
+Sharks
+spawned by statues placed in the
+post-Plantera Dungeon
+no longer have a chance to spawn
+Dungeon Spirits
+.
+Fixed bug where
+KO Cannon
+could drop from statue-spawned enemies.
+Fixed a bug where Hearts and enemies could be spawned from a statue using wires faster than intended.
+Fixed a bug where Piranha Statues were not being generated properly when a world was created.
+Mushroom Statues will now light up when wired.
+Desktop 1.2.4
+:
+Armor Statue recipe changed, now requires 50
+instead of 100 (still crafted
+@
+Work Bench
+).
+Added the Shark Statue (found generated Underground) and craftable letter and number statues (crafted from 50
+@
+Heavy Assembler
+).
+Desktop 1.2.3.1
+:
+The King Statue now correctly summons the
+Traveling Merchant
+.
+The Queen Statue now correctly summons the
+Stylist
+.
+Desktop 1.2.0.3
+:
+The
+Lucky Coin
+no longer causes statue-spawned enemies to drop
+coins
+.
+The King Statue and Queen Statue now correctly summon new NPCs.
+Desktop 1.2.0.2
+:
+Hardmode
+boss-summoning items
+no longer drop from statue-spawned enemies.
+Statues will no longer spawn on
+Thin Ice
+.
+Desktop 1.2
+:
+All statues are now freed with a
+pickaxe
+instead of a
+hammer
+.
+Corrupt Goldfish and Bunnies spawned from statues no longer drop coins.
+Added Lihzahrd, Lihzahrd Guardian, and Lihzahrd Watcher Statues, found in the
+Jungle Temple
+.
+Desktop 1.1.1
+: Statues no longer turn into Armor Statues when they are smashed from the top.
+Desktop 1.1
+:
+Angel Statue is now placeable and stackable (max 99), sell value increased from
+1
+CC
+to
+60
+CC
+, and removed tooltip ('It does not do anything.').
+Angel Statue sprite updated. Old sprite was
+.
+Renamed Statue to Armor Statue.
+Added Bomb, Heart, Star, Bird, Bunny, Fish, Bat, Chest, Crab, Jellyfish, Piranha, Skeleton, Slime, King, Queen, Anvil, Axe, Boomerang, Boot, Bow, Corrupt, Cross, Eyeball, Gargoyle, Gloom, Goblin, Hammer, Hornet, Imp, Mushroom, Pickaxe, Pillar, Pot, Potion, Reaper, Shield, Spear, Sunflower, Sword, Tree, and Woman Statues.
+Desktop 1.0.6
+: Added Statue (
+later renamed
+to Armor Statue), found or crafted
+@
+Work Bench
+from 100
+.
+Desktop 1.0.5
+: Angel Statue tooltip placed within quotes.
+Desktop 1.0.4
+: Angel Statue is now more difficult to find.
+Desktop-Release
+: Introduced Angel Statue. It cannot be held, placed, nor equipped.
+Console version
+Console 1.0.933.1
+: Made changes from PS4’s 1.0.750.0 update. (
+)
+Console 1.0.750.0
+: (
+)
+Skeleton Statues can generate as part of
+statue traps
+.
+Chest Statues can now be found in generated houses in Underground Deserts.
+All of the six tiles of a functional statue now share the same cooldown, preventing the use of multiple
+timers
+to spawn six times as many enemies or items.
+Mimics
+and
+Sharks
+spawned by statues placed in the
+post-Plantera Dungeon
+no longer have a chance to spawn
+Dungeon Spirits
+.
+The Mushroom Statue will now light up when wired.
+Updated sprites to match Desktop 1.3.1.
+Console 1.07
+:
+Armor Statue recipe changed, now requires 50
+instead of 100 (still crafted
+@
+Work Bench
+).
+Added the Shark Statue (found generated Underground) and craftable letter and number statues (crafted from 50
+@
+Heavy Assembler
+).
+Console 1.02
+:
+All statues are now freed with a pickaxe instead of a hammer.
+Corrupt Goldfish and Bunnies spawned from statues no longer drop coins.
+Added Lihzahrd, Lihzahrd Guardian, and Lihzahrd Watcher Statues, found in the
+Jungle Temple
+.
+Statues no longer generate on Thin Ice.
+The Lucky Coin no longer causes statue-spawned enemies to drop coins.
+Hardmode boss-summoning items no longer drop from statue-spawned enemies.
+Console-Release
+: Introduced with mechanics, recipes, and variants of Desktop 1.1.1.
+Mobile version
+Mobile 1.2.11212
+:
+Armor Statue recipe changed, now requires 50
+instead of 100 (still crafted
+@
+Work Bench
+).
+Added the Shark Statue (found generated Underground) and craftable letter and number statues (crafted from 50
+@
+Heavy Assembler
+).
+Mobile 1.2.6508
+:
+All statues are now freed with a pickaxe instead of a hammer.
+Corrupt Goldfish and Bunnies spawned from statues no longer drop coins.
+Added Lihzahrd, Lihzahrd Guardian, and Lihzahrd Watcher Statues, found in the
+Jungle Temple
+.
+Statues no longer generate on Thin Ice.
+The Lucky Coin no longer causes statue-spawned enemies to drop coins.
+Hardmode boss-summoning items no longer drop from statue-spawned enemies.
+Mobile 1.1.5536
+:
+Angel Statue is now placeable and stackable (max 99), sell value increased from
+1
+CC
+to
+60
+CC
+, and removed tooltip ('It does not do anything.').
+Updated sprite to match Desktop 1.1.
+Renamed Statue to Armor Statue.
+Added Bomb, Heart, Star, Bird, Bunny, Fish, Bat, Chest, Crab, Jellyfish, Piranha, Skeleton, Slime, King, Queen, Anvil, Axe, Boomerang, Boot, Bow, Corrupt, Cross, Eyeball, Gargoyle, Gloom, Goblin, Hammer, Hornet, Imp, Mushroom, Pickaxe, Pillar, Pot, Potion, Reaper, Shield, Spear, Sunflower, Sword, Tree, and Woman Statues.
+Mobile-Release
+: Introduced with mechanics, recipes, and variants of Desktop 1.0.6.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced with mechanics, recipes, and variants of Desktop 1.2.4.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, field
+StatuesWithTraps
+in
+Terraria.WorldBuilding.GenVars.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Drop chance reduction factor. The actual item drop chance can be calculated by multiplying the original chance by this factor. For example,
+Skeletons
+normally drop a
+Bone Sword
+with a chance of
+1/200 (0.5%)
+, but due to their reduction factor of 0.2, the Bone Sword's drop rate from statue-spawned Skeletons is reduced to
+1/1000 (0.1%)
+. A factor of 0 means that no items can be dropped at all. If there is no factor (listed as "
+n/a
+"), then the drop chance is unchanged. Information taken from the
+Desktop
+1.4.4.9
+source code, field
+Sets.StatueSpawnedDropRarity
+in
+Terraria.ID.NPCID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Does not drop items when killed by damage solely from
+traps
+,
+NPCs
+, and/or
+lava
+.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+HitWireSingle()
+in
+Terraria.Wiring.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+MechSpawn()
+in
+Terraria.NPC.cs
+and
+MechSpawn()
+in
+Terraria.Item.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Fun fact: The Angel Statue was originally going to be the jump item before cloud in a bottle. Took me hours to sprite so I left it in.
+↑
+Some enemies have different kill counts.
+See
+Non-default kill count
+.
+↑
+Even for the four exceptions (Armed Zombie, Crab, Slime, and Wall Creeper Statues). They may drop loot without player interaction but are not counted for progress without player interaction.
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

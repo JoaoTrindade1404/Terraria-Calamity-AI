@@ -1,0 +1,565 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+See also:
+More traps please
+No Traps
+is a
+special world seed
+. Its name is a sarcastic reference to how it generates significantly more
+traps
+in the world than usual.
+The following seeds can be used to generate a No Traps world (case-insensitive):
+[
+1
+]
+no traps
+notraps
+Contents
+1
+Gameplay changes
+2
+World generation changes
+2.1
+General
+2.2
+Surface
+2.3
+Underground and Cavern
+2.4
+Dungeon
+2.5
+Jungle Temple
+2.6
+The Underworld
+3
+World icons
+4
+Tips
+5
+History
+6
+References
+Gameplay changes
+[
+edit
+]
+The player cannot see
+Wires
+and other usually invisible wire-related objects (e.g.
+Actuators
+, the range of
+Logic Sensor (Player Above)
+) before defeating
+Skeletron
+.
+[
+2
+]
+Note that this is only a visual change; players can still place and remove these as normal.
+In addition,
+Dart Trap Slimes
+are 25 times more likely to appear than in other seeds.
+World generation changes
+[
+edit
+]
+Example of trap generation and density in a No Traps world (Torches added for visibility by player). Wired
+statues
+and a
+Bouncy Boulder
+are visible.
+Trap generation within a
+Glowing Mushroom biome
+. In addition to wired
+statues
+and
+Explosives
+, note the piles of multiple
+Boulders
+.
+General
+[
+edit
+]
+Traps are 100 times as common, compared with a regular world.
+[
+3
+]
+Traps can spawn in
+Glowing Mushroom biomes
+.
+[
+4
+]
+All
+Gold Chests
+are replaced with
+Dead Man's Chests
+.
+[
+5
+]
+Statues
+are 15 times as common, compared with a regular world.
+[
+6
+]
+Gas Traps
+have a
+1/20 (5%)
+chance to appear in any Chest.
+Twice as many
+Boulders
+are designated to drop a
+Friendly Boulder
+when they break as in regular worlds.
+[
+7
+]
+Surface
+[
+edit
+]
+Dart Traps
+spawn on
+surface
+. There are relatively few near
+spawn point
+, but they become more frequent further away.
+Living Trees
+can spawn with
+Pressure plates
+and
+Explosives
+under them instead of
+Chests
+.
+Floating Islands
+spawn with traps, either Dart Traps,
+Explosives
+or both.
+One or both of the
+Oceans
+may generate with a variety of traps and Boulder piles.
+Underground and Cavern
+[
+edit
+]
+In addition to regular traps, a variety of unique, exclusive traps and trap configurations are generated:
+Bouncy Boulders
+, replacing Boulders in a Boulder trap. These bounce around wildly upon release, similar to the
+Bouncy Grenade
+and other bouncy player weapons.
+Life Crystal Boulders
+, which have the same sprite as
+Life Crystals
+, but will act as Boulders once mined, damaging the player. They turn into mined
+Life Crystals
+when they come to a rest.
+Occasional
+TNT Barrels
+.
+Underground Cabins
+generally spawn with traps inside them (
+Explosives
+or
+Dart Traps
+).
+Boulders tend to appear in open areas in groups, often found stacking on top of each other in a triangle, similar to how spherical objects tend to stack.
+[
+8
+]
+Many of the traps generate
+statues
+which are wired up. These appear to be random decorative or critter/enemy-spawning statues.
+These can appear in large groups all wired together in
+Glowing Mushroom biomes
+, which can cause very large armies of enemies to spawn at once when activated.
+Dungeon
+[
+edit
+]
+Boulders
+and
+Bouncy Boulders
+are generated inside the
+Dungeon
+, as well as
+Explosives
+attached to
+Pressure Plates
+.
+Jungle Temple
+[
+edit
+]
+TNT Barrels
+are very common in the
+Jungle Temple
+.
+The Underworld
+[
+edit
+]
+Geyser
+traps are far more frequent, and can generate inside
+Ruined House
+structures along with
+Dart Traps
+.
+World icons
+[
+edit
+]
+The No Traps world icon shows a regular tree with
+Wire
+coming from the base.
+Pre-Hardmode Corruption world icon.
+Pre-Hardmode Crimson world icon.
+Hardmode Corruption world icon.
+Hardmode Crimson world icon.
+Tips
+[
+edit
+]
+Because so many traps generate in this world, players can create one to harvest large amounts of
+mechanisms
+,
+Wire
+, and
+statues
+.
+Dangersense Potions
+are especially useful in No Traps worlds as they make it easier to find and avoid traps.
+Holding
+Pressure Plates
+reveals wire early on, which can help with early exploration.
+The
+Mechanical Lens
+and
+Wire Cutter
+, both sold by the
+Mechanic
+, can be used to reveal placed Wire and disable traps, making exploration much safer in the long run.
+It is highly recommended to craft them into
+The Grand Design
+, which provides easy wire cutting in long range.
+In the late game, a flying mount such as the
+Witch's Broom
+can negate the majority of traps by avoiding pressure plates.
+The large number of statues in this seed makes finding
+Heart statues
+and
+Star statues
+much easier.
+Geysers
+can easily ruin a
+Wall of Flesh
+fight. Make sure to clear them out on a long, clear path ahead of the fight, as they often cover every available surface, giving the player nowhere to safely land if not using a
+Hell Bridge
+.
+The
+Dead Man's Sweater
+reduces trap damage and debuff duration, which can be a lifesaver early on.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Wire vision being disabled pre-Skeletron moved from
+for the worthy
+to
+no traps
+.
+Desktop 1.4.4
+: Introduced.
+Console version
+Console 1.4.4
+: Introduced.
+Nintendo Switch version
+Switch 1.4.4
+: Introduced.
+Mobile version
+Mobile 1.4.4
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ProcessSpecialWorldSeeds()
+in
+Terraria.GameContent.UI.States.UIWorldCreation.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, property
+DrawWires
+in
+Terraria.GameContent.UI.WiresUI.Settings.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GenerateWorld()
+in
+Terraria.WorldGen.cs
+. The relevant world generation pass is called "Traps". There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+placeTrap()
+in
+Terraria.WorldGen.cs
+. The game will no longer check for nearby
+Mushroom grass
+before placing a trap in No Traps seed. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AddBuriedChest()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GenerateWorld()
+in
+Terraria.WorldGen.cs
+. The relevant world generation pass is called "Statues". There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+placeTrap()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GenerateWorld()
+in
+Terraria.WorldGen.cs
+. The relevant world generation pass is called "Pots". There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Special world seeds
+Not the Bees
+Drunk
+Celebration Mk 10
+The Constant
+For the Worthy
+No Traps
+Remix
+Zenith
+Skyblock
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

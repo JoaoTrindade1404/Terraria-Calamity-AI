@@ -1,0 +1,172 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Toybreaker Brick
+Statistics
+Type
+Brick
+Placeable
+✔️
+(1 wide × 1 high)
+Use time
+15
+(Very fast)
+Tooltip
+Breaks most toys when touched
+'NO FUN ALLOWED!'
+Rarity
+01*
+Buy
+2
+SC
+Sell
+40
+CC
+Research
+100 required
+Internal
+Item ID
+:
+5928
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+:
+740
+The
+Toybreaker Brick
+is a
+Hardmode
+, post-
+Plantera
+brick
+sold by the
+Cyborg
+for
+2
+SC
+, whose function is to despawn "toy" projectiles upon contact with them, like ones from
+Beach Balls
+and
+Kwad Racer Drones
+, returning them to the player's
+inventory
+.
+Notes
+[
+edit
+]
+The Toybreaker Brick breaks projectiles from the following items:
+[
+1
+]
+Kwad Racer Drone
+Wall Racer Car
+Football
+Beach Ball
+Release Lantern
+Glowstick
+Sticky Glowstick
+Bouncy Glowstick
+Spelunker Glowstick
+Rainbow Glowstick
+Fairy Glowstick
+Golf Ball
+Black Golf Ball
+Blue Golf Ball
+Brown Golf Ball
+Cyan Golf Ball
+Green Golf Ball
+Lime Golf Ball
+Orange Golf Ball
+Pink Golf Ball
+Purple Golf Ball
+Red Golf Ball
+Sky Blue Golf Ball
+Teal Golf Ball
+Violet Golf Ball
+Yellow Golf Ball
+Angry Trapper Kite
+Blue Kite
+Blue and Yellow Kite
+Bone Serpent Kite
+Bunny Kite
+Corrupt Bunny Kite
+Vicious Bunny Kite
+Crawltipede Kite
+Goldfish Kite
+Blue Jellyfish Kite
+Pink Jellyfish Kite
+Koi Kite
+Man Eater Kite
+Pigron Kite
+Red Kite
+Red and Yellow Kite
+Sand Shark Kite
+Shark Kite
+Spectrum Kite
+Unicorn Kite
+Wandering Eye Kite
+World Feeder Kite
+Wyvern Kite
+Yellow Kite
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.4
+: Toybreaker Bricks now break Release Lanterns.
+Desktop 1.4.5.3
+: Fixed Toybreaker Brick not breaking
+Sticky Glowsticks
+and certain
+kites
+.
+Desktop 1.4.5.2
+: Fixed Toybreaker Brick not breaking
+Glowsticks
+,
+Golf Balls
+, nor
+kites
+.
+Desktop 1.4.5.0
+: Introduced.
+Console version
+Console 1.4.5
+: Introduced.
+Mobile version
+Mobile 1.4.5
+: Introduced.
+Nintendo Switch version
+Switch 1.4.5
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, field
+Sets.BreaksFromToyBreaker
+in
+Terraria.ID.ProjectileID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.

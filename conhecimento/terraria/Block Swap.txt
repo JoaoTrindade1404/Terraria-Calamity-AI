@@ -1,0 +1,356 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Block Swap in action.
+Block Swap
+toggles
+Desktop
+icons
+Off
+On
+Mobile
+icons
+Off
+On
+Block Swap
+is a building mechanic that allows the player to replace placed
+blocks
+in a single step, rather than having to remove existing blocks manually first. Block Swap can be activated or de-activated via a
+toggle
+located
+to the left of the main
+inventory
+/
+in the tools menu below the inventory.
+Swapping blocks still requires that a player possess a
+tool
+with sufficient
+pickaxe power
+to free the target blocks, as the game performs a check for a tool of sufficient power before allowing Block Swaps to occur. Additionally, certain blocks can never be swapped via Block Swap (
+see list below
+).
+When Block Swap is enabled, the player can place blocks over existing placed blocks, causing new blocks to "swap" with those already placed. When swapping blocks, existing placed blocks are automatically freed and dropped for collection.
+Contents
+1
+Notes
+1.1
+Unswappable blocks
+2
+Tips
+3
+History
+Notes
+[
+edit
+]
+Paints
+and
+coatings
+on the existing block will be removed upon block swapping.
+Block swapping an inactive block (e.g. produced with
+Actuators
+) will make the newly placed block to remain inactive.
+Unswappable blocks
+[
+edit
+]
+Some blocks cannot be swapped:
+While using any tool with less than 110% pickaxe power (weaker than
+Cobalt Pickaxe
+), gravity-affected blocks (like
+sand
+,
+slush
+, and
+silt
+) can only be swapped from the top-most block and downwards. While using any tool with at least 110% pickaxe power, gravity-affected blocks can be swapped freely.
+Gravity-affected blocks can be swapped freely with each other, regardless of pickaxe power.
+Most types of
+furniture
+items cannot be swapped. Only the following types of furniture items can be swapped with an item of the same type:
+Campfires
+. They will always be turned on when swapped.
+Unlocked
+chests
+. They will remain their contents when swapped. The
+Dead Man's Chest
+will send out a
+wire
+signal when swapped.
+Torches
+. They will remain their on/off state when swapped.
+Blocks supporting
+trees
+or
+Fallen Logs
+cannot be swapped.
+Any type of
+grass
+on dirt, including the
+Corruption
+,
+Crimson
+, and
+Hallowed
+variants, cannot be swapped for
+Dirt Blocks
+.
+Likewise, grass on mud, such as
+Jungle grass
+or
+Mushroom grass
+, cannot be swapped out for
+Mud Blocks
+.
+Blocks in contact with
+lava
+cannot be swapped.
+Hive
+blocks can be swapped in by using a
+Hive Wand
+, but cannot be swapped out by other blocks.
+Bubbles
+,
+Hellstone
+,
+Smoke Blocks
+, and
+Living Fire Blocks
+cannot be swapped.
+Single floating
+walls
+(walls that are not connected to other walls or blocks) cannot be swapped.
+Tips
+[
+edit
+]
+Block Swap can be used to extract
+ore
+veins that are hanging over a cliff and would cause the player to fall when broken.
+This does not grant the
+Ooo! Shiny!
+achievement.
+Chlorophyte Ore
+can be swapped for
+Mud Blocks
+to collect the Chlorophyte while allowing it to grow back.
+This does not grant the
+Photosynthesis
+achievement.
+Blocks beneath a
+Demon Altar or Crimson Altar
+can be swapped without destroying the Altar.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Players can now blockswap blocks that are touching
+lava
+.
+Block Swapping a
+platform
+onto a sloped block will now clear the slope.
+Desktop 1.4.4
+:
+Torches and campfires can now be swapped.
+Players can now blockswap ropes out for platforms or minecart tracks if there is already a platform/minecart track to the side of the rope.
+Desktop 1.4.1
+: Gravity-affected blocks can now be swapped out from the topmost tile downwards. At high enough tiers of pickaxe, they can be swapped out from any position like other blocks.
+Desktop 1.4.0.4
+: Fixed a bug where blockswapped tiles maintain their cracked texture.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced with changes from Desktop 1.4.0.4.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced with changes from Desktop 1.4.0.4.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced with changes from Desktop 1.4.0.4.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

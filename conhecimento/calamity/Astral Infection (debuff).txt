@@ -1,0 +1,930 @@
+Astral Infection
+Statistics
+Type
+Debuff
+Effects
+No health regeneration
+-12 health per second
+-37.5 health per second and -5% contact damage (if enemy)
+Tooltip
+Your flesh is melting off
+For the biome, see
+Astral Infection
+.
+Astral Infection
+is a
+debuff
+inflicted by
+enemies
+that spawn in the
+Astral Infection
+biome
+and equipment themed around it. It damages both players and enemies it afflicts, as well as reducing enemy contact damage by 5%.
+Contents
+1
+Resistances
+2
+Causes
+2.1
+From the player and the environment
+2.2
+From NPCs
+3
+Immune NPCs
+4
+History
+Resistances
+[
+edit
+]
+The debuff is negated by the
+Hide of Astrum Deus
+,
+Infected Jewel
+, and
+Radiance
+accessories. In this case, the debuff is still present and will deal damage if the accessory is removed while affected by it.
+Causes
+[
+edit
+]
+From the player and the environment
+[
+edit
+]
+From
+Duration
+Chance
+Abandoned Slime Staff
+2 seconds
+100%
+Alula Australis
+3 seconds
+100%
+Astral armor
+2 seconds (Astral Star)
+100%
+Astral Blaster
+2 seconds
+100%
+Astral Hamaxe
+5 seconds
+100%
+Astral Ore
+Infinite (Contact)
+100%
+Astral Pickaxe
+5 seconds
+100%
+Astral Pike
+5 seconds (Spear)
+2 seconds (Star)
+100%
+Astral Scythe
+5 seconds (Contact)
+4 seconds (Scythe)
+100%
+Astral Staff
+4 seconds
+100%
+Astralachnea Staff
+30 seconds
+100%
+Aurora Blazer
+4 seconds
+100%
+Auroradical Throw
+3 seconds (Star)
+100%
+Borealis Bomber
+2 seconds (Impact and Explosion)
+100%
+Heavenfallen Stardisk
+4 seconds (Disk)
+3 seconds (Energy Bolts)
+100%
+Hide of Astrum Deus
+2 seconds (Astral Star)
+5 seconds (Explosion)
+100%
+Interstellar Stompers
+4 seconds (Explosion)
+100%
+Leonid Progenitor
+4 seconds (Bombshells, Large Comets)
+2 seconds (Small Comets, Stars)
+100%
+Nebulash
+4 seconds (Flail)
+100%
+Nucleogenesis
+3 seconds (On minion hits)
+100%
+Radiant Star
+2 seconds
+100%
+Regulus Riot
+3 seconds (Disk)
+1 second (Energy)
+100%
+Star Shower
+3 seconds
+100%
+Star Sputter
+4 seconds (Large Comet)
+2 seconds (Small Comet)
+100%
+Star-Tainted Generator
+3 seconds (On minion hits)
+100%
+Starbuster Core
+3 seconds (Astral Explosion)
+100%
+Starspawn Helix Staff
+2 seconds
+100%
+Stellar Cannon
+5 seconds
+100%
+Stellar Knife
+2 seconds
+100%
+Tau Cannon
+1 second (Bolt)
+1.5 seconds (Beam)
+3 seconds (Portal)
+100%
+The Microwave
+4 seconds (Yoyo)
+3 seconds (Aura)
+100%
+Titan Arm
+5 seconds
+100%
+Titan Heart armor
+2 seconds (Rogue strikes)
+5 seconds (Explosion)
+100%
+Ursa Sergeant
+2.5 seconds (On hit, to Player)
+100%
+From NPCs
+[
+edit
+]
+From
+Duration
+Chance
+Aries
+3 seconds
+100%
+Astraglomerate
+1.25 seconds
+100%
+Astral Slime
+3 seconds
+100%
+Astralachnea
+3 seconds
+100%
+Astrum Aureus
+1 second (Astral Laser)
+2 seconds (Astral Crystal)
+5 seconds (Contact)
+100%
+Astrum Deus Body
+3 seconds (Contact)
+2 seconds (Astral Mine, Astral God Ray)
+1 second (Astral Laser)
+100%
+Astrum Deus Head
+6 seconds
+100%
+Astrum Deus Tail
+3 seconds
+100%
+Atlas
+5 seconds
+100%
+Aureus Spawn
+2 seconds
+100%
+Fusion Feeder
+3 seconds
+100%
+Glomerling
+1 seconds
+100%
+Hadarian
+3 seconds
+100%
+Mantis
+3 seconds
+100%
+Nova
+3 seconds
+100%
+Seeker Spit
+3 seconds
+100%
+Sightseer Collider
+3 seconds
+100%
+Sightseer Spitter
+3 seconds
+100%
+Stellar Culex
+3 seconds
+100%
+Immune NPCs
+[
+edit
+]
+NPC
+Aries
+Astraglomerate
+Astral Probe
+Astral Slime
+Astralachnea
+Astrum Aureus
+Astrum Deus
+Atlas
+Aureus Spawn
+Ceaseless Void
+Cosmic Guardian
+Cosmic Lantern
+Cosmic Mine
+Dark Energy
+Draedon
+Eidolist
+Emerald Jewel
+Flame Pillar
+Fusion Feeder
+Glomerling
+Hadarian
+Lunatic Cultist
+Mantis
+Nova
+Phantom
+Polterghast
+Polterghast Hook
+Probe
+Rock Pillar
+Ruby Jewel
+Sapphire Jewel
+Sepulcher
+Sightseer Collider
+Sightseer Spitter
+Skeletron
+Spine of XB-∞ Hekate Body
+Spine of XB-∞ Hekate Head
+Spine of XB-∞ Hekate Tail
+Stellar Culex
+The Destroyer
+The Devourer of Gods Body
+The Devourer of Gods Body
+The Devourer of Gods Tail
+The Devourer of Gods Tail
+THE LORDE
+XM-05 Thanatos
+XM-05 Thanatos Body
+XM-05 Thanatos Head
+XM-05 Thanatos Tail
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+No longer reduces player damage by 10%.
+Resprited. Previous sprite was
+2.0.4.003
+: Decreased its reduced player damage from 15% to 10%.
+2.0.3.005
+:
+Increased damage against the player from 10 per second to 12.
+Added new visual effects when inflicted.
+2.0.2.001
+:
+Now decreases the player's damage by 15% instead of 10%.
+No longer reduces the player's movement speed.
+1.5.1.001
+:
+No longer decreases defense.
+Now decreases enemy contact damage by 5%, 7.5% if also inflicted with Irradiated.
+1.5.0.001
+: Now decreases player movement speed by 15% when inflicted.
+1.4.2.106
+: Now reduces both the player and NPCs' defense by 6.
+1.4.2.104
+: Introduced.
+v
+·
+d
+·
+e
+Buffs/Debuffs:
+Buffs
+•
+Debuffs
+Buffs
+Potions
+Anechoic Coating
+•
+Astral Injection
+•
+Baguette
+•
+Bloodfin Boost
+•
+Bounding
+•
+Calcium
+•
+Ceaseless Hunger
+•
+Gravity Normalizer
+•
+Omniscience
+•
+Photosynthesis
+•
+Shadow
+•
+Soaring
+•
+Sulphurskin
+•
+Weapon Imbue: Brimstone
+•
+Weapon Imbue: Crumbling
+•
+Weapon Imbue: Holy Flames
+•
+Zen
+•
+Zerg
+Armor
+Abyssal Madness
+•
+Baby Slime God
+•
+Blood Frenzy
+•
+Brimflame Frenzy
+•
+Daedalus Crystal
+•
+Empyrean Wrath
+•
+Hydrothermic Vent
+•
+Lil' Plaguebringer
+•
+Reaver Rage
+•
+Red Devil
+•
+Sea Snail
+•
+Shellfish
+•
+Silva Crystal
+•
+Silva Immunity
+•
+Tarra Life
+•
+Tarragon Cloak
+•
+Tarragon Immunity
+•
+Valkyrie
+Accessories
+Abyssal Diving Suit
+•
+Afflicted
+•
+Anahita
+•
+Archer of Lunamoon
+•
+Baby Boomer
+•
+Brimstone Elemental
+•
+Chi
+•
+Cloud Elemental
+•
+Devotion
+•
+Divine Bless
+•
+Encased
+•
+Fungal Clump
+•
+Gladiator Swords
+•
+Hallowed Defense
+•
+Hallowed Power
+•
+Hallowed Regen
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Ice Shield
+•
+Ocean's Blessing
+•
+Phantomic Empowerment
+•
+Phantomic Regen
+•
+Phantomic Shield
+•
+Popo
+•
+Profaned Crystal Whip Empowerment
+•
+The Profaned Soul
+•
+Rare Sand Elemental
+•
+Sand Elemental
+•
+Spirit Defense
+•
+Spirit Power
+•
+Spirit Regen
+•
+Water Elemental
+Friendly NPCs
+Amidias' Blessing
+•
+Mushy
+Items and Environment
+Adrenaline Mode
+•
+Chaos Candle
+•
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+•
+Limber
+•
+Rage Mode
+•
+Resilience
+•
+Spite
+•
+Tranquility Candle
+•
+Trippy
+•
+Vigor
+Weapons
+Ancient Mineral Shark
+•
+Aquatic Star
+•
+Ares' Cannons
+•
+Astral Jelly
+•
+Astral Probe
+•
+Avertor Bonus
+•
+Baby Blood Crawler
+•
+Baby Stormlion
+•
+Belladonna Spirit
+•
+Black Hawk
+•
+Brimseeker
+•
+Brittle Star
+•
+Calamari
+•
+Caustic Dragon
+•
+Celestial Dragons
+•
+Cinder Blossom
+•
+Concentrated Void
+•
+Coral Symbiosis
+•
+Corroslime
+•
+Cosmic Energy
+•
+Cosmic Freeze
+•
+Cosmic Viper
+•
+Cosmilamp
+•
+Crimslime
+•
+Daedalus Golem
+•
+Dank Creeper
+•
+Dazzling Stabber
+•
+Legion of Celestia
+•
+Endo Cooper
+•
+Endo Hydra
+•
+Entropy's Vigil
+•
+Eye of Night
+•
+Fiery Draconid
+•
+Finality
+•
+Flesh Ball
+•
+Flowers of Mortality
+•
+Frost Blossom
+•
+Gamma Hydra
+•
+Gastric Aberration
+•
+Glacial Embrace
+•
+Grax Boost
+•
+Haste
+•
+Haunted Dishes
+•
+Hermit Crab
+•
+Herring
+•
+Ice Clasper
+•
+Igneous Blade
+•
+Magic Hat
+•
+Mechworm
+•
+Midnight Sun UFO
+•
+Mini Plaguebringer
+•
+Miniature Eye of Cthulhu
+•
+Mirror of Kalandra
+•
+Mounted Scanner
+•
+Perdition
+•
+Phantom
+•
+Plantation
+•
+Pole Warper
+•
+Raven
+•
+Resurrection Butterfly
+•
+Sage Spirit
+•
+Sandnado
+•
+Saros Possession
+•
+Sepulcher
+•
+Shellfish
+•
+Sirius
+•
+Skeletal Dragons
+•
+Small Skeleton
+•
+Snake Eyes
+•
+Solar Spirit
+•
+Soul Seeker
+•
+Star Swallower
+•
+Stellar Torus
+•
+Tactical Plague Engine
+•
+Tundra Flame Blossom
+•
+Vengeful Solar Spirit
+•
+Vile Feeder
+•
+Virid Vanguard
+•
+Virili
+•
+Wither Blossoms
+•
+Wulfrum Droid
+Pets
+Akato
+•
+Astrophage
+•
+Baby Ghost Bell
+•
+Bear
+•
+Blood Bound
+•
+Brimling
+•
+Chibii Devourer
+•
+Danny Devito
+•
+Dreamfog
+•
+Electric Troublemaker
+•
+The Father
+•
+Flak Hermit
+•
+Fox Pet
+•
+Furtastic Duo
+•
+Kendra
+•
+Levi
+•
+Little Light
+•
+Mini Mind
+•
+Ocean Spirit
+•
+Pineapple
+•
+Plaguebringer Bab
+•
+Radiator
+•
+Son of Yharon
+•
+Sparks
+•
+Supreme Calamitas
+•
+Third Sage
+Mounts
+Andromeda
+•
+Andromeda Small
+•
+Brimrose Mount
+•
+Bumbledoge
+•
+The Cart of Gods
+•
+Exo Chair
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator
+•
+Rimehound
+•
+Squishy Bean
+Debuffs
+Enemies
+Armor Crunch
+•
+Astral Infection
+•
+Boss Effects
+•
+Brain Rot
+•
+Brimstone Flames
+•
+Burning Blood
+•
+Clamity
+•
+Crush Depth
+•
+Dragonfire
+•
+Extreme Gravity
+•
+Fish Alert
+•
+Glacial State
+•
+God Slayer Inferno
+•
+Holy Flames
+•
+Holy Inferno
+•
+Icarus' Folly
+•
+Irradiated
+•
+Miracle Blight
+•
+Nightwither
+•
+NO U
+•
+Plague
+•
+Sulphuric Poisoning
+•
+Vulnerability Hex
+•
+Warped
+•
+Weak Petrification
+•
+Whispering Death
+Alcohols
+Alcohol Poisoning
+•
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fab
+•
+Fireball
+•
+Grape Beer
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Items and Environment
+Enraged
+•
+Frozen Lungs
+•
+Mana Burn
+•
+Noseless Popo
+•
+Searing Lava
+•
+Weak Brimstone Flames
+•
+Withered
+Player
+Banishing Fire
+•
+Clammed
+•
+Crumbling
+•
+Elemental Mix
+•
+Eutrophication
+•
+Galvanic Corrosion
+•
+Heavy Bleeding
+•
+Laceration
+•
+Marked for Death
+•
+Pearl Aura
+•
+Profaned Crystal Whip
+•
+Profaned Weakness
+•
+Riptide
+•
+Sage Poison
+•
+Shellfish Claps
+•
+Shred
+•
+Temporal Sadness
+•
+Time Distortion
+•
+Vaporfied
+•
+Wither
+Vanilla Debuffs
+Bleeding
+•
+Burning
+•
+Chilled
+•
+Confused
+•
+Cursed Inferno
+•
+Darkness
+•
+Daybroken
+•
+Electrified
+•
+Frostbite
+•
+Frostburn
+•
+Hellfire
+•
+Ichor
+•
+On Fire!
+•
+Slime
+•
+Slow
+•
+Weak
+•
+Webbed
+•
+Wet
+Calamity Augmented
+Acid Venom
+•
+Betsy's Curse
+•
+Chaos State
+•
+Oiled
+•
+Poisoned
+•
+Shadowflame
+•
+Water Candle

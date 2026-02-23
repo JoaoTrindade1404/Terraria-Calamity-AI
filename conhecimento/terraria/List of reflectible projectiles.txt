@@ -1,0 +1,793 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+This page lists all
+reflectible projectiles
+. The
+Selenian
+,
+Expert Mode
+Biome Mimics
+, the
+Dreadnautilus
+, and the
+Shimmer Slime
+will be able to reflect any of these projectiles when hit in their respective projectile-reflecting phase. Reflected projectiles will no longer deal damage to enemies and will be able to damage the player instead. They always deal 50% their original damage, can never pierce, and do not inflict
+debuffs
+.
+[
+1
+]
+Contents
+1
+List
+2
+Notes
+3
+History
+4
+References
+List
+[
+edit
+]
+Projectile
+Source
+ID
+Image
+Name
+1
+Wooden Arrow (friendly)
+Any standard
+bow
+/
+repeater
+using
+Wooden Arrows
+or
+Endless Quiver
+,
+Guide
+during
+pre-Hardmode
+2
+Fire Arrow
+Any standard
+bow
+/
+repeater
+using
+Flaming Arrows
+(or
+Wooden Arrows
+with
+Molten Quiver
+equipped),
+Guide
+during
+Hardmode
+, Wooden Arrows fired from
+Molten Fury
+3
+Shuriken
+Shuriken
+(thrown)
+4
+Unholy Arrow
+Any standard
+bow
+/
+repeater
+using
+Unholy Arrows
+5
+Jester's Arrow
+Any standard
+bow
+/
+repeater
+using
+Jester's Arrows
+14
+Bullet
+n/a
+15
+Ball of Fire
+Flower of Fire
+,
+(Desktop, Console and Mobile versions)
+Wizard
+20
+Green Laser
+Space Gun
+,
+Zapinator
+21
+Bone
+Bone
+(thrown),
+Skeleton Merchant
+27
+Water Bolt
+Water Bolt
+36
+Meteor Shot
+Any standard
+gun
+using
+Meteor Shots
+41
+Hellfire Arrow
+Any standard
+bow
+/
+repeater
+using
+Hellfire Arrows
+48
+Throwing Knife
+Throwing Knife
+(thrown),
+(Desktop, Console and Mobile versions)
+Merchant
+51
+Seed
+Blowpipe
+,
+Blowgun
+54
+Poisoned Knife
+Poisoned Knife
+(thrown)
+69
+Holy Water
+Holy Water
+(thrown)
+70
+Unholy Water
+Unholy Water
+(thrown)
+76
+Quarter Note
+Magical Harp
+77
+Eighth Note
+Magical Harp
+78
+Tied Eighth Note
+Magical Harp
+88
+Purple Laser
+Laser Rifle
+89
+Crystal Bullet
+Any standard
+gun
+using
+Crystal Bullets
+90
+Crystal Shard
+Crystal Bullets
+91
+Holy Arrow
+Any standard
+bow
+/
+repeater
+using
+Holy Arrows
+93
+Magic Dagger
+Magic Dagger
+(thrown)
+94
+Crystal Storm
+Crystal Storm
+95
+Cursed Flame (friendly)
+Cursed Flames
+103
+Cursed Arrow
+Any standard
+bow
+/
+repeater
+using
+Cursed Arrows
+104
+Cursed Bullet
+Any standard
+gun
+using
+Cursed Bullets
+117
+Bone Arrow
+Marrow
+using any type of
+Arrows
+118
+Ice Bolt
+Ice Blade
+119
+Frost Bolt
+Frostbrand
+120
+Frost Arrow
+Ice Bow
+using any type of
+Arrows
+121
+Amethyst Bolt
+Amethyst Staff
+122
+Topaz Bolt
+Topaz Staff
+123
+Sapphire Bolt
+Sapphire Staff
+124
+Emerald Bolt
+Emerald Staff
+125
+Ruby Bolt
+Ruby Staff
+126
+Diamond Bolt
+Diamond Staff
+158
+Copper Coin
+Coin Gun
+using
+Copper Coins
+159
+Silver Coin
+Coin Gun
+using
+Silver Coins
+160
+Gold Coin
+Coin Gun
+using
+Gold Coins
+161
+Platinum Coin
+Coin Gun
+using
+Platinum Coins
+162
+Cannonball (friendly)
+Cannon
+using
+Cannonballs
+,
+(Desktop, Console and Mobile versions)
+Pirate
+166
+Snow Ball (friendly)
+Snowball
+(thrown),
+Snowball Cannon
+,
+Snowball Launcher
+172
+Frostburn Arrow
+Any standard
+bow
+/
+repeater
+using
+Frostburn Arrows
+195
+Pygmy Spear
+Pygmies
+207
+Chlorophyte Bullet
+Any standard
+gun
+using
+Chlorophyte Bullets
+225
+Chlorophyte Arrow
+Any standard
+bow
+/
+repeater
+using
+Chlorophyte Arrows
+242
+High Velocity Bullet
+Any standard
+gun
+using
+High Velocity Bullets
+or
+Uzi
+,
+Sniper Rifle
+, or
+Venus Magnum
+using
+Silver
+/
+Tungsten Bullets
+or
+Musket Balls
+(Desktop, Console and Mobile versions)
+Steampunker
+246
+Stynger
+Stynger
+248
+Flower Pow Petal
+Flower Pow
+249
+Stynger Shrapnel
+Stynger
+253
+Ball of Frost
+Flower of Frost
+265
+Poison Fang
+Poison Staff
+267
+Poison Dart
+Blowgun
+,
+Blowpipe
+,
+Dart Pistol
+or
+Dart Rifle
+using
+Poison Darts
+,
+(Desktop, Console and Mobile versions)
+Witch Doctor
+278
+Ichor Arrow
+Any standard
+bow
+/
+repeater
+using
+Ichor Arrows
+279
+Ichor Bullet
+Any standard
+gun
+using
+Ichor Bullets
+282
+Venom Arrow
+Any standard
+bow
+/
+repeater
+using
+Venom Arrows
+283
+Venom Bullet
+Any standard
+gun
+using
+Venom Bullets
+284
+Party Bullet
+Any standard
+gun
+using
+Party Bullets
+285
+Nano Bullet
+Any standard
+gun
+using
+Nano Bullets
+286
+Explosive Bullet
+Any standard
+gun
+using
+Exploding Bullets
+287
+Golden Bullet
+Any standard
+gun
+using
+Golden Bullets
+304
+Vampire Knife
+Vampire Knives
+306
+Eater's Bite
+Scourge of the Corruptor
+309
+Frost Blast (friendly)
+Frost Hydra
+311
+Candy Corn
+Candy Corn Rifle
+using
+Candy Corn
+312
+Jack 'O Lantern
+Jack 'O Lantern Launcher
+318
+Rotten Egg
+Rotten Egg
+(thrown)
+323
+Stake
+Stake Launcher
+using
+Stakes
+330
+Star Anise
+Star Anise
+(thrown)
+336
+Pine Needle (friendly)
+Razorpine
+337
+Blizzard
+Blizzard Staff
+344
+North Pole Snowflake
+North Pole
+355
+Venom Fang
+Venom Staff
+357
+Pulse Bolt
+Pulse Bow
+using any type of
+Arrows
+,
+(Desktop, Console and Mobile versions)
+Traveling Merchant
+during
+Hardmode
+359
+Frost Bolt
+Frost Staff
+374
+Hornet Stinger
+Hornet (minion)
+376
+Imp Fireball
+Flying Imp (minion)
+389
+Mini Retina Laser
+Retanimini
+408
+Mini Sharkron
+Tempest
+424
+Meteor 1
+Meteor Staff
+425
+Meteor 2
+Meteor Staff
+426
+Meteor 3
+Meteor Staff
+440
+Laser
+Laser Machinegun
+442
+Electrosphere Missile
+Electrosphere Launcher
+459
+Charged Blaster Orb
+Charged Blaster Cannon
+469
+Bee Arrow
+The Bee's Knees
+using
+Wooden Arrows
+or
+Endless Quiver
+474
+Bone Arrow
+Any standard
+bow
+/
+repeater
+using
+Bone Arrows
+477
+Crystal Dart
+Blowpipe
+,
+Blowgun
+,
+Dart Pistol
+or
+Dart Rifle
+using
+Crystal Darts
+478
+Cursed Dart
+Blowpipe
+,
+Blowgun
+,
+Dart Pistol
+or
+Dart Rifle
+using
+Cursed Darts
+479
+Ichor Dart
+Blowpipe
+,
+Blowgun
+,
+Dart Pistol
+or
+Dart Rifle
+using
+Ichor Darts
+484
+Seedler Thorn
+Seedler
+485
+Hellwing
+Hellwing Bow
+using any type of
+Arrows
+495
+Shadowflame Arrow
+Shadowflame Bow
+using any type of
+Arrows
+497
+Shadowflame Knife
+Shadowflame Knife
+502
+Meowmere
+Meowmere
+504
+Spark
+Butcher's Chainsaw
+507
+Javelin (friendly)
+Javelins
+(thrown)
+510
+Toxic Flask
+Toxic Flask
+520
+Frost Daggerfish
+Frost Daggerfish
+(thrown),
+Angler
+521
+Crystal Charge 1
+Crystal Serpent
+522
+Crystal Charge 2
+Crystal Serpent
+532
+XBone
+Bone Glove
+583
+Syringe
+Nurse
+585
+Skull
+Clothier
+587
+Paintball
+Painter
+,
+Paintball Gun
+589
+Christmas Ornament
+Santa Claus
+597
+Amber Bolt
+Amber Staff
+599
+Bone Dagger
+Bone Throwing Knife
+(thrown)
+606
+Scutlix Laser
+Scutlix Mount
+616
+Vortex Rocket
+Vortex Beater
+619
+Nebula Arcanum Explosion Shot
+n/a
+620
+Nebula Arcanum Explosion Shot Shard
+Nebula Arcanum
+621
+Blood Water
+Blood Water
+(thrown)
+634
+Nebula Blaze
+Nebula Blaze
+635
+Nebula Blaze Ex
+Nebula Blaze
+638
+Luminite Bullet
+Any standard
+gun
+using
+Luminite Bullets
+639
+Luminite Arrow
+Any standard
+bow
+/
+repeater
+using
+Luminite Arrows
+640
+Luminite Arrow Trail
+Luminite Arrows
+645
+Lunar Flare
+Lunar Flare
+660
+Sky Fracture
+Sky Fracture
+661
+Onyx Blaster
+Onyx Blaster
+664
+Flameburst Tower Shot (tier 1)
+Flameburst Rod
+666
+Flameburst Tower Shot (tier 2)
+Flameburst Cane
+668
+Flameburst Tower Shot (tier 3)
+Flameburst Staff
+680
+Ballista Shot
+Ballista Rod
+,
+Ballista Cane
+,
+Ballista Staff
+684
+Hearty Slash
+Flying Dragon
+706
+Phantom Phoenix
+Phantom Phoenix
+709
+Sky Dragon's Fury (alt shot)
+Sky Dragon's Fury
+710
+Aerial Bane
+Aerial Bane
+711
+Betsy's Wrath
+Betsy's Wrath
+712
+Tome of Infinite Wisdom
+Tome of Infinite Wisdom
+728
+Super Star Cannon
+Super Star Shooter
+731
+Thunder Zapper
+Thunder Zapper
+819
+Blood Rain
+Blood Rain Bow
+837
+Skull
+Book of Skulls
+876
+Zapinator
+Gray Zapinator
+,
+Orange Zapinator
+937
+Volatile Gelatin
+Volatile Gelatin
+954
+Spark
+Wand of Sparking
+955
+Falling Star
+Star Cannon
+967
+Houndius Shootius Fireball
+Houndius Shootius
+968
+Pew-Matic Stuff
+Pew-matic Horn
+979
+Frost
+Wand of Frosting
+981
+Bullet
+Silver Bullet
+1006
+Shimmer Arrow
+Shimmer Arrow
+1012
+Waffle
+Waffle's Iron
+1023
+Barrel
+Barrel Launcher
+1026
+Barnacle
+Barnacle Staff
+1085
+Pretty Mirror
+Pretty Mirror
+1097
+Foxparks Fireball
+Foxparks
+1099
+RHRRRAAAAAAGGHHH!!!
+n/a
+Notes
+[
+edit
+]
+Projectiles from
+town NPCs
+can also be reflected.
+Reflected projectiles will be able to damage both town NPCs and the player.
+Reflected projectiles only deal 25% of their original damage to town NPCs, as opposed to 50% dealt to the player.
+A
+unique sound
+is played when a projectile is reflected.
+Electric fields created by reflected
+electrosphere rockets
+and alt shot from the
+Sky Dragon's Fury
+will
+not
+deal damage to the player.
+Vampire Knives
+will not heal the enemy when they are reflected and hit the player.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Reflected projectiles now only deal 50% original damage to the player, instead of 100%.
+Reflected projectiles no longer scale and deal extra damage in Expert/Master Mode.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ReflectProjectile()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.

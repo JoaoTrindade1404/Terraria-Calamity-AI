@@ -1,0 +1,619 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Not to be confused with
+secret world seeds
+, world seeds that generate a modified world when inputted and appear in the world seed menu in its own category.
+See also:
+Special seed combinations
+Contents
+1
+Notes
+2
+Achievements
+3
+Trivia
+4
+History
+5
+References
+Special world seeds
+are
+world creation
+modifiers that alter the created world in strange or unique ways. This feature was previously named
+secret world seeds
+, but those are now an entirely new feature.
+Unlike regular world seeds, which only affect the usual world structure, special seeds can produce worlds with characteristics that would not be attainable through normal world generation (i.e., they can affect the game's mechanics while playing in that world). For instance, they may change
+enemy
+statistics and behavior, item drops, graphics, theme
+music
+, and more.
+Special world seeds can be activated in the
+Seed Menu
+, which is accessible by clicking the
+seed icon next to
+World Seed
+during world creation. Any number of special seeds can be activated simultaneously, forming a
+combination special seed
+. Some of these combinations have additional unique effects. Alternatively, special world seeds can also be activated by inputting their activation seed ("code" in the following infoboxes) into the World Seed, and a
+sound effect will be played upon activating a seed.
+[
+1
+]
+Only one special seed can be activated at a time in this way; entering another special seed will automatically disable previously activated special seeds.
+There are 9 different special world seeds.
+Not the Bees
+Seed Information
+Code
+not the bees
+Description
+Enter a land oozing with syrupy honey, where the buzzing of wings and the threat of venomous stingers awaits around every turn!  (Wicker helmet not included)
+Type
+Special world seed
+Image
+World map
+World Icons
+Corruption Pre‑Hardmode
+Crimson Pre‑Hardmode
+Corruption Hardmode
+Crimson Hardmode
+Shows a
+Mahogany tree
+surrounded by
+Bees
+Internal Name:  NotTheBees
+Drunk
+Seed Information
+Code
+5162020
+Description
+Crimson & Corruption? Together? Madness. This is the land of world generation gone wild, leading to a Terraria adventure like no other! Go home worldgen, you’re drunk!
+Type
+Special world seed
+Image
+World map
+World Icons
+Pre‑Hardmode
+Hardmode
+Shows a tree infected with both world evils
+Internal Name:  Drunk
+Celebration Mk 10
+Seed Information
+Codes
+celebrationmk10
+5162011
+5162021
+Description
+10 years of Terraria! Join the party in this colorful world of whimsy – who knows, maybe the team left some gifts behind for you to open.
+Type
+Special world seed
+Image
+World map
+World Icons
+Corruption Pre‑Hardmode
+Crimson Pre‑Hardmode
+Corruption Hardmode
+Crimson Hardmode
+Shows a
+Pink Sakura tree
+with a blue bowknot
+Internal Name:  Celebration
+The Constant
+Seed Information
+Codes
+constant
+the constant
+eye 4 an eye
+eye for an eye
+Description
+Bringing the Don’t Starve Together adventure into Terraria, can you survive persistent hunger as you seek to save Terraria? Oh, and don’t forget to stay in the light!
+Type
+Special world seed
+Image
+World map
+World Icons
+Corruption Pre‑Hardmode
+Crimson Pre‑Hardmode
+Corruption Hardmode
+Crimson Hardmode
+Shows an
+Evergreen
+from
+Don't Starve
+Internal Name:  TheConstant
+For the Worthy
+Seed Information
+Code
+for the worthy
+Description
+Are you Worthy? This is a world of no mercy. Forget what you know and sharpen your skills, lest you be weighed, measured, and found wanting...
+Type
+Special world seed
+Image
+World map
+World Icons
+Corruption Pre‑Hardmode
+Crimson Pre‑Hardmode
+Corruption Hardmode
+Crimson Hardmode
+Shows a
+Yellow Willow tree
+Internal Name:  ForTheWorthy
+No Traps
+Seed Information
+Code
+no traps
+Description
+Whoa, Traps. Ya hate ‘em, right? I hate them myself! This world has definitely been stripped of any and all traps... we think. Maybe.
+Type
+Special world seed
+World Icons
+Corruption Pre‑Hardmode
+Crimson Pre‑Hardmode
+Corruption Hardmode
+Crimson Hardmode
+Shows the regular icon but with
+Wire
+coming from the tree's stump
+Internal Name:  NoTraps
+Remix
+Seed Information
+Code
+dont dig up
+Description
+A land where up is down and down is up. Turn Terraria on its head in this inverted adventure. Will you be brave enough to explore The Up?
+Type
+Special world seed
+Image
+World map
+World Icons
+Corruption Pre‑Hardmode
+Crimson Pre‑Hardmode
+Corruption Hardmode
+Crimson Hardmode
+Shows an
+Ash tree
+Internal Name:  Remix
+Zenith
+Seed Information
+Code
+get fixed boi
+Description
+For the Worthy wasn’t enough? Featuring aspects of every other world seed combined with some brand new surprises, this world is here to break you. Get fixed, boi!
+Type
+Special world seed
+Image
+World map
+World Icon
+Shows a flickering, glitchy tree that shows multiple versions of the standard tree icon, with different combinations of colors. Does not change with player progression
+Internal Name:  Everything
+Skyblock
+Seed Information
+Code
+skyblock
+Description
+Enter a realm floating in the sky. With little to start with, you must build up your world from humble beginnings.
+Type
+Special world seed
+Image
+World map
+World Icon
+Shows a
+cloud
+shaped like a tree. Does not change with player progression
+Internal Name:  Skyblock
+Notes
+[
+edit
+]
+The game checks an entered seed for special seeds in two ways:
+[
+2
+]
+As text: The game converts the input to all lowercase letters, then removes any characters that are not (lowercase) letters or numbers. For example,
+Not the Bees!
+gets converted to
+notthebees
+.
+As an integer: The game attempts to read the input as an
+integer
+.
+[
+3
+]
+If this is successful, it takes the absolute value and returns the pure mathematical number. (e.g.
+005162020
+and
+-5162020
+are both treated as
+5162020
+).
+If this fails because the input contains invalid characters or the number is too large, the game instead uses a hashing algorithm (
+CRC32
+) to generate a unique number from the input. Note that it is possible for this result to lead to a valid numerical secret seed code. This is why
+now aunt brush
+is a valid Drunk seed: the hashing algorithm converts it into
+5162020
+.
+It then checks both the integer and the text against a list of valid codes, returning the corresponding special seed if one is found.
+Most special seeds only have text codes, except for the
+Drunk
+seed (which only uses a numerical code) and
+Celebration Mk 10
+(the only seed to use both numerical and text codes).
+The seed being randomized can technically lead the game to create a Drunk world or a Celebration Mk 10 world without specifying the seed, but the chances of it happening are astronomically low (
+1/2,147,483,648
+(0.000000047%) for Drunk seed,
+1/1,073,741,824
+(0.000000093%) for the Celebration Mk 10 seed).
+This is due to the random seed being a random number between 0 and 2147483647; the random seed can match the one needed for one of these special seeds. The chances are doubled for the Celebration Mk 10 seed due to the fact that two seed numbers trigger the special seed.
+Achievements
+[
+edit
+]
+A Rare Realm
+•
+“Some very special seeds can lead to unique and rewarding experiences. Can you find one?”
+Enter a world using any
+special world seed
+.
+(Desktop, Console and Mobile versions)
+Category:
+Explorer
+Trivia
+[
+edit
+]
+The smiley-faced moon seen during the generation of a Drunk world is a reference to an astronomy hoax that was said to happen the same day Journey's End was released on PC.
+[
+4
+]
+[
+5
+]
+Unlike the other special seeds, Drunk and Celebration Mk 10 world seeds are interpreted as numbers, so any number of 0s can be added in the front (e.g.
+000005162020
+for Drunk). In addition, there are numerous unintended strings that generate these two special seeds (due to the use of the
+CRC-32 algorithm
+[
+6
+]
+), such as:
+Drunk (case-sensitive):
+now aunt brush
+Joke Disappear Horizon
+disapprove stiff solution
+Celebration Mk 10 (case-sensitive):
+Thirst of dress
+engineer governor reproduction
+inform Representative yorai
+Coincidentally, the third seed references
+Yoraiz0r
+, a
+Terraria
+programmer.
+If a modified world were to have 2 or more active special seeds at the same time, the icon for it would follow this priority: Zenith > Drunk > For the Worthy > Not the Bees > Celebration Mk 10 > The Constant > Remix > No Traps.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Added special seed
+skyblock
+.
+Added
+special seed combinations
+.
+Renamed secret world seeds as special world seeds.
+Added a new seed selection window to the world creation menu, which allows you to easily enable special seeds.
+Desktop 1.4.4.6
+: Master
+For the Worthy
+and
+Zenith
+Seeds now show their difficulty as "
+Legendary
+" in the world selection menu.
+Desktop 1.4.4
+:
+Added three secret seeds
+no traps
+,
+don't dig up
+and
+get fixed boi
+.
+Added an achievement for entering any secret seed.
+Made changes to several secret seeds, including
+Not the Bees
+,
+For the Worthy
+,
+Celebration Mk 10
+, and
+The Constant
+.
+Desktop 1.4.3
+:
+Added secret seed
+theconstant
+.
+Worlds using special seeds now have unique icons in the World Select menu to better tell them apart.
+Desktop 1.4.2.3
+: Added secret seed
+celebrationmk10
+.
+Desktop 1.4.0.5
+:
+Chest loot is now replaced by
+Angel Statues
+instead of
+Dirt Blocks
+in "For the Worthy" and the chance for this to occur was lowered from
+1/5 (20%)
+to
+1/15 (6.67%)
+.
+Glowing moss biomes
+are now 50% larger than normal in "For the Worthy".
+Desktop 1.4.0.3
+: Added secret seed
+for the worthy
+.
+Desktop 1.4.0.1
+: Introduced secret seeds
+5162020
+and
+not the bees
+.
+Console version
+Console 1.4.0.5.4.1
+: Introduced with changes up to Desktop 1.4.0.5.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced with changes up to Desktop 1.4.0.5.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced with changes up to Desktop 1.4.0.5.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.5
+source code, method
+OnFinishedSettingSeed()
+in
+Terraria.GameContent.UI.States.UIWorldCreation.cs
+.
+↑
+Information taken from the
+Desktop
+1.4.5.5
+source code, method
+GetOptionFromSeedText()
+in
+Terraria.WorldBuilding.WorldGenerationOptions.cs
+.
+↑
+Information taken from the
+Desktop
+1.4.5.5
+source code, method
+TranslateSeed()
+in
+Terraria.IO.WorldFileData.cs
+.
+↑
+No, There Won't Be A "Smiley Face" In The Night Sky In May (But Something Else Will Make You Happy)
+May 1, 2020
+↑
+BBC Radio Tees on Twitter
+March 30, 2020
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+SetSeed()
+in
+Terraria.IO.WorldFileData.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Special world seeds
+Not the Bees
+Drunk
+Celebration Mk 10
+The Constant
+For the Worthy
+No Traps
+Remix
+Zenith
+Skyblock
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

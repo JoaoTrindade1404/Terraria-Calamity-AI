@@ -1,0 +1,2323 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Map view of a
+medium
+Remix world.
+Screen shown while a Remix world is generating.
+For the painting, see
+Remix (item)
+.
+Remix
+is a
+special world seed
+. It flips usual progression upside-down, with players starting in the
+Underworld
+and working their way up.
+The following seeds can be used to generate a Remix world (case-insensitive):
+[
+1
+]
+don't dig up
+dont dig up
+dontdigup
+Contents
+1
+World generation changes
+1.1
+Layers
+1.1.1
+Space
+1.1.2
+Surface
+1.1.3
+Underground
+1.1.4
+Cavern
+1.1.4.1
+Glowing Mushroom layer
+1.1.5
+Underworld
+1.2
+Other
+1.3
+Evil biomes
+1.4
+Hardmode conversion
+1.4.1
+Converted tiles
+2
+Other changes
+2.1
+Weapon progression
+2.2
+Environment
+2.3
+Fishing
+2.4
+Events
+2.5
+Enemies
+2.6
+Bosses
+2.7
+Armor
+2.8
+NPCs
+2.9
+Items
+3
+While generating
+4
+World icons
+5
+Tips
+6
+History
+7
+References
+World generation changes
+[
+edit
+]
+Layers
+[
+edit
+]
+The mechanics for the layers in this world are reversed, meaning that the player will encounter
+Cavern
+layer content in the
+Underground
+layer (e.g. Cavern
+quest fish
+can be caught in the underground layer; NPCs usually encountered in the Cavern layer can instead be found in the Underground layer; the
+Jungle Temple
+appears in the
+Surface
+layer).
+The heights of the borders between layers are also changed: as shown by the
+Depth Meter
+, starting from the top of the world, the border between the Surface and Underground layers is located at about 30% height of the world, and the border between the Underground and Cavern layers is located at 50%–60% height of the world.
+[
+2
+]
+Starting from the top of the world, players will encounter the following layers:
+Space
+[
+edit
+]
+The
+Floating Islands
+are themed after the
+evil biome
+of the world, with structures built of
+Lesion
+or
+Flesh Blocks
+and a
+Corrupt
+or
+Crimson
+Water Fountain
+placed on the island.
+Skyware Chests
+are replaced by
+Lesion
+or
+Flesh Chests
+but contain their normal loot.
+The player can leave the top
+world border
+if they travel high enough. Doing so will kill the player and display one of the following unique
+death messages
+:
+"
+<Player name> became an astronaut.
+"
+"
+<Player name> is now space debris.
+"
+"
+<Player name> left orbit.
+"
+"
+<Player name> has ascended.
+"
+"
+<Player name> departed <world name>.
+"
+Surface
+[
+edit
+]
+The surface is completely covered in the
+evil biome
+of the world, with very high
+spawn rates
+. Evil
+Snow biomes
+and
+Desert
+biomes also exist in their usual places.
+The surface is constantly dark as the sun never rises, and the
+biome backgrounds
+are replaced with a
+space
+-like starry sky.
+Gravity is weaker, as if the player were under the effects of a
+Featherfall Potion
+, including not taking damage from falls.
+The
+Jungle Temple
+is on the surface, painted red in a Crimson world and purple in a Corruption world. The
+Dungeon
+is painted the same color.
+Living Trees
+generate without leaves and in larger groups.
+Living Wood Chests
+are replaced with
+Ebonwood
+or
+Shadewood Chests
+, depending on the world evil.
+Both vertical and horizontal tunnels are longer and more frequent, and they tend to connect to other living trees more often.
+Underground
+[
+edit
+]
+This layer is considered Cavern layer when
+spawning enemies
+,
+fishing
+, and dropping
+souls
+.
+It includes biomes such as the
+Underground Jungle
+,
+Underground Desert
+, and
+Ice biome
+.
+Lava replaces water in most places in this layer. Unlike regular worlds, the Ice Biome will also contain lava, while lava will
+not
+be present in the Underground Desert.
+The Underground Desert only generates with background walls in this layer.
+Cavern
+[
+edit
+]
+This layer simulates the
+surface
+layer of a regular world, containing plants and features found in the surface world such as
+trees
+,
+Mushrooms
+, and water, and can have
+weather
+events. It contains most surface biomes, including the
+Desert
+and
+Snow biomes
+, and their respective features and enemies, such as
+Oasis
+locations.
+The bottom of the "oval" the Underground Desert generates in is still here, but contains water rather than lava and lacks background walls.
+This layer is considered as the Ocean 50% of the time when
+spawning NPCs
+. This means all the enemies, critters, and the
+Angler
+that originally only spawned in the Ocean will be able to spawn there, but their natural spawn rate is reduced by 50%.
+See
+below
+for detailed Ocean biome condition.
+Fireflies
+can spawn between 4:30 AM and 7:30 PM.
+Glowing Mushroom layer
+[
+edit
+]
+This "layer" is located in the Cavern layer, above the Underworld.
+This layer is completely occupied by the Glowing Mushroom biome. Aside from Glowing Mushroom tiles, it also contains
+Stone Blocks
+and early
+ores
+.
+Surface
+enemies such as
+Demon Eyes
+and
+Zombies
+replace normal enemies for that area.
+Underworld
+[
+edit
+]
+The player spawns on an island in the center of the Underworld at the beginning of the game. The island is fully covered by an
+ash forest
+and contains no
+Hellstone
+.
+The only enemies that spawn in the center 24% of the world are
+Lava Slimes
+and
+Mimics
+(which only drop
+Surface
+and
+Underground
+loot during pre-Hardmode).
+The regular Underworld generation, enemies, etc. spawns again when leaving the central area.
+Pots
+in the Underworld contain
+Rope
+and
+Fallen Stars
+.
+Ash trees in the Underworld have a
+3.55%
+chance to drop 20–40 Ropes when
+shaken
+.
+Other
+[
+edit
+]
+The
+Ocean
+biome will be overridden by evil biomes, meaning the original Ocean structure on each side of the world surface no longer acts as the Ocean if they are not purified.
+For the purposes of spawning NPCs, the Ocean biome can also be found around the Cavern layer (except for the innermost 14% of the world: 7% to each side from the center of the world). The exact vertical range: the top border is 200 tiles below the border between the Underground and Cavern layers, the bottom border is 200 tiles above the bottom of the world. This area is treated as the Ocean with a 50% chance, while the remaining 50% chance as the surface.
+[
+3
+]
+See
+Fishing
+section below about Ocean biome condition for fishing purposes.
+The generation chance for
+ocean cave
+increased from
+1/3 (33.33%)
+to
+1/2 (50%)
+.
+[
+4
+]
+Minecart tracks are 50% more common.
+The
+Marble Cave
+,
+Granite Cave
+,
+Glowing Mushroom biomes
+, and
+Spider Nest
+generate in the Underground layer.
+The
+Ice biome
+extends to the top of the Glowing Mushroom layer, while the
+Underground Desert
+extends into the Cavern layer.
+The
+Underground Jungle
+will extend into and replace the Glowing Mushroom layer.
+The
+Meteorite biome
+will still generate on the surface.
+Evil biomes
+[
+edit
+]
+The entire surface is converted into evil tiles, down to 3 tiles below surface at most.
+[
+5
+]
+The evil biome
+chasms
+will extend below this.
+The evil biome will cover approximately 1/7 of the world on each side.
+[
+6
+]
+World size
+Zone border location
+West Edge (tiles)
+East Edge (tiles)
+West Edge (
+feet
+)
+East Edge (
+feet
+)
+Small
+602
+3597
+2996'
+2994'
+Medium
+916
+5483
+4568'
+4566'
+Large
+1202
+7197
+5996'
+5994'
+Hardmode conversion
+[
+edit
+]
+Once the
+Wall of Flesh
+is defeated, instead of the usual "V" pattern conversion, the following conversions will be done:
+[
+7
+]
+The Hallow will replace one of the sections of evil on the sides of the world, always on the opposite side of the Dungeon (i.e. the same side as the Jungle).
+The upper border is the border between the surface and underground layer (0 feet). For each column of tiles, the height of the border will be randomly changed by -1, 0, or +1 tile.
+The lower border of the area is 10 tiles above the bottom true
+world border
+.
+The conversion is divided into two parts, based on horizontal range:
+The width of the first part is 1/7 of the world. Within this range, all tiles that can be converted will be converted into their Hallowed counterpart.
+The width of the second part is 1/14 of the world, extended from the first part. Within this range, only Corruption/Crimson tiles will be converted into their Hallowed counterpart.
+Corrupt/Crimson Jungle grass
+and
+Mushroom grass
+will not be converted.
+No new evil biome is generated.
+The usual
+wall replacement
+will be performed after tile conversion.
+Below is a table of the conversion zone's border in different world sizes, with the Dungeon at different sides.
+World size
+Zone border location (tiles)
+[
+a
+]
+Combined
+feet
+Dungeon at left side
+Dungeon at right side
+First part
+Combined
+First part
+Combined
+Small
+3600
+3300
+600
+900
+2400'
+Medium
+5485
+5028
+914
+1371
+3657'
+Large
+7200
+6600
+1200
+1800
+4800'
+Converted tiles
+[
+edit
+]
+Below is a list of converted tiles during Hardmode conversion.
+[
+8
+]
+This content is transcluded from
+Solutions § Blue Solution
+.
+Resulting converted tile
+Original tiles
+Pearlstone Block
+Internal
+Tile ID
+: 117
+Stone Block
+Internal
+Tile ID
+: 1
+Ebonstone Block
+Internal
+Tile ID
+: 25
+Crimstone Block
+Internal
+Tile ID
+: 203
+Green Moss
+(on Stone)
+Internal
+Tile ID
+: 179
+Brown Moss
+(on Stone)
+Internal
+Tile ID
+: 180
+Red Moss
+(on Stone)
+Internal
+Tile ID
+: 181
+Blue Moss
+(on Stone)
+Internal
+Tile ID
+: 182
+Purple Moss
+(on Stone)
+Internal
+Tile ID
+: 183
+Lava Moss
+(on Stone)
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 381
+Krypton Moss
+(on Stone)
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 534
+Xenon Moss
+(on Stone)
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 536
+Argon Moss
+(on Stone)
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 539
+Neon Moss
+(on Stone)
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 625
+Helium Moss
+(on Stone)
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 627
+Mowed Hallowed grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 492
+Mowed grass
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 477
+Hallowed grass
+Internal
+Tile ID
+: 109
+Grass
+Internal
+Tile ID
+: 2
+Corrupt grass
+Internal
+Tile ID
+: 23
+Crimson grass
+Internal
+Tile ID
+: 199
+Pink Ice Block
+Internal
+Tile ID
+: 164
+Ice Block
+Internal
+Tile ID
+: 161
+Purple Ice Block
+Internal
+Tile ID
+: 163
+Red Ice Block
+Internal
+Tile ID
+: 200
+Pearlsand Block
+Internal
+Tile ID
+: 116
+Sand Block
+Internal
+Tile ID
+: 53
+Ebonsand Block
+Internal
+Tile ID
+: 112
+Crimsand Block
+Internal
+Tile ID
+: 234
+Hardened Pearlsand Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 402
+Hardened Sand Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 397
+Hardened Ebonsand Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 398
+Hardened Crimsand Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 399
+Pearlsandstone Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 403
+Sandstone Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 396
+Ebonsandstone Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 400
+Crimsandstone Block
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 401
+n/a
+(will be destroyed)
+Corruption thorny bushes
+Internal
+Tile ID
+: 32
+Jungle thorny bushes
+Internal
+Tile ID
+: 69
+Crimson thorny bushes
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 352
+Plantera thorny bushes
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 655
+Dirt Block
+Internal
+Tile ID
+: 0
+Mud Block
+Internal
+Tile ID
+: 59
+(only if surrounded by Hallowed grass in all four directions)
+Hallowed Torch
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 4 (20)
+Torch
+Internal
+Tile ID
+: 4
+Ice Torch
+Internal
+Tile ID
+: 4 (9)
+Desert Torch
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 4 (16)
+Corrupt Torch
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 4 (18)
+Crimson Torch
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 4 (19)
+Jungle Torch
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 4 (21)
+Mushroom Torch
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+: 4 (22)
+Hallowed Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 70
+Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 63
+Jungle Wall
+(unsafe)
+Internal
+Wall ID
+: 64
+Flower Wall
+(unsafe)
+Internal
+Wall ID
+: 65
+Grass Wall
+(safe)
+Internal
+Wall ID
+: 66
+Jungle Wall
+(safe)
+Internal
+Wall ID
+: 67
+Flower Wall
+(safe)
+Internal
+Wall ID
+: 68
+Corrupt Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 69
+Crimson Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 81
+Corrupt Grass Wall
+(safe)
+Internal
+Wall ID
+: 264
+Hallowed Grass Wall
+(safe)
+Internal
+Wall ID
+: 265
+Crimson Grass Wall
+(safe)
+Internal
+Wall ID
+: 268
+Pearlstone Wall
+(unsafe)
+Internal
+Wall ID
+: 28
+Stone Wall
+(safe)
+Internal
+Wall ID
+: 1
+Ebonstone Wall
+(unsafe)
+Internal
+Wall ID
+: 3
+Old Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 61
+Crimstone Wall
+(unsafe)
+Internal
+Wall ID
+: 83
+Craggy Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 185
+Ebonstone Wall
+(safe)
+Internal
+Wall ID
+: 246
+Pearlstone Wall
+(safe)
+Internal
+Wall ID
+: 248
+Old Stone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 262
+Crimstone Wall
+(safe)
+Internal
+Wall ID
+: 269
+Craggy Stone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 274
+Hardened Pearlsand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 219
+Hardened Sand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 216
+Hardened Ebonsand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 217
+Hardened Crimsand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 218
+Hardened Sand Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 304
+Hardened Ebonsand Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 305
+Hardened Crimsand Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 306
+Hardened Pearlsand Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 307
+Pearlsandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 222
+Sandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 187
+Ebonsandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 220
+Crimsandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 221
+Sandstone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 275
+Ebonsandstone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 308
+Crimsandstone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 309
+Pearlsandstone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 310
+Hallowed Prism Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 200
+Corrupt Growth Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 188
+Crimson Crust Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 192
+Lichen Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 204
+Worn Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 212
+Corrupt Growth Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 276
+Crimson Crust Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 280
+Hallowed Prism Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 288
+Lichen Stone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 292
+Worn Stone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 300
+Hallowed Cavern Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 201
+Corrupt Mass Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 189
+Crimson Scab Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 193
+Leafy Jungle Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 205
+Stalactite Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 213
+Corrupt Mass Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 277
+Crimson Scab Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 281
+Hallowed Cavern Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 289
+Leafy Jungle Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 293
+Stalactite Stone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 301
+Hallowed Shard Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 202
+Corrupt Pustule Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 190
+Crimson Teeth Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 194
+Ivy Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 206
+Mottled Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 214
+Corrupt Pustule Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 278
+Crimson Teeth Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 282
+Hallowed Shard Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 290
+Ivy Stone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 294
+Mottled Stone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 302
+Hallowed Crystalline Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 203
+Corrupt Tendril Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 191
+Crimson Blister Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 195
+Jungle Vine Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 207
+Fractured Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 215
+Corrupt Tendril Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 279
+Crimson Blister Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 283
+Hallowed Crystalline Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 291
+Jungle Vine Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 295
+Fractured Stone Wall
+(Desktop, Console and Mobile versions)
+(safe)
+Internal
+Wall ID
+: 303
+Other changes
+[
+edit
+]
+Weapon progression
+[
+edit
+]
+A variety of weapons have switched places in game progression with each other. This means that they will have their obtain method swapped, and their stats are changed to match the current game progression.
+[
+9
+]
+This mechanic only changes the weapons' stats according to world seed (i.e. weapons obtained in this seed will not change to the corresponding weapon when brought to normal worlds, only their stats will revert to normal).
+Magic Dagger
+,
+Wand of Sparking
+, and
+Wand of Frosting
+The Magic Dagger is found in
+Chests
+, or sold by the
+Skeleton Merchant
+for
+50
+SC
+during
+Third Quarter
+.
+Damage decreased from 30 to 14.
+Use time increased from 8 to 15.
+Mana cost decreased from 6 to 5.
+Can no longer
+autofire
+.
+Rarity decreased from
+04*
+to
+01*
+.
+Sell value decreased from
+5
+GC
+to
+10
+SC
+.
+The Wand of Sparking is dropped by
+Mimics
+during Hardmode.
+Damage increased from 14 to 40.
+Use time decreased from 26 to 10.
+Mana cost increased from 2 to 6.
+Velocity
+increased from 7 to 12.
+Inflicts
+Hellfire
+instead of
+On Fire!
+.
+Can autofire.
+Rarity increased from
+01*
+to
+04*
+.
+Sell value increased from
+20
+SC
+to
+5
+GC
+.
+This also affects the
+Wand of Frosting
+, as it is crafted from Wand of Sparking:
+Damage increased from 15 to 42.
+Use time decreased from 26 to 10.
+Mana cost increased from 2 to 6.
+Velocity increased from 7 to 12.
+Inflicts
+Frostbite
+instead of
+Frostburn
+.
+Can autofire.
+Rarity increased from
+01*
+to
+04*
+.
+Sell value increased from
+15
+SC
+to
+5
+GC
+5
+SC
+.
+KO Cannon
+and
+Chain Knife
+The KO Cannon is dropped by
+Cave Bats
+.
+Damage decreased from 40 to 18.
+Use time decreased from 28 to 25.
+Knockback decreased from 6.5 to 5.
+Can no longer autofire.
+The Chain Knife is dropped by
+Clowns
+.
+Damage increased from 12 to 60.
+Use time decreased from 20 to 15.
+Can autofire.
+Maximum range doubled from 9.4 tiles to 18.8 tiles.
+Rarity increased from
+01*
+to
+04*
+.
+Sell value increased from
+25
+SC
+to
+3
+GC
+50
+SC
+.
+Ice Bow
+and
+Snowball Cannon
+The Ice Bow is found in
+Frozen Chests
+and
+Frozen
+/
+Boreal Crates
+, or dropped by
+Ice Mimics
+during pre-Hardmode.
+Damage decreased from 39 to 8.
+Use time increased from 14 to 17.
+Rarity decreased from
+05*
+to
+01*
+.
+Sell value decreased from
+5
+GC
+to
+2
+GC
+.
+The Snowball Cannon is dropped by
+Ice Mimics
+during Hardmode.
+Damage increased from 10 to 22.
+Use time decreased from 19 to 6.
+Has 50% chance to
+save ammo
+.
+[
+10
+]
+Rarity increased from
+01*
+to
+05*
+.
+Sell value increased from
+2
+GC
+to
+5
+GC
+.
+Bubble Gun
+and
+Aqua Scepter
+The Bubble Gun is found in
+Locked Gold Chests
+in the
+Dungeon
+and
+Golden Lock Boxes
+.
+Damage decreased from 70 to 5.
+Has 20
+armor penetration
+.
+[
+11
+]
+Rarity decreased from
+08*
+to
+02*
+.
+Sell value decreased from
+5
+GC
+to
+1
+GC
+75
+SC
+.
+The Aqua Scepter is dropped by the
+Duke Fishron
+.
+Damage increased from 27 to 90.
+Use time decreased from 16 to 10.
+Now uses local immunity frames and applies 12 local immunity frames per hit.
+Rarity increased from
+02*
+to
+08*
+.
+Sell value increased from
+1
+GC
+75
+SC
+to
+5
+GC
+.
+Unholy Trident
+and
+Flower of Fire
+The Unholy Trident is found in
+Shadow Chests
+and
+Obsidian Lock Boxes
+.
+Damage decreased from 88 to 42.
+Mana cost decreased from 19 to 9.
+Rarity decreased from
+06*
+to
+03*
+.
+Sell value decreased from
+10
+GC
+to
+2
+GC
+50
+SC
+.
+The Flower of Fire is dropped by
+Red Devils
+.
+Damage increased from 48 to 85.
+Use time decreased from 16 to 12.
+Inflicts
+Hellfire
+instead of
+On Fire!
+.
+Rarity increased from
+03*
+to
+06*
+.
+Sell value increased from
+2
+GC
+50
+SC
+to
+10
+GC
+.
+Environment
+[
+edit
+]
+The world is in a constant night state.
+This is visible when on the surface of the world.
+Spawns in the Cavern layer are split 50-50 between day and night enemies/critters.
+Some activities still follow the
+day and night cycle
+, for example:
+NPCs
+walk and talk around their town during the daytime and stay in their house during the night.
+A new fishing quest is given at dawn by the
+Angler
+.
+Random boss spawns and events occur following the day and night cycle regularly. Manual event summoning also follows the day and night cycle.
+On the surface, during the day the map still shows map exploration as if it were normal day.
+Lava
+now does 200 base contact damage to players, and the duration of the
+On Fire!
+debuff
+is increased to 10.5 /
+21
+/
+26.25
+seconds. Additionally, enemies will not take direct contact damage from lava, and will only suffer from the On Fire! debuff for 3 seconds.
+Flesh Block
+and
+Lesion Block
+now count as blocks for creating their respective evil biome. They are also now visible with
+Biome Sight Potions
+.
+Lihzahrd Bricks
+no longer count towards creating a Jungle Biome.
+Dropped
+Fallen Star
+items no longer disappear during the day.
+Fallen Stars which fall from the sky can hurt the player and no longer drop as an item upon impact.
+All tiles below surface update 66% faster, and overground updates in normal worlds can also happen below surface (see
+Plants § Growth
+). Grass can also spread naturally at any height.
+Fishing
+[
+edit
+]
+When fishing in
+Space
+, the player is never considered in
+Corruption
+and
+Crimson
+biomes.
+When fishing in
+Ocean
+at the surface, there is only a
+1/3 (33.33%)
+chance for the fishing attempt to be considered as being in the Ocean.
+The Underground layer will work as the Cavern layer when fishing.
+The Cavern layer, on the other hand, acts as the Underground layer.
+When fishing in this layer, there is a
+1/2 (50%)
+chance for a fishing attempt to be considered a surface attempt.
+If the attempt is considered a surface attempt, there is a
+1/3 (33.33%)
+chance for it to be considered in Ocean.
+Events
+[
+edit
+]
+The
+Slime Rain
+cannot occur.
+The
+Solar Eclipse
+can still occur, displaying the
+status message
+"
+The horrors have arrived!
+"
+when it starts.
+The event only affects the Cavern layer and the entire Underworld. It does not affect the surface.
+Enemies
+[
+edit
+]
+A player destroying a pot containing a slime with a Fallen Star, while being chased by other slimes with Fallen Stars.
+Slimes
+Have a
+1/3 (33.33%)
+chance for their
+bonus drop
+to be replaced by a
+Fallen Star
+.
+Will sometimes come out of
+Pots
+upon breaking them. Such slimes will always carry a Fallen Star.
+Have a
+1/200 (0.5%)
+chance of spawning
+King Slime
+when killed when the following conditions are met:
+[
+12
+]
+The King Slime has not been defeated in the current world yet, and there is no King Slime alive.
+The player has dealt damage to it.
+At least one player in the world has more than 140 health and 8 defense.
+Lava Slime
+Does not release lava upon death.
+Drops
+Gel
+.
+Drops
+Slime Staff
+at
+1/8000 (0.01%)
+/
+1/5600 (0.02%)
+chance.
+Damage decreased from 15 to 7.
+Defense decreased from 10 to 2.
+Max health decreased from 50 to 25.
+Coins drop decreased from
+1
+SC
+20
+CC
+to
+25
+CC
+.
+Behaves like most surface slimes.
+Mimics
+(pre-Hardmode)
+Drops the
+Band of Regeneration
+,
+Magic Mirror
+,
+Cloud in a Bottle
+,
+Hermes Boots
+,
+Mace
+, and
+Shoe Spikes
+.
+Damage decreased from 80 to 30.
+Defense decreased from 30 to 12.
+Max health decreased from 500 to 300.
+Coins drop decreased from
+10
+GC
+to
+2
+GC
+.
+Ice Mimic
+(pre-Hardmode)
+Drops the
+Ice Boomerang
+,
+Ice Blade
+,
+Ice Skates
+,
+Ice Bow
+,
+Blizzard in a Bottle
+,
+Flurry Boots
+, and
+Toy Sled
+.
+Same stat changes as Mimics in pre-Hardmode.
+Eater of Souls
+,
+Devourer
+, and
+Crimera
+Size, damage, defense, max health, and coins drop increased by 30%.
+[
+13
+]
+Eaters of Souls and Crimeras have increased movement speed, constantly rushing into the player.
+Wraith
+Size, damage, defense, max health, and coins drop increased by 20%.
+[
+13
+]
+Face Monster
+Size, damage, defense, max health, and coins drop increased by 10%.
+[
+13
+]
+Movement speed increased.
+Prismatic Lacewing
+Can spawn at any time of day in Hallow biomes in the Cavern layer. They will not despawn if released outside of the Hallow.
+Bosses
+[
+edit
+]
+Bosses that can only be summoned at night can be summoned at any time and never despawn or become enraged due to the time being daytime. For example,
+Skeletron
+may be summoned at any time, and does not enrage between 4:30 AM and 7:30 PM.
+Deerclops
+It can only naturally spawn in
+Snow biomes
+at the surface layer, and will
+not
+spawn in Snow biomes at the Cavern layer, where the Blizzard visual effect is displayed.
+Empress of Light
+She is not affected by the day and night cycle, and will not be enraged as long as she is below Surface.
+However, she immediately enrages when she reaches the surface.
+Once enraged, she follows her normal behavior, despawning at night time if she was not damaged when not enraged.
+Thus, summoning the Empress of Light on the surface during the night results in her instantly despawning.
+Armor
+[
+edit
+]
+Ash Wood armor
+Each set piece only has 1 defense (total of 3).
+The armor's set bonus reduces lava damage by 64% (reduced from 200 to 72), instead of 50%.
+[
+14
+]
+NPCs
+[
+edit
+]
+The
+Tax Collector
+replaces the
+Guide
+as the starting NPC.
+The NPC
+Happiness
+system is disabled. Price modifiers will always be 100%, and the "
+Happiness
+" option in the dialogue window is removed.
+This means
+Pylons
+simply don't need to be in an
+evil biome
+to be sold.
+Dryad
+no longer sells any of the
+Thrown Powders
+.
+It is still possible to craft Vicious or Vile Powder through its respective Mushroom, and Purification Powder through
+Shimmer Transmutations
+.
+Steampunker
+no longer sells the
+Clentaminator
+, or any of the
+solutions
+.
+It is still possible to bring them from another world.
+Truffle
+no longer sells the
+Dark Blue Solution
+. He still requires his house in a surface Glowing Mushroom biome.
+Items
+[
+edit
+]
+Several biome pylons have their biome requirements changed:
+[
+15
+]
+Instead of at above surface, the
+Forest Pylon
+has to be below Cavern layer and at least 350 tiles above the bottom true
+world edge
+(about 310 tiles above the visible world edge).
+The
+Mushroom Pylon
+has an additional requirement: has to be 200 tiles above the bottom true world edge (i.e. not in
+the Underworld
+).
+The
+Ocean Pylon
+can be at anywhere as long as the following conditions are fulfilled:
+Not in
+Space
+(<65% altitude; see
+Space § Notes
+).
+Not in the
+underground
+layer.
+Not in the center 14% of the world.
+At least 350 tiles above the bottom true
+world edge
+(about 310 tiles above the visible world edge).
+Ash Wood Bow
+Damage decreased from 10 to 6.
+Use time increased from 25 to 29.
+Ash Wood Hammer
+Damage decreased from 9 to 4.
+Hammer power decreased from 45% to 35%.
+Ash Wood Sword
+Damage decreased from 13 to 8.
+Use time increased from 17 to 23.
+While generating
+[
+edit
+]
+The
+Terraria
+logo rotates and flips upside down.
+The background turns into the starry sky background of
+Space
+.
+The
+Corruption music
+will be played, regardless of world evil.
+World icons
+[
+edit
+]
+The world icon of a Remix world is an
+Ash tree
+.
+Pre-Hardmode Corruption world icon.
+Pre-Hardmode Crimson world icon.
+Hardmode Corruption world icon.
+Hardmode Crimson world icon.
+Tips
+[
+edit
+]
+Main article:
+Guide:Remix
+Quickly take advantage of
+Pylons
+and the overlapping biomes to bring spares in advance of setting up a new town. Doing so near natural
+Minecart Track
+is recommended.
+The NPC Happiness system being disabled means no need to keep track of preferred biomes and neighbors.
+Keep in mind that the Forest Pylon cannot be bought on the surface, and does not work there (neither purifying the location nor building away from the evil biome will work). It does, however, work at the Cavern layer.
+Either a
+Teleporter
+, a
+Magic Conch
+, an Ocean Pylon placed on the surface (either in a town well above the world evil or with a sufficient number of
+Sunflowers
+to counteract the world evil), or a town on an artificial biome island like a Glowing Mushroom biome will be required to teleport to the surface directly. Due to how the Ocean Pylon check works in this seed, it can function anywhere on the surface outside center 14% of the world; however, the pylon will not be sold over most of the surface, requiring the pylon to be brought up from elsewhere.
+Rope
+will be far more useful to hold onto, both for setting up an "Up-a-vator" to the surface or for developing quick-access "deeper" up into biomes from Pylons.
+Be extra careful when digging tunnels upwards; the layer just below the surface has a lot of
+lava
+and
+Lava Traps
+. One misstep can rain lava down the tunnel to eventually end up at the bottom of said tunnel. Also, be wary of
+Silt
+,
+Sand
+, and similar blocks. If the solid block holding them up is mined, they will fall and similarly rain down large pools of lava. Always keep the surrounding areas well-lit and pay attention to the tile the player is digging.
+A
+Grappling Hook
+,
+Gladiator armor
+set, or
+Cobalt Shield
+is highly recommended if attempting to reach the Floating Islands; getting knocked back from taking hits causes the player to rise into the air faster than almost non-existent gravity pulls them down which will lead to the player getting "juggled" up to the top of the world and then subsequently dying. This is exacerbated by the sheer numbers of
+Harpies
+spawning.
+Due to the low surface gravity,
+extra jump
+accessories and
+Shield of Cthulhu
+can be used to "skim" the surface for very early traversal, before the enemies can be survived. This can help map out world generation to aid in exploration. Adding
+Rocket Boots
+or
+Featherfall Potion
+makes this process semi-trivial.
+As the entire surface is covered in
+Corruption
+/
+Crimson
+, the world can quickly become engulfed by said biomes as soon as
+Hardmode
+starts.
+It may be a good idea to protect
+housing
+and
+pylons
+by surrounding them in 3×3 tunnels to prevent
+NPCs
+from being forced to move out.
+However, several factors make spread prevention easier, even before Hardmode.
+Aside from any limited pre-Hardmode spread over underground grass and unusually deep evil biome chasms, the pure area of the world is essentially a rectangle. This makes digging tunnels to prevent spread easier, as this can be done axis-aligned without compromising much on the protected area, as opposed to the usual diagonal stripes.
+The
+Digging Molecart
+is effective for digging a horizontal tunnel just underneath the surface. This can be done twice, the second time just above the first to allow the placed minecart tracks to block
+vines
+(there should be no corruptible blocks in between the tracks, only at least one block of air to create a gap at least three blocks wide including the tracks).
+After digging vertical tunnels on the sides of the world, ropes can be placed down the sides of the tunnel as a cheap and easy way to block
+thorny bushes
+.
+Upon the start of the Hardmode, the Hallow replaces a strip on the side of the world that is already entirely Corrupt/Crimson, and no new area is immediately infected with the evil biome.
+This does not immediately decrease the overall purity of the world.
+The Hallow always appears on the same side as the Jungle, which the Hallow cannot spread through.
+The location of the infectious biomes is completely predictable even in pre-Hardmode, unlike in normal worlds, meaning that it is easy to prepare tunnels in pre-Hardmode simply by blocking off the existing Corruption/Crimson.
+Due to starting the world in a portion of
+Underworld
+with weaker enemy spawns, setting up a town to convert those spawns to critters is relatively simple. The Underworld-specific critters cannot be caught until the player has at least beaten an evil biome boss (to be able to craft the
+Lavaproof Bug Net
+), but gem critters also spawn with considerable regularity, making for a decent early game coin farm. Once access to
+Hellstone
+has been secured, the various Underworld critters will also serve as a handy source of decent fishing bait.
+Alternatively, one may obtain the
+Golden Bug Net
+to skip the process of beating bosses at a
+1/80 (1.25%)
+chance per quest completed.
+The Aether
+biome has a pure stone ring despite its surroundings being infected. This can aid in locating the biome in pre-Hardmode.
+Once located, a
+Magic Conch
+combined with a
+Teleporter
+will allow quick travel to here. A Cavern Pylon or Ocean Pylon (if in the cavern layer) can also facilitate travel there as the pure stone ring is wide enough to allow housing NPCs within, but as evil biomes prevent NPCs from selling pylons, the pylon will need to be bought ahead of time.
+Of the weapons with progression switch,
+Unholy Trident
+and
+Aqua Scepter
+are exceptionally strong for their tier.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.5
+: Underground Hallow can now spawn all Hallowed enemies, as intended.
+Desktop 1.4.5.0
+:
+Pre-Hardmode
+Mimics
+now have a 5% chance to drop
+Flare Guns
+and
+Extractinators
+.
+Katana
+and
+Keybrand
+are no longer swapped in progression.
+Depth-based
+quest fish
+are now easier to catch.
+Ocean
+biome
+Crates
+are now less common, allowing a more balanced distribution of the other Biome Crates.
+Desktop 1.4.4.9
+:
+Fixed
+town NPCs
+not selling
+Ocean Pylons
+in valid Ocean Pylon regions on Remix /
+Zenith
+seeds.
+Fixed
+Truffle
+still selling
+Dark Blue Solution
+in Remix / Zenith seeds.
+Desktop 1.4.4.8.1
+: Fixed an issue introduced in 1.4.4.8 that prevented
+Ocean Pylons
+from working in Remix / Zenith worlds.
+Desktop 1.4.4.8
+:
+Fixed an issue that allows lava kills on
+Blue Slimes
+to count as valid for spawning King Slime in Remix / Zenith seeds. They will still count as valid, however, if the player hurts them first.
+Fixed a single 1-block layer in the underworld of the Remix / Zenith seeds that spawned the wrong enemies.
+Fixed an issue where
+Fertilizer
+did not work in the Underworld in Remix / Zenith seeds.
+Fixed an issue where Ocean Pylons would not work in some Ocean-areas in Remix / Zenith seeds.
+Pre-Hardmode
+Mimics
+receive following changes:
+Health increased from 270 to 300.
+Defense reduced from 16 to 12.
+Added a stat progression check on King Slime spawns to prevent day 1 spawns on unprepared players. Will be identical to
+Slime Rain
+conditions from normal worlds.
+Desktop 1.4.4.7
+: Fixed an issue where
+King Slime
+could be summoned on Remix / Zenith seeds by
+slimes
+being killed in
+lava
+without player interaction. Hurting the slime first will still allow King Slime's spawn to happen if the lava delivers the killing blow, however.
+Desktop 1.4.4.6
+:
+Fixed an issue where
+Ice Golems
+,
+Angry Nimbi
+, and
+Rainbow Slimes
+would not spawn reliably on Remix seed. They should now properly spawn during rain/blizzards.
+Fixed an issue where
+Fertilizer
+would not work on trees in certain Underground layers of Remix / Zenith seeds.
+Desktop 1.4.4.5
+:
+Fixed an issue that caused
+Wall of Flesh
+'s drops to sometimes vanish when the world was converted to
+Hardmode
+. Very rare outside of Remix / Zenith worlds.
+Fixed an extremely rare issue with the
+Jungle Temple
+not generating on Remix / Zenith Seed.
+Desktop 1.4.4
+: Introduced.
+Console version
+Console 1.4.4
+: Introduced.
+Nintendo Switch version
+Switch 1.4.4
+: Introduced.
+Mobile version
+Mobile 1.4.4
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ProcessSpecialWorldSeeds()
+in
+Terraria.GameContent.UI.States.UIWorldCreation.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ApplyPass()
+in
+Terraria.GameContent.Biomes.TerrainPass.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SpawnNPC()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GenerateWorld()
+in
+Terraria.WorldGen.cs
+. The related world generation pass is "
+Create Ocean Caves
+". There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+FinishRemixWorld()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GenerateWorld()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+smCallBack()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+smCallBack()
+in
+Terraria.WorldGen.cs
+and
+Convert()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+SetDefaults1()
+in
+Terraria.Item.cs
+,
+SetDefaults2()
+in
+Terraria.Item.cs
+,
+SetDefaults3()
+in
+Terraria.Item.cs
+,
+SetDefaults4()
+in
+Terraria.Item.cs
+, and
+SetDefaults5()
+in
+Terraria.Item.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+PickAmmo()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Damage()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DoDeathEvents()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+13.0
+13.1
+13.2
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SetDefaults()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Update()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DoesPylonAcceptTeleportation()
+in
+Terraria.GameContent.TeleportPylonsSystem.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Counting from the left true
+world border
+.
+View or edit this template
+Special world seeds
+Not the Bees
+Drunk
+Celebration Mk 10
+The Constant
+For the Worthy
+No Traps
+Remix
+Zenith
+Skyblock
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

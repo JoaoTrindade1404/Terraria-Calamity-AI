@@ -1,0 +1,400 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the character hair styles, see
+Hairstyles
+.
+Styles
+are chosen during character creation and determine the character's base clothing style, which is displayed when no
+armor
+or
+vanity
+items are equipped, or when the player is wearing
+Familiar clothes
+. This style of a character can be changed at any time at a
+dresser
+, and a character's gender can be changed at any time with the
+Gender Change Potion
+.
+Contents
+1
+Styles
+1.1
+Poses and animations
+2
+Notes
+3
+History
+4
+References
+Styles
+[
+edit
+]
+There are 5 different styles to choose from:
+#
+Name
+[
+1
+]
+Male
+Female
+Image
+Description
+Image
+Description
+1
+Starter
+Appears to be a sleeveless tunic atop a long-sleeved undershirt, with long pants and large shoes.
+What appears to be a short-sleeved crop top with a long-sleeved undershirt, short shorts and small shoes.
+2
+Sticker
+A T-shirt with a skull on it, with baggy pants and large shoes.
+A T-shirt with a heart on it, with baggy pants and large shoes.
+3
+Gangster
+A sleeveless shirt with a bracelet, long pants and boots.
+A sleeveless shirt with a bracelet, long pants and boots.
+4
+Coat
+A trenchcoat with long pants and large shoes.
+A trenchcoat with a rolled-up sleeve, long pants and large shoes.
+5
+Dress
+A long robe concealing a short-legged garment and sandals.
+A long dress and small shoes with what is likely a bracelet on the arm.
+Poses and animations
+[
+edit
+]
+It has been requested that more images be added to this article.
+Specifications: "
+Needed poses/animations:
+Shortsword use animation (has too many rotation variants to list, some standard must be used)
+Petting animation
+Instrument animation
+Animations for the historical styles
+Missing swing frame
+"
+Action
+Current
+Historical
+Male
+Female
+Male
+Female
+1
+2
+3
+4
+5
+1
+2
+3
+4
+5
+1a
+[
+n 1
+]
+1b
+[
+n 2
+]
+1b
+[
+n 2
+]
+Mount
+-
+-
+-
+Sitting
+-
+-
+-
+Standing
+Falling
+Flying
+-
+-
+-
+Sandstorm in a Bottle
+-
+-
+-
+Walking
+Swimming
+[
+n 3
+]
+-
+-
+-
+↑
+Default style, from beta versions of Terraria until
+patch 0.7.4
+. Male only, as female characters were yet to be introduced
+↑
+2.0
+2.1
+Default style, from an unknown version of Terraria up to Desktop 1.2.1
+↑
+Only used when a
+Flipper
+or derivative is equipped
+Notes
+[
+edit
+]
+The interface shown when right clicking on a
+Dresser
+. The style can be changed by clicking on the character image.
+Styles are purely cosmetic and do not affect gameplay in any form outside of visually. For example, a female character with style 1 will not have any less defense than another statistically identical female character with style 4, despite having exposed legs, nor will females with style 1 equipped be hindered by being in a
+Snow biome
+.
+NPCs
+will also not give different dialogue to players depending on their character style. However,
+NPCs
+will have varying dialogue between female and male characters, for example, the
+Stylist
+.
+Familiar outfit pieces
+bought by a player in a specific style will not preserve said style when equipped on another player who uses a different style; a Familiar Shirt bought by a player with style 2 will not appear as a style 2 shirt if equipped on a player with style 1. In short, the Familiar outfit will only ever show the style of its current wearer.
+Some animations seem to "detach" an arm from the character as to angle it in a usually impossible way. For example, firing a ranged weapon will change the entire character sprite to rotate the arm, while playing an instrument or petting a town pet will rotate the arm as its own object.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.3.1
+:
+Added new 5th male style, 4th female style moved to 5th, new 4th in place of it.
+Character styles can now be changed at
+Dressers
+.
+Desktop 1.3.0.1
+: Introduced the ability to select from three new clothing styles.
+Desktop 1.2.1
+: Both sexes' outfits have been changed.
+Desktop 1.0.6
+: Added female characters, with their own outfit.
+Desktop-Release
+: There is only one available default outfit.
+Console version
+Console 1.0.1372.5
+:
+Added new 5th male style, 4th female style moved to 5th, new 4th in place of it.
+Character styles can now be changed at Dressers.
+Console 1.0.933.1
+: Introduced. (
+)
+Console 1.0.750.0
+: Introduced. (
+)
+Nintendo Switch version
+Switch 1.0.895.9
+:
+Added new 5th male style, 4th female style moved to 5th, new 4th in place of it.
+Character styles can now be changed at Dressers.
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, class
+PlayerVariantID
+in
+Terraria.ID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

@@ -1,0 +1,722 @@
+Lanterns
+Statistics
+Type
+Furniture
+–
+Light source
+Placeable
+Dimensions
+1 wide × 2 high
+Use time
+15
+Average
+Rarity
+Sell
+30
+Research
+1 required
+Placed Lanterns
+Lanterns
+are
+furniture
+items that emit light. The Calamity Mod currently adds nineteen types of lanterns to the game, with eighteen corresponding to specific
+sets of furniture
+.
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Sacrilegious Lantern
+Occult Brick
+(6)
+Torch
+Altar of the Accursed
+Ancient Lantern
+Brimstone Slag
+(6)
+Torch
+Ashen Altar
+Ashen Lantern
+Smooth Brimstone Slag
+(6)
+Torch
+Twinkler in a Bottle
+Bottle
+Twinkler
+By Hand
+Cosmilite Lantern
+Cosmilite Brick
+(6)
+Torch
+Cosmic Anvil
+Exo Lantern
+Exo Plating
+(6)
+Torch
+Draedon's Forge
+Silva Lantern
+Silva Crystal
+(6)
+Torch
+Glass Kiln
+Anodized Wulfrum Lantern
+Rounded Anodized Wulfrum Panels
+(6)
+Torch
+Heavy Work Bench
+Wulfrum Lantern
+Wulfrum Plating
+(6)
+Torch
+Botanic Lantern
+Uelibloom Brick
+(6)
+Torch
+Living Loom
+Plagued Lantern
+Plagued Containment Brick
+(6)
+Torch
+Plague Infuser
+Profaned Lantern
+Profaned Rock
+(6)
+Torch
+Profaned Crucible
+Statigel Lantern
+Statigel Block
+(6)
+Torch
+Solidifier
+Abyss Lantern
+Smooth Abyss Gravel
+(6)
+Torch
+Void Condenser
+Stratus Lantern
+Stratus Brick
+(6)
+Torch
+Void Lantern
+Smooth Voidstone
+(6)
+Torch
+Acidwood Lantern
+Acidwood
+(6)
+Torch
+Work Bench
+Ancient Navystone Lantern
+Ancient Smooth Navystone
+(6)
+Torch
+Driftwood Lantern
+Driftwood
+(6)
+Torch
+Marnite Lantern
+Polished Marnite Block
+(4)
+Torch
+Monolith Lantern
+Astral Monolith
+(6)
+Torch
+Navystone Lantern
+Smooth Navystone
+(6)
+Torch
+Otherworldly Lantern
+Otherworldly Stone
+(6)
+Torch
+total: 23 row(s)
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Introduced Anodized Wulfrum Lantern, Driftwood Lantern, Marnite Lantern, and Navystone Lantern.
+Renamed Eutrophic Lantern to Ancient Navystone Lantern.
+Ancient Lantern now requires an Ashen Altar to craft instead of an Ancient Altar.
+Ancient Navystone Lantern now uses Ancient Smooth Navystone in its recipe instead of Navystone, and now requires a Work Bench to craft instead of a Eutrophic Shelf.
+Botanic Lantern now requires a Living Loom to craft instead of a Botanic Planter.
+Monolith Lantern now requires a Work Bench to craft instead of a Monolith Amalgam.
+Otherworldly Lantern now requires a Work Bench to craft instead of an Ancient Manipulator.
+Silva Lantern now requires a Glass Kiln to craft instead of a Silva Basin.
+Statigel Lantern now requires a Solidifier to craft instead of a Static Refiner.
+Stratus Lantern now requires a Void Condenser to craft instead of an Ancient Manipulator.
+Wulfrum Lantern now requires a Heavy Work Bench to craft instead of a Wulfrum Labstation.
+All Lanterns now have a sell price of
+30
+.
+All Lanterns now have support for wind swaying.
+Fixed Monolith Lantern still drawing glowmasks while invisible through Echo Coating.
+2.0.3.007
+: Fixed improper sprite cropping on Ancient Lantern and Cosmilite Lantern.
+2.0.3.006
+: Fixed Acidwood Lantern missing spark effects.
+2.0.3.005
+:
+Abyss Lantern now uses 1 Torch in its recipe instead of 1 Lumenyl.
+Ashen Lantern now uses 1 Torch in its recipe instead of 1 Unholy Core.
+Botanic Lantern now uses 1 Torch in its recipe instead of 1 Jungle Spores.
+Eutrophic Lantern now uses 1 Torch in its recipe instead of 1 Sea Prism.
+Exo Lantern now uses 1 Torch in its recipe instead of 1 Draedon Power Cell.
+Monolith Lantern now uses 6 Astral Monolith and 1 Torch in its recipe instead of 18 Astral Monolith and 1 Stardust.
+Otherworldly Lantern now uses 6 Otherworldly Stone and 1 Torch in its recipe instead of 18 Otherworldly Stone and 1 Cosmilite Brick.
+Plagued Lantern now uses 1 Torch in its recipe instead of 2 Plague Cell Canisters and 1 Wire.
+Sacrilegious Lantern now uses 1 Torch in its recipe instead of 1 Ashes of Calamity.
+Silva Lantern now uses 1 Torch in its recipe instead of 1 Effulgent Feather.
+Stratus Lantern now uses 1 Torch in its recipe instead of 1 Lumenyl.
+Void Lantern now uses 1 Torch in its recipe instead of 1 Lumenyl.
+Fixed Acidwood Lantern, Exo Lantern, Monolith Lantern, and Otherworldly Lantern's item names being overridden in Journey Mode's research tab.
+2.0.3.002
+: Ancient Lantern, Ashen Lantern, Exo Lantern, and Sacrilegious Lantern now use the
+rarity.
+2.0.2.002
+:
+Wulfrum Lantern now uses 6 Wulfrum Plating and 1 Torch in its recipe instead of 10 Wulfrum Metal Scraps.
+Changed the map icon color of Wulfrum Lantern from
+#475F72 ●
+to
+#649964 ●
+.
+2.0.2.001
+: Introduced Wulfrum Lantern.
+2.0.1.002
+: Introduced Sacrilegious Lantern.
+1.5.1.001
+:
+Introduced Acidwood Lantern and Exo Lantern.
+No longer count as torches.
+All Calamity Lanterns now share the same minimap icon names instead of being identical to their item names.
+1.5.0.001
+:
+Otherworldly Lantern now requires an Ancient Manipulator to craft instead of a Draedon's Forge.
+Cosmilite Lantern now requires a Cosmic Anvil to craft instead of a Draedon's Forge.
+Resprited Statigel Lantern, Stratus Lantern, and Void Lantern. Previous sprites were
+Fixed an issue that prevented Ancient Lantern from turning off using wires.
+1.4.5.001
+: Renamed "Plagued Plate Lantern" to "Plagued Lantern".
+1.4.3.002
+: Ancient, Ashen, Profaned, and Statigel Lanterns now have new visual flame effects.
+1.4.3.001
+: Introduced Monolith Lantern.
+1.4.2.003
+:
+Introduced Botanic, Eutrophic, Otherworldly, Plagued Plate, Silva, and Stratus Lanterns.
+Changed the light color for Ashen Lantern.
+1.4.1.002
+:
+Ancient and Ashen Lanterns now use the
+rarity instead of
+.
+Ancient Lantern can no longer be crafted with Ashen Lantern and Essences of Chaos at an Ashen Altar.
+Ashen Lantern can no longer be crafted with Ancient Lantern and Unholy Cores at an Ancient Altar.
+Resprited Cosmilite Lantern. Previous sprite was
+1.3.4.101
+: Introduced Abyss, Ancient, Ashen, Cosmilite, Statigel, and Void Lanterns.
+v
+·
+d
+·
+e
+Tiles:
+Blocks
+•
+Furniture
+•
+Walls
+Blocks
+Soils
+Abyss Gravel
+•
+Astral Clay
+•
+Astral Dirt
+•
+Astral Ice
+•
+Astral Sand
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Brimstone Slag
+•
+Celestial Remains
+•
+Eutrophic Sand
+•
+Hardened Astral Sand
+•
+Hardened Sulphurous Sandstone
+•
+Molten Pyre Mantle
+•
+Navystone
+•
+Novae Slag
+•
+Planty Mush
+•
+Pyre Mantle
+•
+Scorched Remains
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Vernal Soil
+•
+Voidstone
+Craftable
+Activated Auric Panel
+•
+Aerialite Brick
+•
+Ashen Accent Slab
+•
+Ashen Slab
+•
+Astral Brick
+•
+Auric Absorber
+•
+Auric Panel
+•
+Auric Repulser Panel
+•
+Brimstone Slab
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Glass
+•
+Exo-Auric Panel
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Hardened Eutrophic Sand
+•
+Havocplate
+•
+Hazard Chevron Panels
+•
+Laboratory Panels
+•
+Laboratory Pipe Plating
+•
+Laboratory Plating
+•
+Navyplate
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment Brick
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Pipes
+•
+Rusted Plating
+•
+Scoria Brick
+•
+Sea Prism Brick
+•
+Silva Crystal
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel Block
+•
+Stratus Brick
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating
+Other
+Acidwood
+•
+Astral Monolith
+•
+Scorched Bone
+Ore Blocks
+Pre-Hardmode
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Hardmode
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Post-
+Moon Lord
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Furniture
+Crafting stations
+Ancient Altar
+•
+Ashen Altar
+•
+Bookcases
+•
+Botanic Planter
+•
+Cosmic Anvil
+•
+Draedon's Forge
+•
+Silva Basin
+•
+Eutrophic Shelf
+•
+Monolith Amalgam
+•
+Plague Infuser
+•
+Profaned Crucible
+•
+Sinks
+•
+Static Refiner
+•
+Void Condenser
+•
+Work Benches
+•
+Wulfrum Labstation
+Functional
+Altar of the Accursed
+•
+Astral Beacon
+•
+Banners
+•
+Beds
+•
+Chairs
+(
+Thaumatic
+) •
+Charging Station
+•
+Chests
+(
+Ancient Treasure
+•
+Ashen
+•
+Biome
+•
+Rusty
+•
+Security
+) •
+The Codebreaker
+•
+Doors
+•
+Dressers
+•
+Effigies
+(
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+) •
+Grandfather Clocks
+•
+Lab Hologram Projector
+•
+Lantern Center
+•
+Monoliths
+•
+Music Boxes
+•
+Platforms
+•
+Pots
+•
+Power Cell Factory
+•
+Pylons
+•
+Turrets
+•
+Wulfrum Lure
+Light sources
+Basins
+•
+Candelabras
+•
+Candles
+(
+Chaos
+•
+Resilient
+•
+Spiteful
+•
+Tranquility
+•
+Vigorous
+•
+Weightless
+) •
+Chandeliers
+•
+Lamps
+•
+Lanterns
+•
+Sconce
+•
+Torches
+Decorative
+Bars
+•
+Bathtubs
+•
+Cages
+•
+Crates
+•
+Laboratory furniture
+•
+Living Fire Blocks
+•
+Lumenyl
+•
+Paintings
+(
+Thank You
+) •
+Pianos
+•
+Prism Shard
+•
+Relics
+•
+Rock
+•
+Sofas
+•
+Tables
+•
+Toilets
+(
+Auric
+) •
+Trophies
+•
+Water fountains
+(
+Brimstone Lava Fountain
+) •
+Zenith Throne
+Environment
+Abandoned Crate
+•
+Ambient objects
+•
+Giant Plantera Bulb
+•
+Plants
+•
+Vents
+Walls
+Natural
+Abyss Gravel
+•
+Astral Dirt
+•
+Astral Grass
+•
+Astral Ice
+•
+Astral Sandstone
+•
+Astral Snow
+•
+Astral Stone
+•
+Celestial Remains
+•
+Hardened Astral Sand
+•
+Pyre Mantle
+•
+Unsafe Eutrophic Sand
+•
+Unsafe Navystone
+•
+Voidstone
+Craftable
+Acidwood
+•
+Aerialite Brick
+•
+Ashen Slab
+•
+Astral Brick
+•
+Astral Monolith
+•
+Brimstone Slab
+•
+Brimstone Slag
+•
+Cinderplate
+•
+Cosmilite Brick
+•
+Cryonic Brick
+•
+Elumplate
+•
+Eutrophic Sand
+•
+Exo Plating
+•
+Exo Prism Panel
+•
+Floral
+•
+Hardened Sulphurous Sandstone
+•
+Havocplate
+•
+Hazard Chevron
+•
+Laboratory Panel
+•
+Laboratory Plate Beam
+•
+Laboratory Plate Pillar
+•
+Laboratory Plating
+•
+Navyplate
+•
+Navystone
+•
+Occult Brick
+•
+Onyxplate
+•
+Otherworldly Stone
+•
+Perennial Brick
+•
+Plagued Containment
+•
+Plagueplate
+•
+Profaned Crystal
+•
+Profaned Rock
+•
+Profaned Slab
+•
+Runic Profaned Brick
+•
+Rusted Plate Beam
+•
+Rusted Plate Pillar
+•
+Rusted Plating
+•
+Scorched Bone
+•
+Scoria Brick
+•
+Silva
+•
+Smooth Abyss Gravel
+•
+Smooth Brimstone Slag
+•
+Smooth Navystone
+•
+Smooth Voidstone
+•
+Statigel
+•
+Stratus
+•
+Sulphurous Sand
+•
+Sulphurous Sandstone
+•
+Sulphurous Shale
+•
+Uelibloom Brick
+•
+Voidstone Slab
+•
+Wulfrum Plating

@@ -1,0 +1,828 @@
+Glacial State
+Statistics
+Type
+Debuff
+Effects
+Target cannot move at all.
+Tooltip
+Cannot move
+The
+Glacial State
+is a
+debuff
+that renders the target unable to move. It is inflicted by several weapons and enemies typically related to ice.
+Contents
+1
+Resistances
+2
+Causes
+2.1
+From player
+2.2
+From NPCs
+3
+Immune NPCs
+4
+History
+Resistances
+[
+edit
+]
+The player can become immune to Glacial State by equipping the
+Hand Warmer
+Causes
+[
+edit
+]
+From player
+[
+edit
+]
+From
+Duration
+Chance
+Absolute Zero
+1 second (Contact)
+0.5 second (Projectiles)
+100%
+Aquatic Heart
+0.17-2 seconds
+100%
+Arctic Bear Paw
+0.5 seconds
+100%
+Avalanche
+0.5 seconds (Ice Bomb)
+100%
+Biome Blade
+0.67 seconds (Third Swing)
+100%
+Broken Biome Blade
+0.33 seconds (Third Swing)
+100%
+Cosmic Discharge
+1 second (Flail)
+Infinite while near player and player has Cosmic Freeze buff
+100%
+Cryo Stone
+0.5 seconds (Shield)
+100%
+Cryophobia
+0.5 seconds (Cryo Blast)
+100%
+Eidolon Staff
+0.5 seconds (Ice Cluster)
+100%
+Endogenesis
+1 second
+100%
+Flurrystorm Cannon
+0.5 seconds (Chunk, Shard)
+100%
+Frost Barrier
+0.17-2 seconds
+100%
+Frostcrush Valari
+0.75 seconds (Boomerang)
+100%
+Frosty Flare
+0.5 seconds (Flare)
+100%
+Hailstorm Bullet
+5 seconds (Flash Freeze)
+100%
+Hoarfrost Bow
+1 second (Mist Arrow)
+100%
+Hypothermia
+2.5 seconds (Stealth strikes)
+100%
+Ice Barrage
+1 second (Spell)
+100%
+Ice Turret
+0.5 seconds (Ice Shots)
+100%
+Icebreaker
+1 seconds (Stealth strike)
+100%
+Kelvin Catalyst
+1.5 seconds (Stealth strikes)
+100%
+Terratomere
+0.5 seconds (Contact)
+100%
+True Biome Blade
+1.67 seconds (Enchanted Meat Hook)
+100%
+Veering Wind
+0.5 seconds (Frost Wave)
+100%
+Winter's Fury
+0.5 seconds (Snowball)
+100%
+From NPCs
+[
+edit
+]
+From
+Duration
+Chance
+Archmage
+0.5 seconds (Dark Ice attack)
+100%
+Supreme Ultramage, Permafrost
+5 seconds (Coldheart Icicle)
+100%
+Immune NPCs
+[
+edit
+]
+NPC
+Anahita
+Aurora Spirit
+Ceaseless Void
+Cosmic Guardian
+Cosmic Lantern
+Cosmic Mine
+Cryo Slime
+Cryogen
+Cryogen's Shield
+Cryon
+Dark Energy
+Deerclops
+Draedon
+Eidolist
+Emerald Jewel
+Flame Pillar
+Ice Clasper
+Ice Shield
+Lunatic Cultist
+Phantom
+Polterghast
+Polterghast Hook
+Probe
+Rimehound
+Rock Pillar
+Ruby Jewel
+Sapphire Jewel
+Sepulcher
+Skeletron
+Spine of XB-∞ Hekate Body
+Spine of XB-∞ Hekate Head
+Spine of XB-∞ Hekate Tail
+The Destroyer
+The Devourer of Gods Body
+The Devourer of Gods Body
+The Devourer of Gods Tail
+The Devourer of Gods Tail
+THE LORDE
+XM-05 Thanatos
+XM-05 Thanatos Body
+XM-05 Thanatos Head
+XM-05 Thanatos Tail
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Can no longer be inflicted on the player.
+No longer increases the vertical velocity of enemies while no boss is alive.
+Nerfed velocity reduction against enemies vulnerable to cold from 50% to 40%, but buffed velocity reduction against enemies resistant to cold from 2% to 2.5%.
+2.0.3.005
+: Added new visuals effects when inflicted.
+2.0.2.001
+: Resprited. Previous sprite was
+1.5.1.001
+:
+No longer decreases defense.
+Nerfed base horizontal slowness factor from 0.5x to 0.9x.
+1.5.0.001
+: Now grants a 30 second global cooldown on bosses before they can be slowed again.
+1.4.5.001
+: Resprited. Previous sprite was
+1.4.4.002
+: Resprited. Previous sprite was
+1.4.2.106
+: Now reduces defense by a flat 10 instead of cutting it by 50%.
+1.3.4.001
+: Fixed defense reduction effect on enemies not resetting.
+1.3.2.001
+: Resprited. Previous sprite was
+1.2.3.006
+: Now also slows down vertical movement in addition to slowing horizontal movement.
+1.1.7.805
+: Resprited. Previous sprite was
+1.1.4.43
+: Introduced.
+v
+·
+d
+·
+e
+Buffs/Debuffs:
+Buffs
+•
+Debuffs
+Buffs
+Potions
+Anechoic Coating
+•
+Astral Injection
+•
+Baguette
+•
+Bloodfin Boost
+•
+Bounding
+•
+Calcium
+•
+Ceaseless Hunger
+•
+Gravity Normalizer
+•
+Omniscience
+•
+Photosynthesis
+•
+Shadow
+•
+Soaring
+•
+Sulphurskin
+•
+Weapon Imbue: Brimstone
+•
+Weapon Imbue: Crumbling
+•
+Weapon Imbue: Holy Flames
+•
+Zen
+•
+Zerg
+Armor
+Abyssal Madness
+•
+Baby Slime God
+•
+Blood Frenzy
+•
+Brimflame Frenzy
+•
+Daedalus Crystal
+•
+Empyrean Wrath
+•
+Hydrothermic Vent
+•
+Lil' Plaguebringer
+•
+Reaver Rage
+•
+Red Devil
+•
+Sea Snail
+•
+Shellfish
+•
+Silva Crystal
+•
+Silva Immunity
+•
+Tarra Life
+•
+Tarragon Cloak
+•
+Tarragon Immunity
+•
+Valkyrie
+Accessories
+Abyssal Diving Suit
+•
+Afflicted
+•
+Anahita
+•
+Archer of Lunamoon
+•
+Baby Boomer
+•
+Brimstone Elemental
+•
+Chi
+•
+Cloud Elemental
+•
+Devotion
+•
+Divine Bless
+•
+Encased
+•
+Fungal Clump
+•
+Gladiator Swords
+•
+Hallowed Defense
+•
+Hallowed Power
+•
+Hallowed Regen
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Ice Shield
+•
+Ocean's Blessing
+•
+Phantomic Empowerment
+•
+Phantomic Regen
+•
+Phantomic Shield
+•
+Popo
+•
+Profaned Crystal Whip Empowerment
+•
+The Profaned Soul
+•
+Rare Sand Elemental
+•
+Sand Elemental
+•
+Spirit Defense
+•
+Spirit Power
+•
+Spirit Regen
+•
+Water Elemental
+Friendly NPCs
+Amidias' Blessing
+•
+Mushy
+Items and Environment
+Adrenaline Mode
+•
+Chaos Candle
+•
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+•
+Limber
+•
+Rage Mode
+•
+Resilience
+•
+Spite
+•
+Tranquility Candle
+•
+Trippy
+•
+Vigor
+Weapons
+Ancient Mineral Shark
+•
+Aquatic Star
+•
+Ares' Cannons
+•
+Astral Jelly
+•
+Astral Probe
+•
+Avertor Bonus
+•
+Baby Blood Crawler
+•
+Baby Stormlion
+•
+Belladonna Spirit
+•
+Black Hawk
+•
+Brimseeker
+•
+Brittle Star
+•
+Calamari
+•
+Caustic Dragon
+•
+Celestial Dragons
+•
+Cinder Blossom
+•
+Concentrated Void
+•
+Coral Symbiosis
+•
+Corroslime
+•
+Cosmic Energy
+•
+Cosmic Freeze
+•
+Cosmic Viper
+•
+Cosmilamp
+•
+Crimslime
+•
+Daedalus Golem
+•
+Dank Creeper
+•
+Dazzling Stabber
+•
+Legion of Celestia
+•
+Endo Cooper
+•
+Endo Hydra
+•
+Entropy's Vigil
+•
+Eye of Night
+•
+Fiery Draconid
+•
+Finality
+•
+Flesh Ball
+•
+Flowers of Mortality
+•
+Frost Blossom
+•
+Gamma Hydra
+•
+Gastric Aberration
+•
+Glacial Embrace
+•
+Grax Boost
+•
+Haste
+•
+Haunted Dishes
+•
+Hermit Crab
+•
+Herring
+•
+Ice Clasper
+•
+Igneous Blade
+•
+Magic Hat
+•
+Mechworm
+•
+Midnight Sun UFO
+•
+Mini Plaguebringer
+•
+Miniature Eye of Cthulhu
+•
+Mirror of Kalandra
+•
+Mounted Scanner
+•
+Perdition
+•
+Phantom
+•
+Plantation
+•
+Pole Warper
+•
+Raven
+•
+Resurrection Butterfly
+•
+Sage Spirit
+•
+Sandnado
+•
+Saros Possession
+•
+Sepulcher
+•
+Shellfish
+•
+Sirius
+•
+Skeletal Dragons
+•
+Small Skeleton
+•
+Snake Eyes
+•
+Solar Spirit
+•
+Soul Seeker
+•
+Star Swallower
+•
+Stellar Torus
+•
+Tactical Plague Engine
+•
+Tundra Flame Blossom
+•
+Vengeful Solar Spirit
+•
+Vile Feeder
+•
+Virid Vanguard
+•
+Virili
+•
+Wither Blossoms
+•
+Wulfrum Droid
+Pets
+Akato
+•
+Astrophage
+•
+Baby Ghost Bell
+•
+Bear
+•
+Blood Bound
+•
+Brimling
+•
+Chibii Devourer
+•
+Danny Devito
+•
+Dreamfog
+•
+Electric Troublemaker
+•
+The Father
+•
+Flak Hermit
+•
+Fox Pet
+•
+Furtastic Duo
+•
+Kendra
+•
+Levi
+•
+Little Light
+•
+Mini Mind
+•
+Ocean Spirit
+•
+Pineapple
+•
+Plaguebringer Bab
+•
+Radiator
+•
+Son of Yharon
+•
+Sparks
+•
+Supreme Calamitas
+•
+Third Sage
+Mounts
+Andromeda
+•
+Andromeda Small
+•
+Brimrose Mount
+•
+Bumbledoge
+•
+The Cart of Gods
+•
+Exo Chair
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator
+•
+Rimehound
+•
+Squishy Bean
+Debuffs
+Enemies
+Armor Crunch
+•
+Astral Infection
+•
+Boss Effects
+•
+Brain Rot
+•
+Brimstone Flames
+•
+Burning Blood
+•
+Clamity
+•
+Crush Depth
+•
+Dragonfire
+•
+Extreme Gravity
+•
+Fish Alert
+•
+Glacial State
+•
+God Slayer Inferno
+•
+Holy Flames
+•
+Holy Inferno
+•
+Icarus' Folly
+•
+Irradiated
+•
+Miracle Blight
+•
+Nightwither
+•
+NO U
+•
+Plague
+•
+Sulphuric Poisoning
+•
+Vulnerability Hex
+•
+Warped
+•
+Weak Petrification
+•
+Whispering Death
+Alcohols
+Alcohol Poisoning
+•
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fab
+•
+Fireball
+•
+Grape Beer
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Items and Environment
+Enraged
+•
+Frozen Lungs
+•
+Mana Burn
+•
+Noseless Popo
+•
+Searing Lava
+•
+Weak Brimstone Flames
+•
+Withered
+Player
+Banishing Fire
+•
+Clammed
+•
+Crumbling
+•
+Elemental Mix
+•
+Eutrophication
+•
+Galvanic Corrosion
+•
+Heavy Bleeding
+•
+Laceration
+•
+Marked for Death
+•
+Pearl Aura
+•
+Profaned Crystal Whip
+•
+Profaned Weakness
+•
+Riptide
+•
+Sage Poison
+•
+Shellfish Claps
+•
+Shred
+•
+Temporal Sadness
+•
+Time Distortion
+•
+Vaporfied
+•
+Wither
+Vanilla Debuffs
+Bleeding
+•
+Burning
+•
+Chilled
+•
+Confused
+•
+Cursed Inferno
+•
+Darkness
+•
+Daybroken
+•
+Electrified
+•
+Frostbite
+•
+Frostburn
+•
+Hellfire
+•
+Ichor
+•
+On Fire!
+•
+Slime
+•
+Slow
+•
+Weak
+•
+Webbed
+•
+Wet
+Calamity Augmented
+Acid Venom
+•
+Betsy's Curse
+•
+Chaos State
+•
+Oiled
+•
+Poisoned
+•
+Shadowflame
+•
+Water Candle

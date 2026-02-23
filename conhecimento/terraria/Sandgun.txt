@@ -1,0 +1,1002 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Sandgun
+.
+Sandgun
+Statistics
+Type
+Weapon
+Uses
+ammo
+Sands
+Damage
+30
+(Ranged)
+Knockback
+5
+(Average)
+Critical chance
+4%
+Use time
+16
+(Very fast)
+Velocity
+24
+(not
+affected
+by
+ammo
+)
+Tooltip
+'This is a good idea!'
+Rarity
+02*
+Sell
+20
+SC
+Research
+1 required
+Projectiles created
+Sand Ball
+Ebonsand Ball
+Pearlsand Ball
+Crimsand Ball
+Sounds
+Use
+Internal
+Item ID
+:
+266
+Internal
+Projectile ID
+:
+42, 65, 68, 354
+The
+Sandgun
+is a
+pre-Hardmode
+ranged weapon
+that fires sand ball projectiles that are affected by gravity. Upon contact with an
+enemy
+or
+block
+, the sand ball turns into its respective form of block (if the space is not occupied).
+[
+1
+]
+Its sand balls have varying effects depending on which sand block is used for
+ammunition
+:
+Ammo
+Damage
+Pierce
+Sand Block
+30
+None
+Pearlsand Block
+35
+Infinite
+Ebonsand Block
+35
+Infinite
+Crimsand Block
+35
+Infinite
+Its best
+modifier
+is
+Unreal
+.
+Contents
+1
+Crafting
+1.1
+Recipes
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+History
+6
+References
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Sandgun
+Illegal Gun Parts
+Antlion Mandible
+10
+Topaz
+5
+Furnace
+Notes
+[
+edit
+]
+The Sandgun in use. Note that the projectiles turn into Sand Blocks on hit, but do not when the hit location is already occupied.
+If the sand projectile lands on an already occupied tile, it will disappear, without turning into a Sand Block. If the projectile lands on a mid-air tile, it will turn into a falling sand ball. Just like a regular falling sand ball, it cannot land on various things, like
+Saplings
+and
+Minecart Tracks
+. Instead, the Sand Block will turn into its item form.
+When the projectile lands on a
+statue
+[
+2
+]
+, it will turn into a Sand Block and turn the statue into its item form.
+The Sandgun receives the specialized boosts from the
+Shroomite Helmet
+.
+Tips
+[
+edit
+]
+The Sandgun is incredibly strong for when it can first be obtained, with raw damage and speed comparable to that of the
+Handgun
+, and crowd control ability if biome sand is used.
+The resulting Sand Blocks it places can be inconvenient or deadly, but there are several ways to combat this:
+Torches
+,
+Minecart Tracks
+, and
+Coin Piles
+are cheap ways to cover land that breaks the sand.
+Having a high vantage point and shooting sand onto enemies below means that the sand cannot fall on the player. A
+Featherfall Potion
+may help one maximize the amount of time spent above the enemies.
+Keep in mind that biome sand will
+spread
+their associated biomes to grass blocks, and additionally to stone, sand, and ice once the world enters
+Hardmode
+. This can be helpful as an alternative to using
+Vile
+or
+Vicious Powder
+, or harmful as it can introduce unwanted biomes.
+If biome sand is desired but an
+evil biome
+does not naturally affect a
+Desert
+in the world,
+Vile
+or
+Vicious Powder
+can still be used to obtain Ebonsand or Crimsand.
+The Sandgun can be effective against the
+Wall of Flesh
+since the boss forces the player to continually move away, thus avoiding the resulting Sand. The piercing capability of biome Sand Blocks is also ideal for damaging
+The Hungry
+and the Wall of Flesh at the same time.
+The Sandgun is affected by
+ammo conservation
+, allowing it to create more sand than what was used as ammo, a process called "sand farming". It is helpful to
+reforge
+it for maximum attack speed, with the modifiers
+Rapid
+or
+Frenzying
+. The player can stand next to a
+Torch
+with a ceiling above, and shoot the sand so that it hits the blocks and falls onto the Torch. The sand will be broken and immediately picked up, so the player simply has to hold down
+⚒
+Use / Attack
+(note that firing directly at the Torch will simply destroy the sand).
+Trivia
+[
+edit
+]
+The Sandgun's sprite resembles the
+Illegal Gun Parts
+that are used to craft it. When it was introduced, it was the only item to use Illegal Gun Parts in its recipe.
+The Sandgun is the only weapon crafted at a
+Furnace
+.
+Despite the large cost to obtain this weapon (
+20
+GC
+for Illegal Gun Parts, and getting 10
+Antlion Mandibles
+can be tedious because of the low drop rate), its sell price is absurdly low (
+20
+SC
+).
+The gun works with the same mechanics that the
+Antlion
+uses.
+Despite
+Amber
+being found exclusively in
+Desert
+biomes and having a much closer relation to sand, the Sandgun uses Topaz in its crafting recipe. This is likely because the Sandgun was introduced before Amber was.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Fixed an issue that would cause weapons that use non-standard ammo to deal 1 less damage than intended.
+Desktop 1.3.1
+: Sprite updated.
+Desktop 1.2.3
+: Can now fire
+Crimsand Blocks
+.
+Desktop 1.1
+:
+Damage increased from 10 to 30.
+Use time reduced from 19 to 15.
+Can now fire
+Pearlsand
+and
+Ebonsand Block
+.
+Desktop 1.0.5
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Kill()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Technically, all tiles with an
+ID
+of 105 are included, so apart from most statues,
+vases
+are also included.
+View or edit this template
+Weapons
+(List)
+:
+Melee weapons
+Ranged weapons
+Magic weapons
+Summon weapons
+Melee Weapons
+Ore
+Swords
+Shortswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Broadswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Light's Bane
+Blood Butcherer
+Volcano
+Hardmode
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Saber
+Claymore
+Pre-Hardmode
+Wooden Sword
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Cactus Sword
+Zombie Arm
+Gladius
+(Desktop, Console and Mobile versions)
+Breathing Reed
+(Desktop, Console and Mobile versions)
+Ruler
+(Desktop, Console and Mobile versions)
+Umbrella
+(Desktop, Console and Mobile versions)
+Tragic Umbrella
+(Desktop, Console and Mobile versions)
+Tentacle Spike
+(Desktop, Console and Mobile versions)
+Mandible Blade
+(Desktop, Console and Mobile versions)
+Bladed Glove
+Stylish Scissors
+(Desktop, Console and Mobile versions)
+Candy Cane Sword
+(Desktop, Console, Old-gen console and Mobile versions)
+Bat Bat
+(Desktop, Console and Mobile versions)
+Bone Sword
+Flymeal
+(Desktop, Console and Mobile versions)
+Katana
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Blade
+Muramasa
+Exotic Scimitar
+(Desktop, Console and Mobile versions)
+Phaseblade
+Starfury
+Purple Clubberfish
+Enchanted Sword
+Bee Keeper
+Blade of Grass
+Falcon Blade
+Night's Edge
+Hardmode
+Pearlwood Sword
+Classy Cane
+(Desktop, Console and Mobile versions)
+Waffle's Iron
+(Desktop, Console and Mobile versions)
+Ham Bat
+(Desktop, Console and Mobile versions)
+Slap Hand
+(Desktop, Console and Mobile versions)
+Breaker Blade
+Phasesaber
+Ice Sickle
+Cutlass
+Frostbrand
+Excalibur
+Seedler
+(Desktop, Console and Mobile versions)
+Beam Sword
+Bladetongue
+(Desktop, Console and Mobile versions)
+Brand of the Inferno
+(Desktop, Console and Mobile versions)
+Death Sickle
+Fetid Baghnakhs
+(Desktop, Console and Mobile versions)
+Keybrand
+Psycho Knife
+(Desktop, Console and Mobile versions)
+Flying Dragon
+(Desktop, Console and Mobile versions)
+The Horseman's Blade
+Christmas Tree Sword
+True Excalibur
+True Night's Edge
+Terra Blade
+Influx Waver
+(Desktop, Console and Mobile versions)
+Starlight
+(Desktop, Console and Mobile versions)
+Star Wrath
+(Desktop, Console and Mobile versions)
+Meowmere
+(Desktop, Console and Mobile versions)
+Tizona
+(Old-gen console and 3DS versions)
+Other Melee Weapons
+Spears
+Ore
+Cobalt Naginata
+Palladium Pike
+Mythril Halberd
+Orichalcum Halberd
+Adamantite Glaive
+Titanium Trident
+Gungnir
+Chlorophyte Partisan
+Other
+Spear
+Trident
+Storm Spear
+(Desktop, Console and Mobile versions)
+The Rotted Fork
+Swordfish
+Dark Lance
+Mushroom Spear
+Ghastly Glaive
+(Desktop, Console and Mobile versions)
+Obsidian Swordfish
+North Pole
+Tonbogiri
+(Old-gen console and 3DS versions)
+Boomerangs
+Wooden
+Enchanted
+Ice
+Shroomerang
+(Desktop, Console and Mobile versions)
+Trimarang
+(Desktop, Console and Mobile versions)
+Fruitcake Chakram
+(Desktop, Console, Old-gen console and Mobile versions)
+Bloody Machete
+Thorn Chakram
+Combat Wrench
+(Desktop, Console and Mobile versions)
+Flamarang
+Flying Knife
+(Desktop, Console and Mobile versions)
+Light Disc
+Bananarang
+Sergeant United Shield
+(Desktop, Console and Mobile versions)
+Paladin's Hammer
+Possessed Hatchet
+Axearang
+(Desktop, Console and Mobile versions)
+Flails
+Chain Knife
+Mace
+(Desktop, Console and Mobile versions)
+Flaming Mace
+(Desktop, Console and Mobile versions)
+Ball O' Hurt
+The Meatball
+Blue Moon
+Anchor
+Sunfury
+KO Cannon
+Chain Guillotines
+(Desktop, Console and Mobile versions)
+Dao of Pow
+Drippler Crippler
+(Desktop, Console and Mobile versions)
+Flower Pow
+Golem Fist
+Flairon
+Yoyos
+(Desktop, Console and Mobile versions)
+Wooden Yoyo
+Rally
+Malaise
+Artery
+Amazon
+Hive-Five
+Code 1
+Valor
+Cascade
+Format:C
+Chik
+Hel-Fire
+Amarok
+Code 2
+Gradient
+Yelets
+Red's Throw
+Valkyrie Yoyo
+Kraken
+The Eye of Cthulhu
+Terrarian
+Other
+Terragrim
+(Desktop, Console and Mobile versions)
+Ale Tosser
+(Desktop, Console and Mobile versions)
+Arkhalis
+(Desktop, Console and Mobile versions)
+Shadowflame Knife
+(Desktop, Console and Mobile versions)
+Flint
+(Desktop, Console and Mobile versions)
+Jousting Lance
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Shadow
+(Desktop, Console and Mobile versions)
+Sleepy Octopod
+(Desktop, Console and Mobile versions)
+Scourge of the Corruptor
+Vampire Knives
+Sky Dragon's Fury
+(Desktop, Console and Mobile versions)
+Daybreak
+(Desktop, Console and Mobile versions)
+Solar Eruption
+(Desktop, Console and Mobile versions)
+Zenith
+(Desktop, Console and Mobile versions)
+True Copper Shortsword
+(Desktop, Console and Mobile versions)
+Removed
+Weapons
+Scythe
+(3DS version)
+Soul Scythe
+Icemourne
+(3DS version)
+Ranged Weapons
+Arrow
+consuming
+Bows
+Wooden
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Pearlwood
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Blood Rain
+(Desktop, Console and Mobile versions)
+Demon
+Tendon
+Hellwing
+(Desktop, Console and Mobile versions)
+The Bee's Knees
+(Desktop, Console and Mobile versions)
+Molten Fury
+Marrow
+Phantom Phoenix
+(Desktop, Console and Mobile versions)
+Daedalus Stormbow
+(Desktop, Console and Mobile versions)
+Ice
+Shadowflame
+(Desktop, Console and Mobile versions)
+Aerial Bane
+(Desktop, Console and Mobile versions)
+Tsunami
+Pulse
+(Desktop, Console, Old-gen console and Mobile versions)
+Eventide
+(Desktop, Console and Mobile versions)
+Phantasm
+(Desktop, Console and Mobile versions)
+Sharanga
+(Old-gen console and 3DS versions)
+Repeaters
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Hallowed
+Chlorophyte Shotbow
+Vulcan
+(Old-gen console and 3DS versions)
+Bullet
+consuming
+Manual
+Guns
+Flintlock Pistol
+Boomstick
+The Undertaker
+Handgun
+Shotgun
+Quad-Barrel Shotgun
+(Desktop, Console and Mobile versions)
+Revolver
+(Desktop, Console, Old-gen console and Mobile versions)
+Phoenix Blaster
+Onyx Blaster
+(Desktop, Console and Mobile versions)
+Venus Magnum
+Sniper Rifle
+Egg Cannon
+(3DS version)
+Automatic
+Guns
+Minishark
+Pew-matic Horn
+(Desktop, Console and Mobile versions)
+Clockwork Assault Rifle
+Red Ryder
+(Desktop, Console, Old-gen console and Mobile versions)
+Gatligator
+(Desktop, Console, Old-gen console and Mobile versions)
+Megashark
+Musket
+Tactical Shotgun
+Uzi
+Chain Gun
+Xenopopper
+(Desktop, Console and Mobile versions)
+Vortex Beater
+(Desktop, Console and Mobile versions)
+S.D.M.G.
+(Desktop, Console and Mobile versions)
+Rocket
+consuming
+Proximity Mine Launcher
+Rocket Launcher
+Grenade Launcher
+Snowman Cannon
+Electrosphere Launcher
+(Desktop, Console and Mobile versions)
+Celebration
+(Desktop, Console and Mobile versions)
+Celebration Mk2
+(Desktop, Console and Mobile versions)
+Other Ranged Weapons
+Alternate
+Ammo
+Arrows
+Stake Launcher
+Bullets
+Candy Corn Rifle
+Rockets
+Stynger
+Jack 'O Lantern Launcher
+Nail Gun
+(Desktop, Console and Mobile versions)
+Special
+Ammo
+Darts
+Blowpipe
+Blowgun
+Dart Pistol
+(Desktop, Console and Mobile versions)
+Dart Rifle
+(Desktop, Console and Mobile versions)
+Gel
+Flamethrower
+Elf Melter
+Fallen Star
+Star Cannon
+Super Star Shooter
+(Desktop, Console and Mobile versions)
+Other
+Sandgun
+Snowball Cannon
+Coin Gun
+Unlimited
+Ammo
+Water Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintball Gun
+(Desktop, Console and Mobile versions)
+Harpoon
+Barrel Launcher
+(Desktop, Console and Mobile versions)
+Toxikarp
+(Desktop, Console and Mobile versions)
+Piranha Gun
+Consumable
+Paper Airplanes
+(Desktop, Console and Mobile versions)
+Snowball
+Mud Ball
+Rotten Egg
+Shuriken
+Throwing Knife
+Bone
+(Desktop, Console and Mobile versions)
+Poisoned
+Star Anise
+(Desktop, Console, Old-gen console and Mobile versions)
+Spiky Ball
+Frost Daggerfish
+(Desktop, Console and Mobile versions)
+Javelin
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Bone
+Molotov Cocktail
+(Desktop, Console, Old-gen console and Mobile versions)
+Beenade
+Grenade
+Sticky
+(Desktop, Console, Old-gen console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Happy
+(Desktop, Console and Mobile versions)
+Magic Weapons
+Direct
+Gem Staves
+Amethyst Staff
+Topaz Staff
+Sapphire Staff
+Emerald Staff
+Amber Staff
+(Desktop, Console and Mobile versions)
+Ruby Staff
+Diamond Staff
+Other
+Wand of Sparking
+(Desktop, Console and Mobile versions)
+Wand of Frosting
+(Desktop, Console and Mobile versions)
+Gray Zapinator
+(Desktop, Console and Mobile versions)
+Aqua Scepter
+Thunder Zapper
+(Desktop, Console and Mobile versions)
+Space Gun
+Ice Rod
+Killing Deck
+(Desktop, Console and Mobile versions)
+Golden Shower
+Demon Scythe
+Laser Rifle
+Magic Dagger
+Orange Zapinator
+(Desktop, Console and Mobile versions)
+Sky Fracture
+(Desktop, Console and Mobile versions)
+Shadowflame Hex Doll
+(Desktop, Console and Mobile versions)
+Crystal Serpent
+(Desktop, Console and Mobile versions)
+Leaf Blower
+Frost Staff
+Poison Staff
+Razorpine
+Heat Ray
+Venom Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Unholy Trident
+Bubble Gun
+Laser Machinegun
+(Desktop, Console and Mobile versions)
+Charged Blaster Cannon
+(Desktop, Console and Mobile versions)
+Last Prism
+(Desktop, Console and Mobile versions)
+Betsy's Wrath
+(Desktop, Console and Mobile versions)
+Zapinator
+(3DS version)
+Area Effect
+Vilethorn
+Nettle Burst
+Crimson Rod
+Nimbus Rod
+Clinger Staff
+(Desktop, Console and Mobile versions)
+Crystal Vile Shard
+(Desktop, Console and Mobile versions)
+Blood Thorn
+(Desktop, Console and Mobile versions)
+Magnet Sphere
+Rainbow Gun
+Inferno Fork
+Toxic Flask
+(Desktop, Console and Mobile versions)
+Tome of Infinite Wisdom
+(Desktop, Console and Mobile versions)
+Resonance Scepter
+(Desktop, Console and Mobile versions)
+Homing
+Bee Gun
+Book of Skulls
+Weather Pain
+(Desktop, Console and Mobile versions)
+Medusa Head
+(Desktop, Console and Mobile versions)
+Spirit Flame
+(Desktop, Console and Mobile versions)
+Wasp Gun
+Bat Scepter
+Razorblade Typhoon
+Nightglow
+(Desktop, Console and Mobile versions)
+Stellar Tune
+(Desktop, Console and Mobile versions)
+Spectre Staff
+Nebula Blaze
+(Desktop, Console and Mobile versions)
+Nebula Arcanum
+(Desktop, Console and Mobile versions)
+Bouncing
+Water Bolt
+Flower of Fire
+Crystal Storm
+Cursed Flames
+Flower of Frost
+Magical Harp
+Staff of Earth
+Shadowbeam Staff
+Controlled
+Magic Missile
+Flamelash
+Meteor Staff
+(Desktop, Console and Mobile versions)
+Rainbow Rod
+Life Drain
+(Desktop, Console and Mobile versions)
+Blizzard Staff
+Lunar Flare
+(Desktop, Console and Mobile versions)
+Summon Weapons
+Minions
+Finch Staff
+(Desktop, Console and Mobile versions)
+Slime Staff
+Flinx Staff
+(Desktop, Console and Mobile versions)
+Digtoise
+(Desktop, Console and Mobile versions)
+Abigail's Flower
+(Desktop, Console and Mobile versions)
+Mushroom Staff
+(Desktop, Console and Mobile versions)
+Cattiva
+(Desktop, Console and Mobile versions)
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Vampire Frog Staff
+(Desktop, Console and Mobile versions)
+Imp Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Blade Staff
+(Desktop, Console and Mobile versions)
+Sanguine Staff
+(Desktop, Console and Mobile versions)
+Optic Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pygmy Staff
+Raven Staff
+Desert Tiger Staff
+(Desktop, Console and Mobile versions)
+Tempest Staff
+Deadly Sphere Staff
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Xeno Staff
+(Desktop, Console and Mobile versions)
+Stardust Cell Staff
+(Desktop, Console and Mobile versions)
+Stardust Dragon Staff
+(Desktop, Console and Mobile versions)
+Sentries
+Houndius Shootius
+(Desktop, Console and Mobile versions)
+Barnacle Staff
+(Desktop, Console and Mobile versions)
+Queen Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Staff of the Frost Hydra
+Rainbow Crystal Staff
+(Desktop, Console and Mobile versions)
+Lunar Portal Staff
+(Desktop, Console and Mobile versions)
+Ballista Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Explosive Trap Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Flameburst Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Lightning Aura Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Whips
+(Desktop, Console and Mobile versions)
+Cobwhip
+Slime Whip
+Leather Whip
+Soulscourge
+Vasculash
+Snapthorn
+Starcrash
+Spinal Tap
+Firecracker
+Cool Whip
+Durendal
+Vulgar Display of Flower
+Morning Star
+Dark Harvest
+Electric Eel
+Kaleidoscope
+Constellation
+Possession
+Other Weapons
+Explosive
+Bomb
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Scarab
+(Desktop, Console and Mobile versions)
+Power
+(Desktop, Console and Mobile versions)
+Sticky Power
+(Desktop, Console and Mobile versions)
+Dynamite
+Sticky
+(Desktop, Console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Bomb Fish
+(Desktop, Console and Mobile versions)
+Holy Hand Grenade
+(3DS version)
+Placeable
+Snowball Launcher
+Cannon
+Bunny Cannon
+Land Mine
+(
+Traps
+)
+(
+Lava
+)
+Thrown
+Holy Water
+Unholy
+Blood
+(Desktop, Console and Mobile versions)
+Pretty Mirror
+(Desktop, Console and Mobile versions)
+Tool Weapon
+Acorn Slingshot
+(Desktop, Console and Mobile versions)
+Flare Gun

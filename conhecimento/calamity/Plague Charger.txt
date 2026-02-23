@@ -1,0 +1,823 @@
+Plague Charger
+Statistics
+Type
+Flying Enemy
+Environment
+Jungle
+–
+Underground Jungle
+Damage
+37 /
+74
+/
+99
+(Normal)
+45 /
+90
+/
+120
+(Large)
+Max Life
+200 /
+400
+/
+450
+(Normal)
+300 /
+600
+/
+675
+(Large)
+Defense
+20 (Normal)
+25 (Large)
+KB
+Resist
+60% /
+64%
+/
+68%
+(Normal)
+70% /
+73%
+/
+76%
+(Large)
+Inflicts
+debuff
+Plague
+100% chance
+Debuff duration
+3 seconds (Large)
+2 second (Normal)
+Debuff tooltip
+Rotting from the inside
+Immune to
+Banner
+Plague Charger Banner
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+Vulnerable
+Heat
+-
+Drops
+Coins
+5
+(Normal)
+10
+(Large)
+Item
+(Quantity)
+Rate
+Stinger
+25% /
+50%
+Plague Cell Canister
+• (1-2)
+(Normal)
+• (2-3)
+(Large)
+100%
+Sounds
+Hurt
+Killed
+Plague Chargers
+are
+Hardmode
+enemies
+that spawn in the
+Jungle
+after
+Golem
+has been defeated. They come in 2 different variants, normal and large, each with varying stats and loot. They attack by flying into the player to deal contact damage and inflict them with the
+Plague
+debuff
+. They can also target other enemies (including themselves) but are unable to deal contact damage to them.
+Notes
+[
+edit
+]
+Due to their targeting ability, they will most likely target other nearby Plague Chargers instead of the player or other enemies.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Plague Charger:
+"Spawn of the plaguebringers, these were born already taken by Draedon's nanomachines. Nanites ensure they reach adulthood in a matter of hours by supercharging their aging process, even if this means their lifespan can be counted in days. Yet, this is exactly what makes them the perfect dispensable soldiers."
+It can be considered a plagued version of the
+Hornet
+.
+Prior to version
+1.5.1.001
+, several Plague Chargers of both sizes were also summoned by
+The Plaguebringer Goliath
+boss
+and the
+Plaguebringer
+miniboss
+.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Buffed normal variant's health from 200 /
+400
+/
+450
+to 720 /
+1440
+/
+2160
+, and defense from 20 to 32. Buffed large variant's health from 300 /
+600
+/
+675
+to 840 /
+1680
+/
+2520
+, and defense from 25 to 36.
+Increased normal variant's Plague duration on contact from 1 second to 2, and large variant's Plague duration from 1.5 seconds to 3.
+2.0.4.001
+:
+Now has 25% less health and 10% less damage in Master Mode.
+Nerfed normal variant's knockback resistance from 100% to 60%, and large variant's from 100% to 70%.
+2.0.3.007
+: Fixed its bestiary entry using the wrong apostrophe.
+2.0.3.005
+: Decreased Plague duration from small variant from 2 seconds to 1, and from large variant from 3 seconds to 1.5.
+2.0.2.002
+: Now properly displays vanilla debuff colors and Hunter Potion effects.
+2.0.2.001
+: Now has gores.
+1.5.1.001
+:
+Now vulnerable to electricity debuffs but resistant to sickness debuffs.
+Removed both variants summoned by The Plaguebringer Goliath.
+1.5.0.001
+:
+Decreased Plague duration from 3 seconds to 2.
+No longer drops Hearts in Revengeance or Malice Mode.
+1.4.5.001
+: Now drops Stingers.
+1.4.4.001
+: Now has a glowmask.
+1.4.3.001
+:
+Nerfed The Plaguebringer Goliath's normal variant's damage from 60 /
+120
+/
+150
+/
+172
+to 60 /
+120
+/
+138
+/
+148
+.
+Nerfed The Plaguebringer Goliath's large variant's damage from 65 /
+130
+/
+162
+/
+186
+to 65 /
+130
+/
+149
+/
+161
+.
+1.4.2.108
+: No longer immune to Frostburn.
+1.4.2.106
+:
+Nerfed The Plaguebringer Goliath's variant defense from 20 to 15.
+Nerfed The Plaguebringer Goliath's large variant defense from 23 to 20.
+Buffed large variant's defense from 23 to 25.
+1.4.2.105
+: Resprited. Previous sprite was
+1.4.2.004
+: Decreased the speeds of The Plaguebringer Goliath's variants.
+1.4.2.001
+: Can no longer be lifestealed off of.
+1.4.1.003
+: Decreased minimum coin drop amount from
+8
+to
+5
+.
+1.4.1.001
+:
+Increased Plague duration from The Plaguebringer Goliath's variant from 1 second to 2.
+Increased Plague duration from The Plaguebringer Goliath's large variant from 1.33 seconds to 3.
+Decreased Plague duration from normal variant from 4.33 /
+4.67
+seconds to 3.
+Decreased Plague duration from large variant from 4.67 /
+5
+seconds to 3.
+1.3.2.001
+:
+Nerfed The Plaguebringer Goliath's variant damage from 80 /
+160
+to 60 /
+120
+.
+Nerfed The Plaguebringer Goliath's large variant damage from 90 /
+180
+to 65 /
+130
+.
+Nerfed natural normal variant's health from 300 /
+600
+to 200 /
+400
+, and damage from 42 /
+84
+to 37 /
+74
+.
+Nerfed natural large variant's health from 600 /
+1200
+to 300 /
+600
+, and damage from 50 /
+100
+to 45 /
+90
+.
+1.2.4.201
+:
+Changed The Plaguebringer Goliath's variant health from 400 /
+560
+to 300 /
+600
+, and damage from 90 /
+126
+to 80 /
+160
+.
+Changed The Plaguebringer Goliath's large variant health from 530 /
+742
+to 400 /
+800
+, and damage from 95 /
+133
+to 90 /
+180
+.
+Nerfed natural normal variant's health from 600 /
+780
+to 300 /
+600
+, and changed damage from 48 /
+52
+to 42 /
+84
+.
+Changed natural large variant's health from 750 /
+975
+to 600 /
+1200
+, and damage from 57 /
+62
+to 50 /
+100
+.
+1.1.7.901
+:
+Buffed normal variant's health from 250 /
+325
+to 400 /
+560
+, and damage from
+99
+to
+126
+.
+Buffed large variant's health from 500 /
+650
+to 530 /
+742
+, and damage from
+104
+to
+133
+.
+Plague Chargers spawned by The Plaguebringer Goliath and its Shades no longer drop money.
+1.1.7.804
+: Now uses vanilla enemy spawn chance instead of custom one.
+1.1.7.5
+:
+No longer spawns if the player is near a Celestial Pillar.
+Increased Plague Cell Canister drop count for normal Plague Chargers from 1 to 1-2, and for large Plague Chargers from 2 to 2-3.
+Increased spawnrates.
+Resprited. Previous sprite was
+1.1.6.15
+:
+Now produces dust when hit.
+Now produces dust when killed.
+1.1.5.05
+: Decreased spawn rate.
+1.1.4.472
+: Can no longer fly through tiles.
+1.1.4.44
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

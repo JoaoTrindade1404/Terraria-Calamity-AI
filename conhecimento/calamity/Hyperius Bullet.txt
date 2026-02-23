@@ -1,0 +1,698 @@
+Hyperius Bullet
+Statistics
+Type
+Ammunition
+Damage
+12
+Ranged
+Knockback
+1.5
+(Extremely Weak)
+Velocity
+5
+Velocity Multiplier
+8x
+Tooltip
+Dazzling multicolor bullets that split into swirling lights on impact
+Damage that would be dealt from the bullets is instead stored on the target
+As more damage is stored, it will begin to overflow, slowly releasing and damaging the enemy
+Attacks from sources other than Hyperius Bullets will release some of the charge
+Releasing charge in this way deals 20% more damage
+Rarity
+Sell
+16
+Research
+99 required
+Projectile created
+Hyperius Bullet
+Sounds
+Overflow
+File:HyperiusOverflow.wav
+Hyperius Bullets
+are craftable
+Hardmode
+bullets
+. They can move through blocks and when they hit an enemy, they split into 3 bullets that swirl outwards from the point of impact before dissipating. The split bullets absorb the damage they deal and transfer it to the original hit enemy if that damage is over 7% of the enemies health. Hits with other sources will deal 20% more damage. Enemy hits with the split bullets make them travel forwards while tile hits make them travel backwards. The bullets and spilt bullets are randomly given solid colors on spawn. The main bullets emit a spiral light effect but will lose the effect after travelling a certain distance.
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Trivia
+3
+History
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Musket Ball
+333
+Life Alloy
+1
+Result
+Hyperius Bullet
+333
+Trivia
+[
+edit
+]
+The name of this bullet is most likely a reference to the boss enemy in
+Borderlands 2
+, named
+Hyperius the Invincible
+. The effect of the bullet is also a reference to the
+Conference Call
+weapon, found in Borderlands 2. Both Hyperius and the Conference Call are affiliated with the manufacturer
+Hyperion
+.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Reworked:
+Nerfed damage from 13 to 12, but bullets can now pass through tiles.
+Main and split bullets no longer directly deal damage, instead storing damage on the enemy based on how much damage it would have dealt. If the stored damage is greater than 7% of the enemy's max health, it will overflow and release some damage onto the marked enemy.
+Hitting the enemy with anything other than Hyperius Bullets will release stored damage equal to 1.2x the damage of what hit.
+Now uses 333 Musket Balls in its recipe instead of 150, and yields 333 instead of 150.
+2.0.4.003
+:
+Split bullets now deal 10% base damage instead of 15%, but now deal 16 extra flat damage instead of 10.
+Fixed split bullets dealing much more damage when spawned from tile collisions than from enemy collisions.
+2.0.4.001
+:
+Reworked:
+Nerfed damage from 18 to 13, but it now has 7 extra updates instead of 3. Bullets are now randomly given solid colors on spawn instead of constantly cycling through rainbow colors.
+No longer spawns an additional bullet in a random nearby position and direction on hit.
+Now splits into 3 bullets on hit that swirl outwards from the point of impact and deal 15% base damage with an extra 10 flat damage. Enemy hits make the extra bullets travel forwards, while tile hits make them travel backwards.
+Added new particle visuals.
+Now uses the
+rarity instead of
+.
+2.0.3.003
+: Resprited. Previous sprite was
+1.5.1.001
+:
+Buffed velocity multiplier from 2x to 4x.
+Decreased sell price from
+4
+to
+16
+.
+1.4.5.001
+: Fixed secondary projectiles targeting the upper left corner of enemies rather than the center.
+1.4.3.002
+:
+Nerfed damage from 21 to 18.
+Secondary bullets now deal 60% main bullet damage instead of 80%.
+1.4.3.001
+:
+Now has full brightness.
+Projectiles now alternate between red, yellow, green, turquoise, blue, and violet colors.
+1.4.2.108
+: Now has more afterimages.
+1.4.2.106
+: Now uses sprites for projectiles instead of just dust.
+1.4.2.102
+: Changed its tooltip.
+1.4.2.001
+: Now produces less dust, and dust is now 50% larger.
+1.4.1.001
+:
+Secondary bullets now do 85% damage instead of 100%.
+Increased sell price from
+2
+to
+4
+.
+1.4.0.001
+: Resprited. Previous sprite was
+1.3.0.001
+: Speed capped.
+1.1.7.2
+:
+Nerfed damage from 25 to 21.
+Removed the period from its tooltip.
+1.1.6.13
+: Now uses 100 Musket Balls in its recipe instead of 300, and yields 100 instead of 300.
+1.1.5.08
+:
+Can now be used by all guns.
+Now completely invisible aside from dusts.
+Now requires a Hardmode Anvil to craft instead of a Particle Accelerator.
+1.0
+: Introduced.
+v
+·
+d
+·
+e
+Consumables:
+Potions
+(
+Buff Potions
+) •
+Ammunition
+•
+Materials
+(
+Drops
+•
+Ores
+•
+Bars
+) •
+Miscellaneous
+Potions
+Recovery Potions
+Aureus Cell
+•
+Bloodfin
+•
+Hadal Stew
+•
+Omega Healing
+•
+Supreme Healing
+•
+Supreme Mana
+Food
+Baguette
+•
+Barberry
+•
+Blasphemous Donut
+•
+Cometfruit
+•
+Delicious Meat
+•
+Hadal Stew
+•
+Jackfruit
+•
+Lava Chicken Broth
+•
+Lotus
+•
+Mangosteen
+•
+Salak
+•
+Shroom Bowl
+Alcohols
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fireball
+•
+Grape Beer
+•
+Manhattan
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Purple Haze
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Permanent Power-ups
+Health
+Miracle Fruit
+•
+Sacred Strawberry
+•
+Sanguine Tangerine
+•
+Tainted Cloudberry
+Mana
+Comet Shard
+•
+Enchanted Starfish
+•
+Ethereal Core
+•
+Phantom Heart
+Rage Meter
+Infernal Blood
+•
+Mushroom Plasma Root
+•
+Red Lightning Container
+Adrenaline Meter
+Ectoheart
+•
+Electrolyte Gel Pack
+•
+Starlight Fuel Cell
+Other
+Celestial Onion
+Other
+Hair Dyes
+•
+Odd Mushroom
+Buff Potions
+Offense
+Aureus Cell
+•
+Photosynthesis
+•
+Shadow
+Flasks
+Flask of Brimstone
+•
+Flask of Crumbling
+•
+Flask of Holy Flames
+Detection and Vision
+Anechoic Coating
+•
+Potion of Omniscience
+Movement
+Bounding
+•
+Calcium
+•
+Gravity Normalizer
+•
+Soaring
+Other
+Astral Injection
+•
+Ceaseless Hunger
+•
+Sulphurskin
+•
+Zen
+•
+Zerg
+Ammunition
+Arrows
+Bloodfire
+•
+Cinder
+•
+Elysian
+•
+Icicle
+•
+Sprouting
+•
+Vanquisher
+•
+Verium Bolt
+Bullets
+Bloodfire
+•
+Bubonic Round
+•
+Dryad's Tear
+•
+Flash Round
+•
+God Slayer Slug
+•
+Hailstorm
+•
+Hallow-Point Round
+•
+Holy Fire
+•
+Hyperius
+•
+Marksman Round
+•
+Mortar Round
+•
+Rubber Mortar Round
+Miscellaneous
+Astral Solution
+•
+Blood Rune
+Materials
+Crafted
+Anodized Wulfrum Metal
+•
+Ascendant Spirit Essence
+•
+Bloodstone Core
+•
+Core of Calamity
+•
+Galactica Singularity
+•
+Lab Seeking Mechanism
+•
+Miracle Matter
+•
+Sea Remains
+•
+Unholy Core
+Fished
+Aldebaran Alewife
+•
+Coastal Demonfish
+•
+Crag Bullhead
+•
+Prismatic Guppy
+•
+Procyonid Prawn
+•
+Shadowfish
+•
+Sunken Sailfish
+•
+Twinkling Pollox
+Found
+Dubious Plating
+•
+Mysterious Circuitry
+•
+Prototype Plasma Drive Core
+•
+Suspicious Scrap
+Drops
+Pre-Hardmode
+Ancient Bone Dust
+•
+Blighted Gel
+•
+Blood Orb
+•
+Energy Core
+•
+Pearl Shard
+•
+Prism Shard
+•
+Purified Gel
+•
+Stormlion Mandible
+•
+Sulphuric Scale
+•
+Wulfrum Metal Scrap
+Hardmode
+Ashes of Calamity
+•
+Aureus Cell
+•
+Corroded Fossil
+•
+Depth Cells
+•
+Essence of Eleum
+•
+Essence of Havoc
+•
+Essence of Sunlight
+•
+Grand Scale
+•
+Infected Armor Plating
+•
+Living Shard
+•
+Lumenyl
+•
+Meld Blob
+•
+Mollusk Husk
+•
+Plague Cell Canister
+•
+Solar Veil
+•
+Starblight Soot
+•
+Titan Heart
+Post-
+Moon Lord
+Armored Shell
+•
+Ashes of Annihilation
+•
+Bloodstone
+•
+Dark Plasma
+•
+Darksun Fragment
+•
+Divine Geode
+•
+Effulgent Feather
+•
+Endothermic Energy
+•
+Exo Prism
+•
+Nightmare Fuel
+•
+Necroplasm
+•
+Reaper Tooth
+•
+Ruinous Soul
+•
+Twisting Nether
+•
+Unholy Essence
+•
+Yharon Soul Fragment
+Ores and Bars
+Pre-Hardmode
+Ores
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Bars
+Aerialite Bar
+Hardmode
+Ores
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Bars
+Astral Bar
+•
+Cryonic Bar
+•
+Life Alloy
+•
+Meld Construct
+•
+Perennial Bar
+•
+Scoria Bar
+Post-
+Moon Lord
+Ores
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Bars
+Auric Bar
+•
+Cosmilite Bar
+•
+Miracle Matter
+•
+Shadowspec Bar
+•
+Uelibloom Bar
+Miscellaneous
+Summoning
+Boss
+Abombination
+•
+Ashes of Calamity
+•
+Astral Chunk
+•
+Blessed Phoenix Egg
+•
+Bloody Worm Food
+•
+Ceremonial Urn
+•
+Charred Idol
+•
+Cosmic Worm
+•
+Cryo Key
+•
+Death Whistle
+•
+Decapodita Sprout
+•
+Desert Medallion
+•
+Eidolon Tablet
+•
+Exotic Pheromones
+•
+Eye of Desolation
+•
+Mark of Providence
+•
+Naiad's Warhorn
+•
+Necroplasmic Beacon
+•
+NO
+•
+Overloaded Sludge
+•
+Portabulb
+•
+Profaned Core
+•
+Profaned Shard
+•
+Sandstorm's Core
+•
+Seafood
+•
+Starcore
+•
+Teratoma
+•
+Titan Heart
+Event
+Arid Artifact
+•
+Caustic Tear
+•
+Martian Distress Remote
+•
+Terminus
+•
+Torrential Tear
+Other
+Super Dummy
+Grab bags
+Abyssal Treasure
+•
+Crates
+(
+Astral
+•
+Brimstone
+•
+Eutrophic
+•
+Hydrothermal
+•
+Monolith
+•
+Prism
+•
+Slag
+•
+Sulphurous
+) •
+Fish of Flight
+•
+Fleshy Geode
+•
+Glimmering Gemfish
+•
+Gorecodile
+•
+Necromantic Geode
+•
+Starter Bag
+•
+Stuffed Fish
+•
+Sulphuric Treasure
+•
+Treasure Bag
+Bait
+Arcturus Astroidean
+•
+Baby Ghost Bell
+•
+Bloodworm
+•
+Grand Marquis Bait
+•
+Sea Minnow
+•
+Twinkler
+Fishing Drops
+Charred Lasher
+•
+Greenwave Loach
+Seeds
+Astral Grass Seeds
+•
+Cinder Blossom Seeds
+•
+Small Spine
+Other
+Coldheart Icicle
+•
+Draedon's Logs
+•
+Draedon Power Cell
+•
+Lore items
+•
+Schematics
+•
+Wulfrum Digging Turtle

@@ -1,0 +1,302 @@
+For the background object, see
+Bee Hive
+. For the block, see
+Hive
+.
+A
+Bee Hive
+is a
+mini-biome
+located in the
+Underground Jungle
+. The hive itself is made from
+Hive
+blocks
+; on the interior, it contains pools of
+honey
+and typically one
+Larva
+. Destroying the Larva summons the
+Queen Bee
+. Any projectile,
+tool
+,
+weapon
+, or
+enemy
+will destroy the Larva with a single hit, so caution should be taken around the Larva if the player is not ready to fight the Queen Bee.
+The number of Bee Hives per world is dependent on
+world size
+: there are usually 6–8 hives in Small or Medium worlds, and 11–16 hives in Large worlds.
+[
+1
+]
+Contents
+1
+Contents
+2
+Notes
+3
+Achievements
+4
+Tips
+5
+Trivia
+6
+History
+7
+References
+Contents
+[
+edit
+]
+Characters
+Queen Bee
+(boss)
+Hornet
+Hardmode
+:
+Moss Hornet
+From destroying
+Hive
+blocks:
+Bee
+Unique Drops
+From
+Queen Bee
+:
+Bee Gun
+Bee Keeper
+The Bee's Knees
+(Desktop, Console and Mobile versions)
+Honey Comb
+Nectar
+Hive Wand
+Bee Hat
+Bee Shirt
+Bee Pants
+Beenade
+Bee Minecart
+(Desktop, Console and Mobile versions)
+Queen Bee Trophy
+Bottled Honey
+Queen Bee Mask
+Bee Wax
+(Desktop, Console, Old-gen console and Mobile versions)
+Honeyed Goggles
+(Desktop, Console, Old-gen console and Mobile versions)
+Treasure Bag (Queen Bee)
+(Desktop, Console and Mobile versions)
+(Drops the
+Hive Pack
+in
+Expert Mode
+)
+Sparkling Honey
+(Desktop, Console and Mobile versions)
+(Dropped with a 25% chance in
+Master Mode
+)
+Queen Bee Relic
+(Desktop, Console and Mobile versions)
+(Dropped in
+Master Mode
+)
+From terrain:
+Hive
+Hive Wall
+Honey
+Notes
+[
+edit
+]
+In
+Drunk worlds
+, Bee Hives are significantly larger, have irregular outlines, and often contain multiple Larvae. Because of this, the amount of Bee Hives per world are typically less than normal.
+Achievements
+[
+edit
+]
+Where's My Honey?
+•
+“Discover a large bee's hive deep in the jungle.”
+Discover your first
+Bee Hive
+.
+(Desktop, Console and Mobile versions)
+Category:
+Explorer
+Sting Operation
+•
+“Defeat the Queen Bee, the matriarch of the jungle hives.”
+Defeat the
+Queen Bee
+for the first time.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Tips
+[
+edit
+]
+Honey and
+Honey Blocks
+naturally spawn in small amounts in the
+Underground Jungle
+, however, contrary to popular belief, this is not a sign that a Bee Hive is nearby.
+The bottom of the hive will be filled with honey. Standing in the honey provides a regeneration
+buff
+, but greatly slows the player's movement, which makes dodging difficult. If a player is stuck in the honey pool when they accidentally spawn
+Queen Bee
+, they will be acutely vulnerable and likely take many hits before they can escape. Placing
+platforms
+can help avoid falling into the honey pool. Care should be taken not to place platforms or anything else
+on
+a Larva, as that will break it.
+A Larva can be hidden under the surface of the honey. If a hive seems not to have a visible Larva (or a large hive has only one) the player should be very cautious about using weapons in the honey or shooting into it, lest they face a surprise attack from the Queen Bee.
+Any
+water
+poured onto the honey will create Honey Blocks. If a Larva is partly submerged
+or just under the surface
+, the forming blocks will break the Larva, summoning Queen Bee as usual.
+If a hive is large enough, it can be made into a decent arena by (optionally) clearing the walls of the hive and adding platforms. This is not only useful for the Queen Bee fight, but also for the
+Plantera
+fight.
+Wearing
+Chlorophyte armor
+or
+Orichalcum armor
+in the Underground Jungle is risky; either set bonus can accidentally break a Larva somewhere in the distance, setting off an unexpected Queen Bee fight. At this point the player should be fairly well equipped with
+Hardmode
+gear, but even so, a player can be caught off-guard.
+(Desktop, Console and Mobile versions)
+Should the player be staying in a Bee Hive for extended periods of time, such as when building arenas for future battles against the Queen Bee, it may prove difficult or even life-threatening to survive due to the large numbers of Hornets that frequently accumulate within Bee Hives. For dealing with multiple Hornets, ranged weapons such as the
+Musket
+, The
+Undertaker
+, or
+gem staves
+can be useful for eliminating them quickly, as well as equipping a
+Bezoar
+, submerging in honey to get its regeneration buff, and placing
+Hornet Banners
+around the hive. The player should also try to place
+blocks
+around the Larvae to avoid accidentally awakening the Queen Bee by firing arrows or bullets at them. Weapons that can pierce enemies or travel through blocks such as
+whips
+, the
+Vilethorn
+, and the
+Gray Zapinator
+should be avoided or used extremely carefully within the hive's enclosed spaces.
+Trivia
+[
+edit
+]
+Bee Hives usually have one Larva, but larger hives can contain two Larvae, and smaller hives have a low chance of not containing any Larva.
+Very rarely, two Bee Hives can overlap, making one giant Bee Hive.
+Larva can be painted like any other block.
+In
+Not the Bees
+worlds, larva can spawn on any blocks. That means you can replace the blocks under the larva and it will not break. It will not break even with unique blocks, such as spikes from the
+Dungeon
+.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.2.4
+: Increased chances of generating more at world creation.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.0.5
+source code, method
+GenerateWorld()
+in
+Terraria.WorldGen.cs
+. The relevant part is generation pass
+"Hives"
+. Note that it is possible, but very unlikely, that some worlds may have fewer than the listed amounts; also, some
+special world seeds
+have unusual amounts, sizes, and shapes of hives. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Biomes
+and Structures
+Surface Layers
+Pure biomes
+Forest
+Space
+Desert
+Ocean
+Snow
+Jungle
+Glowing Mushroom
+Evil biome
+The Corruption
+The Crimson
+The Hallow
+Underground Layers
+Pure biomes
+Underground
+Cavern
+Dungeon
+Ice
+Underground Desert
+(Desktop, Console and Mobile versions)
+Underground Jungle
+Underground Mushroom
+Underground Corruption
+Underground Crimson
+Underground Hallow
+The Underworld
+Mini-Biomes
+The Aether
+(Desktop, Console and Mobile versions)
+Bee Hive
+Granite Cave
+(Desktop, Console and Mobile versions)
+Graveyard
+(Desktop, Console and Mobile versions)
+Jungle Temple
+Marble Cave
+(Desktop, Console and Mobile versions)
+Meteorite
+Oasis
+(Desktop, Console and Mobile versions)
+Spider Nest
+Structures and
+Other Biomes
+Chasm
+Enchanted Sword Shrine
+(Desktop, Console and Mobile versions)
+Floating Island
+Jungle Shrine
+Living Tree
+Living Mahogany Tree
+(Desktop, Console and Mobile versions)
+Pyramid
+Ruined House
+Underground Cabin

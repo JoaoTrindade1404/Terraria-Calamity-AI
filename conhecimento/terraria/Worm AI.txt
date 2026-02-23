@@ -1,0 +1,176 @@
+This article is about the AI type. For the critter, see
+Worm
+.
+Worm AI
+is an
+AI
+type followed by most multi-segmented
+enemies
+.
+Contents
+1
+Behavior
+2
+Notes
+3
+Tips
+4
+Trivia
+5
+List of NPCs with Worm AI
+6
+See Also
+7
+History
+8
+References
+Behavior
+[
+edit
+]
+An NPC with the Worm AI exhibits the following behavior:
+Can pass through all solid
+blocks
+Unaffected by
+liquids
+Immune to
+knockback
+Drops loot from the head segments
+Notes
+[
+edit
+]
+Worm-type creatures have a variable number of body segments. For example, a
+Devourer
+has 8–12 body segments, and a
+Giant Worm
+has 4–6 body segments.
+Worm-type creatures always produce a
+specific sound
+when digging near the player's location (besides
+Leeches
+which make no noise when released from the Wall of Flesh), so in most cases it is not only possible to tell when, but even where will it emerge next – and to aim and/or dodge accordingly. The speed of the sound gets faster as the creature gets closer, which can also help.
+Weapons
+that appear to go through blocks, like
+spears
+, hurt worms when going through blocks. This does not happen with most other enemies.
+Worms can dig through liquids as though they were solids.
+All worms save for the Leech,
+Wyvern
+,
+Milkyway Weaver
+,
+Phantasm Dragon
+, and
+Crawltipede
+will occasionally cause particles to spawn from the blocks they dig through (
+1/100 (1%)
+chance each tick
+[
+1
+]
+). Note that all worms excluded, except the Leech, typically move through the air.
+[
+2
+]
+Tips
+[
+edit
+]
+Weapons that are capable of piercing enemies, like
+Flying Dragon
+,
+Rainbow Gun
+, or
+Death Sickle
+, are exceptionally effective against all types of worms.
+Trivia
+[
+edit
+]
+It is the only AI that is used by both non-
+boss
+enemies and a boss (
+Eater of Worlds
+).
+If using
+Autopause
+at the exact moment a worm is killed, it is possible to see negative numbers when the cursor is hovered over it. This is because, since all segments share the same health, damaging all of them at the same time can lead to the game not realizing that the worm's health is below 0 until after resuming.
+List of NPCs with Worm AI
+[
+edit
+]
+Blood Eel
+(Desktop, Console and Mobile versions)
+Bone Serpent
+Crawltipede
+(Desktop, Console and Mobile versions)
+Devourer
+Digger
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Eater of Worlds
+Giant Worm
+Leech
+Milkyway Weaver
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Truffle Worm
+World Feeder
+Wyvern
+See Also
+[
+edit
+]
+The Destroyer
+, a boss enemy that follows
+The Destroyer AI
+, a unique AI based on the Worm AI.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.1
+:
+All segments now share a life counter, instead of individual life counters for all segments – except for the
+Eater of Worlds
+.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+↑
+Information taken from the
+Desktop
+1.3.5.3
+source code, method
+AI_006_Worms()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.

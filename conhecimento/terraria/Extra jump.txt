@@ -1,0 +1,375 @@
+Extra jumps
+allow the player to perform one or more extra mid-air jumps and are granted by five different
+accessories
+and four different
+mounts
+.
+Example of 3 types of jumps using the Bundle of Balloons.
+Each extra jump has a certain type, dictated by the accessory or mount. Jumps of the same type will not stack with each other but will stack with other types, allowing for more than two consecutive jumps. For example, equipping a
+Cloud in a Bottle
+and a
+Tsunami in a Bottle
+will grant two additional jumps, while combining a Cloud in a Bottle with a
+Cloud in a Balloon
+will only grant one extra jump. Each type displays a unique particle effect when used, which always occur in the same order: Summoned mount's jump first, followed by Sandstorm, Blizzard, Fart, Tsunami, and Cloud.
+An extra jump uses the same
+jump speed
+as the base jump but with a different
+jump duration
+. For example, with default jump speed, a sustained jump from a
+Sandstorm in a Bottle
+lasts 3 times longer than a base jump, reaching a maximum height of 21.18 tiles, which is an increase of 237.8% compared to the base jump reach of 6.27 tiles.
+Contents
+1
+Accessories
+2
+Mounts
+3
+Tips
+4
+Footnotes
+Accessories
+[
+edit
+]
+Extra jumps are granted by the five types of bottle accessories and their upgrades, listed in the following table. As described above, while it is possible to stack multiple jumps of different types (i.e. different rows), it is not possible to stack multiple jumps of the same type (i.e. within the same row).
+Jump type
+Items
+Jump
+duration
+[
+1
+]
+Total
+jump reach
+[
+2
+]
+Horizontal
+speed
+multiplier
+[
+3
+]
+Horizontal
+acceleration
+multiplier
+[
+4
+]
+Cloud
+Cloud in a Bottle
+75%
+11.46 tiles (+82.78%)
+100%
+100%
+Cloud in a Balloon
+Bundle of Balloons
+Blue Horseshoe Balloon
+Bundle of Horseshoe Balloons
+(Desktop, Console and Mobile versions)
+19.97 tiles (+218.5%)
+Blizzard
+Blizzard in a Bottle
+150%
+14.7 tiles (+134.45%)
+150%
+300%
+Blizzard in a Balloon
+Bundle of Balloons
+White Horseshoe Balloon
+Bundle of Horseshoe Balloons
+(Desktop, Console and Mobile versions)
+25.69 tiles (+309.73%)
+Sandstorm
+Sandstorm in a Bottle
+300%
+21.18 tiles (+237.8%)
+200%
+150%
+Sandstorm in a Balloon
+Bundle of Balloons
+Yellow Horseshoe Balloon
+Bundle of Horseshoe Balloons
+(Desktop, Console and Mobile versions)
+37.15 tiles (+492.5%)
+Fart
+Fart in a Jar
+200%
+16.86 tiles (+168.9%)
+175%
+300%
+Fart in a Balloon
+Green Horseshoe Balloon
+(Desktop, Console and Mobile versions)
+29.51 tiles (+370.65%)
+Tsunami
+Tsunami in a Bottle
+(Desktop, Console and Mobile versions)
+125%
+13.62 tiles (+117.22%)
+125%
+150%
+Sharkron Balloon
+(Desktop, Console and Mobile versions)
+Pink Horseshoe Balloon
+(Desktop, Console and Mobile versions)
+23.79 tiles (+279.43%)
+Mounts
+[
+edit
+]
+There are four
+mounts
+that allow an additional jump mid-air.
+Mount
+Jump
+duration
+[
+5
+]
+Horizontal
+speed
+multiplier
+[
+6
+]
+Horizontal
+acceleration
+multiplier
+[
+7
+]
+Unicorn Mount
+(Desktop, Console and Mobile versions)
+200%
+150%
+300%
+Basilisk Mount
+(Desktop, Console and Mobile versions)
+75%
+150%
+300%
+Santank Mount
+(Desktop, Console and Mobile versions)
+200%
+150%
+300%
+Goat Mount
+(Desktop, Console and Mobile versions)
+200%
+150%
+300%
+Tips
+[
+edit
+]
+Extra jumps can be used shortly before hitting the ground to reset
+fall damage
+.
+The maximum total jump reach from a sextuple jump (obtainable e.g. by equipping a
+Bundle of Balloons
+, a
+Fart in a Balloon
+, and a
+Sharkron Balloon
+(Desktop, Console and Mobile versions)
+) is 92.35 tiles (+1372.89%). This can be further increased by equipping some of the
+boosting accessories
+: With the
+Soaring Insignia
+(Desktop, Console and Mobile versions)
+, a
+Frog Leg
+, and the
+Moon Lord Legs
+(Desktop, Console and Mobile versions)
+, the maximum total jump reach from a sextuple jump would be 238.98 tiles (+3711.48%).
+Footnotes
+[
+edit
+]
+↑
+In relation to jump duration of the first jump.
+↑
+Assuming
+gravity
+is default, no other boosts are in effect, only the jump type from the respective row is used, and the second jump is activated immediately after the first one is completed. The increase in percent is referring to the increase from base jump reach (6.27 tiles).
+↑
+In relation to speed of movement on ground.
+↑
+In relation to acceleration of movement on ground.
+↑
+In relation to jump duration of the first jump with the mount.
+↑
+In relation to speed of movement on ground.
+↑
+In relation to acceleration of movement on ground.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

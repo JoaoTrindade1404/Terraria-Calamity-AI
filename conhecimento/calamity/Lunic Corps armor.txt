@@ -1,0 +1,781 @@
+Dedicated Content
+Patreon Donator
+This item is dedicated to:
+Picasso's Bean
+Lunic Corps armor
+Statistics
+Type
+Armor
+–
+Set
+Defense
+52
+Set Bonus
+'Finish the fight'
+Projects a bubble shield that absorbs up to 50 damage
+The shield starts recharging 5 seconds after being hit
+Recharging from zero to full charge takes 2 seconds
+Being hit again while recharging restarts the charge timer
+10% increased bullet damage
+10% increased specialist ranged damage
+These are launchers, dartguns, or anything else that doesn't shoot arrows/bullets
+20% increased jump speed
+Rarity
+Sell
+48
+(set)
+Cooldowns used
+MJOLNIR Shield Level
+(Absorbs 50 damage, depletes when hit)
+MJOLNIR Shield Recharge
+5 seconds (Taking damage)
+Sounds
+Activate
+Hit
+Break
+Lunic Corps armor
+is a craftable
+Hardmode
+ranger
+armor
+set.
+It consists of a
+Lunic Corps Helmet
+,
+Lunic Corps Vest
+, and
+Lunic Corps Boots
+.
+The full set grants the following effects while equipped (this includes the set bonus):
++52
+defense
++15% ranged damage
++10% damage for all
+ranged weapons
+that are not
+bows
++15% ranged critical strike chance
++15% movement speed
++20% jump speed
++10% maximum horizontal speed and acceleration
+The abilities of night vision and creature detection
+After not taking damage for 5 seconds, a small energy shield covers the player and builds up to 50 shield durability at a rate of 25 durability per second. Durability depletes instead of health as the player takes damage, equal to the amount of damage taken. The shield regenerates in the same manner that the shield is formed, or when unequipped and equipped again.
+Contents
+1
+Set
+2
+Crafting
+2.1
+Recipes
+3
+Trivia
+4
+History
+Set
+[
+edit
+]
+Lunic Corps Helmet
+Statistics
+Type
+Armor
+Defense
+14
+Body slot
+Helmet
+Tooltip
+12% increased ranged damage
+Night vision and creature detect
+Sell
+16
+Research
+1 required
+Lunic Corps Vest
+Statistics
+Type
+Armor
+Defense
+20
+Body slot
+Shirt
+Tooltip
+3% increased ranged damage
+11% increased ranged critical strike chance
+Sell
+16
+Research
+1 required
+Lunic Corps Boots
+Statistics
+Type
+Armor
+Defense
+18
+Body slot
+Pants
+Tooltip
+15% increased movement speed
+4% increased ranged critical strike chance
+10% increased max movement speed and acceleration
+Sell
+16
+Research
+1 required
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Crafting Station
+Ancient Manipulator
+Ingredient(s)
+Amount
+Astral Bar
+8
+Chlorophyte Bar
+8
+Result
+Lunic Corps Boots
+1
+Crafting Station
+Ancient Manipulator
+Ingredient(s)
+Amount
+Night Vision Helmet
+1
+Astral Bar
+6
+Chlorophyte Bar
+6
+Glass
+20
+Result
+Lunic Corps Helmet
+1
+Crafting Station
+Ancient Manipulator
+Ingredient(s)
+Amount
+Rover Drive
+1
+Astral Bar
+11
+Chlorophyte Bar
+11
+Result
+Lunic Corps Vest
+1
+Trivia
+[
+edit
+]
+The armor set is a reference to the character
+John-117
+(commonly known as Master Chief) from the
+Halo
+series, who wears a full suit of powered armor.
+The source code refers to the shield as "
+Master Chef
+Shield".
+The tooltip is a reference to the tagline of Halo 3.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Lunic Corps Helmet now grants 15% bullet and specialist damage instead of 12% ranged damage.
+Buffed Lunic Corps Vest's defense from 20 to 24, ranged damage boost from 3% to 15%, and ranged critical strike chance boost from 11% to 15%. It now grants 25% ammo cost reduction.
+Buffed Lunic Corps Boots' ranged critical strike chance boost from 4% to 7%, and acceleration boost from 10% to 15%.
+Set bonus no longer grants 10% bullet and specialist damage.
+Fixed shield durability and cooldown logic desyncing in multiplayer.
+Fixed shield drawing not properly accounting for zoom.
+2.0.4.005
+: Fixed shield effect having strange flickering in multiplayer, and shield dye rendering breaking network streams.
+2.0.4.001
+:
+Now halves the amount of Adrenaline lost if the shield fully absorbs a hit.
+Fixed an exploit where its shield granted immunity frames for all cooldown slots if the shield fully absorbed a hit.
+2.0.3.008
+: Shield can now be dyed.
+2.0.3.003
+:
+Renamed "Energy Shield Durability" to "MJOLNIR Shield Level", and "Energy Shield Recharge" to "MJOLNIR Shield Recharge".
+Nerfed set bonus shield durability from 70 to 50, but it will now recharge if no damage is taken for 5 seconds, taking 2 seconds to fully charge.
+Changed the visuals of its shield. Changed the shield color from
+#3366FF ●
+to
+#C9B481 ●
+, and edge color now alternates between
+#E8D4AF ●
+and
+#EDCD91 ●
+, instead of
+#3366FF ●
+,
+#47CAFF ●
+, and
+#9BCC36 ●
+.
+Changed the background color of MJOLNIR Shield Level and Recharge cooldowns from
+#85CCED ●
+to
+#39C3ED ●
+.
+Fixed it using the wrong sound when its shield breaks.
+2.0.3.001
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

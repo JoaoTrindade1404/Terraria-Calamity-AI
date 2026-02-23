@@ -1,0 +1,422 @@
+This article is about the game mechanic. For the buff, see
+Gravitation
+.
+Gravity
+applies a constant downwards acceleration to the player, affecting vertical speed and how quickly the maximum falling speed is reached. The default gravitational acceleration is
+123 mph
+per second
+[
+1
+]
+, with falling speed capping at
+51 mph
+[
+2
+]
+. Certain sources may add modifiers to both gravity and the maximum falling speed to increase or decrease their effects.
+Contents
+1
+Modifiers
+1.1
+Space
+2
+Reversing gravity
+3
+Trivia
+4
+See also
+5
+History
+6
+References
+Modifiers
+[
+edit
+]
+Source
+Effects
+Space
+Gradual decrease in gravity the closer the player is to the upper map limit, down to 25% default gravity, or 10% in
+Remix
+or
+Zenith
+worlds.
+Water
+50% default max fall speed and 20% default gravity.
+Lava
+Honey
+30% default max fall speed and 25% default gravity.
+Shimmer
+(Desktop, Console and Mobile versions)
+37.5% of default gravity.
+Distorted
+(Desktop, Console and Mobile versions)
+Max fall speed is increased by
+1 mph
+. Completely removes gravity.
+Vertical speed is determined by the player's current vertical speed and the horizontal position.
+Shimmering
+(Desktop, Console and Mobile versions)
+90% of current max fall speed. 90% of current gravity.
+Merfolk
+(in water)
+70% default max fall speed and 75% default gravity.
+Featherfall
+33.33% of current max fall speed and gravity (10% while holding
+▲ Up
+).
+No effects while holding
+▼ Down
+.
+Djinn's Curse
+(Desktop, Console and Mobile versions)
+Slimy Saddle
+(Desktop, Console, Old-gen console and Mobile versions)
+200% default max fall speed.
+Gelatinous Pillion
+(Desktop, Console and Mobile versions)
+Trident
+(in water)
+(Desktop, Console and Mobile versions)
+60% default max fall speed and 62.5% default gravity (20% and 25% while holding
+▲ Up
+).
+Portal Gun
+(Desktop, Console and Mobile versions)
+350% default max fall speed.
+Space
+[
+edit
+]
+Here is the formula to calculate gravity modifier:
+modifier = (x - offset - 60) * factor1/factor2
+. Thereafter, the final result will be limited between 0.25 and 1 (0.1 to 1 in
+Remix
+and
+Zenith
+worlds). Meanings of the parameters are listed below:
+[
+3
+]
+x
+equals to the player's distance to the top border of the world (measured by tiles).
+offset
+is determined by the
+world size
+, where a large world is 20, a medium world is 15 approximately, and a small world is 10.
+factor1
+means whether the world uses the world gen of
+Remix
+or
+Zenith
+. A normal world is 6, while the former both are 1.
+factor2
+equals to the distance of the world's
+Surface
+(0 feet) to the world's top border.
+Reversing gravity
+[
+edit
+]
+A character, a
+Squirrel
+, and the
+Guide
+in a
+Forest
+.
+Top: normal gravity, bottom: reversed gravity.
+The player can gain the ability to reverse their gravity by consuming a
+Gravitation Potion
+or equipping a
+Gravity Globe
+(Desktop, Console and Mobile versions)
+. Pressing the
+▲ Up
+key flips the player's gravity so that they fall up instead of down. In
+multiplayer
+, this only affects the player with the item used. Gravity can be changed back to normal afterward with the same key, and can be toggled freely at any time (provided the Gravitation Potion's buff is active or the Gravity Globe is equipped) at no cost and with no cooldown.
+Notable aspects of reversed gravity include the following:
+Flipping gravity resets the player's
+fall distance
+. They can flip gravity rapidly before landing to avoid taking fall damage from a long fall.
+Hitting the upper limit of the map while gravity is reversed will not damage the player, but will instead cause gravity to revert to normal. This will not reset the flight timer of
+wings
+and
+Rocket Boots
+.
+The
+Wisp in a Bottle
+, as well as its controls, remain upside down in reversed gravity.
+Fishing
+is possible in reverse gravity; the fishing bobber will fall "upward" into the water.
+Being in reversed gravity also applies certain restrictions:
+Mounts
+cannot be summoned.
+Platforms
+will not stop players falling upwards, and they will instead fall through them.
+Wings
+cannot be used to glide.
+Golf
+(Desktop, Console and Mobile versions)
+cannot be played; the player will not even be able to swing the club.
+Kites
+(Desktop, Console and Mobile versions)
+can be used but will retain their normal orientation.
+Shimmering
+(Desktop, Console and Mobile versions)
+is not possible; gravity will revert to normal as soon as the player touches Shimmer.
+With the
+Flower Boots
+(Desktop, Console and Mobile versions)
+equipped, flowers will grow on the grass block that the player's head touches. The block which the player is actually standing on will not sprout upside-down flowers, nor will it sprout
+vines
+.
+Trivia
+[
+edit
+]
+In reversed gravity, the text during the
+credits
+appears upside down as well.
+See also
+[
+edit
+]
+Fall damage
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Overhead chat and multiplayer nameplates now also appear above the player in reverse gravity.
+Desktop 1.4.0.1
+:
+Fixed (again) an issue where Celestial Pillar shields would fly into the sky when reversing gravity.
+Fixed an issue where pressing UP to flip Gravity would dismount the player from flying mounts. Now, it simply does not flip Gravity when in mounts.
+Fixed a reverse gravity issue where the Floating Piggy Bank's mouseover detection would be in the wrong direction.
+Fixed a reverse gravity issue where Blizzard Staff-style weapons would converge in the opposite direction of where the player aimed.
+Fixed a reverse gravity issue where the player would get stuck on hammered platforms.
+Fixed an issue where Forbidden Set's ring did not flip properly in reverse gravity.
+Fixed a reverse gravity issue where some weapons wouldn't flip with the player.
+Fixed a reverse gravity issue where cobwebs did not correctly slow inverted players.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+defaultGravity()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+update()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Update()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

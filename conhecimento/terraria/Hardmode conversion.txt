@@ -1,0 +1,1111 @@
+Map of a world just converted to Hardmode. Notice the "V" made of the new outburst of
+Corruption
+(dark purple) and
+Hallow
+(pale pink)
+biomes
+, which each replace existing world blocks.
+This article is about the initial conversion. For the continued conversion and spread in Hardmode, see
+Biome spread
+.
+Defeating the
+Wall of Flesh
+for the first time triggers a
+conversion
+in the world which creates the
+Hardmode
+biomes
+. Two diagonal stripes will generate in a "V" pattern, one converting tiles to their
+Hallow
+counterpart, the other converting tiles to their
+evil biome
+(
+The Corruption
+or
+The Crimson
+, depending on the world evil) counterpart. The stripes extend from the top of the world to the bottom of
+The Underworld
+. The
+status message
+"
+The ancient spirits of light and dark have been released.
+"
+is displayed after the conversion is done.
+The Hallowed stripe is always generated first.
+[
+1
+]
+See
+below
+for a list of tiles converted during this conversion.
+Contents
+1
+Stripe size and location
+2
+Secret world seeds
+3
+Converted tiles
+3.1
+Hallow
+3.2
+Corruption
+3.3
+Crimson
+4
+Wall replacement
+4.1
+Blocks and corresponding walls
+4.2
+Applicable walls
+4.3
+Attempt times
+5
+History
+6
+References
+Stripe size and location
+[
+edit
+]
+The starting point and the width of the diagonal stripes depends on the
+world size
+and the location of
+Dungeon
+, listed in the following tables. The biome type of the stripes is random (i.e. either the Hallow or evil biome can be at left side of the world).
+[
+2
+]
+Stripe starting point
+[
+3
+]
+(horizontal coordinate at the top of the world, in tiles)
+World size
+Dungeon in left half
+Dungeon in right half
+Stripe 1
+Stripe 2
+Stripe 1
+Stripe 2
+Small
+840–1256
+2524–2940
+1260–1676
+2944–3360
+Medium
+1280–1914
+3846–4480
+1920–2554
+4486–5120
+Large
+1680–2512
+5048–5880
+2520–3352
+5888–6720
+Stripe width
+[
+4
+]
+(in tiles)
+World size
+Original value
+Counting scattered tiles
+Small
+200–249
+200–286
+Medium
+305–379
+305–436
+Large
+400–498
+400–573
+The location of the
+Wall of Flesh
+upon its death has no bearing on the location or size of the stripes whatsoever.
+Secret world seeds
+[
+edit
+]
+In
+Drunk worlds
+(Desktop, Console and Mobile versions)
+, where both Corruption and Crimson exist, tiles will be converted to the evil biome that is dominant on the day of the Hardmode conversion.
+In
+Remix
+(Desktop, Console and Mobile versions)
+and
+Zenith
+(Desktop, Console and Mobile versions)
+worlds, the "V" pattern is replaced by a rectangular conversion zone located on the same side as the Jungle. Tiles will only be converted to their Hallow counterpart; no new evil biome will be generated. See
+Remix § Hardmode conversion
+for details.
+Converted tiles
+[
+edit
+]
+Hallow
+[
+edit
+]
+Resulting converted tile
+Original tiles
+Hallowed Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 70
+Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 63
+Flower Wall
+(unsafe)
+Internal
+Wall ID
+: 65
+Grass Wall
+(safe)
+Internal
+Wall ID
+: 66
+Flower Wall
+(safe)
+Internal
+Wall ID
+: 68
+Corrupt Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 69
+Crimson Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 81
+Hardened Pearlsand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 219
+Hardened Sand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 216
+Pearlsandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 222
+Sandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 187
+Pearlstone Wall
+(unsafe)
+Internal
+Wall ID
+: 28
+Ebonstone Wall
+(unsafe)
+Internal
+Wall ID
+: 3
+Crimstone Wall
+(unsafe)
+Internal
+Wall ID
+: 83
+Pearlstone Block
+Stone Block
+Ebonstone Block
+Crimstone Block
+Pearlsand Block
+Sand Block
+Silt Block
+Ebonsand Block
+Crimsand Block
+Jungle grass
+Corrupt Jungle grass
+(Desktop, Console and Mobile versions)
+Crimson Jungle grass
+(Desktop, Console and Mobile versions)
+Hallowed grass
+Grass
+Corrupt grass
+Crimson grass
+Pink Ice Block
+Ice Block
+Purple Ice Block
+Red Ice Block
+Pearlsandstone Block
+(Desktop, Console and Mobile versions)
+Sandstone Block
+(Desktop, Console and Mobile versions)
+Hardened Pearlsand Block
+(Desktop, Console and Mobile versions)
+Hardened Sand Block
+(Desktop, Console and Mobile versions)
+When > 200,000
+Hive
+blocks in the world
+[
+a
+]
+Pearlstone Block
+Hive
+Hardened Pearlsand Block
+(Desktop, Console and Mobile versions)
+Crispy Honey Block
+Corruption
+[
+edit
+]
+Resulting converted tile
+Original tiles
+Corrupt Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 69
+Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 63
+Flower Wall
+(unsafe)
+Internal
+Wall ID
+: 65
+Grass Wall
+(safe)
+Internal
+Wall ID
+: 66
+Flower Wall
+(safe)
+Internal
+Wall ID
+: 68
+Hardened Ebonsand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 217
+Hardened Sand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 216
+Ebonsandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 220
+Sandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 187
+Corrupt Jungle grass
+(Desktop, Console and Mobile versions)
+Jungle grass
+Crimson Jungle grass
+(Desktop, Console and Mobile versions)
+Corrupt grass
+Grass
+Hallowed grass
+Ebonstone Block
+Stone Block
+Pearlstone Block
+Ebonsand Block
+Sand Block
+Silt Block
+Pearlsand Block
+Purple Ice Block
+Ice Block
+Pink Ice Block
+Ebonsandstone Block
+(Desktop, Console and Mobile versions)
+Sandstone Block
+(Desktop, Console and Mobile versions)
+Hardened Ebonsand Block
+(Desktop, Console and Mobile versions)
+Hardened Sand Block
+(Desktop, Console and Mobile versions)
+When > 200,000
+Hive
+blocks in the world
+[
+a
+]
+Ebonstone Block
+Hive
+Hardened Ebonsand Block
+(Desktop, Console and Mobile versions)
+Crispy Honey Block
+Crimson
+[
+edit
+]
+Resulting converted tile
+Original tiles
+Crimson Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 81
+Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 63
+Flower Wall
+(unsafe)
+Internal
+Wall ID
+: 65
+Grass Wall
+(safe)
+Internal
+Wall ID
+: 66
+Flower Wall
+(safe)
+Internal
+Wall ID
+: 68
+Corrupt Grass Wall
+(unsafe)
+Internal
+Wall ID
+: 69
+Hardened Crimsand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 218
+Hardened Sand Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 216
+Crimsandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 221
+Sandstone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 187
+Crimson Jungle grass
+(Desktop, Console and Mobile versions)
+Jungle grass
+Corrupt Jungle grass
+(Desktop, Console and Mobile versions)
+Crimson grass
+Grass
+Hallowed grass
+Crimstone Block
+Stone Block
+Pearlstone Block
+Crimsand Block
+Sand Block
+Silt Block
+Pearlsand Block
+Red Ice Block
+Ice Block
+Pink Ice Block
+Crimsandstone Block
+(Desktop, Console and Mobile versions)
+Sandstone Block
+(Desktop, Console and Mobile versions)
+Hardened Crimsand Block
+(Desktop, Console and Mobile versions)
+Hardened Sand Block
+(Desktop, Console and Mobile versions)
+When > 200,000
+Hive
+blocks in the world
+[
+a
+]
+Crimstone Block
+Hive
+Hardened Crimsand Block
+(Desktop, Console and Mobile versions)
+Crispy Honey Block
+Wall replacement
+[
+edit
+]
+After the inital conversion, the game will also create patches of biome-specific
+background walls
+. This can replace existing applicable background walls, or create new walls at locations where no wall existed.
+[
+5
+]
+During this process, the game will choose a random tile within a vertical range from 100 tiles above surface to 190 tiles above the bottom of the world, and determine generated wall type (see below). The block on the chosen tile must be a block listed in the table
+below
+, and the tile above the chosen tile cannot be occupied by a solid block. Then, an area containing all tiles without blocks, with
+applicable walls
+, and connected with the tile above the chosen tile will be selected. If the selected area contains more than 50 tiles and no more than 1000 tiles, then the wall in the whole area will be replaced by one random type of wall corresponding the chosen tile.
+There is also restriction on the total times of performed wall replacements. See
+below
+for details.
+Blocks and corresponding walls
+[
+edit
+]
+Block type
+Wall type
+Corrupt grass
+Corrupt Jungle grass
+(Desktop, Console and Mobile versions)
+Ebonstone Block
+Ebonsand Block
+Purple Ice Block
+Hardened Ebonsand Block
+(Desktop, Console and Mobile versions)
+Ebonsandstone Block
+(Desktop, Console and Mobile versions)
+Corrupt vines
+(Desktop, Console and Mobile versions)
+Wild Corrupt plants
+Vile Mushroom
+Corruption Thorny Bush
+Corrupt Growth Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 188
+Corrupt Mass Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 189
+Corrupt Pustule Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 190
+Corrupt Tendril Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 191
+Crimson grass
+Crimson Jungle grass
+(Desktop, Console and Mobile versions)
+Crimstone Block
+Crimsand Block
+Red Ice Block
+Hardened Crimsand Block
+(Desktop, Console and Mobile versions)
+Crimsandstone Block
+(Desktop, Console and Mobile versions)
+Crimson vines
+Crimson Crust Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 192
+Crimson Scab Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 193
+Crimson Teeth Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 194
+Crimson Blister Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 195
+Hallowed grass
+Pearlstone Block
+Pearlsand Block
+Pink Ice Block
+Hardened Pearlsand Block
+(Desktop, Console and Mobile versions)
+Pearlsandstone Block
+(Desktop, Console and Mobile versions)
+Hallowed vines
+Hallowed Prism Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 200
+Hallowed Cavern Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 201
+Hallowed Shard Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 202
+Hallowed Crystalline Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 203
+Applicable walls
+[
+edit
+]
+Only tiles with
+no
+background wall or with the following types of wall can be replaced.
+Green Mossy Wall
+(unsafe)
+Internal
+Wall ID
+: 54
+Brown Mossy Wall
+(unsafe)
+Internal
+Wall ID
+: 55
+Red Mossy Wall
+(unsafe)
+Internal
+Wall ID
+: 56
+Blue Mossy Wall
+(unsafe)
+Internal
+Wall ID
+: 57
+Purple Mossy Wall
+(unsafe)
+Internal
+Wall ID
+: 58
+Rocky Dirt Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 59
+Old Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 61
+Craggy Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 185
+Worn Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 212
+Stalactite Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 213
+Mottled Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 214
+Fractured Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 215
+Dirt Wall
+(unsafe)
+Internal
+Wall ID
+: 2
+Layered Dirt Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 196
+Crumbling Dirt Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 197
+Cracked Dirt Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 198
+Wavy Dirt Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 199
+Mud Wall
+(unsafe)
+Internal
+Wall ID
+: 15
+Snow Wall
+(unsafe)
+Internal
+Wall ID
+: 40
+Ice Wall
+(unsafe)
+Internal
+Wall ID
+: 71
+Jungle Wall
+(unsafe)
+Internal
+Wall ID
+: 64
+Lichen Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 204
+Leafy Jungle Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 205
+Ivy Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 206
+Jungle Vine Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 207
+Ember Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 208
+Cinder Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 209
+Magma Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 210
+Smouldering Stone Wall
+(Desktop, Console and Mobile versions)
+(unsafe)
+Internal
+Wall ID
+: 211
+Attempt times
+[
+edit
+]
+The total times of wall replacement actions is capped at different values for different world sizes, listed in the following table. Each successful wall replacement attempt will reduce remaining attempt times by 1. In addition, remaining attempt times will also be reduced by 1 after 15000 failed attempts are performed.
+World size
+Attempt times
+Small
+25
+Medium
+38
+Large
+50
+History
+[
+edit
+]
+Desktop version
+Desktop 1.3.4
+: The randomness of biome type and location of the stripes are now controlled by
+World Seed
+.
+[
+6
+]
+[
+7
+]
+[
+8
+]
+Desktop 1.1
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Mobile version
+Mobile 1.1.8
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+smCallBack()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+smCallBack()
+in
+Terraria.WorldGen.cs
+and
+GERunner()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+The starting point's X coordinate will be a random value within the range below, while the Y coordinate starts at 0. The game will first generate a random integer within [300,399], then multiply it by 0.001 to get
+factorA
+(i.e. [0.300-0.399]); then generate a random integer within [200,299], then multiply it by 0.001 to get
+factorB
+(i.e. [0.200-0.299]). If the Dungeon is at left half of the world, the starting point is
+maxTilesX×(1-factorA)
+and
+maxTilesX×factorB
+; if the Dungeon is at right half of the world, the starting point is
+maxTilesX×(1-factorB)
+and
+maxTilesX×factorA
+.
+maxTilesX
+is the width of the world (in tiles).
+↑
+After setting up the starting location of the stripes, the coordinates of the point will be stored in a vector
+v
+, the X, Y coordinates being
+v.X
+and
+v.Y
+, respectively. The game then generate a random integer within [240,249] (we call it
+rNum
+), multiply it by
+maxTilesX / 4200.0
+to get a
+width
+value.
+maxTilesX
+is the width of the world (in tiles). Then, check tiles in a rectangle area (horizontal: from
+v.X-width÷2
+to
+v.X + width ÷ 2
+; vertical: from
+v.Y - width ÷ 2
+to
+v.Y + width ÷ 2
+), if a tile's coordinate (
+(X,Y)
+) meets the following condition:
+| X- v.X | + | Y - v.Y | < rNum × 0.5 × ( 1 + rFactor × 0.015 )
+(
+rFactor
+is a random integer within [-10,10]), then the tile will be converted. The randomness of
+rFactor
+creates scattered converted tiles around the stripe; the "Original value" column is the stripe width when not considering these scattered tiles. Besides these checks, the slope of the stripes is stored in another vector
+v2
+, where
+v2.X
+being 3 or -3, depending on the direction of the stripe, and
+v2.Y
+always being 5. After each rectangle area check, the
+v2
+will be added to
+v
+(i.e.
+v.X = v.X + v2.X
+,
+v.Y = v.Y + v2.Y
+). Then, the game generates a random integer within [-10,10], multiplies it by 0.05, and added it to
+v2.X
+. The value of
+v2.X
+is capped within [2,4] (or [-4,-2]).
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+smCallBack()
+in
+Terraria.WorldGen.cs
+. Note that this applies to both regular worlds and worlds with secret world seeds. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+smCallBack()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.3.4
+source code, method
+smCallBack()
+in
+Terraria.WorldGen.cs
+.
+↑
+Information taken from the
+Desktop
+1.3.3.3
+source code, method
+smCallBack()
+in
+Terraria.WorldGen.cs
+.
+↑
+1.0
+1.1
+1.2
+This usually happens in
+Not the Bees
+, but technically can happen in any world, given the condition is fulfilled. Since the Hallow stripe is always generated first, it is possible for it to convert enough Hive to make the evil stripe unable to convert these blocks.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

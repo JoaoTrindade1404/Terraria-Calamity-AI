@@ -1,0 +1,1572 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Eye of Cthulhu
+.
+Eye of Cthulhu
+First Form
+Map icon
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Eye of Cthulhu AI
+Damage
+15
+/
+30
+/
+45
+Max Life
+2800
+/
+3640
+/
+4641
+Defense
+12
+KB
+Resist
+100%
+Immune to
+Drops
+Coins
+3
+GC
+7
+GC
+50
+SC
+Sounds
+Hurt
+Killed
+Spawn
+or
+Entering second phase
+Summon
+Servant of Cthulhu
+Internal
+NPC ID
+:
+4
+Eye of Cthulhu
+Second Form
+Map icon
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+Surface
++
+Night
+Space
++
+Night
+AI Type
+Eye of Cthulhu AI
+Damage
+23
+36
+40
+(when below 145 health)
+54
+60
+(when below 185 health)
+[
+1
+]
+Max Life
+1400/2800
+2366/3640
+3016/4641
+Defense
+0
+0
+−15
+(when below 436 health)
+−30
+(when below 145 health)
+0
+−15
+(when below 556 health)
+−30
+(when below 185 health)
+[
+1
+]
+KB
+Resist
+100%
+Immune to
+Drops
+Coins
+3
+GC
+7
+GC
+50
+SC
+Item
+(Quantity)
+Rate
+Badger's Hat
+(Desktop, Console and Mobile versions)
+(when defeated on the same day
+as the
+Wall of Flesh
+)
+[
+2
+]
+100%
+Binoculars
+2.5%
+Unholy Arrow
+(20–50)
+100%
+Only in Corrupt worlds
+[
+3
+]
+Demonite Ore
+(30–90)
+100%
+Corrupt Seeds
+(1–3)
+100%
+Demon Altar
+(when no
+altar
+is placed in world;
+with additional
+conditions
+)
+100%
+Only in Crimson worlds
+[
+3
+]
+Crimtane Ore
+(30–90)
+100%
+Crimson Seeds
+(Desktop, Console, Old-gen console and Mobile versions)
+(1–3)
+100%
+Crimson Altar
+(when no
+altar
+is placed in world
+with additional
+conditions
+)
+100%
+Lesser Healing Potion
+(5–15)
+100%
+Eye of Cthulhu Mask
+14.29%
+Eye of Cthulhu Trophy
+10%
+Treasure Bag
+(Desktop, Console and Mobile versions)
+(Eye of Cthulhu)
+100%
+Shield of Cthulhu
+(Desktop, Console and Mobile versions)
+100%
+Eye of Cthulhu Mask
+14.29%
+Binoculars
+3.33%
+Gold Coin
+(
+3
+)
+100%
+Unholy Arrow
+(20–50)
+100%
+Only in Corrupt worlds
+[
+3
+]
+Demonite Ore
+(30–90)
+100%
+Corrupt Seeds
+(1–3)
+100%
+Only in Crimson worlds
+[
+3
+]
+Crimtane Ore
+(30–90)
+100%
+Crimson Seeds
+(Desktop, Console, Old-gen console and Mobile versions)
+(1–3)
+100%
+Eye of Cthulhu Relic
+(Desktop, Console and Mobile versions)
+100%
+0x33's Aviators
+(Desktop, Console and Mobile versions)
+100%
+Suspicious Grinning Eye
+(Desktop, Console and Mobile versions)
+25%
+Sounds
+Hurt
+Killed
+Charge
+Chain charge
+Internal
+NPC ID
+:
+4
+“An ocular menace who only appears at night.”
+“
+I hope a scrawny kid like you isn't all that is standing between us and Cthulhu's Eye.
+—
+The
+Merchant
+Not to be confused with
+The Eye of Cthulhu
+, a Hardmode yoyo, or the
+True Eye of Cthulhu
+, a minion of the Moon Lord.
+The
+Eye of Cthulhu
+is a
+pre-Hardmode
+boss
+. It is typically one of the first bosses a player may encounter, as it spawns automatically when a relatively early level of game advancement is achieved. It can also be summoned manually with the
+Suspicious Looking Eye
+at night
+(see
+Summoning and spawning
+below)
+.
+While the Eye of Cthulhu is alive, its exclusive music
+Boss 1
+will play. When
+Otherworldly music
+(Desktop, Console and Mobile versions)
+is enabled, the track
+Boss 1 (Otherworldly)
+will play instead.
+Contents
+1
+Summoning and spawning
+2
+Behavior
+2.1
+Expert Mode
+3
+Aftermath
+4
+Notes
+5
+Achievements
+6
+Tips
+7
+Trivia
+8
+Gallery
+9
+See also
+10
+History
+11
+References
+Summoning and spawning
+[
+edit
+]
+The Eye of Cthulhu can be summoned manually using a
+Suspicious Looking Eye
+at
+night
+(beginning at 7:30 PM in-game time). Only one Eye of Cthulhu can be summoned manually at a time.
+It also has a
+1/3 (33.33%)
+chance of spawning naturally each night, if the following conditions apply:
+The Eye of Cthulhu has not yet been defeated in the current world.
+At least one player in the world has at least 200 maximum
+health
+and more than 10
+defense
+.
+At least four
+town NPCs
+are present in the world. While the
+Old Man
+,
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+, and
+town pets
+(Desktop, Console and Mobile versions)
+count towards this total, the
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+does not.
+If spawning naturally, its arrival is announced by the
+status message
+"
+You feel an evil presence watching you...
+"
+. The Eye of Cthulhu spawns exactly 81 in-game minutes (at 8:51 PM)
+[
+4
+]
+after this status message was displayed. If the player remains within a layer below the
+Surface
+for the entire night, the Eye of Cthulhu will not spawn. Returning to the surface before the night ends will cause it to spawn as usual. Additionally, the Eye of Cthulhu will not spawn if the player quits the world after the status message is displayed in singleplayer.
+Behavior
+[
+edit
+]
+The Eye of Cthulhu has two phases and is able to fly through blocks in both of them. During the first, it attempts to float directly above the player while spawning 3–4
+Servants of Cthulhu
+, which drop
+Hearts
+and
+Stars
+on death. A servant is spawned with the
+typical hit sound
+. Afterward, it charges at the player three times in succession, before repeating the cycle.
+When the Eye of Cthulhu falls below 50% /
+65%
+health (1,400 /
+2,366
+/
+3,016
+), it spins in place and transforms into its second form (shedding its iris into a mouth), which rams the player more aggressively three times, then hangs in the air for a period. The Eye of Cthulhu no longer spawns Servants of Cthulhu and has no
+defense
+, but now has increased contact damage. It also now lets out a
+roar
+every time it charges.
+If the Eye of Cthulhu is not defeated by dawn (4:30 AM), if all players die, or if it goes too far off-screen, it will despawn.
+Expert Mode
+[
+edit
+]
+In
+Expert Mode
+(Desktop, Console and Mobile versions)
+, the Eye of Cthulhu has the following extra properties:
+The Eye of Cthulhu spawns more Servants of Cthulhu than normal, as well as 4–5 extra Servants of Cthulhu upon transforming.
+In the second phase, the Eye of Cthulhu will gain an additional powerful rapid chain dash attack, during which it lets out a
+higher-pitched roar
+every time it dashes. At first, the Eye of Cthulhu's chain dashes are performed after its regular ones but they will eventually replace the standard dashes and become faster and trigger more often as the Eye of Cthulhu's life decreases, dashing nearly continuously when close to death.
+The Eye of Cthulhu will have negative defense when it reaches very low health (which increases damage dealt to it):
+−15 defense when below 12% health (
+436
+/
+556
+), which means it takes 7 more damage per hit (15 more damage from
+critical hits
+).
+−30 defense when below 4% health (
+145
+/
+185
+), which means it takes 15 more damage per hit (30 more damage from critical hits).
+Aftermath
+[
+edit
+]
+The
+Angler
+will be able to ask for
+Angelfish
+and
+Cloudfish
+if he could not already.
+The
+Dryad
+will be able to move in if she could not already.
+The
+Traveling Merchant
+will begin selling
+Code 1
+, and will begin selling the
+Gray Zapinator
+if he was not already.
+Notes
+[
+edit
+]
+Only one Eye of Cthulhu can be summoned at a time. Nothing will happen if the
+Suspicious Looking Eye
+is used while the Eye of Cthulhu is currently alive or the time is unsuitable.
+However, if one uses the item after the natural spawn message appears but before that eye spawns, a second eye will still spawn.
+Additionally, if a player in
+Journey Mode
+rapidly switches between
+dawn
+and
+dusk
+, preventing the eye from despawning, more naturally spawned eyes can appear.
+It will only drop altars in
+Skyblock
+worlds. The conditions of whether an altar can be dropped is checked upon entering the world, or occasionally during gameplay
+[
+a
+]
+. If no altars were found (i.e. no tiles with
+ID
+26 exist in world), the Eye of Cthulhu will drop an altar upon its defeat and reset the drop condition (i.e. it cannot drop altars again until another check is performed and passed).
+Achievements
+[
+edit
+]
+Eye on You
+•
+“Defeat the Eye of Cthulhu, an ocular menace who only appears at night.”
+Defeat the
+Eye of Cthulhu
+for the first time.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Slayer of Worlds
+•
+“Defeat every boss in Terraria.”
+Defeat every
+boss
+in the game.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Tips
+[
+edit
+]
+For more elaborate strategies on defeating Eye of Cthulhu, including
+weapon
+and
+arena
+recommendations, see
+Guide:Eye of Cthulhu strategies
+.
+The Eye of Cthulhu drops either
+Demonite
+or
+Crimtane Ore
+. While the corresponding set of armor and a number of tools additionally require
+Shadow Scales
+or
+Tissue Samples
+respectively—which the Eye does not drop—the sword, bow, axe, yoyo, whip, and fishing pole can be crafted with only the bars.
+Due to the ease of crafting its summoning item and relatively low difficulty, farming the Eye of Cthulhu is one of the more effective ways of
+making money
+prior to
+Hardmode
+. It drops
+3
+GC
+/
+7
+GC
+50
+SC
+up front, plus ores which can be sold as bars for twice (Demonite) or triple (Crimtane) that amount.
+The Eye of Cthulhu will only spawn randomly if a player has more than 10 defense. Taking defense-boosting equipment off before dusk can prevent it from spawning randomly.
+The boss looks at the player it will follow, which can be helpful information in
+multiplayer
+.
+It is most vulnerable during its transformation, because it neither moves nor attacks. However, there is only a brief window of opportunity for this.
+Because there are no location-based requirements for summoning, defeating multiple Eyes of Cthulhu in an area can be an effective setup for harder boss fights as the dropped
+Hearts
+can be picked up mid-fight as needed, though killing an Eye of Cthulhu for that purpose must be balanced with the time it takes away from killing a night-only boss.
+Since Crimtane Ore and Bars sell for a 30% higher price than their Demonite counterparts, farming the Eye of Cthulhu in a Crimson world is more profitable.
+In singleplayer, the player can repeatedly pause the game using
+Autopause
+in order to properly aim at the Eye of Cthulhu during its dash attacks.
+Trivia
+[
+edit
+]
+The Eye of Cthulhu, among several other bosses, is based on
+Cthulhu
+, a creature first imagined by American author
+H. P. Lovecraft
+in his short story
+The Call of Cthulhu
+.
+The existence of the
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+, an entity spawned by the
+Moon Lord
+(who bears resemblance to Cthulhu), may imply that the Eye of Cthulhu is not Cthulhu's actual true eye.
+The
+lore pages
+and the Eye of Cthulhu's Bestiary entry both contradict this assumption.
+Assuming that the player is at 5′ 9″ (1.75 m) in terms of height, the Eye of Cthulhu would be about 13′ 2″ (4.01 m) tall and wide in its first form. The teeth in its second form would be about 2′ 6″ (0.77 m) long.
+The
+Merchant
+NPC
+will mention sensing an evil presence watching him once the requirements to battle the Eye of Cthulhu are met.
+[
+b
+]
+Although irrelevant to
+game progression
+, the Eye of Cthulhu will keep spawning naturally until defeated at least once.
+It is possible to defeat the Eye of Cthulhu without it ever transforming into its second form, e.g. with late-game weapons. However, its
+gore
+will be unaffected once killed.
+The
+Eye of Cthulhu Trophy
+is a tooth of the Eye of Cthulhu, which is only physically seen in its second form.
+The Eye of Cthulhu seems to have central
+heterochromia iridum
+, an eye condition where there are two colors in the same iris.
+The Eye of Cthulhu, alongside the
+Eater of Worlds
+and
+Skeletron
+were the first bosses added into
+Terraria
+, debuting with the game's release in
+update 1.0
+.
+The Eye of Cthulhu is sometimes abbreviated as "EoC".
+(Desktop version)
+If the player is using an
+RGB
+-enabled keyboard, a miniature Eye of Cthulhu can be seen dashing from the left to the right during the battle.
+The Eye of Cthulhu can sometimes be seen flying in the background as
+ambience
+at night.
+Two clouds shaped like the Eye of Cthulhu's first and second forms can also appear in the background.
+The Eye of Cthulhu appears as a boss in three games via crossover events:
+Dungeon Defenders 2
+,
+Don't Starve Together
+, and
+Palworld
+. In
+Don't Starve Together
+, it is called "
+Eye of Terror
+" instead.
+The Eye of Cthulhu appears in the daytime instead of at night in some artwork for
+Terraria
+. This is most prominent in the PS3 cover and the Xbox 360 cover.
+– According to the
+Terraria
+lore pages
+, the Eye of Cthulhu is one of the organs ripped out from Cthulhu when he was defeated.
+The
+Bestiary
+entry for the Eye of Cthulhu:
+"
+A piece of Cthulhu ripped from his body centuries ago in a bloody war. It wanders the night seeking its host body... and revenge!
+"
+Gallery
+[
+edit
+]
+(Desktop, Console and Mobile versions)
+The
+ambient
+Eye of Cthulhu flying in the background.
+(Desktop, Console and Mobile versions)
+Cloud shaped like the Eye of Cthulhu's first form.
+(Desktop, Console and Mobile versions)
+Cloud shaped like the Eye of Cthulhu's second form.
+(Desktop version)
+RGB
+-enabled light effect during a fight with the Eye of Cthulhu.
+The Eye of Cthulhu's appearance in
+Dungeon Defenders 2
+.
+The Eye of Cthulhu's appearance in
+Don't Starve Together
+.
+See also
+[
+edit
+]
+The Twins
+Brain of Cthulhu
+Eye of Terror
+at the Don't Starve Wiki
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Now also drops
+Unholy Arrows
+on Crimson worlds.
+Desktop 1.4.4
+: Negative defense values of non-player entities are no longer increased to 0. As a result, the negative defense of the Eye of Cthulhu in Expert Mode at low health (
+introduced in 1.3.0.1
+) now has an actual effect, causing the Eye of Cthulhu to take increased damage now.
+Desktop 1.4.0.1
+:
+Added several items to the
+Master Mode
+loot table.
+Added Eye of Cthulhu
+relic
+.
+Added
+Suspicious Grinning Eye
+pet-summoning item.
+Changed
+0x33's Aviators
+to drop in Master Mode, by any type of character.
+Can now drop
+Badger's Hat
+.
+Desktop 1.3.5
+: Sprite updated. Old sprite was:
+.
+Desktop 1.3.2
+: Now drops 0x33's Aviators when killed by a
+Hardcore
+character.
+Desktop 1.3.0.4
+: Fixed bug dealing way too much
+damage
+in
+Classic Mode
+.
+Desktop 1.3.0.1
+: Now has negative defense in Expert Mode at low health. However, this has no actual effect because the defense of non-player entities will always be set to 0 at minimum.
+Desktop 1.2.3
+: Can now drop
+Crimson Seeds
+on
+Crimson
+worlds, and has a chance to drop an
+Eye of Cthulhu Mask
+Desktop 1.2
+: Can now drop
+Crimtane Ore
+instead of
+Demonite Ore
+if the player is in a world with Crimson. Also now has a chance to drop a
+trophy
+and/or a pair of
+Binoculars
+.
+Desktop 1.0.6
+:
+Health
+reduced from 3000 to 2800.
+Desktop-Release
+: Introduced.
+Console version
+Console 1.06
+: Added Eye of Cthulhu Mask.
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+: Stats changed to match Desktop 1.3.0.4.
+Mobile 1.2.12715
+:
+Fixed a bug where the Eye of Cthulhu would not spawn Servants of Cthulhu.
+Fixed a bug where the Eye of Cthulhu would play the
+music
+track Boss 4 instead of Boss 1.
+Mobile 1.2.11212
+:
+Further nerfed the Eye of Cthulhu in its second phase.
+Servants of Cthulhu now have increased chances of dropping Hearts.
+Mobile 1.2.10061
+:
+Nerfed Eye of Cthulhu, does less damage in its second phase.
+Increased
+Heart
+drop chance of Servants of Cthulhu.
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+1.0
+1.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI()
+in
+Terraria.NPC.cs
+. The relevant part is the
+aiStyle == 4
+block. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DoDeathEvents_DropBossPotionsAndHearts()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+3.0
+3.1
+3.2
+3.3
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+RegisterBoss_EOC()
+in
+Terraria.GameContent.ItemDropRules.ItemDropDatabase.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+UpdateTime()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Intervals depend on
+world size
+: once per 35 / 53.3 / 70 real-life minutes in small world / medium world / large world respectively. Information taken from the
+Desktop
+1.4.5.3
+source code, method
+UpdateWorld()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+"
+I feel like an evil presence is watching me.
+"
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

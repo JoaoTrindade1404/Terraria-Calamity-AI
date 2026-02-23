@@ -1,0 +1,493 @@
+Desktop
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+version of
+Terraria
+.
+Command-line parameters
+are pieces of information provided to
+Terraria
+when it is started. They influence various parts of the game.
+Contents
+1
+Client
+2
+Server
+3
+History
+4
+References
+Client
+[
+edit
+]
+The following command-line parameters are available for the standard
+Terraria
+application:
+-savedirectory
+[
+1
+]
+-logfile
+[
+2
+]
+-minidump
+[
+2
+]
+-logerrors
+[
+2
+]
+-fulldump
+[
+2
+]
+-disableannouncementbox
+[
+3
+]
+-announcementboxrange
+[
+3
+]
+-forcepriority
+[
+4
+]
+-localsteamid
+[
+5
+]
+-localwegameid
+[
+6
+]
+-ip
+[
+7
+]
+-j
+/
+-join
+[
+8
+]
+-pass
+/
+-password
+[
+8
+]
+-host
+[
+8
+]
+-loadlib
+[
+9
+]
+-p
+/
+-port
+[
+9
+]
+-steam
+[
+10
+]
+-lobby
+[
+11
+]
+-friendsoffriends
+[
+11
+]
++connect_lobby
+[
+12
+]
+Server
+[
+edit
+]
+The following command-line parameters are available for
+Terraria's
+server
+application,
+TerrariaServer
+:
+-config <file path>
+- Specifies a configuration file to use (see
+Server § Server config file
+).
+-port <number>
+- Specifies the port to listen on.
+-players <number> / -maxplayers <number>
+- Sets the max number of players.
+-pass <password> / -password <password>
+- Sets the server password.
+-motd <text>
+- Set the server motto of the day text.
+-world <file path>
+- Load a world and automatically start the server.
+-autocreate <number>
+- Creates a world if none is found in the path specified by -world. World size is specified by: 1 (small), 2 (medium), and 3 (large).
+-banlist <file path>
+- Specifies the location of the banlist. Defaults to "banlist.txt" in the working directory.
+-worldname <world name>
+- Sets the name of the world when using -autocreate.
+-secure
+- Adds additional cheat protection to the server.
+-noupnp
+- Disables automatic universal plug and play.
+-steam
+- Enables Steam support.
+-lobby friends / -lobby private
+- Allows only friends to join the server or sets it to private if Steam is enabled.
+-ip <ip address>
+- Sets the IP address for the server to listen on
+-forcepriority <priority>
+- Sets the process priority for this task. If this is used the "priority" setting below will be ignored.
+-disableannouncementbox
+- Disables the text announcements Announcement Box makes when pulsed from wire.
+-announcementboxrange <number>
+- Sets the announcement box text messaging range in pixels, -1 for serverwide announcements.
+-seed <seed>
+- Specifies the world seed when using -autocreate
+History
+[
+edit
+]
+Desktop version
+Desktop 1.3.0.8
+: Added
+-savedirectory
+launch parameter which can specify the
+Terraria
+save folder.
+Desktop 1.3.0.4
+:
+Dedicated servers can now be launched with
+-forcepriority
+to override server settings file's process priority.
+Dedicated server can now use
+-ip
+again to set their local IP address.
+Desktop-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+LaunchGame()
+in
+Terraria.Program.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+2.0
+2.1
+2.2
+2.3
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SetupLogging()
+in
+Terraria.Program.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+3.0
+3.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+FindAnnouncementBoxStatus()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+LoadDedConfig()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+IsLocalHost()
+in
+Terraria.Net.SteamAddress.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+IsLocalHost()
+in
+Terraria.Net.WeGameAddress.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+StartListening()
+in
+Terraria.Net.Sockets.TcpSocket.Terraria.Net.Sockets.ISocket.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+8.0
+8.1
+8.2
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+LoadClientParameters()
+in
+Terraria.Initializers.LaunchInitializer.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+9.0
+9.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+LoadSharedParameters()
+in
+Terraria.Initializers.LaunchInitializer.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Initialize()
+in
+Terraria.Social.SocialAPI.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+11.0
+11.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+Initialize()
+in
+Terraria.Social.WeGame.NetServerSocialModule.cs
+and
+Initialize()
+in
+Terraria.Social.Steam.NetServerSocialModule.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+CheckParameters()
+in
+Terraria.Social.Steam.NetClientSocialModule.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

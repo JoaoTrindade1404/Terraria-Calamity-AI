@@ -1,0 +1,521 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Goblin Army
+.
+“
+A goblin army has arrived!
+”
+“
+Goblins are so cute! They are short, and have those little pointy ears, and they come in different colors!
+—
+The
+Princess
+Progress bar icon
+The
+Goblin Army
+(also known as the
+Goblin Invasion
+) is an
+invasion
+event
+that causes unique goblin enemies to spawn in place of regular enemies. A Goblin Army can occur randomly at any
+dawn
+after certain conditions are met. It can also be summoned manually by the
+Goblin Battle Standard
+.
+After the event is intitiated, the Goblin Army starts from a random side of the world (informed by one of these two
+status messages
+:
+"
+A goblin army is approaching from the west!
+"
+/
+"
+A goblin army is approaching from the east!
+"
+) and moves to the
+world spawn point
+. When the Goblin Army reaches the world spawn point, the status message
+"
+A goblin army has arrived!
+"
+will be displayed. Event enemies can only be spawned near the location of the Goblin Army, or near town
+NPCs
+.
+See
+Notes
+for details.
+The Goblin Army is completed after killing enough enemies from it. A progress bar will be displayed to show the progression of the event.
+Defeating the Goblin Army at least once fulfills the condition for the
+Goblin Tinkerer
+NPC to spawn in the
+cavern
+layer (as the
+Bound Goblin
+).
+Contents
+1
+Summoning
+2
+Completing
+3
+Contents
+4
+Notes
+5
+Achievements
+6
+Tips
+7
+See also
+8
+History
+9
+References
+Summoning
+[
+edit
+]
+A
+Goblin Battle Standard
+can be used to manually summon the Goblin Army if at least one
+player
+in the world has at least 200 maximum
+health
+.
+[
+1
+]
+If no player fulfills this condition or an invasion event is already active, the Goblin Battle Standard will have no effect and will not be consumed.
+If the following conditions are fulfilled, a Goblin Army can also occur randomly (with certain chances) at dawn (4:30 AM):
+[
+2
+]
+No other
+invasion
+events or the
+Old One's Army
+is active.
+At least one
+Shadow Orb
+or
+Crimson Heart
+has been destroyed.
+At least one player in the world has at least 200 maximum health.
+There are different chances for the random occurring Goblin Army:
+If the Goblin Army has not been defeated, the chance is
+1/3 (33.33%)
+.
+If the Goblin Army has been defeated at least once, the chances are
+1/30 (3.33%)
+during
+pre-Hardmode
+, and
+1/60 (1.67%)
+during
+Hardmode
+.
+On average, a random Goblin Army will occur about every 12 real-world hours during pre-Hardmode, and every 24 hours during Hardmode.
+Completing
+[
+edit
+]
+The Goblin Army event is completed after killing enough enemies from the event. The status message
+"
+A goblin army has been defeated!
+"
+is displayed when completing the event.
+The required kill count is proportional to the number of players that have at least 200 maximum health in the world when the event is initiated, which can be calculated with the following formula:
+[math]\displaystyle{ \text{Kill count}=80+40\times\text{Player count} }[/math]
+For example:
+In singleplayer, the required kill count is
+[math]\displaystyle{ 80+40\times1=120 }[/math]
+.
+In
+multiplayer
+, with 8 players that fulfill the condition, the required kill count is
+[math]\displaystyle{ 80+40\times8=400 }[/math]
+The maximum kill count in an invasion is 10,280 (255 players).
+Most enemies count as 1 kill, but certain enemies can count as more or less.
+[
+3
+]
+See the table below for details:
+Enemy
+Kill count
+Goblin Peon
+1
+Goblin Thief
+1
+Goblin Warrior
+1
+Goblin Sorcerer
+1
+Goblin Archer
+1
+Goblin Warlock
+10
+Shadowflame Apparition
+0
+Contents
+[
+edit
+]
+Characters
+Pre-Hardmode
+:
+Goblin Peon
+Goblin Thief
+Goblin Warrior
+Goblin Sorcerer
+Goblin Archer
+In
+Hardmode
+:
+Goblin Warlock
+Shadowflame Apparition
+(from
+Goblin Warlock
+)
+Unique Drops
+From all goblins:
+(except for Goblin Warlock)
+Harpoon
+Spiky Ball
+From
+Goblin Warlocks
+:
+Shadowflame Hex Doll
+Shadowflame Knife
+Shadowflame Bow
+Music
+Goblin Army
+Invasion (Otherworldly)
+Notes
+[
+edit
+]
+The Goblin Army has the following features like other
+invasion
+events:
+The status message informing the initiating of the invasion (
+"
+A goblin army is approaching from the west!
+"
+/
+"
+A goblin army is approaching from the east!
+"
+) is displayed once in
+small or medium
+worlds, or twice in
+large
+worlds.
+Dying
+or quitting the world will not end the invasion, nor will they affect the progress of the invasion.
+The type, progress, and required kill count of the current invasion are saved upon quitting the world.
+As a result, there is no way to prevent an invasion when it occurs.
+Town
+NPCs
+cannot respawn when Goblin Army is active.
+Invasions start from left or right
+world border
+and move to the world
+spawn point
+at a speed of 1 tile per tick
+[
+4
+]
+(or 60 tiles per second; this speed is affected by time speed, e.g. time slider in
+Journey Mode
+,
+Enchanted Sundial
+,
+sleeping
+).
+[
+5
+]
+Assuming the world spawn point is at the horizontal center of the world, invasions take 35, 53, and 70 seconds to reach spawn point in
+small, medium, and large size
+worlds, respectively.
+The player must be no deeper than 67.5 tiles below the surface and be within 187.5 tiles horizontally of the location of the invasion for invasion enemies to spawn. In this case, enemies from Goblin Army will completely override other
+enemy spawns
+in the current environment.
+[
+6
+]
+If the invasion has reached no more than 5 tiles from the horizontal center of the world, then the horizontal check can also be satisfied by the player being within 187.5 tiles horizontally of any town NPC. The town NPC's vertical position is not checked. In this case, enemies from Goblin Army only has a
+2/3 (66.67%)
+chance to override other enemy spawns.
+An invasion will not prevent most other events from happening, like
+Blood Moon
+,
+Solar Eclipse
+, or random
+Boss
+spawns at night. Non-boss enemy spawns can still be overridden by invasion enemy spawns, however.
+The
+Goblin Warlock
+will immediately begin spawning once
+Hardmode
+is initiated, even if the Goblin Army event started at
+pre-Hardmode
+.
+Achievements
+[
+edit
+]
+Goblin Punter
+•
+“Triumph over a goblin invasion, a ragtag regiment of crude, barbaric, pointy-eared warriors and their shadowflame sorcerers.”
+Defeat a
+Goblin Army
+for the first time.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Tips
+[
+edit
+]
+For more elaborate strategies on defeating Goblin Army, including
+weapon
+and
+arena
+recommendations, see
+Guide:Goblin Army strategies
+.
+Completing this event at least once can be essential to game advancement, as it makes the
+Goblin Tinkerer
+available, which provides the
+reforge
+function, the
+Tinkerer's Workshop
+, and the
+Rocket Boots
+.
+Goblin Peons
+will break
+doors
+instead of opening them. If the door belonged to a
+house
+containing the player's
+bed
+or an
+NPC
+, this will cause the spawn point to reset or the NPC to move out, respectively.
+Goblin Peons cannot break doors that are already open. As such, players may wish to intentionally open all doors around them to prevent these issues.
+Piercing items like
+spears
+and
+flails
+can take out several goblins at once.
+The
+Spiky Balls
+dropped during the invasion are effective in fighting off further goblins, as the majority of them follow the basic Fighter AI and will mindlessly walk through them.
+Mediumcore
+players should be careful (as with all events), since if they die close to their spawn point, retrieving items may be close to impossible due to enemies that have already spawned in the area. This is made worse in Hardmode as
+Goblin Warlocks
+fly fast, shoot through walls, and deal high contact damage; making collecting items after respawn extremely difficult.
+See also
+[
+edit
+]
+Some goblin characters are not part of the Goblin Army:
+Goblin Tinkerer
+, a town NPC that appears only after at least one Goblin Army has been defeated.
+Goblin Scout
+, an enemy that drops
+Tattered Cloth
+and spawns near the edges of the world.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.0.1
+: Updated the sprite of all goblins. Previous sprites were:
+Desktop 1.3.0.1
+:
+Updated the sprite of all goblins. Previous sprites were:
+Added
+Goblin Summoner
+that spawns during
+Hardmode
+Goblin Armies, along with its drops and
+banner
+.
+Now has its own music.
+Now shows a progress bar.
+Desktop 1.2.0.3
+: Added
+Goblin Archer Banner
+,
+Goblin Peon Banner
+,
+Goblin Sorcerer Banner
+,
+Goblin Thief Banner
+, and
+Goblin Warrior Banner
+.
+Desktop 1.1
+:
+Number of goblins per invasion reduced from 100 plus 50 per player, to 80 plus 40 per player.
+Goblin Archer
+added.
+Rocket Boots
+no longer drop from goblins. Instead, they are sold by the
+Goblin Tinkerer
+.
+Desktop 1.0.6
+: Can now be initiated with a
+Goblin Battle Standard
+.
+Desktop-Release
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS 1.04
+: Now has its own music.
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ItemCheck_UseEventItems()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+UpdateTime_StartDay()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+checkDead()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+UpdateInvasion()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+SpawnNPC()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Events
+Random Events
+Starfall
+(Desktop, Console and Mobile versions)
+Rain
+Sandstorm
+(Desktop, Console and Mobile versions)
+Slime Rain
+(Desktop, Console and Mobile versions)
+Meteor Shower
+Coin rain
+(Desktop, Console and Mobile versions)
+Boulder rain
+Meteor rain
+Thunderstorm
+(Desktop, Console and Mobile versions)
+Windy Day
+(Desktop, Console and Mobile versions)
+Summonable Events
+Blood Moon
+Goblin Army
+Frost Legion
+Pirate Invasion
+Solar Eclipse
+Pumpkin Moon
+Frost Moon
+Martian Madness
+(Desktop, Console and Mobile versions)
+Lunar Events
+(Desktop, Console and Mobile versions)
+Party
+(Desktop, Console and Mobile versions)
+Old One's Army
+(Desktop, Console and Mobile versions)
+The Torch God
+(Desktop, Console and Mobile versions)
+Set Events
+Lantern Night
+(Desktop, Console and Mobile versions)
+Seasonal Events
+Valentine's Day
+(3DS version)
+Easter
+(3DS version)
+Oktoberfest
+(3DS version)
+Thanksgiving
+(3DS version)
+Halloween
+Christmas
+Removed
+Events
+Chinese New Year
+St. Patrick's Day

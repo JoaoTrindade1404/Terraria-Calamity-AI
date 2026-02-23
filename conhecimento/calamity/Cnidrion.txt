@@ -1,0 +1,741 @@
+Cnidrion
+Statistics
+Type
+Enemy
+Environment
+Desert
+Damage
+0 (Contact)
+18 /
+36
+/
+48
+(Water blasts)
+Max Life
+280 /
+560
+/
+630
+Defense
+6
+DR
+5%
+KB
+Resist
+95% /
+95.5%
+/
+96%
+Inflicts
+debuff
+Wet
+100% chance
+Debuff duration
+4 seconds (Water blasts)
+Debuff tooltip
+You are dripping water
+Immune to
+Banner
+Cnidrion Banner
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+-
+Drops
+Coins
+25
+Item
+(Quantity)
+Rate
+Sturdy Fossil
+(4-5)
+100%
+Ilmeris' Spark
+25%
+Sounds
+Hurt
+Killed
+Water Blast
+Not to be confused with
+Cnidarian
+, a
+summon weapon
+made with
+Sea Remains
+.
+Cnidrion
+is a
+Pre-Hardmode
+enemy
+that spawns in the
+Desert
+. It will attempt to follow the player while firing a burst of either four or twelve water blasts every five seconds. In
+Death Mode
+, its firing rate doubles while below 33% health, and triples while below 10% health.
+It can be detected with the
+Lifeform Analyzer
+and its upgrades.
+Contents
+1
+Notes
+2
+Tips
+3
+Trivia
+4
+History
+Notes
+[
+edit
+]
+While passing through bodies of water, its projectiles are almost invisible.
+While under 25% /
+60%
+health, it gains the ability to fire water blasts while moving.
+In the
+Get fixed boi
+seed, it will move significantly faster.
+Tips
+[
+edit
+]
+Cnidrion can swim through tiles in order to reach the player. Its projectiles, however, cannot pass through tiles; barricading with blocks while it shoots and attacking it while it approaches is a good strategy to take one down, provided the player either has high enough DPS or multiple barriers to fall back to.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Cnidrion:
+"Once trained to be the steeds of honored Ilmerian warriors, cnidrions survived the Incineration due to their sheer might. They continue to defend what was once the heart of the sea kingdom from intruders, maintaining a fierce loyalty to their masters even after they have passed on."
+The name Cnidrion is derived from "Cnidaria", a term used for individuals of the
+cnidaria
+phylum
+, which contains organisms such as anemones, corals, and jellyfish.
+Despite this, Cnidrion's design takes after seahorses, who are instead members of the extremely distantly related
+chordate
+phylum.
+Cnidrion's
+theme music
+was featured at the beginning of the official music video of
+UNIVERSAL COLLAPSE
+, theme of the
+Devourer of Gods
+' second form as a joke.
+Cnidrions were originally considered a
+mini boss
+, but were demoted due to their maximum health not reaching the threshold required for the
+Boss Health Bar
+to appear.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+No longer has 5% damage reduction.
+Decreased spawn rate.
+Fixed it having contact damage for 1 frame when initially spawned in.
+2.0.4.001
+:
+Now has 25% less health and 10% less damage in Master Mode.
+No longer deals
+25%
+/
+40%
+more damage.
+Nerfed water blast damage in Master Mode from
+27
+to
+24
+.
+No longer deals contact damage.
+Slightly increased spawn chance.
+2.0.3.007
+: Now only requires 25 kills to obtain its banner.
+2.0.1.001
+: Now always drops 4-5 Sturdy Fossils.
+1.5.1.001
+:
+Now vulnerable to cold, water, and sickness debuffs.
+Fixed an issue where it spawned in the Ocean and Astral Infection, as well as during events.
+1.5.0.003
+:
+Can now only spawn on the surface Desert biome.
+Decreased how fast it can swim through tiles by 50% and spawn rate by 60%.
+1.5.0.002
+: Nerfed health from 400 /
+800
+to 280 /
+560
+.
+1.5.0.001
+:
+No longer scales damage with health, overall changing damage from 22-34 /
+32-52
+to 18 /
+48
+.
+No longer drops Coral, Starfish, Seashells, or Victory Shards.
+1.4.5.001
+: Now falls through and climbs blocks slower.
+1.4.3.002
+: Decreased Death Mode speed.
+1.4.3.001
+:
+Nerfed contact damage from 20 /
+40
+/
+50
+/
+57
+to 20 /
+40
+/
+50
+/
+56
+.
+Now has a natural spawn limit of 1.
+Fires projectiles at the fastest rate immediately, instead of increasing rate below 33%, 25%, and 10% health in Death Mode.
+1.4.2.106
+: Nerfed defense from 10 to 6.
+1.4.2.105
+:
+Now shoots water more frequently, and starts firing more erratically once it reaches 25% health instead of 10%.
+Fixed it not shooting water from mouth.
+1.4.2.102
+: Now inflicts Wet for 5 seconds instead of 4.
+1.4.1.003
+: Decreased minimum coin drop amount from
+50
+to
+25
+.
+1.4.0.001
+: Nerfed damage reduction from 10% to 5%.
+1.3.3.001
+: Resprited. Previous sprite was
+1.3.2.001
+: Nerfed health from 600 /
+1200
+to 400 /
+800
+.
+1.2.4.201
+: Changed health from 900 /
+1080
+to 600 /
+1200
+, and nerfed contact damage from 35 /
+42
+to 20 /
+40
+.
+1.2.0.002
+: Nerfed health from 1300 /
+1560
+to 900 /
+1080
+.
+1.2.0.001
+:
+Now has 10% damage reduction.
+Reworked:
+No longer moves with a modified Fighter AI while occasionally firing a single water blast.
+Now swims through blocks towards the player and occasionally stops in place to shoot multiple water blasts at the player.
+Water blasts now last 2 seconds instead of 5.
+1.1.7.701
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

@@ -1,0 +1,762 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Ambient objects
+.
+This article is about purely decorative background objects. For the full list of background objects, including those that drop items, see
+Objects
+.
+For the non-interactive ambient objects that are part of the background, see
+Ambient entities
+.
+Throughout most
+biomes
+and
+layers
+, various
+ambient objects
+are randomly scattered on
+world creation
+. These are naturally-placed background objects that can be broken with a
+pickaxe
+,
+drill
+, or
+explosive
+, but otherwise cause no effects, and do not drop items. They function primarily as visual ambiance and do not regenerate once broken, with the exception of icicles.
+Ambient objects cannot be collected by the player, and unlike several other naturally-generating objects, cannot be crafted with the help of
+Ecto Mist
+. However, the
+Rubblemaker
+can be used to place ambient objects.
+Destroying certain ambient objects has a
+1/6 (16.67%)
+chance to spawn a
+Worm
+that jumps out of the object and can be collected with a
+Bug Net
+. In
+Graveyard
+biomes,
+Maggots
+are spawned instead. No Worm or Maggot will be spawned if there are already 5 or more Worms/Maggots present in the world. Once this check is passed, there is a
+1/400 (0.25%)
+chance for a Worm to be replaced by a
+Gold Worm
+.
+[
+1
+]
+Contents
+1
+Types
+1.1
+Stalactites and stalagmites
+1.2
+Small piles
+1.3
+Large piles
+2
+History
+3
+References
+Types
+[
+edit
+]
+Stalactites and stalagmites
+[
+edit
+]
+These ambient objects will never spawn critters when destroyed. These can be placed with the
+Mitey-Titey
+.
+Image
+Tile ID
+Description
+165 (0)
+Large icicles
+165 (0)
+Small icicles
+165 (1)
+Large
+stone
+stalactites
+165 (1)
+Small
+stone
+stalactites
+165 (2)
+Webbed prey
+165 (3)
+Hive
+stalactites
+165 (4)
+Large
+Pearlstone
+stalactites
+165 (4)
+Small
+Pearlstone
+stalactites
+165 (5)
+Large
+Ebonstone
+stalactites
+165 (5)
+Small
+Ebonstone
+stalactites
+165 (6)
+Large
+Crimstone
+stalactites
+165 (6)
+Small
+Crimstone
+stalactites
+165 (7)
+Large
+Sandstone
+stalactites
+165 (7)
+Small
+Sandstone
+stalactites
+165 (8)
+Large
+Granite
+stalactites
+165 (8)
+Small
+Granite
+stalactites
+165 (9)
+Large
+Marble
+stalactites
+165 (9)
+Small
+Marble
+stalactites
+165 (10)
+Large pink icicles
+165 (10)
+Small pink icicles
+165 (11)
+Large purple icicles
+165 (11)
+Small purple icicles
+165 (12)
+Large red icicles
+165 (12)
+Small red icicles
+Image
+Tile ID
+Description
+165 (1)
+Large
+stone
+stalagmites
+165 (1)
+Small
+stone
+stalagmites
+165 (3)
+Hive
+stalagmites
+165 (4)
+Large
+Pearlstone
+stalagmites
+165 (4)
+Small
+Pearlstone
+stalagmites
+165 (5)
+Large
+Ebonstone
+stalagmites
+165 (5)
+Small
+Ebonstone
+stalagmites
+165 (6)
+Large
+Crimstone
+stalagmites
+165 (6)
+Small
+Crimstone
+stalagmites
+165 (7)
+Large
+Sandstone
+stalagmites
+165 (7)
+Small
+Sandstone
+stalagmites
+165 (8)
+Large
+Granite
+stalagmites
+165 (8)
+Small
+Granite
+stalagmites
+165 (9)
+Large
+Marble
+stalagmites
+165 (9)
+Small
+Marble
+stalagmites
+Small piles
+[
+edit
+]
+Image
+Tile ID
+Description
+Critter
+185 (0)
+Tiny
+stones
+✔️
+185 (1)
+Tiny
+dirt
+chunks
+✔️
+185 (2)
+Skulls and bones
+❌
+185 (3)
+Bloody skulls and bones
+❌
+185 (4)
+Iron Pickaxe
+head,
+Iron Axe
+head,
+Iron Broadsword
+hilt,
+Iron Hammer
+head
+❌
+185 (4)
+Mining Helmet
+❌
+185 (4)
+Wooden Arrow
+, broken Wooden Arrow, broken
+Wooden Bow
+❌
+185 (5)
+Tiny
+snow
+chunks
+❌
+185 (6)
+Tiny
+ice
+chunks
+❌
+185 (7)
+Tiny gobs of spider eggs
+❌
+185 (8)
+Tiny
+Sandstone
+chunks
+❌
+185 (9)
+Tiny
+Granite
+chunks
+❌
+185 (10)
+Tiny
+Marble
+chunks
+❌
+185 (11)
+Tiny
+Living Wood
+roots with leaves
+❌
+185 (12)
+Tiny
+sand
+piles
+❌
+185 (13)
+Small
+stones
+✔️
+185 (14)
+Small bone piles
+❌
+185 (15)
+Bloody bone piles
+❌
+185 (25)
+Small
+Snow
+chunks
+❌
+185 (26)
+Chair
+,
+Work Bench
+, and
+Toilet
+covered in
+Cobwebs
+❌
+185 (27)
+Small gobs of spider eggs
+❌
+185 (28)
+Small grassy
+stones
+✔️
+185 (29)
+Small
+Sandstone
+chunks
+✔️
+185 (30)
+Small
+Granite
+chunks
+✔️
+185 (31)
+Small
+Marble
+building ruins
+❌
+185 (32)
+Small
+Living Wood
+roots with leaves
+❌
+185 (33)
+Small
+sand
+piles
+❌
+Large piles
+[
+edit
+]
+Image
+Tile ID
+Description
+Critter
+186 (0)
+Bone and skull piles
+❌
+186 (1)
+Skeleton
+pierced by a
+sword
+❌
+186 (2)
+Stone chunks
+✔️
+186 (3)
+Stone and
+Mining Helmet
+❌
+186 (3)
+Stone with a
+Tin Pickaxe
+stuck in it
+❌
+186 (3)
+Stone with a sword (seems to be a
+Tin Broadsword
+) in it
+Serves as a decoy for the
+Enchanted Sword
+/
+Terragrim
+in stone
+❌
+186 (7)
+Upside-down
+Table
+covered in
+Cobwebs
+❌
+186 (7)
+Overturned
+Grandfather Clock
+covered in Cobwebs
+❌
+186 (7)
+Broken
+Chest
+covered in Cobwebs
+❌
+186 (7)
+Broken
+Gold Chandelier
+covered in Cobwebs
+❌
+186 (8)
+Snow
+chunks
+❌
+186 (9)
+Large stones covered in
+Mushroom grass
+❌
+187 (0)
+Large stones with
+Jungle grass
+✔️
+187 (1)
+Large
+mud
+heaps with
+Jungle grass
+✔️
+187 (2)
+Large
+ash
+piles with spots of
+Hellstone
+❌
+187 (3)
+Bones covered in Cobwebs
+❌
+187 (3)
+Large gobs of spider eggs
+❌
+187 (3)
+Dead body covered in Cobwebs
+❌
+187 (4)
+Large stones with
+grass
+✔️
+187 (6)
+Lihzahrd
+sacrifice table with a bloody knife on it
+✔️
+187 (6)
+Broken head of a
+Golem
+✔️
+187 (6)
+Skull sitting on
+Lihzahrd Bricks
+✔️
+187 (7)
+Mossy cages, empty and with chicken
+❌
+187 (7)
+Rusty
+Minecart
+❌
+187 (7)
+Old well
+❌
+187 (7)
+Pile of dirt and a shovel
+❌
+187 (7)
+Tent
+❌
+187 (7)
+Rusty wheelbarrow full of soil
+❌
+187 (7)
+Post with a rope attached to it
+❌
+187 (8)
+Large Sandstone stalagmites
+❌
+187 (8)
+Large anthill
+❌
+187 (8)
+Large ant hives
+❌
+187 (9)
+Large
+Granite
+boulder
+✔️
+187 (9)
+Large
+Granite
+rocks and stalagmites
+✔️
+187 (10)
+Large
+Marble
+boulder
+❌
+187 (10)
+Large
+Marble
+building ruins
+❌
+187 (11)
+Large
+Living Wood
+roots with leaves
+❌
+187 (11)
+Large
+Living Wood
+roots with leaves
+✔️
+187 (12)
+Bushes of leaves
+✔️
+187 (13)
+Cow skeleton and skull
+✔️
+187 (13)
+Vulture
+skeleton
+✔️
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Updated sprites of several ambient objects.
+Stalagmites and stalactites now take on the paint and coating of the block they grow on.
+Desktop 1.4.4
+: Can now be placed using the
+Rubblemaker
+.
+Desktop 1.4.0.1
+:
+Updated sprites of several ambient objects.
+Added Corrupt, Crimson, and Hallowed variants of icicles.
+Added new Granite, Marble, Living Tree, and Desert ambient objects.
+Desktop 1.2.4
+: Certain ambient objects now have a chance of spawning
+Worms
+when broken.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+KillTile_DropBait()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

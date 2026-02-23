@@ -1,0 +1,1286 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Dreadnautilus
+Hardmode exclusive
+Classic
+Expert
+Master
+Statistics
+Type
+Aquatic
+Environment
+Blood Moon
+AI Type
+Dreadnautilus AI
+Damage
+55
+/
+110
+/
+165
+(contact)
+60
+100
+150
+(
+Blood Shot
+)
+Max Life
+7000
+/
+14000
+/
+21000
+Defense
+24
+KB
+Resist
+100%
+Banner
+Dreadnautilus Banner
+(Desktop, Console and Mobile versions)
+Immune to
+Drops
+Coins
+2
+GC
+5
+GC
+Item
+(Quantity)
+Rate
+Chum Bucket
+(Desktop, Console and Mobile versions)
+(7–10)
+50%
+Sanguine Staff
+(Desktop, Console and Mobile versions)
+50%
+100%
+Blood Moon Monolith
+(Desktop, Console and Mobile versions)
+10%
+Bloody Tear
+(Desktop, Console and Mobile versions)
+50%
+100%
+Projectiles created
+Projectiles created
+Projectiles created
+Blood Tears
+Blood Nautilus Shot
+Sounds
+Hurt
+Killed
+Charge up
+Dash
+Blood Shot
+Reflect projectile
+Summon
+Blood Squid
+Internal
+NPC ID
+:
+618
+Internal
+Projectile ID
+:
+813
+,
+814
+“Murderous mollusk lurking beneath the surface of the sanguine seas.”
+The
+Dreadnautilus
+is a
+Hardmode
+enemy
+that can be spawned by
+fishing
+in
+water
+during a
+Blood Moon
+. When the bobber dips and the player attempts to reel in a fish, a Dreadnautilus or another enemy (
+Wandering Eye Fish
+,
+Zombie Merman
+,
+Blood Eel
+, or
+Hemogoblin Shark
+) has a chance to spawn within a few tiles of the bobber in place of a fish. The Dreadnautilus is rarer than the other four Blood Moon fishing enemies, spawning from only
+1/10 (10%)
+of spawn attempts, on average. It is widely considered the most difficult of these five enemies. If the Dreadnautilus is not defeated by
+dawn
+(4:30 AM), it will fly away and despawn.
+It is one of the few entities that can be detected by the
+Lifeform Analyzer
+or its upgrades. The Dreadnautilus requires 10 kills to be awarded completion of its
+Bestiary
+entry and corresponding
+banner
+, as opposed to the usual 50 kills.
+[
+1
+]
+Contents
+1
+Behavior
+2
+Notes
+3
+Achievements
+4
+Tips
+5
+Trivia
+6
+History
+7
+References
+Behavior
+[
+edit
+]
+The Dreadnautilus has the following attacks:
+[
+2
+]
+The Dreadnautilus faces away from the player and charges up for 1.5 seconds, then dashes directly towards the player. When it is close enough to the player, it will spin around them. The dash attack lasts 3 seconds, and the Dreadnautilus will stop dashing and spinning after 3 seconds have passed.
+While in the charging phase, the Dreadnautilus can reflect projectiles on all difficulties. For the complete list, see
+list of reflected projectiles
+.
+The Dreadnautilus faces towards the player and charges up for 1.5 seconds before firing three rapid sprays of red blood projectiles at the player, recoiling after each burst.
+It will
+not
+reflect projectiles during this charging phase.
+The Dreadnautilus briefly glows crimson and summons up to three "Blood Tears". After 1.5 seconds, a
+Blood Squid
+will emerge from each tear, and the tears will despawn after another 1.5 seconds.
+[
+3
+]
+For more details about this attack, see
+Notes
+.
+The Dreadnautilus will repeat said attacks in the following sequence: 2, 1, 2, 3, 2, 1, 2, 1, 2, 1, 3, 1, 2, 1.
+[
+4
+]
+Notes
+[
+edit
+]
+The following are the technical details of the "Blood Tear" summon:
+[
+5
+]
+The Dreadnautilus will only perform this attack if the player is less than 125 tiles away.
+Tears will be summoned within a rectangular ring area of 40×40 tiles centered on the Dreadnautilus, except the 16×16 tiles centered on the Dreadnautilus.
+Tears can only be summoned in the air,
+water
+, or
+honey
+, with an unobstructed line of sight to the player, and when there are fewer than three Blood Squids currently alive (regardless of whether the Blood Squids are summoned by that Dreadnautilus). Also, the 4×4 tiles area around the summoning location cannot contain
+solid blocks
+.
+If there are fewer than 3 Blood Squids currently alive, then 3 tears will be summoned and thus another 3 Blood Squids will be spawned.
+As a result, up to 5 Blood Squids can exist at the same time when fighting one Dreadnautilus.
+There is no limit to how many Dreadnautiluses can exist at the same time. It is possible to fish up another Dreadnautilus when one is still alive.
+Achievements
+[
+edit
+]
+Don't Dread on Me
+•
+“Defeat the Dreadnautilus, murderous mollusk lurking beneath the surface of the sanguine seas.”
+Defeat the
+Dreadnautilus
+for the first time.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+Tips
+[
+edit
+]
+The
+Sonar Potion
+will detect if the Dreadnautilus is about to be hooked, and can give the player a moment of warning to back away and drink their potions.
+Using the
+Chum Caster
+gives the player a greater chance of finding the Dreadnautilus and other Blood Moon fishing enemies. Using Sonar Potions will allow the player to skip past other Blood Moon fishing enemies and unrelated catches, letting them fight the Dreadnautilus more over the course of the night.
+Summon weapons
+are useful for handling the Blood Squids while the player focuses on the Dreadnautilus. The
+Blade Staff
+is a great choice due to its defense-ignoring capabilities and will ignore all of the Blood Squids' defense.
+The
+Spirit Flame
+is highly effective against the Dreadnautilus due to its homing.
+Inflicting the
+Ichor debuff
+, e.g. via the
+Golden Shower
+, can be helpful for lowering its high defense.
+Since this fight takes place at night with a possibility of
+rain
+, visibility can be an issue and can make projectiles difficult to perceive as the blood-colored rain is too similar in color. Using a
+Hunter Potion
+, along with a
+Night Owl Potion
+and
+Shine Potion
+, will help with visibility.
+If
+Blood and Gore
+is turned off in
+Settings
+, the red spit projectiles will be covered and followed by a thick white cloud, and it can be harder to distinguish projectiles among the clouds. However, the white cloud can make projectiles more visible during the night.
+The dash attack can be avoided relatively easily via a quick burst of movement to throw off its tracking. This can be done with
+wings
+,
+hooks
+, or a dash from the
+Shield of Cthulhu
+,
+Crystal Assassin armor
+, or another source.
+Trivia
+[
+edit
+]
+The scrapped Dreadnautilus Trophy in its placed form.
+[
+6
+]
+If more than one Dreadnautilus synchronizes their attack patterns and they summon "Blood Tears" together, the maximum number of Blood Squids existing at the same time will be increased, which can be calculated by this formula:
+Maximum number of Blood Squids = 2 + 3 × Number of Dreadnautilus
+.
+Similar to the
+Biome Mimics
+,
+Ice Golem
+,
+Sand Elemental
+, and
+Mothron
+, the Dreadnautilus is not a boss or mini-boss, even though it is considerably harder to defeat than regular mini-bosses, has complex patterns reminiscent of a boss including spawning supporting enemies, and even its own achievement. This is evidenced by its lack of a
+boss health bar
+, the fact that it drops a
+banner
+, not a
+trophy
+, and the fact that it does not drop a
+relic
+in
+Master Mode
+.
+Leinfors
+went over this in the official Terraria Discord, expressing that
+Re-Logic
+had problems deciding whether Dreadnautilus should be an event boss or just a normal mini-boss, with a
+trophy
+even being made for it.
+[
+7
+]
+[
+6
+]
+Similar to how other trophies resemble parts of the slain boss, the Dreadnautilus' unused trophy resembles its
+cirri
+.
+Nonetheless,
+Redigit
+has referred to the Dreadnautilus as a mini-boss.
+[
+8
+]
+It resembles a
+chambered nautilus
+, the creature after which it is named.
+Its name is a portmanteau of
+dreadnought
+, a type of early 20th-century battleship, and
+nautilus
+, a marine mollusk of the Nautilidae family.
+Its original name was
+Blood Nautilus
+, as seen in the official
+Journey's End
+trailer.
+[
+9
+]
+Re-Logic
+may have gotten the idea for adding a shellfish boss to the game from an
+April Fools
+' forum post by
+Cenx
+, stating that a boss called the Conch of Fish would be added, playing off the acronym WoF for the
+Wall of Flesh
+.
+[
+10
+]
+The
+Bestiary
+entry for the Dreadnautilus:
+"
+An enormous shelled water demon which feeds off the negative energy of a Blood Moon. Brutally responds to being pestered.
+"
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Charge attack has less tracking and a wider turning radius, making it easier to avoid.
+Projectiles are now no longer blocked by tiles.
+Projectiles are more lit up/visible at night.
+Desktop 1.4.1
+:
+Chance of dropping the Sanguine Staff increased from 20% to 50% /
+100%
+.
+Chance of dropping the Bloody Tear increased from 11.11% to 50% /
+100%
+.
+Now grants an achievement.
+Desktop 1.4.0.5
+: Should now properly retarget another player in
+Multiplayer
+when the currently targeted player dies or teleports away.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced with changes up to Desktop 1.4.0.5.
+Nintendo Switch version
+Switch 1.4.0.5.5
+: Introduced with changes up to Desktop 1.4.0.5.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced with changes up to Desktop 1.4.0.5.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, field
+Sets.KillsToBanner
+in
+Terraria.ID.ItemID.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+AI_117_BloodNautilus()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+AI()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+AI_117_BloodNautilus()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.3.6
+source code, method
+BloodNautilus_CallForHelp()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+6.0
+6.1
+Leinfors' message
+in #terraria-chat on the
+official Terraria Discord server
+(
+link to message
+)
+Sep 17, 2021
+↑
+Leinfors' message
+in #terraria-chat on the
+official Terraria Discord server
+(
+link to message
+)
+Sep 17, 2021
+↑
+It’s not a boss though. It’s a miniboss
+July 4, 2023
+↑
+Terraria: Journey's End (0:50)
+June 10, 2019
+↑
+Duke Fishron and The Aquarian Horde!
+(archived from the
+original
+)
+April 1, 2014
+View or edit this template
+Blood Moon Enemies
+Anytime
+The Groom
+The Bride
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+On a
+Corruption
+world
+Corrupt Bunny
+Corrupt Goldfish
+Corrupt Penguin
+On a
+Crimson
+world
+Vicious Bunny
+(Desktop, Console and Mobile versions)
+Vicious Goldfish
+(Desktop, Console and Mobile versions)
+Vicious Penguin
+(Desktop, Console and Mobile versions)
+From
+Fishing
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+During
+Hardmode
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+From
+Fishing
+during
+Hardmode
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+Blood Eel
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants

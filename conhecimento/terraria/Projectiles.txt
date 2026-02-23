@@ -1,0 +1,390 @@
+"Projectile" redirects here. For enemies that act like projectiles, see
+Category:Projectile NPCs
+.
+For projectile-related damage calculations, see
+Damage § Projectiles
+. For a list of all projectiles, see
+Projectile IDs
+.
+Projectiles
+are entities that serve various purposes in
+Terraria
+. Many projectiles deal
+damage
+and are created by either the player (e.g. when using most
+weapons
+) or
+enemies
+with ranged attacks.
+Minions
+,
+sentries
+,
+pets
+, and
+light pets
+are also projectiles. Some projectiles are not directly discernible as such, and are frequently used for visual effects, e.g. the "Lightning Ritual" of the
+Lunatic Cultist
+(ID 490) or the "Wire Kite" from
+The Grand Design
+(ID 651).
+A few entities behave like comparable projectiles, but are NPCs (i.e.
+enemies
+) instead. For instance, the
+Fire Imp
+'s
+Burning Sphere
+has all the characteristics of an enemy (
+health
+,
+defense
+,
+knockback
+resistance, etc.), unlike actual projectiles, even though it merely serves as the Fire Imp's ranged attack "projectile".
+See
+Category:Projectile NPCs
+for the full list.
+Notes
+[
+edit
+]
+The number of projectiles that can exist at the same time is capped at 1000.
+[
+1
+]
+If a player dies from a projectile, its name will be included in the
+death message
+, e.g.:
+"
+<Player name> was slain
+by
+Flaming Scythe
+.
+"
+(Desktop, Console and Mobile versions)
+Some projectiles fired by the player, e.g.
+bullets
+,
+arrows
+, and
+darts
+, can be reflected by certain enemies and will then deal damage to the player. See
+List of reflected projectiles
+for the complete list.
+Teal Pressure Pads
+(Desktop, Console and Mobile versions)
+are activated by all projectiles that "belong" to the player (like those from weapons, as well as minions, sentries, pets, and light pets) and cannot go through blocks, in addition to certain other projectiles (like
+Falling Stars
+).
+Damage calculation for hostile projectiles
+[
+edit
+]
+Internally, when a hostile projectile deals damage to players, its base damage will be multiplied by
+difficulty
+multipliers (2× /
+4×
+/
+6×
+)
+[
+a
+]
+to get the actual damage value
+[
+b
+]
+. However, when hostile projectiles deal damage to non-player entities (
+NPCs
+,
+critters
+, etc.), it directly uses its base damage, with no multipliers are applied.
+[
+2
+]
+For some projectiles, their base damage also changes according to difficulty: one base damage value for non-
+Expert
+, and the other, lower value for Expert and above.
+[
+3
+]
+This is done to reduce the increment on damage to players in higher difficulties (instead of the default
+double
+/
+triple
+damage compared with Classic Mode), but has also caused these projectiles to deal lower damage to non-player entities on higher difficulty.
+As an example, the damage stat of Nebula Piercer projectiles from the
+Predictor
+in different modes are listed in the table below:
+Nebula Piercer
+Difficulty
+Base damage
+[
+4
+]
+Damage against player
+[
+c
+]
+Damage against non-player entities
+[
+c
+]
+Classic
+60
+[math]\displaystyle{ 60\times2=120 }[/math]
+60
+Expert
+45
+[math]\displaystyle{ 45\times4=180 }[/math]
+45
+Master
+[math]\displaystyle{ 45\times6=270 }[/math]
+Journey
+45–60
+(Depends on enemy difficulty)
+Base damage × Enemy difficulty × 2
+Base damage
+For Journey Mode:
+Enemy difficulty equals to the value in the
+Enemy Difficulty Slider
+.
+Base damage is calculated with the following formla:
+[math]\displaystyle{ \text{Base damage}=\lfloor\text{Classic base damage}+(\text{Expert base damage}-\text{Classic base damage})\times{f}\rfloor=\lfloor60+(45-60)\times{f}\rfloor }[/math]
+where
+[math]\displaystyle{ f }[/math]
+is determined by enemy difficulty:
+If enemy difficulty is no more than 1:
+[math]\displaystyle{ f=0 }[/math]
+If enemy difficulty is between 1 and 2:
+[math]\displaystyle{ f=\text{Enemy difficulty}-1 }[/math]
+If enemy difficulty is equal to or more than 2:
+[math]\displaystyle{ f=1 }[/math]
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, field
+projectile
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Damage()
+in
+Terraria.Projectile.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+GetAttackDamage_ForProjectiles()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI_003_Fighters()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+For
+Journey Mode
+, this multiplier is equal to double the value in the
+Enemy Difficulty Slider
+.
+↑
+This actual damage value is the damage stat listed in infobox on this wiki.
+↑
+3.0
+3.1
+The damage of projectile before considering
+defense
+and
+damage reduction
+.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

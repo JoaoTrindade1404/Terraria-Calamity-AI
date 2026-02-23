@@ -1,0 +1,771 @@
+The Absorber
+Statistics
+Type
+Accessory
+Defense
+6
+Tooltip
+Grants immunity to knockback
+12% increased movement and jump speed
+Attackers take immense damage and are afflicted with a crippling sickness debuff
+Using a healing potion will spawn a green aura that lasts for 30 seconds
+Walking into the aura removes all debuffs once and grants 2 HP/s life regen, 8% damage, and 5% damage reduction
+5% of the damage from enemy attacks is converted into healing
+Grants
+Buff
+Regeneraga
+Buff duration
+10 seconds
+Buff tooltip
+You are blessed by the culmimation of nature's powers
+Life regen increased by 2HP/s, damage increased by 8%, damage reduction increased by 5%
+Inflicts
+Debuff
+Absorber Affliction
+100% chance
+Debuff duration
+15 seconds
+Debuff tooltip
+Damn nature, you scary!
+Rarity
+Sell
+20
+Research
+1 required
+Sounds
+Hurt
+Not to be confused with
+Auric Absorber
+, a craftable post-Moon Lord block.
+The Absorber
+is a craftable
+Hardmode
+accessory
+and the direct upgrade to the
+Grand Gelatin
+,
+Baroclaw
+, and
+Giant Tortoise Shell
+. It grants the following effects while equipped:
++6 defense
++12% movement and jump speed
+Immunity to
+knockback
+Enemies that hit the player through contact damage take 200 /
+400
+/
+600
+damage and are inflicted with the
+Absorber Affliction
+debuff
+for 15 seconds, which multiplies enemy damage reduction by 0.8 and deals 200 damage per second.
+Upon consuming
+Healing Potions
+, the player summons an aura which lingers for 30 seconds. Entering the aura grants the
+Regeneraga
+buff
+for 10 seconds, providing +
+2 HP/s
+, +8% damage, and +5%
+damage reduction
+for 10 seconds. All
+debuffs
+are also removed once per aura.
+Heals the player for 5% of the damage from incoming attacks.
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Trivia
+3
+History
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Ancient Manipulator
+Ingredient(s)
+Amount
+Grand Gelatin
+1
+Baroclaw
+1
+Giant Tortoise Shell
+1
+Mollusk Husk
+5
+Meld Construct
+6
+Result
+The Absorber
+1
+Trivia
+[
+edit
+]
+Regeneraga is a reference to
+Regenga
+from the
+Final Fantasy
+franchise.
+"Damn nature, you scary!" is an online expression typically associated with videos depicting the destructive side of nature.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed defense boost from 10 to 6.
+Nerfed Regeneraga's life regeneration boost from 3 HP/s to 2 HP/s.
+Changed base extra flat thorns damage from 350 to 200 /
+400
+/
+600
+, but it no longer deals 350% contact damage in thorns damage. Flat thorns best-class scaling damage now excludes damage from rogue stealth when determining the best class.
+Changed the dust visuals used for its aura and the Absorber Affliction debuff.
+2.0.7
+: Fixed its aura effect not working if the
+Display Vanilla Cooldowns
+configuration option is disabled.
+2.0.4.006
+: Fixed extra flat thorns damage being able to damage invincible enemies.
+2.0.4.003
+:
+Nerfed defense boost from 15 to 10.
+Now deals an extra 350 base damage to enemies that hit the player.
+2.0.4.002
+: Aura can no longer remove defense damage.
+2.0.4.001
+:
+Now grants immunity to knockback.
+Now uses the
+rarity instead of
+.
+Resprited Absorber Affliction. Previous sprite was
+2.0.3.006
+:
+Adjusted how strong the light on its aura dusts are.
+Fixed its aura still lasting 45 seconds instead of 30.
+2.0.3.005
+:
+Buffed movement speed and jump speed boosts from 10% to 12%.
+Now uses 6 Meld Constructs in its recipe.
+Added new visual effects for Absorber Affliction.
+Fixed a spelling error in its tooltip.
+Fixed its aura having a smaller range than intended.
+2.0.3.003
+:
+Nerfed base defense boost from 16 to 15.
+Nerfed aura duration from 45 seconds to 30, and aura buff duration from 15 seconds to 10, damage boost from 10% to 8%, damage reduction boost from 7% to 5%, and life regeneration boost from 7 to 6.
+Nerfed Absorber Affliction debuff duration from 30 seconds to 15 and damage reduction loss from 30% to 20%, but it now additionally deals 200 damage per second to enemies.
+Resprited Regeneraga buff. Previous sprite was
+2.0.3.002
+:
+Now uses Baroclaw in its recipe instead of Fungal Carapace and Craw Carapace or Giant Shell.
+Reworked:
+Buffed defense boost from 15 to 16, thorns effect from 50% to 350%, and movement speed and jump speed boosts from 5% to 10%.
+No longer grants 7% damage reduction, 20 max health and mana, increases life and mana regeneration when standing still, emits a cloud of mushroom spores when hit, or grants immunity to Armor Crunch.
+Enemies that touch the player are now inflicted with the
+Absorber Affliction
+debuff for 30 seconds, which reduces damage reduction by 30%.
+Now spawns an aura when using a healing potion which lasts for 45 seconds. Entering the aura will cleanse all debuffs and remove defense damage from the player, but only once.
+While inside the aura and for 15 seconds after leaving it, the player is granted the
+Regeneraga
+buff, increasing damage by 10%, damage reduction by 7%, and life regeneration by 7.
+2.0.2.001
+: No longer uses Rover Drive, 15 Depth Cells, 15 Lumenyl, or 5 Tenebris in its recipe.
+2.0.0.001
+: No longer uses Sea Shell in its recipe and no longer inherits its effects.
+1.5.0.001
+:
+Jump speed boost is now 75% less effective if the player has auto jump.
+Buffed mushroom spore damage from 56 to 70, and spore lifespan from 2 seconds to 5.
+Buffed defense boost from 6 to 10, damage reduction boost from 5% to 10%, and life and mana regeneration boosts while standing still from 2 to 4.
+Nerfed movement speed boost from 12% to 5%.
+No longer inherits the effects of Amidias' Spark or Giant Shell.
+Now uses 5 Mollusk Husks in its recipe instead of Amidias' Spark.
+Adjusted tooltip to clarify the amount of healing provided on hit.
+1.4.5.001
+:
+Now uses Rover Drive in its recipe.
+Fixed a bug that prevented its thorns effect from stacking with The Sponge.
+Tooltip now accurately displays its jump speed boost instead of it being exaggerated by 5x.
+1.4.4.001
+: Resprited. Previous sprite was
+1.4.2.106
+: Now inherits Sea Shell's effect.
+1.4.1.001
+: Nerfed life regeneration boost from 3 to 2, and made attacks heal for 5% of their damage instead of 6.25%.
+1.4.0.001
+: Nerfed damage reduction boost from 6% to 5%.
+1.3.4.101
+: Nerfed life regeneration boost when standing still from 6 to 3.
+1.3.2.001
+: Nerfed max health and mana boosts from 30 to 20, and defense boost from 15 to 6.
+1.3.0.001
+: Now uses 15 Depth Cells, 15 Lumenyl, and 5 Tenebris in its recipe.
+1.1.7.971
+: Sparks now hit every 10 frames.
+1.1.7.812
+: Now uses either Craw Carapace or Giant Shell in its recipe instead of both.
+1.1.7.801
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

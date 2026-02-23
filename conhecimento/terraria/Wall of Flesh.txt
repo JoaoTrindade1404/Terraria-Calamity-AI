@@ -1,0 +1,2482 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Wall of Flesh
+.
+Wall of Flesh
+Map icon
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+The Underworld
+AI Type
+Wall of Flesh AI
+Max Life
+8000
+/
+11200
+/
+14280
+KB
+Resist
+100%
+Immune to
+Inflicts
+debuffs
+Inflicts
+debuffs
+Inflicts
+debuffs
+Debuff
+Horrified
+Debuff tooltip
+You have seen something nasty, there is no escape.
+Duration
+While the player is within 120 tiles from the boss.
+Debuff
+The Tongue
+Debuff tooltip
+You are being sucked into the mouth
+Duration
+When the player has Horrified debuff, and leaves the Underworld, or is more than 2.5 tiles behind the boss.
+Drops
+Coins
+8
+GC
+20
+GC
+Item
+(Quantity)
+Rate
+Pwnhammer
+100%
+Two (see the note below) of the following 8 items will always be dropped
+One of the following 4 weapons will always be dropped
+Breaker Blade
+25%
+Clockwork Assault Rifle
+25%
+Laser Rifle
+25%
+Firecracker
+(Desktop, Console and Mobile versions)
+25%
+One of the following 4 emblems will always be dropped
+Warrior Emblem
+25%
+Ranger Emblem
+25%
+Sorcerer Emblem
+25%
+Summoner Emblem
+(Desktop, Console and Mobile versions)
+25%
+Badger's Hat
+(Desktop, Console and Mobile versions)
+when defeated on the same day
+as the
+Eye of Cthulhu
+100%
+Healing Potion
+(5–15)
+100%
+Wall of Flesh Mask
+14.29%
+Wall of Flesh Trophy
+10%
+Treasure Bag
+(Desktop, Console and Mobile versions)
+(Wall of Flesh)
+100%
+Demon Heart
+(Desktop, Console and Mobile versions)
+when no Demon Heart used yet
+100%
+Wall of Flesh Mask
+14.29%
+Pwnhammer
+100%
+One of the following 4 emblems will always be dropped
+Warrior Emblem
+25%
+Ranger Emblem
+25%
+Sorcerer Emblem
+25%
+Summoner Emblem
+(Desktop, Console and Mobile versions)
+25%
+One of the following 4 weapons will always be dropped
+Breaker Blade
+25%
+Clockwork Assault Rifle
+25%
+Laser Rifle
+25%
+Firecracker
+(Desktop, Console and Mobile versions)
+25%
+Gold Coin
+(
+8
+)
+100%
+Goat Skull
+(Desktop, Console and Mobile versions)
+25%
+Wall of Flesh Relic
+(Desktop, Console and Mobile versions)
+100%
+Sounds
+Hurt
+Killed
+Spawn
+Summon
+Leech
+Internal
+NPC ID
+:
+113, 114
+Internal
+Buff ID
+:
+37
+,
+38
+“The master and core of the world.”
+Not to be confused with
+Flesh Block Wall
+.
+A player facing the Wall of Flesh.
+The
+Wall of Flesh
+is the final
+pre-Hardmode
+boss
+. Once it is defeated, the world permanently converts to
+Hardmode
+, which brings new content and challenges.
+To defeat the Wall of Flesh, the player must attack either its eyes or its mouth. They all share the same health counter, so attacking any of the three will deplete the total health of the boss. However, the eyes have less
+defense
+(thus take more damage) than the mouth. No other parts of the Wall of Flesh can be damaged.
+See below for information on the two exclusive
+debuffs
+from the boss,
+Horrified
+and
+The Tongue
+.
+While the Wall of Flesh is alive, its exclusive music
+Boss 2
+will play. When
+Otherworldly music
+(Desktop, Console and Mobile versions)
+is enabled, the track
+Wall of Flesh (Otherworldly)
+will play instead.
+Contents
+1
+Summoning
+1.1
+Notes
+2
+Behavior
+2.1
+Movement speed
+3
+Parts
+4
+Aftermath
+4.1
+Hardmode
+5
+Notes
+6
+Achievements
+7
+Tips
+8
+Trivia
+8.1
+Bestiary
+entries
+9
+History
+10
+References
+Summoning
+[
+edit
+]
+The Wall of Flesh can be summoned by dropping a
+Guide Voodoo Doll
+into
+lava
+in
+The Underworld
+, which destroys the Guide Voodoo Doll and kills the
+Guide
+in the process. The Guide must be alive for the Wall of Flesh to be successfully summoned.
+When summoned, the Wall of Flesh moves toward the player, starting just beyond the player's screen from the side of the world that the Guide Voodoo Doll was dropped into lava on. Its direction will not change once summoned, so the Wall of Flesh will eventually sweep through the remainder of the
+Underworld
+, unless it is killed or despawned.
+Notes
+[
+edit
+]
+The Wall of Flesh attempts to spawn horizontally at the location of the Guide/Doll. If there are players within 75 tiles, then it will check 1 tile towards the closest lateral
+world border
+and repeat, until it encounters a tile that is at least 75 tiles away from any player. It stops 20 tiles before the true world border (i.e. 21/22 tiles away from the visible world border), even if a player is still within 75 tiles at that point (e.g. standing directly against the visible world border).
+After locating the horizontal spawn position, the game determines a valid vertical position. The Wall of Flesh will attempt to spawn at the vertical position of the Guide/Doll. The spawning tile must not be occupied by a solid block and its liquid level must not exceed 100 (i.e. at most approx. 39% of the tile can contain liquid). If the test fails, it will check the tiles directly above and below, then the tiles 2 above and below, and so on, until finding a valid spot. If the game finds no valid spot after 1000 attempts (i.e. 1000 tiles above and below), then it reverts to the initial vertical position. Finally, the vertical position is clamped inclusively between 10 tiles below and 80 tiles below the Cavern-Underworld border.
+The center of the Wall of Flesh's mouth appears at the determined location, and the eyes are spawned relative to it. The boss quickly aligns itself vertically with the player after spawning.
+[
+1
+]
+Behavior
+[
+edit
+]
+The Wall of Flesh is very large, occupying the entire screen vertically. Once spawned, it slowly sweeps across the map in a single direction, forcing the player to constantly move away for the duration of the fight while also contending with the Underworld's usual hazards.
+When the Wall of Flesh is alive, all players near the Underworld
+[
+2
+]
+and less than 120 tiles from the Wall of Flesh are inflicted with the
+Horrified
+debuff
+. The debuff is constantly inflicted as long as the Wall of Flesh exists. Once inflicted, it lasts until either the player or the Wall of Flesh dies. This debuff is mostly used for determining whether
+The Tongue
+debuff can be inflicted.
+While this debuff is active, if the player collides with the "wall" part of the Wall of Flesh, they will take 50 /
+100
+/
+150
+damage and be
+knocked back
+in the direction the Wall of Flesh is facing. This damage does not have the usual ±15% random variance, and ignores the player's knockback immunity (e.g. from the
+Cobalt Shield
+and its upgrades). If the player is killed by this damage, the
+death message
+"
+<Player name> was slain...
+"
+[
+3
+]
+is displayed.
+If the Wall of Flesh reaches the other end of the map, it despawns, and all players inflicted with Horrified will die instantly (with the unique death message
+"
+<Player name> was licked.
+"
+or
+"
+<Player name> got to 1st base with the Wall of Flesh!
+"
+).
+When the Horrified debuff is active, attempting to leave the Underworld or getting behind the Wall of Flesh inflicts
+The Tongue
+debuff. When it is activated, a tendril snatches the player and draws them into the Wall of Flesh's mouth at a speed of up to
+56 mph
+, ignoring
+blocks
+in the way. In
+Expert Mode
+, the debuff also causes the player to take
+50 damage per second
+. The player is unable to move or use items while the debuff is active. If the player dies to the debuff, the unique death message
+"
+<Player name> was licked.
+"
+or
+"
+<Player name> got to 1st base with the Wall of Flesh!
+"
+will be displayed.
+When The Tongue debuff is active, if the
+euclidean distance
+between the player and Wall of Flesh is more than 187.5 tiles, the player will die instantly instead of being drawn to the Wall of Flesh, with the unique death message
+"
+<Player name> tried to escape.
+"
+[
+3
+]
+This effectively prevents the player from escaping the fight or teleporting behind the boss (including with
+Magic Mirrors
+,
+Teleporters
+,
+Demon Conch
+, etc.). Quitting and re-entering the world allows for escape, but causes the Wall of Flesh to despawn.
+The Wall of Flesh moves faster as its health depletes; see
+below
+for details. It can reach up to
+17 mph
+/
+41 mph
+at very low health levels. Due to the Wall of Flesh's higher movement speed in Expert Mode, the speed at which it draws players via the Tongue debuff in Expert also increases as its health decreases.
+Additionally:
+The Wall of Flesh has small mouths called
+The Hungry
+, each attached by a long vein, which move towards and damage players. As the Wall of Flesh's main body takes damage, they deal more damage and become more resistant to attacks. When sufficiently damaged, they detach and fly towards players at high speed.
+The Hungry will always drop a
+Heart
+when killed. In Expert Mode, they only have a
+1/5 (20%)
+chance to do so, and they respawn as long as the Wall of Flesh is alive.
+In
+Expert Mode
+and above, the Hungries gain extra
+knockback
+resistance with each additional player in
+multiplayer
+, and become immune to knockback when there are at least 5 players.
+[
+4
+]
+The Wall of Flesh's eyes fire purple Eye Lasers. As its health depletes, the lasers increase in damage, frequency, and velocity.
+The Wall of Flesh "burps"
+Leeches
+from its mouth that chase players. These will also always /
+with a
+1/5 (20%)
+chance
+drop a
+Heart
+when killed.
+It randomly lets out a
+roar
+.
+Movement speed
+[
+edit
+]
+The movement speed of the Wall of Flesh depends on its health as follows:
+[
+5
+]
+Classic Mode
+Health
+Speed
+≥75%
+8 mph
+<75%
+6000 HP
+9 mph
+<50%
+4000 HP
+11 mph
+<25%
+2000 HP
+14 mph
+<10%
+800 HP
+17 mph
+Expert Mode
+Health
+Speed
+≥75%
+12 mph
+<75%
+8400
+/
+10710
+HP
+14 mph
+<66%
+7392
+/
+9424
+HP
+16 mph
+<50%
+5600
+/
+7140
+HP
+19 mph
+<33%
+3696
+/
+4712
+HP
+21 mph
+<25%
+2800
+/
+3570
+HP
+24 mph
+<10%
+1120
+/
+1428
+HP
+28 mph
+<5%
+560
+/
+714
+HP
+33 mph
+<3.5%
+392
+/
+499
+HP
+37 mph
+<2.5%
+280
+/
+357
+HP
+41 mph
+Parts
+[
+edit
+]
+Wall of Flesh
+Wall of Flesh Mouth
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+The Underworld
+AI Type
+Wall of Flesh AI
+Damage
+50
+/
+150
+/
+225
+Max Life
+8000
+/
+11200
+/
+14280
+Defense
+12
+/
+18
+KB
+Resist
+100%
+Immune to
+Drops
+Coins
+8
+GC
+20
+GC
+Sounds
+Hurt
+Killed
+Summon
+Leech
+Internal
+NPC ID
+:
+113
+Wall of Flesh
+Wall of Flesh Eye
+Classic
+Expert
+Master
+Statistics
+Type
+Boss
+Environment
+The Underworld
+AI Type
+Wall of Flesh Eye AI
+Damage
+50
+/
+150
+/
+225
+(contact)
+22–30
+44–60
+66–90
+(
+Eye Laser
+; depending on health)
+Max Life
+8000
+/
+11200
+/
+14280
+Defense
+0
+/
+6
+KB
+Resist
+100%
+Immune to
+Drops
+Coins
+8
+GC
+20
+GC
+Projectile created
+Projectile created
+Projectile created
+Eye Laser
+Sounds
+Hurt
+Killed
+Eye Laser
+Internal
+NPC ID
+:
+114
+Internal
+Projectile ID
+:
+83
+The Hungry
+Classic
+Expert
+Master
+Statistics
+Type
+Enemy
+Environment
+The Underworld
+AI Type
+The Hungry AI
+Damage
+30
+/
+60
+/
+90
+(
+WoF
+health >75%)
+45
+90
+135
+(
+WoF
+health 75–50%)
+60
+120
+180
+(
+WoF
+health <50%)
+Max Life
+240
+/
+336
+/
+504
+Defense
+10
+/
+16
+(
+WoF
+health >75%)
+20
+(
+WoF
+health 75–50%)
+30
+(
+WoF
+health <50%)
+KB
+Resist
+−10%
+/
+1%
+/
+12%
+(1 player)
+57%
+(2 players)
+71%
+(3 players)
+81%
+(4 players)
+100%
+(5 players or more)
+(1 player)
+62%
+(2 players)
+75%
+(3 players)
+83%
+(4 players)
+100%
+(5 players or more)
+Immune to
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+115
+The Hungry
+The Hungry II
+Classic
+Expert
+Master
+Statistics
+Type
+Flying Enemy
+Environment
+The Underworld
+AI Type
+Demon Eye AI
+Damage
+30
+/
+60
+/
+90
+Max Life
+80
+/
+112
+/
+168
+Defense
+6
+KB
+Resist
+20%
+/
+28%
+/
+36%
+(1 player)
+69%
+(2 players)
+79%
+(3 players)
+86%
+(4 players)
+100%
+(5 players or more)
+(1 player)
+72%
+(2 players)
+82%
+(3 players)
+88%
+(4 players)
+100%
+(5 players or more)
+Immune to
+Drops
+Item
+(Quantity)
+Rate
+Heart
+100%
+20%
+Sounds
+Hurt
+Killed
+Internal
+NPC ID
+:
+116
+Aftermath
+[
+edit
+]
+When the Wall of Flesh is killed, it leaves its
+drops
+in a midair 9×9 frame of
+Demonite Bricks
+for
+Corruption
+worlds, or
+Crimtane Bricks
+for
+Crimson
+worlds. It will also always drop the
+Pwnhammer
+, which is required to generate
+Hardmode
+ores in the world (through breaking
+Demon
+or
+Crimson Altars
+with a hammer of 80% hammer power or higher, of which the Pwnhammer is the first obtained).
+In
+Expert Mode
+or higher difficulties, its dropped
+Treasure Bag
+includes a
+Demon Heart
+, which provides the player an additional (
+sixth
+/
+seventh
+) accessory slot.
+After the player has consumed a Demon Heart, additional ones will neither drop from Treasure Bags nor be consumable.
+The
+Merchant
+will begin selling the
+Drum Set
+and
+Drumstick
+if he was not already.
+The
+Angler
+will be able to ask for
+Angelfish
+and
+Cloudfish
+if he could not already.
+Hardmode
+[
+edit
+]
+Main article:
+Hardmode
+After defeating the Wall of Flesh for the first time, the
+status message
+"
+The ancient spirits of light and dark have been released.
+"
+displays and the world permanently converts to Hardmode. Hardmode brings new
+biomes
+,
+new and tougher enemies
+, and a vast array of new equipment.
+Two diagonal stripes
+of
+Hallow
+and
+Corruption
+or
+Crimson
+form in a "V" pattern from the top of the world all the way to the bottom of the
+Underworld
+. Corruption/Crimson and Hallow will
+spread
+at a much faster rate, eventually covering vital areas such as the
+Jungle
+and any
+NPC
+housing
+if no action is taken.
+Notes
+[
+edit
+]
+Being able to summon the Wall of Flesh depends on the
+Guide
+being alive. He cannot respawn if it is
+nighttime
+or there is an
+event
+in progress. Due to this, the waiting time between multiple fights is often much greater than with other bosses. Timing the fight to finish just before dawn has a chance to allow two or even more fights, especially if the Guide already has an assigned
+house
+.
+It is possible for the Guide to respawn while the Wall of Flesh is alive, although more copies of the boss will not be spawned if one is alive in the world.
+When the Wall of Flesh is alive and all players in the Underworld have been killed, the screen gradually fades to black over the course of 4 seconds, after which the Wall of Flesh will despawn and the screen will return to normal visibility.
+The Wall of Flesh's eyes move up and down on its body to avoid any blocks they encounter. Solid blocks and liquids 4–5 tiles above and beneath the eyes will cause them to shift their positions.
+The Tongue debuff can still move players that have knockback immunity (e.g. using the
+Cobalt Shield
+or its upgrades).
+In a
+For the Worthy
+or
+Zenith
+world, the Wall of Flesh's eyes and mouth are much smaller, while The Hungry are much larger.
+Fire Imps
+with higher defense and faster
+Burning Spheres
+also constantly spawn throughout the fight.
+As a result of the spawning mechanics, the Wall of Flesh can move towards the side of world which is laterally shorter. For example, when a Guide Voodoo Doll is dropped into lava more than 75 tiles away from the player in the right half of the world, and the player is on the right side of the location of said Doll, the Wall of Flesh will be summoned on the left side of the player and move rightwards.
+Achievements
+[
+edit
+]
+Still Hungry
+•
+“Defeat the Wall of Flesh, the master and core of the world who arises after a great, burning sacrifice.”
+Defeat the
+Wall of Flesh
+for the first time.
+(Desktop, Console and Mobile versions)
+Category:
+Slayer
+It's Hard!
+•
+“Unleash the ancient spirits of light and darkness across your world, enabling much stronger foes and showering the world with dazzling treasures (and rainbows!).”
+Enter
+Hardmode
+.
+(Desktop, Console and Mobile versions)
+Category:
+Explorer
+Slayer of Worlds
+•
+“Defeat every boss in Terraria.”
+Defeat every
+boss
+in the game.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Tips
+[
+edit
+]
+For more elaborate strategies on defeating Wall of Flesh, including
+weapon
+and
+arena
+recommendations, see
+Guide:Wall of Flesh strategies
+.
+For those unprepared to fight the Wall of Flesh, avoid both killing a
+Voodoo Demon
+while it is above lava, or letting the Guide get killed in lava.
+For this reason, try to avoid killing Voodoo Demons in the outer quarters of the world, as there are no Ruined Houses, and thus more lava on the far edges of the world.
+If the Wall of Flesh is accidentally summoned, the player can quit and re-enter the world to safely despawn it. Note that doing so will also remove dropped items and teleport the player back to their
+spawn points
+. If the player wants to fight the Wall of Flesh, note that it is slow at the beginning of the battle, and can be easily outrun with speed-increasing items, such as the
+Hermes Boots
+and its upgrades.
+If the Wall of Flesh was recently summoned or the Guide was recently killed in some other way, make sure the Guide has respawned before attempting to summon the Wall of Flesh again. The
+housing menu
+, as well as the
+map
+, can be used to quickly check if the Guide is present within the world.
+If one wishes to farm the Wall of Flesh, consider making a house in the Underworld above lava with
+Actuators
+on the floor and wire a
+Teleporter
+for quick travel. The
+Demon Conch
+can also be used to teleport to The Underworld.
+As soon as the Guide is inside the housing, activate the Actuators then quickly deactivate them. This way, the Guide can respawn in the same housing and is ready to be farmed.
+Mobility-enhancing items, such as
+Gravitation Potion
+,
+Rocket Boots
+or one of their upgrades, and various
+hooks
+can make traversing The Underworld much easier. Also, flying mounts such as the
+Honeyed Goggles
+are useful for traveling over the pools of lava and will tremendously help building the Wall of Flash arena with a
+Builder Potion
+or the
+Brick Layer
+accessory. Similarly, items like
+Obsidian Skin Potions
+, the
+Lava Charm
+,
+Lava Waders
+,
+Terraspark Boots
+,
+Superheated Blood
+, or to a lesser extent, an
+Obsidian Rose
+can mitigate damage from The Underworld's many lava pools and other ambient hazards.
+Using both the
+Magiluminescence
+and the
+Lightning Boots
+increases the player's top speed to
+41 mph
+, enough to always outrun the Wall of Flesh in Classic Mode and match the wall's top speed in Expert mode, or a person could use mounts like the
+Golf Cart
+,
+Chillet
+,
+Roller Skates
+,
+Horse
+,
+Bunny
+, or
+Velociraptor
+to focus more on damage and survivability accessories.
+Beenades
+and
+Molotov Cocktails
+are highly effective
+consumable ranged weapons
+against the Wall of Flesh, especially in
+Expert Mode
+but fall off on higher difficulties.
+Melee weapons
+are not recommended for fighting the Wall of Flesh for the first time, because the close range of most melee weapons can result in concerning amounts of contact damage being taken without a tank setup. Certain melee weapons with extended range, like the
+Dark Lance
+or a
+yoyo
+, might prove useful.
+The
+Night's Edge
+is an effective close-range weapon against Wall of Flesh, as its additional projectiles can knock back surrounding Hungries while dealing damage to the boss.
+Piercing and area of effect weapons are very effective against the Hungry.
+An effective and common terrain preparation consists of building a long bridge (at least 500 tiles long in Classic Mode and even more in Expert or Master).
+Platforms
+or easily obtained blocks are suitable materials due to their abundance.
+Ruined Houses
+and hills of
+Ash Blocks
+on the bridge should be cleared to avoid getting stuck during the fight. Platforms can be shot through, while solid blocks can block the wall's projectiles and cause certain player projectiles to bounce
+In expert/master non-
+Remix
+worlds,
+Lava Slimes
+will drop lava on death, which can coat a solid block bridge in lava or destroy most platforms. Add occasional 1 tile gaps to solid hellbridges or use stone/obsidian platforms to prevent the bridge from being damaged.
+Making the bridge out of
+Explosion-proof tiles
+(such as
+Dungeon Bricks
+) and using
+Dynamite
+can be extremely effective if a player times their throws well.
+Making the bridge out of tiles that are subject to
+biome spread
+can be helpful for farming
+souls
+just after defeating the Wall of Flesh.
+For
+rangers
+, a hilly platform can help avoid the Wall's lasers. Shoot at the Wall of Flesh from the top of one hill (or slightly behind it) and move to the next hill once it gets too close.
+The Wall of Flesh will always try to stay above land at least 2 blocks thick. Using a bridge that thick will cause both eyes to constantly stay above it.
+Adding
+Minecart Tracks
+to the bridge and riding in a
+Minecart
+during the fight allows the player to stay ahead of the boss, especially in Expert Mode where it reaches very high speeds.
+Focus on The Hungry first before significantly damaging the Wall itself. The Hungry's damage and defense are boosted as the body takes damage, which will make them more difficult to kill if left for later.
+Attacking the eyes causes the most damage, as they have the lowest defense.
+Trivia
+[
+edit
+]
+– According to the
+Terraria
+lore pages
+, the Wall of Flesh is the world's guardian. Once it is defeated, the world itself will search for a new guardian to take its place, and the Hallow is released as a temporary guardian.
+The Wall of Flesh was inspired by the
+Demon Wall
+from the Japanese role-playing game series
+Final Fantasy
+.
+[
+6
+]
+The Hungry are the only
+Underworld
+enemy
+not immune to the
+On Fire!
+debuff
+.
+The lead developer of
+Terraria
+,
+Redigit
+, has confirmed that the
+Guide
+is the Wall of Flesh on the official Terraria Discord.
+[
+7
+]
+This explains the relevancy of his death to the appearance of the boss.
+The aforementioned confirmation is consistent with the fact that the Wall of Flesh is directly referred to as male with the use of "him" in a loading screen tip.
+However, the
+Steam Trading Cards
+, and even the Guide himself, say that he is instead a sacrifice to the Wall of Flesh. In addition, the Guide respawns after the Wall of Flesh is defeated.
+The Wall of Flesh is one of two pre-Hardmode
+bosses
+that have at least 10,000 HP in Expert Mode, the other being
+Deerclops
+.
+Although
+Skeletron
+and the
+Eater of Worlds
+can have more, they are not single-unit enemies.
+The Wall of Flesh is one of the four bosses that do not make the common
+roar sound
+when summoned, the others being the
+Lunatic Cultist
+, the
+Queen Bee
+, and the
+Empress of Light
+.
+The Wall of Flesh is commonly abbreviated as "WoF".
+The loot's frame is always spawned at the wall's mouth, and its size is correlated with the size of the mouth. If the mouth's size changes (e.g. via external
+mods
+or the
+For the Worthy
+seed), the frame's size changes accordingly.
+The Wall of Flesh is the only boss that drops a
+mount
+-summoning item in
+Master Mode
+. All other Master Mode-exclusive mount-summoning items are dropped by
+mini-bosses
+.
+The veining at the back of both eye and mouth is identical to the veins trailing the
+Eye of Cthulhu
+.
+The Wall of Flesh is one of the two bosses that need a town
+NPC
+to be alive before being summoned. The other is Skeletron.
+In
+Journey Mode
+, if
+Godmode
+is activated, using a
+Magic Mirror
+or similar method to teleport away during the Wall of Flesh fight will not kill the player; instead, they will be dragged all the way back to the Underworld via The Tongue debuff.
+The
+Guide's Steam Trading Card
+describes the Wall of Flesh as "the god of eternal nightmares".
+Bestiary
+entries
+Wall of Flesh:
+"
+Serving as the world's core and guardian, the towering demon lord exists to keep powerful ancient spirits sealed away.
+"
+The Hungry:
+"
+The Wall of Flesh's many mouths, attached by bloody veins. As a last resort, they can tear away and hungrily chase down threats.
+"
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Hungries no longer gain a 3rd stat bonus after 25% Wall of Flesh health. They will continue to use the 2nd stat bonus from 50% WoF health for the remainder of the fight.
+The Tongue debuff's pull speed now scales with the boss's speed in Expert/Master Mode, to prevent the Wall of Flesh from moving faster than it pulls the player in at the end of the fight.
+Desktop 1.4.3.3
+: The Wall of Flesh will always drop 1 weapon and 1 emblem when defeated in
+Classic Mode
+.
+Desktop 1.4.2
+: Fixed an issue where it could drop below the worlds boundary.
+Desktop 1.4.1.2
+: No longer immune to
+Poisoned
+.
+Desktop 1.4.1
+: Now causes the screen to fade to black and despawns if all nearby players are dead, or there are no players nearby.
+Desktop 1.4.0.5
+: Fixed an NPC smoothing issue.
+Desktop 1.4.0.1
+:
+Added
+Wall of Flesh Relic
+, a Master Mode exclusive drop that acts as a
+trophy
+-like item.
+Added
+Goat Skull
+, a Master Mode exclusive drop that summons a goat mount.
+Can now drop the
+Firecracker
+whip.
+Can now drop
+Badger's Hat
+.
+Can now also be summoned by letting the Guide die in the Underworld while he is in contact with lava.
+Desktop 1.3.5
+: Sprite updated.
+Desktop 1.3.0.1
+:
+Can now drop the
+Summoner Emblem
+.
+Drops will now be encased in
+Crimtane Bricks
+if the world was generated with
+Crimson
+.
+Desktop 1.2.3
+: Now has a chance to drop the
+Wall of Flesh Mask
+.
+Desktop 1.2
+: Now has a chance to drop the
+Wall of Flesh Trophy
+.
+Desktop 1.1
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+SpawnWOF()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Actual border is 50 tiles above the Underworld.
+↑
+3.0
+3.1
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+WOFTongue()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+ScaleStats_ApplyMultiplayerStats()
+in
+Terraria.NPC.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+AI()
+in
+Terraria.NPC.cs
+. The relevant part is the
+aiStyle
+==
+27
+block. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Terraria's 8th Anniversary - Ask Redigit and Cenx!
+May 20, 2019
+↑
+Redigit's message
+in #journeys-end-chat on the
+official Terraria Discord server
+(
+link to message
+)
+View or edit this template
+Characters
+(List)
+:
+Pre-Hardmode Enemies
+Hardmode Enemies
+Event Enemies
+Bosses
+Critters
+Friendly NPCs
+Pre-Hardmode Enemies
+Common
+Enemies
+Anomura Fungus
+Antlion
+Charger
+(Desktop, Console and Mobile versions)
+Larva
+(Desktop, Console and Mobile versions)
+Swarmer
+(Desktop, Console and Mobile versions)
+Albino
+(Old-gen console and 3DS versions)
+Bats
+Cave
+Ice
+Jungle
+Spore
+(Desktop, Console and Mobile versions)
+Bee
+Blood Crawler
+Crab
+Crimera
+Demon Eye
+Devourer
+Eater of Souls
+Face Monster
+Fungi Bulb
+Ghost
+Giant Worm
+Granite Elemental
+(Desktop, Console and Mobile versions)
+Granite Golem
+(Desktop, Console and Mobile versions)
+Harpy
+Hoplite
+(Desktop, Console and Mobile versions)
+Hornet
+Dragon Hornet
+(Old-gen console and 3DS versions)
+Jellyfish
+Blue
+Pink
+Man Eater
+Meteor Head
+Mushi Ladybug
+Piranha
+Raven
+Skeleton
+Spore
+(Desktop, Console and Mobile versions)
+Shark
+Orca
+(Old-gen console and 3DS versions)
+Slimes
+Green
+Blue
+Red
+Purple
+Yellow
+Black
+Mother
+Baby
+Sand
+(Desktop, Console and Mobile versions)
+Ice
+Spiked Ice
+Jungle
+Spiked Jungle
+Shimmer
+(Desktop, Console and Mobile versions)
+Snatcher
+Dragon Snatcher
+(Old-gen console and 3DS versions)
+Snow Flinx
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+Undead Viking
+Vulture
+Wall Creeper
+Zombie
+Frozen
+Maggot
+(Desktop, Console and Mobile versions)
+Moss
+(Desktop, Console and Mobile versions)
+Spore
+Uncommon
+Enemies
+Beetles
+Cochineal
+Cyan
+Lac
+Crawdad
+(Desktop, Console and Mobile versions)
+Doctor Bones
+Giant Shelly
+(Desktop, Console and Mobile versions)
+Goblin Scout
+Golden Slime
+(Desktop, Console and Mobile versions)
+Gnome
+(Desktop, Console and Mobile versions)
+Nymph
+Pinky
+Salamander
+(Desktop, Console and Mobile versions)
+Sea Snail
+Squid
+Statue
+(Desktop, Console and Mobile versions)
+Tim
+Chaos Ball
+Undead Miner
+Vampire Miner
+(Old-gen console and 3DS versions)
+Underworld
+Bone Serpent
+Demon
+Arch Demon
+(Old-gen console and 3DS versions)
+Fire Imp
+Burning Sphere
+Hellbat
+Lava Slime
+Voodoo Demon
+Dungeon
+Angry Bones
+Blazing Wheel
+Cursed Skull
+Dragon Skull
+(Old-gen console and 3DS versions)
+Dark Caster
+Water Sphere
+Dungeon Slime
+Spike Ball
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+Hardmode Enemies
+Common
+Enemies
+Angler Fish
+Angry Trapper
+Arapaima
+Armored Skeleton
+Armored Viking
+Bats
+Giant
+Illuminant
+Giant Flying Fox
+Black Recluse
+Blood Feeder
+Chaos Elemental
+Spectral
+(Old-gen console and 3DS versions)
+Clinger
+Corruptor
+Vile Spit
+Derpling
+Digger
+Floaty Gross
+Gastropod
+Spectral
+(Old-gen console and 3DS versions)
+Giant Fungi Bulb
+Fungi Spore
+Giant Tortoise
+Ice
+Herpling
+Hoppin' Jack
+Ice Elemental
+Ichor Sticker
+Icy Merman
+Jellyfish
+Blood Jelly
+Fungo Fish
+Green
+Jungle Creeper
+Moss Hornet
+Orca
+(Desktop, Console and Mobile versions)
+Pigron
+Pixie
+Possessed Armor
+Skeleton Archer
+Slimes
+Corrupt
+Shadow
+(Old-gen console and 3DS versions)
+Crimslime
+Illuminant
+Slimeling
+Slimer
+Toxic Sludge
+Unicorn
+Wandering Eye
+Werewolf
+Wraith
+Wolf
+Uncommon
+Enemies
+Crimson Axe
+Cursed Hammer
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Enchanted Sword
+Martian Probe
+(Desktop, Console and Mobile versions)
+Medusa
+(Desktop, Console and Mobile versions)
+Mimic
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Moth
+Rock Golem
+(Desktop, Console and Mobile versions)
+Rune Wizard
+World Feeder
+Wyvern
+Arch Wyvern
+(Old-gen console and 3DS versions)
+Desert
+Basilisk
+(Desktop, Console and Mobile versions)
+Desert Spirit
+(Desktop, Console and Mobile versions)
+Dune Splicer
+(Desktop, Console and Mobile versions)
+Ghoul
+(Desktop, Console and Mobile versions)
+Dreamer
+(Desktop, Console and Mobile versions)
+Vile
+(Desktop, Console and Mobile versions)
+Tainted
+(Desktop, Console and Mobile versions)
+Lamia
+(Desktop, Console and Mobile versions)
+Mummy
+Blood
+(Desktop, Console and Mobile versions)
+Dark
+Light
+Sand Poacher
+(Desktop, Console and Mobile versions)
+Underworld
+Lava Bat
+Red Devil
+Tortured Soul
+(Desktop, Console and Mobile versions)
+Dungeon
+Armored Bones
+Blue
+Hell
+Rusty
+Bone Lee
+Cultist Archer
+(Desktop, Console and Mobile versions)
+White
+(Desktop, Console and Mobile versions)
+Diabolist
+Dungeon Spirit
+Giant Cursed Skull
+Lunatic Devotee
+(Desktop, Console and Mobile versions)
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+Necromancer
+Paladin
+Ragged Caster
+Skeleton Commando
+Skeleton Sniper
+Tactical Skeleton
+Jungle Temple
+Flying Snake
+Lihzahrd
+Event Enemies
+Windy Day
+(Desktop, Console and Mobile versions)
+Angry Dandelion
+Windy Balloon
+Rain
+Angry Nimbus
+Flying Fish
+Ice Golem
+Raincoat Zombie
+Slimes
+Rainbow
+Umbrella
+Blood Moon
+Blood Eel
+(Desktop, Console and Mobile versions)
+Blood Zombie
+(Desktop, Console and Mobile versions)
+Clown
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+Corrupt Bunny
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Goldfish
+Vicious
+(Desktop, Console and Mobile versions)
+Corrupt Penguin
+Vicious
+(Desktop, Console and Mobile versions)
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+Blood Squid
+(Desktop, Console and Mobile versions)
+Drippler
+(Desktop, Console and Mobile versions)
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+The Bride
+(Desktop, Console and Mobile versions)
+The Groom
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+Zombie Merman
+(Desktop, Console and Mobile versions)
+Sandstorm
+(Desktop, Console and Mobile versions)
+Angry Tumbler
+Sand Elemental
+Sand Shark
+Crystal Thresher
+Bone Biter
+Flesh Reaver
+Solar Eclipse
+Butcher
+(Desktop, Console and Mobile versions)
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+Fritz
+(Desktop, Console and Mobile versions)
+Eyezor
+Frankenstein
+Mothron
+(Desktop, Console and Mobile versions)
+Baby
+(Desktop, Console and Mobile versions)
+Egg
+(Desktop, Console and Mobile versions)
+Nailhead
+(Desktop, Console and Mobile versions)
+Psycho
+(Desktop, Console and Mobile versions)
+Reaper
+Swamp Thing
+The Possessed
+(Desktop, Console and Mobile versions)
+Vampire
+Easter
+(3DS version)
+Diseaster Bunny
+Halloween
+Ghost
+Hoppin' Jack
+Raven
+Goblin Army
+Archer
+Peon
+Thief
+Warrior
+Warlock
+(Desktop, Console and Mobile versions)
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+Sorcerer
+Chaos Ball
+Frost Legion
+Mister Stabby
+Snow Balla
+Snowman Gangsta
+Old One's Army
+(Desktop, Console and Mobile versions)
+Drakin
+Etherian Goblin
+Etherian Goblin Bomber
+Etherian Javelin Thrower
+Etherian Lightning Bug
+Etherian Wyvern
+Kobold
+Kobold Glider
+Mysterious Portal
+Wither Beast
+Pirate Invasion
+Parrot
+Captain
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+Corsair
+Crossbower
+Deadeye
+Deckhand
+Martian Madness
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+Drone
+Engineer
+Gigazapper
+Gray Grunt
+Officer
+Ray Gunner
+Scutlix
+Gunner
+Tesla Turret
+Walker
+Pumpkin Moon
+Headless Horseman
+Hellhound
+Scarecrow
+Splinterling
+Poltergeist
+Frost Moon
+Elf Archer
+Elf Copter
+Flocko
+Gingerbread Man
+Krampus
+Nutcracker
+Present Mimic
+Yeti
+Zombie Elf
+Lunar Events
+(Desktop, Console and Mobile versions)
+Solar
+Corite
+Crawltipede
+Drakanian
+Drakomire
+Rider
+Solar Flare
+Selenian
+Sroller
+Solar Fragment
+Vortex
+Alien Queen
+Hornet
+Larva
+Storm Diver
+Vortexian
+Nebula
+Brain Suckler
+Evolution Beast
+Nebula Floater
+Predictor
+Stardust
+Flow Invader
+Milkyway Weaver
+Star Cell
+Stargazer
+Twinkle Popper
+Twinkle
+Removed NPCs
+Mythical Wyvern
+Bosses
+Pre-Hardmode
+King Slime
+Spiked Slime
+(Desktop, Console and Mobile versions)
+Eye of Cthulhu
+Servant of Cthulhu
+Eater of Worlds
+Vile Spit
+Brain of Cthulhu
+Creeper
+Queen Bee
+Bee
+Deerclops
+(Desktop, Console and Mobile versions)
+Skeletron
+Red Hat
+Dungeon Guardian
+Wall of Flesh
+Leech
+Hardmode
+Queen Slime
+(Desktop, Console and Mobile versions)
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+Crystal Slime
+(Desktop, Console and Mobile versions)
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+The Twins
+The Destroyer
+Probe
+Skeletron Prime
+Plantera
+Spore
+Golem
+Empress of Light
+(Desktop, Console and Mobile versions)
+Duke Fishron
+Sharkron
+Detonating Bubble
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+Ancient Vision
+(Desktop, Console and Mobile versions)
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+Ancient Light
+(Desktop, Console and Mobile versions)
+Ancient Doom
+(Desktop, Console and Mobile versions)
+Moon Lord
+(Desktop, Console and Mobile versions)
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+Ocram
+(Old-gen console and 3DS versions)
+Servant of Ocram
+(Old-gen console and 3DS versions)
+Mechdusa
+(Desktop, Console and Mobile versions)
+Event
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+Dark Mage
+(Desktop, Console and Mobile versions)
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+Ogre
+(Desktop, Console and Mobile versions)
+Betsy
+(Desktop, Console and Mobile versions)
+Martian Saucer
+(Desktop, Console and Mobile versions)
+Mourning Wood
+Pumpking
+Everscream
+Santa-NK1
+Ice Queen
+Celestial Pillars
+(Desktop, Console and Mobile versions)
+Solar
+Vortex
+Nebula
+Stardust
+Lepus
+(3DS version)
+Diseaster Bunny
+(3DS version)
+Turkor the Ungrateful
+(3DS version)
+Critters
+Terrestrial
+Buggy
+(Desktop, Console and Mobile versions)
+Bunny
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Frog
+Gold
+(Desktop, Console and Mobile versions)
+Mystic
+(Desktop, Console and Mobile versions)
+Grasshopper
+Gold
+(Desktop, Console and Mobile versions)
+Grubby
+(Desktop, Console and Mobile versions)
+Maggot
+(Desktop, Console and Mobile versions)
+Mouse
+Gold
+(Desktop, Console and Mobile versions)
+Penguin
+Rat
+(Desktop, Console and Mobile versions)
+Scorpion
+Black
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Sluggy
+(Desktop, Console and Mobile versions)
+Snail
+Glowing
+Magma
+(Desktop, Console and Mobile versions)
+Squirrel
+Red
+(Desktop, Console and Mobile versions)
+Gem
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Stinkbug
+(Desktop, Console and Mobile versions)
+Turtle
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Water Strider
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Worm
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Truffle
+Aquatic
+Dolphin
+(Desktop, Console and Mobile versions)
+Goldfish
+Gold
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pupfish
+(Desktop, Console and Mobile versions)
+Seahorse
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Sea Turtle
+(Desktop, Console and Mobile versions)
+Aerial
+Bird
+Blue Jay
+Cardinal
+Gold
+(Desktop, Console and Mobile versions)
+Cockatiels
+(Desktop, Console and Mobile versions)
+Duck
+Mallard
+Dragonflies
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Faeling
+(Desktop, Console and Mobile versions)
+Fairies
+(Desktop, Console and Mobile versions)
+Firefly
+Lavafly
+(Desktop, Console and Mobile versions)
+Lightning Bug
+Grebe
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Gold
+(Desktop, Console and Mobile versions)
+Macaws
+(Desktop, Console and Mobile versions)
+Owl
+(Desktop, Console and Mobile versions)
+Seagull
+(Desktop, Console and Mobile versions)
+Toucan
+(Desktop, Console and Mobile versions)
+Butterflies
+Gold
+(Desktop, Console and Mobile versions)
+Hell
+(Desktop, Console and Mobile versions)
+Julia
+Monarch
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+Purple Emperor
+Red Admiral
+Sulphur
+Tree Nymph
+Ulysses
+Zebra Swallowtail
+Friendly NPCs
+Pre-Hardmode
+Guide
+Merchant
+Nurse
+Demolitionist
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+Angler
+Zoologist
+Dryad
+Painter
+Golfer
+(Desktop, Console and Mobile versions)
+Arms Dealer
+Tavernkeep
+(Desktop, Console and Mobile versions)
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Goblin Tinkerer
+Witch Doctor
+Clothier
+Mechanic
+Party Girl
+Hardmode
+Wizard
+Tax Collector
+(Desktop, Console and Mobile versions)
+Truffle
+Pirate
+Steampunker
+Cyborg
+Santa Claus
+Princess
+(Desktop, Console and Mobile versions)
+Town pets
+(Desktop, Console and Mobile versions)
+Bunny
+Cat
+Dog
+Slime
+Nerdy
+Cool
+Elder
+Clumsy
+Diva
+Surly
+Mystic
+Squire
+Other NPCs
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+Old Man
+Friendly NPCs
+waiting for rescue
+Sleeping Angler
+Bound Goblin
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Bound Mechanic
+Unconscious Man
+(Desktop, Console and Mobile versions)
+Golfer Rescue
+(Desktop, Console and Mobile versions)
+Bound Wizard
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+Old One's Army
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+Removed NPCs
+Mc MoneyPants
+View or edit this template
+Status Effects:
+Buffs
+Debuffs
+Buffs
+Regeneration
+Cozy Fire
+Heart Lamp
+Hearty Meal
+(Desktop, Console and Mobile versions)
+Honey
+Life Drain
+(Desktop, Console and Mobile versions)
+Life Nebula
+(Desktop, Console and Mobile versions)
+Mana Nebula
+(Desktop, Console and Mobile versions)
+Mana Regeneration
+Rapid Healing
+Regeneration
+Star in a Bottle
+Attack
+A Nice Buff
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Ammo Reservation
+Archery
+Ballista Panic!
+(Desktop, Console and Mobile versions)
+Banner
+Battle
+Beetle Might
+Bewitched
+(Desktop, Console and Mobile versions)
+Clairvoyance
+Damage Nebula
+(Desktop, Console and Mobile versions)
+Durendal's Blessing
+(Desktop, Console and Mobile versions)
+Harvest Time
+(Desktop, Console and Mobile versions)
+Jungle's Fury
+(Desktop, Console and Mobile versions)
+Leaf Crystal
+Magic Power
+Rage
+Sharpened
+(Desktop, Console and Mobile versions)
+Solar Blaze
+(Desktop, Console and Mobile versions)
+Strategist
+(Desktop, Console and Mobile versions)
+Striking Moment
+(Desktop, Console and Mobile versions)
+Summoning
+Thorns
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Werewolf
+Defense
+Beetle Endurance
+Calm
+Drunk
+Endurance
+Happy!
+(Desktop, Console and Mobile versions)
+Heartreach
+Holy Protection
+(Desktop, Console and Mobile versions)
+Ice Barrier
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Paladin's Shield
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Dodge
+(Old-gen console and 3DS versions)
+Stardust Guardian
+(Desktop, Console and Mobile versions)
+The Bast Defense
+(Desktop, Console and Mobile versions)
+Titanium Barrier
+(Desktop, Console and Mobile versions)
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Exploration
+and Movement
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Featherfall
+Flipper
+Gills
+Gravitation
+Hunter
+Merfolk
+Night Owl
+Obsidian Skin
+Panic!
+Shine
+Spelunker
+Swiftness
+Water Walking
+Flasks
+Confetti
+Cursed Flames
+Fire
+Gold
+Ichor
+Nanites
+Poison
+Venom
+Summoning
+Pets
+Alien Skater
+(Desktop, Console and Mobile versions)
+Baby Dinosaur
+Baby Eater
+Baby Grinch
+Baby Hornet
+Baby Imp
+(Desktop, Console and Mobile versions)
+Baby Ogre
+(Desktop, Console and Mobile versions)
+Baby Penguin
+Baby Red Panda
+(Desktop, Console and Mobile versions)
+Baby Skeletron Head
+Baby Snowman
+Baby Truffle
+Baby Werewolf
+(Desktop, Console and Mobile versions)
+Bernie
+(Desktop, Console and Mobile versions)
+Black Cat
+Caveling Gardener
+(Desktop, Console and Mobile versions)
+Cenaxe
+(Desktop, Console and Mobile versions)
+Chester
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Destroyer-Lite
+(Desktop, Console and Mobile versions)
+Dynamite Kitten
+(Desktop, Console and Mobile versions)
+Eater of Worms
+(Desktop, Console and Mobile versions)
+Estee
+(Desktop, Console and Mobile versions)
+Everscream Sapling
+(Desktop, Console and Mobile versions)
+Eyeball Spring
+Faun
+Fennec Fox
+(Desktop, Console and Mobile versions)
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Glittery Butterfly
+(Desktop, Console and Mobile versions)
+Glommer
+(Desktop, Console and Mobile versions)
+Hoardagron
+(Desktop, Console and Mobile versions)
+Honey Bee
+(Desktop, Console and Mobile versions)
+Ice Queen
+Itsy Betsy
+(Desktop, Console and Mobile versions)
+Junimo
+(Desktop, Console and Mobile versions)
+Lil' Harpy
+(Desktop, Console and Mobile versions)
+Mini Prime
+(Desktop, Console and Mobile versions)
+Moonling
+(Desktop, Console and Mobile versions)
+Pet Bunny
+(Desktop and Mobile versions)
+Pet Lizard
+Pet Parrot
+Pet Sapling
+Pet Spider
+Pet Turtle
+Phantasmal Dragon
+(Desktop, Console and Mobile versions)
+Pig
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Plantero
+(Desktop, Console and Mobile versions)
+Propeller Gato
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Puppy
+(Desktop, Console, Old-gen console and Mobile versions)
+Rez and Spaz
+(Desktop, Console and Mobile versions)
+Shadow Mimic
+Shark Pup
+(Desktop, Console and Mobile versions)
+Skeletron Jr.
+(Desktop, Console and Mobile versions)
+Slime Prince
+(Desktop, Console and Mobile versions)
+Slime Princess
+(Desktop, Console and Mobile versions)
+Slime Royals
+(Desktop, Console and Mobile versions)
+Spider Brain
+(Desktop, Console and Mobile versions)
+Spiffo
+(Desktop, Console and Mobile versions)
+Squashling
+Suspicious Eye
+(Desktop, Console and Mobile versions)
+Swarm Biter
+(Desktop, Console and Mobile versions)
+Tiki Spirit
+Tiny Deerclops
+(Desktop, Console and Mobile versions)
+Tiny Fishron
+(Desktop, Console and Mobile versions)
+Volt Bunny
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+(Old-gen console and 3DS versions)
+Pets
+Pet Bat
+Pet Cupid
+Pet Elfa
+Pet Guinea Pig
+Pet Old Lady
+Pet Slime
+Pet Tiphia
+Pet Turkey
+Pet Werewolf
+Pet Worm
+Pet Zombie
+Light Pets
+Crimson Heart
+Fairy
+(Desktop, Console and Mobile versions)
+Fairy Princess
+(Desktop, Console and Mobile versions)
+Flickerwick
+(Desktop, Console and Mobile versions)
+Jack 'O Lantern
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Shadow Orb
+Suspicious Looking Eye
+Toy Golem
+(Desktop, Console and Mobile versions)
+Wisp
+Mounts
+Basilisk
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console, Old-gen console and Mobile versions)
+Blessing of the Moon
+(Desktop, Console and Mobile versions)
+Book
+(Desktop, Console and Mobile versions)
+Bunny
+(Desktop, Console, Old-gen console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cute Fishron
+(Desktop, Console and Mobile versions)
+Curse of the Bat
+(Desktop, Console and Mobile versions)
+Dark Horse
+(Desktop, Console and Mobile versions)
+Drill
+(Desktop, Console and Mobile versions)
+Flamingo
+(Desktop, Console and Mobile versions)
+Form of the Fae
+(Desktop, Console and Mobile versions)
+Goat
+(Desktop, Console and Mobile versions)
+Golf Cart
+(Desktop, Console and Mobile versions)
+Instinct of the Raptor
+(Desktop, Console and Mobile versions)
+Lava Shark
+(Desktop, Console and Mobile versions)
+Majestic Horse
+(Desktop, Console and Mobile versions)
+Minecart
+Nature of the Rat
+(Desktop, Console and Mobile versions)
+Painted Horse
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Ship
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Roller Skates
+(Desktop, Console and Mobile versions)
+Rudolph
+Tree
+(Desktop, Console and Mobile versions)
+Santank
+(Desktop, Console and Mobile versions)
+Scutlix
+(Desktop, Console and Mobile versions)
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Turtle
+(Desktop, Console, Old-gen console and Mobile versions)
+UFO
+(Desktop, Console and Mobile versions)
+Unicorn
+(Desktop, Console and Mobile versions)
+Winged Slime
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minions
+Baby Finch
+(Desktop, Console and Mobile versions)
+Baby Slime
+Cattiva
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Desert Tiger
+(Desktop, Console and Mobile versions)
+Enchanted Daggers
+(Desktop, Console and Mobile versions)
+Flinx
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet
+Imp
+Pirate
+Pygmies
+Ravens
+Sanguine Bat
+(Desktop, Console and Mobile versions)
+Sharknado
+Spider
+Stardust Cell
+(Desktop, Console and Mobile versions)
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Twins
+UFO
+(Desktop, Console and Mobile versions)
+Vampire Frog
+(Desktop, Console and Mobile versions)
+Other
+Well Fed
+Plenty Satisfied
+(Desktop, Console and Mobile versions)
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
+Alchemic Enhancement
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Crate
+Dryad's Blessing
+(Desktop, Console and Mobile versions)
+Fishing
+Lucky
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Sonar
+Sugar Rush
+(Desktop, Console and Mobile versions)
+Torch Blessing
+(Desktop, Console and Mobile versions)
+Debuffs
+Damaging
+Acid Venom
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Burning
+Cursed Inferno
+Daybroken
+(Desktop, Console and Mobile versions)
+Dryad's Bane
+(Desktop, Console and Mobile versions)
+Electrified
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostburn
+Hellfire
+(Desktop, Console and Mobile versions)
+Hemorrhage
+(Desktop, Console and Mobile versions)
+On Fire!
+Penetrated
+(Desktop, Console and Mobile versions)
+Poisoned
+Shadowflame
+(Desktop, Console and Mobile versions)
+Suffocation
+Combat
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Bleeding
+Broken Armor
+Cerebral Mindtrick
+(Desktop, Console and Mobile versions)
+Ichor
+Mana Sickness
+(Desktop, Console, Old-gen console and Mobile versions)
+Oiled
+(Desktop, Console and Mobile versions)
+Tipsy
+Water Candle
+Weak
+Withered Armor
+(Desktop, Console and Mobile versions)
+Withered Weapon
+(Desktop, Console and Mobile versions)
+Movement
+Chilled
+Confused
+Distorted
+(Desktop, Console and Mobile versions)
+Frozen
+Mighty Wind
+(Desktop, Console and Mobile versions)
+Oozed
+(Desktop, Console and Mobile versions)
+Shimmering
+(Desktop, Console and Mobile versions)
+Slow
+Stoned
+(Desktop, Console and Mobile versions)
+Webbed
+(Desktop, Console and Mobile versions)
+Abilities
+Blackout
+Chaos State
+Creative Shock
+(Desktop, Console and Mobile versions)
+Cursed
+Darkness
+Obstructed
+(Desktop, Console and Mobile versions)
+Potion Sickness
+Silenced
+Visual
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Stinky
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Feral Bite
+(Desktop, Console and Mobile versions)
+Midas
+Moon Bite
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Horrified
+The Tongue
+Cannot be
+Inflicted
+Dazed
+(Desktop, Console and Mobile versions)
+es-formal:Muro carnoso

@@ -1,0 +1,2980 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:NPC IDs
+.
+Main article:
+Data IDs
+This page contains a sortable list of
+NPC IDs
+that are used internally in
+Terraria
+'s
+game code to reference
+enemies
+,
+critters
+, and friendly town NPCs (otherwise just referred to as "
+NPCs
+"). This information can be useful for research purposes, or in the development of third-party software, like
+mods
+and
+map viewers
+.
+The NPC IDs 76, 146, and 547 are unused. The ID 408 is used for the Flow Invader's minion/projectile:
+.
+Contents
+1
+ID list
+2
+History
+ID list
+[
+edit
+]
+ID
+Name
+Image
+Internal name
+-65
+Hornet
+(Big Stingy Hornet)
+BigHornetStingy
+-64
+Hornet
+(Little Stingy Hornet)
+LittleHornetStingy
+-63
+Hornet
+(Big Spikey Hornet)
+BigHornetSpikey
+-62
+Hornet
+(Little Spikey Hornet)
+LittleHornetSpikey
+-61
+Hornet
+(Big Leafy Hornet)
+BigHornetLeafy
+-60
+Hornet
+(Little Leafy Hornet)
+LittleHornetLeafy
+-59
+Hornet
+(Big Honey Hornet)
+BigHornetHoney
+-58
+Hornet
+(Little Honey Hornet)
+LittleHornetHoney
+-57
+Hornet
+(Big Fatty Hornet)
+BigHornetFatty
+-56
+Hornet
+(Little Fatty Hornet)
+LittleHornetFatty
+-55
+Zombie
+(Big Raincoat Zombie)
+BigRainZombie
+-54
+Zombie
+(Small Raincoat Zombie)
+SmallRainZombie
+-53
+Skeleton
+(Big Pantless Skeleton)
+BigPantlessSkeleton
+-52
+Skeleton
+(Small Pantless Skeleton)
+SmallPantlessSkeleton
+-51
+Skeleton
+(Big Misassembled Skeleton)
+BigMisassembledSkeleton
+-50
+Skeleton
+(Small Misassembled Skeleton)
+SmallMisassembledSkeleton
+-49
+Skeleton
+(Big Headache Skeleton)
+BigHeadacheSkeleton
+-48
+Skeleton
+(Small Headache Skeleton)
+SmallHeadacheSkeleton
+-47
+Skeleton
+(Big Skeleton)
+BigSkeleton
+-46
+Skeleton
+(Small Skeleton)
+SmallSkeleton
+-45
+Zombie
+(Big Female Zombie)
+BigFemaleZombie
+-44
+Zombie
+(Small Female Zombie)
+SmallFemaleZombie
+-43
+Demon Eye
+(Demon Eye)
+(Variant 2)
+DemonEye2
+-42
+Demon Eye
+(Purple Eye)
+(Variant 2)
+PurpleEye2
+-41
+Demon Eye
+(Green Eye)
+(Variant 2)
+GreenEye2
+-40
+Demon Eye
+(Dilated Eye)
+(Variant 2)
+DialatedEye2
+-39
+Demon Eye
+(Sleepy Eye)
+(Variant 2)
+SleepyEye2
+-38
+Demon Eye
+(Cataract Eye)
+(Variant 2)
+CataractEye2
+-37
+Zombie
+(Big Twiggy Zombie)
+BigTwiggyZombie
+-36
+Zombie
+(Small Twiggy Zombie)
+SmallTwiggyZombie
+-35
+Zombie
+(Big Swamp Zombie)
+BigSwampZombie
+-34
+Zombie
+(Small Swamp Zombie)
+SmallSwampZombie
+-33
+Zombie
+(Big Slimed Zombie)
+BigSlimedZombie
+-32
+Zombie
+(Small Slimed Zombie)
+SmallSlimedZombie
+-31
+Zombie
+(Big Pincushion Zombie)
+BigPincushionZombie
+-30
+Zombie
+(Small Pincushion Zombie)
+SmallPincushionZombie
+-29
+Zombie
+(Big Bald Zombie)
+BigBaldZombie
+-28
+Zombie
+(Small Bald Zombie)
+SmallBaldZombie
+-27
+Zombie
+(Big Zombie)
+BigZombie
+-26
+Zombie
+(Small Zombie)
+SmallZombie
+-25
+Crimslime
+(Big Crimslime)
+BigCrimslime
+-24
+Crimslime
+(Little Crimslime)
+LittleCrimslime
+-23
+Crimera
+(Big Crimera)
+BigCrimera
+-22
+Crimera
+(Little Crimera)
+LittleCrimera
+-21
+Moss Hornet
+(Giant Moss Hornet)
+GiantMossHornet
+-20
+Moss Hornet
+(Big Moss Hornet)
+BigMossHornet
+-19
+Moss Hornet
+(Little Moss Hornet)
+LittleMossHornet
+-18
+Moss Hornet
+(Tiny Moss Hornet)
+TinyMossHornet
+-17
+Hornet
+(Big Stinger)
+BigStinger
+-16
+Hornet
+(Little Stinger)
+LittleStinger
+-15
+Armored Skeleton
+(Heavy Skeleton)
+HeavySkeleton
+-14
+Angry Bones
+(Big Boned)
+BigBoned
+-13
+Angry Bones
+(Short Bones)
+ShortBones
+-12
+Eater of Souls
+(Big Eater)
+BigEater
+-11
+Eater of Souls
+(Little Eater)
+LittleEater
+-10
+Jungle Slime
+JungleSlime
+-9
+Yellow Slime
+YellowSlime
+-8
+Red Slime
+RedSlime
+-7
+Purple Slime
+PurpleSlime
+-6
+Black Slime
+BlackSlime
+-5
+Baby Slime
+BabySlime
+-4
+Pinky
+Pinky
+-3
+Green Slime
+GreenSlime
+-2
+Slimer
+(Without Wings)
+Slimer2
+-1
+Slimeling
+Slimeling
+1
+Blue Slime
+BlueSlime
+2
+Demon Eye
+DemonEye
+3
+Zombie
+Zombie
+4
+Eye of Cthulhu
+EyeofCthulhu
+5
+Servant of Cthulhu
+ServantofCthulhu
+6
+Eater of Souls
+EaterofSouls
+7
+Devourer
+(Devourer Head)
+DevourerHead
+8
+Devourer
+(Devourer Body)
+DevourerBody
+9
+Devourer
+(Devourer Tail)
+DevourerTail
+10
+Giant Worm
+(Giant Worm Head)
+GiantWormHead
+11
+Giant Worm
+(Giant Worm Body)
+GiantWormBody
+12
+Giant Worm
+(Giant Worm Tail)
+GiantWormTail
+13
+Eater of Worlds
+(Eater of Worlds Head)
+EaterofWorldsHead
+14
+Eater of Worlds
+(Eater of Worlds Body)
+EaterofWorldsBody
+15
+Eater of Worlds
+(Eater of Worlds Tail)
+EaterofWorldsTail
+16
+Mother Slime
+MotherSlime
+17
+Merchant
+Merchant
+18
+Nurse
+Nurse
+19
+Arms Dealer
+ArmsDealer
+20
+Dryad
+Dryad
+21
+Skeleton
+Skeleton
+22
+Guide
+Guide
+23
+Meteor Head
+MeteorHead
+24
+Fire Imp
+FireImp
+25
+Burning Sphere
+BurningSphere
+26
+Goblin Peon
+GoblinPeon
+27
+Goblin Thief
+GoblinThief
+28
+Goblin Warrior
+GoblinWarrior
+29
+Goblin Sorcerer
+GoblinSorcerer
+30
+Chaos Ball
+ChaosBall
+31
+Angry Bones
+AngryBones
+32
+Dark Caster
+DarkCaster
+33
+Water Sphere
+WaterSphere
+34
+Cursed Skull
+CursedSkull
+35
+Skeletron
+(Skeletron Head)
+SkeletronHead
+36
+Skeletron
+(Skeletron Hand)
+SkeletronHand
+37
+Old Man
+OldMan
+38
+Demolitionist
+Demolitionist
+39
+Bone Serpent
+(Bone Serpent Head)
+BoneSerpentHead
+40
+Bone Serpent
+(Bone Serpent Body)
+BoneSerpentBody
+41
+Bone Serpent
+(Bone Serpent Tail)
+BoneSerpentTail
+42
+Hornet
+Hornet
+43
+Man Eater
+ManEater
+44
+Undead Miner
+UndeadMiner
+45
+Tim
+Tim
+46
+Bunny
+Bunny
+47
+Corrupt Bunny
+CorruptBunny
+48
+Harpy
+Harpy
+49
+Cave Bat
+CaveBat
+50
+King Slime
+KingSlime
+51
+Jungle Bat
+JungleBat
+52
+Doctor Bones
+DoctorBones
+53
+The Groom
+TheGroom
+54
+Clothier
+Clothier
+55
+Goldfish
+Goldfish
+56
+Snatcher
+Snatcher
+57
+Corrupt Goldfish
+CorruptGoldfish
+58
+Piranha
+Piranha
+59
+Lava Slime
+LavaSlime
+60
+Hellbat
+Hellbat
+61
+Vulture
+Vulture
+62
+Demon
+Demon
+63
+Blue Jellyfish
+BlueJellyfish
+64
+Pink Jellyfish
+PinkJellyfish
+65
+Shark
+Shark
+66
+Voodoo Demon
+VoodooDemon
+67
+Crab
+Crab
+68
+Dungeon Guardian
+DungeonGuardian
+69
+Antlion
+Antlion
+70
+Spike Ball
+SpikeBall
+71
+Dungeon Slime
+DungeonSlime
+72
+Blazing Wheel
+BlazingWheel
+73
+Goblin Scout
+GoblinScout
+74
+Bird
+Bird
+75
+Pixie
+Pixie
+77
+Armored Skeleton
+ArmoredSkeleton
+78
+Mummy
+Mummy
+79
+Dark Mummy
+DarkMummy
+80
+Light Mummy
+LightMummy
+81
+Corrupt Slime
+CorruptSlime
+82
+Wraith
+Wraith
+83
+Cursed Hammer
+CursedHammer
+84
+Enchanted Sword
+EnchantedSword
+85
+Mimic
+Mimic
+86
+Unicorn
+Unicorn
+87
+Wyvern
+(Wyvern Head)
+WyvernHead
+88
+Wyvern
+(Wyvern Legs)
+WyvernLegs
+89
+Wyvern
+(Wyvern Body)
+WyvernBody
+90
+Wyvern
+(Wyvern Body 2)
+WyvernBody2
+91
+Wyvern
+(Wyvern Body 3)
+WyvernBody3
+92
+Wyvern
+(Wyvern Tail)
+WyvernTail
+93
+Giant Bat
+GiantBat
+94
+Corruptor
+Corruptor
+95
+Digger
+(Digger Head)
+DiggerHead
+96
+Digger
+(Digger Body)
+DiggerBody
+97
+Digger
+(Digger Tail)
+DiggerTail
+98
+World Feeder
+(World Feeder Head)
+SeekerHead
+99
+World Feeder
+(World Feeder Body)
+SeekerBody
+100
+World Feeder
+(World Feeder Tail)
+SeekerTail
+101
+Clinger
+Clinger
+102
+Angler Fish
+AnglerFish
+103
+Green Jellyfish
+GreenJellyfish
+104
+Werewolf
+Werewolf
+105
+Bound Goblin
+BoundGoblin
+106
+Bound Wizard
+BoundWizard
+107
+Goblin Tinkerer
+GoblinTinkerer
+108
+Wizard
+Wizard
+109
+Clown
+Clown
+110
+Skeleton Archer
+SkeletonArcher
+111
+Goblin Archer
+GoblinArcher
+112
+Vile Spit
+VileSpit
+113
+Wall of Flesh
+(Wall of Flesh Mouth)
+WallofFlesh
+114
+Wall of Flesh
+(Wall of Flesh Eye)
+WallofFleshEye
+115
+The Hungry
+TheHungry
+116
+The Hungry
+(The Hungry II)
+TheHungryII
+117
+Leech
+(Leech Head)
+LeechHead
+118
+Leech
+(Leech Body)
+LeechBody
+119
+Leech
+(Leech Tail)
+LeechTail
+120
+Chaos Elemental
+ChaosElemental
+121
+Slimer
+Slimer
+122
+Gastropod
+Gastropod
+123
+Bound Mechanic
+BoundMechanic
+124
+Mechanic
+Mechanic
+125
+Retinazer
+Retinazer
+126
+Spazmatism
+Spazmatism
+127
+Skeletron Prime
+SkeletronPrime
+128
+Prime Cannon
+PrimeCannon
+129
+Prime Saw
+PrimeSaw
+130
+Prime Vice
+PrimeVice
+131
+Prime Laser
+PrimeLaser
+132
+Zombie
+(Bald Zombie)
+BaldZombie
+133
+Wandering Eye
+WanderingEye
+134
+The Destroyer
+(The Destroyer Head)
+TheDestroyer
+135
+The Destroyer
+(The Destroyer Body)
+TheDestroyerBody
+136
+The Destroyer
+(The Destroyer Tail)
+TheDestroyerTail
+137
+Illuminant Bat
+IlluminantBat
+138
+Illuminant Slime
+IlluminantSlime
+139
+Probe
+Probe
+140
+Possessed Armor
+PossessedArmor
+141
+Toxic Sludge
+ToxicSludge
+142
+Santa Claus
+SantaClaus
+143
+Snowman Gangsta
+SnowmanGangsta
+144
+Mister Stabby
+MisterStabby
+145
+Snow Balla
+SnowBalla
+147
+Ice Slime
+IceSlime
+148
+Penguin
+Penguin
+149
+Penguin
+(Black Variant)
+PenguinBlack
+150
+Ice Bat
+IceBat
+151
+Lava Bat
+Lavabat
+152
+Giant Flying Fox
+GiantFlyingFox
+153
+Giant Tortoise
+GiantTortoise
+154
+Ice Tortoise
+IceTortoise
+155
+Wolf
+Wolf
+156
+Red Devil
+RedDevil
+157
+Arapaima
+Arapaima
+158
+Vampire
+(Vampire Bat)
+VampireBat
+159
+Vampire
+Vampire
+160
+Truffle
+Truffle
+161
+Frozen Zombie
+ZombieEskimo
+162
+Frankenstein
+Frankenstein
+163
+Black Recluse
+BlackRecluse
+164
+Wall Creeper
+WallCreeper
+165
+Wall Creeper
+(On Wall)
+WallCreeperWall
+166
+Swamp Thing
+SwampThing
+167
+Undead Viking
+UndeadViking
+168
+Corrupt Penguin
+CorruptPenguin
+169
+Ice Elemental
+IceElemental
+170
+Pigron
+(Corruption Pigron)
+PigronCorruption
+171
+Pigron
+(Hallow Pigron)
+PigronHallow
+172
+Rune Wizard
+RuneWizard
+173
+Crimera
+Crimera
+174
+Herpling
+Herpling
+175
+Angry Trapper
+AngryTrapper
+176
+Moss Hornet
+MossHornet
+177
+Derpling
+Derpling
+178
+Steampunker
+Steampunker
+179
+Crimson Axe
+CrimsonAxe
+180
+Pigron
+(Crimson Pigron)
+PigronCrimson
+181
+Face Monster
+FaceMonster
+182
+Floaty Gross
+FloatyGross
+183
+Crimslime
+Crimslime
+184
+Spiked Ice Slime
+SpikedIceSlime
+185
+Snow Flinx
+SnowFlinx
+186
+Zombie
+(Pincushion Zombie)
+PincushionZombie
+187
+Zombie
+(Slimed Zombie)
+SlimedZombie
+188
+Zombie
+(Swamp Zombie)
+SwampZombie
+189
+Zombie
+(Twiggy Zombie)
+TwiggyZombie
+190
+Demon Eye
+(Cataract Eye)
+CataractEye
+191
+Demon Eye
+(Sleepy Eye)
+SleepyEye
+192
+Demon Eye
+(Dilated Eye)
+DialatedEye
+193
+Demon Eye
+(Green Eye)
+GreenEye
+194
+Demon Eye
+(Purple Eye)
+PurpleEye
+195
+Lost Girl
+LostGirl
+196
+Nymph
+Nymph
+197
+Armored Viking
+ArmoredViking
+198
+Lihzahrd
+Lihzahrd
+199
+Lihzahrd
+(Crawler Form)
+LihzahrdCrawler
+200
+Zombie
+(Female Zombie)
+FemaleZombie
+201
+Skeleton
+(Headache Skeleton)
+HeadacheSkeleton
+202
+Skeleton
+(Misassembled Skeleton)
+MisassembledSkeleton
+203
+Skeleton
+(Pantless Skeleton)
+PantlessSkeleton
+204
+Spiked Jungle Slime
+SpikedJungleSlime
+205
+Moth
+Moth
+206
+Icy Merman
+IcyMerman
+207
+Dye Trader
+(Desktop, Console, Old-gen console and Mobile versions)
+DyeTrader
+208
+Party Girl
+PartyGirl
+209
+Cyborg
+Cyborg
+210
+Bee
+Bee
+211
+Bee
+(Small Bee)
+BeeSmall
+212
+Pirate Deckhand
+PirateDeckhand
+213
+Pirate Corsair
+PirateCorsair
+214
+Pirate Deadeye
+PirateDeadeye
+215
+Pirate Crossbower
+PirateCrossbower
+216
+Pirate Captain
+PirateCaptain
+217
+Cochineal Beetle
+CochinealBeetle
+218
+Cyan Beetle
+CyanBeetle
+219
+Lac Beetle
+LacBeetle
+220
+Sea Snail
+SeaSnail
+221
+Squid
+Squid
+222
+Queen Bee
+QueenBee
+223
+Raincoat Zombie
+ZombieRaincoat
+224
+Flying Fish
+FlyingFish
+225
+Umbrella Slime
+UmbrellaSlime
+226
+Flying Snake
+FlyingSnake
+227
+Painter
+Painter
+228
+Witch Doctor
+WitchDoctor
+229
+Pirate
+Pirate
+230
+Goldfish
+(Goldfish Walker)
+GoldfishWalker
+231
+Hornet
+(Fatty Hornet)
+HornetFatty
+232
+Hornet
+(Honey Hornet)
+HornetHoney
+233
+Hornet
+(Leafy Hornet)
+HornetLeafy
+234
+Hornet
+(Spikey Hornet)
+HornetSpikey
+235
+Hornet
+(Stingy Hornet)
+HornetStingy
+236
+Jungle Creeper
+JungleCreeper
+237
+Jungle Creeper
+(On Wall)
+JungleCreeperWall
+238
+Black Recluse
+(On Wall)
+BlackRecluseWall
+239
+Blood Crawler
+BloodCrawler
+240
+Blood Crawler
+(On Wall)
+BloodCrawlerWall
+241
+Blood Feeder
+BloodFeeder
+242
+Blood Jelly
+BloodJelly
+243
+Ice Golem
+IceGolem
+244
+Rainbow Slime
+RainbowSlime
+245
+Golem
+(Golem Body)
+Golem
+246
+Golem Head
+GolemHead
+247
+Golem Fist
+(Left Golem Fist)
+GolemFistLeft
+248
+Golem Fist
+(Right Golem Fist)
+GolemFistRight
+249
+Golem Head
+(Free Golem Head)
+GolemHeadFree
+250
+Angry Nimbus
+AngryNimbus
+251
+Eyezor
+Eyezor
+252
+Parrot
+Parrot
+253
+Reaper
+Reaper
+254
+Spore Zombie
+(Mushroom Zombie)
+ZombieMushroom
+255
+Spore Zombie
+(Hat Mushroom Zombie)
+ZombieMushroomHat
+256
+Fungo Fish
+FungoFish
+257
+Anomura Fungus
+AnomuraFungus
+258
+Mushi Ladybug
+MushiLadybug
+259
+Fungi Bulb
+FungiBulb
+260
+Giant Fungi Bulb
+GiantFungiBulb
+261
+Fungi Spore
+FungiSpore
+262
+Plantera
+Plantera
+263
+Plantera's Hook
+PlanterasHook
+264
+Plantera's Tentacle
+PlanterasTentacle
+265
+Spore
+Spore
+266
+Brain of Cthulhu
+BrainofCthulhu
+267
+Creeper
+Creeper
+268
+Ichor Sticker
+IchorSticker
+269
+Rusty Armored Bones
+(Axe Rusty Armored Bones)
+RustyArmoredBonesAxe
+270
+Rusty Armored Bones
+(Flail Rusty Armored Bones)
+RustyArmoredBonesFlail
+271
+Rusty Armored Bones
+(Sword Rusty Armored Bones)
+RustyArmoredBonesSword
+272
+Rusty Armored Bones
+(Sword No Armor Rusty Armored Bones)
+RustyArmoredBonesSwordNoArmor
+273
+Blue Armored Bones
+BlueArmoredBones
+274
+Blue Armored Bones
+(Mace Blue Armored Bones)
+BlueArmoredBonesMace
+275
+Blue Armored Bones
+(No Pants Blue Armored Bones)
+BlueArmoredBonesNoPants
+276
+Blue Armored Bones
+(Sword Blue Armored Bones)
+BlueArmoredBonesSword
+277
+Hell Armored Bones
+HellArmoredBones
+278
+Hell Armored Bones
+(Spike Shield Hell Armored Bones)
+HellArmoredBonesSpikeShield
+279
+Hell Armored Bones
+(Mace Hell Armored Bones)
+HellArmoredBonesMace
+280
+Hell Armored Bones
+(Sword Hell Armored Bones)
+HellArmoredBonesSword
+281
+Ragged Caster
+RaggedCaster
+282
+Ragged Caster
+(Open Coat Ragged Caster)
+RaggedCasterOpenCoat
+283
+Necromancer
+Necromancer
+284
+Necromancer
+(Armored Necromancer)
+NecromancerArmored
+285
+Diabolist
+(Red Diabolist)
+DiabolistRed
+286
+Diabolist
+(White Diabolist)
+DiabolistWhite
+287
+Bone Lee
+BoneLee
+288
+Dungeon Spirit
+DungeonSpirit
+289
+Giant Cursed Skull
+GiantCursedSkull
+290
+Paladin
+Paladin
+291
+Skeleton Sniper
+SkeletonSniper
+292
+Tactical Skeleton
+TacticalSkeleton
+293
+Skeleton Commando
+SkeletonCommando
+294
+Angry Bones
+(Big Angry Bones)
+AngryBonesBig
+295
+Angry Bones
+(Big Muscle Angry Bones)
+AngryBonesBigMuscle
+296
+Angry Bones
+(Big Helmet Angry Bones)
+AngryBonesBigHelmet
+297
+Blue Jay
+BirdBlue
+298
+Cardinal
+BirdRed
+299
+Squirrel
+Squirrel
+300
+Mouse
+Mouse
+301
+Raven
+Raven
+302
+Slime
+(Bunny Slime)
+SlimeMasked
+303
+Bunny
+(Slimed Bunny)
+BunnySlimed
+304
+Hoppin' Jack
+HoppinJack
+305
+Scarecrow
+Scarecrow1
+306
+Scarecrow
+(Variant 2)
+Scarecrow2
+307
+Scarecrow
+(Variant 3)
+Scarecrow3
+308
+Scarecrow
+(Variant 4)
+Scarecrow4
+309
+Scarecrow
+(Variant 5)
+Scarecrow5
+310
+Scarecrow
+(Variant 6)
+Scarecrow6
+311
+Scarecrow
+(Variant 7)
+Scarecrow7
+312
+Scarecrow
+(Variant 8)
+Scarecrow8
+313
+Scarecrow
+(Variant 9)
+Scarecrow9
+314
+Scarecrow
+(Variant 10)
+Scarecrow10
+315
+Headless Horseman
+HeadlessHorseman
+316
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Ghost
+317
+Demon Eye
+(Owl Demon Eye)
+(
+Halloween
+Variant 1)
+DemonEyeOwl
+318
+Demon Eye
+(Spaceship Demon Eye)
+(
+Halloween
+Variant 2)
+DemonEyeSpaceship
+319
+Zombie
+(Doctor Zombie)
+(
+Halloween
+Variant 1)
+ZombieDoctor
+320
+Zombie
+(Superman Zombie)
+(
+Halloween
+Variant 2)
+ZombieSuperman
+321
+Zombie
+(Pixie Zombie)
+(
+Halloween
+Variant 3)
+ZombiePixie
+322
+Skeleton
+(Top Hat Skeleton)
+(
+Halloween
+Variant 1)
+SkeletonTopHat
+323
+Skeleton
+(Astronaut Skeleton)
+(
+Halloween
+Variant 2)
+SkeletonAstonaut
+324
+Skeleton
+(Alien Skeleton)
+(
+Halloween
+Variant 3)
+SkeletonAlien
+325
+Mourning Wood
+MourningWood
+326
+Splinterling
+Splinterling
+327
+Pumpking
+Pumpking
+328
+Pumpking
+(Pumpking Blade)
+PumpkingBlade
+329
+Hellhound
+Hellhound
+330
+Poltergeist
+Poltergeist
+331
+Zombie
+(Xmas Zombie)
+(
+Christmas
+Variant 1)
+ZombieXmas
+332
+Zombie
+(Sweater Zombie)
+(
+Christmas
+Variant 2)
+ZombieSweater
+333
+Slime
+(White Present Slime)
+SlimeRibbonWhite
+334
+Slime
+(Yellow Present Slime)
+SlimeRibbonYellow
+335
+Slime
+(Green Present Slime)
+SlimeRibbonGreen
+336
+Slime
+(Red Present Slime)
+SlimeRibbonRed
+337
+Bunny
+(Xmas Bunny)
+BunnyXmas
+338
+Zombie Elf
+ZombieElf
+339
+Zombie Elf
+(Beard Zombie Elf)
+ZombieElfBeard
+340
+Zombie Elf
+(Girl Zombie Elf)
+ZombieElfGirl
+341
+Present Mimic
+PresentMimic
+342
+Gingerbread Man
+GingerbreadMan
+343
+Yeti
+Yeti
+344
+Everscream
+Everscream
+345
+Ice Queen
+IceQueen
+346
+Santa-NK1
+SantaNK1
+347
+Elf Copter
+ElfCopter
+348
+Nutcracker
+Nutcracker
+349
+Nutcracker
+(Spinning Nutcracker)
+NutcrackerSpinning
+350
+Elf Archer
+ElfArcher
+351
+Krampus
+Krampus
+352
+Flocko
+Flocko
+353
+Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+Stylist
+354
+Webbed Stylist
+(Desktop, Console, Old-gen console and Mobile versions)
+WebbedStylist
+355
+Firefly
+Firefly
+356
+Butterfly
+Butterfly
+357
+Worm
+Worm
+358
+Lightning Bug
+LightningBug
+359
+Snail
+Snail
+360
+Glowing Snail
+GlowingSnail
+361
+Frog
+Frog
+362
+Duck
+(Mallard Duck)
+Duck
+363
+Duck
+(Mallard Duck 2)
+Duck2
+364
+Duck
+(White Duck)
+DuckWhite
+365
+Duck
+(White Duck 2)
+DuckWhite2
+366
+Scorpion
+(Black Scorpion)
+ScorpionBlack
+367
+Scorpion
+Scorpion
+368
+Traveling Merchant
+(Desktop, Console, Old-gen console and Mobile versions)
+TravellingMerchant
+369
+Angler
+Angler
+370
+Duke Fishron
+DukeFishron
+371
+Detonating Bubble
+DetonatingBubble
+372
+Sharkron
+(Variant 1)
+Sharkron
+373
+Sharkron
+(Variant 2)
+Sharkron2
+374
+Truffle Worm
+TruffleWorm
+375
+Truffle Worm
+TruffleWormDigger
+376
+Sleeping Angler
+SleepingAngler
+377
+Grasshopper
+Grasshopper
+378
+Chattering Teeth Bomb
+(Desktop, Console and Mobile versions)
+ChatteringTeethBomb
+379
+Cultist Archer
+CultistArcherBlue
+380
+Cultist Archer
+CultistArcherWhite
+381
+Brain Scrambler
+(Desktop, Console and Mobile versions)
+BrainScrambler
+382
+Ray Gunner
+(Desktop, Console and Mobile versions)
+RayGunner
+383
+Martian Officer
+(Desktop, Console and Mobile versions)
+MartianOfficer
+384
+Bubble Shield
+(Desktop, Console and Mobile versions)
+ForceBubble
+385
+Gray Grunt
+(Desktop, Console and Mobile versions)
+GrayGrunt
+386
+Martian Engineer
+(Desktop, Console and Mobile versions)
+MartianEngineer
+387
+Tesla Turret
+(Desktop, Console and Mobile versions)
+MartianTurret
+388
+Martian Drone
+(Desktop, Console and Mobile versions)
+MartianDrone
+389
+Gigazapper
+(Desktop, Console and Mobile versions)
+GigaZapper
+390
+Scutlix Gunner
+(Desktop, Console and Mobile versions)
+ScutlixRider
+391
+Scutlix
+(Desktop, Console and Mobile versions)
+Scutlix
+392
+Martian Saucer
+(Desktop, Console and Mobile versions)
+MartianSaucer
+393
+Martian Saucer Turret
+(Desktop, Console and Mobile versions)
+MartianSaucerTurret
+394
+Martian Saucer Cannon
+(Desktop, Console and Mobile versions)
+MartianSaucerCannon
+395
+Martian Saucer
+(Desktop, Console and Mobile versions)
+(Martian Saucer Core)
+MartianSaucerCore
+396
+Moon Lord
+(Desktop, Console and Mobile versions)
+MoonLordHead
+397
+Moon Lord's Hand
+(Desktop, Console and Mobile versions)
+MoonLordHand
+398
+Moon Lord's Core
+(Desktop, Console and Mobile versions)
+MoonLordCore
+399
+Martian Probe
+(Desktop, Console and Mobile versions)
+MartianProbe
+400
+True Eye of Cthulhu
+(Desktop, Console and Mobile versions)
+MoonLordFreeEye
+401
+Moon Leech Clot
+(Desktop, Console and Mobile versions)
+MoonLordLeechBlob
+402
+Milkyway Weaver
+(Desktop, Console and Mobile versions)
+(Milkyway Weaver Head)
+StardustWormHead
+403
+Milkyway Weaver
+(Desktop, Console and Mobile versions)
+(Milkyway Weaver Body)
+StardustWormBody
+404
+Milkyway Weaver
+(Desktop, Console and Mobile versions)
+(Milkyway Weaver Tail)
+StardustWormTail
+405
+Star Cell
+(Desktop, Console and Mobile versions)
+StardustCellBig
+406
+Mini Star Cell
+(Desktop, Console and Mobile versions)
+StardustCellSmall
+407
+Flow Invader
+(Desktop, Console and Mobile versions)
+StardustJellyfishBig
+409
+Twinkle Popper
+(Desktop, Console and Mobile versions)
+StardustSpiderBig
+410
+Twinkle
+(Desktop, Console and Mobile versions)
+StardustSpiderSmall
+411
+Stargazer
+(Desktop, Console and Mobile versions)
+StardustSoldier
+412
+Crawltipede
+(Desktop, Console and Mobile versions)
+(Solar Crawltipede Head)
+SolarCrawltipedeHead
+413
+Crawltipede
+(Desktop, Console and Mobile versions)
+(Solar Crawltipede Body)
+SolarCrawltipedeBody
+414
+Crawltipede
+(Desktop, Console and Mobile versions)
+(Solar Crawltipede Tail)
+SolarCrawltipedeTail
+415
+Drakomire
+(Desktop, Console and Mobile versions)
+SolarDrakomire
+416
+Drakomire Rider
+(Desktop, Console and Mobile versions)
+SolarDrakomireRider
+417
+Sroller
+(Desktop, Console and Mobile versions)
+SolarSroller
+418
+Corite
+(Desktop, Console and Mobile versions)
+SolarCorite
+419
+Selenian
+(Desktop, Console and Mobile versions)
+SolarSolenian
+420
+Nebula Floater
+(Desktop, Console and Mobile versions)
+NebulaBrain
+421
+Brain Suckler
+(Desktop, Console and Mobile versions)
+NebulaHeadcrab
+422
+Vortex Pillar
+(Desktop, Console and Mobile versions)
+LunarTowerVortex
+423
+Evolution Beast
+(Desktop, Console and Mobile versions)
+NebulaBeast
+424
+Predictor
+(Desktop, Console and Mobile versions)
+NebulaSoldier
+425
+Storm Diver
+(Desktop, Console and Mobile versions)
+VortexRifleman
+426
+Alien Queen
+(Desktop, Console and Mobile versions)
+VortexHornetQueen
+427
+Alien Hornet
+(Desktop, Console and Mobile versions)
+VortexHornet
+428
+Alien Larva
+(Desktop, Console and Mobile versions)
+VortexLarva
+429
+Vortexian
+(Desktop, Console and Mobile versions)
+VortexSoldier
+430
+Zombie
+(Armed Zombie)
+ArmedZombie
+431
+Frozen Zombie
+(Armed Frozen Zombie)
+ArmedZombieEskimo
+432
+Zombie
+(Armed Pincushion Zombie)
+ArmedZombiePincussion
+433
+Zombie
+(Armed Slimed Zombie)
+ArmedZombieSlimed
+434
+Zombie
+(Armed Swamp Zombie)
+ArmedZombieSwamp
+435
+Zombie
+(Armed Twiggy Zombie)
+ArmedZombieTwiggy
+436
+Zombie
+(Armed Female Zombie)
+ArmedZombieCenx
+437
+Mysterious Tablet
+(Desktop, Console and Mobile versions)
+CultistTablet
+438
+Lunatic Devotee
+CultistDevote
+439
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+CultistBoss
+440
+Lunatic Cultist
+(Desktop, Console and Mobile versions)
+CultistBossClone
+441
+Tax Collector
+(Desktop, Console and Mobile versions)
+TaxCollector
+442
+Gold Bird
+(Desktop, Console and Mobile versions)
+GoldBird
+443
+Gold Bunny
+(Desktop, Console and Mobile versions)
+GoldBunny
+444
+Gold Butterfly
+(Desktop, Console and Mobile versions)
+GoldButterfly
+445
+Gold Frog
+(Desktop, Console and Mobile versions)
+GoldFrog
+446
+Gold Grasshopper
+(Desktop, Console and Mobile versions)
+GoldGrasshopper
+447
+Gold Mouse
+(Desktop, Console and Mobile versions)
+GoldMouse
+448
+Gold Worm
+(Desktop, Console and Mobile versions)
+GoldWorm
+449
+Skeleton
+(Bone Throwing Skeleton)
+BoneThrowingSkeleton
+450
+Skeleton
+(Bone Throwing Headache Skeleton)
+BoneThrowingSkeleton2
+451
+Skeleton
+(Bone Throwing Misassembled Skeleton)
+BoneThrowingSkeleton3
+452
+Skeleton
+(Bone Throwing Pantless Skeleton)
+BoneThrowingSkeleton4
+453
+Skeleton Merchant
+(Desktop, Console and Mobile versions)
+SkeletonMerchant
+454
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+(Phantasm Dragon Head)
+CultistDragonHead
+455
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+(Phantasm Dragon Body 1)
+CultistDragonBody1
+456
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+(Phantasm Dragon Body 2)
+CultistDragonBody2
+457
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+(Phantasm Dragon Body 3)
+CultistDragonBody3
+458
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+(Phantasm Dragon Body 4)
+CultistDragonBody4
+459
+Phantasm Dragon
+(Desktop, Console and Mobile versions)
+(Phantasm Dragon Tail)
+CultistDragonTail
+460
+Butcher
+(Desktop, Console and Mobile versions)
+Butcher
+461
+Creature from the Deep
+(Desktop, Console and Mobile versions)
+CreatureFromTheDeep
+462
+Fritz
+(Desktop, Console and Mobile versions)
+Fritz
+463
+Nailhead
+(Desktop, Console and Mobile versions)
+Nailhead
+464
+Vicious Bunny
+(Desktop, Console and Mobile versions)
+CrimsonBunny
+465
+Vicious Goldfish
+(Desktop, Console and Mobile versions)
+CrimsonGoldfish
+466
+Psycho
+(Desktop, Console and Mobile versions)
+Psycho
+467
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+DeadlySphere
+468
+Dr. Man Fly
+(Desktop, Console and Mobile versions)
+DrManFly
+469
+The Possessed
+(Desktop, Console and Mobile versions)
+ThePossessed
+470
+Vicious Penguin
+(Desktop, Console and Mobile versions)
+CrimsonPenguin
+471
+Goblin Warlock
+(Desktop, Console and Mobile versions)
+GoblinSummoner
+472
+Shadowflame Apparition
+(Desktop, Console and Mobile versions)
+ShadowFlameApparition
+473
+Corrupt Mimic
+(Desktop, Console and Mobile versions)
+BigMimicCorruption
+474
+Crimson Mimic
+(Desktop, Console and Mobile versions)
+BigMimicCrimson
+475
+Hallowed Mimic
+(Desktop, Console and Mobile versions)
+BigMimicHallow
+476
+Jungle Mimic
+(Desktop, Console and Mobile versions)
+BigMimicJungle
+477
+Mothron
+(Desktop, Console and Mobile versions)
+Mothron
+478
+Mothron Egg
+(Desktop, Console and Mobile versions)
+MothronEgg
+479
+Baby Mothron
+(Desktop, Console and Mobile versions)
+MothronSpawn
+480
+Medusa
+(Desktop, Console and Mobile versions)
+Medusa
+481
+Hoplite
+(Desktop, Console and Mobile versions)
+GreekSkeleton
+482
+Granite Golem
+(Desktop, Console and Mobile versions)
+GraniteGolem
+483
+Granite Elemental
+(Desktop, Console and Mobile versions)
+GraniteFlyer
+484
+Enchanted Nightcrawler
+(Desktop, Console and Mobile versions)
+EnchantedNightcrawler
+485
+Grubby
+(Desktop, Console and Mobile versions)
+Grubby
+486
+Sluggy
+(Desktop, Console and Mobile versions)
+Sluggy
+487
+Buggy
+(Desktop, Console and Mobile versions)
+Buggy
+488
+Target Dummy
+(Desktop, Console and Mobile versions)
+TargetDummy
+489
+Blood Zombie
+(Desktop, Console and Mobile versions)
+BloodZombie
+490
+Drippler
+(Desktop, Console and Mobile versions)
+Drippler
+491
+Flying Dutchman
+(Desktop, Console and Mobile versions)
+PirateShip
+492
+Dutchman Cannon
+(Desktop, Console and Mobile versions)
+PirateShipCannon
+493
+Stardust Pillar
+(Desktop, Console and Mobile versions)
+LunarTowerStardust
+494
+Crawdad
+(Desktop, Console and Mobile versions)
+Crawdad
+495
+Crawdad
+(Desktop, Console and Mobile versions)
+Crawdad2
+496
+Giant Shelly
+(Desktop, Console and Mobile versions)
+GiantShelly
+497
+Giant Shelly
+(Desktop, Console and Mobile versions)
+GiantShelly2
+498
+Salamander
+(Desktop, Console and Mobile versions)
+Salamander
+499
+Salamander
+(Desktop, Console and Mobile versions)
+(Variant 2)
+Salamander2
+500
+Salamander
+(Desktop, Console and Mobile versions)
+(Variant 3)
+Salamander3
+501
+Salamander
+(Desktop, Console and Mobile versions)
+(Variant 4)
+Salamander4
+502
+Salamander
+(Desktop, Console and Mobile versions)
+(Variant 5)
+Salamander5
+503
+Salamander
+(Desktop, Console and Mobile versions)
+(Variant 6)
+Salamander6
+504
+Salamander
+(Desktop, Console and Mobile versions)
+(Variant 7)
+Salamander7
+505
+Salamander
+(Desktop, Console and Mobile versions)
+(Variant 8)
+Salamander8
+506
+Salamander
+(Desktop, Console and Mobile versions)
+(Variant 9)
+Salamander9
+507
+Nebula Pillar
+(Desktop, Console and Mobile versions)
+LunarTowerNebula
+508
+Giant Antlion Charger
+(Desktop, Console and Mobile versions)
+GiantWalkingAntlion
+509
+Giant Antlion Swarmer
+(Desktop, Console and Mobile versions)
+GiantFlyingAntlion
+510
+Dune Splicer
+(Desktop, Console and Mobile versions)
+(Dune Splicer Head)
+DuneSplicerHead
+511
+Dune Splicer
+(Desktop, Console and Mobile versions)
+(Dune Splicer Body)
+DuneSplicerBody
+512
+Dune Splicer
+(Desktop, Console and Mobile versions)
+(Dune Splicer Tail)
+DuneSplicerTail
+513
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+(Tomb Crawler Head)
+TombCrawlerHead
+514
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+(Tomb Crawler Body)
+TombCrawlerBody
+515
+Tomb Crawler
+(Desktop, Console and Mobile versions)
+(Tomb Crawler Tail)
+TombCrawlerTail
+516
+Solar Flare
+(Desktop, Console and Mobile versions)
+SolarFlare
+517
+Solar Pillar
+(Desktop, Console and Mobile versions)
+LunarTowerSolar
+518
+Drakanian
+(Desktop, Console and Mobile versions)
+SolarSpearman
+519
+Solar Fragment
+(Desktop, Console and Mobile versions)
+SolarGoop
+520
+Martian Walker
+(Desktop, Console and Mobile versions)
+MartianWalker
+521
+Ancient Vision
+(Desktop, Console and Mobile versions)
+AncientCultistSquidhead
+522
+Ancient Light
+(Desktop, Console and Mobile versions)
+AncientLight
+523
+Ancient Doom
+(Desktop, Console and Mobile versions)
+AncientDoom
+524
+Ghoul
+(Desktop, Console and Mobile versions)
+DesertGhoul
+525
+Vile Ghoul
+(Desktop, Console and Mobile versions)
+DesertGhoulCorruption
+526
+Tainted Ghoul
+(Desktop, Console and Mobile versions)
+DesertGhoulCrimson
+527
+Dreamer Ghoul
+(Desktop, Console and Mobile versions)
+DesertGhoulHallow
+528
+Lamia
+(Desktop, Console and Mobile versions)
+(Light Lamia)
+DesertLamiaLight
+529
+Lamia
+(Desktop, Console and Mobile versions)
+(Dark Lamia)
+DesertLamiaDark
+530
+Sand Poacher
+(Desktop, Console and Mobile versions)
+DesertScorpionWalk
+531
+Sand Poacher
+(Desktop, Console and Mobile versions)
+(On Wall)
+DesertScorpionWall
+532
+Basilisk
+(Desktop, Console and Mobile versions)
+DesertBeast
+533
+Desert Spirit
+(Desktop, Console and Mobile versions)
+DesertDjinn
+534
+Tortured Soul
+(Desktop, Console and Mobile versions)
+DemonTaxCollector
+535
+Spiked Slime
+(Desktop, Console and Mobile versions)
+SlimeSpiked
+536
+The Bride
+(Desktop, Console and Mobile versions)
+TheBride
+537
+Sand Slime
+(Desktop, Console and Mobile versions)
+SandSlime
+538
+Red Squirrel
+(Desktop, Console and Mobile versions)
+SquirrelRed
+539
+Gold Squirrel
+(Desktop, Console and Mobile versions)
+SquirrelGold
+540
+Bunny
+(Party Bunny)
+PartyBunny
+541
+Sand Elemental
+(Desktop, Console and Mobile versions)
+SandElemental
+542
+Sand Shark
+(Desktop, Console and Mobile versions)
+SandShark
+543
+Bone Biter
+(Desktop, Console and Mobile versions)
+SandsharkCorrupt
+544
+Flesh Reaver
+(Desktop, Console and Mobile versions)
+SandsharkCrimson
+545
+Crystal Thresher
+(Desktop, Console and Mobile versions)
+SandsharkHallow
+546
+Angry Tumbler
+(Desktop, Console and Mobile versions)
+Tumbleweed
+548
+Eternia Crystal
+(Desktop, Console and Mobile versions)
+DD2EterniaCrystal
+549
+Mysterious Portal
+(Desktop, Console and Mobile versions)
+DD2LanePortal
+550
+Tavernkeep
+(Desktop, Console and Mobile versions)
+DD2Bartender
+551
+Betsy
+(Desktop, Console and Mobile versions)
+DD2Betsy
+552
+Etherian Goblin
+(Desktop, Console and Mobile versions)
+(T1)
+DD2GoblinT1
+553
+Etherian Goblin
+(Desktop, Console and Mobile versions)
+(T2)
+DD2GoblinT2
+554
+Etherian Goblin
+(Desktop, Console and Mobile versions)
+(T3)
+DD2GoblinT3
+555
+Etherian Goblin Bomber
+(Desktop, Console and Mobile versions)
+(T1)
+DD2GoblinBomberT1
+556
+Etherian Goblin Bomber
+(Desktop, Console and Mobile versions)
+(T2)
+DD2GoblinBomberT2
+557
+Etherian Goblin Bomber
+(Desktop, Console and Mobile versions)
+(T3)
+DD2GoblinBomberT3
+558
+Etherian Wyvern
+(Desktop, Console and Mobile versions)
+(T1)
+DD2WyvernT1
+559
+Etherian Wyvern
+(Desktop, Console and Mobile versions)
+(T2)
+DD2WyvernT2
+560
+Etherian Wyvern
+(Desktop, Console and Mobile versions)
+(T3)
+DD2WyvernT3
+561
+Etherian Javelin Thrower
+(Desktop, Console and Mobile versions)
+(T1)
+DD2JavelinstT1
+562
+Etherian Javelin Thrower
+(Desktop, Console and Mobile versions)
+(T2)
+DD2JavelinstT2
+563
+Etherian Javelin Thrower
+(Desktop, Console and Mobile versions)
+(T3)
+DD2JavelinstT3
+564
+Dark Mage
+(Desktop, Console and Mobile versions)
+(T1)
+DD2DarkMageT1
+565
+Dark Mage
+(Desktop, Console and Mobile versions)
+(T3)
+DD2DarkMageT3
+566
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+(T1)
+DD2SkeletonT1
+567
+Old One's Skeleton
+(Desktop, Console and Mobile versions)
+(T3)
+DD2SkeletonT3
+568
+Wither Beast
+(Desktop, Console and Mobile versions)
+(T2)
+DD2WitherBeastT2
+569
+Wither Beast
+(Desktop, Console and Mobile versions)
+(T3)
+DD2WitherBeastT3
+570
+Drakin
+(Desktop, Console and Mobile versions)
+(T2)
+DD2DrakinT2
+571
+Drakin
+(Desktop, Console and Mobile versions)
+(T3)
+DD2DrakinT3
+572
+Kobold
+(Desktop, Console and Mobile versions)
+(T2)
+DD2KoboldWalkerT2
+573
+Kobold
+(Desktop, Console and Mobile versions)
+(T3)
+DD2KoboldWalkerT3
+574
+Kobold Glider
+(Desktop, Console and Mobile versions)
+(T2)
+DD2KoboldFlyerT2
+575
+Kobold Glider
+(Desktop, Console and Mobile versions)
+(T3)
+DD2KoboldFlyerT3
+576
+Ogre
+(Desktop, Console and Mobile versions)
+(T2)
+DD2OgreT2
+577
+Ogre
+(Desktop, Console and Mobile versions)
+(T3)
+DD2OgreT3
+578
+Etherian Lightning Bug
+(Desktop, Console and Mobile versions)
+DD2LightningBugT3
+579
+Unconscious Man
+(Desktop, Console and Mobile versions)
+BartenderUnconscious
+580
+Antlion Charger
+(Desktop, Console and Mobile versions)
+WalkingAntlion
+581
+Antlion Swarmer
+(Desktop, Console and Mobile versions)
+FlyingAntlion
+582
+Antlion Larva
+(Desktop, Console and Mobile versions)
+LarvaeAntlion
+583
+Pink Fairy
+(Desktop, Console and Mobile versions)
+FairyCritterPink
+584
+Green Fairy
+(Desktop, Console and Mobile versions)
+FairyCritterGreen
+585
+Blue Fairy
+(Desktop, Console and Mobile versions)
+FairyCritterBlue
+586
+Zombie Merman
+(Desktop, Console and Mobile versions)
+ZombieMerman
+587
+Wandering Eye Fish
+(Desktop, Console and Mobile versions)
+EyeballFlyingFish
+588
+Golfer
+(Desktop, Console and Mobile versions)
+Golfer
+589
+Golfer
+(Desktop, Console and Mobile versions)
+(Golfer Rescue)
+GolferRescue
+590
+Zombie
+(Torch Zombie)
+TorchZombie
+591
+Zombie
+(Armed Torch Zombie)
+ArmedTorchZombie
+592
+Gold Goldfish
+(Desktop, Console and Mobile versions)
+GoldGoldfish
+593
+Gold Goldfish
+(Desktop, Console and Mobile versions)
+(Gold Goldfish Walker)
+GoldGoldfishWalker
+594
+Windy Balloon
+(Desktop, Console and Mobile versions)
+WindyBalloon
+595
+Black Dragonfly
+(Desktop, Console and Mobile versions)
+BlackDragonfly
+596
+Blue Dragonfly
+(Desktop, Console and Mobile versions)
+BlueDragonfly
+597
+Green Dragonfly
+(Desktop, Console and Mobile versions)
+GreenDragonfly
+598
+Orange Dragonfly
+(Desktop, Console and Mobile versions)
+OrangeDragonfly
+599
+Red Dragonfly
+(Desktop, Console and Mobile versions)
+RedDragonfly
+600
+Yellow Dragonfly
+(Desktop, Console and Mobile versions)
+YellowDragonfly
+601
+Gold Dragonfly
+(Desktop, Console and Mobile versions)
+GoldDragonfly
+602
+Seagull
+(Desktop, Console and Mobile versions)
+Seagull
+603
+Seagull
+(Desktop, Console and Mobile versions)
+Seagull2
+604
+Ladybug
+(Desktop, Console and Mobile versions)
+LadyBug
+605
+Gold Ladybug
+(Desktop, Console and Mobile versions)
+GoldLadyBug
+606
+Maggot
+(Desktop, Console and Mobile versions)
+Maggot
+607
+Pupfish
+(Desktop, Console and Mobile versions)
+Pupfish
+608
+Grebe
+(Desktop, Console and Mobile versions)
+Grebe
+609
+Grebe
+(Desktop, Console and Mobile versions)
+Grebe2
+610
+Rat
+(Desktop, Console and Mobile versions)
+Rat
+611
+Owl
+(Desktop, Console and Mobile versions)
+Owl
+612
+Water Strider
+(Desktop, Console and Mobile versions)
+WaterStrider
+613
+Gold Water Strider
+(Desktop, Console and Mobile versions)
+GoldWaterStrider
+614
+Explosive Bunny
+ExplosiveBunny
+615
+Dolphin
+(Desktop, Console and Mobile versions)
+Dolphin
+616
+Turtle
+(Desktop, Console and Mobile versions)
+Turtle
+617
+Jungle Turtle
+(Desktop, Console and Mobile versions)
+TurtleJungle
+618
+Dreadnautilus
+(Desktop, Console and Mobile versions)
+BloodNautilus
+619
+Blood Squid
+(Desktop, Console and Mobile versions)
+BloodSquid
+620
+Hemogoblin Shark
+(Desktop, Console and Mobile versions)
+GoblinShark
+621
+Blood Eel
+(Desktop, Console and Mobile versions)
+(Blood Eel Head)
+BloodEelHead
+622
+Blood Eel
+(Desktop, Console and Mobile versions)
+(Blood Eel Body)
+BloodEelBody
+623
+Blood Eel
+(Desktop, Console and Mobile versions)
+(Blood Eel Tail)
+BloodEelTail
+624
+Gnome
+(Desktop, Console and Mobile versions)
+Gnome
+625
+Sea Turtle
+(Desktop, Console and Mobile versions)
+SeaTurtle
+626
+Seahorse
+(Desktop, Console and Mobile versions)
+Seahorse
+627
+Gold Seahorse
+(Desktop, Console and Mobile versions)
+GoldSeahorse
+628
+Angry Dandelion
+(Desktop, Console and Mobile versions)
+Dandelion
+629
+Ice Mimic
+IceMimic
+630
+Blood Mummy
+(Desktop, Console and Mobile versions)
+BloodMummy
+631
+Rock Golem
+(Desktop, Console and Mobile versions)
+RockGolem
+632
+Maggot Zombie
+(Desktop, Console and Mobile versions)
+MaggotZombie
+633
+Zoologist
+(Desktop, Console and Mobile versions)
+BestiaryGirl
+634
+Spore Bat
+(Desktop, Console and Mobile versions)
+SporeBat
+635
+Spore Skeleton
+(Desktop, Console and Mobile versions)
+SporeSkeleton
+636
+Empress of Light
+(Desktop, Console and Mobile versions)
+HallowBoss
+637
+Town Cat
+(Desktop, Console and Mobile versions)
+TownCat
+638
+Town Dog
+(Desktop, Console and Mobile versions)
+TownDog
+639
+Amethyst Squirrel
+(Desktop, Console and Mobile versions)
+GemSquirrelAmethyst
+640
+Topaz Squirrel
+(Desktop, Console and Mobile versions)
+GemSquirrelTopaz
+641
+Sapphire Squirrel
+(Desktop, Console and Mobile versions)
+GemSquirrelSapphire
+642
+Emerald Squirrel
+(Desktop, Console and Mobile versions)
+GemSquirrelEmerald
+643
+Ruby Squirrel
+(Desktop, Console and Mobile versions)
+GemSquirrelRuby
+644
+Diamond Squirrel
+(Desktop, Console and Mobile versions)
+GemSquirrelDiamond
+645
+Amber Squirrel
+(Desktop, Console and Mobile versions)
+GemSquirrelAmber
+646
+Amethyst Bunny
+(Desktop, Console and Mobile versions)
+GemBunnyAmethyst
+647
+Topaz Bunny
+(Desktop, Console and Mobile versions)
+GemBunnyTopaz
+648
+Sapphire Bunny
+(Desktop, Console and Mobile versions)
+GemBunnySapphire
+649
+Emerald Bunny
+(Desktop, Console and Mobile versions)
+GemBunnyEmerald
+650
+Ruby Bunny
+(Desktop, Console and Mobile versions)
+GemBunnyRuby
+651
+Diamond Bunny
+(Desktop, Console and Mobile versions)
+GemBunnyDiamond
+652
+Amber Bunny
+(Desktop, Console and Mobile versions)
+GemBunnyAmber
+653
+Hell Butterfly
+(Desktop, Console and Mobile versions)
+HellButterfly
+654
+Lavafly
+(Desktop, Console and Mobile versions)
+Lavafly
+655
+Magma Snail
+(Desktop, Console and Mobile versions)
+MagmaSnail
+656
+Town Bunny
+(Desktop, Console and Mobile versions)
+TownBunny
+657
+Queen Slime
+(Desktop, Console and Mobile versions)
+QueenSlimeBoss
+658
+Crystal Slime
+(Desktop, Console and Mobile versions)
+QueenSlimeMinionBlue
+659
+Bouncy Slime
+(Desktop, Console and Mobile versions)
+QueenSlimeMinionPink
+660
+Heavenly Slime
+(Desktop, Console and Mobile versions)
+QueenSlimeMinionPurple
+661
+Prismatic Lacewing
+(Desktop, Console and Mobile versions)
+EmpressButterfly
+662
+Pirate's Curse
+(Desktop, Console and Mobile versions)
+PirateGhost
+663
+Princess
+(Desktop, Console and Mobile versions)
+Princess
+664
+The Torch God
+(Desktop, Console and Mobile versions)
+TorchGod
+665
+Chaos Ball
+ChaosBallTim
+666
+Vile Spit
+VileSpitEaterOfWorlds
+667
+Golden Slime
+(Desktop, Console and Mobile versions)
+GoldenSlime
+668
+Deerclops
+(Desktop, Console and Mobile versions)
+Deerclops
+669
+Stinkbug
+(Desktop, Console and Mobile versions)
+Stinkbug
+670
+Nerdy Slime
+(Desktop, Console and Mobile versions)
+TownSlimeBlue
+671
+Scarlet Macaw
+(Desktop, Console and Mobile versions)
+ScarletMacaw
+672
+Blue Macaw
+(Desktop, Console and Mobile versions)
+BlueMacaw
+673
+Toucan
+(Desktop, Console and Mobile versions)
+Toucan
+674
+Yellow Cockatiel
+(Desktop, Console and Mobile versions)
+YellowCockatiel
+675
+Gray Cockatiel
+(Desktop, Console and Mobile versions)
+GrayCockatiel
+676
+Shimmer Slime
+(Desktop, Console and Mobile versions)
+ShimmerSlime
+677
+Faeling
+(Desktop, Console and Mobile versions)
+Shimmerfly
+678
+Cool Slime
+(Desktop, Console and Mobile versions)
+TownSlimeGreen
+679
+Elder Slime
+(Desktop, Console and Mobile versions)
+TownSlimeOld
+680
+Clumsy Slime
+(Desktop, Console and Mobile versions)
+TownSlimePurple
+681
+Diva Slime
+(Desktop, Console and Mobile versions)
+TownSlimeRainbow
+682
+Surly Slime
+(Desktop, Console and Mobile versions)
+TownSlimeRed
+683
+Mystic Slime
+(Desktop, Console and Mobile versions)
+TownSlimeYellow
+684
+Squire Slime
+(Desktop, Console and Mobile versions)
+TownSlimeCopper
+685
+Old Shaking Chest
+(Desktop, Console and Mobile versions)
+BoundTownSlimeOld
+686
+Clumsy Balloon Slime
+(Desktop, Console and Mobile versions)
+BoundTownSlimePurple
+687
+Mystic Frog
+(Desktop, Console and Mobile versions)
+BoundTownSlimeYellow
+688
+Pufferfish
+(Desktop, Console and Mobile versions)
+Pufferfish
+689
+Owl
+(Desktop, Console and Mobile versions)
+(Mimic)
+OwlMimic
+690
+Statue
+StatueMimic
+691
+Moss Zombie
+(Desktop, Console and Mobile versions)
+MossZombie
+692
+Orca
+Orca
+693
+Librarian Skeleton
+(Desktop, Console and Mobile versions)
+LibrarianSkeleton
+694
+Water Bolt Mimic
+(Desktop, Console and Mobile versions)
+WaterBoltMimic
+695
+Cattiva
+(Desktop, Console and Mobile versions)
+(Cattiva Distressed)
+PalworldCattivaDistressed
+696
+Foxparks
+(Desktop, Console and Mobile versions)
+(Foxparks Distressed)
+PalworldFoxsparksDistressed
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Added IDs 688–696.
+Desktop 1.4.4
+:
+Added IDs 670–687.
+Changed ID 669: Now used by
+Stinkbug
+instead of the unused NPC
+DeerclopsLeg
+.
+Desktop 1.4.3
+: Added IDs 668–669.
+Desktop 1.4.2.3
+: Added ID 667.
+Desktop 1.4.2.2
+: Added IDs 665–666.
+Desktop 1.4.1
+: Added IDs 663–664.
+Desktop 1.4.0.2
+: Added ID 662.
+Desktop 1.4.0.1
+: Added IDs 580–661.
+Desktop 1.3.4
+: Added IDs 547–579.
+Desktop 1.3.3
+: Added IDs 541–546.
+Desktop 1.3.2
+: Added ID 540.
+Desktop 1.3.0.1
+: Added IDs 378–539.
+Desktop 1.2.4
+: Added IDs 369–377.
+Desktop 1.2.3
+: Added IDs 353–368.
+Desktop 1.2.2
+: Added IDs 331–352.
+Desktop 1.2.1
+: Added IDs 301–330.
+Desktop 1.2.0.3
+: Added IDs 297–300.
+Desktop 1.2
+: Added IDs 147–296 and −18 through −65.
+Desktop 1.1.1
+: Added IDs 142–146.
+Desktop 1.1
+:
+Added IDs 74–141.
+Added IDs −1 through −17. These NPCs previously did not have any ID.
+Desktop 1.0.6
+: Added IDs 70–73.
+Desktop 1.0.5
+: Added IDs 59–69.
+Desktop 1.0.4
+: Added IDs 46–58.
+Desktop 1.0.3
+: Added IDs 44–45.
+Desktop-Release
+: Introduced IDs 1–43.

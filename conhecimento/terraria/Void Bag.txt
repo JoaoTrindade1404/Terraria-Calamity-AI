@@ -1,0 +1,903 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Void Bag
+Statistics
+Type
+Item summon
+Storage
+Use time
+28
+(Average)
+Velocity
+4
+Tooltip
+Summons the Void Vault
+Can be used to store your items
+Stored items can only be accessed by you
+Stored coins can be used in shops
+Functions as an extended inventory when open
+May pick up overflowing items when open
+Right click to close
+'This pocket dimension is out of this world!'
+Rarity
+03*
+Sell
+2
+GC
+Research
+1 required
+Projectile created
+Void Bag
+Sounds
+Use
+Internal
+Item ID
+:
+4131
+(Desktop, Console and Mobile versions)
+Internal
+Projectile ID
+:
+734
+Closed Void Bag
+Statistics
+Type
+Item summon
+Storage
+Use time
+28
+(Average)
+Velocity
+4
+Tooltip
+Summons the Void Vault
+Can be used to store your items
+Stored items can only be accessed by you
+Stored coins can be used in shops
+Functions as an extended inventory when open
+May pick up overflowing items when open
+Right click to open
+'This pocket dimension is out of this world!'
+Rarity
+03*
+Sell
+2
+GC
+Research
+1 required
+Projectile created
+Void Bag
+Sounds
+Use
+Internal
+Item ID
+:
+5325
+(Desktop, Console and Mobile versions)
+Internal
+Projectile ID
+:
+734
+The Void Bag spawning the portal. Notice the purple light emitted from the portal.
+The
+Void Bag
+is a
+portable storage
+item that grants the player access to the
+Void Vault
+anywhere. When used, it will summon a temporary portal which lasts for 3 minutes, and pressing
+⚷
+Open / Activate
+on the portal opens the player's Void Vault inventory. The Void Bag is never consumed and can be used limitlessly.
+Pressing
+⚷
+Open / Activate
+on the Void Bag item in the inventory turns it into the
+Closed Void Bag
+. Pressing the button again opens the Void Bag again.
+When opened, the Void Vault storage will effectively act as the player's secondary inventory, which automatically stores items collected after the player's main inventory is full, indicated by a purple mask on the pickup text. Additionally, it also allows the player to interact with the items inside it as if they were in the main inventory without opening the Void Vault storage interface.
+When closed, the Void Bag functions similarly to the
+Money Trough
+/
+Eye Bone
+, only acting as a regular
+portable storage
+item. This will prevent it from picking up items when the player has a full inventory, and it loses the function of the secondary inventory.
+Contents
+1
+Crafting
+1.1
+Recipes
+2
+Notes
+3
+Trivia
+4
+See also
+5
+History
+6
+References
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Result
+Ingredients
+Crafting station
+Void Bag
+(Desktop, Console and Mobile versions)
+Bone
+30
+Jungle Spores
+15
+Shadow Scale
+30
+Demon Altar
+or
+Crimson Altar
+Bone
+30
+Jungle Spores
+15
+Tissue Sample
+30
+Notes
+[
+edit
+]
+The color for the mask on the pickup text is
+#320866
+.
+[
+1
+]
+An opened Void Bag will act effectively as the player's secondary inventory, which inherits the following functions:
+Consuming
+food
+and
+potions
+in it with
+Quick Heal
+,
+Quick Mana
+, and
+Quick Buff
+.
+Crafting with its contents.
+Quick Stack to Nearby Chests
+.
+When looting all items from a
+storage item
+with a full main inventory, the items will be sent to the Void Vault.
+Favoriting items (to prevent quick stacking).
+Items that have a function in the player's inventory will work as normal, including
+informational accessories
+,
+Guide to Critter Companionship
+,
+Guide to Environmental Preservation
+, etc.
+However, placing the
+Encumbering Stone
+inside the Void Vault will not prevent the player or an opened Void Bag from picking up items.
+Coins
+placed inside of the Void Bag can be used to purchase items, but will not drop upon death.
+The Void Bag is only obtainable after defeating
+Skeletron
+, as its crafting recipe requires
+Bones
+, which drop from enemies in the
+Dungeon
+.
+However, defeating the
+Eater of Worlds
+/
+Brain of Cthulhu
+is not necessary: While summoning the boss at least once is required,
+Shadow Scales
+or
+Tissue Samples
+can be obtained by merely destroying a few segments of the Eater of Worlds or a few
+Creepers
+, respectively; the boss does not have to be defeated.
+In a
+drunk world
+, it is obtainable before defeating Skeletron, as Dungeon enemies can spawn prior to defeating the boss.
+The Void Bag will not pick up
+quest fish
+if the player's inventory is full or contains another quest fish of the same type. However, the fish can still be placed inside the Void Vault manually, and any quest fish already within the Void Vault will not prevent the player from picking up another in their inventory.
+When using items that consume
+ammunition
+, the Void Bag will not let the player use any ammo stored within the Void Bag, including ammo used by
+tools
+(e.g.
+Wire
+).
+Despite coins being able to purchase items when placed inside the Void Bag, the
+Coin Gun
+cannot use the coins inside as ammo.
+The Void Bag will not pick up
+Etherian Mana
+, but it can be placed into the Void Vault manually or via
+Quick Stack
+.
+Trivia
+[
+edit
+]
+The earlier version of the Void Bag's portal.
+Earlier versions of the Void Bag during development had a dark purple portal, more resembling the portals from the
+Potion of Return
+in the current game.
+The Void Bag's portal is known internally as
+VoidLens
+.
+See also
+[
+edit
+]
+Introducing the Void Vault and Void Bag
+, the
+forums
+thread by
+Re-Logic
+that initially revealed the Void Vault and Void Bag.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4.9
+:
+Fixed a bug where switching the Void Bag between its open and closed variants could result in sound effect spam playing rapidly for other players in
+Multiplayer
+.
+Fixed an issue where info accessories stored in open Void Bags did not apply their info benefit to nearby players in Multiplayer.
+Desktop 1.4.4
+:
+Can now be closed.
+When opened, items inside can now be used as if they are in the player's main inventory.
+Desktop 1.4.0.1
+: Introduced.
+Console version
+Console 1.4.0.5.4.1
+: Introduced.
+Mobile version
+Mobile 1.4.0.5.0
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+DrawItemTextPopups()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Tools:
+Usual Tools
+Grappling Hooks
+Summoning Tools
+Other Tools
+Usual Tools
+Digging Tools
+Pickaxes
+Copper
+Tin
+Cactus
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Candy Cane
+(Desktop, Console, Old-gen console and Mobile versions)
+Platinum
+Fossil
+(Desktop, Console and Mobile versions)
+Reaver Shark
+Bone
+Nightmare
+Deathbringer
+Molten
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Spectre
+Luminite
+(Desktop, Console and Mobile versions)
+Drills
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Laser Drill
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Other
+Gravedigger's Shovel
+(Desktop, Console and Mobile versions)
+Cutting Tools
+Axes
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+War Axe of the Night
+Blood Lust Cluster
+Axe of Regrowth
+(Desktop, Console and Mobile versions)
+Lucy the Axe
+(Desktop, Console and Mobile versions)
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Chainsaws
+Sawtooth Shark
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Butcher's
+(Desktop, Console and Mobile versions)
+Other
+Axearang
+(Desktop, Console and Mobile versions)
+Hammers
+Wooden
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+The Breaker
+Flesh Grinder
+Rockfish
+Pwnhammer
+Hammush
+Chlorophyte
+Warhammer
+Jackhammer
+Multi-use Tools
+Pickaxe and Axe
+Pickaxe Axe
+Drax
+Shroomite Digging Claw
+(Desktop, Console, Old-gen console and Mobile versions)
+Picksaw
+Hammer and Axe
+Meteor
+Molten
+Haemorrhaxe
+(Desktop, Console and Mobile versions)
+Spectre
+Luminite
+(Desktop, Console and Mobile versions)
+The Axe
+Grappling Hooks
+Single Hooks
+Grappling
+Squirrel
+(Desktop, Console and Mobile versions)
+Amethyst
+Topaz
+Sapphire
+Emerald
+Ruby
+Diamond
+Candy Cane
+(Desktop, Console, Old-gen console and Mobile versions)
+Bat
+Dissonance
+(Desktop, Console and Mobile versions)
+Multi Hooks
+Web Slinger
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Skeletron Hand
+Fish
+Ivy Whip
+Dual
+Thorn
+(Desktop, Console and Mobile versions)
+Illuminant
+(Desktop, Console and Mobile versions)
+Worm
+(Desktop, Console and Mobile versions)
+Tendon
+(Desktop, Console and Mobile versions)
+Anti-Gravity
+(Desktop, Console and Mobile versions)
+Spooky
+Christmas
+Lunar
+(Desktop, Console and Mobile versions)
+Static
+(Desktop, Console and Mobile versions)
+Summoning Tools
+Pets
+Amber Mosquito
+Baby Grinch's Mischief Whistle
+Ball O' Fuse Wire
+(Desktop, Console and Mobile versions)
+Bamboo Leaf
+(Desktop, Console and Mobile versions)
+Bedazzled Nectar
+(Desktop, Console and Mobile versions)
+Beguiling Lyre
+Bernie's Button
+(Desktop, Console and Mobile versions)
+Betsy's Egg
+(Desktop, Console and Mobile versions)
+Birdie Rattle
+(Desktop, Console and Mobile versions)
+Blue Chicken Egg
+(Desktop, Console and Mobile versions)
+Bone Key
+Bone Rattle
+(Desktop, Console and Mobile versions)
+Brain in a Jar
+(Desktop, Console and Mobile versions)
+Carrot
+(Desktop and Mobile versions)
+Celestial Wand
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cosmic Skateboard
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+Deactivated Probe
+(Desktop, Console and Mobile versions)
+Deerclops Eyeball
+(Desktop, Console and Mobile versions)
+Digtoise
+(Desktop, Console and Mobile versions)
+Dog Whistle
+(Desktop, Console, Old-gen console and Mobile versions)
+Dragon Egg
+(Desktop, Console and Mobile versions)
+Eater's Bone
+Eucalyptus Sap
+(Desktop, Console and Mobile versions)
+Exotic Chew Toy
+(Desktop, Console and Mobile versions)
+Eye Bone
+(Desktop, Console and Mobile versions)
+Eye Spring
+Faecorn
+(Desktop, Console and Mobile versions)
+Fish
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Frozen Crown
+(Desktop, Console and Mobile versions)
+Full Moon Squeaky Toy
+(Desktop, Console and Mobile versions)
+Gato Egg
+(Desktop, Console and Mobile versions)
+Glommer's Flower
+(Desktop, Console and Mobile versions)
+Glow Tulip
+(Desktop, Console and Mobile versions)
+Lightning Carrot
+(Desktop, Console and Mobile versions)
+Lizard Egg
+Magical Pumpkin Seed
+Monster Meat
+(Desktop, Console and Mobile versions)
+Mud Bud
+(Desktop, Console and Mobile versions)
+Nectar
+Ogre's Club
+(Desktop, Console and Mobile versions)
+Ornate Shadow Key
+(Desktop, Console and Mobile versions)
+Pair of Eyeballs
+(Desktop, Console and Mobile versions)
+Parrot Cracker
+Piece of Moon Squid
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Pork of the Sea
+(Desktop, Console and Mobile versions)
+Possessed Skull
+(Desktop, Console and Mobile versions)
+Puffer Shrimp
+(Desktop, Console and Mobile versions)
+Regal Delicacy
+(Desktop, Console and Mobile versions)
+Resplendent Dessert
+(Desktop, Console and Mobile versions)
+Robotic Skull
+(Desktop, Console and Mobile versions)
+Royal Delight
+(Desktop, Console and Mobile versions)
+Seaweed
+Seedling
+Shark Bait
+(Desktop, Console and Mobile versions)
+Shrub Star
+(Desktop, Console and Mobile versions)
+Slice of Hell Cake
+(Desktop, Console and Mobile versions)
+Sparkling Honey
+(Desktop, Console and Mobile versions)
+Spider Egg
+Spiffo Plush
+(Desktop, Console and Mobile versions)
+Stardrop
+(Desktop, Console and Mobile versions)
+Strange Glowing Mushroom
+Suspicious Grinning Eye
+(Desktop, Console and Mobile versions)
+Swarm Grenade
+(Desktop, Console and Mobile versions)
+Tablet Fragment
+(Desktop, Console and Mobile versions)
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Tiki Totem
+Toy Sled
+Unlucky Yarn
+Writhing Remains
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+Brain
+(Old-gen console and 3DS versions)
+Broken Heart
+(3DS version)
+Beeswax
+(Old-gen console and 3DS versions)
+Cabbage
+(Old-gen console and 3DS versions)
+Golden Seaweed
+Holiday Bauble
+(3DS version)
+Old Walking Stick
+(3DS version)
+Petri Dish
+(Old-gen console and 3DS versions)
+Pot o' Gold
+(3DS version)
+Shiny Black Slab
+Suspicious Looking Apple
+(3DS version)
+Turkey feather
+(3DS version)
+Vial of Blood
+(Old-gen console and 3DS versions)
+Wolf Fang
+(Old-gen console and 3DS versions)
+Mounts
+Amulet of the Night
+(Desktop, Console and Mobile versions)
+Ancient Horn
+(Desktop, Console and Mobile versions)
+Black Studded Saddle
+(Desktop, Console and Mobile versions)
+Blessed Apple
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+(Desktop, Console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cosmic Car Key
+(Desktop, Console and Mobile versions)
+Cursed Piper Flute
+(Desktop, Console and Mobile versions)
+Dark Mage's Tome
+(Desktop, Console and Mobile versions)
+Drill Containment Unit
+(Desktop, Console and Mobile versions)
+Dusty Rawhide Saddle
+(Desktop, Console and Mobile versions)
+Enchanted Pixie Dust
+(Desktop, Console and Mobile versions)
+Fuzzy Carrot
+(Desktop, Console, Old-gen console and Mobile versions)
+Gelatinous Pillion
+(Desktop, Console and Mobile versions)
+Goat Skull
+(Desktop, Console and Mobile versions)
+Golf Cart Keys
+(Desktop, Console and Mobile versions)
+Hardy Saddle
+(Desktop, Console, Old-gen console and Mobile versions)
+Hexxed Branch
+(Desktop, Console and Mobile versions)
+Honeyed Goggles
+(Desktop, Console, Old-gen console and Mobile versions)
+Lilith's Necklace
+(Desktop, Console and Mobile versions)
+Mollusk Whistle
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Reindeer Bells
+Roller Skates
+(Desktop, Console and Mobile versions)
+Royal Gilded Saddle
+(Desktop, Console and Mobile versions)
+Scaly Truffle
+(Desktop, Console, Old-gen console and Mobile versions)
+Shrimpy Truffle
+(Desktop, Console and Mobile versions)
+Slasher's Mysterious Skull
+(Desktop, Console and Mobile versions)
+Slimy Saddle
+(Desktop, Console, Old-gen console and Mobile versions)
+Superheated Blood
+(Desktop, Console and Mobile versions)
+The Black Spot
+(Desktop, Console and Mobile versions)
+Toy Tank
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minecarts
+Wooden
+(Desktop, Console and Mobile versions)
+Minecart
+Mechanical
+(Desktop, Console and Mobile versions)
+Desert
+(Desktop, Console and Mobile versions)
+Minecarp
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console and Mobile versions)
+Ladybug
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console and Mobile versions)
+Sunflower
+(Desktop, Console and Mobile versions)
+Demonic Hellcart
+(Desktop, Console and Mobile versions)
+Shroom
+(Desktop, Console and Mobile versions)
+Amethyst
+(Desktop, Console and Mobile versions)
+Topaz
+(Desktop, Console and Mobile versions)
+Sapphire
+(Desktop, Console and Mobile versions)
+Emerald
+(Desktop, Console and Mobile versions)
+Ruby
+(Desktop, Console and Mobile versions)
+Diamond
+(Desktop, Console and Mobile versions)
+Amber
+(Desktop, Console and Mobile versions)
+Beetle
+(Desktop, Console and Mobile versions)
+Meowmere
+(Desktop, Console and Mobile versions)
+Party Wagon
+(Desktop, Console and Mobile versions)
+The Dutchman
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Coffin
+(Desktop, Console and Mobile versions)
+Digging Molecart
+(Desktop, Console and Mobile versions)
+Fart Kart
+(Desktop, Console and Mobile versions)
+Terra Fart Kart
+(Desktop, Console and Mobile versions)
+Light Pets
+Shadow Orb
+Crimson Heart
+(Desktop, Console and Mobile versions)
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Fairy Bell
+Creeper Egg
+(Desktop, Console and Mobile versions)
+Guardian Golem
+(Desktop, Console and Mobile versions)
+Jewel of Light
+(Desktop, Console and Mobile versions)
+Pumpkin Scented Candle
+(Desktop, Console and Mobile versions)
+Wisp in a Bottle
+Suspicious Looking Tentacle
+(Desktop, Console and Mobile versions)
+Portable storage
+Money Trough
+(Desktop, Console and Mobile versions)
+Void Bag
+(Desktop, Console and Mobile versions)
+Other Tools
+Exploration
+Binoculars
+Breathing Reed
+Magic Mirror
+Ice Mirror
+(Desktop, Console and Mobile versions)
+Cell Phone
+(Desktop, Console and Mobile versions)
+Shellphone
+(Desktop, Console and Mobile versions)
+Trident
+Portal Gun
+(Desktop, Console and Mobile versions)
+Rod of Discord
+Rod of Harmony
+(Desktop, Console and Mobile versions)
+Umbrella
+Tragic Umbrella
+(Desktop, Console and Mobile versions)
+Magic Conch
+(Desktop, Console and Mobile versions)
+Demon Conch
+(Desktop, Console and Mobile versions)
+Terrain affecting
+Wands
+Dirt Rod
+Sandcastle Bucket
+(Desktop, Console and Mobile versions)
+Staff of Regrowth
+Axe of Regrowth
+(Desktop, Console and Mobile versions)
+Clentaminator
+Terraformer
+(Desktop, Console and Mobile versions)
+Lawn Mower
+(Desktop, Console and Mobile versions)
+Rubblemaker
+(Desktop, Console and Mobile versions)
+Mitey-Titey
+(Desktop, Console and Mobile versions)
+Portable Kiln
+(Desktop, Console and Mobile versions)
+Wiring
+Wrench
+Blue
+Green
+Yellow
+(Desktop, Console and Mobile versions)
+Multicolor
+(Desktop, Console and Mobile versions)
+Wire Cutter
+The Grand Design
+(Desktop, Console and Mobile versions)
+Actuation Rod
+(Desktop, Console and Mobile versions)
+Painting
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintbrush
+Spectre
+Paint Roller
+Spectre
+Paint Scraper
+Spectre
+Other
+Bucket
+Bottomless Buckets
+(Desktop, Console and Mobile versions)
+Sponges
+(Desktop, Console and Mobile versions)
+Dirt Bomb
+(Desktop, Console and Mobile versions)
+Sticky
+(Desktop, Console and Mobile versions)
+Dry Bomb
+(Desktop, Console and Mobile versions)
+Honey
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Wet
+(Desktop, Console and Mobile versions)
+Freeze Bomb
+(Desktop, Console and Mobile versions)
+Bug Net
+Lavaproof
+(Desktop, Console and Mobile versions)
+Golden
+(Desktop, Console and Mobile versions)
+Sickle
+Bubble Wand
+Fishing poles
+Golf Clubs
+(Desktop, Console and Mobile versions)
+Golf Whistle
+(Desktop, Console and Mobile versions)
+Snake Charmer's Flute
+(Desktop, Console and Mobile versions)
+Rain Song
+(Desktop, Console and Mobile versions)
+Ivy
+(Desktop, Console and Mobile versions)
+Encumbering Stone
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Lucky Clover
+(Desktop, Console and Mobile versions)
+Wilted
+(Desktop, Console and Mobile versions)
+Raven Feather
+(Desktop, Console and Mobile versions)
+Guide to Critter Companionship
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Guide to Environmental Preservation
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Guide to Peaceful Coexistence
+(Desktop, Console and Mobile versions)
+Inactive
+(Desktop, Console and Mobile versions)
+Scrying Orb
+(Desktop, Console and Mobile versions)
+Shimmer Gun
+(Desktop, Console and Mobile versions)

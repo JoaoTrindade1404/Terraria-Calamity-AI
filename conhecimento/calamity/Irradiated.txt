@@ -1,0 +1,975 @@
+Irradiated
+Statistics
+Type
+Debuff
+Effects
+-10 defense
+-10% damage reduction
+-2 health per second (if player)
+-10 health per second and increased effectiveness of sickness debuffs (if enemy)
+Tooltip
+Your skin is burning off
+Irradiated
+is a
+debuff
+inflicted by several
+Sulphurous Sea
+related weapons and enemies. If inflicted on the player, they will receive various stat decreases. If inflicted on an enemy, their health decreases in addition to causing
+sickness debuffs
+to deal more damage over time. This sickness debuff damage buff works as follows:
+If an enemy is neutral to sickness debuffs, they will instead take 2x damage, as if they were vulnerable.
+If an enemy is vulnerable to sickness debuffs, they will take an additional 1.5x damage, increasing the damage multiplier from 2x to 3x.
+If an enemy is resistant to sickness debuffs, the resistance is effectively canceled out. This causes debuffs to deal 1x damage instead of 0.5x.
+On ranged hits, the
+Scions Curio
+will increase the damage enemies take from the Irradiated debuff from 10 to 15, allowing its damage to scale based on the player's ranged damage and critical strike chance. It also increases its sickness debuff multiplier from 2x to 2.75x.
+Contents
+1
+Resistances
+2
+Causes
+2.1
+From player
+2.2
+From Calamity NPCs
+3
+Immune NPCs
+4
+Trivia
+5
+History
+Resistances
+[
+edit
+]
+The player can become immune to Irradiated by equipping the following items:
+Item
+Nuclear Fuel Rod
+Nucleogenesis
+Star-Tainted Generator
+Causes
+[
+edit
+]
+From player
+[
+edit
+]
+From
+Duration
+Chance
+Acid Gun
+2 seconds
+100%
+Basher
+5 seconds
+100%
+Belching Saxophone
+3 seconds (Reed, Bubble, Mist)
+100%
+Caustic Croaker Staff
+12 seconds
+100%
+Contaminated Bile
+8 seconds
+100%
+Corroded Caustibow
+2 seconds (Aura)
+8 seconds (Shell)
+100%
+Corrosive Spine
+{{{Duration}}}
+100%
+Flak Toxicannon
+3 seconds
+100%
+Miasma
+3 seconds
+100%
+Mythril Knife
+8 seconds (Stealth strikes)
+100%
+Nuclear Fuel Rod
+2 seconds (Irradiated Aura)
+100%
+Nucleogenesis
+3 seconds (On minion hits)
+100%
+Orthocera Shell
+3 seconds
+100%
+Parasitic Scepter
+3 seconds
+100%
+Rusty Beacon Prototype
+2 seconds
+100%
+Scions Curio
+5 seconds (Blast)
+100%
+Scourge of the Seas
+1.5 seconds (Javelin)
+1 second (Toxic Cloud)
+100%
+Skyfin Bombers
+2 seconds (Nuke, Cloud)
+1 second (Explosion)
+100%
+Slithering Eels
+3 seconds (Eel)
+2 seconds (Droplet)
+100%
+Spent Fuel Container
+5 seconds (Explosion)
+10 seconds (Stealth strike explosion)
+100%
+Star-Tainted Generator
+3 seconds (On minion hits)
+100%
+Sulphurous armor
+2.5 seconds (Bubble)
+100%
+Sulphurous Grabber
+2 seconds (Yoyo)
+100%
+Sulphurous Sand
+2 seconds (Bubbles)
+2.5 seconds (Sandgun)
+100%
+Toxibow
+8 seconds (Toxic Arrow)
+100%
+Urchin Stinger
+2 seconds (Blast)
+100%
+Vitriolic Viper
+3.83 seconds (Spit)
+100%
+From Calamity NPCs
+[
+edit
+]
+From
+Duration
+Chance
+Acid Eel
+2 seconds (Contact)
+100%
+Anthozoan Crab
+3 seconds (Contact)
+100%
+Aquatic Scourge Body
+5 seconds
+100%
+Aquatic Scourge Body
+5 seconds
+100%
+Aquatic Scourge Head
+8 seconds (Contact, Toxic Cloud)
+5 seconds (Acid Mist)
+100%
+Aquatic Scourge Tail
+5 seconds
+100%
+Aquatic Urchin
+2 seconds
+100%
+Belching Coral
+3 seconds (Contact)
+100%
+Cragmaw Mire
+5 seconds (Contact, Beam, Explosion)
+2 seconds (Spike)
+1 second (Droplet)
+100%
+Flak Crab
+3 seconds (Flak Shot)
+100%
+Gamma Slime
+10 seconds (Ray)
+3 seconds (Contact, Acid)
+100%
+Gnasher
+2 seconds
+100%
+Irradiated Slime
+3 seconds
+100%
+Mauler
+7 seconds (Contact)
+2 seconds (Bubble)
+1 second (Droplet)
+100%
+Nuclear Terror
+5 seconds (Contact, Large Bullet)
+3 seconds (Medium Bullet)
+2 seconds (Acid Mist)
+100%
+Nuclear Toad
+2 seconds (Contact, Goop)
+100%
+Orthocera
+3 seconds (Contact)
+1 second (Stream)
+100%
+Radiator
+Infinite
+100%
+Skyfin
+2 seconds
+100%
+Sulflounder
+2 seconds
+100%
+Sulphurous Skater
+2 seconds
+100%
+The Old Duke
+10 seconds (Contact Phase 3, Vortex)
+8 seconds (Contact Phase 2)
+6 seconds (Contact Phase 1)
+3 seconds (Gore)
+100%
+Tooth Ball
+8 seconds (Cloud)
+6 seconds (Spike)
+100%
+Toxicatfish
+3 seconds
+100%
+Trasher
+3 seconds
+100%
+Trilobite
+3 seconds (Contact)
+2 seconds (Spike)
+100%
+Immune NPCs
+[
+edit
+]
+NPC
+Acid Eel
+Anthozoan Crab
+Aquatic Scourge
+Aquatic Urchin
+Baby Flak Crab
+Belching Coral
+Bloodworm
+Ceaseless Void
+Cosmic Guardian
+Cosmic Lantern
+Cosmic Mine
+Cragmaw Mire
+Dark Energy
+Draedon
+Eidolist
+Emerald Jewel
+Flak Crab
+Flame Pillar
+Gamma Slime
+Gnasher
+Irradiated Slime
+Lunatic Cultist
+Mauler
+Microbial Cluster
+Nuclear Terror
+Nuclear Toad
+Orthocera
+Phantom
+Polterghast
+Polterghast Hook
+Probe
+Radiator
+Rock Pillar
+Ruby Jewel
+Sapphire Jewel
+Sepulcher
+Skeletron
+Skyfin
+Spine of XB-∞ Hekate Body
+Spine of XB-∞ Hekate Head
+Spine of XB-∞ Hekate Tail
+Sulflounder
+Sulphurous Sharkron
+Sulphurous Skater
+The Destroyer
+The Devourer of Gods Body
+The Devourer of Gods Body
+The Devourer of Gods Tail
+The Devourer of Gods Tail
+THE LORDE
+The Old Duke
+Tooth Ball
+Toxicatfish
+Trasher
+Trilobite
+XM-05 Thanatos
+XM-05 Thanatos Body
+XM-05 Thanatos Head
+XM-05 Thanatos Tail
+Trivia
+[
+edit
+]
+Irradiated's name was reverted after being previously known as
+Acid Rain
+, which was a debuff inflicted on the player during the
+Acid Rain
+event.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+No longer makes enemies vulnerable to sickness take 3x damage instead, makes enemies neutral to sickness act as if vulnerable, or makes enemies resistant to sickness act as if neutral.
+Now multiplies sickness debuff damage by 2x.
+2.0.4.001
+:
+Resprited. Previous sprite was
+Fixed it decreasing sickness debuff effectiveness on resistant enemies instead of canceling out the resistance.
+2.0.1.001
+: No longer grants positive bonuses to the player or decreases the player's movement speed, and instead now causes the player to lose 4 life regeneration.
+1.5.1.001
+: Now makes sickness debuffs 5x as effective.
+1.5.0.001
+:
+Now decreases player movement speed by 10% when inflicted.
+Resprited. Previous sprite was
+1.4.4.001
+:
+Renamed from "Acid Rain" to "Irradiated".
+No longer infinitely inflicted during Rain in the Sulphurous Sea.
+1.4.1.003
+:
+Renamed from "Irradiated" to "Acid Rain".
+Now decreases defense by 10 and damage reduction by 10% instead of 5 and 5% respectively.
+1.4.1.001
+: No longer boosts critical strike chance.
+1.3.4.103
+: Resprited. Previous sprite was
+1.2.1.004
+: Nerfed defense reduction from -10 /
+-20
+to -5 /
+-10
+, damage reduction penalty from -0.1% /
+-0.2%
+to -0.05% /
+-0.1%
+, and it no longer boosts melee speed.
+1.2.0.004
+: Nerfed defense reduction from 30 to 10, and movement speed reduction from 10% to 5%.
+1.1.7.911
+: Introduced.
+v
+·
+d
+·
+e
+Buffs/Debuffs:
+Buffs
+•
+Debuffs
+Buffs
+Potions
+Anechoic Coating
+•
+Astral Injection
+•
+Baguette
+•
+Bloodfin Boost
+•
+Bounding
+•
+Calcium
+•
+Ceaseless Hunger
+•
+Gravity Normalizer
+•
+Omniscience
+•
+Photosynthesis
+•
+Shadow
+•
+Soaring
+•
+Sulphurskin
+•
+Weapon Imbue: Brimstone
+•
+Weapon Imbue: Crumbling
+•
+Weapon Imbue: Holy Flames
+•
+Zen
+•
+Zerg
+Armor
+Abyssal Madness
+•
+Baby Slime God
+•
+Blood Frenzy
+•
+Brimflame Frenzy
+•
+Daedalus Crystal
+•
+Empyrean Wrath
+•
+Hydrothermic Vent
+•
+Lil' Plaguebringer
+•
+Reaver Rage
+•
+Red Devil
+•
+Sea Snail
+•
+Shellfish
+•
+Silva Crystal
+•
+Silva Immunity
+•
+Tarra Life
+•
+Tarragon Cloak
+•
+Tarragon Immunity
+•
+Valkyrie
+Accessories
+Abyssal Diving Suit
+•
+Afflicted
+•
+Anahita
+•
+Archer of Lunamoon
+•
+Baby Boomer
+•
+Brimstone Elemental
+•
+Chi
+•
+Cloud Elemental
+•
+Devotion
+•
+Divine Bless
+•
+Encased
+•
+Fungal Clump
+•
+Gladiator Swords
+•
+Hallowed Defense
+•
+Hallowed Power
+•
+Hallowed Regen
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Ice Shield
+•
+Ocean's Blessing
+•
+Phantomic Empowerment
+•
+Phantomic Regen
+•
+Phantomic Shield
+•
+Popo
+•
+Profaned Crystal Whip Empowerment
+•
+The Profaned Soul
+•
+Rare Sand Elemental
+•
+Sand Elemental
+•
+Spirit Defense
+•
+Spirit Power
+•
+Spirit Regen
+•
+Water Elemental
+Friendly NPCs
+Amidias' Blessing
+•
+Mushy
+Items and Environment
+Adrenaline Mode
+•
+Chaos Candle
+•
+Corruption Effigy
+•
+Crimson Effigy
+•
+Effigy of Decay
+•
+Limber
+•
+Rage Mode
+•
+Resilience
+•
+Spite
+•
+Tranquility Candle
+•
+Trippy
+•
+Vigor
+Weapons
+Ancient Mineral Shark
+•
+Aquatic Star
+•
+Ares' Cannons
+•
+Astral Jelly
+•
+Astral Probe
+•
+Avertor Bonus
+•
+Baby Blood Crawler
+•
+Baby Stormlion
+•
+Belladonna Spirit
+•
+Black Hawk
+•
+Brimseeker
+•
+Brittle Star
+•
+Calamari
+•
+Caustic Dragon
+•
+Celestial Dragons
+•
+Cinder Blossom
+•
+Concentrated Void
+•
+Coral Symbiosis
+•
+Corroslime
+•
+Cosmic Energy
+•
+Cosmic Freeze
+•
+Cosmic Viper
+•
+Cosmilamp
+•
+Crimslime
+•
+Daedalus Golem
+•
+Dank Creeper
+•
+Dazzling Stabber
+•
+Legion of Celestia
+•
+Endo Cooper
+•
+Endo Hydra
+•
+Entropy's Vigil
+•
+Eye of Night
+•
+Fiery Draconid
+•
+Finality
+•
+Flesh Ball
+•
+Flowers of Mortality
+•
+Frost Blossom
+•
+Gamma Hydra
+•
+Gastric Aberration
+•
+Glacial Embrace
+•
+Grax Boost
+•
+Haste
+•
+Haunted Dishes
+•
+Hermit Crab
+•
+Herring
+•
+Ice Clasper
+•
+Igneous Blade
+•
+Magic Hat
+•
+Mechworm
+•
+Midnight Sun UFO
+•
+Mini Plaguebringer
+•
+Miniature Eye of Cthulhu
+•
+Mirror of Kalandra
+•
+Mounted Scanner
+•
+Perdition
+•
+Phantom
+•
+Plantation
+•
+Pole Warper
+•
+Raven
+•
+Resurrection Butterfly
+•
+Sage Spirit
+•
+Sandnado
+•
+Saros Possession
+•
+Sepulcher
+•
+Shellfish
+•
+Sirius
+•
+Skeletal Dragons
+•
+Small Skeleton
+•
+Snake Eyes
+•
+Solar Spirit
+•
+Soul Seeker
+•
+Star Swallower
+•
+Stellar Torus
+•
+Tactical Plague Engine
+•
+Tundra Flame Blossom
+•
+Vengeful Solar Spirit
+•
+Vile Feeder
+•
+Virid Vanguard
+•
+Virili
+•
+Wither Blossoms
+•
+Wulfrum Droid
+Pets
+Akato
+•
+Astrophage
+•
+Baby Ghost Bell
+•
+Bear
+•
+Blood Bound
+•
+Brimling
+•
+Chibii Devourer
+•
+Danny Devito
+•
+Dreamfog
+•
+Electric Troublemaker
+•
+The Father
+•
+Flak Hermit
+•
+Fox Pet
+•
+Furtastic Duo
+•
+Kendra
+•
+Levi
+•
+Little Light
+•
+Mini Mind
+•
+Ocean Spirit
+•
+Pineapple
+•
+Plaguebringer Bab
+•
+Radiator
+•
+Son of Yharon
+•
+Sparks
+•
+Supreme Calamitas
+•
+Third Sage
+Mounts
+Andromeda
+•
+Andromeda Small
+•
+Brimrose Mount
+•
+Bumbledoge
+•
+The Cart of Gods
+•
+Exo Chair
+•
+Gaze of Crysthamyr
+•
+Onyx Excavator
+•
+Rimehound
+•
+Squishy Bean
+Debuffs
+Enemies
+Armor Crunch
+•
+Astral Infection
+•
+Boss Effects
+•
+Brain Rot
+•
+Brimstone Flames
+•
+Burning Blood
+•
+Clamity
+•
+Crush Depth
+•
+Dragonfire
+•
+Extreme Gravity
+•
+Fish Alert
+•
+Glacial State
+•
+God Slayer Inferno
+•
+Holy Flames
+•
+Holy Inferno
+•
+Icarus' Folly
+•
+Irradiated
+•
+Miracle Blight
+•
+Nightwither
+•
+NO U
+•
+Plague
+•
+Sulphuric Poisoning
+•
+Vulnerability Hex
+•
+Warped
+•
+Weak Petrification
+•
+Whispering Death
+Alcohols
+Alcohol Poisoning
+•
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fab
+•
+Fireball
+•
+Grape Beer
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Items and Environment
+Enraged
+•
+Frozen Lungs
+•
+Mana Burn
+•
+Noseless Popo
+•
+Searing Lava
+•
+Weak Brimstone Flames
+•
+Withered
+Player
+Banishing Fire
+•
+Clammed
+•
+Crumbling
+•
+Elemental Mix
+•
+Eutrophication
+•
+Galvanic Corrosion
+•
+Heavy Bleeding
+•
+Laceration
+•
+Marked for Death
+•
+Pearl Aura
+•
+Profaned Crystal Whip
+•
+Profaned Weakness
+•
+Riptide
+•
+Sage Poison
+•
+Shellfish Claps
+•
+Shred
+•
+Temporal Sadness
+•
+Time Distortion
+•
+Vaporfied
+•
+Wither
+Vanilla Debuffs
+Bleeding
+•
+Burning
+•
+Chilled
+•
+Confused
+•
+Cursed Inferno
+•
+Darkness
+•
+Daybroken
+•
+Electrified
+•
+Frostbite
+•
+Frostburn
+•
+Hellfire
+•
+Ichor
+•
+On Fire!
+•
+Slime
+•
+Slow
+•
+Weak
+•
+Webbed
+•
+Wet
+Calamity Augmented
+Acid Venom
+•
+Betsy's Curse
+•
+Chaos State
+•
+Oiled
+•
+Poisoned
+•
+Shadowflame
+•
+Water Candle

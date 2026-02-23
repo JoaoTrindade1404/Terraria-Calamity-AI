@@ -1,0 +1,1424 @@
+Cannon
+Statistics
+Type
+Furniture
+Weapon
+Mechanism
+Placeable
+✔️
+(4 wide × 3 high)
+Use time
+15
+(Very fast)
+Tooltip
+Right click to adjust trajectory
+Use a torch or wire signal to fire
+Rarity
+03*
+Buy
+25
+GC
+Sell
+5
+GC
+Research
+1 required
+Projectile created
+Cannonball (friendly)
+Sounds
+Use
+Impact
+Internal
+Item ID
+:
+928
+Internal
+Tile ID
+:
+209
+Internal
+Projectile ID
+:
+162
+The Cannon firing a
+Cannonball
+.
+The
+Cannon
+is a
+Hardmode
+placeable
+furniture
+/
+weapon
+, purchased from the
+Pirate
+for
+25
+GC
+. Once placed, it can be fired by pressing
+⚒
+Use / Attack
+key on it with any
+Torch
+. The Cannon fires an arcing Cannonball that does not destroy
+blocks
+and explodes upon contact with a solid block or after piercing three
+enemies
+.
+The angle of a placed Cannon can be adjusted by pressing
+⚷
+Open / Activate
+key on either side of the Cannon to rotate it in that direction,
+or tapping the side of the Cannon. There are 9 possible orientations and it cannot fire downward, though the arcing trajectory of the Cannonballs can be used to hit targets below the emplacement. Each rotation tilts the Cannon by one step (22.5°).
+(Desktop, Console and Mobile versions)
+The Cannon can also be triggered by
+wire
+. Depending on where the wire is connected, it will either shoot a Cannonball (with a cooldown of 15 seconds
+[
+1
+]
+) or rotate toward the side the wire is on.
+Contents
+1
+Notes
+2
+Tips
+3
+Trivia
+4
+History
+5
+References
+Notes
+[
+edit
+]
+Although it appears to only take up a 3×2 space, it actually requires a 4×3-tile empty space; this is because the Cannon needs the extra space in order to properly rotate.
+If used quickly, the sound that the Cannonballs make exploding on the ground causes the sound of the Cannon launching the Cannonballs to stop before it is completed, making shorter bursts of incomplete noise.
+Tips
+[
+edit
+]
+The Cannon is powerful but immobile, functioning as a fixed gun emplacement, and so is best suited for tasks such as home defense.
+Despite being weaker than the
+Bunny Cannon
+, the Cannon could still be seen as an alternate choice of home defense.
+When fired on a flat surface:
+At 0° the Cannonball impacts the ground 21 tiles away.
+At 22.5° the Cannonball reaches a maximum height of 8 tiles and impacts the ground 43 tiles away.
+At 45° the Cannonball reaches a maximum height of 23 tiles and impacts the ground 45 tiles away.
+At 67.5° the Cannonball reaches a maximum height of 32 tiles and impacts the ground 29 tiles away.
+Trivia
+[
+edit
+]
+The
+Bunny Cannon
+can be considered a more powerful version of the Cannon.
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Cannons are now fired by using
+torches
+rather than
+ammo
+. They can also be fired using a
+wire
+signal (cooldown is shared between cannons).
+Cannonballs
+are now a decorative item.
+Desktop 1.4.4
+: Stack limit increased from 999 to 9999.
+Desktop 1.4.0.1
+: Item and placed sprites updated.
+Desktop 1.3.1.1
+: Can now be triggered by
+enemies
+and
+NPCs
+via
+Pressure Plates
+.
+Desktop 1.3.1
+: Can now be wired.
+Desktop 1.3.0.1
+: Cannonballs have a lower arc.
+Desktop 1.2
+: Introduced.
+Console version
+Console 1.02
+: Introduced.
+Mobile version
+Mobile 1.2.6508
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+HitWireSingle()
+in
+Terraria.Wiring.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Weapons
+(List)
+:
+Melee weapons
+Ranged weapons
+Magic weapons
+Summon weapons
+Melee Weapons
+Ore
+Swords
+Shortswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Broadswords
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Light's Bane
+Blood Butcherer
+Volcano
+Hardmode
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Saber
+Claymore
+Pre-Hardmode
+Wooden Sword
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Cactus Sword
+Zombie Arm
+Gladius
+(Desktop, Console and Mobile versions)
+Breathing Reed
+(Desktop, Console and Mobile versions)
+Ruler
+(Desktop, Console and Mobile versions)
+Umbrella
+(Desktop, Console and Mobile versions)
+Tragic Umbrella
+(Desktop, Console and Mobile versions)
+Tentacle Spike
+(Desktop, Console and Mobile versions)
+Mandible Blade
+(Desktop, Console and Mobile versions)
+Bladed Glove
+Stylish Scissors
+(Desktop, Console and Mobile versions)
+Candy Cane Sword
+(Desktop, Console, Old-gen console and Mobile versions)
+Bat Bat
+(Desktop, Console and Mobile versions)
+Bone Sword
+Flymeal
+(Desktop, Console and Mobile versions)
+Katana
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Blade
+Muramasa
+Exotic Scimitar
+(Desktop, Console and Mobile versions)
+Phaseblade
+Starfury
+Purple Clubberfish
+Enchanted Sword
+Bee Keeper
+Blade of Grass
+Falcon Blade
+Night's Edge
+Hardmode
+Pearlwood Sword
+Classy Cane
+(Desktop, Console and Mobile versions)
+Waffle's Iron
+(Desktop, Console and Mobile versions)
+Ham Bat
+(Desktop, Console and Mobile versions)
+Slap Hand
+(Desktop, Console and Mobile versions)
+Breaker Blade
+Phasesaber
+Ice Sickle
+Cutlass
+Frostbrand
+Excalibur
+Seedler
+(Desktop, Console and Mobile versions)
+Beam Sword
+Bladetongue
+(Desktop, Console and Mobile versions)
+Brand of the Inferno
+(Desktop, Console and Mobile versions)
+Death Sickle
+Fetid Baghnakhs
+(Desktop, Console and Mobile versions)
+Keybrand
+Psycho Knife
+(Desktop, Console and Mobile versions)
+Flying Dragon
+(Desktop, Console and Mobile versions)
+The Horseman's Blade
+Christmas Tree Sword
+True Excalibur
+True Night's Edge
+Terra Blade
+Influx Waver
+(Desktop, Console and Mobile versions)
+Starlight
+(Desktop, Console and Mobile versions)
+Star Wrath
+(Desktop, Console and Mobile versions)
+Meowmere
+(Desktop, Console and Mobile versions)
+Tizona
+(Old-gen console and 3DS versions)
+Other Melee Weapons
+Spears
+Ore
+Cobalt Naginata
+Palladium Pike
+Mythril Halberd
+Orichalcum Halberd
+Adamantite Glaive
+Titanium Trident
+Gungnir
+Chlorophyte Partisan
+Other
+Spear
+Trident
+Storm Spear
+(Desktop, Console and Mobile versions)
+The Rotted Fork
+Swordfish
+Dark Lance
+Mushroom Spear
+Ghastly Glaive
+(Desktop, Console and Mobile versions)
+Obsidian Swordfish
+North Pole
+Tonbogiri
+(Old-gen console and 3DS versions)
+Boomerangs
+Wooden
+Enchanted
+Ice
+Shroomerang
+(Desktop, Console and Mobile versions)
+Trimarang
+(Desktop, Console and Mobile versions)
+Fruitcake Chakram
+(Desktop, Console, Old-gen console and Mobile versions)
+Bloody Machete
+Thorn Chakram
+Combat Wrench
+(Desktop, Console and Mobile versions)
+Flamarang
+Flying Knife
+(Desktop, Console and Mobile versions)
+Light Disc
+Bananarang
+Sergeant United Shield
+(Desktop, Console and Mobile versions)
+Paladin's Hammer
+Possessed Hatchet
+Axearang
+(Desktop, Console and Mobile versions)
+Flails
+Chain Knife
+Mace
+(Desktop, Console and Mobile versions)
+Flaming Mace
+(Desktop, Console and Mobile versions)
+Ball O' Hurt
+The Meatball
+Blue Moon
+Anchor
+Sunfury
+KO Cannon
+Chain Guillotines
+(Desktop, Console and Mobile versions)
+Dao of Pow
+Drippler Crippler
+(Desktop, Console and Mobile versions)
+Flower Pow
+Golem Fist
+Flairon
+Yoyos
+(Desktop, Console and Mobile versions)
+Wooden Yoyo
+Rally
+Malaise
+Artery
+Amazon
+Hive-Five
+Code 1
+Valor
+Cascade
+Format:C
+Chik
+Hel-Fire
+Amarok
+Code 2
+Gradient
+Yelets
+Red's Throw
+Valkyrie Yoyo
+Kraken
+The Eye of Cthulhu
+Terrarian
+Other
+Terragrim
+(Desktop, Console and Mobile versions)
+Ale Tosser
+(Desktop, Console and Mobile versions)
+Arkhalis
+(Desktop, Console and Mobile versions)
+Shadowflame Knife
+(Desktop, Console and Mobile versions)
+Flint
+(Desktop, Console and Mobile versions)
+Jousting Lance
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Shadow
+(Desktop, Console and Mobile versions)
+Sleepy Octopod
+(Desktop, Console and Mobile versions)
+Scourge of the Corruptor
+Vampire Knives
+Sky Dragon's Fury
+(Desktop, Console and Mobile versions)
+Daybreak
+(Desktop, Console and Mobile versions)
+Solar Eruption
+(Desktop, Console and Mobile versions)
+Zenith
+(Desktop, Console and Mobile versions)
+True Copper Shortsword
+(Desktop, Console and Mobile versions)
+Removed
+Weapons
+Scythe
+(3DS version)
+Soul Scythe
+Icemourne
+(3DS version)
+Ranged Weapons
+Arrow
+consuming
+Bows
+Wooden
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash
+(Desktop, Console and Mobile versions)
+Pearlwood
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Blood Rain
+(Desktop, Console and Mobile versions)
+Demon
+Tendon
+Hellwing
+(Desktop, Console and Mobile versions)
+The Bee's Knees
+(Desktop, Console and Mobile versions)
+Molten Fury
+Marrow
+Phantom Phoenix
+(Desktop, Console and Mobile versions)
+Daedalus Stormbow
+(Desktop, Console and Mobile versions)
+Ice
+Shadowflame
+(Desktop, Console and Mobile versions)
+Aerial Bane
+(Desktop, Console and Mobile versions)
+Tsunami
+Pulse
+(Desktop, Console, Old-gen console and Mobile versions)
+Eventide
+(Desktop, Console and Mobile versions)
+Phantasm
+(Desktop, Console and Mobile versions)
+Sharanga
+(Old-gen console and 3DS versions)
+Repeaters
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Hallowed
+Chlorophyte Shotbow
+Vulcan
+(Old-gen console and 3DS versions)
+Bullet
+consuming
+Manual
+Guns
+Flintlock Pistol
+Boomstick
+The Undertaker
+Handgun
+Shotgun
+Quad-Barrel Shotgun
+(Desktop, Console and Mobile versions)
+Revolver
+(Desktop, Console, Old-gen console and Mobile versions)
+Phoenix Blaster
+Onyx Blaster
+(Desktop, Console and Mobile versions)
+Venus Magnum
+Sniper Rifle
+Egg Cannon
+(3DS version)
+Automatic
+Guns
+Minishark
+Pew-matic Horn
+(Desktop, Console and Mobile versions)
+Clockwork Assault Rifle
+Red Ryder
+(Desktop, Console, Old-gen console and Mobile versions)
+Gatligator
+(Desktop, Console, Old-gen console and Mobile versions)
+Megashark
+Musket
+Tactical Shotgun
+Uzi
+Chain Gun
+Xenopopper
+(Desktop, Console and Mobile versions)
+Vortex Beater
+(Desktop, Console and Mobile versions)
+S.D.M.G.
+(Desktop, Console and Mobile versions)
+Rocket
+consuming
+Proximity Mine Launcher
+Rocket Launcher
+Grenade Launcher
+Snowman Cannon
+Electrosphere Launcher
+(Desktop, Console and Mobile versions)
+Celebration
+(Desktop, Console and Mobile versions)
+Celebration Mk2
+(Desktop, Console and Mobile versions)
+Other Ranged Weapons
+Alternate
+Ammo
+Arrows
+Stake Launcher
+Bullets
+Candy Corn Rifle
+Rockets
+Stynger
+Jack 'O Lantern Launcher
+Nail Gun
+(Desktop, Console and Mobile versions)
+Special
+Ammo
+Darts
+Blowpipe
+Blowgun
+Dart Pistol
+(Desktop, Console and Mobile versions)
+Dart Rifle
+(Desktop, Console and Mobile versions)
+Gel
+Flamethrower
+Elf Melter
+Fallen Star
+Star Cannon
+Super Star Shooter
+(Desktop, Console and Mobile versions)
+Other
+Sandgun
+Snowball Cannon
+Coin Gun
+Unlimited
+Ammo
+Water Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime Gun
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintball Gun
+(Desktop, Console and Mobile versions)
+Harpoon
+Barrel Launcher
+(Desktop, Console and Mobile versions)
+Toxikarp
+(Desktop, Console and Mobile versions)
+Piranha Gun
+Consumable
+Paper Airplanes
+(Desktop, Console and Mobile versions)
+Snowball
+Mud Ball
+Rotten Egg
+Shuriken
+Throwing Knife
+Bone
+(Desktop, Console and Mobile versions)
+Poisoned
+Star Anise
+(Desktop, Console, Old-gen console and Mobile versions)
+Spiky Ball
+Frost Daggerfish
+(Desktop, Console and Mobile versions)
+Javelin
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Bone
+Molotov Cocktail
+(Desktop, Console, Old-gen console and Mobile versions)
+Beenade
+Grenade
+Sticky
+(Desktop, Console, Old-gen console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Happy
+(Desktop, Console and Mobile versions)
+Magic Weapons
+Direct
+Gem Staves
+Amethyst Staff
+Topaz Staff
+Sapphire Staff
+Emerald Staff
+Amber Staff
+(Desktop, Console and Mobile versions)
+Ruby Staff
+Diamond Staff
+Other
+Wand of Sparking
+(Desktop, Console and Mobile versions)
+Wand of Frosting
+(Desktop, Console and Mobile versions)
+Gray Zapinator
+(Desktop, Console and Mobile versions)
+Aqua Scepter
+Thunder Zapper
+(Desktop, Console and Mobile versions)
+Space Gun
+Ice Rod
+Killing Deck
+(Desktop, Console and Mobile versions)
+Golden Shower
+Demon Scythe
+Laser Rifle
+Magic Dagger
+Orange Zapinator
+(Desktop, Console and Mobile versions)
+Sky Fracture
+(Desktop, Console and Mobile versions)
+Shadowflame Hex Doll
+(Desktop, Console and Mobile versions)
+Crystal Serpent
+(Desktop, Console and Mobile versions)
+Leaf Blower
+Frost Staff
+Poison Staff
+Razorpine
+Heat Ray
+Venom Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Unholy Trident
+Bubble Gun
+Laser Machinegun
+(Desktop, Console and Mobile versions)
+Charged Blaster Cannon
+(Desktop, Console and Mobile versions)
+Last Prism
+(Desktop, Console and Mobile versions)
+Betsy's Wrath
+(Desktop, Console and Mobile versions)
+Zapinator
+(3DS version)
+Area Effect
+Vilethorn
+Nettle Burst
+Crimson Rod
+Nimbus Rod
+Clinger Staff
+(Desktop, Console and Mobile versions)
+Crystal Vile Shard
+(Desktop, Console and Mobile versions)
+Blood Thorn
+(Desktop, Console and Mobile versions)
+Magnet Sphere
+Rainbow Gun
+Inferno Fork
+Toxic Flask
+(Desktop, Console and Mobile versions)
+Tome of Infinite Wisdom
+(Desktop, Console and Mobile versions)
+Resonance Scepter
+(Desktop, Console and Mobile versions)
+Homing
+Bee Gun
+Book of Skulls
+Weather Pain
+(Desktop, Console and Mobile versions)
+Medusa Head
+(Desktop, Console and Mobile versions)
+Spirit Flame
+(Desktop, Console and Mobile versions)
+Wasp Gun
+Bat Scepter
+Razorblade Typhoon
+Nightglow
+(Desktop, Console and Mobile versions)
+Stellar Tune
+(Desktop, Console and Mobile versions)
+Spectre Staff
+Nebula Blaze
+(Desktop, Console and Mobile versions)
+Nebula Arcanum
+(Desktop, Console and Mobile versions)
+Bouncing
+Water Bolt
+Flower of Fire
+Crystal Storm
+Cursed Flames
+Flower of Frost
+Magical Harp
+Staff of Earth
+Shadowbeam Staff
+Controlled
+Magic Missile
+Flamelash
+Meteor Staff
+(Desktop, Console and Mobile versions)
+Rainbow Rod
+Life Drain
+(Desktop, Console and Mobile versions)
+Blizzard Staff
+Lunar Flare
+(Desktop, Console and Mobile versions)
+Summon Weapons
+Minions
+Finch Staff
+(Desktop, Console and Mobile versions)
+Slime Staff
+Flinx Staff
+(Desktop, Console and Mobile versions)
+Digtoise
+(Desktop, Console and Mobile versions)
+Abigail's Flower
+(Desktop, Console and Mobile versions)
+Mushroom Staff
+(Desktop, Console and Mobile versions)
+Cattiva
+(Desktop, Console and Mobile versions)
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Vampire Frog Staff
+(Desktop, Console and Mobile versions)
+Imp Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Blade Staff
+(Desktop, Console and Mobile versions)
+Sanguine Staff
+(Desktop, Console and Mobile versions)
+Optic Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Pygmy Staff
+Raven Staff
+Desert Tiger Staff
+(Desktop, Console and Mobile versions)
+Tempest Staff
+Deadly Sphere Staff
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Xeno Staff
+(Desktop, Console and Mobile versions)
+Stardust Cell Staff
+(Desktop, Console and Mobile versions)
+Stardust Dragon Staff
+(Desktop, Console and Mobile versions)
+Sentries
+Houndius Shootius
+(Desktop, Console and Mobile versions)
+Barnacle Staff
+(Desktop, Console and Mobile versions)
+Queen Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Staff of the Frost Hydra
+Rainbow Crystal Staff
+(Desktop, Console and Mobile versions)
+Lunar Portal Staff
+(Desktop, Console and Mobile versions)
+Ballista Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Explosive Trap Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Flameburst Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Lightning Aura Cane/Rod/Staff
+(Desktop, Console and Mobile versions)
+Whips
+(Desktop, Console and Mobile versions)
+Cobwhip
+Slime Whip
+Leather Whip
+Soulscourge
+Vasculash
+Snapthorn
+Starcrash
+Spinal Tap
+Firecracker
+Cool Whip
+Durendal
+Vulgar Display of Flower
+Morning Star
+Dark Harvest
+Electric Eel
+Kaleidoscope
+Constellation
+Possession
+Other Weapons
+Explosive
+Bomb
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Scarab
+(Desktop, Console and Mobile versions)
+Power
+(Desktop, Console and Mobile versions)
+Sticky Power
+(Desktop, Console and Mobile versions)
+Dynamite
+Sticky
+(Desktop, Console and Mobile versions)
+Bouncy
+(Desktop, Console and Mobile versions)
+Bomb Fish
+(Desktop, Console and Mobile versions)
+Holy Hand Grenade
+(3DS version)
+Placeable
+Snowball Launcher
+Cannon
+Bunny Cannon
+Land Mine
+(
+Traps
+)
+(
+Lava
+)
+Thrown
+Holy Water
+Unholy
+Blood
+(Desktop, Console and Mobile versions)
+Pretty Mirror
+(Desktop, Console and Mobile versions)
+Tool Weapon
+Acorn Slingshot
+(Desktop, Console and Mobile versions)
+Flare Gun
+View or edit this template
+Furniture
+:
+Crafting Stations
+Light Sources
+Storage Items
+Other Items
+Crafting Stations
+Pre-Hardmode
+By Hand
+Work Bench
+Furnace
+Hellforge
+Iron Anvil
+Lead Anvil
+Sawmill
+Placed Bottle
+Alchemy Table
+(Desktop, Console and Mobile versions)
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Chair
+Table
+Bookcase
+Loom
+Campfire
+Cooking Pot
+Cauldron
+Keg
+Teapot
+(Desktop, Console and Mobile versions)
+Tinkerer's Workshop
+Imbuing Station
+Sink
+(Desktop, Console and Mobile versions)
+Hardmode
+Adamantite Forge
+Titanium Forge
+Mythril Anvil
+Orichalcum Anvil
+Autohammer
+Blend-O-Matic
+Ancient Manipulator
+(Desktop, Console and Mobile versions)
+Themed
+(Desktop, Console, Old-gen console and Mobile versions)
+Bone Welder
+(Desktop, Console, Old-gen console and Mobile versions)
+Decay Chamber
+(Desktop, Console and Mobile versions)
+Flesh Cloning Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Glass Kiln
+(Desktop, Console, Old-gen console and Mobile versions)
+Honey Dispenser
+(Desktop, Console, Old-gen console and Mobile versions)
+Ice Machine
+(Desktop, Console, Old-gen console and Mobile versions)
+Lihzahrd Furnace
+(Desktop, Console, Old-gen console and Mobile versions)
+Living Loom
+(Desktop, Console, Old-gen console and Mobile versions)
+Sky Mill
+(Desktop, Console, Old-gen console and Mobile versions)
+Solidifier
+Steampunk Boiler
+(Desktop, Console, Old-gen console and Mobile versions)
+Environment
+Water
+Lava
+Honey
+Shimmer
+(Desktop, Console and Mobile versions)
+Altar
+Other
+Crystal Ball
+Dye Vat
+(Desktop, Console, Old-gen console and Mobile versions)
+Heavy Assembler
+(Desktop, Console, Old-gen console and Mobile versions)
+Meat Grinder
+Extractinator
+Chlorophyte Extractinator
+(Desktop, Console and Mobile versions)
+Light Sources
+Placeable
+Suitable
+for housing
+Torches
+Fireplace
+(Desktop, Console and Mobile versions)
+Candelabras
+Candles
+Peace
+(Desktop, Console and Mobile versions)
+Water
+Shadow
+(Desktop, Console and Mobile versions)
+Chandeliers
+Lamps
+(Desktop, Console, Old-gen console and Mobile versions)
+Lanterns
+Heart Lantern
+Star in a Bottle
+Chinese Lantern
+Christmas lights
+Jack 'O Lantern
+Tiki Torch
+Skull Lantern
+Hanging Brazier
+(Desktop, Console and Mobile versions)
+Unsuitable
+for housing
+Lamp Post
+Campfire
+Disco Ball
+Furnace
+Hellforge
+Adamantite Forge
+Titanium Forge
+Lihzahrd Altar
+Lava Lamp
+(Desktop, Console and Mobile versions)
+Plasma Lamp
+(Desktop, Console and Mobile versions)
+Portable
+Torches
+Candles
+Glowstick
+Sticky
+Bouncy
+(Desktop, Console and Mobile versions)
+Spelunker
+(Desktop, Console and Mobile versions)
+Fairy
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Mining Helmet
+Jellyfish Necklace
+Flare Gun
+Storage Items
+Chests
+Ash Wood
+(Desktop, Console and Mobile versions)
+Bamboo
+(Desktop, Console and Mobile versions)
+Bone
+(Desktop, Console and Mobile versions)
+Boreal Wood
+(Desktop, Console, Old-gen console and Mobile versions)
+Cactus
+Crystal
+(Desktop, Console and Mobile versions)
+Dead Man's
+(Desktop, Console and Mobile versions)
+Dungeon
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Green
+(Desktop, Console, Old-gen console and Mobile versions)
+Pink
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console and Mobile versions)
+Ebonwood
+Flesh
+(Desktop, Console and Mobile versions)
+Frozen
+Glass
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Gold
+Golden
+(Desktop, Console and Mobile versions)
+Golf Chest
+(Desktop, Console and Mobile versions)
+Honey
+Ivy
+Lesion
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Living Wood
+Marble
+(Desktop, Console and Mobile versions)
+Martian
+(Desktop, Console and Mobile versions)
+Mushroom
+Nebula
+(Desktop, Console and Mobile versions)
+Obsidian
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Pumpkin
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Rich Mahogany
+Sandstone
+(Desktop, Console and Mobile versions)
+Shadewood
+Shadow
+Slime
+Skyware
+Solar
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Spooky
+(Desktop, Console, Old-gen console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Steampunk
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Water
+Web Covered
+Biome Chests
+Corruption
+Crimson
+Ice
+Jungle
+Hallowed
+Desert
+(Desktop, Console and Mobile versions)
+Other
+Piggy Bank
+Safe
+Defender's Forge
+(Desktop, Console and Mobile versions)
+Void Vault
+(Desktop, Console and Mobile versions)
+Trash Can
+Barrel
+Dressers
+(Desktop, Console and Mobile versions)
+Mannequin
+Womannequin
+(Desktop, Console, Old-gen console and Mobile versions)
+Hat Rack
+(Desktop, Console and Mobile versions)
+Item Flask
+(Desktop, Console and Mobile versions)
+Other Items
+Housing
+Tables
+Pianos
+Bathtubs
+Dressers
+Bookcases
+Chairs
+Beds
+Sofas
+(Desktop, Console, Old-gen console and Mobile versions)
+Benches
+Throne
+Chippy's Couch
+(Desktop, Console and Mobile versions)
+Floor & Ceiling
+Pylons
+(Desktop, Console and Mobile versions)
+Universal Pylon
+Bars
+Books
+Bottle
+Cups
+(Desktop, Console, Old-gen console and Mobile versions)
+Mug
+Pink Vase
+Decorative Healing Potion
+(Desktop, Console and Mobile versions)
+Decorative Mana Potion
+(Desktop, Console and Mobile versions)
+Bowls
+Butterfly jars
+Prismatic Lacewing Jar
+(Desktop, Console and Mobile versions)
+Cages
+Coin Piles
+(Desktop, Console, Old-gen console and Mobile versions)
+Christmas Tree
+Christmas Tree decorations
+(Desktop, Console, Old-gen console and Mobile versions)
+Coral
+Crates
+Crystal Shard
+Decorative Banners
+War Table Banner
+(Desktop, Console and Mobile versions)
+Decorative Statues
+Desert Spirit Lamp
+(Desktop, Console and Mobile versions)
+Dragonfly jars
+(Desktop, Console and Mobile versions)
+Fairy jars
+(Desktop, Console and Mobile versions)
+Fancy Dishes
+(Desktop, Console, Old-gen console and Mobile versions)
+Fish Bowls
+Gems
+Golf trophies
+(Desktop, Console and Mobile versions)
+Hanging Pot
+(Desktop, Console and Mobile versions)
+Herbs
+(Desktop, Console and Mobile versions)
+Jellyfish jars
+Lawn Flamingo
+(Desktop, Console and Mobile versions)
+Magic Droppers
+(Desktop, Console and Mobile versions)
+Minecart Track
+Booster
+Pressure Plate
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Pin Flags
+(Desktop, Console and Mobile versions)
+Pin Wheel
+(Desktop, Console and Mobile versions)
+Plate
+(Desktop, Console and Mobile versions)
+Platforms
+Planter Box
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Potted Trees
+(Desktop, Console and Mobile versions)
+Lava Plants
+(Desktop, Console and Mobile versions)
+Crystal Plants
+(Desktop, Console and Mobile versions)
+Presents
+Party Present
+(Desktop, Console and Mobile versions)
+Relics
+(Desktop, Console and Mobile versions)
+Rock Golem Head
+(Desktop, Console and Mobile versions)
+Seashells
+(Desktop, Console, Old-gen console and Mobile versions)
+Seaweed Planter
+Ship in a Bottle
+Silly Tied Balloons
+(Desktop, Console and Mobile versions)
+Silly Tied Bundle of Balloons
+(Desktop, Console and Mobile versions)
+Vases
+Wall
+Animal skins
+(Desktop, Console, Old-gen console and Mobile versions)
+Catacomb
+Compass Rose
+Hanging Skeleton
+Holly
+(Desktop, Console, Old-gen console and Mobile versions)
+Life Preserver
+Living Fire Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Paintings
+Racks
+(Desktop, Console, Old-gen console and Mobile versions)
+Weapon Rack
+(Desktop, Console, Old-gen console and Mobile versions)
+Item Frame
+(Desktop, Console and Mobile versions)
+Ropes
+Chain
+Ship's Wheel
+Trophies
+Treasure Map
+Wall Anchor
+Wall Skeleton
+Wooden Beam
+Functional
+Grandfather Clocks
+Sign
+Tattered Wood Sign
+(Desktop, Console and Mobile versions)
+Announcement Box
+(Desktop, Console and Mobile versions)
+Tombstone
+Target Dummy
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Crystal Ball
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Enemy Banners
+Bast Statue
+(Desktop, Console and Mobile versions)
+Sunflower
+Campfires
+Fireplace
+(Desktop, Console and Mobile versions)
+Heart Lantern
+Star in a Bottle
+Water Candle
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Clay Pot
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Lihzahrd Altar
+Eternia Crystal Stand
+(Desktop, Console and Mobile versions)
+Land Mine
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Pigronata
+(Desktop, Console and Mobile versions)
+Snowball Launcher
+Cannon
+Bunny Cannon
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Boulder
+Bouncy
+(Desktop, Console and Mobile versions)
+Life Crystal
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Spider
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Rainbow
+(Desktop, Console and Mobile versions)
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Arrow Signs
+(Desktop, Console and Mobile versions)
+Drum Set
+(Desktop, Console and Mobile versions)
+Golf Tee
+(Desktop, Console and Mobile versions)
+Weather Vane
+(Desktop, Console and Mobile versions)
+Wiring
+Doors
+Tall Gate
+(Desktop, Console and Mobile versions)
+Trap Door
+(Desktop, Console and Mobile versions)
+Music Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Monoliths
+(Desktop, Console and Mobile versions)
+Echo Chamber
+(Desktop, Console and Mobile versions)
+Water fountains
+Chimney
+(Desktop, Console and Mobile versions)
+Bubble Machine
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Firework Rockets
+Fog Machine
+(Desktop, Console and Mobile versions)
+Party Center
+(Desktop, Console and Mobile versions)
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Functional Statues
+Lever
+Switch
+Detonator
+(Desktop, Console and Mobile versions)
+Pressure Plates
+Timers
+Actuator
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Explosives
+Pumps
+Teleporter
+Sensor
+(Desktop, Console and Mobile versions)
+Geyser
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Environment
+Antlion Eggs
+(Desktop, Console and Mobile versions)
+Bee Hive
+(Desktop, Console and Mobile versions)
+Coin Stashes
+Crimson Heart
+Replica
+(Desktop, Console and Mobile versions)
+Fallen Log
+(Desktop, Console and Mobile versions)
+Larva
+Mushrooms
+Plantera's Bulb
+Plants
+Strange Plants
+(Desktop, Console and Mobile versions)
+Pot
+Shadow Orb
+Replica
+(Desktop, Console and Mobile versions)
+Tree
+Giant Glowing Mushroom
+Other

@@ -1,0 +1,185 @@
+Speedrun Timer
+An example of the speedrun timer, reading 1 hour, 37 minutes, 48 seconds, and 910 milliseconds.
+The
+Speedrun Timer
+is a timer that tracks how long the player has been playing on the current world. It can be toggled in the
+Configuration options
+menu.
+When enabled, the timer is located at the top center of the player's screen by default, which can be moved through configuration options. The timer displays time in a
+hh:mm:ss:ff
+format, specifying to the hour, minute, second, and hundredths of a second. If the timer exceeds a day, an additional digit shows up for the amount of days elapsed, changing the time format to
+d:hh:mm:ss:ff
+. The timer begins as soon as the player loads into any world for the first time.
+The time is tracked per player, and will persist if the player travels to different worlds. The timer does not run while the player is not in any world.
+Splits
+[
+edit
+]
+A
+split
+is a term used in general speedrunning to define a section of a run. On the speedrun timer, the first kill of each boss automatically saves a split. When a boss has been defeated, an additional timer displays beneath the main timer which shows the map icon of the previously defeated boss and the exact time the boss is defeated based on the main timer. If multiple bosses have been defeated, only the latest split will be shown.
+The following is a list of bosses and their icons on the split timer:
+Icon
+Boss
+King Slime
+Desert Scourge
+Eye of Cthulhu
+Crabulon
+Eater of Worlds
+Brain of Cthulhu
+The Hive Mind
+The Perforators
+Queen Bee
+Skeletron
+Deerclops
+The Slime God
+Wall of Flesh
+Queen Slime
+Cryogen
+The Twins
+Aquatic Scourge
+The Destroyer
+Brimstone Elemental
+Skeletron Prime
+Calamitas Clone
+Plantera
+Leviathan and Anahita
+Astrum Aureus
+Golem
+The Plaguebringer Goliath
+Empress of Light
+Duke Fishron
+Ravager
+Lunatic Cultist
+Astrum Deus
+Moon Lord
+Profaned Guardians
+Dragonfolly
+Providence, the Profaned Goddess
+Ceaseless Void
+Signus, Envoy of the Devourer
+Storm Weaver
+Polterghast
+The Old Duke
+The Devourer of Gods
+Yharon, Dragon of Rebirth
+Exo Mechs
+Supreme Witch, Calamitas
+Primordial Wyrm
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+1.5.0.001
+: Introduced.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

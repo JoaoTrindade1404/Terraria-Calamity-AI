@@ -1,0 +1,230 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Huge Dragon Egg
+Statistics
+Type
+Grab bag
+Dimensions
+2 wide × 2 high
+Tooltip
+May hatch into something wonderful!
+Right click to open
+Rarity
+03*
+Sell
+1
+GC
+Research
+1 required
+Internal
+Item ID
+:
+6142
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+:
+752
+Not to be confused with
+Dragon Egg
+.
+Player standing next to a Huge Dragon Egg.
+The
+Huge Dragon Egg
+is a consumable
+grab bag
+item, which can be opened with
+⚷
+Open / Activate
+from within the player's inventory and contains either a
+Chillet
+or
+Chillet Ignis
+. It is rarely found placed in the
+Cavern
+layer.
+Contents
+1
+Drops
+2
+Notes
+3
+Trivia
+4
+See also
+5
+History
+6
+References
+Drops
+[
+edit
+]
+Loot
+Item
+Quantity
+Chance
+Chillet
+(Desktop, Console and Mobile versions)
+1
+1/2 (50%)
+Chillet Ignis
+(Desktop, Console and Mobile versions)
+1/2 (50%)
+Notes
+[
+edit
+]
+Huge Dragon Eggs are highlighted by the
+Spelunker
+buff and are detected by the
+Metal Detector
+.
+[
+1
+]
+There is a limited number of Huge Dragon Eggs in each world that are placed during
+world generation
+, and more do not generate afterwards. This number is 6 in
+small
+worlds, 9 in medium worlds and 12 in large worlds.
+[
+2
+]
+They can only generate within the cavern layer, and not in
+the Underworld
+. In
+Remix
+worlds, they additionally cannot generate within the 150 tiles directly above the Underworld.
+They cannot generate within 100 tiles of the true left and right
+world borders
+.
+They can only generate in a spot if there are no other Huge Dragon Eggs within a 41×41-tile square centered on it.
+[
+3
+]
+They can only generate on top of the following blocks:
+[
+4
+]
+Dirt Block
+Stone Block
+(including
+moss
+-growing
+variants)
+Ebonstone Block
+Crimstone Block
+Pearlstone Block
+Grass
+Corrupt grass
+Crimson grass
+Hallowed grass
+Mowed grass
+Mowed Hallowed grass
+Mushroom grass
+Ash grass
+Mud Block
+Hive
+This refers only to the right of the two blocks below the Huge Dragon Egg. The type of the left one is ignored and may be anything else.
+The number of attempts made by the game to generate Huge Dragon Eggs is limited to 10,000.
+[
+2
+]
+As some of the attempts may fail (due to not meeting the conditions outlined above), this hard limit means it is possible that fewer than the maximum of 6/9/12 Huge Dragon Eggs are generated in a world.
+Trivia
+[
+edit
+]
+This item, as well as its behavior, is a direct reference to the
+item with the same name
+in
+Palworld
+, in which Huge Dragon Eggs can appear in various areas and hatch into Pals.
+See also
+[
+edit
+]
+Huge Dragon Egg
+at the Palworld Wiki
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Introduced.
+Console version
+Console 1.4.5
+: Introduced.
+Nintendo Switch version
+Switch 1.4.5
+: Introduced.
+Mobile version
+Mobile 1.4.5
+: Introduced.
+References
+[
+edit
+]
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, methods
+Initialize_TileAndNPCData1()
+in
+Terraria.Main.cs
+and
+SetTileValue()
+in
+Terraria.Main.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+2.0
+2.1
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+PlaceChilletEggs()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+NoNearbyChilletEggs()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.5.4
+source code, method
+HasValidGroundForChilletEggBelowSpot()
+in
+Terraria.WorldGen.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.

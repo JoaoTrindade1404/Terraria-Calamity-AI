@@ -1,0 +1,225 @@
+This page describes software not developed by Re-Logic.
+Software listed on this page has not been tested and is not endorsed by Terraria Wiki, wiki.gg, Re-Logic, or their respective employees. Use it at your own risk.
+By downloading any third party software, you acknowledge that you cannot hold
+anyone
+responsible for any adverse effects to your devices, your game, or your online accounts.
+Map viewers
+are 3rd-party programs that analyze saved maps and display their contents in one easily-viewable graphic.
+Map viewers are useful for finding
+Floating Islands
+and other resources, as well as providing a total world view not otherwise attainable. Some programs also provide advanced tools for checking map variables, checking
+Chest
+contents, and even altering maps in various ways.
+Contents
+1
+TEdit
+2
+TManager
+3
+TerraMap
+4
+Terrafirma
+5
+Terraria Map Editor
+6
+Terraria Worlds Viewer (Updated for v1.4.5.4+)
+7
+MoreTerra
+8
+Omnitool
+TEdit
+[
+edit
+]
+TEdit
+Type
+Map Editor
+Author
+BinaryConstruct
+Platform
+Latest version
+5.1.0-beta4
+Compatible with
+Terraria
+1.4.5
+Download
+binaryconstruct.com
+GitHub
+A powerful map editor and viewer for Windows. Its countless features can be used to copy naturally generated structures or cleanse the
+Evil Biome
+, for example.
+Documentation
+Thread
+TManager
+[
+edit
+]
+TManager
+Type
+Map Viewer
+Author
+Jbro129
+Platform
+Compatible with
+Terraria
+1.4.5
+Download
+Google Play Store
+TManager is a free mobile Terraria hub app where users can explore and download world and players. TManager has recently introduced a World Analyzer feature that allows users to reveal the maps of their Terraria worlds, search for specific tiles in their worlds, and find specific biomes.
+TManager World Analyzer
+TerraMap
+[
+edit
+]
+TerraMap
+Type
+Map Viewer
+Author
+Jason Coon
+Platform
+Native
+Web-based
+Latest version
+1.5
+Compatible with
+Terraria
+1.4.5
+Download
+GitHub
+GitHub.io
+TerraMap lets you pan and zoom around in an interactive map and dynamically highlight items, items in Chests, Dungeons, NPCs, etc. It also supports headless, unattended world map image generation via command-line, complete with highlight capability.
+An alternate version,
+TerraMap Online
+, is a web app version of TerraMap that lets you use all its features from an in-browser interface.
+Terrafirma
+[
+edit
+]
+TerraFirma
+Type
+Map Viewer
+Author
+mrkite
+Platform
+Latest version
+4.0.1
+Compatible with
+Terraria
+1.4.5.3
+Download
+seancode.com
+Pan and zoom maps with full game textures and lighting applied (textures require a local Terraria installation). Inspect chests and signs with right-click. Quickly jump to spawn, NPC houses, and Chests containing specific items. A variety of Save options to showcase your creations.
+If textures do not display and the "Use Textures" option of the "View" menu is grayed out, click Help -> Settings, uncheck "Autodetect Texture Folder", click "Browse...", and locate the
+\Content\Images
+folder of your Terraria installation. Close and restart Terrafirma for this setting to take effect.
+Thread
+Terraria Map Editor
+[
+edit
+]
+Terraria Map Editor
+Type
+Map Editor
+Author
+cokolele
+Platform
+Latest version
+4.0.1
+Compatible with
+Terraria
+1.4.4.9
+Download
+terraria-map-editor.com
+GitHub
+A cross-platform online web application that lets you edit and view Terraria maps.
+Terraria Worlds Viewer (Updated for v1.4.5.4+)
+[
+edit
+]
+Terraria Worlds Viewer
+Type
+Map Viewer
+Author
+Jupisoft
+Platform
+Latest version
+1.4.5.4
+Compatible with
+Terraria
+1.4.5.4
+Download
+[1]
+Terraria Worlds Viewer is a .NET Framework application capable of loading a Terraria world and display all the existing blocks and liquids inside. By default it uses a 1x zoom, where 1 pixel equals 1 block, but it also includes 2x, 3x and 4x zoom. It also shows the block coordinate where the mouse cursor is, as well as the ID of the block and the block name, and also the ID of the liquid and liquid name. It even shows the world seed. It can export the full world map as .PNG format, even supporting the current zoom level. Also allows to copy the world image and even the world seed. It's a very simple but quick and effective tool to get a full overview of any world or to find any chest, ore or treasure, since it draws the liquids with transparency, allowing to see if there's anything inside of them, as well as several options to filter or remove ores, liquids or walls. Finally the worlds will always be loaded as read-only, so they'll never be modified in any way.
+It now has smooth scrolling or map dragging with left click and the block filtering is done only by alternating the middle mouse button. Finally the status bar now shows a lot more useful world info.
+The included images show its GUI, context menu and a rendered and exported world map from the Terraria v1.4.5.1 world with the seed: 3.3.2.0.1247894766.
+Updated download link for Terraria v1.4.5.4+ here (with EXE, Source Code, mirrors and virus scans):
+https://forums.terraria.org/index.php?threads/terraria-v1-4-5-4-world-viewer-with-full-map-png-export-zooms-block-filters-hidden-liquids-support-for-previous-versions.146151/
+MoreTerra
+[
+edit
+]
+MoreTerra
+Type
+Map Viewer
+Author
+UberJumper
+noroom
+Solsund (current)
+Platform
+Latest version
+1.16
+Compatible with
+Terraria
+1.3.5.3
+Download
+GitHub
+A map viewer that generates .PNGs which can be marked for map features, item locations, and
+Chests
+containing specific
+items
+.
+Latest Thread
+noroom Thread
+UberJumper Thread
+Omnitool
+[
+edit
+]
+Omnitool
+Type
+Map Generator/Viewer
+Author
+Berserker66
+Platform
+Latest version
+18.5.1
+Compatible with
+Terraria
+1.3.4.3
+Download
+Official Terraria Forums
+GitHub
+An extensible, open source, tool collection that merges many conveniences of other tools into a GUI. Available in multiple languages, Omnitool creates world backups and maps worlds on launch. It comes with several plugins to provide more uses, and more plugins may be found on the TerrariaOnline forums.
+Features:
+Custom Made World Generators
+Planetoids
+Flatworld
+Dungeon Arena
+World from Image
+World Mapping
+Saves .png map files in your terraria saves directory, for viewing with image viewers.
+Clicking on a world listing also renders the world similar to Terraria or Terrafirma.
+Available in twelve languages.
+Can render Worlds with 16x16 pixels per block, like Terraria
+View or edit this template
+Terraria-related software
+Servers
+(
+TShock
+)
+Map viewers
+Inventory editors
+Mods
+(
+tModLoader
+)

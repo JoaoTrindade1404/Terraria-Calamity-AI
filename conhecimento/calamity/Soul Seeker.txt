@@ -1,0 +1,1044 @@
+Soul Seeker
+Statistics
+Type
+Flying Enemy
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Not to be confused with
+Soul Slurper
+, a
+Pre-Hardmode
+enemy that spawns in the
+Brimstone Crag
+.
+Soul Seekers
+are
+Hardmode
+and post-
+Moon Lord
+boss servants
+that are summoned by
+Calamitas Clone
+and
+Supreme Witch, Calamitas
+.
+Contents
+1
+Types
+2
+Behavior
+3
+Notes
+4
+Tips
+5
+Trivia
+5.1
+Bestiary
+entries
+6
+History
+Types
+[
+edit
+]
+Soul Seeker
+Statistics
+Type
+Flying Enemy
+Damage
+0 (Contact)
+44 /
+88
+/
+132
+(Brimstone Dart)
+Max Life
+2500 /
+5000
+/
+5625
+/
+3375
+Defense
+10
+KB
+Resist
+100%
+Inflicts
+debuff
+Brimstone Flames
+100% chance
+Debuff duration
+3 seconds (Brimstone Dart)
+Debuff tooltip
+Incinerating both body and mind
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Sounds
+Hurt
+Killed
+Soul Seeker
+Supreme
+Statistics
+Type
+Flying Enemy
+Damage
+0 (Contact)
+160 /
+320
+/
+480
+(Brimstone Dart)
+Max Life
+28,000 /
+56,000
+/
+84,000
+Defense
+60
+DR
+25%
+KB
+Resist
+0%
+Inflicts
+debuff
+Vulnerability Hex
+100% chance
+Debuff duration
+2 seconds (Brimstone Dart)
+Debuff tooltip
+Your mental fortitude is fading
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Sounds
+Killed
+Brimstone Dart
+Behavior
+[
+edit
+]
+Both variants circle their respective boss, attacking by firing
+Brimstone Darts
+. The normal Soul Seekers stay close to the Calamitas Clone, acting as a shield to protect her while also providing additional firepower. The Supreme Soul Seekers surround Calamitas in a ring while firing at the player in sync, serving as an additional type of obstacle that must be passed to continue damaging the boss. Supreme Soul Seekers' eyes will glow red as a warning shortly before firing, and they cannot fire if the player is too close to them.
+Notes
+[
+edit
+]
+5
+/
+10
+normal Soul Seekers spawn when Calamitas Clone is at 35% health.
+10 Supreme Soul Seekers spawn when Calamitas is at 20% health.
+Calamitas will be immune to damage until all Supreme Soul Seekers are defeated.
+Supreme Soul Seekers have the following resistances, taking:
+75% damage from
+Yharim's Crystal
+.
+70% damage from
+Zenith
+.
+60% damage from
+Supernova
+'s stealth strike explosion and
+Subsuming Vortex
+.
+20% damage from the
+Chicken Cannon
+'s explosions.
+Tips
+[
+edit
+]
+Weapons that have a large area of effect or pierce will kill them easily.
+Trivia
+[
+edit
+]
+Bestiary
+entries
+Soul Seeker:
+"The Clone's attempt at wielding the souls of the damned as weapons, these retain slightly more autonomy than their Azafurian brethren. And yet given the striking resemblance the bear to the Clone's shell, it's arguable that they might be further from Calamitas' current soul seekers than those found in Azafure's ruins."
+Supreme Soul Seeker:
+"Created through a marriage of brimstone magic and necromancy, these foul beings serve their master's whims unflinchingly. What they lack in sheer power they make up for in both sheer numbers and suprising amount of coordination."
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed normal Soul Seeker's dart damage from 70 /
+112
+/
+128
+/
+144
+/
+216
+to 44 /
+88
+/
+132
+.
+Nerfed Supreme Soul Seeker's dart damage from 250 /
+440
+/
+464
+/
+488
+/
+750
+to 160 /
+320
+/
+480
+.
+Normal Soul Seeker no longer has 10% damage reduction.
+Normal Soul Seeker's darts now have a dark orange filter.
+Supreme Soul Seeker is now immune to Vulnerability Hex and True Vulnerability Hex.
+Supreme Soul Seekers now have a randomized animation offset.
+Supreme Soul Seeker resist changes:
+No longer takes 115% damage from The Atom Splitter.
+Now takes 60% damage from Subsuming Vortex instead of 50%, and 20% damage from Chicken Cannon instead of 15%.
+No longer takes 90% damage from Celestus, Executioner's Blade's stealth strike, or Surge Driver's right-click comets.
+Supreme Soul Seeker now has a black background in the bestiary.
+Fixed both variants having contact damage for 1 frame when initially spawned in.
+Fixed both variants becoming disjointed if their velocity is changed.
+2.0.4.003
+: Normal Soul Seekers now always target the same player until they die.
+2.0.4.001
+:
+Normal Soul Seekers now have 25% less health and 10% less damage in Master Mode.
+Buffed Supreme Soul Seeker's health from 14,000 /
+28,000
+/
+42,000
+to 28,000 /
+56,000
+/
+84,000
+.
+Supreme Soul Seekers now have a telegraph before firing their darts, darts start off slow and accelerate over time, and they will no longer fire darts if the player is too close to them.
+Supreme Soul Seekers now take 60% damage from Supernova's stealth strike explosion.
+Both variants are no longer immune to lifesteal.
+Fixed scaling issues with Supreme Soul Seeker's drawing.
+2.0.3.007
+:
+Supreme Soul Seeker no longer takes 70% damage from Murasama.
+Fixed both bestiary entries using the wrong apostrophe.
+2.0.3.005
+:
+Supreme Soul Seeker now takes 50% damage from Subsuming Vortex instead of 60%.
+Supreme Soul Seeker now takes 70% damage from Zenith.
+2.0.3.003
+: Supreme Soul Seeker now takes 60% damage from Subsuming Vortex.
+2.0.3.002
+: Both variants are now affected by the
+Boss Health Boost Percentage
+configuration option.
+2.0.2.002
+: Both variants now properly display vanilla debuff colors and Hunter Potion effects.
+2.0.2.001
+: Changed normal Soul Seeker's Bestiary entry from "Guardians were brought together by Calamitas to shield its body from blows. It is possible that they are soul slurpers empowered and enslaved by a different brand of magic than brimstone." to "Guardians were brought together by the clone to shield its body from blows. It is possible that they are soul slurpers empowered and enslaved by a different brand of magic than brimstone."
+2.0.1.003
+: Supreme Soul Seekers now deal half as much damage during Boss Rush.
+2.0.0.001
+: Nerfed Supreme Soul Seeker Brimstone Dart damage from 320 /
+480
+/
+504
+/
+532
+to 250 /
+440
+/
+464
+/
+476
+.
+1.5.1.001
+:
+Buffed normal Soul Seeker Brimstone Dart damage from 60 /
+100
+/
+108
+/
+116
+to 70 /
+112
+/
+128
+/
+140
+.
+Nerfed Supreme Soul Seeker Brimstone Dart damage from 350 /
+528
+/
+556
+/
+572
+to 320 /
+480
+/
+504
+/
+532
+.
+Normal Soul Seeker is now vulnerable to cold and water debuffs, but resistant to heat debuffs.
+Supreme Soul Seeker is now vulnerable to cold debuffs, but resistant to heat debuffs.
+1.5.0.001
+:
+Both variants are no longer immune to any debuffs except Confused, Pearl Aura, Abyssal Flames, and Brimstone Flames.
+Both variants now have gores.
+Normal Soul Seekers can no longer fire while Calamitas is firing a barrage of lasers.
+Nerfed Supreme Soul Seeker health from 50,000 /
+90,000
+/
+170,000
+to 15,000 /
+24,000
+/
+28,000
+.
+Nerfed Supreme Soul Seeker damage reduction from 35% to 25%.
+Resprited Supreme Soul Seeker. Previous sprite was
+1.4.5.004
+:
+Fixed a visual issue that caused Soul Seekers to have displaced afterimages.
+Fixed an audio error that caused Supreme Soul Seeker sound effects to be incredibly loud in multiplayer.
+1.4.5.003
+:
+Now has gores.
+Resprited normal Soul Seeker. Previous sprite was
+1.4.5.002
+: Normal variant is no longer immune to the Life Drain debuff.
+1.4.4.001
+: Both variants now have glowmasks.
+1.4.3.002
+: Normal Soul Seekers are no longer immune to Abyssal Flames, Armor Crunch, Cursed Inferno, Daybroken, Demon Flames, Frostburn, God Slayer Inferno, Holy Flames, Marked for Death, Nightwither, Plague, Shred, Silva Stun, Sulphuric Poisoning, or Whispering Death.
+1.4.3.001
+:
+Nerfed normal Soul Seeker's contact damage from 40 /
+80
+/
+100
+/
+114
+to 40 /
+80
+/
+96
+/
+105
+.
+Nerfed normal Soul Seeker's dart damage from 60 /
+100
+/
+125
+/
+143
+to 60 /
+100
+/
+105
+/
+108
+.
+Normal Soul Seekers are no longer immune to Betsy's Curse.
+Normal Soul Seekers are now summoned at 35% health instead of 50%.
+1.4.2.106
+:
+Nerfed normal Soul Seeker contact damage from 60 /
+120
+to 40 /
+80
+, buffed laser damage from
+88
+to
+100
+, and nerfed defense from 20 to 10.
+Nerfed supreme Soul Seeker defense from 100 to 80.
+1.4.2.103
+: Nerfed normal Soul Seeker health from 3750 /
+7500
+to 2500 /
+5000
+.
+1.4.2.101
+: Both variants are now vulnerable to Cursed Inferno.
+1.4.2.001
+:
+Both variants can no longer be lifestealed off of.
+Normal Soul Seeker now has gores.
+1.4.0.001
+:
+Buffed Supreme Soul Seeker's Brimstone Barrage damage from 300 /
+480
+to 400 /
+600
+.
+Nerfed normal Soul Seeker damage reduction from 25% to 10%, and Supreme Soul Seeker damage reduction from 50% to 35%.
+Decreased the distance that Supreme Soul Seekers float away from Supreme Calamitas.
+1.3.4.001
+:
+Nerfed normal Soul Seeker health from 5000 /
+10,000
+to 3750 /
+7500
+.
+Nerfed supreme Soul Seeker health from 10,000 /
+20,000
+to 5000 /
+10,000
+.
+1.3.2.001
+:
+Changed Supreme Soul Seeker's projectile damage from 500 /
+600
+/
+900
+to 300 /
+480
+/
+920
+.
+Supreme Soul Seeker ring now spins slower.
+1.2.4.201
+:
+Nerfed normal Soul Seeker health from 7500 /
+10,500
+to 5000 /
+10,000
+, but buffed contact damage from 60 /
+84
+to 60 /
+120
+.
+Buffed Supreme Soul Seeker health from 7500 /
+12,000
+to 10,000 /
+16,000
+.
+1.2.4.002
+: Buffed normal Soul Seeker health from 2500 /
+4000
+to 7500 /
+12,000
+.
+1.2.4.001
+:
+Buffed normal Soul Seeker health from 1500 /
+2100
+to 7500 /
+12,000
+, and brimstone dart damage from 48 /
+84
+/
+88
+/
+126
+to 66 /
+100
+/
+105
+/
+150
+.
+Supreme Soul Seekers now produce less dust.
+Supreme Soul Seekers now fire less often.
+1.2.1.007
+:
+Supreme Soul Seekers no longer deal contact damage.
+Lowered the chance for Supreme Soul Seekers to fire a laser.
+Buffed Supreme Soul Seeker's laser damage from 224 /
+400
+/
+500
+to 500 /
+600
+/
+750
+.
+1.2.1.001
+:
+Supreme Soul Seeker changes:
+Nerfed health from 100,000 /
+140,000
+to 10,000 /
+14,000
+, contact damage from 300 /
+420
+to 150 /
+210
+, and defense from 250 to 100.
+Can now be homed in on.
+Now summoned once Supreme Calamitas reaches 20% health instead of 25%.
+20 are now spawned instead of 41.
+1.2.0.001
+:
+Normal Soul Seeker now has 25% damage reduction.
+Supreme Soul Seeker now has 50% damage reduction.
+Both variants are no longer immune to Ichor.
+1.1.7.961
+:
+Normal Soul Seekers now instantly despawn if Calamitas is defeated or despawns.
+Nerfed Supreme Soul Seeker's contact damage from 200 /
+280
+to 100 /
+140
+, buffed defense from 50 to 250, and increased the chance for it to fire a Brimstone Barrage projectile every second.
+Supreme Soul Seekers now instantly despawn if Supreme Calamitas is defeated or despawns.
+Resprited Supreme Soul Seeker. Previous sprite was
+1.1.7.921
+: Supreme Soul Seekers are now twice as likely to fire Brimstone Barrage shots every second.
+1.1.7.901
+:
+Buffed normal Soul Seeker health from
+1650
+to
+2100
+, and contact damage from
+66
+to
+84
+.
+Buffed Supreme Soul Seeker health from
+110,000
+to
+140,000
+, contact damage from
+220
+to
+280
+, and nerfed Brimstone Barrage damage from 160 to 108.
+Supreme Soul Seekers no longer inflict Vulnerability Hex on contact.
+Resprited normal Soul Seeker. Previous sprite was
+1.1.7.853
+:
+Buffed Supreme Soul Seeker health from 25,000 /
+27,500
+to 100,000 /
+110,000
+, and contact damage from 100 /
+110
+to 200 /
+220
+.
+Supreme Soul Seekers now produce less dust and inflict Vulnerability Hex for 10 seconds.
+1.1.7.61
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

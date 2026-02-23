@@ -1,0 +1,822 @@
+Ammunition
+items are consumable items fired by
+ranged weapons
+. To fire a weapon that requires ammunition, a compatible ammunition type must be present in the player's inventory. The ammunition will be taken from the first stack of suitable ammunition, checked in the following order: The four dedicated ammo slots of the inventory from top to bottom, then the main inventory from the top row (hotbar) to the bottom row, going from left to right within each row.
+Each type of ammunition adds its damage, velocity, and knockback to the base value of the weapon that fires it. Damage bonuses also apply to the damage of bullets and arrows. Some
+weapons
+,
+armor
+,
+accessories
+, and
+buffs
+offer a chance for each shot to "conserve" ammo, firing a shot as usual without consuming the ammunition. If multiple such items and/or buffs are active, their respective chances to conserve ammo are simply added.
+The Calamity Mod adds multiple ammunition types, including both
+arrows
+and
+bullets
+which can be used by any
+gun
+or
+bow
+that doesn't have its own custom ammunition type.
+Contents
+1
+Arrows
+2
+Bullets
+3
+Other
+4
+Ammo used by tools
+4.1
+Bait
+5
+See also
+Arrows
+[
+edit
+]
+For more information, see
+Arrows
+.
+Name
+Damage
+Velocity
+Velocity Multiplier
+Knockback
+Rarity
+HM
+ML
+Sell
+Bloodfire Arrow
+19
+10
+7
+3.5
+(Weak)
+24
+Cinder Arrow
+12
+13
+2
+1.5
+(Extremely Weak)
+12
+Elysian Arrow
+15
+10
+3
+3
+(Very Weak)
+24
+Icicle Arrow
+6
+0.2
+7
+2.5
+(Very Weak)
+16
+Sprouting Arrow
+14
+15
+9
+1.5
+(Extremely Weak)
+20
+Vanquisher Arrow
+16
+0.1
+9
+3.5
+(Weak)
+28
+Verium Bolt
+11
+16
+2
+1.25
+(Extremely Weak)
+12
+Bullets
+[
+edit
+]
+For more information, see
+Bullets
+.
+Name
+Damage
+Velocity
+Velocity Multiplier
+Knockback
+Rarity
+HM
+ML
+Sell
+Bloodfire Bullet
+17
+0.1
+13
+4.5
+(Average)
+24
+Bubonic Round
+16
+10
+4
+1.5
+(Extremely Weak)
+16
+Dryad's Tear
+10
+2
+6
+1.25
+(Extremely Weak)
+16
+Flash Round
+5
+12
+2
+1.15
+(Extremely Weak)
+2
+God Slayer Slug
+18
+6
+6
+3
+(Very Weak)
+28
+Hailstorm Bullet
+12
+0.3
+16
+2
+(Very Weak)
+16
+Hallow-Point Round
+12
+6
+5
+3
+(Very Weak)
+12
+Holy Fire Bullet
+19
+1
+5
+2
+(Very Weak)
+24
+Hyperius Bullet
+12
+5
+8
+1.5
+(Extremely Weak)
+16
+Marksman Round
+12
+1
+8
+2.25
+(Very Weak)
+10
+Mortar Round
+8
+0
+1
+7
+(Strong)
+20
+Rubber Mortar Round
+8
+0
+1
+7
+(Strong)
+20
+Other
+[
+edit
+]
+Name
+Damage
+Velocity
+Velocity Multiplier
+Knockback
+Rarity
+Sell
+Used By
+Baby Cannonball Jellyfish
+400
+0.3
+3
+2
+(Very Weak)
+10
+Cannon
+Blood Rune
+1
+0
+n/a
+10
+(Extremely Strong)
+20
+Ice Barrage
+Wulfrum Metal Scrap
+n/a
+n/a
+n/a
+n/a
+80
+Wulfrum Blunderbuss
+Ammo used by tools
+[
+edit
+]
+Solution
+Available
+Effect
+Tooltip
+Astral Solution
+From the
+Steampunker
+, when not in a
+Don't dig up
+or
+Get fixed boi
+world
+Spreads
+Astral Infection
+.
+Used by the Clentaminator
+Spreads the Astral Infection
+Bait
+[
+edit
+]
+Name
+BP
+Rarity
+Arcturus Astroidean
+40%
+Baby Ghost Bell
+20%
+Bloodworm
+4444%
+Grand Marquis Bait
+75%
+Sea Minnow
+20%
+Twinkler
+40%
+See also
+[
+edit
+]
+Ammunition items
+on the Vanilla Wiki
+v
+·
+d
+·
+e
+Consumables:
+Potions
+(
+Buff Potions
+) •
+Ammunition
+•
+Materials
+(
+Drops
+•
+Ores
+•
+Bars
+) •
+Miscellaneous
+Potions
+Recovery Potions
+Aureus Cell
+•
+Bloodfin
+•
+Hadal Stew
+•
+Omega Healing
+•
+Supreme Healing
+•
+Supreme Mana
+Food
+Baguette
+•
+Barberry
+•
+Blasphemous Donut
+•
+Cometfruit
+•
+Delicious Meat
+•
+Hadal Stew
+•
+Jackfruit
+•
+Lava Chicken Broth
+•
+Lotus
+•
+Mangosteen
+•
+Salak
+•
+Shroom Bowl
+Alcohols
+Bloody Mary
+•
+Caribbean Rum
+•
+Cinnamon Roll
+•
+Everclear
+•
+Evergreen Gin
+•
+Fireball
+•
+Grape Beer
+•
+Manhattan
+•
+Margarita
+•
+Moonshine
+•
+Moscow Mule
+•
+Old Fashioned
+•
+Purple Haze
+•
+Red Wine
+•
+Rum
+•
+Screwdriver
+•
+Star Beam Rye
+•
+Tequila
+•
+Tequila Sunrise
+•
+Vodka
+•
+Whiskey
+•
+White Wine
+Permanent Power-ups
+Health
+Miracle Fruit
+•
+Sacred Strawberry
+•
+Sanguine Tangerine
+•
+Tainted Cloudberry
+Mana
+Comet Shard
+•
+Enchanted Starfish
+•
+Ethereal Core
+•
+Phantom Heart
+Rage Meter
+Infernal Blood
+•
+Mushroom Plasma Root
+•
+Red Lightning Container
+Adrenaline Meter
+Ectoheart
+•
+Electrolyte Gel Pack
+•
+Starlight Fuel Cell
+Other
+Celestial Onion
+Other
+Hair Dyes
+•
+Odd Mushroom
+Buff Potions
+Offense
+Aureus Cell
+•
+Photosynthesis
+•
+Shadow
+Flasks
+Flask of Brimstone
+•
+Flask of Crumbling
+•
+Flask of Holy Flames
+Detection and Vision
+Anechoic Coating
+•
+Potion of Omniscience
+Movement
+Bounding
+•
+Calcium
+•
+Gravity Normalizer
+•
+Soaring
+Other
+Astral Injection
+•
+Ceaseless Hunger
+•
+Sulphurskin
+•
+Zen
+•
+Zerg
+Ammunition
+Arrows
+Bloodfire
+•
+Cinder
+•
+Elysian
+•
+Icicle
+•
+Sprouting
+•
+Vanquisher
+•
+Verium Bolt
+Bullets
+Bloodfire
+•
+Bubonic Round
+•
+Dryad's Tear
+•
+Flash Round
+•
+God Slayer Slug
+•
+Hailstorm
+•
+Hallow-Point Round
+•
+Holy Fire
+•
+Hyperius
+•
+Marksman Round
+•
+Mortar Round
+•
+Rubber Mortar Round
+Miscellaneous
+Astral Solution
+•
+Blood Rune
+Materials
+Crafted
+Anodized Wulfrum Metal
+•
+Ascendant Spirit Essence
+•
+Bloodstone Core
+•
+Core of Calamity
+•
+Galactica Singularity
+•
+Lab Seeking Mechanism
+•
+Miracle Matter
+•
+Sea Remains
+•
+Unholy Core
+Fished
+Aldebaran Alewife
+•
+Coastal Demonfish
+•
+Crag Bullhead
+•
+Prismatic Guppy
+•
+Procyonid Prawn
+•
+Shadowfish
+•
+Sunken Sailfish
+•
+Twinkling Pollox
+Found
+Dubious Plating
+•
+Mysterious Circuitry
+•
+Prototype Plasma Drive Core
+•
+Suspicious Scrap
+Drops
+Pre-Hardmode
+Ancient Bone Dust
+•
+Blighted Gel
+•
+Blood Orb
+•
+Energy Core
+•
+Pearl Shard
+•
+Prism Shard
+•
+Purified Gel
+•
+Stormlion Mandible
+•
+Sulphuric Scale
+•
+Wulfrum Metal Scrap
+Hardmode
+Ashes of Calamity
+•
+Aureus Cell
+•
+Corroded Fossil
+•
+Depth Cells
+•
+Essence of Eleum
+•
+Essence of Havoc
+•
+Essence of Sunlight
+•
+Grand Scale
+•
+Infected Armor Plating
+•
+Living Shard
+•
+Lumenyl
+•
+Meld Blob
+•
+Mollusk Husk
+•
+Plague Cell Canister
+•
+Solar Veil
+•
+Starblight Soot
+•
+Titan Heart
+Post-
+Moon Lord
+Armored Shell
+•
+Ashes of Annihilation
+•
+Bloodstone
+•
+Dark Plasma
+•
+Darksun Fragment
+•
+Divine Geode
+•
+Effulgent Feather
+•
+Endothermic Energy
+•
+Exo Prism
+•
+Nightmare Fuel
+•
+Necroplasm
+•
+Reaper Tooth
+•
+Ruinous Soul
+•
+Twisting Nether
+•
+Unholy Essence
+•
+Yharon Soul Fragment
+Ores and Bars
+Pre-Hardmode
+Ores
+Aerialite Ore
+•
+Disenchanted Aerialite Ore
+•
+Sea Prism
+Bars
+Aerialite Bar
+Hardmode
+Ores
+Astral Ore
+•
+Cryonic Ore
+•
+Hallowed Ore
+•
+Infernal Suevite
+•
+Perennial Ore
+•
+Scoria Ore
+Bars
+Astral Bar
+•
+Cryonic Bar
+•
+Life Alloy
+•
+Meld Construct
+•
+Perennial Bar
+•
+Scoria Bar
+Post-
+Moon Lord
+Ores
+Auric Ore
+•
+Exodium Cluster
+•
+Uelibloom Ore
+Bars
+Auric Bar
+•
+Cosmilite Bar
+•
+Miracle Matter
+•
+Shadowspec Bar
+•
+Uelibloom Bar
+Miscellaneous
+Summoning
+Boss
+Abombination
+•
+Ashes of Calamity
+•
+Astral Chunk
+•
+Blessed Phoenix Egg
+•
+Bloody Worm Food
+•
+Ceremonial Urn
+•
+Charred Idol
+•
+Cosmic Worm
+•
+Cryo Key
+•
+Death Whistle
+•
+Decapodita Sprout
+•
+Desert Medallion
+•
+Eidolon Tablet
+•
+Exotic Pheromones
+•
+Eye of Desolation
+•
+Mark of Providence
+•
+Naiad's Warhorn
+•
+Necroplasmic Beacon
+•
+NO
+•
+Overloaded Sludge
+•
+Portabulb
+•
+Profaned Core
+•
+Profaned Shard
+•
+Sandstorm's Core
+•
+Seafood
+•
+Starcore
+•
+Teratoma
+•
+Titan Heart
+Event
+Arid Artifact
+•
+Caustic Tear
+•
+Martian Distress Remote
+•
+Terminus
+•
+Torrential Tear
+Other
+Super Dummy
+Grab bags
+Abyssal Treasure
+•
+Crates
+(
+Astral
+•
+Brimstone
+•
+Eutrophic
+•
+Hydrothermal
+•
+Monolith
+•
+Prism
+•
+Slag
+•
+Sulphurous
+) •
+Fish of Flight
+•
+Fleshy Geode
+•
+Glimmering Gemfish
+•
+Gorecodile
+•
+Necromantic Geode
+•
+Starter Bag
+•
+Stuffed Fish
+•
+Sulphuric Treasure
+•
+Treasure Bag
+Bait
+Arcturus Astroidean
+•
+Baby Ghost Bell
+•
+Bloodworm
+•
+Grand Marquis Bait
+•
+Sea Minnow
+•
+Twinkler
+Fishing Drops
+Charred Lasher
+•
+Greenwave Loach
+Seeds
+Astral Grass Seeds
+•
+Cinder Blossom Seeds
+•
+Small Spine
+Other
+Coldheart Icicle
+•
+Draedon's Logs
+•
+Draedon Power Cell
+•
+Lore items
+•
+Schematics
+•
+Wulfrum Digging Turtle

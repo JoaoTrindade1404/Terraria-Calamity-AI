@@ -1,0 +1,783 @@
+This is the
+main
+page whose information applies to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+For the differences of this information on
+Old-gen console
+and
+3DS
+, see
+Legacy:Mana
+.
+Mana
+Mana
+is a resource consumed by the player upon using
+magic weapons
+. Magic weapons have a specific mana cost that depletes the player's mana upon use. When a player's mana is depleted completely, a magic or weapon cannot be used again until that weapon's mana cost has regenerated.
+Similarly to
+health
+, the player's current mana supply and capacity are represented by a meter: a column of blue stars displayed on the top-right edge of the screen to the right of the life counter, with each star representing 20 mana. Mana regenerates automatically as long as the player is not using it. It fills more quickly if the player stands still, with a further rate boost based on the current total mana: The more mana a player has, the faster it regenerates.
+Each character starts with 20 mana capacity (one star in the mana meter). Using
+Mana Crystals
+increases the player's mana capacity by 20 permanently, adding another star to the meter. This can be done up to 9 times, which in addition to the 1 initial star makes 10 stars total, representing 200 mana.
+The player can change the
+style of the mana bar
+via the "Health and Mana Style" option in the
+settings
+. With the Bars styles, the mana meter will be displayed as a blue bar split into multiple small parts located below the life counter, with each part representing 20 mana.
+Mana capacity can be increased further through the use of various
+armors
+and
+accessories
+. Accessories with the Arcane
+modifier
+also boost the player's maximum mana capacity by 20. This is maxed out at 400 mana, or 20 stars total.
+When mana regeneration has completed and the player again reaches maximum mana, a chirp sound is played
+and a blue sparkle effect is shown briefly on the character's sprite.
+Contents
+1
+Boost gear
+2
+Restoring mana
+2.1
+Technical info
+2.2
+Notes
+2.3
+Tips
+3
+Health and mana bar style
+4
+Achievements
+5
+Tips
+6
+Trivia
+7
+History
+8
+References
+Boost gear
+[
+edit
+]
+To use mana-consuming items more often, certain items can increase the maximum mana or reduce the mana cost. Because of how mana regeneration works, these can also effectively increase the rate of mana regeneration, so long as the player takes care to remain above certain current mana thresholds.
+There are also modifiers that increase the mana cost.
+Item
+Maximum mana increase
+Mana cost
+Notes
+Magic Hat
+(Desktop, Console, Old-gen console and Mobile versions)
+60 (3 stars) (set bonus)
+-
+6% increased magic damage and critical strike chance.
+Mystic Robe
+(Desktop, Console, Old-gen console and Mobile versions)
+60 (3 stars) (set bonus)
+-10%
+6% increased magic damage and critical strike chance.
+Amethyst Robe
+20 (1 star)
+-5%
+Topaz Robe
+40 (2 stars)
+-7%
+Sapphire Robe
+40 (2 stars)
+-9%
+Emerald Robe
+60 (3 stars)
+-11%
+Ruby Robe
+60 (3 stars)
+-13%
+Amber Robe
+(Desktop, Console and Mobile versions)
+60 (3 stars)
+-13%
+Diamond Robe
+80 (4 stars)
+-15%
+Jungle Hat
+/
+Ancient Cobalt Helmet
+40 (2 stars)
+-16% (set bonus)
+6% increased magic critical strike chance.
+Jungle Shirt
+/
+Ancient Cobalt Leggings
+20 (1 star)
+-16% (set bonus)
+6% increased magic damage.
+Jungle Pants
+/
+Ancient Cobalt Breastplate
+20 (1 star)
+-16% (set bonus)
+6% increased magic critical strike chance.
+Cobalt Hat
+40 (2 stars)
+-14% (set bonus)
+10% increased magic damage, 9% increased magic critical strike chance.
+Palladium Headgear
+60 (3 stars)
+-
+9% increased magic damage and critical strike chance.
+Mythril Hood
+60 (3 stars)
+-17% (set bonus)
+15% increased magic damage.
+Orichalcum Headgear
+80 (4 stars)
+-
+18% increased magic critical strike chance.
+Adamantite Headgear
+80 (4 stars)
+-19% (set bonus)
+12% increased magic damage and critical strike chance.
+Titanium Headgear
+100 (5 stars)
+-
+16% increased magic damage and 7% increased magic critical strike chance.
+Forbidden Robes
+(Desktop, Console and Mobile versions)
+40 (2 stars)
+-
+Forbidden Treads
+(Desktop, Console and Mobile versions)
+40 (2 stars)
+-
+10% increased magic damage.
+Apprentice's Hat
+(Desktop, Console and Mobile versions)
+-
+-10%
+10% increased magic damage.
+Hallowed Headgear
+100 (5 stars)
+12% increased magic damage and critical strike chance.
+Chlorophyte Headgear
+80 (4 stars)
+-17%
+16% increased magic damage.
+Spectre Mask
+(Desktop, Console, Old-gen console and Mobile versions)
+60 (3 stars)
+-13%
+10% increased magic damage and critical strike chance.
+Dark Artist's Robes
+(Desktop, Console and Mobile versions)
+-
+-15%
+10% increased magic damage.
+Nebula Helmet
+(Desktop, Console and Mobile versions)
+60 (3 stars)
+-15%
+7% increased magic damage and critical strike chance.
+Band of Starpower
+20 (1 star)
+-
+Mana Regeneration Band
+20 (1 star)
+-
+Increases mana regeneration rate.
+Magic Cuffs
+20 (1 star)
+-
+Restores mana upon taking damage.
+Celestial Cuffs
+(Desktop, Console, Old-gen console and Mobile versions)
+20 (1 star)
+-
+Restores mana upon taking damage. Increases the pickup range for stars.
+Nature's Gift
+-
+-6%
+Mana Flower
+-
+-8%
+Uses Mana Potions automatically.
+Magnet Flower
+(Desktop, Console and Mobile versions)
+-
+-8%
+Uses Mana Potions automatically. Increases the pickup range for stars.
+Arcane Flower
+(Desktop, Console and Mobile versions)
+-
+-8%
+Uses Mana Potions automatically. Enemies are less likely to target the player.
+Mana Cloak
+(Desktop, Console and Mobile versions)
+-
+-8%
+Uses Mana Potions automatically. Causes star to fall after taking damage. Stars restore mana when collected.
+Crystal Ball
+20 (1 star)
+-2%
+Lasts until death. +5% magic damage, +2% magic critical strike chance.
+Any accessory with an
+Arcane
+modifier
+20 (1 star)
+-
+Weapon with
+Mystic
+/
+Adept
+/
+Masterful
+modifier
+-
+-15%
+Weapon with
+Celestial
+/
+Manic
+/
+Mythical
+modifier
+-
+-10%
+Weapon with
+Inept
+/
+Taboo
+modifier
+-
++10%
+Weapon with
+Intense
+modifier
+-
++15%
+Weapon with
+Ignorant
+/
+Furious
+modifier
+-
++20%
+Restoring mana
+[
+edit
+]
+"Mana regeneration" redirects here. For the buff, see
+Mana Regeneration Potion
+.
+Mana regenerates on its own when not in use until the player's current maximum is reached.
+The natural rate of regeneration is modified by whether or not the player is moving and how much current mana a character has. This formula exists to punish reckless mana use – if all mana is spent, the player will have
+almost no regeneration at all
+until they stop moving or use a potion. Conversely, when the player does not move (including standing still or being stationary when using
+hooks
+) and waits between uses of weapons until mana is refilled, mana recovers at its fastest possible rate. Wearing items that increase the maximum mana can thus also increase the rate of recovery, as each use of weapon would spend less percentage of maximum mana, giving the player a higher mana regeneration multiplier.
+However, mana does not regenerate for a small period after any magic is expended, meaning that to start regenerating mana the player must stop casting spells for a short time. The regeneration cooldown starts the moment the player stops spending mana, so casting weapons like
+Magic Missile
+or
+Flamelash
+will start the cooldown as soon as it is cast, regardless of how long the projectile is held.
+Several items can be used to regenerate mana:
+Item
+Instant mana restoration
+Notes
+Mana Crystal
+20
+Also increases maximum mana by 20. Can be used a maximum of 9 times on a single character (until a permanent maximum of 200 is reached).
+Lesser Mana Potion
+50
+Mana Potion
+100
+Greater Mana Potion
+200
+Super Mana Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+300
+Mana Regeneration Potion
+-
+Increased mana regeneration, lasts 8 minutes.
+Mana Regeneration Band
+-
+While equipped, increases mana by 20 and increases mana regeneration rate, which positively correlates with the current amount of mana left.
+Magic Cuffs
+-
+While equipped, increases mana by 20 and restores mana when damaged.
+Mana Booster
+(Desktop, Console and Mobile versions)
+-
+Provides the Mana Nebula buff, which continually restores mana (10 per second for each level) regardless of current usage or remaining mana. Effects can be stacked up to three times.
+Star
+100
+Dropped from
+enemies
+or
+pots
+when player does not have full mana, or spawned via activating
+Star Statues
+.
+Star Statue
+-
+Spawns a Star when activated.
+Celestial Magnet
+(Desktop, Console, Old-gen console and Mobile versions)
+-
+While equipped, increases the pickup range for Stars.
+Magnet Flower
+(Desktop, Console and Mobile versions)
+-
+Uses Mana Potions automatically. Increases the pickup range for Stars.
+Celestial Cuffs
+(Desktop, Console, Old-gen console and Mobile versions)
+-
+While equipped, increases mana by 20, restores mana when damaged, and increases the pickup range for Stars.
+Celestial Emblem
+(Desktop, Console, Old-gen console and Mobile versions)
+-
+While equipped, increases magic damage and the pickup range for Stars.
+Star in a Bottle
+-
+Increased mana regeneration when placed nearby. Also reduces mana regeneration delay.
+Arcane Crystal
+(Desktop, Console and Mobile versions)
+-
+Slightly reduces mana regeneration delay and increases mana regeneration rate.
+Technical info
+[
+edit
+]
+The mana regeneration has a similar mechanism of
+health regeneration
+– there is also a mana counter which is increased by a mana regeneration rate every tick.
+[
+1
+]
+When it reaches 120 or more, it would be reduced by 120 and increase mana by 1. So, 1 mana regeneration rate equals to 0.5 mana per second.
+[
+2
+]
+By default, a player's mana will not always be regenerating: a mana regeneration delay will be applied after the player uses mana-consuming items. The delay is set to a certain number calculated by the formula below (round up after the calculation):
+[
+3
+]
+[math]\displaystyle{ \mathit{Mana\ regeneration\ delay} = 0.7\times\left(\left(1-\frac{\mathit{current\ mana}}{\mathit{maximum\ mana}}\right)\times 240 + 45 \right) }[/math]
+The mana regeneration delay will be reduced by 1 every tick by default. Certain effects will increase this value:
+Factor
+Value
+Not moving
+or
+Mana Regeneration
++1
+Arcane Crystal
++0.05
+Mana Regeneration Band
++1
+Star in a Bottle
++0.5
+Additionally, when the Mana Regeneration buff is active, if the mana regeneration delay is greater than 20, it will be set to 20.
+Once the mana regeneration delay reaches 0, the mana regeneration rate would be calculated by the formula below:
+[math]\displaystyle{ \mathit{Mana\ regeneration\ rate} = \left(\frac{\mathit{maximum\ mana}}{3}+1+\mathit{stationary\ bonus}+\mathit{Arcane\ Crystal\ bonus}+\mathit{mana\ regen\ bonus}\right)\times\mathit{regen\ factor}\times1.15 }[/math]
+[math]\displaystyle{ \mathit{stationary\ bonus} = \frac{\mathit{maximum\ mana}}{3} }[/math]
+when the player is not moving or have the Mana Regeneration buff; otherwise it is 0.
+[math]\displaystyle{ \mathit{Arcane\ Crystal\ bonus} = \frac{\mathit{maximum\ mana}}{50} }[/math]
+when the player have used an Arcane Crystal; otherwise it is 0.
+The
+[math]\displaystyle{ \mathit{mana\ regen\ bonus} }[/math]
+is 0 by default. Certain effects will increase this value:
+Factor
+Value
+Mana Regeneration Band
++25
+Star in a Bottle
++10
+[math]\displaystyle{ \mathit{regen\ factor} = \frac{\mathit{current\ mana}}{\mathit{maximum\ mana}}\times0.8+0.2 }[/math]
+. If the
+Mana Regeneration
+buff is active, it will be set to 1.
+Unlike all other mana-regenerating methods, the
+Mana Nebula
+from the
+Nebula armor
+periodically regenerates a fixed amount of mana, regardless of mana regeneration delay. There is a Nebula counter that is increased by the same amount of stacks of the Mana Nebula per tick. When the counter reaches 6, it would be reduced by 6 and increase mana by 1.
+Notes
+[
+edit
+]
+Mana-restoring effects will not exceed the player's maximum mana and any mana restoration beyond the maximum is lost. It is thus advisable to take care when pressing the mana potion hotkey to avoid wasteful overuse of mana restoring items.
+Restoration Potions (which also restore
+health
+) share an item cooldown called
+Potion Sickness
+with all other health-restoring items. The cooldown is 60 seconds long and begins when the consumable item is used. During this period, the player is unable to consume any more of those items. This prevents players from bypassing hazardous areas or enemies by constant item consumption.
+"Pure" mana-restoration items do not have this restriction – there is even the previously mentioned
+Mana Flower
+item that allows automatic consumption of mana potions for continuous mana consumption. Players
+may
+attempt continuous fire of magical attacks if they are willing to pay the costs in terms of potions to do so. Do keep in mind that consuming a "pure" mana-restoration item will trigger the
+Mana Sickness
+debuff. While this will not prevent the player from consuming more mana potions, it
+will
+cripple their magic damage output for a short time. Consider having
+Magic Power Potions
+to offset the reduction in magic damage if using a Mana Flower.
+It is generally more worthwhile to focus on equipment that reduces mana cost instead of increasing maximum mana, especially if using weapons with a low mana cost. For example, a Mythical
+Razorpine
+'s mana cost can be reduced from 4 to 2 when using the
+Spectre Mask
+and
+Dark Artist's Robes
+, both of which also provide substantial offensive magic bonuses. This is functionally the same as doubling the maximum mana.
+Tips
+[
+edit
+]
+Setting up
+Star Statues
+on
+timers
+can help giving magic-using players much better rates of magical fire in
+boss
+-fighting or enemy-farming situations where there is time to prepare where the player is going to fight. Using the
+Crystal Ball
+is also helpful in such situations.
+If a player wants to rely on mana-consuming weapons for normal exploration, they should memorize how to best recover mana, even while distracted. To make the most of mana regeneration, the player should practice understanding the timing between when they fire, and when the tone that indicates they have recovered full mana occurs, (so that they fire their next attack at exactly that moment,) and try to remain stationary during times when the mana recovery starts. Firing can be practiced in a safe location like the player's
+home
+until they are comfortable with how they regenerate their mana.
+Health and mana bar style
+[
+edit
+]
+This content is transcluded from
+Health § Health and mana bar style
+.
+See also:
+Boss health bar
+The player can switch health and mana bar styles via the "Health and Mana Style" option in the
+settings
+. There are six different styles:
+Classic
+: A simple heart and mana star display, with numeric display for health.
+Fancy
+: Heart and mana star display with golden outline.
+Fancy 2
+: Heart and mana star display with golden outline and numeric display for health.
+Bars
+: A bar-like display for health and mana.
+Bars 2
+: A bar-like display for health and mana, with numeric display for health.
+Bars 3
+: A bar-like display for health and mana, with numeric display for health and mana.
+Classic
+Fancy
+Fancy 2
+Bars
+Bars 2
+Bars 3
+Achievements
+[
+edit
+]
+Topped Off
+•
+“Attain maximum life and mana possible without accessories or buffs.”
+Reach maximum
+health
+and
+mana
+.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Tips
+[
+edit
+]
+Maximum mana is capped at a value of 400. It is possible to reach this value without any Mana Crystals by equipping certain gear:
+Titanium Headgear
+Hallowed Headgear
+(alternative to Titanium Headgear)
+Diamond Robe
+Forbidden Treads
+(Desktop, Console and Mobile versions)
+Clairvoyance
+Band of Starpower
+(Arcane)
+Mana Regeneration Band
+(Arcane)
+Celestial Cuffs
+(Desktop, Console, Old-gen console and Mobile versions)
+(Arcane)
+Magic Cuffs
+(Arcane)
+Trivia
+[
+edit
+]
+The sound that is played when mana is fully restored is also used for notifying the end of the projectile's cooldown of the
+Starfury
+,
+Ice Blade
+,
+Enchanted Sword
+, and
+Chlorophyte Claymore
+.
+[
+4
+]
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+: Mana costs have been removed from all summon weapons. Any existing summon weapons with a mana cost affecting modifier (e.g. Mythical) will receive a random new modifier upon loading the world.
+Desktop 1.4.4
+:
+The base mana regen rate (the amount regenerated when moving and not using Mana Regeneration Potion) has been more than doubled.
+The mana regen bonus when stationary and/or using Mana Regeneration Potion has been cut by 1/3rd. This reduction is the exact size of the amount added to the base regen rate, so there is no net gain in the total amount of regen possible.
+A player using Mana Regeneration Potion/Stationary should have the same mana regen speed as before, but the minimum mana regeneration rate has been increased substantially, making Mana Regeneration Potion/being stationary less mandatory for playability.
+Desktop 1.4.0.1
+: Added two new Mana Bar style options.
+Desktop 1.2.3.1
+:  Spectre Hood does not increase Mana cost anymore.
+Desktop 1.2.3
+:
+Spectre Hood now has an increased Mana cost of 20% instead of lowering it and it does not add extra mana anymore.
+New Spectre Hood variant introduced: Spectre Mask, which lowers Mana cost by 13% and increases max mana by 60 (3 stars).
+Desktop 1.2
+: New characters start with base Mana.
+Desktop 1.0.6.1
+: Fixed a bug where Mana would not regenerate if the player had 0 base mana.
+Desktop 1.0.6
+:
+Mana now recharges depending when how much the player has in their mana pool. The more mana they currently have, the faster it recharges. It also recharges much faster when standing still compared to when moving.
+Mana bar turned from purple to blue, along with most related items.
+A sound effect signifies when it is filled and the character will emit a small glitter with a "blip" sound.
+References
+[
+edit
+]
+↑
+A tick is a time unit countable by the software. Most of
+Terraria
+'s
+updating logic happens every tick. A tick has the length of 1/60th of a second, hence there are 60 ticks in a second and 3600 ticks in a minute.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, methods
+UpdateManaRegen()
+in
+Terraria.Player.cs
+and
+Update()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.4.4.9
+source code, method
+Update()
+in
+Terraria.Player.cs
+. This delay will not be applied if the player uses
+Space Gun
+,
+Gray Zapinator
+, or
+Orange Zapinator
+when wearing the
+Meteor armor
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+↑
+Information taken from the
+Desktop
+1.3.5.3
+source code, method
+ItemCheck()
+in
+Terraria.Player.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size

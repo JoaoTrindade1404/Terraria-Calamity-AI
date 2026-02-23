@@ -1,0 +1,139 @@
+Charge Meter
+Charge
+is a mechanic implemented by
+Seeking Mechanisms
+. Items that use this mechanic will display remaining charge in their tooltips. For these items, charge is required and also depleted when used, similarly to
+ammunition
+. Unlike ammunition, it does not directly require an extra inventory slot.
+While the amount of charge is displayed on the tooltip as a percentage, charge is actually a number that varies from 0 to 300, depending on the tier and usage of the item. The amount of charge depleted per use is a constant that varies between each item. The amount of charge lost is calculated
+after
+item use, meaning the damage penalty will only apply for the next attack.
+Charge can be added to items via the
+Charging Station
+, by inputting the item into the top slot, and a
+Draedon Power Cell
+at the bottom slot. Each Draedon Power Cell increases the amount of charge by 1 unit and is created every 15 seconds at a player-placed
+Power Cell Factory
+.
+The amount of charge depleted in one single use and the maximum charge for each item is as follows:
+Items
+Charge per Use
+Max Charge
+Cyan Seeking Mechanism
+10
+100
+Green Seeking Mechanism
+Onyx Seeking Mechanism
+Red Seeking Mechanism
+White Seeking Mechanism
+Yellow Seeking Mechanism
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

@@ -1,0 +1,1812 @@
+Dedicated Content
+Developer
+This item is dedicated to:
+IbanPlay
+Flamsteed Ring
+Statistics
+Type
+Weapon
+Damage
+1999
+Summon
+Knockback
+1
+(Extremely Weak)
+Mana
+cost
+200
+Use time
+9
+Very Fast
+Tooltip
+Summons a colossal controllable mech
+Right click to display the mech's control panel
+The panel has 3 configurations, selected using the brackets on the edges of the UI
+Each bracket powers 2 out of 3 possible functions, represented by the circular icons
+The bottom left icon miniaturizes the mech to the size of a player, but weakens its weapons
+The bottom right icon is a powerful jet booster which greatly enhances movement
+The top icon is the mech's weaponry. It must be powered in order to attack
+Click the top icon to switch between Regicide, an enormous energy blade, and a powerful Gauss rifle
+Exiting the mount while a boss is alive will temporarily hinder your movement
+'Now, make them pay'
+Grants
+Buff
+Andromeda
+Buff tooltip
+You're controlling a piece of history
+Grants
+Buff
+Andromeda
+Buff tooltip
+You're controlling a small piece of history
+Inflicts
+Debuff
+Andromeda Cripple
+Debuff duration
+6 seconds (Dismount while a boss is alive)
+Debuff tooltip
+You're slow
+Rarity
+Sell
+56
+Research
+1 required
+Projectiles created
+Andromeda Deathray
+Regicide
+Sounds
+Use
+Deathray and Jet
+Regicide
+Cripple
+Andromeda Bolt
+Attack Menu
+Summons
+Mount
+Andromeda (Large)
+Andromeda (Small)
+The
+Flamsteed Ring
+is a craftable post-
+Moon Lord
+developer
+summon weapon
+. When used, the player is turned into a giant controllable robot. While mounted, most of their weapons are transformed into attacks. The attack type is determined by the top button on the interface, which is summoned by right-clicking while the item is held; the crescent symbol spawns a massive slash from the bot towards the cursor which rapidly hits all targets within the area for 5200 damage, and the crosshair symbol fires a set of three lasers which deal 4200 damage and pierce infinite enemies. The player can transform into a player-sized version of the bot by clicking the left bracket, which can be transformed back to the large version by clicking the right bracket. While in the small transformation, certain tools such as
+Grappling Hooks
+are enabled, the slash's damage is lowered to 1897, and the amount of lasers per fire is reduced to one. Clicking the bottom-right button turns the player into a lightning jet which is controlled by the cursor and transforms the player back into a robot upon tile collision.
+Left-clicking while the Flamsteed Ring is held will dismount the player. If the user dismounts while a
+boss
+is alive, they gain the
+Andromeda Cripple
+debuff
+, crippling their movement and disabling the use of the item in the duration of the debuff.
+Its best
+modifier
+is
+Ruthless
+. The Mythical modifier provides the widest array of stat bonuses, but these primarily affect the initial summon rather than the resulting minion. Additionally, minions cannot deal
+critical hits
+. The only lasting advantage a Mythical Flamsteed Ring has over a Ruthless one is
+knockback
+.
+Contents
+1
+Crafting
+1.1
+Recipe
+2
+Notes
+3
+Trivia
+4
+History
+Crafting
+[
+edit
+]
+Recipe
+[
+edit
+]
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Maw of Infinity
+1
+Cosmic Viper Engine
+1
+Vortex Booster
+1
+Shadowspec Bar
+5
+Cosmilite Bar
+40
+Result
+Flamsteed Ring
+1
+Notes
+[
+edit
+]
+The phrase in the tooltip "Now, make them pay" is written in light blue (
+#87CEEB ●
+).
+Summon
+and
+Classless weapons
+are exempt from transforming into unique mech attacks. However, unlike the
+Profaned Soul Crystal
+, mining
+tools
+such as
+pickaxes
+cannot be used while the player is in any form of the robot.
+While the player is in the large transformation, their own minimap icon disappears.
+While the player is in the small transformation, the Andromeda buff icon changes to the Andromeda Small buff icon.
+Trivia
+[
+edit
+]
+This weapon actually has a unique rarity but is referred to here as Hot Pink for consistency between weapons.
+This unique rarity alternates between blue (
+#59E5FF ●
+) and white (
+#FFFFFF ●
+) colors.
+The mount's name and the buff's tooltip are references to a scrapped boss for the mod, which was also known as Andromeda.
+The name Andromeda was inspired by the
+Andromeda Galaxy
+, the largest galaxy of the local group.
+The item contains several references to the web series
+Homestuck
+.
+The line in the item's tooltip, "Now, make them pay", is a reference to the page, "Make her pay".
+Regicide and the ring's design are references to a
+sword of a similar name and design
+, and a ring owned by the character
+Jack Noir
+.
+The spirograph-shaped firework at the end of the jet attack is a reference to the
+repeated
+use
+of them in the comic.
+The Flamsteed in the item's name is a reference to Flamsteed designations, the naming system for stars.
+The recipe's usage of
+Maw of Infinity
+is a reference to MG Maw of Infinity from
+Metal Gear Rising: Revengeance
+, with both the boss and the transformation being giant robots.
+In the mod's source files, the transformation is referred to as 'GiantIbanRobotOfDoom'.
+The Andromeda's different transformations and attacks.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Can no longer be auto-used.
+Moved Cosmilite Bar to the bottom of its recipe.
+Fixed Regicide slash cap counting all projectiles of its type instead of only projectiles owned by the specific player using it.
+2.0.4.001
+: Increased sell price from
+40
+to
+56
+.
+2.0.1.002
+: Fixed it scaling with summon damage twice.
+1.5.1.001
+: Moved Cosmilite Bar below Vortex Booster in the recipe.
+1.5.0.001
+:
+Nerfed damage from 9999 to 1999.
+Now has a use time of 9 instead of 10.
+Nerfed Regicide slash damage from 26,000 to 5200 when in large form, and 9487 to 1897 in small form.
+Nerfed laser damage from 21,000 to 4200.
+Now uses 1 Excelsus and 40 Cosmilite Bars in its recipe instead of 4 Excelsuses.
+1.4.5.006
+: Afterimages have been adjusted to better match its intended design.
+1.4.5.001
+: Introduced.
+v
+·
+d
+·
+e
+Shadowspec
+Bar
+Draconic Destruction
+•
+Earth
+•
+Ozzathoth
+•
+Red Sun
+•
+Triactis' True Paladinian Mage-Hammer of Might
+•
+Illustrious Knives
+•
+Soma Prime
+•
+Svantechnical
+•
+Contagion
+•
+Voidragon
+•
+Apotheosis
+•
+The Dance of Light
+•
+Eternity
+•
+Staff of Blushie
+•
+Rainbow Party Cannon
+•
+Sylvestaff
+•
+Endogenesis
+•
+Flamsteed Ring
+•
+Temporal Umbrella
+•
+Universe Splitter
+•
+Nanoblack Reaper
+•
+Scarlet Devil
+•
+Crystyl Crusher
+Demonshade armor
+•
+Profaned Soul Crystal
+•
+Angelic Alliance
+•
+Dye
+v
+·
+d
+·
+e
+Weapons
+:
+Melee Weapons
+•
+Ranged Weapons
+•
+Magic Weapons
+•
+Summon Weapons
+•
+Rogue Weapons
+•
+Classless Weapons
+Melee Weapons
+Swords
+Broad
+Absolute Zero
+•
+Acidwood Sword
+•
+Aegis Blade
+•
+Anarchy Blade
+•
+Astral Scythe
+•
+Ataraxia
+•
+Avalanche
+•
+Axe of Purity
+•
+Biome Blade
+•
+Blighted Cleaver
+•
+Brimlash
+•
+Brimstone Sword
+•
+Briny Baron
+•
+Broken Biome Blade
+•
+Burnt Sienna
+•
+Carnage
+•
+Caustic Edge
+•
+Celestial Claymore
+•
+The Dark Master
+•
+Darklight Greatsword
+•
+Death's Ascension
+•
+Defiled Greatsword
+•
+Draconic Destruction
+•
+Driftwood Sword
+•
+Entropic Claymore
+•
+Essence Flayer
+•
+Evil Smasher
+•
+Exoblade
+•
+Feller of Evergreens
+•
+Feralthorn Claymore
+•
+Flarefrost Blade
+•
+Floodtide
+•
+Forsaken Saber
+•
+Gael's Greatsword
+•
+Galactus Blade
+•
+Gelitic Blade
+•
+Grax
+•
+Greatsword of Judgement
+•
+Greentide
+•
+Hellfire Flamberge
+•
+Inferna Cutter
+•
+The Last Mourning
+•
+Lifehunt Scythe
+•
+Lion Heart
+•
+Monolith Sword
+•
+Mycelial Claws
+•
+Orderbringer
+•
+Perfect Dark
+•
+P-GSS: Auger
+•
+Prismatic Breaker
+•
+Red Sun
+•
+Roxcalibur
+•
+Seashine Sword
+•
+Solstice Claymore
+•
+Soul Harvester
+•
+Storm Ruler
+•
+Storm Saber
+•
+Swordsplosion
+•
+Tainted Blade
+•
+Teardrop Cleaver
+•
+Terratomere
+•
+Terror Blade
+•
+Titan Arm
+•
+True Biome Blade
+•
+Ultimus Cleaver
+•
+Vein Burster
+•
+Virulence
+•
+Void Edge
+•
+Wind Blade
+Short
+Cosmic Shiv
+•
+Lightspeed
+•
+Sahara Slicers
+•
+Submarine Shocker
+Special
+Baleful Harvester
+•
+Basher
+•
+Biome Blade
+•
+Broken Biome Blade
+•
+Comet Quasher
+•
+Devil's Devastation
+•
+Earth
+•
+Exalted Oathblade
+•
+Forbidden Oathblade
+•
+Galileo Gladius
+•
+Grand Dad
+•
+Grand Guardian
+•
+Hellkite
+•
+Holy Collider
+•
+Lucrecia
+•
+Majestic Guard
+•
+Mantis Claws
+•
+Maw of Infinity
+•
+Mirror Blade
+•
+The Mutilator
+•
+Old Lord Claymore
+•
+Stellar Striker
+Yoyos
+Air Spinner
+•
+Aorta
+•
+Burning Revelation
+•
+Fault Line
+•
+The God's Gambit
+•
+Lacerator
+•
+The Microwave
+•
+The Obliterator
+•
+Oblivion
+•
+The Oracle
+•
+Ozzathoth
+•
+Pandemic
+•
+Quagmire
+•
+Riptide
+•
+Shimmerspark
+•
+Smoking Comet
+•
+Sulphurous Grabber
+•
+Yin-Yo
+Spears
+Amidias' Trident
+•
+Astral Pike
+•
+Banshee Hook
+•
+Botanic Piercer
+•
+Brimlance
+•
+Earthen Pike
+•
+Galvanizing Glaive
+•
+Gilded Proboscis
+•
+Goldplume Spear
+•
+Hellion Flower Spear
+•
+Nadir
+•
+Sausage Maker
+•
+Starnight Lance
+•
+Tenebreus Tides
+•
+Vanishing Point
+•
+Vulcanite Lance
+•
+Yateveo Bloom
+Flails
+Ball O' Fugu
+•
+Clam Crusher
+•
+Cosmic Discharge
+•
+Crescent Moon
+•
+Dragon Pow
+•
+Mourningstar
+•
+Nebulash
+•
+Pulse Dragon
+•
+Rem's Revenge
+•
+Spine of Thanatos
+•
+Tumbleweed
+•
+Urchin Mace
+•
+Yateveo Bloom
+Thrown
+Abyss Blade
+•
+Bladecrest Oathsword
+•
+Bonebreaker
+•
+Brimstone Sword
+•
+Depth Crusher
+•
+Empyrean Knives
+•
+Exalted Oathblade
+•
+Fallen Paladin's Hammer
+•
+Forbidden Oathblade
+•
+Galaxy Smasher
+•
+Illustrious Knives
+•
+Insidious Impaler
+•
+Monstrous Knives
+•
+Neptune's Bounty
+•
+Pwnagehammer
+•
+Scourge of the Cosmos
+•
+Seeking Scorcher
+•
+Stellar Contempt
+•
+Triactis' True Paladinian Mage-Hammer of Might
+•
+Violence
+Other
+Ark of the Ancients
+•
+Ark of the Cosmos
+•
+Ark of the Elements
+•
+Biome Blade
+•
+Broken Biome Blade
+•
+The Burning Sky
+•
+Death's Ascension
+•
+Devil's Sunrise
+•
+Dragon Rage
+•
+Fractured Ark
+•
+Galaxia
+•
+Murasama
+•
+Omniblade
+•
+Phaseslayer
+•
+Phosphorescent Gauntlet
+•
+Photon Ripper
+•
+Respiteblock
+•
+Stream Gouge
+•
+Stygian Shield
+•
+True Biome Blade
+•
+Typhon's Greed
+•
+Wulfrum Screwdriver
+•
+Violence
+Ranged Weapons
+Bows
+Acidwood Bow
+•
+Alluvion
+•
+Arterial Assault
+•
+Astreal Defeat
+•
+The Ballista
+•
+Barinade
+•
+Barinautical
+•
+Blossom Flux
+•
+Brimstone Fury
+•
+Clockwork Bow
+•
+Contagion
+•
+Continental Greatbow
+•
+Corroded Caustibow
+•
+Daemon's Flame
+•
+Darkecho Greatbow
+•
+Drataliornus
+•
+Driftwood Bow
+•
+Flarewing Bow
+•
+Galeforce
+•
+Goobow
+•
+Heavenly Gale
+•
+Hoarfrost Bow
+•
+Lunarian Bow
+•
+Malevolence
+•
+The Maelstrom
+•
+Marksman Bow
+•
+Monolith Bow
+•
+Monsoon
+•
+Nettlevine Greatbow
+•
+Planetary Annihilation
+•
+Riftburst
+•
+Shellshooter
+•
+The Storm
+•
+Telluric Glare
+•
+Thread of Eradication
+•
+Toxibow
+•
+Ultima
+•
+Vernal Bolter
+Repeaters
+Arbalest
+•
+Bladedge Railbow
+•
+Condemnation
+•
+Eternal Blizzard
+Guns
+Ace's High
+•
+Angelic Shotgun
+•
+Animosity
+•
+Anti-materiel Rifle
+•
+Aquashard Shotgun
+•
+Archerfish
+•
+Arietes 41
+•
+Astral Blaster
+•
+Auralis
+•
+Bullet-Filled Shotgun
+•
+Clamor Rifle
+•
+Conference Call
+•
+Corinth Prime
+•
+Crackshot Colt
+•
+Deepcore GK2
+•
+Eviscerator
+•
+Fetid Emesis
+•
+Frostbite Blaster
+•
+Fungicide
+•
+Golden Eagle
+•
+Gunk Shot
+•
+Halibut Cannon
+•
+Hellborn
+•
+Helstorm
+•
+Hydra
+•
+Infinity
+•
+The Jailor
+•
+Karasawa
+•
+Kingsbane
+•
+Leviatitan
+•
+M1 Garand
+•
+Megalodon
+•
+Midas Prime
+•
+Needler
+•
+Nitro Express Rifle
+•
+Onyx Chain Blaster
+•
+Onyxia
+•
+P90
+•
+Pearl God
+•
+Pestilent Defiler
+•
+Plague Tainted SMG
+•
+Prideful Hunter's Planar Ripper
+•
+Realm Ravager
+•
+Rubico Prime
+•
+SDFMG
+•
+Seadragon
+•
+Shredder
+•
+Shroomer
+•
+Skytide Dragoon
+•
+Slag Magnum
+•
+Soma Prime
+•
+Spyker
+•
+Surge Driver
+•
+Svantechnical
+•
+Thermocline Blaster
+•
+Tyranny's End
+•
+Universal Genesis
+•
+Voidragon
+•
+Vortexpopper
+Launchers
+Blissful Bombardier
+•
+Chicken Cannon
+•
+Flak Kraken
+•
+Flak Toxicannon
+•
+Handheld Tank
+•
+The Hive
+•
+Magnomaly Cannon
+•
+Mineral Mortar
+•
+The Pack
+•
+Scorched Earth
+•
+Scorpio
+Flamethrowers
+Aurora Blazer
+•
+Blight Spewer
+•
+Blood Boiler
+•
+Chromatic Eruption
+•
+Cleansing Blaze
+•
+Dead Sun's Wind
+•
+Dragon's Breath
+•
+Dragoon Drizzlefish
+•
+Halley's Inferno
+•
+Havoc's Breath
+•
+Meowthrower
+•
+Overloaded Blaster
+•
+Photoviscerator
+•
+Pristine Fury
+•
+Shadethrower
+•
+Spark Spreader
+•
+Wildfire Bloom
+Other
+Adamantite Particle Accelerator
+•
+The Anomaly's Nanogun
+•
+A-PLS: Pulse Rifle
+•
+Arc Nova Diffuser
+•
+Barracuda Gun
+•
+B-GSS: Nidhogg
+•
+Buzzkill
+•
+Firestorm Cannon
+•
+Flurrystorm Cannon
+•
+Freedom Star
+•
+Magna Cannon
+•
+Norfleet
+•
+Nullification Pistol
+•
+Ontological Despoiler
+•
+Opal Striker
+•
+Polaris Parrotfish
+•
+Prismatic Breaker
+•
+P-TSL: Short Circuit
+•
+Pumpler
+•
+Reed Blowgun
+•
+R-PMA: Holofibre Immolator
+•
+Sandblaster
+•
+Sea's Searing
+•
+Septic Skewer
+•
+The Sevens Striker
+•
+Slagfire Douser
+•
+Spectralstorm Cannon
+•
+Speed Blaster
+•
+Star Sputter
+•
+Starfleet
+•
+Starmada
+•
+Starmageddon
+•
+Stellar Cannon
+•
+Storm Surge
+•
+Sulphuric Acid Cannon
+•
+Superradiant Slaughterer
+•
+Tau Cannon
+•
+Titanium Railgun
+•
+W-LSR: Phalanx Surge
+•
+Wulfrum Blunderbuss
+Magic Weapons
+Wands
+Alpha Draconis
+•
+Alula Australis
+•
+Aquamarine Staff
+•
+Arch Amaryllis
+•
+Art Attack
+•
+Astral Staff
+•
+Astralachnea Staff
+•
+Atlantis
+•
+Blood Bath
+•
+Brimrose Staff
+•
+Downpour
+•
+Eidolon Staff
+•
+Fate's Reveal
+•
+Gleaming Magnolia
+•
+Glorious End
+•
+Helium Flash
+•
+Hellwing Staff
+•
+Hematemesis
+•
+Hyperdeath Rift Scepter
+•
+Hyphae Rod
+•
+Ice Barrage
+•
+Icicle Staff
+•
+Icicle Trident
+•
+Infernal Rift
+•
+Keelhaul
+•
+Magnetic Meltdown
+•
+Mana Rose
+•
+Miasma
+•
+Mistlestorm
+•
+Nebulous Cataclysm
+•
+Night's Ray
+•
+Nucleosynthesis
+•
+Parasitic Scepter
+•
+Phantasmal Fury
+•
+Phoenix Flame Barrage
+•
+Photosynthesis
+•
+Plague Staff
+•
+Plasma Rod
+•
+The Prince
+•
+Sandstream Scepter
+•
+Sanguine Flare
+•
+Shaderain Staff
+•
+Shadowbolt Staff
+•
+Shifting Sands
+•
+Sky Glaze
+•
+Snowstorm Staff
+•
+Soul Piercer
+•
+Staff of Blushie
+•
+Sylvestaff
+•
+Teslastaff
+•
+Thorn Blossom
+•
+Ultra Liquidator
+•
+Undine's Retribution
+•
+Valkyrie Ray
+•
+Vehemence
+•
+Venusian Trident
+•
+Vesuvius
+•
+Viscera
+•
+Vitriolic Viper
+•
+Vivid Clarity
+•
+Void Vortex
+•
+Voltaic Climax
+•
+The Wand
+•
+Wyvern's Call
+Magic guns
+Abyss Shocker
+•
+Acid Gun
+•
+Aetherflux Cannon
+•
+Aether's Whisper
+•
+Apoctosis Array
+•
+B-LSR: Countermeasure Mitt
+•
+Cryophobia
+•
+Effervescence
+•
+Eidolic Wail
+•
+Genesis
+•
+Ion Blaster
+•
+Nano Purge
+•
+Omicron
+•
+Plasma Caster
+•
+Plasma Rifle
+•
+P-PLS: Pulse Pistol
+•
+Purge Guzzler
+•
+Rainbow Party Cannon
+•
+R-GSS: Vulcan
+•
+SHPC
+•
+The Swarmer
+•
+Tesla Cannon
+•
+Volterion
+•
+Wingman
+Spell tomes
+Abyssal Tome
+•
+Apathanull
+•
+Apotheosis
+•
+Augur of the Elements
+•
+Biofusillade
+•
+Burning Sea
+•
+Coral Spout
+•
+The Dance of Light
+•
+Death Valley Duster
+•
+Eldritch Tome
+•
+Eternity
+•
+Event Horizon
+•
+Everglade Spray
+•
+Flare Bolt
+•
+Forbidden Sun
+•
+Frigidflash Bolt
+•
+Frost Bolt
+•
+Heresy
+•
+Lashes of Chaos
+•
+Light God's Brilliance
+•
+Nuclear Fury
+•
+Poseidon
+•
+Primordial Ancient
+•
+Primordial Earth
+•
+Rancor
+•
+Recitation of the Beast
+•
+Relic of Ruin
+•
+Rouge Slash
+•
+Seething Discharge
+•
+Serpentine
+•
+Shadecrystal Barrage
+•
+Slithering Eels
+•
+Star Shower
+•
+Subsuming Vortex
+•
+Tears of Heaven
+•
+Tradewinds
+•
+Veering Wind
+•
+Waywasher
+•
+Winter's Fury
+Other
+Anahita's Arpeggio
+•
+Arctic Bear Paw
+•
+Belching Saxophone
+•
+Black Anurian
+•
+The Cauldron
+•
+Chronomancer's Scythe
+•
+Clothier's Wrath
+•
+Cosmic Rainbow
+•
+Dark Spark
+•
+Face Melter
+•
+Ghastly Visage
+•
+Gruesome Eminence
+•
+Hadal Urn
+•
+Mad Alchemist's Cocktail Glove
+•
+Sparkling Empress
+•
+Tactician's Trump Card
+•
+Unstable Caster's Gauntlet
+•
+Wulfrum Prosthesis
+•
+Yharim's Crystal
+Summoning Weapons
+Minions
+Abandoned Slime Staff
+•
+Amphibian's Guitar
+•
+Ancient Ice Chunk
+•
+Ares' Exoskeleton
+•
+Belladonna Spirit Staff
+•
+Black Hawk Remote
+•
+Brittle Star Staff
+•
+Calamari's Lament
+•
+Caustic Staff
+•
+Cinder Blossom Staff
+•
+Corroslime Staff
+•
+Corvid Harbinger Staff
+•
+Cosmic Immaterializer
+•
+Cosmic Viper Engine
+•
+Cosmilamp
+•
+Crimslime Staff
+•
+Daedalus Golem Staff
+•
+Dank Staff
+•
+Dazzling Stabber Staff
+•
+Deathstare Rod
+•
+Deepsea Staff
+•
+Dormant Brimseeker
+•
+Dragonblood Disgorger
+•
+Enchanted Conch
+•
+Enchanted Knife Staff
+•
+Endo Hydra Staff
+•
+Endogenesis
+•
+Entropy's Vigil
+•
+Ethereal Subjugator
+•
+Eye of Night
+•
+Flesh of Infidelity
+•
+Flowers of Mortality
+•
+Forgotten Apex Wand
+•
+Frost Blossom Staff
+•
+Fuel Cell Bundle
+•
+Gamma Heart
+•
+Gastric Belcher Staff
+•
+Glacial Embrace
+•
+Haunted Scroll
+•
+Herring Staff
+•
+Igneous Exaltation
+•
+Infected Remote
+•
+King of Constellations, Tenryū
+•
+Legion of Celestia
+•
+Lilies of Finality
+•
+Metastasis
+•
+Midnight Sun Beacon
+•
+Mirror of Kalandra
+•
+Mounted Scanner
+•
+Mutated Truffle
+•
+Perdition
+•
+Plantation Staff
+•
+Pole Warper
+•
+P-PMA: Aqueous Hunter Drone
+•
+Puff Shroom
+•
+Resurrection Butterfly
+•
+Sand Sharknado Staff
+•
+Saros Possession
+•
+Scab Ripper
+•
+Shellfish Staff
+•
+Sirius
+•
+Snake Eyes
+•
+Staff of Necrosteocytes
+•
+Starspawn Helix Staff
+•
+Stellar Torus Staff
+•
+Stormjaw Staff
+•
+Sun Spirit Staff
+•
+Tactical Plague Engine
+•
+Temporal Umbrella
+•
+Tundra Flame Blossoms Staff
+•
+Vengeful Sun Staff
+•
+Vigilance
+•
+Vile Feeder
+•
+Viral Sprout
+•
+Virid Vanguard
+•
+Void Concentration Staff
+•
+Void Eater Marionette
+•
+Warloks' Moon Fist
+•
+Wither Blossoms Staff
+•
+Wulfrum Controller
+•
+Yharon's Kindle Staff
+Sentries
+Aqua's Scepter
+•
+Atlas Munitions Beacon
+•
+Cadaverous Carrion
+•
+Caustic Croaker Staff
+•
+Cryogenic Staff
+•
+Dreadmine Staff
+•
+Guidelight of Oblivion
+•
+Harvest Staff
+•
+Hive Pod
+•
+Orthocera Shell
+•
+Polyp Launcher
+•
+Pulse Turret Remote
+•
+Rusty Beacon Prototype
+•
+Sanctified Spark
+•
+Spikecrag Staff
+•
+Squirrel Squire Staff
+Other
+Borealis Bomber
+•
+Cinders of Lament
+•
+Cnidarian
+•
+Flamsteed Ring
+•
+Slime Puppet Staff
+•
+Universe Splitter
+Rogue Weapons
+Bombs
+Ballistic Poison Bomb
+•
+Blast Barrel
+•
+Consecrated Water
+•
+Contaminated Bile
+•
+Cranium Smasher
+•
+Desecrated Water
+•
+Doomsday Device
+•
+Duststorm in a Bottle
+•
+Exorcism
+•
+Meteor Fist
+•
+Penumbra
+•
+Plaguenade
+•
+Plasma Grenade
+•
+Pumpkaboom
+•
+Seafoam Bomb
+•
+Sealed Singularity
+•
+Skyfin Bombers
+•
+Spent Fuel Container
+•
+Star of Destruction
+•
+Supernova
+•
+Totality Breakers
+•
+Wave Pounder
+•
+Whitewater
+Boomerangs
+Blazing Star
+•
+Brimblade
+•
+Celestus
+•
+Defective Sphere
+•
+Dimension-Tearing Disk
+•
+Dynamic Pursuer
+•
+Enchanted Axe
+•
+Epidemic Shredder
+•
+Equanimity
+•
+Fishbone Boomerang
+•
+Frostcrush Valari
+•
+Ghoulish Gouger
+•
+Glaive
+•
+Icebreaker
+•
+Infested Clawmerang
+•
+Kelvin Catalyst
+•
+Kylie
+•
+Mangrove Chakram
+•
+Molten Amputator
+•
+Nanoblack Reaper
+•
+P-LSR: Aerial Tracker
+•
+Rebounding Rainbow
+•
+Refraction Rotor
+•
+Samsara Slicer
+•
+Sand Dollar
+•
+Subduction Slicer
+•
+Toxicant Twister
+•
+Valediction
+Daggers
+Ashen Stalactite
+•
+Cinquedea
+•
+Cobalt Kunai
+•
+Corpus Avertor
+•
+Cosmic Kunai
+•
+Crystalline
+•
+Cursed Dagger
+•
+Feather Knife
+•
+Gel Dart
+•
+Gilded Dagger
+•
+Gleaming Dagger
+•
+Infernal Kris
+•
+Jaws of Oblivion
+•
+Leviathan Teeth
+•
+Lunar Kunai
+•
+Malachite
+•
+Mycoroot
+•
+Mythril Knife
+•
+Orichalcum Spiked Gemstone
+•
+Prismalline
+•
+Radiant Star
+•
+Sacrifice
+•
+Seraphim
+•
+Shattered Dawn
+•
+Shinobi Blade
+•
+Spore Knife
+•
+Stellar Knife
+•
+Stormfront Razor
+•
+Tarragon Throwing Dart
+•
+Time Bolt
+•
+Twisting Thunder
+•
+Utensil Poker
+•
+Wulfrum Knife
+Javelins
+Antlion Skewer
+•
+The Atom Splitter
+•
+Crystal Piercer
+•
+Eclipse's Fall
+•
+Ichor Spear
+•
+Palladium Javelin
+•
+Phantasmal Ruin
+•
+Profaned Partisan
+•
+Reality Rupture
+•
+R-PLS: Pulse Grenade
+•
+Scarlet Devil
+•
+Scourge of the Desert
+•
+Scourge of the Seas
+•
+Shard of Antumbra
+•
+Spear of Destiny
+•
+Spear of Paleolith
+•
+Turbulance
+•
+Vega
+•
+Wave Skipper
+•
+Wrathwing
+Spiky balls
+Burning Strife
+•
+Gods' Paranoia
+•
+Metal Monstrosity
+•
+Nasty Cholla
+•
+System Bane
+•
+Web Ball
+Others
+Apoctolith
+•
+Auroradical Throw
+•
+Bloodsoaked Crasher
+•
+Bouncing Eyeball
+•
+Celestial Reaper
+•
+Crushsaw Crasher
+•
+Deep Sea Dumbbell
+•
+Deep Wounder
+•
+Duke's Decapitator
+•
+Executioner's Blade
+•
+The Final Dawn
+•
+Gacruxian Mollusk
+•
+Grave Grimreaver
+•
+Heavenfallen Stardisk
+•
+Hypothermia
+•
+Leonid Progenitor
+•
+Lionfish
+•
+The Old Reaper
+•
+Regulus Riot
+•
+Slick Cane
+•
+Snap Clam
+•
+The Syringe
+•
+Terror Talons
+Consumables
+Adamantite Throwing Axe
+•
+Fantasy Talisman
+•
+Frosty Flare
+•
+Hardened Honeycomb
+•
+Ice Star
+•
+Iron Francisca
+•
+Lead Tomahawk
+•
+Rot Ball
+•
+Sludge Splotch
+•
+Throwing Brick
+•
+Titanium Shuriken
+•
+Tooth Ball
+•
+Urchin Stinger
+Classless Weapons
+Debuff
+Aestheticus
+•
+Eye of Magnus
+•
+Lunic Eye
+Other
+Claret Cannon
+•
+Relic of Deliverance
+•
+Skynamite
+•
+Star Struck Water
+•
+Stratus Sphere

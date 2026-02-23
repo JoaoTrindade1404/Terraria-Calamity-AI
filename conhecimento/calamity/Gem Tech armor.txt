@@ -1,0 +1,821 @@
+Dedicated Content
+Patreon Donator
+This item is dedicated to:
+Lilac Vrt Olligoci
+Gem Tech armor
+Statistics
+Type
+Armor
+–
+Set
+Defense
+69
+Set Bonus
+Power Gems - Six gem fragments idly orbit you; one for each class, and a base gem
+A gem is lost when you take more than 100 damage in a single hit.
+The type of gem lost is the same as the class of the most recently used weapon
+If said gem has already been lost, the base gem is lost instead
+When a gem is lost, it breaks off and homes towards the nearest enemy or boss, if one is present, dealing a base of 40000 damage
+Gems have a 30 second delay before they appear again
+The red gem grants 130 maximum stealth, increased rogue stats, and makes stealth only consumable by rogue weapons
+The yellow gem provides increased melee stats and makes melee attacks release shards on hit with a cooldown. This cooldown is shorter for true melee attacks
+The green gem provides increased ranged stats and causes flechettes to fly swiftly towards targets when they are damaged by a ranged projectile
+The blue gem grants 4 extra maximum minions, increased summon damage, and negates the summon damage penalty while wielding non-summoner weapons
+The violet gem grants 100 extra maximum mana, increased magic stats, and makes mana rapidly regenerate when holding a non-magic weapon
+The pink base gem grants 75 extra defense, extra damage reduction, increased movement speed, jump speed, and +1.0 HP/s life regen
+When all gems exist simultaneously, hitting a target with any weapon grants you +1.0 HP/s life regen for 8 seconds
+This is increased to +1.5 HP/s life regen if a weapon of another class is used during that 8 second period for 2.5 seconds
+Rarity
+Sell
+1
+44
+(set)
+Gem Tech armor
+is a craftable post-
+Moon Lord
+armor
+set crafted from
+Exo Prisms
+,
+Galactica Singularities
+, and
+Cores of Calamity
+.
+It consists of a
+Gem Tech Headgear
+,
+Gem Tech Body Armor
+, and
+Gem Tech Schynbaulds
+.
+The full set grants 69 defense and a set bonus while equipped.
+Contents
+1
+Set Bonus
+2
+Set
+3
+Crafting
+3.1
+Recipes
+4
+Trivia
+5
+History
+Set Bonus
+[
+edit
+]
+Most of the stats provided by the Gem Tech armor are from the set bonus effect. Equipping the full set spawns 6 Trireme's Gems, which orbit around the player at all times.
+Gem
+Effects
+Yellow Gem
++45% melee damage, +26% melee speed, and +12% melee critical strike chance.
+Dealing melee damage to an enemy causes 7 gem shards to be released outwards from the enemy, which each deal 825 melee damage.
+The on-hit effect has a cooldown of 5.5 seconds, but holding a
+true melee
+weapon
+causes the cooldown to pass twice as quickly.
+Green Gem
++50% ranged damage and +16% ranged critical strike chance.
+Dealing ranged damage to an enemy spawns
+Gem Tech Flechettes
+from the player which aim towards the hit enemy.
+Flechettes deal 32% of the original projectile's damage with a softcap of 400.
+Up to 8 flechettes can exist at a time.
+Violet Gem
++50% magic damage, +16% magic critical strike chance, and +100 maximum
+mana
+.
+Using non-
+magic weapons
+grants +8 mana regen.
+Blue Gem
++72% summon damage and +4 maximum minion slots.
+Removes the
+summon damage penalty
+.
+Red Gem
++50%
+rogue
+damage, +16% rogue critical strike chance, and +130 maximum
+rogue stealth
+.
+Using non-
+rogue weapons
+does not consume stealth.
+Pink Gem
++75
+defense
+, +12%
+damage reduction
+, +
+1 HP/s
+, +40% movement speed, and +8% jump speed.
+When all gems are present, hitting an enemy with any weapon grants +
+1 HP/s
+for 8 seconds. If the player switches to another class while this buff is active, they are granted an additional
+0.5 HP/s
+for 2.5 seconds.
+If the player takes more than 100 damage in a single hit, a gem is launched upwards and homes in on a nearby enemy. Launched gems deal 40,000 damage with the class type based on the type of the gem (Pink taking the average of all damage boosts). The type of gem lost is based on the previous class weapon that the player has held. If the player has not held a weapon with any of the 5 classes or held a weapon of the class with the lost gem, the base pink gem is lost instead. Gems do not grant boosts while they are lost and respawn 30 seconds after disappearing.
+Set
+[
+edit
+]
+Gem Tech Headgear
+Statistics
+Type
+Armor
+Defense
+14
+Body slot
+Helmet
+Tooltip
+'The Devil said: Revel in your victory; You've earned your damning. Pack your things and leave.'
+Sell
+48
+Research
+1 required
+Gem Tech Body Armor
+Statistics
+Type
+Armor
+Defense
+31
+Body slot
+Shirt
+Tooltip
+'You sunk low enough for me to reach.'
+Sell
+48
+Research
+1 required
+Gem Tech Schynbaulds
+Statistics
+Type
+Armor
+Defense
+24
+Body slot
+Pants
+Tooltip
+'If they hurt you, kick them down.'
+Sell
+48
+Research
+1 required
+Crafting
+[
+edit
+]
+Recipes
+[
+edit
+]
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Exo Prism
+16
+Galactica Singularity
+5
+Core of Calamity
+2
+Result
+Gem Tech Body Armor
+1
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Exo Prism
+10
+Galactica Singularity
+3
+Core of Calamity
+2
+Result
+Gem Tech Headgear
+1
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Exo Prism
+12
+Galactica Singularity
+4
+Core of Calamity
+2
+Result
+Gem Tech Schynbaulds
+1
+Trivia
+[
+edit
+]
+The tooltip of the Gem Tech Headgear is a set of lyrics from the song "The Most Cursed of Hands / Who am I" from
+The Dear Hunter
+'s album,
+Act V: Hymns with the Devil in Confessional
+.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Set bonus now grants 30% ammo cost reduction while the green gem is active.
+Set bonus tooltip now uses its gem projectiles instead of vanilla gem items.
+Fixed holding Shift ability only accounting for Left Shift.
+2.0.4.001
+:
+Increased sell price of all pieces from
+30
+to
+48
+.
+Fixed lost gems dealing 0 damage.
+Fixed incorrect grammar and a stray quotation mark in its set bonus tooltip.
+2.0.2.001
+:
+Gem Tech Headgear, Gem Tech Body Armor, and Gem Tech Schynbaulds now use 2 Cores of Calamity in their recipes instead of 3.
+Decreased Gem Tech Headgear's sell price from
+6
+14
+88
+to
+30
+.
+Decreased Gem Tech Body Armor's sell price from
+9
+79
+80
+to
+30
+.
+Decreased Gem Tech Schynbaulds' sell price from
+7
+35
+84
+to
+30
+.
+2.0.1.001
+: Tooltip is now collapsed by default and can be opened by pressing
+⇧ Left Shift
+.
+1.5.1.001
+: Introduced.
+v
+·
+d
+·
+e
+Equipable Items:
+Armor
+•
+Accessories
+(
+Combat
+)  •
+Vanity
+Armors
+Pre-Hardmode
+Aerospec
+•
+Desert Prowler
+•
+Marnite Architect
+•
+Snow Ruffian
+•
+Statigel
+•
+Sulphurous
+•
+Victide
+•
+Wulfrum
+Hardmode
+Astral
+•
+Brimflame
+•
+Daedalus
+•
+Fathom Swarmer
+•
+Hydrothermic
+•
+Lunic Corps
+•
+Mollusk
+•
+Plague Reaper
+•
+Plaguebringer
+•
+Reaver
+•
+Titan Heart
+•
+Umbraphile
+Post-Moon Lord
+Auric Tesla
+•
+Bloodflare
+•
+Demonshade
+•
+Empyrean
+•
+Fearmonger
+•
+Gem Tech
+•
+God Slayer
+•
+Omega Blue
+•
+Prismatic
+•
+Silva
+•
+Tarragon
+Miscellaneous
+Forbidden Circlet
+Accessories
+Movement
+Air
+Angel Treads
+•
+Ascendant Insignia
+•
+Aureate Booster
+•
+Elysian Wings
+•
+Exodus Wings
+•
+Hadal Mantle
+•
+Hadarian Wings
+•
+MOAB
+•
+Moon Walkers
+•
+Seraph Tracers
+•
+Silva Wings
+•
+Skyline Wings
+•
+Soul of Cryogen
+•
+Starlight Wings
+•
+Statis' Ninja Belt
+•
+Statis' Void Sash
+•
+Tarragon Wings
+•
+Void Striders
+•
+Wings of Rebirth
+•
+Wulfrum Acrobatics Pack
+Speed
+Aero Stone
+•
+Giant Shell
+•
+Harpy Ring
+•
+Vital Jelly
+Water
+Abyssal Diving Gear
+•
+Aquatic Emblem
+•
+Iron Boots
+Restorative
+Ambrosial Ampoule
+•
+Blood Pact
+•
+Chalice of the Blood God
+•
+Crown Jewel
+•
+Grand Gelatin
+•
+Honey Dew
+•
+Infected Jewel
+•
+Life Jelly
+•
+Living Dew
+•
+Radiance
+•
+Radiant Ooze
+Fishing
+Acrobatic Bobber
+•
+Alluring Bait
+•
+Enchanted Pearl
+•
+Feral Bobber
+•
+Sunken Sinker
+•
+Supreme Bait Tackle Box Fishing Station
+•
+Volcanic Sinker
+•
+Wulfrum Bobber
+Mining
+Ancient Fossil
+•
+Archaic Powder
+•
+Ocean Crest
+•
+Spelunker's Amulet
+Other
+Music Boxes
+•
+Old Die
+•
+Stat Meter
+Combat Accessories
+Offensive
+Melee
+Badge of Bravery
+•
+Bloody Worm Scarf
+•
+Bloody Worm Tooth
+•
+Elemental Gauntlet
+•
+Hide of Astrum Deus
+•
+Warbanner of the Righteous
+Ranged
+Daawnlight Spirit Origin
+•
+Deadshot Brooch
+•
+Dynamo Stem Cells
+•
+Planebreaker's Pouch
+•
+Protolith Bangle
+•
+Quiver of Nihility
+•
+Scions Curio
+Magic
+Batholith Bangle
+•
+Chaos Stone
+•
+Ethereal Talisman
+•
+Mana Polarizer
+•
+Sigil of Calamitas
+Summon
+Angelic Alliance
+•
+The First Shadowflame
+•
+Hallowed Rune
+•
+Jelly-Charged Battery
+•
+Nuclear Fuel Rod
+•
+Nucleogenesis
+•
+Phantomic Artifact
+•
+Spirit Glyph
+•
+Starbuster Core
+•
+Star-Tainted Generator
+•
+Statis' Blessing
+•
+Statis' Curse
+•
+Voltaic Jelly
+•
+Wulfrum Battery
+Rogue
+Abyssal Mirror
+•
+Bloodstained Glove
+•
+Blunder Booster
+•
+Coin of Deceit
+•
+Corrosive Spine
+•
+Dark Matter Sheath
+•
+Dragon Scales
+•
+Eclipse Mirror
+•
+Electrician's Glove
+•
+Ethereal Extorter
+•
+Feather Crown
+•
+Filthy Glove
+•
+Glove of Precision
+•
+Glove of Recklessness
+•
+Ink Bomb
+•
+Mirage Mirror
+•
+Moonstone Crown
+•
+Nanotech
+•
+Plagued Fuel Pack
+•
+Raider's Talisman
+•
+Rogue Emblem
+•
+Rotten Dogtooth
+•
+Ruin Medallion
+•
+Sand Cloak
+•
+Scuttler's Jewel
+•
+Silencing Sheath
+•
+Spectral Veil
+•
+Vampiric Talisman
+•
+Venerated Locket
+Rage Meter
+Heart of Darkness
+•
+Occult Skull Crown
+•
+Shattered Community
+The Amalgam
+•
+Amalgamated Brain
+•
+Amidias' Pendant
+•
+Arc Flash Ring
+•
+The Bee
+•
+Black Glass Band
+•
+Calamity
+•
+Counter Scarf
+•
+Dark Sun Ring
+•
+Diamond of the Deep
+•
+Dimensional Soul Artifact
+•
+Eldritch Soul Artifact
+•
+Evasion Scarf
+•
+Frost Flare
+•
+Fungal Symbiote
+•
+Gladiator's Locket
+•
+IV Drip on the Rocks
+•
+Leviathan Ambergris
+•
+Luxor's Gift
+•
+Nebulous Core
+•
+Necklace of Vexation
+•
+Old Duke's Scales
+•
+The Pointer
+•
+Reaper Tooth Necklace
+•
+Rotten Brain
+•
+Sand Shark Tooth Necklace
+•
+Sea Spirit Amulet
+•
+Slagsplitter Pauldron
+•
+Tesla's Amulet
+•
+Toxic Heart
+•
+The Transformer
+•
+Unstable Granite Core
+•
+Void of Calamity
+•
+Void of Extinction
+•
+Yharim's Gift
+Defensive
+Minions
+Auric Soul Artifact
+•
+Elemental in a Bottle
+•
+Eye of the Storm
+•
+Fungal Clump
+•
+Heart of the Elements
+•
+Howl's Heart
+•
+Pearl of Enthrallment
+•
+Profaned Soul Artifact
+•
+Profaned Soul Crystal
+•
+Rare Elemental in a Bottle
+•
+Rose Stone
+Shields
+Asgardian Aegis
+•
+Asgard's Valor
+•
+Elysian Aegis
+•
+Frost Barrier
+•
+Marnite Repulsion Shield
+•
+Ornate Shield
+•
+Rampart of Deities
+•
+Shield of the High Ruler
+•
+Shield of the Ocean
+Abaddon
+•
+The Absorber
+•
+Abyssal Diving Suit
+•
+Affliction
+•
+Alchemical Decanter
+•
+Anechoic Plating
+•
+Aquatic Heart
+•
+Baroclaw
+•
+Blazing Core
+•
+Bloodflare Core
+•
+Bloom Stone
+•
+The Camper
+•
+Cleansing Jelly
+•
+The Community
+•
+Craw Carapace
+•
+Cryo Stone
+•
+Deep Diver
+•
+Deific Amulet
+•
+Depths Charm
+•
+Draedon's Heart
+•
+The Evolution
+•
+Flame-Licked Shell
+•
+Flesh Totem
+•
+Giant Pearl
+•
+Giant Tortoise Shell
+•
+Ilmeris' Spark
+•
+Infected Jewel
+•
+Interstellar Stompers
+•
+Laudanum
+•
+Permafrost's Concoction
+•
+Radiance
+•
+Regenerator
+•
+Rover Drive
+•
+The Sponge
+•
+Stress Pills
+•
+Trinket of Chi
+•
+Unholy Tonic
+•
+Ursa Sergeant
+•
+Vicious Tonic
+Vanity
+Single Pieces
+Abandoned Wulfrum Helmet
+•
+Ace's Apron of Affection
+•
+Ashen Horns
+•
+Legacy vanity headpieces
+•
+Masks
+Sets
+Ancient God Slayer
+•
+Calamitous
+•
+The High-Flying Finery
+•
+Luci's
+•
+Old Hunter
+•
+Set of Calamity
+Accessories
+Abandoned Wulfrum Helmet
+•
+The Comb
+•
+Ghost Bracelet
+•
+Glimmering Ribbon
+•
+Ha-pu Fruit
+•
+Little E
+•
+Magic Scarf and Hat
+•
+Monoliths
+•
+Oracle Headphones
+•
+Sharky Plush
+•
+Xyk's Blessing
+Miscellaneous
+Dyes

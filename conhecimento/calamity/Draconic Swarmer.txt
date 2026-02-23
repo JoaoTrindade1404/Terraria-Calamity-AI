@@ -1,0 +1,935 @@
+Draconic Swarmer
+Statistics
+Type
+Flying Enemy
+Environment
+Jungle
+–
+Surface
+Damage
+0 (Contact)
+90 /
+180
+/
+243
+(Accelerating)
+Max Life
+9375 /
+18,750
+/
+22,500
+/
+21,093
+/
+25,314
+Defense
+20
+KB
+Resist
+85% /
+86.5%
+/
+88%
+Immune to
+Banner
+Draconic Swarmer Banner
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+Vulnerable
+Item
+(Quantity)
+Rate
+Effulgent Feather
+(5-7)
+100%
+Sounds
+Hurt
+Killed
+The
+Draconic Swarmer
+is a rare post-
+Moon Lord
+enemy
+that spawns in the
+Jungle
+. It attacks by accelerating towards the player for a moderate time before pausing for a brief moment and repeating the attack again. It is also summoned by
+Dragonfolly
+and is more aggressive during the fight.
+Contents
+1
+Boss Servant
+2
+Notes
+3
+Trivia
+4
+History
+Boss Servant
+[
+edit
+]
+Draconic Swarmer
+Boss Servant
+Statistics
+Type
+Flying Enemy
+Damage
+0 (Contact)
+96 /
+192
+/
+288
+(Accelerating)
+Max Life
+9375 /
+18,750
+/
+22,500
+/
+21,093
+/
+25,314
+Defense
+20
+KB
+Resist
+85% /
+86.5%
+/
+88%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+Notes
+[
+edit
+]
+Draconic Swarmers spawned by Dragonfolly will not drop
+Effulgent Feathers
+.
+The Effulgent Feathers dropped by these enemies allow the player to craft the
+Blessed Phoenix Egg
+, which is used to summon
+Yharon
+, without needing to fight Dragonfolly.
+In the
+Get fixed boi
+seed, Draconic Swarmers will summon 5 bolts of red lightning from the sky in a spread around them upon death and have a doubled animation rate.
+Trivia
+[
+edit
+]
+The
+Bestiary
+entry for the Draconic Swarmer:
+"Though but an adolescent dragonfolly, it poses a great threat to all around it regardless of its age. Their species survived the draconic purges by reproducing rapidly and becoming highly reclusive, alongside developing a hyper-aggressive nature."
+The boss servant Draconic Swarmer is referred to as 'BumbleFolly' and 'BumbleFuck2' in the mod's source files; BumbleFolly being a combination of both the current and previous names for Dragonfolly.
+The naturally spawning Draconic Swarmer is referred to as 'WildBumblefuck' in the mod's source files.
+History
+edit
+These history sections are still a
+work-in-progress
+, and may not yet contain changes relevant to the current version of the Calamity Mod.
+2.1.0
+:
+Nerfed damage from 145 /
+220
+/
+242
+/
+264
+/
+390
+to 96 /
+192
+/
+288
+.
+Now immune to Vermillion Flux.
+No longer constantly accelerate in Legendary Mode.
+Fixed on-death lightning in the Get fixed boi seed scaling its damage twice in higher difficulties.
+2.0.4.001
+:
+Buffed damage from 110 /
+220
+/
+242
+/
+256
+/
+330
+to 145 /
+220
+/
+242
+/
+264
+/
+435
+.
+Now has 25% less health and 10% less damage in Master Mode.
+Nerfed knockback resistance from 100% to 85%.
+No longer immune to lifesteal.
+2.0.3.002
+: Now affected by the
+Boss Health Boost Percentage
+configuration option.
+2.0.2.002
+: Now properly displays vanilla debuff colors and Hunter Potion effects.
+2.0.1.001
+: Now drops 5-7 Effulgent Feathers instead of 2-4.
+1.5.1.001
+:
+Introduced a weaker, naturally-spawning variant.
+Buffed health from 9000 /
+18,000
+/
+22,500
+to 9375 /
+18,750
+/
+22,500
+.
+Now vulnerable to cold, sickness, and heat debuffs.
+1.5.0.001
+:
+Nerfed health from 12,000 /
+24,000
+/
+30,000
+to 9000 /
+18,000
+/
+22,500
+.
+Now spawns slightly more frequently and deals 20% less damage if naturally spawned.
+No longer drops Hearts in Revengeance or Malice Mode.
+1.4.5.003
+: Buffed damage from 110 /
+220
+/
+242
+/
+255
+to 110 /
+220
+/
+242
+/
+256
+.
+1.4.5.002
+: Nerfed health from 20,000 /
+40,000
+/
+50,000
+to 12,000 /
+24,000
+/
+30,000
+.
+1.4.5.001
+:
+Can now spawn naturally in the surface Jungle after defeating Moon Lord, and drops Effulgent Feathers.
+No longer immune to War Cleave.
+Resprited. Previous sprite was
+1.4.4.002
+: Renamed from "Bumblebirb (clone)" to "Draconic Swarmer".
+1.4.4.001
+: Resprited. Previous sprite was
+1.4.3.002
+:
+Nerfed health from 25,000 /
+50,000
+/
+60,000
+to 20,000 /
+40,000
+/
+50,000
+.
+No longer immune to Abyssal Flames, Armor Crunch, Demon Flames, God Slayer Inferno, Nightwither, Shred, Silva Stun, or Whispering Death.
+1.4.3.001
+:
+Nerfed contact damage from 110 /
+220
+/
+275
+/
+316
+to 110 /
+220
+/
+242
+/
+255
+.
+Nerfed charge damage from 165 /
+330
+/
+412
+/
+474
+to 165 /
+330
+/
+363
+/
+382
+.
+1.4.2.106
+:
+Nerfed defense from 25 to 20.
+Now has individual Revengeance and Death Mode health values of
+48,000
+/
+56,000
+, and a Death Mode Boss Rush health value of
+104,000
+.
+1.4.2.105
+:
+Nerfed health from 30,000 /
+60,000
+to 25,000 /
+50,000
+.
+Significantly increased speed and aggressiveness.
+1.4.2.101
+: Removed the variant spawned by Yharon.
+1.4.2.001
+:
+Nerfed health from 50,000 /
+100,000
+to 30,000 /
+60,000
+, damage from 140 /
+280
+to 110 /
+220
+, and defense from 30 to 25.
+Buffed Boss Rush health from 30,000 /
+60,000
+to 60,000 /
+120,000
+.
+Decreased maximum amount from 5 /
+10
+/
+20
+to 4 /
+6
+/
+8
+.
+Increased rate at which they are spawned.
+Can no longer be lifestealed off of.
+1.4.1.001
+: Nerfed damage from 200 /
+400
+to 140 /
+280
+.
+1.4.0.001
+: Removed the variant spawned by Dragon God, Yharon.
+1.3.4.101
+: Introduced a variant spawned by Dragon God, Yharon.
+1.3.4.001
+: No longer immune to Cursed Inferno.
+1.3.3.002
+: Nerfed health from 70,000 /
+140,000
+to 50,000 /
+100,000
+.
+1.3.3.001
+: Buffed health from 35,000 /
+70,000
+to 70,000 /
+140,000
+, and damage from 140 /
+280
+to 200 /
+400
+.
+1.3.2.001
+: Nerfed damage from 160 /
+320
+to 140 /
+280
+.
+1.3.0.001
+:
+Nerfed damage from 200 /
+400
+to 160 /
+320
+.
+Reduced speed.
+1.2.4.201
+: Nerfed health from 50,000 /
+75,000
+to 35,000 /
+70,000
+, and damage from 300 /
+450
+to 200 /
+400
+.
+1.2.4.002
+:
+Buffed damage from 250 /
+375
+to 300 /
+450
+.
+No longer spawns more clones.
+Greatly increased speed.
+1.2.3.001
+:
+Buffed health from 30,000 /
+45,000
+to 50,000 /
+75,000
+.
+No longer rotates as much when charging to prevent it from going upside down.
+1.2.1.005
+: Nerfed health from 70,000 /
+105,000
+to 30,000 /
+45,000
+, and reduced size from 75% to 66%.
+1.2.1.004
+: Can now only spawn up to 3 /
+5
+clones instead of 5 /
+30
+.
+1.2.1.001
+:
+Buffed health from 30,000 /
+45,000
+to 70,000 /
+105,000
+, and damage from 225 /
+337
+to 250 /
+375
+.
+No longer drops money or global NPC drops such as Biome Keys.
+1.1.7.901
+: Nerfed health from 40,000 /
+48,000
+to 30,000 /
+45,000
+, and buffed damage from 125 /
+150
+to 225 /
+337
+.
+1.1.7.5
+: Introduced.
+v
+·
+d
+·
+e
+Characters:
+Enemies
+:
+Pre-Hardmode
+•
+Hardmode
+•
+Post-Moon Lord
+•
+Event Enemies
+•
+Bosses
+•
+Critters
+•
+Friendly NPCs
+Pre-Hardmode Enemies
+Surface
+Fearless Goldfish Warrior
+•
+Rotdog
+•
+Wulfrum Amplifier
+•
+Wulfrum Drone
+•
+Wulfrum Gyrator
+•
+Wulfrum Hovercraft
+•
+Wulfrum Rover
+Underground
+Amethyst Crawler
+•
+Sapphire Crawler
+•
+Topaz Crawler
+Cavern
+Diamond Crawler
+•
+Emerald Crawler
+•
+Ruby Crawler
+Ocean
+???
+•
+Box Jellyfish
+•
+Frogfish
+•
+Moray Eel
+Space
+Aero Slime
+•
+Sunskater
+Desert
+Amber Crawler
+•
+Cnidrion
+•
+Stormlion
+Snow
+Rimehound
+The Corruption
+Ebonian Blight Slime
+•
+Hive Tumor
+The Crimson
+Crimulan Blight Slime
+•
+Perforator Cyst
+Brimstone Crag
+Calamity Eye
+•
+Despair Stone
+•
+Heat Spirit
+•
+Scryllar
+•
+Soul Slurper
+Sulphurous Sea
+Aquatic Urchin
+•
+Gnasher
+•
+Sulflounder
+•
+Toxicatfish
+•
+Trasher
+Sunken Sea
+Clam
+•
+Eutrophic Ray
+•
+Ghost Bell
+•
+Prism-Back
+•
+Sea Floaty
+Abyss
+Box Jellyfish
+•
+Cannonball Jellyfish
+•
+Cuttlefish
+•
+Laserfish
+•
+Luminous Corvina
+•
+Moray Eel
+•
+Oarfish
+•
+Slab Crab
+•
+Toxic Minnow
+•
+Viperfish
+Other
+Super Dummy
+Hardmode Enemies
+Underground
+Overloaded Soldier
+Cavern
+Earth Elemental
+•
+Perennial Slime
+Ocean
+Mantis Shrimp
+Snow
+Aurora Spirit
+•
+Cryo Slime
+•
+Cryon
+•
+Ice Clasper
+Space
+Cloud Elemental
+•
+Shockstorm Shuttle
+Jungle
+Melter
+•
+Pestilent Slime
+•
+Plaguebringer
+•
+Plagueshell
+•
+Plague Charger
+•
+Viruling
+The Hallow
+Crystal Crawler
+Dungeon
+Renegade Warlock
+Jungle Temple
+Bohldohr
+Astral Infection
+Aries
+•
+Astraglomerate
+(
+Glomerling
+) •
+Astral Probe
+•
+Astral Slime
+•
+Astralachnea
+•
+Atlas
+•
+Fusion Feeder
+•
+Hadarian
+•
+Mantis
+•
+Nova
+•
+Sightseer Collider
+•
+Sightseer Spitter
+•
+Stellar Culex
+Brimstone Crag
+Infernal Congealment
+•
+Renegade Warlock
+Sulphurous Sea
+Anthozoan Crab
+•
+Belching Coral
+Sunken Sea
+Blinded Angler
+•
+Sea Serpent
+Abyss
+Chaotic Puffer
+•
+Devil Fish
+•
+Eidolist
+•
+Giant Squid
+•
+Gulper Eel
+•
+Mirage Jelly
+Post-Moon Lord Enemies
+Cavern
+Bloom Slime
+Dungeon
+Phantom Spirit
+Jungle
+Draconic Swarmer
+The Hallow
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+The Underworld
+Impious Immolator
+•
+Profaned Energy
+•
+Scorn Eater
+Abyss
+Bloatfish
+•
+Bobbit Worm
+•
+Colossal Squid
+•
+Eidolon Wyrm
+•
+Reaper Shark
+Event Enemies
+Acid Rain
+(Tier 1)
+Acid Eel
+•
+Nuclear Toad
+•
+Radiator
+•
+Skyfin
+(Tier 2)
+Flak Crab
+•
+Irradiated Slime
+•
+Orthocera
+•
+Sulphurous Skater
+•
+Trilobite
+(Tier 3)
+Gamma Slime
+Bosses
+Pre-Hardmode
+King Slime
+(
+Ruby Jewel
+) •
+Desert Scourge
+(
+Desert Nuisance
+) •
+Eye of Cthulhu
+•
+Crabulon
+(
+Crab Shroom
+) •
+Eater of Worlds
+•
+Brain of Cthulhu
+•
+The Hive Mind
+(
+Dank Creeper
+•
+Hive Blob
+•
+Dark Heart
+) •
+The Perforators
+•
+Queen Bee
+•
+Deerclops
+•
+Skeletron
+•
+The Slime God
+(
+Corrupt Slime Spawn
+•
+Crimson Slime Spawn
+•
+Crimson Slime Spawn (spiked)
+) •
+Wall of Flesh
+Hardmode
+Queen Slime
+•
+Cryogen
+•
+The Twins
+•
+Aquatic Scourge
+•
+The Destroyer
+•
+Brimstone Elemental
+(
+Brimling
+) •
+Skeletron Prime
+•
+Calamitas Clone
+(
+Cataclymic Construct
+•
+Catastrophic Construct
+•
+Soul Seeker
+) •
+Plantera
+•
+Leviathan and Anahita
+(
+Aquatic Aberration
+) •
+Astrum Aureus
+(
+Aureus Spawn
+) •
+Golem
+•
+The Plaguebringer Goliath
+(
+Plague Homing Missile
+•
+Plague Mine
+) •
+Empress of Light
+•
+Duke Fishron
+•
+Ravager
+•
+Lunatic Cultist
+•
+Astrum Deus
+•
+Moon Lord
+Post-
+Moon Lord
+Profaned Guardians
+(
+Profaned Rocks
+) •
+Dragonfolly
+(
+Draconic Swarmer
+) •
+Providence, the Profaned Goddess
+(
+Profaned Guardians
+) •
+Storm Weaver
+•
+Ceaseless Void
+(
+Dark Energy
+) •
+Signus, Envoy of the Devourer
+(
+Cosmic Lantern
+•
+Cosmic Mine
+) •
+Polterghast
+(
+Phantom Spirit
+•
+Phantom
+•
+Polterghast Clone
+) •
+The Old Duke
+(
+Sulphurous Sharkron
+•
+Tooth Ball
+) •
+The Devourer of Gods
+•
+Yharon, Dragon of Rebirth
+•
+Exo Mechs
+(
+XS-01 Artemis
+•
+XS-03 Apollo
+•
+XM-05 Thanatos
+•
+XF-09 Ares
+) •
+Supreme Witch, Calamitas
+(
+Sepulcher
+•
+Catastrophe
+•
+Cataclysm
+•
+Soul Seeker
+)
+Hidden Boss
+Primordial Wyrm
+•
+THE LORDE
+•
+XB-∞ Hekate
+•
+Supreme Ultramage, Permafrost
+Mini Boss
+Cragmaw Mire
+•
+Giant Clam
+(
+Clam
+) •
+Great Sand Shark
+•
+Mauler
+•
+Nuclear Terror
+Critters
+Terrestrial
+Androomba
+•
+Baby Flak Crab
+•
+Bloodworm
+•
+Nanodroid
+•
+Piggy
+•
+Repair Unit
+•
+Twinkler
+Aquatic
+Baby Cannonball Jellyfish
+•
+Baby Ghost Bell
+•
+Sea Minnow
+Friendly NPCs
+Pre-Hardmode
+Bandit
+•
+Sea King
+Hardmode
+Archmage
+Post-
+Moon Lord
+Brimstone Witch

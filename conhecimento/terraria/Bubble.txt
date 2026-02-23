@@ -1,0 +1,995 @@
+Desktop
+/
+Console
+/
+Mobile
+-Only Content
+: This  information applies
+only
+to the
+Desktop
+,
+Console
+, and
+Mobile
+versions of
+Terraria
+.
+Bubble
+Statistics
+Type
+Furniture
+Block
+Placeable
+✔️
+(1 wide × 1 high)
+Use time
+15
+(Very fast)
+Tooltip
+Blocks passing liquids
+Rarity
+00*
+Buy
+2
+SC
+Sell
+40
+CC
+Research
+100 required
+Internal
+Item ID
+:
+3214
+(Desktop, Console and Mobile versions)
+Internal
+Tile ID
+:
+379
+Bubbles holding all
+liquids
+. Same as other solid blocks, the topmost row of Bubbles is unnecessary when keeping liquids in place.
+Bubbles
+are animated background
+furniture
+blocks
+, which have special behavior regarding
+liquids
+, interacting as if the Bubble was a solid block. When Bubbles are placed together in groups, they connect to make a larger Bubble or more complex structures.
+Bubbles are purchased from the
+Party Girl
+for
+2
+SC
+each during
+Hardmode
+.
+Grates
+function as the opposite of Bubbles, acting as solid blocks but allowing liquids to flow through.
+Contents
+1
+Behavior
+2
+Notes
+3
+Tips
+4
+History
+Behavior
+[
+edit
+]
+Placed Bubbles only allow other Bubbles to be placed adjacent to it if there is no other supporting tiles (e.g. a background wall). Bubbles cannot be
+hammered
+, and are thus unable to produce
+liquidfalls
+.
+Actuators
+do not affect Bubbles when triggered by
+Pressure Plates
+,
+Switches
+or
+Levers
+, but do if triggered by other sources such as
+Sensors
+or
+Timers
+.
+Liquids will collide with Bubbles as if they were solid blocks. Structures made of Bubbles can be used to contain liquids just like blocks.
+If the player uses Bubbles to create a
+lava
+pool, burnable items like
+coins
+will be destroyed when contacting the lava, no matter how thin the lava is. This is because items do not collide with Bubbles, but pass through them instead, and their sprites' midpoint will be submerged in lava regardless of size.
+Similar to placing other blocks over
+water
+makes them contain water, Bubbles can contain all kinds of
+liquids
+. Doing so will not change the placed Bubbles' sprite, but they have some unique interactions:
+Pressing
+⚒
+Use / Attack
+on an empty Bubble with a filled
+Bucket
+will place the Bucket's contents into the Bubble. The liquid can be removed again with an
+Empty Bucket
+. Removing the filled Bubble (e.g., with a pickaxe) will free the liquid, causing it to fall (or react with other liquids).
+Each tile of Bubble holds its liquid separately; even if the Bubbles appear to be joined, the liquid will not flow among them, nor interact with liquid in other Bubble tiles. A 2×2 Bubble square may
+look
+like a single larger Bubble, but it can hold water, lava,
+honey
+, and
+shimmer
+in separate tiles without letting them react.
+Bubbles with a liquid inside of them will act just as if they were their respective liquid. For example, it is possible to swim and
+drown
+in a water-filled Bubble; players can walk on liquid-filled Bubbles using
+water-walking
+effects from
+Water Walking Boots
+(or its upgrades) or a
+Water Walking Potion
+.
+Liquid in Bubbles
+can
+react with a slower kind of (flowing) liquid above or next to it. This will always consume the entire contents of the Bubble tile, and however much was in the other tile.
+Note that when reloading the world, liquids contained in Bubbles will be released if there are no blocks supporting them, or removed if they are supported, just like liquids contained in other solid blocks.
+Liquid that is supported/confined by Bubbles (but not contained in Bubble tiles as described above) will remain in place.
+Notes
+[
+edit
+]
+Although Bubbles are not solid blocks, they are still considered valid frame tiles for
+housing
+. They are invalid
+home tiles
+, however.
+Although Town NPCs will walk through empty Bubbles and Bubbles filled with water or honey, they will not walk through lava-filled Bubbles. Critters and enemies
+will
+walk through lava-filled Bubbles, though.
+Bubbles have a rarity of
+00*
+, so they can be destroyed by lava.
+Bubbles are essentially the opposite of a
+Grate
+, one letting in entities but not liquids and the other letting in liquids but not entities.
+Tips
+[
+edit
+]
+Once placed, surrounding
+blocks
+and background
+walls
+can be removed, leaving a free-standing Bubble.
+A liquid-filled Bubble and a
+Liquid Sensor
+can be used for a "reload detector", allowing complex circuits or machines to be restarted on world load. However, the Bubble will need to be manually reloaded before the next restart.
+Honey-filled Bubbles are perfect for
+Honey
+buff
+pickups for arenas.
+Using Bubbles for the frames of a house grants easy access to it. This can be useful for the
+Nurse
+'s house when going for healing in a hurry.
+Care should be taken with setting lava traps for flying enemies, as the lava will kill flying
+critters
+as well.
+Since water will trigger the
+Cute Fishron
+mount's boosts, the player can make several Bubbles of water around their world, so they would be able to travel at high speed using the mount.
+In adventure-themed
+Terraria
+maps, Bubbles can be used as a filter to any liquid, including lava. This can be used to create scenarios like "lava stream escaping".
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Liquid inside Bubbles is no longer cleared when leaving and rejoining a world.
+Bubbles now have a tooltip to explain their function.
+Desktop 1.4.4
+: Stack limit increased from 999 to 9999.
+Desktop 1.4.2.1
+: Fixed an issue where Bubbles could not be used as walls for player-spawn houses.
+Desktop 1.4.0.1
+: Fixed an issue where Bubble houses were somewhat unreliable and NPCs would move out.
+Desktop 1.3.0.1
+: Introduced.
+Console version
+Console 1.0.1147.9
+: Fixed collision issue where they were acting like solid blocks.
+Console 1.0.933.1
+: Introduced. (
+)
+Console 1.0.750.0
+: Introduced. (
+)
+Nintendo Switch version
+Switch 1.0.895.9
+: Fixed collision issue where they were acting like solid blocks.
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+: Introduced.
+View or edit this template
+Tiles:
+Blocks
+(
+Bricks
+)
+Walls
+(
+Brick Walls
+)
+Blocks
+Soils
+Dirt
+Grass
+Stone
+Ebonstone
+Crimstone
+Pearlstone
+Gems
+Moss
+Gemstone
+(Desktop, Console and Mobile versions)
+Clay
+Mud
+Grass
+Silt
+Sand
+Ebonsand
+Crimsand
+Pearlsand
+Hardened Sand
+(Desktop, Console and Mobile versions)
+Hardened Ebonsand
+(Desktop, Console and Mobile versions)
+Hardened Crimsand
+(Desktop, Console and Mobile versions)
+Hardened Pearlsand
+(Desktop, Console and Mobile versions)
+Sandstone
+(Desktop, Console and Mobile versions)
+Ebonsandstone
+(Desktop, Console and Mobile versions)
+Crimsandstone
+(Desktop, Console and Mobile versions)
+Pearlsandstone
+(Desktop, Console and Mobile versions)
+Snow
+Ice
+Purple
+Red
+Pink
+Thin Ice
+Slush
+Ash
+Naturally found
+Wood
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Living Wood
+Leaf
+Living Mahogany
+(Desktop, Console and Mobile versions)
+Mahogany Leaf
+(Desktop, Console and Mobile versions)
+Hay
+Bamboo
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Cactus
+Pumpkin
+Glowing Mushroom
+Granite
+(Desktop, Console and Mobile versions)
+Marble
+(Desktop, Console and Mobile versions)
+Hive
+Honey
+Crispy Honey
+Desert Fossil
+(Desktop, Console and Mobile versions)
+Cloud
+Rain
+Snow
+(Desktop, Console and Mobile versions)
+Lava
+(Desktop, Console and Mobile versions)
+Star
+(Desktop, Console and Mobile versions)
+Rainbow
+Sunplate
+Aetherium
+(Desktop, Console and Mobile versions)
+Cobweb
+Decorative
+(Desktop, Console and Mobile versions)
+Spike
+Wooden
+Shell Pile
+(Desktop, Console and Mobile versions)
+Craftable
+Wood
+Pine
+(Desktop, Console and Mobile versions)
+Feywood
+(Desktop, Console and Mobile versions)
+Glass
+Waterfall
+(Desktop, Console, Old-gen console and Mobile versions)
+Lavafall
+(Desktop, Console, Old-gen console and Mobile versions)
+Honeyfall
+(Desktop, Console and Mobile versions)
+Sandfall
+(Desktop, Console and Mobile versions)
+Snowfall
+(Desktop, Console and Mobile versions)
+Shimmerfall
+(Desktop, Console and Mobile versions)
+Confetti
+(Desktop, Console, Old-gen console and Mobile versions)
+Midnight Confetti
+(Desktop, Console, Old-gen console and Mobile versions)
+Blue Starry
+(Desktop, Console and Mobile versions)
+Gold Starry
+(Desktop, Console and Mobile versions)
+Gemspark
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Pink
+(Desktop, Console and Mobile versions)
+Frozen
+Fragments
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Nebula
+(Desktop, Console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Solar
+(Desktop, Console and Mobile versions)
+Crystal
+(Desktop, Console and Mobile versions)
+Asphalt
+Bone
+Spider Nest
+(Desktop, Console and Mobile versions)
+Flesh
+Lesion
+(Desktop, Console and Mobile versions)
+Reef
+(Desktop, Console and Mobile versions)
+Office
+(Desktop, Console and Mobile versions)
+Fallen Star
+(Desktop, Console and Mobile versions)
+Moonplate
+(Desktop, Console and Mobile versions)
+Aquarium
+(Desktop, Console and Mobile versions)
+Boulder
+(Desktop, Console and Mobile versions)
+Spike
+(Desktop, Console and Mobile versions)
+Librarian
+(Desktop, Console and Mobile versions)
+Forbidden
+(Desktop, Console and Mobile versions)
+Coralstone
+Flinx Fur
+(Desktop, Console and Mobile versions)
+Harpy
+(Desktop, Console and Mobile versions)
+Other
+Wood
+Dynasty
+(Desktop, Console, Old-gen console and Mobile versions)
+Spooky
+Red Dynasty Shingles
+(Desktop, Console, Old-gen console and Mobile versions)
+Blue
+(Desktop, Console, Old-gen console and Mobile versions)
+Anti-Portal
+(Desktop, Console and Mobile versions)
+Bubble
+(Desktop, Console and Mobile versions)
+Candy Cane
+Cog
+Easter
+(Desktop, Console and Mobile versions)
+Echo
+(Desktop, Console and Mobile versions)
+Martian Conduit Plating
+(Desktop, Console and Mobile versions)
+Pine Tree
+(Desktop, Console, Old-gen console and Mobile versions)
+Smoke
+(Desktop, Console and Mobile versions)
+Sturdy Fossil
+(Desktop, Console and Mobile versions)
+Team
+(Desktop, Console and Mobile versions)
+Silly Balloon
+(Desktop, Console and Mobile versions)
+Smooth Sandstone
+(Desktop, Console and Mobile versions)
+Smooth Marble Block
+(Desktop, Console and Mobile versions)
+Smooth Granite Block
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Jellyfish
+(Desktop, Console and Mobile versions)
+Wiring
+Active Stone Block
+Inactive Stone Block
+Grate
+(Desktop, Console and Mobile versions)
+Dart
+Venom Dart
+(Desktop, Console and Mobile versions)
+Super Dart
+Spear
+Spiky Ball
+Flame
+Golf Cup
+(Desktop, Console and Mobile versions)
+Ore Blocks
+Normal
+Copper
+Tin
+Iron
+Lead
+Silver
+Tungsten
+Gold
+Platinum
+Demonite
+Crimtane
+Meteorite
+Obsidian
+Hellstone
+Hardmode
+Cobalt
+Palladium
+Mythril
+Orichalcum
+Adamantite
+Titanium
+Chlorophyte
+Luminite
+(Desktop, Console and Mobile versions)
+Bricks
+Normal
+Gray
+Stone Slab
+(Desktop, Console, Old-gen console and Mobile versions)
+Accent
+(Desktop, Console and Mobile versions)
+Red
+Mudstone
+Stucco
+Sandstone
+Slab
+(Desktop, Console, Old-gen console and Mobile versions)
+Snow
+Ice
+Smooth Granite
+(Desktop, Console and Mobile versions)
+Smooth Marble
+(Desktop, Console and Mobile versions)
+Iridescent
+Ebonstone
+Crimstone
+(Desktop, Console and Mobile versions)
+Pearlstone
+Aetherium
+(Desktop, Console and Mobile versions)
+Rainbow
+Dungeon
+Cracked
+(Desktop, Console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Gothic
+(Desktop, Console and Mobile versions)
+Glowing Moss Bricks
+Lava
+(Desktop, Console and Mobile versions)
+Krypton
+(Desktop, Console and Mobile versions)
+Xenon
+(Desktop, Console and Mobile versions)
+Argon
+(Desktop, Console and Mobile versions)
+Neon
+(Desktop, Console and Mobile versions)
+Helium
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Ore
+Copper
+Plating
+(Desktop, Console, Old-gen console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Tin
+Plating
+(Desktop, Console, Old-gen console and Mobile versions)
+Iron
+(Desktop, Console and Mobile versions)
+Lead
+(Desktop, Console and Mobile versions)
+Silver
+Ancient
+(Desktop, Console and Mobile versions)
+Tungsten
+Gold
+Ancient
+(Desktop, Console and Mobile versions)
+Platinum
+Demonite
+Crimtane
+(Desktop, Console and Mobile versions)
+Meteorite
+(Desktop, Console and Mobile versions)
+Obsidian
+Ancient
+(Desktop, Console and Mobile versions)
+Hellstone
+Ancient
+(Desktop, Console and Mobile versions)
+Hardmode Ore
+Cobalt
+Ancient
+(Desktop, Console and Mobile versions)
+Palladium Column
+Mythril
+Ancient
+(Desktop, Console and Mobile versions)
+Bubblegum Block
+Adamantite Beam
+Titanstone Block
+Hallowed
+(Desktop, Console and Mobile versions)
+Chlorophyte
+(Desktop, Console and Mobile versions)
+Shroomite Plating
+(Desktop, Console and Mobile versions)
+Solar
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Nebula
+(Desktop, Console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Heavenforge
+(Desktop, Console and Mobile versions)
+Lunar Rust
+(Desktop, Console and Mobile versions)
+Astra
+(Desktop, Console and Mobile versions)
+Dark Celestial
+(Desktop, Console and Mobile versions)
+Mercury
+(Desktop, Console and Mobile versions)
+Star Royale
+(Desktop, Console and Mobile versions)
+Cryocore
+(Desktop, Console and Mobile versions)
+Cosmic Ember
+(Desktop, Console and Mobile versions)
+Walls
+Natural
+Stone
+Dirt
+Planked
+Natural Dirt
+Layered
+(Desktop, Console and Mobile versions)
+Crumbling
+(Desktop, Console and Mobile versions)
+Cracked
+(Desktop, Console and Mobile versions)
+Wavy
+(Desktop, Console and Mobile versions)
+Cave
+Cave Dirt
+(Desktop, Console and Mobile versions)
+Rough Dirt
+(Desktop, Console and Mobile versions)
+Rocky Dirt
+(Desktop, Console and Mobile versions)
+Old Stone
+(Desktop, Console and Mobile versions)
+Craggy Stone
+(Desktop, Console and Mobile versions)
+Worn Stone
+(Desktop, Console and Mobile versions)
+Stalactite Stone
+(Desktop, Console and Mobile versions)
+Mottled Stone
+(Desktop, Console and Mobile versions)
+Fractured Stone
+(Desktop, Console and Mobile versions)
+Gemstone
+Amethyst
+Topaz
+Sapphire
+Emerald
+Ruby
+Diamond
+Amber
+(Desktop, Console and Mobile versions)
+Mossy
+Green
+Brown
+Red
+Blue
+Purple
+Lava
+Obsidian
+(Desktop, Console and Mobile versions)
+Cinder
+(Desktop, Console and Mobile versions)
+Ember
+(Desktop, Console and Mobile versions)
+Magma
+(Desktop, Console and Mobile versions)
+Smouldering Stone
+(Desktop, Console and Mobile versions)
+Hardened Sand
+(Desktop, Console and Mobile versions)
+Hardened Ebonsand
+(Desktop, Console and Mobile versions)
+Hardened Crimsand
+(Desktop, Console and Mobile versions)
+Hardened Pearlsand
+(Desktop, Console and Mobile versions)
+Treacherous
+(Desktop, Console and Mobile versions)
+Sandstone
+(Desktop, Console and Mobile versions)
+Ebonsandstone
+(Desktop, Console and Mobile versions)
+Crimsandstone
+(Desktop, Console and Mobile versions)
+Pearlsandstone
+(Desktop, Console and Mobile versions)
+Treacherous
+(Desktop, Console and Mobile versions)
+Corrupt
+Growth
+(Desktop, Console and Mobile versions)
+Mass
+(Desktop, Console and Mobile versions)
+Pustule
+(Desktop, Console and Mobile versions)
+Tendril
+(Desktop, Console and Mobile versions)
+Crimson
+Crust
+(Desktop, Console and Mobile versions)
+Scab
+(Desktop, Console and Mobile versions)
+Teeth
+(Desktop, Console and Mobile versions)
+Blister
+(Desktop, Console and Mobile versions)
+Hallowed
+Cavern
+(Desktop, Console and Mobile versions)
+Prism
+(Desktop, Console and Mobile versions)
+Shard
+(Desktop, Console and Mobile versions)
+Crystalline
+(Desktop, Console and Mobile versions)
+Mushroom
+Jungle
+Natural Jungle
+Lichen Stone
+(Desktop, Console and Mobile versions)
+Leafy Jungle
+(Desktop, Console and Mobile versions)
+Ivy Stone
+(Desktop, Console and Mobile versions)
+Jungle Vine
+(Desktop, Console and Mobile versions)
+Granite
+(Desktop, Console and Mobile versions)
+Marble
+(Desktop, Console and Mobile versions)
+Hive
+Cloud
+Disc
+Craftable
+Bamboo
+(Desktop, Console and Mobile versions)
+Large
+(Desktop, Console and Mobile versions)
+Cactus
+Wood
+Boreal
+(Desktop, Console, Old-gen console and Mobile versions)
+Palm
+(Desktop, Console, Old-gen console and Mobile versions)
+Rich Mahogany
+Ebonwood
+Shadewood
+Ash Wood
+(Desktop, Console and Mobile versions)
+Pearlwood
+Spooky
+Living Wood
+Living Leaf
+(Desktop, Console and Mobile versions)
+Pumpkin
+Desert Fossil
+(Desktop, Console and Mobile versions)
+Glass
+Stained
+Waterfall
+(Desktop, Console, Old-gen console and Mobile versions)
+Lavafall
+(Desktop, Console, Old-gen console and Mobile versions)
+Honeyfall
+(Desktop, Console and Mobile versions)
+Sandfall
+(Desktop, Console and Mobile versions)
+Snowfall
+(Desktop, Console and Mobile versions)
+Shimmerfall
+(Desktop, Console and Mobile versions)
+Confetti
+(Desktop, Console, Old-gen console and Mobile versions)
+Midnight Confetti
+(Desktop, Console, Old-gen console and Mobile versions)
+Blue Starry
+(Desktop, Console and Mobile versions)
+Gold Starry
+(Desktop, Console and Mobile versions)
+Gemspark
+(Desktop, Console, Old-gen console and Mobile versions)
+Offline
+(Desktop, Console, Old-gen console and Mobile versions)
+Silly Balloon
+(Desktop, Console and Mobile versions)
+Slime Block
+Crystal
+(Desktop, Console and Mobile versions)
+Bone Block
+Spider Nest
+(Desktop, Console and Mobile versions)
+Flesh
+Lesion
+(Desktop, Console and Mobile versions)
+Cog
+(Desktop, Console and Mobile versions)
+Aetherium
+(Desktop, Console and Mobile versions)
+Hay
+Reef
+(Desktop, Console and Mobile versions)
+Fences
+Candy Cane
+Echo
+(Desktop, Console and Mobile versions)
+Martian Conduit
+(Desktop, Console and Mobile versions)
+Smooth Sandstone
+(Desktop, Console and Mobile versions)
+Poo
+(Desktop, Console and Mobile versions)
+Office
+Fallen Star
+(Desktop, Console and Mobile versions)
+Easter
+(Desktop, Console and Mobile versions)
+Flinx Fur
+(Desktop, Console and Mobile versions)
+Harpy
+(Desktop, Console and Mobile versions)
+Crescent
+(Desktop, Console and Mobile versions)
+Aquarium
+(Desktop, Console and Mobile versions)
+Boulder
+(Desktop, Console and Mobile versions)
+Spike
+(Desktop, Console and Mobile versions)
+Librarian
+(Desktop, Console and Mobile versions)
+Forbidden
+(Desktop, Console and Mobile versions)
+Jellyfish
+(Desktop, Console and Mobile versions)
+Crafted at Ecto Mist
+(Desktop, Console and Mobile versions)
+/
+Unobtainable
+(Old-gen console and 3DS versions)
+Mud
+Snow
+Natural Dirt
+(Desktop, Console and Mobile versions)
+Cave
+Gem
+Spider
+Infested
+(Desktop, Console and Mobile versions)
+Ice
+Corrupt
+(Desktop, Console and Mobile versions)
+Crimson
+(Desktop, Console and Mobile versions)
+Hallowed
+(Desktop, Console and Mobile versions)
+Jungle
+(Desktop, Console and Mobile versions)
+Lava
+Purchased
+Arcane Rune
+(Desktop, Console, Old-gen console and Mobile versions)
+Dynasty
+(Desktop, Console, Old-gen console and Mobile versions)
+Flower
+Grass
+Jungle
+Sail
+(Desktop, Console, Old-gen console and Mobile versions)
+Wallpapers
+(Desktop, Console, Old-gen console and Mobile versions)
+Converted
+Corrupt Grass
+Crimson Grass
+Hallowed Grass
+Ebonstone
+Crimstone
+Pearlstone
+Brick Walls
+Normal
+Gray
+Slab
+(Desktop, Console, Old-gen console and Mobile versions)
+Red
+Mudstone
+Stucco
+Sandstone
+Snow
+Ice
+Smooth Granite
+(Desktop, Console and Mobile versions)
+Smooth Marble
+(Desktop, Console and Mobile versions)
+Iridescent
+Ebonstone
+Crimstone
+(Desktop, Console and Mobile versions)
+Pearlstone
+Aetherium
+(Desktop, Console and Mobile versions)
+Rainbow
+Dungeon
+Cursed
+(Desktop, Console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Gothic
+(Desktop, Console and Mobile versions)
+Glowing Moss Brick Walls
+Lava
+(Desktop, Console and Mobile versions)
+Krypton
+(Desktop, Console and Mobile versions)
+Xenon
+(Desktop, Console and Mobile versions)
+Argon
+(Desktop, Console and Mobile versions)
+Neon
+(Desktop, Console and Mobile versions)
+Helium
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Forbidden
+(Desktop, Console and Mobile versions)
+Ore
+Copper
+Plating
+(Desktop, Console, Old-gen console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Tin
+Plating
+(Desktop, Console, Old-gen console and Mobile versions)
+Iron
+(Desktop, Console and Mobile versions)
+Lead
+(Desktop, Console and Mobile versions)
+Silver
+Ancient
+(Desktop, Console and Mobile versions)
+Tungsten
+Gold
+Ancient
+(Desktop, Console and Mobile versions)
+Platinum
+Demonite
+Crimtane
+(Desktop, Console and Mobile versions)
+Meteorite
+(Desktop, Console and Mobile versions)
+Obsidian
+Ancient
+(Desktop, Console and Mobile versions)
+Hellstone
+(Desktop, Console and Mobile versions)
+Ancient
+(Desktop, Console and Mobile versions)
+Hardmode Ore
+Cobalt
+Ancient
+(Desktop, Console and Mobile versions)
+Palladium Column
+Mythril
+Ancient
+(Desktop, Console and Mobile versions)
+Bubblegum Block
+Adamantite Beam
+Titanstone Block
+Hallowed
+(Desktop, Console and Mobile versions)
+Chlorophyte
+(Desktop, Console and Mobile versions)
+Shroomite Plating
+(Desktop, Console and Mobile versions)
+Solar
+(Desktop, Console and Mobile versions)
+Vortex
+(Desktop, Console and Mobile versions)
+Nebula
+(Desktop, Console and Mobile versions)
+Stardust
+(Desktop, Console and Mobile versions)
+Luminite
+(Desktop, Console and Mobile versions)
+Heavenforge
+(Desktop, Console and Mobile versions)
+Lunar Rust
+(Desktop, Console and Mobile versions)
+Astra
+(Desktop, Console and Mobile versions)
+Dark Celestial
+(Desktop, Console and Mobile versions)
+Mercury
+(Desktop, Console and Mobile versions)
+Star Royale
+(Desktop, Console and Mobile versions)
+Cryocore
+(Desktop, Console and Mobile versions)
+Cosmic Ember
+(Desktop, Console and Mobile versions)

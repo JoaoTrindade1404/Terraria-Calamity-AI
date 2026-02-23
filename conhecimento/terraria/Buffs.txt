@@ -1,0 +1,2166 @@
+Buffs
+are positive status effects granted to a player upon consuming, equipping, or otherwise activating various items. Active buffs are shown as icons below the
+hotbar
+, along with their remaining duration. Buffs are almost universally positive or at least benign effects, in contrast with
+debuffs
+, over which the player has much less control.
+Pets
+,
+light pets
+,
+minions
+, and
+mounts
+also have their own associated buffs while they are activated.
+Buffs can be easily activated with the buff
+hotkey
+(
+default
+B
+), which activates all the buff-granting consumables in the player's inventory (starting from the top-left) that are not currently activated. A player is limited to
+44
+(Desktop, Console and Mobile versions)
+/
+22
+(Old-gen console version)
+/
+10
+(3DS version)
+active buffs and debuffs at any one point, and the leftmost buff in the bar will be deactivated if another is applied after this limit is reached. Most buffs can be deactivated prematurely  by right-clicking the icon
+(
+)
+,  by selecting the icon using Cycle Next/Previous Buff and then pressing Remove Buff
+(
+)
+,  by selecting the icon and canceling it in the equipment menu
+(
+)
+,  by double-tapping the buff icon
+(
+)
+, or  by canceling the buff from the buffs screen
+(
+)
+. However, buffs that are granted by proximity to an entity will only deactivate when the player is no longer in range (
+see
+Environmental
+below
+).
+Most activated buffs are bound to a character, and persist as that character moves from server to server and from world to world, with the exception of buffs granted from equipments, which disappear when they leave the world. Buffs are always deactivated on the player's
+death
+,
+(Desktop, Console and Mobile versions)
+with the exception of those granted by
+flasks
+.
+Contents
+1
+Consumables
+2
+Equipment
+3
+Activated furniture
+4
+Environmental
+5
+Summons
+6
+Mounts
+7
+Notes
+8
+Achievements
+9
+See also
+10
+History
+11
+Footnotes
+Consumables
+[
+edit
+]
+These buffs are provided from sources that are consumed upon use, such as
+potions
+, flasks, and
+food
+.
+Icon
+Name
+Source
+Effect
+Tooltip
+Duration
+Ammo Reservation
+Ammo Reservation Potion
+Reduces the chance of consuming any
+ammunition
+by 20%.
+20% chance to save ammo
+8 minutes
+Archery
+Archery Potion
+Increases
+arrow
+damage and firing speed by 20%.
+10% increased bow damage and 20% increased arrow speed
+8 minutes
+Battle
+Battle Potion
+Doubles the spawn rate of enemies and
+critters
+and maximum amount of enemies on-screen.
+Increased enemy spawn rate
+7 minutes
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Builder Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Increases placement speed by 25% and extends placement range by one tile.
+Increased placement speed and range
+45 minutes
+Biome Sight
+(Desktop, Console and Mobile versions)
+Biome Sight Potion
+(Desktop, Console and Mobile versions)
+Highlights all tiles that are
+Corrupted
+,
+Crimson
+, or
+Hallowed
+in purple, red, and pink respectively.
+Shows the location of infected blocks
+5 minutes
+Calm
+Calming Potion
+Reduces enemy spawn rate by 17%.
+Decreased enemy spawn rate
+12 minutes
+Crate
+Crate Potion
+Doubles the chance of catching a
+crate
+.
+Greater chance of fishing up a crate
+4 minutes
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Dangersense Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Highlights hazardous
+blocks
+and objects like
+traps
+.
+You can see nearby hazards
+10 minutes
+Endurance
+Endurance Potion
+Reduces all damage taken by 10%.
+10% reduced damage
+4 minutes
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
+Numerous
+food
+items
+Grants several major improvements of base stats, e.g. damage, defense. etc.
+Major improvements to all stats
+Major improvements to all stats and increased life regeneration
+4–48 minutes
+(depending on the food item)
+Featherfall
+Featherfall Potion
+Grants control over the player's falling speed and negates
+fall damage
+.
+Press UP or DOWN to control speed of descent
+10 minutes
+Fishing
+Fishing Potion
+Increases
+Fishing Power
+by 15.
+Increased fishing power
+8 minutes
+Flipper
+Flipper Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Liquids
+do not impede movement speed, and allows the player to swim.
+Move like normal in water
+8 minutes
+Gills
+Gills Potion
+Allows the player to breathe underwater, preventing
+drowning
+.
+Allows you to breathe in liquids
+4 minutes
+(Desktop, Console and Mobile versions)
+2 minutes
+(Old-gen console and 3DS versions)
+Gravitation
+Gravitation Potion
+Allows the player to invert gravity with
+▲ Up
+.
+Press UP to reverse gravity
+3 minutes
+Heartreach
+Heartreach Potion
+Increases
+heart
+pickup range.
+Increased heart pickup range
+8 minutes
+Hunter
+Hunter Potion
+Highlights all enemies on-screen.
+Shows the location of enemies
+8 minutes
+Drunk
+Wiesnbräu
+(3DS version)
+Halves all damage taken and dealt.
+Numbs the user from damage taken but also reduces damage inflicted
+30 seconds
+Inferno
+Inferno Potion
+Casts a damaging ring of fire around the player.
+Nearby enemies are ignited
+4 minutes
+Invisibility
+Invisibility Potion
+Turns the player invisible.
+Grants invisibility
+3 minutes
+Ironskin
+Ironskin Potion
+Increases
+defense
+by 8.
+Increase defense by 8
+8 minutes
+Lifeforce
+Lifeforce Potion
+Increases max health by 20%.
+20% increased max life
+8 minutes
+Lucky
+Lesser Luck Potion
+(Desktop, Console and Mobile versions)
+Luck Potion
+(Desktop, Console and Mobile versions)
+Greater Luck Potion
+(Desktop, Console and Mobile versions)
+Increases
+luck
+.
+You are feeling pretty lucky
+5 minutes
+10 minutes
+15 minutes
+Magic Power
+Magic Power Potion
+Increases Magic damage by 20%.
+20% increased magic damage
+4 minutes
+Mana Regeneration
+Mana Regeneration Potion
+Increases mana regeneration.
+Increased mana regeneration
+8 minutes
+(Desktop, Console and Mobile versions)
+2 minutes
+(Old-gen console and 3DS versions)
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Mining Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Increases mining speed.
+25% increased mining speed
+10 minutes
+Night Owl
+Night Owl Potion
+Improves the player's night vision and increases the radius of any available
+light source
+.
+Increased night vision
+10 minutes
+Obsidian Skin
+Obsidian Skin Potion
+Grants invulnerability to damage from lava.
+Immune to lava
+6 minutes
+Plenty Satisfied
+(Desktop, Console and Mobile versions)
+Numerous
+food
+items
+Grants several medium improvements of base stats, e.g. damage, defense. etc.
+Medium improvements to all stats
+Medium improvements to all stats and increased life regeneration
+5–20 minutes
+(depending on the food item)
+Rage
+Rage Potion
+Increases critical strike chance by 10%.
+10% increased critical chance
+4 minutes
+Regeneration
+Regeneration Potion
+Increases life regeneration by 2 health per second.
+Provides life regeneration
+8 minutes
+Shine
+Shine Potion
+Causes the player to glow brightly.
+Emitting light
+10 minutes
+Sonar
+Sonar Potion
+Reveals the name of the catch while fishing.
+You can see what's biting your hook
+8 minutes
+Spelunker
+Spelunker Potion
+Highlights
+ore
+,
+chests
+, and other treasure.
+Shows the location of treasure and ore
+5 minutes
+Summoning
+Summoning Potion
+Increases number of maximum minions by 1.
+Increased your max number of minions by 1
+8 minutes
+Swiftness
+Swiftness Potion
+Increases movement speed by 25%.
+25% increased movement speed
+8 minutes
+Thorns
+Thorns Potion
+Melee attackers take a small amount of damage upon harming the player.
+Attackers also take damage
+8 minutes
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Titan Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Increases knockback of all weapons.
+Increased knockback
+8 minutes
+Torch Blessing
+(Desktop, Console and Mobile versions)
+Torch God's Flavor
+(Desktop, Console and Mobile versions)
+Converts nearby torches to match the biome.
+Nearby torches will be converted to match the biome
+8 minutes
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Warmth Potion
+(Desktop, Console, Old-gen console and Mobile versions)
+Reduces damage from cold-themed enemies.
+Reduced damage from cold sources
+15 minutes
+Water Walking
+Water Walking Potion
+Allows the player to walk on
+liquids
+.
+Press DOWN to enter water
+10 minutes
+Wrath
+Wrath Potion
+Increases damage dealt with weapons by 10%.
+10% increased damage
+4 minutes
+Well Fed
+Numerous
+food
+items
+Grants several minor improvements of base stats, e.g. damage, defense. etc.
+Minor improvements to all stats
+Minor improvements to all stats and increased life regeneration
+10–45 minutes
+(depending on the food item)
+Weapon Imbue: Confetti
+Flask of Party
+Melee and
+whip
+attacks cause bursts of confetti.
+Melee attacks cause confetti to appear
+20 minutes
+Weapon Imbue: Cursed Flames
+Flask of Cursed Flames
+Melee and
+whip
+attacks inflict the
+Cursed Inferno
+debuff on enemies.
+Melee attacks inflict enemies with cursed flames
+20 minutes
+Weapon Imbue: Fire
+Flask of Fire
+Melee and
+whip
+attacks inflict the
+On Fire!
+debuff on enemies.
+Melee attacks set enemies on fire
+20 minutes
+Weapon Imbue: Gold
+Flask of Gold
+Melee and
+whip
+attacks inflict the
+Midas
+debuff on enemies.
+Melee attacks make enemies drop more gold
+20 minutes
+Weapon Imbue: Ichor
+Flask of Ichor
+Melee and
+whip
+attacks inflict the
+Ichor debuff
+on enemies.
+Melee attacks decrease enemies defense
+20 minutes
+Weapon Imbue: Nanites
+Flask of Nanites
+Melee and
+whip
+attacks inflict the
+Confused
+debuff on enemies.
+Melee attacks confuse enemies
+20 minutes
+Weapon Imbue: Poison
+Flask of Poison
+Melee and
+whip
+attacks inflict the
+Poisoned
+debuff on enemies.
+Melee attacks poison enemies
+20 minutes
+Weapon Imbue: Acid Venom
+Flask of Venom
+Melee and
+whip
+attacks inflict the
+Acid Venom
+debuff on enemies.
+Melee attacks inflict acid venom on your targets
+20 minutes
+Equipment
+[
+edit
+]
+These buffs are provided naturally by equipment, either permanently or under certain circumstances.
+Icon
+Name
+Source
+Effect
+Tooltip
+Duration
+A Nice Buff
+(Desktop, Console and Mobile versions)
+Striking an enemy with
+Cool Whip
+(Desktop, Console and Mobile versions)
+Summons a temporary flying snowflake minion that attacks nearby enemies
+Summons a snowflake to fight for you
+3 seconds
+Ballista Panic!
+(Desktop, Console and Mobile versions)
+When hit while wearing full
+Squire armor
+or full
+Valhalla Knight armor
+Reduces attack cooldown of
+Ballista sentry summons
+to 1/0.5 seconds
+Your ballistas rapidly shoot in panic!
+5 seconds
+Beetle Endurance
+When hit while wearing full
+Beetle armor
+with
+Beetle Shell
+Reduces all damage taken by 15%/30%/45%.
+Absorbs 15% of damage taken
+Absorbs 30% of damage taken
+Absorbs 45% of damage taken
+While not receiving damage
+Beetle Might
+Damaging an enemy while wearing
+Beetle armor
+with
+Beetle Scale Mail
+10%/20%/30% increased melee damage and speed.
+Melee damage and speed increase by 10%
+Melee damage and speed increase by 20%
+Melee damage and speed increase by 30%
+While in combat
+Damage Nebula
+(Desktop, Console and Mobile versions)
+Striking an enemy while wearing full
+Nebula armor
+(Desktop, Console and Mobile versions)
+Increases damage by 15%/30%/45%.
+15% increased damage
+30% increased damage
+45% increased damage
+8 seconds
+Durendal's Blessing
+(Desktop, Console and Mobile versions)
+Striking an enemy with
+Durendal
+(Desktop, Console and Mobile versions)
+Increases whip speed by 25%.
+Whip speed is increased
+3 seconds
+Harvest Time
+(Desktop, Console and Mobile versions)
+Striking an enemy with
+Dark Harvest
+(Desktop, Console and Mobile versions)
+Increases whip speed by 35%.
+Whip speed is increased
+3 seconds
+High Spirits
+(Desktop, Console and Mobile versions)
+Flying a
+Kites
+(Desktop, Console and Mobile versions)
+Slightly increases Movement Speed, Mining Speed and Placement Speed.
+Slightly increased movement speed, mining speed, and placement speed
+10 Seconds for every Second flying a
+Kites
+(Desktop, Console and Mobile versions)
+(Max 13 Minutes)
+Holy Protection
+(Desktop, Console and Mobile versions)
+Striking an enemy while wearing full
+Hallowed armor
+Allows the player to dodge the next attack dealt by an enemy.
+You will dodge the next attack
+30 seconds (or until dodge effect is triggered)
+Ice Barrier
+Frozen Turtle Shell
+Grants 25% damage reduction
+(Desktop, Console and Mobile versions)
+/ 30 defense
+(Old-gen console and 3DS versions)
+.
+[
+1
+]
+Damage taken is reduced by 25%
+While below 50%
+(Desktop, Console and Mobile versions)
+/ 25%
+(Old-gen console and 3DS versions)
+health
+Jungle's Fury
+(Desktop, Console and Mobile versions)
+Striking an enemy with the
+Snapthorn
+(Desktop, Console and Mobile versions)
+Increases whip speed by 12%.
+Whip speed is increased
+3 seconds
+Leaf Crystal
+Wearing full
+Chlorophyte armor
+Summons a leaf crystal above the player that shoots at enemies.
+Shoots crystal leaves at nearby enemies
+Infinite
+Life Drain
+(Desktop, Console and Mobile versions)
+Life Drain
+(Desktop, Console and Mobile versions)
+Increases life regeneration.
+Increased life regeneration
+While attacking an enemy that is not immune to its debuff
+Life Nebula
+(Desktop, Console and Mobile versions)
+Striking an enemy while wearing full
+Nebula armor
+(Desktop, Console and Mobile versions)
+Increases health regeneration by 5/10/15 per second.
+Increased life regeneration
+8 seconds
+Mana Nebula
+(Desktop, Console and Mobile versions)
+Striking an enemy while wearing full
+Nebula armor
+(Desktop, Console and Mobile versions)
+Increases mana regeneration by 10/20/30 per second.
+Increased mana regeneration
+8 seconds
+Merfolk
+Neptune's Shell
+/
+Moon Shell
+/
+Celestial Shell
+(Desktop, Console and Mobile versions)
+Turns the player into a merfolk upon entering water, allowing infinite breathing and improved swimming.
+Can breathe and move easily underwater
+While underwater
+Panic!
+When hit while having
+Panic Necklace
+/
+Sweetheart Necklace
+equipped.
+Increases movement speed by 100%.
+Movement speed is increased
+5 seconds
+Rapid Healing
+After striking an enemy while wearing full
+Palladium armor
+Heals 15 health over time.
+Life regeneration is greatly increased
+5 seconds
+Titanium Barrier
+(Desktop, Console and Mobile versions)
+After striking an enemy while wearing full
+Titanium armor
+.
+Titanium shards spawn and rotate around the player, dealing damage to enemies that come into contact with them.
+Defensive shards surround you
+10 seconds
+Solar Blaze
+(Desktop, Console and Mobile versions)
+Not taking damage while wearing full
+Solar Flare armor
+(Desktop, Console and Mobile versions)
+, up to 3 "charges"
+Reduces all damage taken by 20%. Grants the ability to dash for consuming a charge. Taking damage depletes one charge.
+Absorbs 20% of damage taken, repel enemies when taking damage
+Infinite, until damaged 3 times
+Stardust Guardian
+(Desktop, Console and Mobile versions)
+Wearing full
+Stardust armor
+(Desktop, Console and Mobile versions)
+Causes a unique Stardust Guardian minion to follow the player.
+The stardust guardian will protect you
+Infinite
+Striking Moment
+(Desktop, Console and Mobile versions)
+Using
+Brand of the Inferno
+(Desktop, Console and Mobile versions)
+with a shield or using
+Sergeant United Shield
+(Desktop, Console and Mobile versions)
+Damage multiplied by 5 for next melee attack landed.
+400% increased damage for next melee strike
+5 seconds (or until melee strike hits target)
+Werewolf
+Moon Charm
+/
+Moon Shell
+/
+Celestial Shell
+(Desktop, Console and Mobile versions)
+Gives improvements to physical abilities, as well as giving the player a cosmetic werewolf skin.
+Physical abilities are increased
+During the
+night
+Activated furniture
+[
+edit
+]
+These buffs are provided upon right-clicking particular placed furniture.
+Icon
+Name
+Source
+Effect
+Tooltip
+Duration
+Alchemic Enhancement
+Alchemy Flask
+(Desktop, Console and Mobile versions)
+Increases newly recieved buff potion durations by 20%.
+Fresh buffs last longer
+Infinite
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Grants a 20% chance
+not to consume ammo
+.
+20% chance to save ammo
+Infinite
+(Desktop, Console and Mobile versions)
+10 minutes
+(Old-gen console version)
+Bewitched
+(Desktop, Console and Mobile versions)
+Bewitching Table
+(Desktop, Console and Mobile versions)
+Increases number of maximum minions by 1.
+Increased your max number of minions by 1
+Infinite
+Clairvoyance
+Crystal Ball
+Grants +20 maximum mana, +5% magic damage, +2% magic critical strike chance, and −2% mana usage.
+Magic powers are increased
+Infinite
+(Desktop, Console and Mobile versions)
+10 minutes
+(Old-gen console and 3DS versions)
+Sharpened
+(Desktop, Console and Mobile versions)
+Sharpening Station
+(Desktop, Console and Mobile versions)
+Increases melee weapons armor penetration by 12.
+Melee weapons have armor penetration
+Infinite
+Strategist
+(Desktop, Console and Mobile versions)
+War Table
+(Desktop, Console and Mobile versions)
+Increases number of maximum sentries by 1.
+Increased your max number of sentries by 1
+Infinite
+Sugar Rush
+(Desktop, Console and Mobile versions)
+Slice of Cake
+(Desktop, Console and Mobile versions)
+Increases the player's movement and mining speed by 20%.
+20% increased movement and mining speed
+2 minutes
+Environmental
+[
+edit
+]
+These buffs are provided by being in range of particular placed furniture, blocks, or NPCs.
+Banners
+, as well as static effects from objects like Peace Candle and Happy!, affect all players within a rectangular area of 170×125
+[
+2
+]
+(
+) / 100×84 (
+) tiles centered on the object. Since they cannot be canceled by right-clicking them, the only way to remove the buff is to leave the area (with the exception of honey).
+Icon
+Name
+Source
+Effect
+Tooltip
+Duration
+Cozy Fire
+Campfire
+Fireplace
+(Desktop, Console and Mobile versions)
+Increases life regeneration by 0.5 HP/s, and multiplies current healing rate by 1.1.
+Life regen is slightly increased
+Infinite while in the vicinity of a Campfire or Fireplace
+Dryad's Blessing
+(Desktop, Console and Mobile versions)
+Dryad
+Increases the player's defense by 8 and increases life regeneration by 3 HP/s.
+The power of nature protects you
+Infinite while inside the Dryad's leaf barrier
+Happy!
+(Desktop, Console and Mobile versions)
+Sunflower
+Increases movement speed by 10% and reduces enemy spawns by 17%.
+Movement speed increased and monster spawns reduced
+Infinite while in the vicinity of a Sunflower
+Heart Lamp
+Heart Lantern
+Increases life regeneration by 1 HP/s.
+Life regen is increased
+Infinite while in the vicinity of a Heart Lantern
+Honey
+Honey
+Increases life regeneration by 1 HP/s and multiplies natural regeneration by 3.
+Life regeneration is increased
+Infinite while in honey, 30 seconds after stepping out of the honey
+Peace Candle
+(Desktop, Console and Mobile versions)
+Peace Candle
+(Desktop, Console and Mobile versions)
+Decreases enemy spawn rate by 23%, and maximum enemies on-screen by 30%.
+Decreased monster spawn rate
+Infinite while in the vicinity of a Peace Candle
+Star in a Bottle
+Star in a Bottle
+Increases mana regeneration by about 2 MP/s.
+Increased mana regeneration
+Infinite while in the vicinity of a Star in a Bottle
+The Bast Defense
+(Desktop, Console and Mobile versions)
+Bast Statue
+(Desktop, Console and Mobile versions)
+Increases defense by 5.
+Defense is increased by 5
+Infinite while in the vicinity of a Bast Statue
+Summons
+[
+edit
+]
+Aside from the normal buffs, some buffs provide the player with a
+minion
+. Unlike other buffs, they last until the player dies, cancels the buff, or leaves the current world.
+Icon
+Name
+Source
+Item tooltip
+Buff tooltip
+Duration
+Abigail
+(Desktop, Console and Mobile versions)
+Abigail's Flower
+(Desktop, Console and Mobile versions)
+Summons a friendly ghost to fight for you
+'It's hauntingly beautiful.'
+Abigail will fight to protect you
+Infinite
+Baby Finch
+(Desktop, Console and Mobile versions)
+Finch Staff
+(Desktop, Console and Mobile versions)
+Summons a baby finch to fight for you
+The baby finch will fight for you
+Infinite
+Baby Slime
+Slime Staff
+Summons a baby slime to fight for you
+The baby slime will fight for you
+Infinite
+Cattiva
+(Desktop, Console and Mobile versions)
+Cattiva
+(Desktop, Console and Mobile versions)
+Summons Cattiva to fight for you
+A lovely pal that also helps your mining efforts
+Right click to pet it!
+Cattiva will fight for you
+Infinite
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Deadly Sphere Staff
+(Desktop, Console and Mobile versions)
+Summons a deadly sphere to fight for you
+The Deadly Sphere will fight for you
+Infinite
+Desert Tiger
+(Desktop, Console and Mobile versions)
+Desert Tiger Staff
+(Desktop, Console and Mobile versions)
+Summons a white tiger to fight for you
+The desert tiger will fight beside you
+Infinite
+Enchanted Daggers
+(Desktop, Console and Mobile versions)
+Blade Staff
+(Desktop, Console and Mobile versions)
+Summons an Enchanted Dagger to fight for you
+Ignores 25 points of enemy Defense
+'Don't let their small size fool you'
+Death by a thousand cuts
+Infinite
+Flinx
+Flinx Staff
+(Desktop, Console and Mobile versions)
+Summons a snow flinx to fight for you
+The snow flinx will fight for you
+Infinite
+Foxparks
+(Desktop, Console and Mobile versions)
+Foxparks
+(Desktop, Console and Mobile versions)
+Summons Foxparks to fight for you
+Left click to use Foxparks' Huggy Fire skill, shooting flames!
+Right click to pet it!
+Foxparks will fight for you
+Infinite
+Hornet
+Hornet Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons a hornet to fight for you
+The hornet will fight for you
+Infinite
+Imp
+Imp Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons an imp to fight for you
+The imp will fight for you
+Infinite
+Mushroom Boi!
+(Desktop, Console and Mobile versions)
+Mushroom Staff
+(Desktop, Console and Mobile versions)
+Summons a mushroom boi to fight for you
+'Get Mushed Boi!'
+Mushroom Boi will fight for you
+Infinite
+Pirate
+Pirate Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons pirates to fight for you
+The pirate will fight for you
+Infinite
+Pygmies
+Pygmy Staff
+Summons a Pygmy to fight for you
+The pygmies will fight for you
+Infinite
+Ravens
+Raven Staff
+Summons a raven to fight for you
+The ravens will attack your enemies
+Infinite
+Sanguine Bat
+(Desktop, Console and Mobile versions)
+Sanguine Staff
+(Desktop, Console and Mobile versions)
+Summons a sanguine bat to fight for you
+The sanguine bat will fight for you
+Infinite
+Sharknado
+Tempest Staff
+Summons sharknados to fight for you
+The sharknado will fight for you
+Infinite
+Spider
+Spider Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons spiders to fight for you
+The spider will fight for you
+Infinite
+Stardust Cell
+(Desktop, Console and Mobile versions)
+Stardust Cell Staff
+(Desktop, Console and Mobile versions)
+Summons a stardust cell to fight for you
+'Cultivate the most beautiful cellular infection'
+The stardust cell will fight for you
+Infinite
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Stardust Dragon Staff
+(Desktop, Console and Mobile versions)
+Summons a stardust dragon to fight for you
+'Who needs a horde of minions when you have a giant dragon?'
+The stardust dragon will protect you
+Infinite
+Terraprisma
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Summons an Enchanted Sword to fight for you
+The Blades of the Empress will fight for you
+Infinite
+Twins
+Optic Staff
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons twins to fight for you
+The twins will fight for you
+Infinite
+UFO
+(Desktop, Console and Mobile versions)
+Xeno Staff
+(Desktop, Console and Mobile versions)
+Summons a UFO to fight for you
+The UFO will fight for you
+Infinite
+Vampire Frog
+(Desktop, Console and Mobile versions)
+Vampire Frog Staff
+(Desktop, Console and Mobile versions)
+Summons a vampire frog to fight for you
+The vampire frog will fight for you
+Infinite
+Mounts
+[
+edit
+]
+Icon
+Name
+Source
+Item tooltip
+Buff tooltip
+Duration
+Basilisk Mount
+(Desktop, Console and Mobile versions)
+Ancient Horn
+(Desktop, Console and Mobile versions)
+Summons a rideable basilisk mount
+Crash into anyone... and EVERYONE!
+Infinite
+Bee Mount
+(Desktop, Console, Old-gen console and Mobile versions)
+Honeyed Goggles
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons a rideable Bee mount
+BzzzBzzBZZZZBzzz
+Infinite
+Blessing of the Moon
+(Desktop, Console and Mobile versions)
+Lilith's Necklace
+(Desktop, Console and Mobile versions)
+Grants the wearer the power of the wolf
+You turned into a wolf!
+Infinite
+Blue Roller Skates
+(Desktop, Console and Mobile versions)
+Blue Roller Skates
+(Desktop, Console and Mobile versions)
+Coasting matches placement speed
+This is how I roll
+Infinite
+Book Mount
+(Desktop, Console and Mobile versions)
+Dark Mage's Tome
+(Desktop, Console and Mobile versions)
+Summons a magic tome mount
+'A book said to be at its holder's behest.'
+The Book is now helping in your guidance
+Infinite
+Bunny Mount
+(Desktop, Console, Old-gen console and Mobile versions)
+Fuzzy Carrot
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons a rideable Bunny mount
+You are craving carrots
+Infinite
+Chillet
+(Desktop, Console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Summons Chillet for a ride!
+Empowers your attacks while mounted.
+Double tap a direction to use Rocket Slam!
+Right click to pet it!
+Chillet is exploring with you
+The movement is quite intense!
+Infinite
+Chillet Ignis
+(Desktop, Console and Mobile versions)
+Chillet Ignis
+(Desktop, Console and Mobile versions)
+Summons Chillet Ignis for a ride!
+Empowers your attacks while mounted.
+Double tap a direction to use Rocket Slam!
+Right click to pet it!
+Chillet Ignis is exploring with you
+Be careful of petting it too long, or sparks WILL start flying!
+Infinite
+Classic Roller Skates
+(Desktop, Console and Mobile versions)
+Classic Roller Skates
+(Desktop, Console and Mobile versions)
+Coasting matches placement speed
+This is how I roll
+Infinite
+Curse of the Bat
+(Desktop, Console and Mobile versions)
+Amulet of the Night
+(Desktop, Console and Mobile versions)
+Inflicts the bearer with the curse of the bat
+You turned into a bat!
+Infinite
+Cute Fishron Mount
+(Desktop, Console and Mobile versions)
+Shrimpy Truffle
+(Desktop, Console and Mobile versions)
+Attracts a legendary creature which flourishes in water & combat
+Just don't make it crawl.
+Infinite
+Dark Horse Mount
+(Desktop, Console and Mobile versions)
+Black Studded Saddle
+(Desktop, Console and Mobile versions)
+Summons a rideable dark horse mount
+Riding a Dark Horse
+Infinite
+Digging Molecart
+(Desktop, Console and Mobile versions)
+Digging Molecart
+(Desktop, Console and Mobile versions)
+Will dig through blocks and lay new track if carrying minecart tracks
+Only digs when underground
+Infinite
+Drill Mount
+(Desktop, Console and Mobile versions)
+Drill Containment Unit
+(Desktop, Console and Mobile versions)
+Summons a rideable Drill mount
+Left click to mine blocks, Right click to mine walls
+Riding in a flying drill
+Infinite
+Fart Kart
+(Desktop, Console and Mobile versions)
+Fart Kart
+(Desktop, Console and Mobile versions)
+Riding in a minecart
+Infinite
+Flamingo
+(Desktop, Console and Mobile versions)
+Mollusk Whistle
+(Desktop, Console and Mobile versions)
+Summons a rideable flamingo mount
+Flamingogogo
+Infinite
+Form of the Fae
+(Desktop, Console and Mobile versions)
+Enchanted Pixie Dust
+(Desktop, Console and Mobile versions)
+Grants the user an air of a pixie
+'Great idea, Sprite! Too bad it’s terrible'
+You turned into a pixie!
+Infinite
+Goat Mount
+(Desktop, Console and Mobile versions)
+Goat Skull
+(Desktop, Console and Mobile versions)
+Summons a rideable death goat mount
+'Brutal!'
+This ride is totally metal!
+Infinite
+Golf Cart
+(Desktop, Console and Mobile versions)
+Golf Cart Keys
+(Desktop, Console and Mobile versions)
+Summons a rideable Golf Cart mount
+A fair way to cross the fairway
+Infinite
+Green Roller Skates
+(Desktop, Console and Mobile versions)
+Green Roller Skates
+(Desktop, Console and Mobile versions)
+Coasting matches placement speed
+This is how I roll
+Infinite
+Instinct of the Raptor
+(Desktop, Console and Mobile versions)
+Slasher's Mysterious Skull
+(Desktop, Console and Mobile versions)
+'Embrace your inner raptor - complete with nasty, big, pointy teeth!'
+You turned into a velociraptor!
+Infinite
+Lava Shark Mount
+(Desktop, Console and Mobile versions)
+Superheated Blood
+(Desktop, Console and Mobile versions)
+Summons a rideable lava shark mount
+'Bloody hell!'
+Surfing the molten seas!
+Infinite
+Majestic Horse Mount
+(Desktop, Console and Mobile versions)
+Royal Gilded Saddle
+(Desktop, Console and Mobile versions)
+Summons a rideable white horse mount
+Riding a Majestic Horse
+Infinite
+Minecart
+Minecarts
+(varies)
+Riding in a minecart
+Infinite
+Nature of the Rat
+(Desktop, Console and Mobile versions)
+Cursed Piper Flute
+(Desktop, Console and Mobile versions)
+Inflicts the bearer with the nature of the rat
+You turned into a rat!
+Infinite
+Painted Horse Mount
+(Desktop, Console and Mobile versions)
+Dusty Rawhide Saddle
+(Desktop, Console and Mobile versions)
+Summons a rideable painted horse mount
+Riding a Painted Horse
+Infinite
+Party Roller Skates
+(Desktop, Console and Mobile versions)
+Party Roller Skates
+(Desktop, Console and Mobile versions)
+Coasting matches placement speed
+This is how I roll
+Infinite
+Pigron Mount
+(Desktop, Console, Old-gen console and Mobile versions)
+Scaly Truffle
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons a rideable Pigron mount
+Now you see me...
+Infinite
+Pirate Ship Mount
+(Desktop, Console and Mobile versions)
+The Black Spot
+(Desktop, Console and Mobile versions)
+Summons the Black Spot mount
+'Arrr! This be mutiny!'
+You're the captain now
+Infinite
+Pogo Stick Mount
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Summons a rideable pogo stick mount
+Press Jump again in mid-air to do tricks!
+Kss-shik! Kss-shik! Kss-shik!
+Infinite
+Rudolph
+Reindeer Bells
+Summons a rideable reindeer
+Riding the red nosed reindeer
+Infinite
+Santank Mount
+(Desktop, Console and Mobile versions)
+Toy Tank
+(Desktop, Console and Mobile versions)
+Summons a rideable Santank mount
+'For the REALLY naughty ones.'
+Crossing off the naughty list...
+Infinite
+Scutlix Mount
+(Desktop, Console and Mobile versions)
+Brain Scrambler
+(Desktop, Console and Mobile versions)
+Summons a rideable Scutlix mount
+Pew Pew
+Infinite
+Slime Mount
+(Desktop, Console, Old-gen console and Mobile versions)
+Slimy Saddle
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons a rideable Slime mount
+BOOOIIINNNG!
+Infinite
+Terra Fart Kart
+(Desktop, Console and Mobile versions)
+Terra Fart Kart
+(Desktop, Console and Mobile versions)
+Riding in a minecart
+Infinite
+Tree Mount
+(Desktop, Console and Mobile versions)
+Hexxed Branch
+(Desktop, Console and Mobile versions)
+Summons a rideable tree mount
+'A wand crafted from the branch of a cursed tree.'
+Run, forest, run!
+Infinite
+Turtle Mount
+(Desktop, Console, Old-gen console and Mobile versions)
+Hardy Saddle
+(Desktop, Console, Old-gen console and Mobile versions)
+Summons a rideable Turtle mount
+Slow if by land, zoom if by sea
+Infinite
+UFO Mount
+(Desktop, Console and Mobile versions)
+Cosmic Car Key
+(Desktop, Console and Mobile versions)
+Summons a rideable UFO mount
+It's a good thing you had a MAC
+Infinite
+Unicorn Mount
+(Desktop, Console and Mobile versions)
+Blessed Apple
+(Desktop, Console and Mobile versions)
+Summons a rideable unicorn mount
+Charge ahead... fabulously!
+Infinite
+Winged Slime Mount
+(Desktop, Console and Mobile versions)
+Gelatinous Pillion
+(Desktop, Console and Mobile versions)
+Summons a rideable Winged Slime mount
+BOING FLAP BOING!
+Infinite
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+'Grants a witching spark of inspiration!'
+It flies! WITCHCRAFT!
+Infinite
+Notes
+[
+edit
+]
+(Old-gen console and 3DS versions)
+The counter that displays the remaining duration of a buff will begin at one minute/second less than its listed duration and show zero during the final minute/second.
+The player can also double tap a buff on the touch screen to deactivate it early, but only in handheld mode.
+Achievements
+[
+edit
+]
+The Cavalry
+•
+“Equip a mount.”
+Equip your first
+mount
+.
+(Desktop, Console and Mobile versions)
+Category:
+Collector
+You and What Army?
+•
+“Command nine summoned minions simultaneously.”
+Have nine
+minions
+summoned at the same time.
+(Desktop, Console and Mobile versions)
+Category:
+Challenger
+Be Prepared
+•
+“You are ready for battle!”
+Have 5
+buffs
+active at once.
+(Old-gen console version)
+See also
+[
+edit
+]
+Pets
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.5.0
+:
+Alchemic Enhancement
+,
+Torch Blessing
+, and
+High Spirits
+buffs introduced.
+Desktop 1.4.4
+:
+Biome Sight
+buff added.
+Player buff/debuff maximum increased from 22 to 44.
+Desktop 1.4.0.5
+:
+Buff effects should now properly follow enemies affected by
+NPC
+smoothing.
+Fixed a bug where buff order was not recalculated properly under certain circumstances, leaving empty spaces.
+Fixed some buff icons having white space on them instead of transparency.
+Desktop 1.4.0.1
+:
+Sugar Rush
+buff added.
+Buff durations timer display now rounds up instead of down.
+Desktop 1.3.2
+: Fixed extremely long-timed buffs not updating properly in
+Multiplayer
+.
+Desktop 1.3.0.1
+:
+Happy!
+,
+Star in a Bottle
+,
+Peace Candle
+buffs introduced.
+The
+Dryad
+can now cast a defensive buff.
+Weapon Imbues now last 20 minutes and persist through death.
+Desktop 1.2.4.1
+: Fixed bug where upon loading the player might sometimes have empty spaces between their buffs.
+Desktop 1.2.2
+: Player buff/debuff maximum increased from 10 to 22.
+Desktop 1.2.1.2
+:
+Heart Lamp (buff)
+and
+Campfire (buff)
+introduced.
+Desktop 1.2.1
+:
+Pumpkin Pie
+also grants
+Well Fed
+.
+Desktop 1.2
+:
+Honey
+,
+Panic!
+,
+Shadow Dodge
+and
+Rapid Healing
+introduced.
+Orb of Light
+and corresponding item renamed
+Shadow Orb
+.
+Fairy
+,
+Shadow Orb (buff)
+now have infinite duration.
+Happy!
+,
+Star in a Bottle
+,
+Peace Candle
+buffs introduced.
+Desktop 1.1
+:
+Fairy
+,
+Clairvoyance
+,
+Merfolk
+, and
+Werewolf
+buffs are introduced.
+Desktop 1.0.6
+:
+Orb of Light
+buff introduced to replace the Orb of Light spell.
+Well Fed
+buff added.
+Many buff durations adjusted.
+Desktop 1.0.5
+: Introduced. 18 buffs added.
+Console version
+Console-Release
+: Introduced including
+Pet Slime
+,
+Pet Guinea Pig
+,
+Pet Bat
+,
+Pet Zombie
+,
+Pet Tiphia
+, and
+Pet Werewolf
+buffs.
+Nintendo Switch version
+Switch 1.0.711.6
+: Introduced.
+Mobile version
+Mobile 1.3.0.7
+: Maximum active buffs increased from 10 to 22.
+Mobile-Release
+: Introduced including
+Pet Slime
+,
+Pet Guinea Pig
+,
+Pet Bat
+,
+Pet Zombie
+,
+Pet Tiphia
+, and
+Pet Werewolf
+buffs.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced including
+Pet Slime
+,
+Pet Guinea Pig
+,
+Pet Bat
+,
+Pet Zombie
+,
+Pet Tiphia
+, and
+Pet Werewolf
+buffs.
+Footnotes
+[
+edit
+]
+↑
+These buffs are automatically applied by an equipped accessory under specific conditions. They cannot be cancelled by right-click, but by removing the accessory.
+↑
+Information taken from the
+Desktop
+1.4.5.3
+source code, method
+ScanTiles()
+in
+Terraria.SceneMetrics.cs
+. There may be inaccuracies, as the current
+Desktop version is 1.4.5.5.
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size
+View or edit this template
+Status Effects:
+Buffs
+Debuffs
+Buffs
+Regeneration
+Cozy Fire
+Heart Lamp
+Hearty Meal
+(Desktop, Console and Mobile versions)
+Honey
+Life Drain
+(Desktop, Console and Mobile versions)
+Life Nebula
+(Desktop, Console and Mobile versions)
+Mana Nebula
+(Desktop, Console and Mobile versions)
+Mana Regeneration
+Rapid Healing
+Regeneration
+Star in a Bottle
+Attack
+A Nice Buff
+(Desktop, Console and Mobile versions)
+Ammo Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Ammo Reservation
+Archery
+Ballista Panic!
+(Desktop, Console and Mobile versions)
+Banner
+Battle
+Beetle Might
+Bewitched
+(Desktop, Console and Mobile versions)
+Clairvoyance
+Damage Nebula
+(Desktop, Console and Mobile versions)
+Durendal's Blessing
+(Desktop, Console and Mobile versions)
+Harvest Time
+(Desktop, Console and Mobile versions)
+Jungle's Fury
+(Desktop, Console and Mobile versions)
+Leaf Crystal
+Magic Power
+Rage
+Sharpened
+(Desktop, Console and Mobile versions)
+Solar Blaze
+(Desktop, Console and Mobile versions)
+Strategist
+(Desktop, Console and Mobile versions)
+Striking Moment
+(Desktop, Console and Mobile versions)
+Summoning
+Thorns
+Titan
+(Desktop, Console, Old-gen console and Mobile versions)
+Wrath
+Werewolf
+Defense
+Beetle Endurance
+Calm
+Drunk
+Endurance
+Happy!
+(Desktop, Console and Mobile versions)
+Heartreach
+Holy Protection
+(Desktop, Console and Mobile versions)
+Ice Barrier
+Inferno
+Invisibility
+Ironskin
+Lifeforce
+Paladin's Shield
+Peace Candle
+(Desktop, Console and Mobile versions)
+Shadow Dodge
+(Old-gen console and 3DS versions)
+Stardust Guardian
+(Desktop, Console and Mobile versions)
+The Bast Defense
+(Desktop, Console and Mobile versions)
+Titanium Barrier
+(Desktop, Console and Mobile versions)
+Warmth
+(Desktop, Console, Old-gen console and Mobile versions)
+Exploration
+and Movement
+Dangersense
+(Desktop, Console, Old-gen console and Mobile versions)
+Featherfall
+Flipper
+Gills
+Gravitation
+Hunter
+Merfolk
+Night Owl
+Obsidian Skin
+Panic!
+Shine
+Spelunker
+Swiftness
+Water Walking
+Flasks
+Confetti
+Cursed Flames
+Fire
+Gold
+Ichor
+Nanites
+Poison
+Venom
+Summoning
+Pets
+Alien Skater
+(Desktop, Console and Mobile versions)
+Baby Dinosaur
+Baby Eater
+Baby Grinch
+Baby Hornet
+Baby Imp
+(Desktop, Console and Mobile versions)
+Baby Ogre
+(Desktop, Console and Mobile versions)
+Baby Penguin
+Baby Red Panda
+(Desktop, Console and Mobile versions)
+Baby Skeletron Head
+Baby Snowman
+Baby Truffle
+Baby Werewolf
+(Desktop, Console and Mobile versions)
+Bernie
+(Desktop, Console and Mobile versions)
+Black Cat
+Caveling Gardener
+(Desktop, Console and Mobile versions)
+Cenaxe
+(Desktop, Console and Mobile versions)
+Chester
+(Desktop, Console and Mobile versions)
+Companion Cube
+(Desktop, Console and Mobile versions)
+Cursed Sapling
+The Dirtiest Block
+(Desktop, Console and Mobile versions)
+Destroyer-Lite
+(Desktop, Console and Mobile versions)
+Dynamite Kitten
+(Desktop, Console and Mobile versions)
+Eater of Worms
+(Desktop, Console and Mobile versions)
+Estee
+(Desktop, Console and Mobile versions)
+Everscream Sapling
+(Desktop, Console and Mobile versions)
+Eyeball Spring
+Faun
+Fennec Fox
+(Desktop, Console and Mobile versions)
+Friendly Boulder
+(Desktop, Console and Mobile versions)
+Friendly Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Glittery Butterfly
+(Desktop, Console and Mobile versions)
+Glommer
+(Desktop, Console and Mobile versions)
+Hoardagron
+(Desktop, Console and Mobile versions)
+Honey Bee
+(Desktop, Console and Mobile versions)
+Ice Queen
+Itsy Betsy
+(Desktop, Console and Mobile versions)
+Junimo
+(Desktop, Console and Mobile versions)
+Lil' Harpy
+(Desktop, Console and Mobile versions)
+Mini Prime
+(Desktop, Console and Mobile versions)
+Moonling
+(Desktop, Console and Mobile versions)
+Pet Bunny
+(Desktop and Mobile versions)
+Pet Lizard
+Pet Parrot
+Pet Sapling
+Pet Spider
+Pet Turtle
+Phantasmal Dragon
+(Desktop, Console and Mobile versions)
+Pig
+(Desktop, Console and Mobile versions)
+Plantera Seedling
+(Desktop, Console and Mobile versions)
+Plantero
+(Desktop, Console and Mobile versions)
+Propeller Gato
+(Desktop, Console and Mobile versions)
+Pufferfish
+(Desktop, Console and Mobile versions)
+Puppy
+(Desktop, Console, Old-gen console and Mobile versions)
+Rez and Spaz
+(Desktop, Console and Mobile versions)
+Shadow Mimic
+Shark Pup
+(Desktop, Console and Mobile versions)
+Skeletron Jr.
+(Desktop, Console and Mobile versions)
+Slime Prince
+(Desktop, Console and Mobile versions)
+Slime Princess
+(Desktop, Console and Mobile versions)
+Slime Royals
+(Desktop, Console and Mobile versions)
+Spider Brain
+(Desktop, Console and Mobile versions)
+Spiffo
+(Desktop, Console and Mobile versions)
+Squashling
+Suspicious Eye
+(Desktop, Console and Mobile versions)
+Swarm Biter
+(Desktop, Console and Mobile versions)
+Tiki Spirit
+Tiny Deerclops
+(Desktop, Console and Mobile versions)
+Tiny Fishron
+(Desktop, Console and Mobile versions)
+Volt Bunny
+(Desktop, Console and Mobile versions)
+Zephyr Fish
+(Old-gen console and 3DS versions)
+Pets
+Pet Bat
+Pet Cupid
+Pet Elfa
+Pet Guinea Pig
+Pet Old Lady
+Pet Slime
+Pet Tiphia
+Pet Turkey
+Pet Werewolf
+Pet Worm
+Pet Zombie
+Light Pets
+Crimson Heart
+Fairy
+(Desktop, Console and Mobile versions)
+Fairy Princess
+(Desktop, Console and Mobile versions)
+Flickerwick
+(Desktop, Console and Mobile versions)
+Jack 'O Lantern
+Magic Lantern
+(Desktop, Console and Mobile versions)
+Shadow Orb
+Suspicious Looking Eye
+Toy Golem
+(Desktop, Console and Mobile versions)
+Wisp
+Mounts
+Basilisk
+(Desktop, Console and Mobile versions)
+Bee
+(Desktop, Console, Old-gen console and Mobile versions)
+Blessing of the Moon
+(Desktop, Console and Mobile versions)
+Book
+(Desktop, Console and Mobile versions)
+Bunny
+(Desktop, Console, Old-gen console and Mobile versions)
+Chillet
+(Desktop, Console and Mobile versions)
+Cute Fishron
+(Desktop, Console and Mobile versions)
+Curse of the Bat
+(Desktop, Console and Mobile versions)
+Dark Horse
+(Desktop, Console and Mobile versions)
+Drill
+(Desktop, Console and Mobile versions)
+Flamingo
+(Desktop, Console and Mobile versions)
+Form of the Fae
+(Desktop, Console and Mobile versions)
+Goat
+(Desktop, Console and Mobile versions)
+Golf Cart
+(Desktop, Console and Mobile versions)
+Instinct of the Raptor
+(Desktop, Console and Mobile versions)
+Lava Shark
+(Desktop, Console and Mobile versions)
+Majestic Horse
+(Desktop, Console and Mobile versions)
+Minecart
+Nature of the Rat
+(Desktop, Console and Mobile versions)
+Painted Horse
+(Desktop, Console and Mobile versions)
+Pigron
+(Desktop, Console, Old-gen console and Mobile versions)
+Pirate Ship
+(Desktop, Console and Mobile versions)
+Pogo Stick
+(Desktop, Console and Mobile versions)
+Roller Skates
+(Desktop, Console and Mobile versions)
+Rudolph
+Tree
+(Desktop, Console and Mobile versions)
+Santank
+(Desktop, Console and Mobile versions)
+Scutlix
+(Desktop, Console and Mobile versions)
+Slime
+(Desktop, Console, Old-gen console and Mobile versions)
+Turtle
+(Desktop, Console, Old-gen console and Mobile versions)
+UFO
+(Desktop, Console and Mobile versions)
+Unicorn
+(Desktop, Console and Mobile versions)
+Winged Slime
+(Desktop, Console and Mobile versions)
+Witch's Broom
+(Desktop, Console and Mobile versions)
+Minions
+Baby Finch
+(Desktop, Console and Mobile versions)
+Baby Slime
+Cattiva
+(Desktop, Console and Mobile versions)
+Deadly Sphere
+(Desktop, Console and Mobile versions)
+Desert Tiger
+(Desktop, Console and Mobile versions)
+Enchanted Daggers
+(Desktop, Console and Mobile versions)
+Flinx
+Foxparks
+(Desktop, Console and Mobile versions)
+Hornet
+Imp
+Pirate
+Pygmies
+Ravens
+Sanguine Bat
+(Desktop, Console and Mobile versions)
+Sharknado
+Spider
+Stardust Cell
+(Desktop, Console and Mobile versions)
+Stardust Dragon
+(Desktop, Console and Mobile versions)
+Terraprisma
+(Desktop, Console and Mobile versions)
+Twins
+UFO
+(Desktop, Console and Mobile versions)
+Vampire Frog
+(Desktop, Console and Mobile versions)
+Other
+Well Fed
+Plenty Satisfied
+(Desktop, Console and Mobile versions)
+Exquisitely Stuffed
+(Desktop, Console and Mobile versions)
+Alchemic Enhancement
+Builder
+(Desktop, Console, Old-gen console and Mobile versions)
+Crate
+Dryad's Blessing
+(Desktop, Console and Mobile versions)
+Fishing
+Lucky
+Mining
+(Desktop, Console, Old-gen console and Mobile versions)
+Sonar
+Sugar Rush
+(Desktop, Console and Mobile versions)
+Torch Blessing
+(Desktop, Console and Mobile versions)
+Debuffs
+Damaging
+Acid Venom
+Blood Butchered
+(Desktop, Console and Mobile versions)
+Burning
+Cursed Inferno
+Daybroken
+(Desktop, Console and Mobile versions)
+Dryad's Bane
+(Desktop, Console and Mobile versions)
+Electrified
+(Desktop, Console and Mobile versions)
+Frostbite
+(Desktop, Console and Mobile versions)
+Frostburn
+Hellfire
+(Desktop, Console and Mobile versions)
+Hemorrhage
+(Desktop, Console and Mobile versions)
+On Fire!
+Penetrated
+(Desktop, Console and Mobile versions)
+Poisoned
+Shadowflame
+(Desktop, Console and Mobile versions)
+Suffocation
+Combat
+Betsy's Curse
+(Desktop, Console and Mobile versions)
+Bleeding
+Broken Armor
+Cerebral Mindtrick
+(Desktop, Console and Mobile versions)
+Ichor
+Mana Sickness
+(Desktop, Console, Old-gen console and Mobile versions)
+Oiled
+(Desktop, Console and Mobile versions)
+Tipsy
+Water Candle
+Weak
+Withered Armor
+(Desktop, Console and Mobile versions)
+Withered Weapon
+(Desktop, Console and Mobile versions)
+Movement
+Chilled
+Confused
+Distorted
+(Desktop, Console and Mobile versions)
+Frozen
+Mighty Wind
+(Desktop, Console and Mobile versions)
+Oozed
+(Desktop, Console and Mobile versions)
+Shimmering
+(Desktop, Console and Mobile versions)
+Slow
+Stoned
+(Desktop, Console and Mobile versions)
+Webbed
+(Desktop, Console and Mobile versions)
+Abilities
+Blackout
+Chaos State
+Creative Shock
+(Desktop, Console and Mobile versions)
+Cursed
+Darkness
+Obstructed
+(Desktop, Console and Mobile versions)
+Potion Sickness
+Silenced
+Visual
+Lovestruck
+(Desktop, Console, Old-gen console and Mobile versions)
+Slime
+Sparkle Slime
+(Desktop, Console and Mobile versions)
+Stinky
+Wet
+(Desktop, Console, Old-gen console and Mobile versions)
+Other
+Feral Bite
+(Desktop, Console and Mobile versions)
+Midas
+Moon Bite
+(Desktop, Console and Mobile versions)
+Shadow Candle
+(Desktop, Console and Mobile versions)
+Horrified
+The Tongue
+Cannot be
+Inflicted
+Dazed
+(Desktop, Console and Mobile versions)

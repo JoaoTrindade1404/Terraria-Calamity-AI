@@ -1,0 +1,525 @@
+This article is about items that are related with wiring. For mechanical things, see
+Mechanical
+.
+See also:
+Game mechanics
+Mechanisms
+are items which can be activated or activate other mechanisms that are connected to them with
+wire
+. Whenever certain items are held, all wires,
+Actuators
+, and other usually invisible wire-related objects are visible, similar to the effect of the
+Mechanical Lens
+(Desktop, Console and Mobile versions)
+.
+Below is a list of every item that shows wires when held / in your inventory.
+1 Second Timer
+1/2 Second Timer
+(Desktop, Console and Mobile versions)
+1/4 Second Timer
+(Desktop, Console and Mobile versions)
+3 Second Timer
+5 Second Timer
+Active Stone Block
+Actuator
+Announcement Box
+(Desktop, Console and Mobile versions)
+Blue Pressure Plate
+Blue Rocket
+Blue Wrench
+Booster Track
+Boulder
+Bouncy Boulder
+(Desktop, Console and Mobile versions)
+Brown Pressure Plate
+Cyan Weighted Pressure Plate
+Dart Trap
+Detonator
+(Desktop, Console and Mobile versions)
+Explosives
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Flame Trap
+Geyser
+(Desktop, Console and Mobile versions)
+Ghoulder
+(Desktop, Console and Mobile versions)
+Gray Pressure Plate
+Green Pressure Plate
+Green Rocket
+Green Wrench
+Inactive Stone Block
+Inlet Pump
+Junction Box
+(Desktop, Console and Mobile versions)
+Land Mine
+Lava Boulder
+(Desktop, Console and Mobile versions)
+Lever
+Life Crystal Boulder
+(Desktop, Console and Mobile versions)
+Lihzahrd Pressure Plate
+Liquid Sensor (Any)
+(Desktop, Console and Mobile versions)
+Liquid Sensor (Honey)
+(Desktop, Console and Mobile versions)
+Liquid Sensor (Lava)
+(Desktop, Console and Mobile versions)
+Liquid Sensor (Water)
+(Desktop, Console and Mobile versions)
+Logic Gate (AND)
+(Desktop, Console and Mobile versions)
+Logic Gate (NAND)
+(Desktop, Console and Mobile versions)
+Logic Gate (NOR)
+(Desktop, Console and Mobile versions)
+Logic Gate (OR)
+(Desktop, Console and Mobile versions)
+Logic Gate (XNOR)
+(Desktop, Console and Mobile versions)
+Logic Gate (XOR)
+(Desktop, Console and Mobile versions)
+Logic Gate Lamp (Faulty)
+(Desktop, Console and Mobile versions)
+Logic Gate Lamp (Off)
+(Desktop, Console and Mobile versions)
+Logic Gate Lamp (On)
+(Desktop, Console and Mobile versions)
+Logic Sensor (Day)
+(Desktop, Console and Mobile versions)
+Logic Sensor (Player Above)
+(Desktop, Console and Mobile versions)
+Logic Sensor (Night)
+(Desktop, Console and Mobile versions)
+Mechanical Lens
+(Desktop, Console and Mobile versions)
+Multicolor Wrench
+(Desktop, Console and Mobile versions)
+Orange Pressure Plate
+(Desktop, Console and Mobile versions)
+Orange Weighted Pressure Plate
+Outlet Pump
+Pink Weighted Pressure Plate
+Pixel Box
+(Desktop, Console and Mobile versions)
+Poo Boulder
+(Desktop, Console and Mobile versions)
+Pressure Plate Track
+Purple Weighted Pressure Plate
+Rainbow Boulder
+(Desktop, Console and Mobile versions)
+Red Pressure Plate
+Red Rocket
+Red Wrench
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Spear Trap
+Spider Boulder
+(Desktop, Console and Mobile versions)
+Spiky Ball Trap
+Super Dart Trap
+Switch
+Teal Pressure Pad
+(Desktop, Console and Mobile versions)
+Teleporter
+The Grand Design
+(Desktop, Console and Mobile versions)
+Venom Dart Trap
+(Desktop, Console and Mobile versions)
+Wire
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Wire Cutter
+Yellow Pressure Plate
+Yellow Rocket
+Yellow Wrench
+(Desktop, Console and Mobile versions)
+Items
+[
+edit
+]
+Item
+Description
+Wire
+Connects mechanisms. Can be placed anywhere as long as another wire of the same color is not already present. Can even be placed in mid-air without support. Four different colors:
+Red
+,
+Green
+,
+Yellow
+and
+Blue
+. Removed with
+Wire Cutters
+.
+Triggers
+Switch
+Sends a signal upon right-clicking. Can be placed anywhere a
+torch
+can be placed.
+Lever
+Sends a signal upon right-clicking. Can be placed on the floor and on background walls
+Pressure Plates
+Sends a signal when pressed down; different colored plates are activated by different combinations of the player, NPCs and enemies. Can be placed on the floor like furniture, and becomes partially hidden when placed.
+Weighted Pressure Plates
+Sends a signal when a player steps on or off it. Can be placed on the floor like furniture.
+Teal Pressure Pad
+(Desktop, Console and Mobile versions)
+Sends a signal when pressed down by projectiles or
+Pets
+. Can be placed on the floor, ceiling, or side wall but not on platforms.
+Time Sensors
+(Desktop, Console and Mobile versions)
+Sends a signal when night turns to day or day turns to night depending on the logic sensor used.
+Player Above Sensor
+(Desktop, Console and Mobile versions)
+Sends a signal when a player enters or leaves the area above it.
+Liquid Sensors
+(Desktop, Console and Mobile versions)
+Sends a signal when submerged in water, lava, honey, or any liquid depending on the liquid sensor used.
+Pressure Plate Track
+Sends a signal when a
+Minecart
+presses it down.
+Timers
+Once activated, they will send a signal every X seconds.
+Detonator
+(Desktop, Console and Mobile versions)
+Sends a signal when right clicked, or when a player falls from above onto it. Found in explosive traps underground.
+Gem Locks
+(Desktop, Console and Mobile versions)
+Sends a signal when the correct Large Gem is placed or removed from the lock
+Trapped Chests
+(Desktop, Console and Mobile versions)
+When it is opened, it sends a signal instead of opening a storage menu.
+Dead Man's Chest
+(Desktop, Console and Mobile versions)
+When it is opened, it sends a signal and opens a storage menu (unlike Trapped Chests, which have no storage functionality). It also sends a signal if block-swapped with a normal chest.
+Devices
+Light sources
+Once activated, they will switch between their 'lit' and 'unlit' states.
+Doors
+Once activated, they will switch between their 'open' and 'closed' states.
+Trap Door
+(Desktop, Console and Mobile versions)
+Once activated, they will switch between their 'open' and 'closed' states.
+Tall Gate
+(Desktop, Console and Mobile versions)
+Once activated, they will switch between their 'open' and 'closed' states.
+Pumps
+Liquid will be pumped from inlet to outlet once per activation.
+Grate
+(Desktop, Console and Mobile versions)
+Activation will toggle the ability for liquids to flow through it.
+Active Stone Blocks
+Once activated, they will switch between their "active" and "inactive" versions. The inactive version will let things pass through them, similar to the way most furniture behaves.
+Actuators
+Like
+Active Stone Blocks
+, but works with almost any block it is placed on.
+Dart Trap
+Will shoot poisoned darts once per activation, with a cooldown of three seconds.
+Venom Dart Trap
+(Desktop, Console and Mobile versions)
+An upgrade of the Dart Trap.
+Super Dart Trap
+A stronger version of the Dart Trap.
+Spear Trap
+On activation, shoots out a spear that deals a lot of damage.
+Spiky Ball Trap
+Drops a spiky ball when activated.
+Flame Trap
+Shoots out a jet of flame when activated.
+Geyser
+(Desktop, Console and Mobile versions)
+Shoots flame for a maximum of about 20 blocks. Activates when a player steps onto it or triggered by wire.
+Explosives
+Once activated, they will detonate instantly.
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Turns the flow of lava on and off.
+Large Volcano
+(Desktop, Console and Mobile versions)
+Turns the flow of lava on and off.
+Toilets
+(Desktop, Console and Mobile versions)
+Causes sewage to fly out.
+Cannon
+Depending on where the wire is connected, either shoots a cannonball or rotates toward the side the wire is on. Cannot damage enemy if shots are triggered by wire.
+Bunny Cannon
+Depending on where the wire is connected, either shoots an exploding bunny or rotates toward the side the wire is on. Cannot damage enemy if shots are triggered by wire.
+Music Boxes
+(Desktop, Console, Old-gen console and Mobile versions)
+Once activated, they will play recorded
+musics
+.
+Statues
+(only certain ones)
+There are 41 statues that function as mechanisms. The other 67 statues are not. Statue mechanisms can spawn a variety of items, creatures, or teleport NPCs.
+Chimney
+(Desktop, Console and Mobile versions)
+The chimney has three states it rotates through: Off and On, and a third state that adds smoke particles.
+Teleporter
+When activated, teleports the player and/or any NPCs currently standing/walking over it to another
+Teleporter
+connected by
+wire
+.
+Boulder
+Shows wiring when held. Does not trigger any effect when activated.
+Gemspark Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Will toggle "lit" and "unlit" states when activated.
+Wire Bulb
+(Desktop, Console and Mobile versions)
+Lights up bulbs for each wire color.
+Pixel Box
+(Desktop, Console and Mobile versions)
+When activated, it looks fully illuminated but does not emit light.
+Firework Rockets
+Activated through Wire or by right-clicking. Creates pretty fireworks and damages enemies in the explosion. Consumed on use.
+Firework Fountain
+(Desktop, Console, Old-gen console and Mobile versions)
+Activated through Wire or by right-clicking. Creates pretty fireworks.
+Fireworks Box
+(Desktop, Console, Old-gen console and Mobile versions)
+Activated through Wire or by right-clicking. Creates pretty fireworks. Does not damage enemies.
+Confetti Cannon
+(Desktop, Console and Mobile versions)
+Depending on where the wire is connected, either launches confetti or rotates toward the side the wire is on. Does not damage enemies.
+Bubble Machine
+Can be toggled on or off. Creates bubbles.
+Silly Balloon Machine
+(Desktop, Console and Mobile versions)
+Can be toggled on or off. Creates balloons.
+Water Fountains
+Activated through Wire or by right-clicking. Changes the water color nearby to that of the fountain's biome.
+Monoliths
+(Desktop, Console and Mobile versions)
+Activated through Wire or by right-clicking. Changes the background to that of the corresponding pillar.
+Party Center
+(Desktop, Console and Mobile versions)
+Activated through Wire or by right-clicking. Can be toggled on/off, but will turn itself off at 7:30 PM. All party centers in the world are activated/deactivated by triggering one.
+Land Mine
+Activated when a character or enemy walks onto it or when activated by Wire, dealing damage and removing it.
+Campfires
+Activated through Wire or by right-clicking.
+Enchanted Sundial
+(Desktop, Console and Mobile versions)
+Activated through Wire or by right-clicking.
+Enchanted Moondial
+(Desktop, Console and Mobile versions)
+Activated through Wire or by right-clicking.
+Portal Gun Station
+(Desktop, Console and Mobile versions)
+Depending on where the wire is connected, either shoots a portal, swaps portal colors, or rotates toward the side the wire is on.
+Announcement Box
+(Desktop, Console and Mobile versions)
+Announces (in the chat) what was written on the sign when powered.
+Fog Machine
+(Desktop, Console and Mobile versions)
+On by default; can be toggled on or off. Creates a visual cloud of fog around its location.
+Other
+Actuation Rod
+(Desktop, Console and Mobile versions)
+Allows directly switching the state of an Actuator without having to activate it via wire.
+Junction Box
+(Desktop, Console and Mobile versions)
+Allows wires of the same color to cross without connecting. Can be hammered.
+Logic Gates
+(Desktop, Console and Mobile versions)
+Logic Gate Lamps
+(Desktop, Console and Mobile versions)
+See also
+[
+edit
+]
+Guide:Wiring
+History
+[
+edit
+]
+Desktop version
+Desktop 1.4.4
+:
+Pixel box now obtainable.
+Enchanted Sundial can now be triggered via wire.
+Enchanted Moondial introduced.
+Desktop 1.4.0.1
+:
+1/2
+,
+1/4 Second Timers
+, and
+Orange Pressure Plate
+introduced.
+Desktop 1.3.2
+: Party Center and Silly Balloon Machine introduced.
+Desktop 1.3.1
+:
+Gem Locks, Trapped Chests, Portal Gun Station, Announcement Box, Junction Box, Geyser, Logic Gates, and Logic Gate Lamps introduced.
+Cannon, Confetti Cannon, and Bunny Cannon can now be wired.
+Desktop 1.3.0.1
+:
+Trap Doors, Tall Gates, Monoliths, Confetti Cannon, Chimney, and Detonator introduced.
+Two new
+Pressure Plates
+are added: the Weighted Pressure Plate and Teal Pressure Plate.
+Desktop 1.2.4.1
+: Fixed the bug where the wiring system was not activating
+Doors
+,
+Music Boxes
+and
+Fountains
+properly.
+Desktop 1.2.4
+:
+Fireworks now show the wiring layout when selected.
+Fireworks Box and Pressure Plate Tracks introduced.
+Wiring system runs at least three times faster.
+Longer wire systems get larger gains.
+Fixed a bug where only one wire attached to a Lever would work when you flipped it.
+Desktop 1.2.3
+:
+Gemspark Blocks were added and can be toggled.
+Added infinite wiring support across the map.
+Desktop 1.2
+:
+New
+traps
+are introduced: Flame Traps, Super Dart Traps, Spear Traps, and Spiky Ball Traps.
+Actuators, Teleporters, Water Fountains, Land Mine, Bubble Machine, Firework Rocket, Firework Fountain, Cannon, and Bunny Cannon introduced.
+Pressure Plates
+now have different triggering conditions based upon their color.
+Desktop 1.1
+: Introduced.
+Console version
+Console-Release
+: Introduced.
+Mobile version
+Mobile-Release
+: Introduced.
+Nintendo
+3DS
+version
+3DS-Release
+: Introduced.
+View or edit this template
+Wiring
+Tools
+Wire
+Wrenches
+Wire Cutter
+Multicolor Wrench
+(Desktop, Console and Mobile versions)
+The Grand Design
+(Desktop, Console and Mobile versions)
+Actuation Rod
+(Desktop, Console and Mobile versions)
+Accessories
+Mechanical Lens
+(Desktop, Console and Mobile versions)
+Presserator
+(Desktop, Console and Mobile versions)
+Triggers
+Lever
+Switch
+Pressure Plates
+Pressure Plate Track
+Timers
+Detonator
+(Desktop, Console and Mobile versions)
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Dead Man's Chest
+(Desktop, Console and Mobile versions)
+Gem Locks
+(Desktop, Console and Mobile versions)
+Logic Sensors
+(Desktop, Console and Mobile versions)
+Golf Cup
+(Desktop, Console and Mobile versions)
+Devices
+Active/Inactive Stone Block
+Actuator
+Announcement Box
+(Desktop, Console and Mobile versions)
+Doors
+Trap Door
+(Desktop, Console and Mobile versions)
+Tall Gate
+(Desktop, Console and Mobile versions)
+Pumps
+Grate
+(Desktop, Console and Mobile versions)
+Teleporter
+Functional Statues
+Light sources
+Gemspark Blocks
+(Desktop, Console, Old-gen console and Mobile versions)
+Mini Volcano
+(Desktop, Console and Mobile versions)
+Large Volcano
+(Desktop, Console and Mobile versions)
+Pixel Box
+(Desktop, Console and Mobile versions)
+Junction Box
+(Desktop, Console and Mobile versions)
+Logic Gates
+(Desktop, Console and Mobile versions)
+Logic Gate Lamps
+(Desktop, Console and Mobile versions)
+Traps
+Dart
+Venom Dart
+(Desktop, Console and Mobile versions)
+Super Dart
+Spear
+Spiky Ball
+Flame
+Explosives
+Geyser
+(Desktop, Console and Mobile versions)
+Land Mine
+View or edit this template
+Traps
+Underground
+and
+Dungeon
+Boulder
+Rolling Cactus
+(Desktop, Console and Mobile versions)
+Dart Trap
+Explosives
+Geyser
+(Desktop, Console and Mobile versions)
+Spike
+Cracked Dungeon Bricks
+(Desktop, Console and Mobile versions)
+Dead Man's Chest
+(Desktop, Console and Mobile versions)
+Lihzahrd
+Flame Trap
+Spear Trap
+Spiky Ball Trap
+Super Dart Trap
+Wooden Spike
+Secret world seeds
+Gas Trap
+(Desktop, Console and Mobile versions)
+TNT Barrel
+(Desktop, Console and Mobile versions)
+Bouncy Boulder
+(Desktop, Console and Mobile versions)
+Life Crystal Boulder
+(Desktop, Console and Mobile versions)
+Artificial
+Land Mine
+Trapped Chests
+(Desktop, Console and Mobile versions)
+Venom Dart Trap
+(Desktop, Console and Mobile versions)
+Sharp Spike Block

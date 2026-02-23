@@ -1,0 +1,724 @@
+It has been suggested that this page/section be rewritten.
+[
+discuss
+]
+Reason: "
+Clean up the wording besides
+#Factors
+"
+Placed
+items
+exist physically in a
+world
+, requiring a
+tool
+in order to free and pick up. This is in contrast to
+inventory
+items or dropped items.
+Contents
+1
+Placement layers
+2
+How to place
+3
+Requirements for placement
+4
+Function of placed furniture items
+5
+Factors
+5.1
+Placement speed
+5.2
+Placement range and tool range
+5.3
+Other
+6
+Footnotes
+Placement layers
+[
+edit
+]
+A character surrounded by placed
+Dirt
+and
+Stone
+Blocks (Solid).
+A character standing over a
+Bookcase
+(background).
+As far as the player experience goes, placed items fall into several "layers" laid over the map, with a little overlap; the most obvious distinction is that the first layer represents "Solid" objects that can block the player's movement, while the others represent various "background" layers, with little or no effect on the player's passage.
+Solid:
+A solid object is something that collides with the character and inhibits movement. The vast majority of these are
+blocks
+, and in turn nearly all blocks are placed in the solid layer. There are a few non-blocks in the foreground layer, such as
+Boulders
+and
+Teleporters
+, and a few objects (e.g.
+Doors
+,
+Platforms
+) that can interact with both this and the next layer.
+Thorny bushes
+and their variants are among the few plants in the solid, but
+Living Trees
+are also made of solid blocks.
+Actuators
+can turn most solid objects into background ones (and back again) but actuators cannot force a "native" background object into the solid. The
+Active/Inactive Stone Block
+has the ability to shift between solid and background state when prompted by wire signals.
+Background
+: A background object is something that does not collide with characters, but cannot share a tile with a solid block. (This is sometimes called the "furniture layer".)  Characters can move through them freely. These include the majority of
+plants
+(
+trees
+,
+vines
+, tall grass, etc), and almost all
+furniture
+. Many background objects are for visual appeal only, though several, such as
+crafting stations
+and
+storage items
+, have functions for the player.
+Some objects possess qualities of both the solid and furniture.
+Doors
+are solid objects when closed and background ones when open. Some furniture (especially
+Platforms
+) are mainly background objects, but a character can stand on top of them (Pressing the
+▼ Down
+key causes the character to fall through them). Aside from platforms, many of the "flat surface" furniture items act like this:
+Work Benches
+,
+Tables
+, and the like.
+Bubble
+blocks act like solid blocks with respect to liquids, but otherwise as furniture items.
+Liquids
+: Liquids occupy their own layer: While they normally flow around blocks and can not be placed in them, blocks
+can
+be placed in liquids (except lava) and the liquid is then trapped but not destroyed. A few furniture objects can similarly trap liquids (chests), but normally liquids can flow through background objects, perhaps breaking them in passage. Liquids will slow the passage of characters and most
+projectiles
+. With appropriate
+accessories
+or
+buffs
+, players can walk on the surface of a liquid as if it were a platform.  Liquids can partly or completely hide furniture-layer items they cover, as well as characters or enemies within them.
+Wiring
+: The "wiring layer" contains
+Wire
+and
+Actuators
+; these can overlap and interact with solid or background objects, and never collide with the character or other entities. They are not visible unless the player is either wielding a mechanism-related object, or else using a
+Mechanical Lens
+or
+The Grand Design
+. When such wiring objects
+are
+visible, they are not concealed by objects on any other layer. Note that most other
+mechanisms
+are either solid objects or background furniture.
+Walls
+: Walls do not impede objects on any other layer, but they can provide "support" for placing solid or background objects. Otherwise they do not interact with other layers, and are depicted behind every other layers and before
+biome backgrounds
+. Natural walls can affect
+biome
+determination and
+enemy spawning
+. Some walls can
+spread their respective biomes
+to adjacent walls, but
+never
+to blocks.
+Biome background
+: The
+biome
+background is the "bottom" placement layer of a
+Terraria
+world; every other layer exists on top of this. It can only be interacted with using a
+World Globe
+or
+Monoliths
+, both of which changes it. Some
+settings
+also affect it.
+How to place
+[
+edit
+]
+There are two ways to place items:
+If
+Autopause
+is off and the
+Inventory
+is open, the player can pick an item from the inventory and press the
+⚒
+Use / Attack
+button at any point where the item can be placed.
+Regardless of autopause, if an item is in the player's
+Hotbar
+, a player can select it as one would a
+Weapon
+or
+Tool
+, and press the
+⚒
+Use / Attack
+button at any point where the item can be placed.
+In either case, this must be done while the mouse cursor is in an appropriate spot for placement of the particular item, and while the player is within a few tiles of the placement location.
+For example, most
+Furniture
+items, like the
+Work Bench
+, must be placed on a flat surface of at least several
+blocks
+in length. With the Work Bench item selected in the Hotbar, move the mouse cursor to just above a relatively long, flat surface, clear of any other items (grass included), and press the
+⚒
+Use / Attack
+button.
+In most cases, a
+Pickaxe
+is used to free a placed item so it can be picked up again. As a special case, natural
+trees
+(including
+Cactus
+and
+giant mushrooms
+) require the use of an
+axe
+to harvest them. Note that anything requiring an axe to harvest
+cannot
+be directly placed by the player.
+For items with left/right orientation such as
+beds
+and
+chairs
+, the direction the character is facing at the time of placement determines which way the item is placed.
+Requirements for placement
+[
+edit
+]
+An item must be "placeable". Most, but not all items are placeable. Whether or not an item is placeable is indicated within the game via its tooltip; items that say 'Can be placed' when the player hovers their mouse cursor over them are placeable.
+The placement area must fit the particular item. While
+Blocks
+can be placed in any empty space adjacent to any other Blocks,
+Furniture
+items generally have more stringent placement requirements. Most require a solid, flat surface, while some are more versatile (like
+Torches
+), or more demanding (like
+Doors
+or
+Candles
+). After
+1.3.0.1
+Update, it's easier to find appropriate placement area, using Placement Preview option found in Interface Options.
+Function of placed furniture items
+[
+edit
+]
+See also:
+Guide:Getting started § Safety and House building
+Placed
+crafting stations
+, like the
+Work Bench
+and
+Anvil
+, expand the player's crafting menu when the character stands near them. The current crafting options can be seen by opening the
+inventory
+(
+Inventory
+) and looking at the bottom-left corner of the screen. Scroll through the craftable items with the mouse wheel. Different crafting options will appear depending on which crafting station the character is near at the time.
+Placed
+storage items
+allow the player to store and retrieve items by using them with the
+⚷
+Open / Activate
+key. Any
+Dresser
+will also give access to a menu affecting player appearance.
+Placed
+background walls
+will allow
+NPCs
+to move into the player's structure, and in many cases, will prevent
+Enemies
+from spawning in a structure.
+See
+NPC
+and
+House
+for more details on this.
+Placed background walls will also allow some furniture to be placed on, like
+Switches
+,
+Levers
+and
+Torches
+.
+A placed
+Bed
+allows a player to set their own
+spawn point
+.
+Factors
+[
+edit
+]
+Placement speed
+[
+edit
+]
+For detailed mechanics, see
+Use time § placement speed formulas
+.
+See also:
+Mining speed
+, a similar mechanic
+Placement speed increases the speed at which the player places certain
+tiles
+. Certain items only increase either
+block
+or
+wall
+placement speed, while others increase both.
+Block
+/
+wall
+placement speed boost items
+Item
+Effect
+Brick Layer
+(Desktop, Console, Old-gen console and Mobile versions)
++50% block placement speed
+Portable Cement Mixer
+(Desktop, Console, Old-gen console and Mobile versions)
++50% wall placement speed
+Ambrosia
+(Desktop, Console and Mobile versions)
++5% block and wall placement speed
+Builder Potion
+(Desktop, Console, Old-gen console and Mobile versions)
++25% block and wall placement speed
+Architect Gizmo Pack
+(Desktop, Console and Mobile versions)
++50% block and wall placement speed
+Hand Of Creation
+(Desktop, Console and Mobile versions)
++50% block and wall placement speed
+Note that the Hand Of Creation and all of its components' effects do not stack.
+Placement range and tool range
+[
+edit
+]
+Placement range determines how many tiles away the player can place any tile. Tool range is similar, except determining how far the player can
+break
+them. Placement range also allows the player to interact with
+NPCs
+,
+Levers
+,
+chests
+, etc from farther away. Certain items only increase this bonus in a certain direction, either vertically or horizontally.
+Placement/
+tool
+range boost items
+Item
+Effect
+Builder Potion
+(Desktop, Console, Old-gen console and Mobile versions)
++1 placement range
+Toolbelt
+(Desktop, Console, Old-gen console and Mobile versions)
++1 placement range
+Toolbox
+(Desktop, Console, Old-gen console and Mobile versions)
++1 placement and tool range
+Step Stool
+(Desktop, Console and Mobile versions)
++2 upwards
+[
+a
+]
+placement and tool range
+Architect Gizmo Pack
+(Desktop, Console and Mobile versions)
++2 vertical placement and tool range
++3 horizontal placement and tool range
+Extendo Grip
+(Desktop, Console, Old-gen console and Mobile versions)
++2 vertical placement and tool range
++3 horizontal placement and tool range
+Hand Of Creation
+(Desktop, Console and Mobile versions)
++2 vertical placement and tool range
++3 horizontal placement and tool range
+Note that the Hand Of Creation and all of its components' effects do not stack.
+Several
+blocks
+and
+tools
+have an inherently shorter or longer range when using them:
+Pickaxes
+Item
+Range bonus
+Copper Pickaxe
+Shroomite Digging Claw
+(Desktop, Console, Old-gen console and Mobile versions)
+-1
+Chlorophyte Pickaxe
+Picksaw
++1
+Spectre Pickaxe
++3
+Solar Flare Pickaxe
+(Desktop, Console and Mobile versions)
+Vortex Pickaxe
+(Desktop, Console and Mobile versions)
+Nebula Pickaxe
+(Desktop, Console and Mobile versions)
+Stardust Pickaxe
+(Desktop, Console and Mobile versions)
++4
+Drills
+Item
+Range bonus
+Cobalt Drill
+Palladium Drill
+Mythril Drill
+Orichalcum Drill
+Adamantite Drill
+Titanium Drill
+Drax
+-1
+Solar Flare Drill
+(Desktop, Console and Mobile versions)
+Vortex Drill
+(Desktop, Console and Mobile versions)
+Nebula Drill
+(Desktop, Console and Mobile versions)
+Stardust Drill
+(Desktop, Console and Mobile versions)
++2
+Laser Drill
+(Desktop, Console and Mobile versions)
++11
+Axes
+Item
+Range bonus
+Copper Axe
+Shroomite Digging Claw
+(Desktop, Console, Old-gen console and Mobile versions)
+-1
+Chlorophyte Greataxe
+Picksaw
+The Axe
++1
+Spectre Hamaxe
++3
+Solar Flare Hamaxe
+(Desktop, Console and Mobile versions)
+Vortex Hamaxe
+(Desktop, Console and Mobile versions)
+Nebula Hamaxe
+(Desktop, Console and Mobile versions)
+Stardust Hamaxe
+(Desktop, Console and Mobile versions)
++4
+Chainsaws
+Item
+Range bonus
+Sawtooth Shark
+Cobalt Chainsaw
+Palladium Chainsaw
+Mythril Chainsaw
+Orichalcum Chainsaw
+Adamantite Chainsaw
+Titanium Chainsaw
+Drax
+Butcher's Chainsaw
+(Desktop, Console and Mobile versions)
+-1
+Hammers
+Item
+Range bonus
+Wooden Hammer
+Copper Hammer
+-1
+Chlorophyte Warhammer
+The Axe
++1
+Spectre Hamaxe
++3
+Solar Flare Hamaxe
+(Desktop, Console and Mobile versions)
+Vortex Hamaxe
+(Desktop, Console and Mobile versions)
+Nebula Hamaxe
+(Desktop, Console and Mobile versions)
+Stardust Hamaxe
+(Desktop, Console and Mobile versions)
++4
+Others
+Item
+Range bonus
+Booster Track
+Pressure Plate Track
+Super Absorbant Sponge
+(Desktop, Console and Mobile versions)
+Lava Absorbant Sponge
+(Desktop, Console and Mobile versions)
+Honey Absorbant Sponge
+(Desktop, Console and Mobile versions)
+Bottomless Water Bucket
+(Desktop, Console and Mobile versions)
+Bottomless Lava Bucket
+(Desktop, Console and Mobile versions)
+Bottomless Honey Bucket
+(Desktop, Console and Mobile versions)
+Bottomless Shimmer Bucket
+(Desktop, Console and Mobile versions)
++2
+Rope
+Vine Rope
+(Desktop, Console and Mobile versions)
+Silk Rope
+(Desktop, Console and Mobile versions)
+Web Rope
+(Desktop, Console and Mobile versions)
+Chain
+Blue Streamer
+(Desktop, Console and Mobile versions)
+Green Streamer
+(Desktop, Console and Mobile versions)
+Pink Streamer
+(Desktop, Console and Mobile versions)
+Spectre Paintbrush
+(Desktop, Console, Old-gen console and Mobile versions)
+Spectre Paint Roller
+(Desktop, Console, Old-gen console and Mobile versions)
+Spectre Paint Scraper
+(Desktop, Console, Old-gen console and Mobile versions)
+Ultra Absorbant Sponge
+(Desktop, Console and Mobile versions)
+Rubblemaker
+(Desktop, Console and Mobile versions)
+Portable Kiln
+(Desktop, Console and Mobile versions)
+Mitey-Titey
+(Desktop, Console and Mobile versions)
++3
+Minecart Track
++5
+Red Wrench
+Green Wrench
+Blue Wrench
+Yellow Wrench
+(Desktop, Console and Mobile versions)
+Multicolor Wrench
+(Desktop, Console and Mobile versions)
+Wire Cutter
+Actuation Rod
+(Desktop, Console and Mobile versions)
++20
+Other
+[
+edit
+]
+Other items or effects relating to placement.
+Other placement effects
+Item
+Effect
+Artisan Loaf
+(Desktop, Console and Mobile versions)
+Increases the range at which the player can access
+crafting stations
+by 4 tiles
+Hand Of Creation
+(Desktop, Console and Mobile versions)
+Architect Gizmo Pack
+(Desktop, Console and Mobile versions)
+Paint Sprayer
+(Desktop, Console, Old-gen console and Mobile versions)
+Automatically applies
+paint
+to placed objects
+Presserator
+(Desktop, Console and Mobile versions)
+Automatically places
+Actuators
+on placed objects
+Footnotes
+[
+edit
+]
+↑
+Not simply vertical
+View or edit this template
+Game mechanics
+Combat
+Attack speed
+Autoswing
+Critical hit
+Damage
+Invincibility frame
+Knockback
+Lock on
+(Desktop, Console, Mobile and 3DS versions)
+Minions
+Velocity
+Environment
+Ambient objects
+Ambient entities
+(Desktop, Console and Mobile versions)
+Biome backgrounds
+Biomes
+Spread
+Day and night cycle
+Events
+Gravity
+Liquids
+Moon
+Music
+NPC spawning
+Status messages
+Wind
+Interface
+Boss health bar
+(Desktop, Console and Mobile versions)
+Camera Mode
+(Desktop version)
+Credits
+(Desktop, Console and Mobile versions)
+Emotes
+(Desktop, Console and Mobile versions)
+Minimap
+Logo
+NPC flag
+Title messages
+(Desktop version)
+Tips
+Resource Packs
+(Desktop version)
+RGB
+(Desktop version)
+Workshop Hub
+(Desktop version)
+Items
+Alternative crafting ingredients
+Block Swap
+(Desktop, Console and Mobile versions)
+Consumables
+Crafting stations
+By Hand
+Crossover content
+Explosion-proof objects
+Flat-surface items
+Mining speed
+Modifiers
+NPC drops
+Placement
+Pickaxe power
+Rarity
+Recipes
+Storage
+Tooltips
+Use time
+Value
+Game
+Achievements
+(Desktop, Console, Old-gen console and Mobile versions)
+Difficulty
+Journey
+(Desktop, Console and Mobile versions)
+Classic
+Expert
+(Desktop, Console and Mobile versions)
+Coin pickup
+(Desktop, Console and Mobile versions)
+Master
+(Desktop, Console and Mobile versions)
+Fishing
+Golf
+(Desktop, Console and Mobile versions)
+Hoik
+Music
+Teleportation
+Pylons
+(Desktop, Console and Mobile versions)
+Town
+(Desktop, Console and Mobile versions)
+Multiplayer
+Server
+Chat
+Multiplayer
+Player
+Aggro
+Ammo conservation
+Breath meter
+Buffs
+Debuffs
+Character
+Character styles
+(Desktop, Console and Mobile versions)
+Damage reduction
+Dash
+Death
+Defense
+Dodge
+Drowning
+Extra jump
+Fall damage
+Flight
+Ghost
+(Desktop, Console, Old-gen console and Mobile versions)
+Hairstyles
+Health
+Health regeneration
+Inventory
+Lifesteal
+Loadouts
+(Desktop, Console and Mobile versions)
+Luck
+(Desktop, Console and Mobile versions)
+Mana
+Movement speed
+Social slots
+Spawn
+Stealth
+Settings
+Cursor modes
+Game controls
+Lighting mode
+(Desktop, Console and Mobile versions)
+Parallax
+(Desktop, Console and Mobile versions)
+Settings
+(Desktop, Console, Mobile and 3DS versions)
+Toggles
+Technical
+AI
+Chat commands
+Command-line parameters
+(Desktop version)
+Config.json
+(Desktop and Mobile versions)
+Data IDs
+Debug commands
+(Desktop version)
+Game platform
+NPC names
+Projectiles
+World
+Hardmode
+Conversion
+Pre-Hardmode
+Secret seeds
+(Desktop, Console and Mobile versions)
+Special seeds
+(Desktop, Console and Mobile versions)
+World
+Generation
+World Seed
+(Desktop, Console and Mobile versions)
+World size
