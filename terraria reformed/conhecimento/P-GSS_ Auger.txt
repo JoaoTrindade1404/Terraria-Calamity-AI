@@ -1,0 +1,44 @@
+== P-GSS: Auger ==
+
+[DESCRIPTION]
+The P-GSS: Auger is a craftable Pre-Hardmode broadsword . When swung, it creates energy slashes directed towards the cursor. Right-clicking spawns a magnetic field at the cursor which pulls in enemies. After using the right-click, the next slash is empowered, dealing 250% base damage and being guaranteed to critically strike, converting critical strike chance into extra damage. The right-click has a 13.33 second cooldown which is made shorter by melee speed boosts.
+
+Its best modifier is Legendary .
+
+[STATISTICS]
+Type: Weapon
+Damage: 68 True melee
+Knockback: 12 (Insane)
+Critical chance: 4%
+Use time: 12 Fast
+Tooltip: A wrist mounted device which emits a magnetic energy blade Right Click to create a brief magnetic pull at your cursor and amplify your next slash 'Initially manufactured to serrate and separate chunks of raw material for transport. Keeping both hands free without compromising on power made it exceptionally ergonomic.'
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+The P-GSS: Auger cannot be crafted until the
+Schematic
+from the
+Sunken Sea Bio-center Lab
+is found. If the requirement has not been met, two lines of tooltip are added at the bottom of the item:
+You don't have sufficient knowledge to create this yet
+The Sunken Sea schematic must be deciphered first
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Mysterious Circuitry
+5
+Dubious Plating
+7
+Aerialite Bar
+4
+Sea Prism
+7
+Result
+P-GSS: Auger
+1

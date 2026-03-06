@@ -1,0 +1,44 @@
+== Triumph Potion ==
+
+[DESCRIPTION]
+The Triumph Potion was a craftable Pre-Hardmode buff potion . Upon consumption, it granted the player the Triumph buff , which reduced enemy contact damage by a percentage equal to the percentage of the enemy's missing health multiplied by 0.15. (For example, an enemy with 30% health remaining would have dealt 10.5% reduced contact damage.)
+
+[STATISTICS]
+Type: Potion
+Use time: 17 Average
+Tooltip: Enemy contact damage is reduced, the lower their health the more it is reduced
+Grants Buff: Triumph
+Buff duration: 4 minutes
+Buff tooltip: Enemy contact damage is reduced, the lower their health the greater the reduction
+Rarity: 
+Sell: 40
+Research: 20 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Alchemy Table
+Ingredient(s)
+Amount
+Bottled Water
+1
+Blood Orb
+30
+Result
+Triumph Potion
+hist
+1
+Crafting Station
+Placed Bottle
+or
+Alchemy Table
+Ingredient(s)
+Amount
+Bottled Water
+1
+Pearl Shard
+3
+Result
+Triumph Potion
+hist
+1

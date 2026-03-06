@@ -1,0 +1,37 @@
+== Flask of Brimstone ==
+
+[DESCRIPTION]
+The Flask of Brimstone is a craftable Hardmode flask . Upon consumption, it grants the Weapon Imbue: Brimstone buff , which causes melee , whip , and rogue weapons to inflict the Brimstone Flames debuff .
+
+Flasks do not stack with each other; using a different flask will replace the existing flask buff. All flask buffs remain after player death.
+
+[STATISTICS]
+Type: Potion
+Use time: 17 Average
+Tooltip: Melee, Whip, and Rogue attacks inflict Brimstone Flames
+Grants Buff: Weapon Imbue: Brimstone
+Buff duration: 20 minutes
+Buff tooltip: Melee, Whip, and Rogue attacks ignite enemies with brimstone flames
+Inflicts Debuff: Brimstone Flames 100% chance
+Debuff duration: 2, 4, or 6 seconds (Melee, whip and rogue attacks)
+Debuff tooltip: Incinerating both body and mind
+Rarity: 
+Sell: 5
+Research: 20 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Imbuing Station
+Ingredient(s)
+Amount
+Bottled Water
+1
+Ashes of Calamity
+1
+Result
+Flask of Brimstone
+1
+
+[SECTION: Notes]
+There is a 25% chance for Brimstone Flames to be inflicted for 6 seconds, a 37.5% chance to be inflicted for 4 seconds, and a 37.5% chance to be inflicted for 2 seconds.

@@ -1,0 +1,141 @@
+== Demonshade armor ==
+
+[DESCRIPTION]
+Demonshade armor is a craftable post- Moon Lord developer armor set crafted from Shadowspec Bars . If the full set is visible (whether equipped or in social slots), the player emits afterimages and purple dust while moving.
+
+It consists of a Demonshade Helm , Demonshade Breastplate , and Demonshade Greaves .
+
+The full set grants the following effects while equipped (this includes the set bonus):
+
+[STATISTICS]
+Type: Armor – Set
+Defense: 150
+Set Bonus: Increases your max number of minions by 8 100% increased summon damage Shadowbeams and demon scythes will fire down when you are hit A friendly red devil follows you around Armor Set Bonus to enrage nearby enemies with a dark magic spell for 10 seconds This makes them take 1.5x total damage, but they will deal 1.25x damage to you
+Grants Buff: Red Devil
+Buff duration: Infinite
+Buff tooltip: The red devil will protect you
+Inflicts Debuff: Enraged 100% chance
+Debuff duration: 10 seconds
+Debuff tooltip: Total damage multiplied by 1.5x, but you take 1.25x damage
+Rarity: 
+Sell: 1 68 (set)
+
+[SECTION: Set]
+Demonshade Helm
+Statistics
+Type
+Armor
+Defense
+50
+Body slot
+Helmet
+Tooltip
+Increases your max number of minions by 2
+30% increased damage and 15% increased critical strike chance
+Sell
+56
+Research
+1 required
+Demonshade Breastplate
+Statistics
+Type
+Armor
+Defense
+50
+Body slot
+Shirt
+Tooltip
+Increases maximum mana by 200
+15% increased damage and critical strike chance
+25% increased melee speed
+30% chance to save ammo
+Standing still absorbs shadows to grant exponentially accelerating life regen
+Sell
+56
+Research
+1 required
+Demonshade Greaves
+Statistics
+Type
+Armor
+Defense
+50
+Body slot
+Pants
+Tooltip
+Shadow speed
+Sell
+56
+Research
+1 required
+
+[SECTION: Crafting]
+Recipes
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Shadowspec Bar
+18
+Result
+Demonshade Breastplate
+1
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Shadowspec Bar
+15
+Result
+Demonshade Greaves
+1
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Shadowspec Bar
+12
+Result
+Demonshade Helm
+1
+
+[SECTION: Notes]
+Pressing
+Armor Set Bonus
+while currently enraged will refresh the duration of the debuff to the player, but it
+does not
+refresh the duration of the debuff to nearby enemies.
+The boosted health regeneration from the Demonshade Breastplate is overridden by the effects of the
+Shiny Stone. However, it overrides the effects of
+Cosmic Freeze,
+Photosynthesis, and the
+Honey Dew
+line.
+The natural life regen boost from standing still in honey sets the lower bound of the
+lifeRegenTime
+variable to 1800 if it exceeds 40 and increases by 4 additional per frame. This effectively quintuples natural life regeneration rate and provides a headstart of 30 seconds if the player has been naturally regenerating for at least 0.66 seconds.
+
+[SECTION: Tips]
+Although it comes after
+Auric Tesla armor
+in game progression, in some aspects it is inferior, as it lacks
+lifesteal,
+stealth, and a
+revive.
+As a result, players with stealth-focused rogue builds should use Auric Tesla armor instead.
+Demonshade armor can be considered an offensive alternative to Auric Tesla armor, focusing on dealing massive damage at the cost of survivability.
+
+[SECTION: Trivia]
+The
+Red Devil
+summoned by this armor set can only be disabled by having the
+Cosmic Plushie
+equipped.
+The Enraged mechanic is a reference to
+Metal Gear Rising: Revengeance, specifically to the Jetstream Sam DLC where taunting enemies causes them to enrage, both taking and dealing more damage.
+This armor actually has a unique rarity but is referred to here as Hot Pink for consistency between items.
+This unique rarity alternates between orange (
+#FF8416 ●
+) and dark orange (
+#DD5507 ●
+) colors.

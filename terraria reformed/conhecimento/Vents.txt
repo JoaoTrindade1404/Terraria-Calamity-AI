@@ -1,0 +1,73 @@
+== Vents ==
+
+[DESCRIPTION]
+Vents are background objects that can be found on the floor of the Sulphurous Sea and Abyss . They occasionally release short-ranged steam clouds which damage the player and inflict debuffs on contact. They can be broken using any pickaxe , but do not drop anything when broken. Steam Geysers generate in the Sulphurous Sea, Abyss Vents generate in the Murky Waters layer of the Abyss, and Thermal Vents generate in the Thermal Vents layer of the Abyss.
+
+[STATISTICS]
+Type: Background object
+
+[SECTION: Variants]
+Steam Geyser
+Statistics
+Type
+Background object
+Damage
+90 /
+120
+/
+180
+(Steam)
+Inflicts
+Debuff
+Poisoned
+100% chance
+Debuff duration
+3 seconds (Steam)
+Debuff tooltip
+Slowly losing life
+Map color
+#674140 ●
+Abyss Vent
+Statistics
+Type
+Background object
+Damage
+100 /
+132
+/
+198
+(Steam)
+Inflicts
+Debuff
+Burning
+100% chance
+Debuff duration
+3 seconds (Steam)
+Debuff tooltip
+Losing life and slowed movement
+Map color
+#6A5066 ●
+Thermal Vent
+Statistics
+Type
+Background object
+Damage
+120 /
+160
+/
+240
+(Steam)
+Inflicts
+Debuff
+Burning
+100% chance
+Debuff duration
+3 seconds (Steam)
+Debuff tooltip
+Losing life and slowed movement
+Map color
+#84382A ●
+
+[SECTION: Notes]
+All Vents' steam can travel through blocks and reach up to 25 tiles above the base of the vent.
+Buffs and accessories that grant immunities to debuffs do not prevent vents from applying the Poisoned or Burning debuffs to the player.

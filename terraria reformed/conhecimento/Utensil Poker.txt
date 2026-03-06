@@ -1,0 +1,51 @@
+== Utensil Poker ==
+
+[DESCRIPTION]
+The Utensil Poker is a post- Moon Lord dagger that is dropped by the Moon Lord. When used, it fires a set of three random utensils.
+
+Performing a stealth strike with the Utensil Poker will cause it to fire three butcher knives.
+
+Its best modifier is Flawless .
+
+[STATISTICS]
+Type: Weapon
+Damage: 333 Rogue
+Knockback: 8 (Very Strong)
+Critical chance: 4%
+Use time: 45 Extremely Slow
+Velocity: 24 effective
+Tooltip: Fires utensils in bursts of three Stealth strikes replace any utensil with a powerful butcher knife 'Space chickens, that is all'
+Inflicts Debuff: Heavy Bleeding 100% chance
+Debuff duration: 3 seconds (Carving Fork, Fork, Knife)
+Debuff tooltip: That's gonna need stitches
+Inflicts Debuff: Laceration 100% chance
+Debuff duration: 6 seconds (Butcher's Knife)
+Debuff tooltip: You're a bloody mess
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[DROP SOURCE]
+Moon Lord → 1 (25%)
+Treasure Bag (Moon Lord) → 1 (33.33%)
+
+[SECTION: Projectile Types]
+Type
+Description
+Carving Fork
+Ignores
+immunity frames
+and pierces infinitely.
+Fork
+Deals 10% more damage, has twice as much knockback.
+Knife
+Deals 20% more damage and pierces enemies once.
+Butcher Knife
+Acts like a boomerang, ignores immunity frames, pierces infinite enemies, travels 40% faster, and deals 100% more damage.
+
+[SECTION: Trivia]
+The Utensil Poker is a reference to the
+weapon of the same name
+from the
+Chicken Invaders
+game series.

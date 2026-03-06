@@ -1,0 +1,52 @@
+== Revivify Potion ==
+
+[DESCRIPTION]
+The Revivify Potion was a craftable Hardmode buff potion . Upon consumption, it granted the player the Revivify buff for 3 minutes, which caused enemy attacks to heal the player for 1/15 of their damage.
+
+[STATISTICS]
+Type: Potion
+Use time: 17 Average
+Tooltip: Causes enemy attacks to heal you for a fraction of their damage
+Grants Buff: Revivify
+Buff duration: 3 minutes
+Buff tooltip: You are healed by a fraction of the damage you take
+Rarity: 
+Sell: 40
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Alchemy Table
+Ingredient(s)
+Amount
+Holy Water
+5
+Blood Orb
+100
+Result
+Revivify Potion
+hist
+5
+Crafting Station
+Alchemy Table
+Ingredient(s)
+Amount
+Holy Water
+5
+Starblight Soot
+20
+Crystal Shard
+5
+Essence of Sunlight
+3
+Scarred Angelfish
+1
+Result
+Revivify Potion
+hist
+5
+
+[SECTION: Notes]
+Revivify essentially acted as a ~6.66%
+separate DR
+boost. However, given that it healed after the damage has been taken, it was unable to affect fatal damage.

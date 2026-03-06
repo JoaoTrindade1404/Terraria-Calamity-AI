@@ -1,0 +1,177 @@
+== Queen Bee ==
+
+[DESCRIPTION]
+"...Fate was cruel to many of their kind."
+
+Queen Bee is a Pre-Hardmode boss that is intended to be fought after The Hive Mind or The Perforators .
+
+While in Revengeance Mode and Death Mode , Queen Bee gains several changes to her AI which make the battle much more difficult.
+
+[STATISTICS]
+Type: Boss
+Environment: Jungle
+Damage: 0 (Contact) 30 / 54 / 81 (Charge) 22 / 44 / 66 (Stinger)
+Max Life: 3400 / 4760 / 8568 / 6069 / 10,924
+Defense: 14
+KB Resist: 100%
+Inflicts debuff: Poisoned 100%, 66% / 100% chance
+Debuff duration: 1 second (Stinger) 3 seconds (Stinger) / 2-20 seconds (Stinger) 2-8 seconds (Contact)
+Debuff tooltip: Slowly losing life
+Immune to: 
+
+[SECTION: Spawn]
+Queen Bee can be spawned by breaking a
+Larva
+in a
+Bee Hive
+in the
+Underground Jungle. She can also be summoned by using an
+Abeemination
+in the
+Jungle, at any time.
+
+[SECTION: Behavior]
+Queen Bee will only perform charge attacks if she is at a minimum distance away from the player horizontally in all difficulties. Stinger attacks will always inflict the
+Poisoned
+debuff
+for 1 second, and a 66% chance to inflict it for 3 seconds.
+In
+Revengeance Mode
+Queen Bee will become enraged if fought outside of the
+Underground Jungle.
+While enraged, diagonal height during charge attacks and attack speed increases as health lowers.
+Has a maximum limit of 15
+Bees
+alive at once.
+Bees gain increased velocity and acceleration while enraged, push away from each other, and will not move away briefly when spawned.
+Charge speed increases as health lowers, increasing thresholds from 85%, 70%, 30%, and 10% respectively.
+Stinger attacks have increased acceleration and firing speed increases as health lowers, increasing thresholds from 85% and 10% respectively and they get slower as the fight progresses.
+Fires an extra stinger during stinger attacks while below 85% health.
+Fires 3 beehives instead of spawning Bees while below 70% health.
+When below 50% health, she stops firing beehives and receives some new changes to her behavior.
+Flies above the player while firing a large spread of stingers with random speeds.
+Gains an extra charge, can perform charges slightly diagonally and spawn bees while charging.
+Gains an extra charge, performs slower charges but much closer charges accelerate faster, and fires 2 spreads of stingers while below 30% health.
+Accelerates faster during stinger attacks, fires larger bursts of stingers and fires 3 spreads of stingers instead of 2 and will only charge 3 times but with a larger diagonal offset while below 10% health.
+In
+Death Mode
+Charges have slightly less time in all phases.
+Moves, accelerates, and decelerates faster while spawning Bees.
+Spawns Bees faster when charging while below 50% health.
+Moves faster and fires stingers more frequently while below 85% and 10% health respectively and during the stinger spread attack.
+Fires an extra stinger spread in all phases.
+Maximum amount of bees is increased to 8.
+Stingers have increased speed, but less are shot.
+During the
+Boss Rush
+Maximum health increased to 3,150,000 /
+4,410,000
+/
+5,071,500.
+Normal and small Bees have 3000 and 2000 health respectively.
+
+[SECTION: Summons]
+Bee
+Statistics
+Type
+Flying Enemy
+Damage
+20 /
+24
+/
+36
+Max Life
+20 /
+24
+/
+36
+/
+36
+/
+54
+Defense
+5 /
+4
+KB
+Resist
+50% /
+55%
+/
+60%
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+Bee
+Small
+Statistics
+Type
+Flying Enemy
+Damage
+15 /
+18
+/
+27
+Max Life
+10 /
+12
+/
+18
+/
+18
+/
+27
+Defense
+2 /
+1
+KB
+Resist
+50% /
+55%
+/
+60%
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+
+[SECTION: Aftermath]
+The
+Arms Dealer
+now sells the
+Boomstick.
+The
+Witch Doctor
+NPC
+becomes available.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating the Queen Bee, including
+weapon
+and
+arena
+recommendations, see
+Guide:Queen Bee strategies.
+The ideal movement for this fight is to run back and forth and jump over Queen Bee when she charges, and then run straight while she shoots stingers. As her charges get faster, it would be advisable to switch to a different elevation, as this slows her down by forcing her to take more time getting to the player.
+If you have any
+Hornet Banners, place them around your arena so that you will have an easier time dealing with Queen Bee's hornet spawns.

@@ -1,0 +1,47 @@
+== Whispering Death ==
+
+[DESCRIPTION]
+Whispering Death is a debuff inflicted by multiple weapons and enemies. It provides the following effects while inflicted:
+
+[SECTION: Resistances]
+The player can become immune to Whispering Death by equipping the following items:
+Item
+Eldritch Soul Artifact
+
+[SECTION: Causes]
+From player
+From
+Duration
+Chance
+Animosity
+2 seconds (Sniper round)
+100%
+Apotheosis
+5 seconds (Worm)
+100%
+Death Sickle
+2 seconds (Contact)
+1 second (Projectile)
+100%
+Omniblade
+5 seconds
+100%
+Temporal Umbrella
+3 seconds (Bullet)
+100%
+The Obliterator
+3 seconds (regular hits)
+100%
+From NPCs
+From
+Duration
+Chance
+Signus, Envoy of the Devourer
+7 seconds (Contact)
+100%
+The Devourer of Gods Head
+10 seconds (Contact)
+100%
+The Devourer of Gods Head
+10 seconds
+100%

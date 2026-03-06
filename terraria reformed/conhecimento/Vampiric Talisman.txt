@@ -1,0 +1,38 @@
+== Vampiric Talisman ==
+
+[DESCRIPTION]
+The Vampiric Talisman is a craftable Hardmode rogue accessory . When equipped, it increases stealth strike damage by 8% and causes all stealth strikes to inflict Armor Crunch for 2.5 seconds and Heavy Bleeding for 5 seconds. 
+Stealth strikes also increase critical strike chance by 15% and multiply lifesteal by 1.5x for non-stealth strikes for 10 seconds. The amount healed is 1.5% of the damage dealt rounded down, meaning a minimum of 92 damage (a crit of 46) must be dealt in order to receive any healing. The lifesteal effect is indicated by a red streak traveling from the hit enemy back to the player.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Rogue critical strikes steal enemy life Stealth strikes grant 15% critical strike chance and increased lifesteal to non-stealth strikes for 10 seconds Stealth strikes inflict Heavy Bleeding and Armor Crunch, and deal 8% more damage 'Possessing the talisman makes you yearn for blood'
+Inflicts Debuff: Armor Crunch 100% chance
+Debuff duration: 2.5 seconds (Stealth Strike)
+Debuff tooltip: Your armor is shredded
+Inflicts Debuff: Heavy Bleeding 100% chance
+Debuff duration: 5 seconds (Stealth Strike)
+Debuff tooltip: That's gonna need stitches
+Rarity: 
+Sell: 9
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Raider's Talisman
+1
+Rotten Dogtooth
+1
+Solar Veil
+10
+Broken Bat Wing
+1
+Result
+Vampiric Talisman
+1

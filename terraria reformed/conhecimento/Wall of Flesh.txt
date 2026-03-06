@@ -1,0 +1,485 @@
+== Wall of Flesh ==
+
+[DESCRIPTION]
+"To contain the essence of a slain God is no small thing. It is rather a towering, ghastly construct."
+
+The Wall of Flesh is the final and strongest Pre-Hardmode boss , intended to be fought after the Slime God is defeated.
+
+[STATISTICS]
+Type: Boss
+Environment: The Underworld
+Damage: 50 / 150 / 225 (Contact) 22-30 / 44-60 / 60 / 66-90 / 90 (Eye Laser) 88 / 132 (Demon Scythe)
+Max Life: 8000 / 11,200 / 22,400 / 14,280 / 28,560
+Defense: 12 / 18
+KB Resist: 100%
+Inflicts debuff: Horrified
+Debuff duration: While the player is within 900 blocks from the boss.
+Debuff tooltip: You have seen something nasty, there is no escape.
+Inflicts debuff: The Tongue
+Debuff duration: When the player is within 900 blocks behind the boss.
+Debuff tooltip: You are being sucked into the mouth
+Immune to: 
+
+[SECTION: Spawn]
+The Wall of Flesh is summoned immediately when a
+Guide Voodoo Doll
+is destroyed by being dropped into
+lava
+in the Underworld while the
+Guide
+is alive, killing the Guide in the process.
+The direction it will travel depends on which side of the world the player spawns it. If it is spawned on the right side of the world, it will move right to left. If it is spawned on the left side of the world, it will move left to right.
+
+[SECTION: Segments]
+Wall of Flesh Eye
+Statistics
+Type
+Boss
+Environment
+The Underworld
+Damage
+0 (Contact)
+22-30 /
+44-60
+/
+60
+/
+66-90
+/
+90
+(Eye Laser)
+Max Life
+8000 /
+11,200
+/
+22,400
+/
+14,280
+/
+28,560
+Defense
+6
+KB
+Resist
+100%
+Drops
+Coins
+8
+Sounds
+Hurt
+Killed
+Eye Laser
+Wall of Flesh Mouth
+Statistics
+Type
+Boss
+Environment
+The Underworld
+Damage
+50 /
+150
+/
+225
+(Contact)
+88
+/
+132
+(Demon Scythe)
+Max Life
+8000 /
+11,200
+/
+22,400
+/
+14,280
+/
+28,560
+Defense
+12 /
+18
+DR
+15%
+KB
+Resist
+100%
+Drops
+Coins
+8
+Sounds
+Hurt
+Killed
+Spawn Leech
+Demon Scythe
+
+[SECTION: Behavior]
+In
+Revengeance Mode
+The Wall of Flesh constantly moves either right to left or left to right, forcing the player to run from it, as it cannot be moved through. If the player does manage to get behind it, they will be brought back in front of it by the
+The Tongue.
+The eyes and mouth of the wall will move vertically to fit between solid
+blocks, and this movement is sped up in Revengeance Mode.
+If the player gets far enough away or leaves the Underworld in any way, they will be killed instantly due to the
+Horrified
+debuff.
+During the fight, it will constantly spawn
+Leeches
+and
+Hungries
+to attack the player. Its only direct attack is to shoot lasers which are capped at bursts of three. When reaching below 50% health, it will begin firing more death lasers, which deal more damage and inflict the
+On Fire!
+debuff.
+Upon reaching 66% health, the Wall of Flesh will shoot out two homing sickles from its mouth; upon reaching 33%, it will shoot out three homing sickles.
+As the Wall of Flesh takes more damage, it will increase in speed up to a maximum of 41mph. These health milestones are:
+75%
+66%
+50%
+33%
+25%
+10%
+5%
+3.5%
+2.5%
+If the player moves too far from the Wall of Flesh, it will enrage and speed up substantially to catch up with them. Once it does catch up, it slows down and releases a barrage of slower moving lasers.
+The Hungry are spawned at the start of the fight and slowly respawn throughout. They will begin attached to the Wall of Flesh and will try to attack the player by moving towards them. However, at the start of the fight, they will have limited range due to still being attached. They will detach from the Wall of Flesh after taking substantial damage, becoming
+The Hungry II. They deal more damage the lower its health is.
+Leeches will spawn from its mouth with a specific audio cue. They act like most worm enemies when attempting to attack the player. The Wall of Flesh will spawn these at an increasing rate as its health gets lower, eventually releasing them at as a constant stream.
+In
+Death Mode
+Shoots Death Lasers from the start of the fight.
+Base speed is 75% faster.
+Has increased speed.
+Increased rate at which Leeches spawn.
+Leeches are faster.
+Is immediately able to fire sickles.
+Fires spreads of 3 bouncing fireballs when firing sickles.
+Enrages significantly quicker.
+Chance to spawn Hungries per frame is doubled, but only half as many can spawn.
+Spawns with 15 Hungries.
+The Hungries II have increased speed.
+Eyes detatch and hover around the player while firing lasers once the boss reaches 40% health.
+During the
+Boss Rush
+Max health increased to 450,000 /
+630,000
+/
+1,197,000.
+Teleports the player to
+The Underworld.
+Does not create a
+Demonite
+or
+Crimtane
+brick box when defeated.
+Does not shoot lasers if the eyes are no longer on sight of the player.
+Mouth shoots a Demon Sickle with slight homing capabilities at the player.
+Shoots many lasers after charging, laser time stacks with the amount of charges done when the player moves too far away.
+
+[SECTION: Summons]
+The Hungry
+Statistics
+Type
+Enemy
+Environment
+The Underworld
+Damage
+30 /
+60
+/
+90
+(WoF health >75%)
+45 /
+90
+/
+135
+(WoF health 75-50%)
+60 /
+120
+/
+180
+(WoF health <50%)
+Max Life
+240 /
+336
+/
+503
+Defense
+10 /
+16
+(WoF health >75%)
+20 (WoF health 75–50%)
+30 (WoF health 50–25%)
+40 (WoF health <25%)
+KB
+Resist
+-10% /
+1%
+/
+12%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+Resistant
+Sounds
+Hurt
+Killed
+The Hungry
+Detached
+Statistics
+Type
+Flying Enemy
+Environment
+The Underworld
+Damage
+30 /
+60
+/
+90
+Max Life
+80 /
+112
+/
+168
+Defense
+6
+KB
+Resist
+20% /
+28%
+/
+36%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+Resistant
+Item
+(Quantity)
+Rate
+Heart
+100% /
+20%
+Sounds
+Hurt
+Killed
+Leech
+Statistics
+Type
+Burrowing Enemy
+Environment
+The Underworld
+Max Life
+60 /
+96
+/
+144
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+Resistant
+Item
+(Quantity)
+Rate
+Heart
+100% /
+20%
+Sounds
+Hurt
+Killed
+Leech Head
+Statistics
+Type
+Burrowing Enemy
+Environment
+The Underworld
+Damage
+26 /
+52
+/
+78
+Max Life
+60 /
+96
+/
+144
+Defense
+2
+KB
+Resist
+100%
+Leech Body
+Statistics
+Type
+Burrowing Enemy
+Environment
+The Underworld
+Damage
+22 /
+44
+/
+66
+Max Life
+60 /
+96
+/
+144
+Defense
+6
+KB
+Resist
+100%
+Leech Tail
+Statistics
+Type
+Burrowing Enemy
+Environment
+The Underworld
+Damage
+18 /
+36
+/
+54
+Max Life
+60 /
+96
+/
+144
+Defense
+10
+KB
+Resist
+100%
+
+[SECTION: Resistances]
+Wall of Flesh Eyes take 60% damage from
+Corroslime Staff
+and
+Crimslime Staff.
+
+[SECTION: Aftermath]
+The world enters
+Hardmode.
+If the
+Early Hardmode Progression Rework
+is enabled, which it is by default, everything that would occur in vanilla after smashing the first
+Demon Altar
+or
+Crimson Altar
+will instead occur immediately upon defeating the Wall of Flesh. These include:
+Cobalt
+and
+Palladium Ore
+generate in the
+underground
+and
+cavern
+layers.
+The
+Mechanical bosses
+can now spawn naturally at
+night.
+The
+Pirate Invasion
+event can randomly occur.
+An Astral Meteor crashes into the world, creating the
+Astral Infection
+biome.
+Enemies in the
+Sunken Sea
+are buffed and drop new gear.
+The Hive Mind
+will begin dropping
+Cursed Flames
+and
+The Perforators
+will begin dropping
+Ichor.
+Many pre-existing enemies will begin dropping new materials such as
+Essence of Havoc
+and
+Essence of Sunlight.
+The
+Defiled Flame Dye
+becomes available for sale from the
+Dye Trader.
+The
+Skeleton Merchant
+will begin selling the
+Marrow.
+The
+Arms Dealer
+will begin selling the
+P90
+and
+Ammo Box.
+The
+Witch Doctor
+will begin selling the
+Abyss
+and
+Astral Water Fountains.
+The
+Clothier
+will begin selling
+Golden Keys
+and drops the
+Clothier's Wrath
+on death.
+Life Fruit
+and
+Plantera's Bulbs
+start spawning in the
+Jungle.
+Prismatic Lacewings
+start spawning on the surface
+Hallow
+from dusk until midnight.
+Eidolists
+begin spawning in the third layer of
+Abyss, which drop an
+Eidolon Tablet
+that can spawn the
+Lunatic Cultist.
+Plays the "Hardmode Interlude"
+music
+when defeated for the first time (If Vanilla Calamity Mod Music is enabled).
+
+[SECTION: Tips]
+For more elaborate strategies on defeating the Wall of Flesh, including
+weapon
+and
+arena
+recommendations, see
+Guide:Wall of Flesh strategies.
+Try to keep the boss at a far enough distance to allow time to react to its laser attack, while not being far enough to trigger its enrage.
+However, if both the boss and the player are close to death, moving far enough away from the boss and causing it to dash will prevent it from firing its death lasers until it catches up, allowing the player to avoid getting fatally hit in the last few moments of the fight.
+
+[SECTION: Trivia]
+If the Vanilla Calamity Mod Music is enabled, the vanilla Boss 2 theme will be replaced with
+Fated Insurrection, which was composed by
+Heart Plus Up!.

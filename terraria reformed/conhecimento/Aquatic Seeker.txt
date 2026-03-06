@@ -1,0 +1,89 @@
+== Aquatic Seeker ==
+
+[DESCRIPTION]
+The Aquatic Seeker was a Pre-Hardmode enemy that spawned in the Sulphurous Sea biome . It flew through the air towards the player, attempting to hurt them via contact damage and inflict the Acid Venom and Bleeding debuffs on contact.
+
+[STATISTICS]
+Type: Flying Enemy – Burrowing Enemy Aquatic
+Environment: Sulphurous Sea
+Max Life: 69 / 264
+Defense: 5
+KB Resist: 100%
+Immune to: 
+Banner: Aquatic Seeker Banner
+
+[SECTION: Segments]
+Aquatic Seeker Head
+Statistics
+Type
+Flying Enemy
+–
+Burrowing Enemy
+Aquatic
+Damage
+20 /
+40
+/
+50
+/
+56
+Max Life
+69 /
+264
+Defense
+5
+KB
+Resist
+100%
+Inflicts
+debuff
+Acid Venom
+100% chance
+Debuff duration
+2 seconds
+Debuff tooltip
+Losing life
+Inflicts
+debuff
+Bleeding
+100% chance
+Debuff duration
+2 seconds
+Debuff tooltip
+Cannot regenerate life
+Aquatic Seeker Body
+Statistics
+Type
+Flying Enemy
+–
+Burrowing Enemy
+Aquatic
+Damage
+15 /
+30
+Max Life
+69 /
+264
+Defense
+10
+KB
+Resist
+100%
+Aquatic Seeker Tail
+Statistics
+Type
+Flying Enemy
+–
+Burrowing Enemy
+Aquatic
+Damage
+5 /
+10
+Max Life
+69 /
+264
+Defense
+20
+KB
+Resist
+100%

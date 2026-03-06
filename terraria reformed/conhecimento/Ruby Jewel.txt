@@ -1,0 +1,14 @@
+== Ruby Jewel ==
+
+[DESCRIPTION]
+The Ruby Jewel is a boss servant summoned by the King Slime in Revengeance Mode or during the Boss Rush at 50% health. It attempts to hover above the player and pursues them, firing red bolts at them. In Death Mode , it will fire four bolts in a spread instead of one, and it fires five in Death Master Mode.
+
+[STATISTICS]
+Type: Flying Enemy
+Damage: 0 (Contact) 44 / 48 (Ruby Bolt)
+Max Life: 240
+Defense: 10
+DR: 10%
+KB Resist: 20%
+Immune to: All debuffs except:
+

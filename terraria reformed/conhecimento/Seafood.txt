@@ -1,0 +1,33 @@
+== Seafood ==
+
+[DESCRIPTION]
+Seafood is a craftable boss - summoning item that is used to summon the Aquatic Scourge . It can only be used in the Sulphurous Sea .
+
+[STATISTICS]
+Type: Boss summon
+Use time: 10 Fast
+Tooltip: Summons the Aquatic Scourge when used in the Sulphurous Sea Enrages outside the Sulphurous Sea Not consumable 'Large bait for a large catch. Beware the monsters of the seas.'
+Rarity: 
+Sell: No value
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Sulphurous Sand
+20
+Starfish
+10
+Shark Fin
+5
+Result
+Seafood
+1
+
+[SECTION: Notes]
+Upon being summoned, the Aquatic Scourge will not be hostile until attacked.

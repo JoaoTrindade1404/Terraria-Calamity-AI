@@ -1,0 +1,31 @@
+== Aureus Spawn ==
+
+[DESCRIPTION]
+The Aureus Spawn is a Hardmode boss servant that is summoned by Astrum Aureus . Upon initially spawning, it will attempt to fly into the player, exploding on contact to deal heavy damage. When its health is at 50%, it will pause briefly, start glowing bright blue, and rapidly charge at the player, additionally exploding upon death or after some time has passed. If an Aureus Spawn collides with Astrum Aureus in this state, it will explode instantly and damage Astrum Aureus for a small percentage of its maximum health.
+
+In Death Mode , Aureus Spawn will fire Astral Crystals when not charging and will additionally explode into several Astral Lasers upon death, with the spread being less numerous if directly killed by the player.
+
+[STATISTICS]
+Type: Flying Enemy
+Damage: 60 / 120 / 180 (Contact) 120 / 240 / 360 (Explosion) 48 / 96 / 144 (Astral Laser)
+Max Life: 5000 / 7500
+Defense: 10
+KB Resist: 100%
+Inflicts debuff: Astral Infection 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Your flesh is melting off
+Immune to: 
+
+[SECTION: Notes]
+If spawned during the day, it will immediately act as if it is at 50% health and start accelerating towards the player.
+During the
+Boss Rush, it will have 3000 maximum health regardless of difficulty.
+
+[SECTION: Tips]
+If in pursuit of the player, it will die instantly if it comes into contact with tiles. Because it is affected quite heavily by momentum, the player should attempt to draw it towards tiles as much as possible before dodging, so its previous speed carries it into them and destroys it.
+A good way of doing this is to build boxes of solid blocks above the arena, and when being chased by the Aureus Spawn, double back on them below or above the boxes, this should cause them to run into the box and subsequently be destroyed.
+The
+Ornate Shield,
+Asgard's Valor, or the
+Asgardian Aegis
+can be used to dash through them, making them explode without damaging the player.

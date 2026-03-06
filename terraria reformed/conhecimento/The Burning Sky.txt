@@ -1,0 +1,34 @@
+== The Burning Sky ==
+
+[DESCRIPTION]
+The Burning Sky is a post- Moon Lord melee weapon that is dropped by Yharon, Dragon of Rebirth . When used, the player holds the weapon out similarly to a wand , and a stream of burning meteors rain down from the sky in the direction of the cursor. The meteors inflict melee damage and can travel through tiles but do not pierce enemies. The meteors inflict the Dragonfire debuff for 3 seconds on contact. The weapon itself does not deal damage.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 147 Melee
+Knockback: 2.5 (Very Weak)
+Critical chance: 4%
+Use time: 8 Very Fast
+Velocity: 42 effective
+Tooltip: Rains down a stream of draconic fire at the cursor 'Hold the blade to the sky, and witness Armageddon'
+Inflicts Debuff: Dragonfire 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Engulfed by roaring flames
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[DROP SOURCE]
+Yharon, Dragon of Rebirth → 1 (25%)
+Treasure Bag (Yharon) → 1 (33.33%)
+
+[SECTION: Notes]
+This weapon can be considered an indirect upgrade to the
+Star Wrath, with far higher DPS but somewhat reduced accuracy and no direct sword swing.
+Melee speed bonuses increase both the fire rate and projectile speed of The Burning Sky.
+
+[SECTION: Trivia]
+The Burning Sky was originally implemented based on a community suggestion made by Vladimier on the mod's Terraria Forums post.
+Despite it resembling a mage weapon, this weapon is completely melee and thus gains all melee boosts the player may have.

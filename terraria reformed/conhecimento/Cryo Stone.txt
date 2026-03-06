@@ -1,0 +1,29 @@
+== Cryo Stone ==
+
+[DESCRIPTION]
+The Cryo Stone is a Hardmode accessory that is dropped by Cryogen . When equipped, it increases the damage of player-inflicted cold-based debuffs by 1.5x and grants the player a rotating ice shield identical to the one protecting Cryogen, that damages and slows down enemies on contact. The shield deals 70 damage, increased by the player's highest damage stat.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: 50% increased Cold debuff damage Creates a rotating ice shield around you that damages and slows down enemies on contact 'One of the ancient relics'
+Inflicts Debuff: Glacial State 100% chance
+Debuff duration: 0.5 seconds (Shield)
+Debuff tooltip: Cannot move
+Inflicts Debuff: Frostbite 100% chance
+Debuff duration: 3 seconds (Shield)
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Rarity: 
+Sell: 4
+Research: 1 required
+
+[DROP SOURCE]
+Cryogen → 1 (25%)
+Treasure Bag (Cryogen) → 1 (33.33%)
+
+[SECTION: Notes]
+If the accessory is equipped in a vanity slot, the ice shield will still be summoned but will not deal any damage.
+
+[SECTION: Trivia]
+The Cryo Stone was originally intended to be a way to spawn
+Cryonic Ore
+but was ultimately instead added as an accessory.

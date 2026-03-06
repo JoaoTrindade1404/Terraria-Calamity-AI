@@ -1,0 +1,69 @@
+== Angelic Alliance ==
+
+[DESCRIPTION]
+The Angelic Alliance is a craftable post- Moon Lord developer accessory . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Call upon the force of heaven to empower your attacks and minions Courage, Enlightenment, Bliss. United in Judgement +2 max minions, 15% increased summon damage, and 8% increased damage to all other classes +2 HP/s life regen while flight time is partially or fully expended Press Angelic Alliance Blessing to grace yourself with the Divine Bless buff for 15 seconds While active, an archangel is summoned for every minion you have Archangels vaporize foes with heavenly light and each restore 2 HP upon spawning Minion attacks inflict Banishing Fire , and you gain a flat 4 HP/s regen This effect has a cooldown of 1 minute
+Grants Buff: Divine Bless
+Buff duration: 15 seconds
+Buff tooltip: Increased health regen and minions inflict Banishing Fire
+Inflicts Debuff: Banishing Fire 100% chance
+Debuff duration: 1 second (Minions) 5 seconds (Archangel Beam)
+Debuff tooltip: You shall not be forgiven for your sins
+Rarity: 
+Sell: 56
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Any Hallowed Helmet
+1
+Any Hallowed Plate Mail
+1
+Any Hallowed Greaves
+1
+Paladin's Shield
+1
+True Excalibur
+1exo
+Cross Necklace
+1
+Shadowspec Bar
+5
+Result
+Angelic Alliance
+1
+
+[SECTION: Notes]
+Because archangels spawn based on the amount of minions and not minion slots taken, using this ability with weapons that summon a large amount of minions like the
+Pole Warper
+will also summon a large number of archangels, leading to very high DPS.
+The flat +4 HP/s granted by the Divine Bless buff is done by directly healing the player for 1 HP every 0.25 seconds.
+Regardless, this healing
+will
+get disabled if the player is wearing
+Omega Blue armor, just like regular life regen.
+
+[SECTION: Trivia]
+This item, its buff icon and recipe are references to the
+Angelic Alliance
+artifact from
+Heroes of Might and Magic III.
+Its recharge animation is a reference to
+Prophet Velen's
+animation from the game
+Hearthstone.
+This accessory actually has a unique rarity but is referred to here as Hot Pink for consistency between items.
+This unique rarity alternates between light orange (
+#FFC437 ●
+), yellow (
+#FFE76B ●
+), and pale (
+#FFFEF3 ●
+).

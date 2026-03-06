@@ -1,0 +1,65 @@
+== Superradiant Slaughterer ==
+
+[DESCRIPTION]
+The Superradiant Slaughterer is a craftable post- Moon Lord ranged weapon . When held, it charges up a handheld buzzsaw which deals 200% damage on contact. As continuously held, the buzzsaw grows to a medium size after 0.5 seconds and full size after 2 seconds, as well as linearly scaling from 100% to 500% damage and 1 to 6 pierce over 2 seconds. Once released, the saw of the held size is shot out, is able to bounce off tiles, and temporarily slows down each time it strikes an enemy. Each bounce consumes one pierce and the saw lasts 10 seconds before dissipating, or returns to the player 2 seconds after hitting an enemy or tile or after all pierce has exhausted. Upon returning, the saw releases a burst of 2 homing bolts per saw hit, each dealing 50% of the saw's damage.
+
+Right clicking performs a short dash in the direction traveled with a base distance of 43 tiles and fires a large  lingering saw towards the cursor which releases bolts every 0.2 seconds and lasts for 4.5 seconds. The lingering saw deals 150% damage and its bots deal 75% damage. This ability has a 6 second cooldown; during the cooldown all shot saws emit a rainbow glow, gradually curve towards the cursor while not returning, and trail bolts while returning every 0.15 seconds which also deal 50% of the saw's damage.
+
+All saws inflict the Laceration debuff, which makes its target lose 200 health per second.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 127 Ranged
+Knockback: 1.75 (Very Weak)
+Critical chance: 25%
+Use time: 30 Very Slow
+Velocity: 24
+Tooltip: Hold ⚒ Use / Attack to rev up an elemental buzzsaw that deals close-range damage Release ⚒ Use / Attack to fire the buzzsaw which bounces off tiles, releasing homing bolts when returning depending on hits Revving up the saw increases its damage and allows it to pierce more enemies Press ⚷ Open / Activate to eject a lingering buzzsaw towards the cursor on a 6 second cooldown Double ⚷ Open / Activate to rapidly propel yourself in the direction you are moving During the cooldown, buzzsaws home to the cursor and constantly release homing bolts while returning 'No one knows how it turns blood into rainbows...'
+Inflicts Debuff: Elemental Mix 100% chance
+Debuff duration: 2.5 seconds (Held Saw) 1.5 seconds (Shot Saw) 0.75 seconds (Bolt)
+Debuff tooltip: A beautiful elemental symphony is flaying you alive
+Inflicts Debuff: Laceration 100% chance
+Debuff duration: 5 seconds (Held Saw) 3 seconds (Shot Saw)
+Debuff tooltip: You're a bloody mess
+Rarity: 
+Sell: 24
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Buzzkill
+1
+Speed Blaster
+1
+Luminite Bar
+5
+Life Alloy
+5
+Vortex Fragment
+5
+Result
+Superradiant Slaughterer
+1
+
+[SECTION: Notes]
+If all of a buzzsaw's pierce has been consumed, it will only deal 33% base damage.
+In the
+Get fixed boi
+seed, the sound made when saws hit a tile is replaced by the sound of a
+falling metal pipe.
+
+[SECTION: Trivia]
+The idle sound made while the saw is fully charged is a recording of the buzzsaws found in the
+White Palace
+in
+Hollow Knight.
+Superradiance
+is a term given to several radiation enhancement concepts in quantum physics and astrophysics.

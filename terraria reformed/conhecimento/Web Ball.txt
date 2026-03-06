@@ -1,0 +1,35 @@
+== Web Ball ==
+
+[DESCRIPTION]
+The Web Ball is a craftable consumable Pre-Hardmode spiky ball . It throws a gravity affected web-covered ball that inflicts the Webbed debuff onto enemies for half a second, slowing their movement speed.
+
+Performing a stealth strike with Web Balls causes the next ball thrown to inflict Webbed for 2 seconds instead of half.
+
+The Web Ball cannot be reforged, and therefore cannot have modifiers .
+
+[STATISTICS]
+Type: Weapon
+Damage: 12 Rogue
+Knockback: 3 (Very Weak)
+Critical chance: 4%
+Use time: 19 Average
+Velocity: 6.5
+Tooltip: Throws a web-covered ball that covers enemies in cobwebs to slow them down Stealth strikes slow enemies down longer
+Inflicts Debuff: Webbed 100% chance
+Debuff duration: 0.5 seconds 2 seconds (stealth strike)
+Debuff tooltip: You are stuck.
+Rarity: 
+Sell: 6
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+By Hand
+Ingredient(s)
+Amount
+Cobweb
+30
+Result
+Web Ball
+1

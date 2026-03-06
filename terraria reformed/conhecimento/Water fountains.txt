@@ -1,0 +1,64 @@
+== Water fountains ==
+
+[DESCRIPTION]
+Water fountains are furniture items that change the color of all nearby water. They can be activated via right-click or wiring. The Calamity Mod currently adds four different fountains to the game, all of which are purchased from the Witch Doctor for 4 .
+
+[STATISTICS]
+Type: Furniture – Mechanism
+Placeable: 
+Dimensions: 2 wide × 4 high
+Use time: 15 Average
+Map color: Varies ●
+Rarity: 
+Buy / Sell: 4 / 80
+Research: 1 required
+
+[SECTION: Types]
+Water Fountain
+Placed
+Water Color
+Map Color
+Inactive
+Active
+Abyss Water Fountain
+Deep blue as in the
+Void
+layer of the
+Abyss.
+#475D6B ●
+Astral Water Fountain
+Light purple as in
+Astral Infection.
+#3B324D ●
+Sulphuric Water Fountain
+Turquoise as in
+Sulphurous Sea.
+#8D794D ●
+Sunken Water Fountain
+Cyan as in
+Sunken Sea.
+#68C3FF ●
+
+[SECTION: Notes]
+Fountains work in priority from right to left. The furthest fountain to the right of a group of fountains will take priority over the water color of the overlapping affected areas.
+Water fountains will change the color of water when the player is within about 100 blocks of the fountain.
+Water fountains alter the color of the rain produced by the
+Eyebrella, the eye color of
+Cute Fishron
+when the bonus is active, and the player's hair color while
+Biome Hair Dye
+is used.
+The effects of fountains are purely cosmetic. They have no effect on
+fishing, etc.
+Water Fountains will
+not
+color
+Waterfall Blocks, or their respective wall.
+
+[SECTION: Gallery]
+Placed water fountains. Click the image to view a summary of each row.
+
+[SECTION: See also]
+Brimstone Lava Fountain
+Water fountains
+on the Vanilla Wiki.

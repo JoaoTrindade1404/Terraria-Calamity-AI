@@ -1,0 +1,39 @@
+== Colossal Squid ==
+
+[DESCRIPTION]
+The Colossal Squid is an enemy that spawns in the 3rd and 4th layers of the Abyss. When the player gets too close or hits it, it attempts to attack the player by ramming them and firing damaging Squid Ink Bombs , which burst into hovering Ink Clouds . It also has the ability to latch onto the player and "eat" them, inflicting the Obstructed debuff , greatly reducing visibility and inflicting rapid damage until they are released.
+
+It can be detected with the Lifeform Analyzer .
+
+[STATISTICS]
+Type: Aquatic
+Environment: Abyss
+Damage: 0 (Contact) 150 / 300 / 405 (Charging/Latching) 140 / 220 / 138 (Ink Bomb) 23 / 36 / 54 (Ink Cloud)
+Max Life: 130000 / 260000 / 292500
+Defense: 50
+KB Resist: 95% / 95.5% / 96%
+Inflicts debuff: Obstructed 100% chance
+Debuff duration: Infinite (while latched)
+Debuff tooltip: You can't see!
+Inflicts debuff: Hadopelagic Pressure 100% chance
+Debuff duration: 5 seconds (Contact)
+Debuff tooltip: Rapidly sinking to a watery grave
+Inflicts debuff: Darkness 100% chance
+Debuff duration: 5 seconds (Ink Bombs)
+Debuff tooltip: Decreased light vision
+Immune to: 
+Banner: Colossal Squid Banner
+
+[SECTION: Notes]
+While being latched by the Colossal Squid, the player's
+aggro
+stat will be reduced by 750, essentially meaning that enemies will not target the player when that is occurring.
+However, creatures in the Abyss have their own unique detection radius system which is unaffected by the player's aggro stat.
+If the Colossal Squid has latched on to the player, attempting to teleport out of the Abyss through any means will pull the Colossal Squid with them.
+The Colossal Squid will not spawn in the 4th layer of the Abyss if another Colossal Squid is already present.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Colossal Squid:
+"This species of squid has grown immensely in size and strength due to the effects Silva's essence has had on them. As they are able to consume the growths she caused directly due to being herbivores in the past, more life flows within them than nearly every other Abyss creature."

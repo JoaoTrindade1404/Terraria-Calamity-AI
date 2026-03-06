@@ -1,0 +1,27 @@
+== Volterion ==
+
+[DESCRIPTION]
+Volterion is a post- Moon Lord magic gun that is dropped by the Storm Weaver . When used, it fires an ultracharged electric filament that bursts into 5 balls of lightning upon contact with an enemy or tile, accompanied by a muzzle flash which can damage enemies. Each orb fire shots at enemies within a 50-tile radius every second before exploding after 2.5 seconds. Shots fired by the orb deal 25% damage. Both the shots and the orbs inflict the Electrified debuff .
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 890 Magic
+Knockback: 2 (Very Weak)
+Mana cost: 50
+Critical chance: 4%
+Use time: 80 Snail
+Velocity: 240 effective
+Tooltip: Discharges a high-voltage stream which bursts into 5 balls of lightning on hit Each ball lightning emits two additional lightning bolts before exploding
+Inflicts Debuff: Electrified 100% chance
+Debuff duration: 1 second (shot) 2 seconds (orb)
+Debuff tooltip: Moving hurts!
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[DROP SOURCE]
+Storm Weaver → 1 (25%)
+Treasure Bag (Storm Weaver) → 1 (33.33%)
+

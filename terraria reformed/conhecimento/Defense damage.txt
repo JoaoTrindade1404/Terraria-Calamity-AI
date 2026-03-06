@@ -1,0 +1,117 @@
+== Defense damage ==
+
+[DESCRIPTION]
+Defense damage is a mechanic that makes certain enemies ' and bosses ' attacks reduce the player's defense and damage reduction on hit. The amount of defense damage depends on the actual damage of the enemy or projectile, the mode and the stage of the game. Whenever defense damage is taken, a unique impact sound effect plays and a gray number pops up above the player, showing the amount of defense damage.
+
+[SECTION: Calculations]
+Defense
+Upon getting hit by an attack with defense damage, the player's defense stat is reduced by 33% of the damage mitigated by their defense, up to a maximum of 25% of the player's defense. If a boss is alive, defense damage can't be lower than a certain value:
+Mode
+Pre-Hardmode
+Hardmode
+Post-
+Moon Lord
+Classic
+3
+8
+16
+Revengeance
+4
+10
+20
+Death
+5
+12
+24
+Boss Rush
+25
+Defense cannot be reduced below 0 due to defense damage, and is set to 0 in case enough defense damage is received.
+Recovery
+After all invincibility frames wear off and an additional
+1
+6
+of a second (10 ticks
+[
+1
+]
+) has passed, defense damage will decrease (i.e. lost defense will start to recover). The rate is dependent on two values:
+How long the player has been recovering from defense damage (currentRecovery)
+The total amount of time the player is currently going to be recovering from defense damage for (totalRecovery)
+TotalRecovery has a base value of
+5
+6
+of a second, and is incremented by another
+5
+6
+of a second each time the player takes more defense damage while recovering. This also resets currentRecovery back to 0. Defense damage is decreased linearly based on
+c
+u
+r
+r
+e
+n
+t
+R
+e
+c
+o
+v
+e
+r
+y
+t
+o
+t
+a
+l
+R
+e
+c
+o
+v
+e
+r
+y. So if a player is one third of the way through their recovery timer, they will have recovered one third of their lost defense.
+Damage Reduction
+Defense damage also reduces damage reduction by the following amount:
+D
+a
+m
+a
+g
+e
+r
+e
+d
+u
+c
+t
+i
+o
+n
+⋅
+D
+e
+f
+e
+n
+s
+e
+d
+a
+m
+a
+g
+e
+D
+e
+f
+e
+n
+s
+e.
+
+[SECTION: Notes]
+The mode-based floor for defense damage is applied before the cap of 25% of the player's maximum defense. This means theoretically, a player can take less than that floor, if they have sufficiently low maximum defense.
+For example, if a player has less than 96 defense when fighting a post-Moon Lord boss in Death Mode, they would take less than the 24 defense damage specified in the table.
+Defense damage's inability to make defense drop below 0 is bypassed in the For the worthy and Get fixed boi seeds.

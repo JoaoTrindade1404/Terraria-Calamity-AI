@@ -1,0 +1,302 @@
+== Broken Biome Blade ==
+
+[DESCRIPTION]
+The Broken Biome Blade is a craftable Pre-Hardmode broadsword that autoswings. By default, it does not fire any projectile nor does it have any special effects. However, if the player stands still on flat ground while holding right-click for 2 seconds, they will strike the sword into the ground, attuning it to the surrounding biome, which will let them perform unique attacks.
+
+The sword has the ability to store an extra attunement in a secondary slot, which it automatically fills with the sword's previous primary attunement when it gets replaced by another one. Using the right-click function without standing still or without holding the button down will swap between the primary and secondary attunements.
+
+Its best modifier is Legendary .
+
+The Broken Biome Blade can obtain 4 different attunements, listed below:
+
+[STATISTICS]
+Type: Weapon – Crafting material
+Damage: 38 Melee
+Knockback: 5 (Average)
+Critical chance: 4%
+Use time: 30 Very Slow
+Velocity: 12
+Tooltip: Does nothing.. yet Hold down Right Click while standing still on flat ground to attune the weapon to the powers of the surrounding biome Pressing Right Click otherwise switches between the current attunement and an extra stored one Main Attunement : [None] Secondary Attunement : [None]
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[SECTION: Attunements]
+Pure Clarity
+Biting Embrace
+Arid Grandeur
+Decay's Retort
+Broken Biome Blade
+Pure Clarity
+Statistics
+Damage
+38
+Melee
+Knockback
+5
+(Average)
+Use time
+30
+Very Slow
+Velocity
+12
+Tooltip
+Fires a weak projectile that crushes enemy defenses
+Hold down
+Right Click
+while standing still on flat ground to attune the weapon to the powers of the surrounding biome
+Pressing
+Right Click
+otherwise switches between the current attunement and an extra stored one
+Main Attunement : [Pure Clarity]
+Secondary Attunement : [None]
+Inflicts
+Debuff
+Crumbling
+100% chance
+Debuff duration
+1.5 seconds (Purity Projection)
+Debuff tooltip
+Your armor is damaged
+Rarity
+Sell
+1
+Projectile created
+Purity Projection
+Pure Clarity
+is the Broken Biome Blade's default attunement which can be obtained if channeled in a biome that doesn't have any corresponding attunement, such as
+The Purity
+or in the
+Underground. When swung, it fires a medium-range Purity Projection projectile which cannot pierce through tiles nor targets. Enemies struck by the projectile are inflicted with the
+Crumbling
+debuff, reducing their damage reduction temporarily.
+Broken Biome Blade
+Biting Embrace
+Statistics
+Damage
+40
+Melee
+Knockback
+5
+(Average)
+Use time
+30
+Very Slow
+Velocity
+12
+Tooltip
+Perform a 3 strike combo with a glacial blade. The final strike freezes foes for a split second
+Hold down
+Right Click
+while standing still on flat ground to attune the weapon to the powers of the surrounding biome
+Pressing
+Right Click
+otherwise switches between the current attunement and an extra stored one
+Main Attunement : [Biting Embrace]
+Secondary Attunement : [None]
+Inflicts
+Debuff
+Glacial State
+100% chance
+Debuff duration
+0.33 seconds (Third Swing)
+Debuff tooltip
+Cannot move
+Rarity
+Sell
+1
+Projectile created
+Glacial Mist
+Biting Embrace
+is an attunement obtained by channeling the sword in the
+Snow biome. It replaces the default swing animation of the sword with a custom swing combo that can be aimed, starting with a downwards swing, followed by a bigger upwards swing, and ending with a forward thrust. The third swing deals 115% of the weapon's base damage, while also inflicting the
+Glacial State
+debuff
+for 1/3 of a second on enemy hits, freezing them in place.
+Broken Biome Blade
+Arid Grandeur
+Statistics
+Damage
+35
+Melee
+Knockback
+5
+(Average)
+Use time
+30
+Very Slow
+Velocity
+12
+Tooltip
+Hold
+Left Click
+to conjure searing blades in front of you that get larger and stronger the more you hit enemies
+The blades can also be used to bounce off tiles when in the air
+Hold down
+Right Click
+while standing still on flat ground to attune the weapon to the powers of the surrounding biome
+Pressing
+Right Click
+otherwise switches between the current attunement and an extra stored one
+Main Attunement : [Arid Grandeur]
+Secondary Attunement : [None]
+Rarity
+Sell
+1
+Arid Grandeur
+is an attunement that can obtained by channeling the sword in the
+Desert
+or in
+The Underworld. When this attunement is selected, the sword will be held out in front of the player, with 4 extra spinning blades floating around the sword itself. Hitting enemies with the blades charges them up, which increases their size, damage and hit frequency, going from 35 damage per hit to 60 damage per hit. The blade's charge decays over time when not hitting enemies.
+Alongside its damage-dealing function, this attunement doubles as a movement tool that can be used by the player to gain control over their distance to their target. When in the air, the blades will function as a pogo stick that bounce the player away from any tile they hit. Additionally, hitting an enemy while in the air will bounce the player up, and make them partly "stick" to their target, with some of the enemy's velocity being transferred over to the player.
+Broken Biome Blade
+Decay's Retort
+Statistics
+Damage
+50
+Melee
+Knockback
+5
+(Average)
+Use time
+30
+Very Slow
+Velocity
+12
+Tooltip
+Lunge forward using a ghostly rapier projection that leeches life on enemy hits
+You will bounce away from struck targets
+Hold down
+Right Click
+while standing still on flat ground to attune the weapon to the powers of the surrounding biome
+Pressing
+Right Click
+otherwise switches between the current attunement and an extra stored one
+Main Attunement : [Decay's Retort]
+Secondary Attunement : [None]
+Rarity
+Sell
+1
+Decay's Retort
+is an attunement that can obtained by channeling the sword in
+The Corruption
+or
+The Crimson. When used, the player will perform a quick lunge in the direction of their cursor, with the biome blade getting thrust forwards. Hitting enemies with the blade
+heals
+the player for 2 health and will bounce them back. It is of note that while the player can only do 1 forward lunge before having to touch the ground again, they can pogo off of enemies as many times as they want before landing.
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Any Wooden Sword
+1
+Aerialite Bar
+10
+Hellstone Bar
+10
+Dirt Block
+50
+Stone Block
+50
+Result
+Broken Biome Blade
+1
+Used in
+Result
+Ingredients
+Crafting station
+Biome Blade
+Broken Biome Blade
+Soul of Fright
+Soul of Might
+Soul of Sight
+Pixie Dust
+(2)
+Starblight Soot
+(10)
+Mythril Anvil
+or
+Orichalcum Anvil
+total: 1 row(s)
+
+[SECTION: Notes]
+Due to the way the attunement process prioritizes biomes, if a Snow or Desert biome is converted, then the Biome Blade will count it as the biome that converted it. For example, a Corruption Desert biome will be counted as the Corruption, and a Crimson Snow biome will be counted as the Crimson, with both leading to the
+Decay's Retort
+attunement.
+The order in which the biomes are checked goes as follows:
+The Desert or The Underworld,
+The Snow biome,
+The Corruption or The Crimson. If the player is in none of these biomes, they will get the
+Pure Clarity
+attunement. If the player is in multiple of these biomes, they will get the attunement corresponding to the one the furthest in this list.
+The
+Biting Embrace
+attunement's combo state will reset itself if it remains unused for longer than five sixths of a second. This makes it impossible to store the final thrust for optimal hits.
+Due to the way the
+Decay's Retort
+bounce-off mechanic works, having more velocity on impact will bounce the player further away. This should be kept in mind as the lunge effect greatly boosts the player's velocity, leading to a very strong bounce.
+The tooltip lines describing the attunements all use unique colors.
+By default, the lines are colored in a light gray color (
+#A3A3A3●
+).
+Pure Clarity
+'s tooltips use an olive-green color (
+#ABB448 ●
+).
+Biting Embrace
+'s tooltips use a pale blue color (
+#A5EBEB ●
+).
+Arid Grandeur
+'s tooltips use a fiery orange color (
+#EE9C49 ●
+).
+Decay's Retort
+'s tooltips use a fuchsia color (
+#D34093 ●
+).
+Its color can be seen as a halfway point between the purple tones of The Corruption and the red hues of The Crimson.
+The secondary attunement's tooltip's color is the halfway point between gray (
+#808080 ●
+) and the attunement's base color.
+
+[SECTION: Tips]
+Since the
+Decay's Retort
+lunge needs ground contact to reset itself, it may be ideal for the player to "pogo" on the enemy while in the air to keep themselves close to their target, as hitting an enemy with a lunge will bounce the player way further away.
+The
+Decay's Retort
+lunge also can be used as an efficient way of moving around the map or outrunning a boss as well as being a substitute for the
+Shield of Cthulhu.
+
+[SECTION: Trivia]
+Some of the attunement names are references to the popular roguelike
+Risk of Rain 2.
+The snow biome attunement
+directly shares its name with "
+Her Biting Embrace
+", an item dropped by glacial elites.
+The evil biome attunement
+'s name also partly references "
+N'kuhana's Retort
+", another item dropped by elite monsters associated with corruption and sickness. N'kuhana is a goddess of decay and death, making the connection even more apparent.
+The way the
+Decay's Retort
+attunement functions, letting the player pogo on enemies, works similarly to the nail-bouncing technique from
+Hollow Knight.
+The Broken Biome Blade cannot get the
+Broken
+modifier when crafted. If the game decides to give it that reforge, it will instantly get turned into a
+Legendary Broken Biome Blade.
+Before the
+1.5.1.001
+update, the Broken Biome Blade was known as the
+Biome Blade. This name has since been taken by its successor, the
+Biome Blade, which was itself previously named the
+True Biome Blade.
+The Broken Biome Blade's name is often shortened to "BBB" within the community.

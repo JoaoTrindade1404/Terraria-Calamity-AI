@@ -1,0 +1,355 @@
+== The Slime God ==
+
+[DESCRIPTION]
+"...Once revered... as a paragon of the balance of nature. Now... sullied by freshly absorbed muck and grime."
+
+The Slime God is a Pre-Hardmode boss that is intended to be fought after Skeletron .
+
+[STATISTICS]
+Type: Boss – Slime
+Max Life: 15,920 / 25,640 / 29,760 / 32,880 / 37,944 (Total)
+KB Resist: 100%
+Immune to: 
+
+[SECTION: Spawn]
+The Slime God does not spawn on its own and requires the player to summon it with the
+Overloaded Sludge. It can be summoned anywhere, at any time.
+
+[SECTION: Bosses]
+Crimulan Paladin
+Map icon
+Statistics
+Type
+Boss
+–
+Slime
+Damage
+0 (Contact)
+42 /
+84
+/
+126
+(Jump, Slam)
+30 /
+60
+/
+90
+(Crimulan Glob)
+36 /
+72
+/
+108
+(Split Contact)
+Max Life
+7,500 /
+12,000
+/
+14,400
+/
+15,300
+/
+18,360
+3,000
+/
+3,600
+/
+3,825
+/
+4,590
+(Split)
+Defense
+12
+10 (Split)
+KB
+Resist
+100%
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+Glob Shot
+Ebonian Paladin
+Map icon
+Statistics
+Type
+Boss
+–
+Slime
+Damage
+0 (Contact)
+40 /
+80
+/
+120
+(Jump, Slam)
+30 /
+60
+/
+90
+(Ebonian Glob)
+36 /
+72
+/
+108
+(Split Contact)
+Max Life
+8,000 /
+12,800
+/
+15,360
+/
+16,320
+/
+19,584
+3,200
+/
+3,840
+/
+4,080
+/
+4,896
+(Split)
+Defense
+10
+8 (Split)
+KB
+Resist
+100%
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+Glob Shot
+The Slime God
+Map icon
+Statistics
+Type
+Boss
+–
+Slime
+Damage
+0 (Contact)
+40 /
+80
+/
+120
+(Spinning)
+30 /
+60
+/
+90
+(Slime Glob)
+Max Life
+420 /
+840
+/
+1260
+Defense
+6
+KB
+Resist
+100%
+Inflicts
+debuff
+Slow
+100% chance
+Debuff duration
+3 seconds (Contact)
+Debuff tooltip
+Movement speed is reduced
+Drops
+Coins
+8
+Sounds
+Hurt
+Killed
+Enter Large Slime
+Exit Large Slime
+Glob Shot
+
+[SECTION: Behavior]
+The Slime God encounter is made up of three individual bosses: the Slime God itself and its two paladins. Each has its own unique behaviors and attacks. As the Slime God Core itself cannot be injured, it is only required to defeat its paladins. After the paladins are defeated, the Slime God Core will retreat, dropping its loot.
+Crimulan and Ebonian Paladins
+Will jump toward the player similarly to other slimes.
+Occasionally flies over the player and attempts to drop down directly on top of them.
+Teleports near the player when they are at least 337.5 tiles away.
+Quickly boost themselves towards the player when they are at least 150 tiles away.
+Fire
+Unstable Globs
+at the player when they are at least 10 tiles away.
+Crimulan Paladin fires two gravity-affected globs upwards and has a shooting cooldown of 7.5 /
+5
+seconds. If the Ebonian Paladin is defeated, this reduces to 5 /
+4
+seconds.
+Ebonian Paladin fires four gravity-defying globs in pairs to its sides and has a shooting cooldown of 10 /
+6.67
+seconds. If the Crimulan Paladin is defeated, this reduces to 3.75 /
+3
+seconds.
+Spawn smaller slimes as it takes damage.
+Crimulan Paladin spawns a
+Crimson Slime Spawn
+every 15% of its health lost. There is a 33.33% chance for the slime to be a
+spiked slime.
+Ebonian Paladin spawns 1-2
+Corrupt Slime Spawns
+every 20% of its health lost.
+Defeating one slime will buff the other.
+If the Crimulan Paladin is defeated, Ebonian Paladin will double its movement-based attack rates.
+If the Ebonian Paladin is defeated, Crimulan Paladin will double its defense.
+The Slime God
+Cannot be attacked. Killing its Paladins will force it to retreat, ending the fight.
+Constantly accelerates towards the player, inflicting the
+Slow
+debuff on contact.
+Every 15 seconds, it can rush at and enter one of the other Slime Gods, becoming invulnerable for 10 seconds. For the duration, the possessed god will gain certain boosts.
+All possessed slimes will temporarily gain
+Death Mode
+AI.
+Crimulan Paladin will gain 25 /
+50
+damage and 24 defense.
+Ebonian Paladin will gain 22 /
+44
+damage and 20 defense.
+Transitions into Phase 2 when one of the Crimulan and Ebonian Paladins have been defeated.
+Continues to accelerate at the player at a faster pace with a higher maximum speed.
+Will possess the remaining slime god every 5 seconds.
+Fires Unstable Globs at an increased rate.
+In
+Expert Mode
+Increases acceleration and speed to all slimes.
+The Crimulian Paladin fires 5 globs in an upwards spread.
+The Ebonian Paladin fires 8 globs in spreads of 4 to both sides.
+The Crimulan and Ebonian Paladins will split into two smaller slimes once they reach half health. They behave similarly to the non-split gods, with some minor changes.
+They are unable to teleport near the player when they are too far away.
+They quickly boost themselves towards the player when they are at least 225 tiles away, instead of 150.
+Split Crimulan Paladin will gain 44 damage and 20 defense when possessed.
+Split Crimulan Paladin fires 3 globs and has a shooting cooldown of
+15
+/
+7.5
+seconds. If the Ebonian Paladin is defeated, this reduces to
+7.5
+/
+5
+seconds.
+Split Ebonian Paladin will gain 40 damage and 16 defense when possessed.
+Split Ebonian Paladin fires two globs to both sides (4 total) and has a shooting cooldown of
+20
+/
+10
+seconds. If the Crimulan Slime God is defeated, this reduces to
+10
+/
+6.67
+seconds.
+The Slime God continuously fires
+Unstable Globs
+toward the player.
+In
+Revengeance Mode
+Increases acceleration and speed to all slimes, higher as their health decrease.
+Crimulan and Ebonian Paladins fire Unstable Globs more frequently and will always teleport ahead of their targets.
+The Slime God fires Unstable Globs at an increased rate.
+In
+Death Mode
+Increases acceleration and speed to all slimes, higher as their health decrease.
+The Slime God fires Unstable Globs at an even higher rate.
+On the
+For the worthy
+seed
+The Slime God Core is 25% faster.
+Slimes become smaller at a faster rate.
+Unstable Globs are twice as fast.
+Summons
+Enemy
+Condition
+Crimulan Paladin
+Crimson Slime Spawn
+When damaged
+Crimson Slime Spawn (spiked)
+Ebonian Paladin
+Corrupt Slime Spawn
+When damaged
+
+[SECTION: Notes]
+The Slime God component defeated last will be the one to drop the loot.
+The Crimulan and Ebonian Paladins can teleport with players if they use any recall items far from their spawn points.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating The Slime God, including
+weapon
+and
+arena
+recommendations, see
+Guide:The Slime God strategies.
+Do not run too far away, or otherwise, the Slime Gods will ram the player at very high speed, making it very difficult to dodge them. Try to keep them on the screen to avoid getting hit easily.
+It is not recommended to fight these bosses until at least Skeletron is defeated, as their high speed and damage can easily overwhelm an unprepared player.
+Should the player have the skill and patience to defeat this boss, they can obtain powerful loot that will aid them through the rest of pre-Hardmode.
+Despite being slimes, the
+Royal Gel
+has no effect on the boss as well as its minions, unlike
+King Slime
+'s minions, so the player should avoid using the accessory in this fight.
+
+[SECTION: Trivia]
+The Slime God's
+theme
+is
+Return to Slime, which was composed by the artists
+DM DOKURO
+and
+SixteenInMono.
+This theme contains motifs from
+The Perforators
+and
+The Hive Mind
+'s themes.
+Furthermore, this is the final collaboration between DM DOKURO and SixteenInMono. The first two were
+The Filthy Mind
+and
+Blood Coagulant. These themes are for The Hive Mind and The Perforators, respectively.
+In the theme, a voice shouts some unknown words.
+Unlike all the other bosses, the Slime God has 2
+masks, one for the Crimulan Paladin and another for the Ebonian Paladin. This is similar to the fact that
+The Twins
+and
+Calamitas Clone
+have multiple different
+Trophies.
+Only one of the two masks can drop at a time.
+The Slime God was one of the first bosses added to the Calamity Mod, along with the
+Desert Scourge
+and
+The Devourer of Gods.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The grimy, gelatinous God hops away, its vengeance achieved."
+Bestiary
+entries
+The Slime God (Core):
+"Despite being a Gluttonous slime, the Slime God forbids itself from growing out of control to maintain the balance of the world. It was still pursued during the Crusade, but it managed to survive through countless strategic retreats. The duty it upholds and the methods it employs are the reason the Onyx Kinsmen worship such a puny deity."
+Paladins:
+"The Slime God avoids direct combat due to its weakness, instead choosing to mold guardians to protect it. These guardians were created from countless blight slimes, their filth acting as a counterweight to the purity of their god."

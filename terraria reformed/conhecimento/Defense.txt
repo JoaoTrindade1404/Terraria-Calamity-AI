@@ -1,0 +1,255 @@
+== Defense ==
+
+[DESCRIPTION]
+Defense is a player statistic that determines how much damage can be taken per hit. The damage the player takes is reduced by half / three quarters / all of their defense value. Defense can be increased by equipping armor and accessories , or temporarily boosted by various buffs .
+
+Some forms of damage are impossible to reduce through defense. Damage from health-draining debuffs like Plague or drowning in water are not reduced by defense. Damage taken from lava, however, can be reduced through defense.
+
+[SECTION: Damage Reduction]
+Main Article:
+Damage reduction
+Damage reduction (DR) is a stat alongside defense that decreases damage that both the player and other NPCs take based on a percentage. The player can boost their damage reduction with certain
+accessories, although it scales diminishingly as more damage reduction is gained.
+
+[SECTION: Defense Boosts]
+For defense granted by armor pieces and their set bonuses, see
+here.
+Items
+Buffs and debuffs
+
+[SECTION: Armor Penetration]
+Armor penetration is a statistic that reduces the defense of the player's targets. For instance, a
+Purple Slime
+normally has 6 defense. If the player has 5 armor penetration and attacks the slime, then the slime will take damage as if it only had 1 defense instead.
+Source
+Armor penetration bonus
+Condition
+Wulfrum Blunderbuss
+3
+Always
+Badge of Bravery
+5
+Melee
+Tin armor
+5
+Set bonus
+Marnite Obliterator
+5
+Always
+Experimental Wulfrum Fusion Array
+10
+Always
+Filthy Glove
+8
+When performing a
+stealth strike
+Marnite Deconstructor
+10
+Always
+Sand Shark Tooth Necklace
+10
+Always
+Reaper Tooth Necklace
+15
+Always
+Omega Blue armor
+15
+Set bonus
+Electrician's Glove
+8
+When performing stealth strikes
+Nanotech
+15
+When performing stealth strikes
+
+[SECTION: Defense Reduction]
+Several weapons can permanently lower an
+enemy
+'s defense on hit. These defense reduction effects cannot stack with themselves or each other, unless marked with the + symbol.
+Source
+Defense Reduction
+Earth
++1
+Grand Guardian
++1
+Majestic Guard
++1
+Apoctolith
+15
+Anti-materiel Rifle
+25
+
+[SECTION: Vanilla changes]
+Items with their defense values changed:
+Item
+Vanilla
+Calamity
+Notes
+Adamantite armor
+set bonus
+0
+≤10
+While continuously dealing damage.
+Fairy Boots
+0
+6
+When
+Fairies
+are nearby.
+Magma Skull
+0
+3
+Molten Charm
+0
+3
+Molten Skull Rose
+0
+4
+Obsidian Skull
+1
+2
+Obsidian Skull Rose
+0
+3
+Shackle
+1
+3
+Squire's Great Helm
+13
+12
+Squire's Greaves
+18
+16
+Squire's Plating
+27
+23
+Valhalla Knight's Breastplate
+24
+21
+Valhalla Knight's Greaves
+24
+21
+Valhalla Knight's Helm
+20
+18
+Certain vanilla
+modifiers
+have been
+changed
+which have the following effects on defense:
+Armored now increases defense by 2 instead of 3.
+Hard now increases defense by 5 instead of 1.
+Spiked now increases defense by 2.
+The
+Tipsy
+debuff no longer decreases defense by 4.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

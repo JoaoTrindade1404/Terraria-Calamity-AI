@@ -1,0 +1,42 @@
+== Frostspark Bullet ==
+
+[DESCRIPTION]
+Frostspark Bullets were craftable Hardmode bullets . They inflicted the following debuffs :
+
+On enemies, these combined debuffs caused the target to be unable to regenerate life and lose 12 health per second for 8 seconds. Additionally, for 4 seconds, they would be completely unable to move as well as having their defense cut in half.
+
+If the target was immune to the Glacial State debuff , the bullet inflicted 20% extra damage.
+
+[STATISTICS]
+Type: Ammunition
+Damage: 8 Ranged
+Knockback: 1.25 (Extremely Weak)
+Velocity: 14
+Velocity Multiplier: 2x
+Tooltip: Has a chance to freeze enemies and explode into electricity Enemies that are immune to being frozen take more damage from these bullets
+Inflicts Debuff: Glacial State 100% chance
+Debuff duration: 4 seconds
+Debuff tooltip: Cannot move and defense is shattered
+Inflicts Debuff: On Fire! 100% chance
+Debuff duration: 8 seconds
+Debuff tooltip: Slowly losing life
+Inflicts Debuff: Frostburn 100% chance
+Debuff duration: 8 seconds
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Rarity: 
+Sell: 1 20
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Ice Machine
+Ingredient(s)
+Amount
+Musket Ball
+150
+Cryonic Bar
+1
+Result
+Frostspark Bullet
+hist
+150

@@ -1,0 +1,31 @@
+== Celestial Claymore ==
+
+[DESCRIPTION]
+The Celestial Claymore is a Hardmode broadsword that is dropped by Biome Mimics . On each swing, it will spawn 2 red, blue, or yellow cosmic stars at locations near the cursor's position. The stars hover towards the player, faster if the player is further away, and explodes aesthetically after a few seconds. Each star deals 100% of the weapon's base damage and additionally inflicts a different debuff corresponding to its color:
+
+Its best modifier is Legendary .
+
+[STATISTICS]
+Type: Weapon
+Damage: 50 Melee
+Knockback: 5.25 (Average)
+Critical chance: 4%
+Use time: 24 Slow
+Velocity: 0.1
+Tooltip: Spawns cosmic energy stars near the cursor that inflict several debuffs
+Inflicts Debuff: Hellfire 100% chance
+Debuff duration: 2 seconds (Red Cosmic Star)
+Debuff tooltip: Slowly losing life
+Inflicts Debuff: Frostbite 100% chance
+Debuff duration: 2 seconds (Blue Cosmic Star)
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Inflicts Debuff: Ichor 100% chance
+Debuff duration: 2 seconds (Yellow Cosmic Star)
+Debuff tooltip: Reduced defense
+Rarity: 
+Sell: 4
+Research: 1 required
+
+[DROP SOURCE]
+Corrupt MimicCrimson MimicHallowed MimicJungle Mimic → 1 (14.29% /25%)
+

@@ -1,0 +1,33 @@
+== Auric Repulser Panel ==
+
+[DESCRIPTION]
+Auric Repulser Panel is a craftable post- Moon Lord block . Similarly to Auric Ore , it can repel players that touch it. This repel has the same strength (40 velocity or 150 tiles/second), but it does no damage and always repels the player regardless of equipment.
+
+[STATISTICS]
+Type: Block
+Placeable: 
+Use time: 15 Average
+Tooltip: Repels players that come in contact with it
+Map color: #E1D07D ●
+Rarity: 
+Sell: No value
+Research: 100 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Activated Auric Panel
+400
+Ascendant Spirit Essence
+1
+Result
+Auric Repulser Panel
+400
+
+[SECTION: Notes]
+The
+Exo Box
+is not affected by Auric Repulser Panels.

@@ -1,0 +1,121 @@
+== The Sevens Striker ==
+
+[DESCRIPTION]
+The Sevens Striker is a craftable post- Moon Lord ranged weapon . When used with its primary fire (left-click), the slot machine on the gun spins for two seconds, rolling one of four attacks at a random chance based on the type of coin. When used with its secondary fire (right-click), a burst of 10 coins are fired inaccurately, each coin having a 20% chance to be consumed.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 777 Ranged
+Knockback: 9 (Very Strong)
+Critical chance: 4%
+Use time: 30 Very Slow
+Velocity: 24
+Tooltip: Press Left Click to consume 1 coin and play a slot machine The quality of the outcome depends on the coin used Press Right Click to rapidly fire a barrage of coins The coin barrage has an 80% chance to save ammo and will not fire platinum coins 'A gun given to a great gunslinger Forged by the arms of a man given no name' Hold Shift for more 'LET'S GO GAMBLING!'
+Inflicts Debuff: Midas 100% chance
+Debuff duration: 7 minutes (Platinum Coin)
+Debuff tooltip: Drop more money on death
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[SECTION: Attack Types]
+Primary Fire
+Type
+Chance
+Description
+Copper Coin
+Silver Coin
+Gold Coin
+Platinum Coin
+Bust
+50%
+20%
+5%
+0%
+Fires a gravity-affected
+Throwing Brick.
+Doubles
+30%
+50%
+30%
+0%
+Fires a large spread of seven gravity-affected
+oranges. Each orange bursts into orange clouds on hit or upon contact with solid tiles.
+Triples
+15%
+20%
+50%
+0%
+Fires a very large spread of seven
+bundle of grapes
+followed by a medium spread of seven
+bundle of cherries. Each bundle of grape deals 33.3% damage and pierces twice. Each bundle of cherry splits into two
+cherries
+on hit or upon contact with solid tiles.
+Jackpot
+5%
+10%
+15%
+100%
+Fires seven bursts of seven
+Platinum Coins
+in a large spread. Each platinum coin deals 50% damage and inflicts the
+Midas
+debuff.
+Secondary Fire
+Type
+Coin Damage
+Damage Multiplier
+Effective Damage
+Copper Coin
+25
+0.04x
+32
+Silver Coin
+50
+0.08x
+66
+Gold Coin
+100
+0.16x
+140
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Coin Gun
+1
+Platinum Coin
+7
+Gold Coin
+77
+Luminite Bar
+12
+Twisting Nether
+3
+Result
+The Sevens Striker
+1
+
+[SECTION: Notes]
+The type of coin chosen differs for each type of fire:
+For the primary fire, the coin prioritized is the one at the highest slot, regardless of value.
+For the secondary fire, the coin prioritized is the one with the highest value. If no Gold Coins are available, Platinum Coins are automatically consumed by breaking down into Gold Coins on use.
+Coins can only be taken from the player's inventory and not from the player's
+Piggy Bank,
+Safe,
+Defender's Forge, or
+Void Vault.
+If the player uses a custom coin type added by another mod for the weapon's primary fire, the result will always be a single Throwing Brick.
+In the
+Get fixed boi
+seed, Bust and Jackpot use different sounds
+and
+respectively.

@@ -1,0 +1,20 @@
+== Bobbit Hook ==
+
+[DESCRIPTION]
+The Bobbit Hook is a post- Moon Lord grappling hook that is dropped by Bobbit Worms . It reaches 40 tiles and up to two hooks can be launched, however only one hook can attach to a block or platform at a time. When a hook retracts upon attaching to a tile, it will cause the player to travel at extreme speeds.
+
+It has a pull-in speed of 24 and reelback velocity of 28.
+
+[STATISTICS]
+Type: Tool
+Knockback: 7 (Strong)
+Use time: 0 Insanely Fast
+Velocity: 25
+Tooltip: Retracts upon attaching to a tile with extreme speeds Reach: 40 tiles Launch Velocity: 25 Reelback Velocity: 28 Pull Velocity: 24
+Rarity: 
+Sell: 35
+Research: 1 required
+
+[DROP SOURCE]
+Bobbit Worm(Post-) → 1 (33.33%)
+

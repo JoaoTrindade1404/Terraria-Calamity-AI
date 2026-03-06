@@ -1,0 +1,33 @@
+== Stream Gouge ==
+
+[DESCRIPTION]
+The Stream Gouge is a craftable post- Moon Lord melee weapon . When used, the spear spins around the player but does not deal damage while spinning. After spinning for a moment, it spawns a portal in the direction of the cursor which then causes the spear to repeatedly stab through the portal and deal damage on contact. It will always stab in the direction of where the portal spawns regardless of cursor position. While stabbing through the portal, two additional portals spawn near the cursor that each rapidly stab out a copy of the spear in random directions. Hitting enemies with the spear copies cause a tear of nebula cloud-like particles to form which are purely cosmetic.
+
+Its best modifier is Godly or Demonic . Both modifiers increase the average damage output by the same amount. However, Ruthless might be preferred if the player already has very high critical strike chance.
+
+[STATISTICS]
+Type: Weapon
+Damage: 470 Melee
+Knockback: 9.75 (Extremely Strong)
+Critical chance: 4%
+Use time: 19 Average
+Velocity: 15
+Tooltip: Summons a portal that the spear crosses through Shortly after going through the portal, portals appear near the mouse that release copies of the spear's cutting edge Enemies hit by the copies create lacerations in space, revealing a cosmic background
+Inflicts Debuff: God Slayer Inferno 100% chance
+Debuff duration: 5 seconds
+Debuff tooltip: Your flesh is burning off
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Cosmilite Bar
+12
+Result
+Stream Gouge
+1

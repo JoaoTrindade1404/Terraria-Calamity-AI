@@ -1,0 +1,52 @@
+== Aquatic Heart ==
+
+[DESCRIPTION]
+The Aquatic Heart is a Pre-Hardmode accessory dropped by ??? . Equipping it transforms the user into a water elemental and causes them to emit light. After Skeletron is defeated, they gain a wide variety of bonuses including:
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Transforms the holder into a light-emitting water elemental Wow, you can swim now! Being underwater increases max speed and acceleration by 15% Greatly reduces breath loss and reduces the darkness intensity in the abyss Attackers are inflicted with Glacial State Gain a fragile ice barrier that grants 20% damage reduction for one hit The ice shield regenerates after 30 seconds
+Grants Buff: Water Elemental
+Buff tooltip: You are a water elemental now
+Grants Buff: Ocean's Blessing
+Buff duration: Infinite (in water) 6 seconds (out of water)
+Buff tooltip: 15% increased max speed and acceleration
+Grants Buff: Ice Shield
+Buff duration: Infinite (when not broken)
+Buff tooltip: Absorbs 20% damage from the next hit you take, then shatters
+Inflicts Debuff: Glacial State 100% chance
+Debuff duration: 0.17-2 seconds
+Debuff tooltip: Cannot move
+Rarity: 
+Sell: 2
+Research: 1 required
+
+[DROP SOURCE]
+??? → 1 (25%)
+
+[SECTION: Notes]
+Before defeating Skeletron, all lines in the tooltip except for the first are replaced with:
+The pearl's magic is suppressed by an ancient curse
+It can be considered an upgraded version of
+Neptune's Shell.
+Changing the accessory to "Hidden" will make the player look normal; however, the Ice Shield will still be visible.
+A male character will always appear and sound like a female character while this accessory is visible. Despite this, NPC messages and death messages are not affected.
+The accessory's freezing function does not work while a boss is alive.
+The freeze distance (in pixels) is calculated by taking a random number between
+200 + (damage taken / 2)
+and
+300 + (damage taken * 2).
+This distance gets softcapped over 500 to be only 75% as effective, over 700 to be only 50% as effective, and over 900 to be only 25% as effective.
+The duration that Glacial State is inflicted for (in frames) is calculated by taking a random number between
+10 + (damage taken / 4)
+and
+20 + (damage taken / 3). This duration is capped at 120 frames, or 2 seconds.
+The character emits pale blue light while the Ice Shield is active, and orange light when it is recharging.
+The damage reduction provided by the Ice Shield is
+separate
+from normal DR and is therefore calculated differently from Calamity's
+DR scaling system.
+
+[SECTION: Trivia]
+This was formerly two items known as Siren's Hearts, which could be either blue or green.
+Only the green heart was considered to be gamagamer's Developer item, as they insisted on adding the green variants for this item as well as the Siren itself.

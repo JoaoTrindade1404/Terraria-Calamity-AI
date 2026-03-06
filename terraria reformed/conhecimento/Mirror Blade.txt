@@ -1,0 +1,32 @@
+== Mirror Blade ==
+
+[DESCRIPTION]
+The Mirror Blade is a post- Moon Lord broadsword that autoswings and is dropped by the Ceaseless Void . When used with its primary function (left-click), it releases a large swing that inflicts the Nightwither debuff and releases smaller slashes that deal half damage. Upon contact with enemies or projectiles, it will spawn up to 10 mirror shards that surround the player, with remaining ones being fired off and homing in onto nearby enemies. When used with its secondary function (right-click), it forms a shield out of all shards surrounding the player, which shatters on hit, firing all shards out that now deal 2x damage and reducing the projectiles damage by 10% for each shard present, negating damage with all 10 present and the shards now dealing 3x damage.
+
+Its best modifier is Light . It will lose any damage boosts gained from modifiers when an enemy's contact damage is added to the weapon's damage.
+
+[STATISTICS]
+Type: Weapon
+Damage: 600 True melee
+Knockback: 7 (Strong)
+Critical chance: 4%
+Use time: 40 Extremely Slow
+Velocity: 9
+Tooltip: Striking an enemy or a hostile projectile summons up to 10 orbiting mirror shards Any shards above 10 instead seek out enemies Holding ⚷ Open / Activate coalesces the orbiting mirror shards into a shield Hold Shift for more Each shard reduces the damage of a projectile that hit the shield by 10% The shield shatters after one projectile, launching the shards at enemies with increased damage With all 10 shards, you gain a brief period of invulnerability when shattering the shield 'A blade taken from your own reflection within the Ceaseless Void'
+Inflicts Debuff: Nightwither 100% chance
+Debuff duration: 5 seconds
+Debuff tooltip: Incinerated by lunar rays
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[DROP SOURCE]
+Ceaseless Void → 1 (25%)
+Treasure Bag (Ceaseless Void) → 1 (33.33%)
+
+[SECTION: Notes]
+Though it initially deals noticeably less DPS than most other weapons of its tier, striking an enemy with very high contact damage (such as
+The Devourer of Gods
+or
+Polterghast
+) will significantly increase its damage output.

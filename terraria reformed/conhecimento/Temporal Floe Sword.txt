@@ -1,0 +1,60 @@
+== Temporal Floe Sword ==
+
+[DESCRIPTION]
+The Temporal Floe Sword was a craftable Hardmode broadsword that autoswung. When used, it fired an ice beam that dealt 65% of the blade's damage. Upon contact with an enemy or tile, the beam split into two more beams that dealt 32.5% of the sword's damage. The direction that the beams split into was based on the in-game time and an analog clock, with each minute changing the angle of the first beam by 6 degrees, and each hour changing the angle of the second beam by 15 degrees, clockwise starting at 12:00 PM.
+
+Its best modifier was Legendary .
+
+[STATISTICS]
+Type: Weapon – Crafting material
+Damage: 95 Melee
+Knockback: 6 (Average)
+Critical chance: 4%
+Use time: 15 Average
+Velocity: 16
+Tooltip: The iceman cometh... Fires a frozen sword beam that splits into two more beams The direction of the beams depends on in game time
+Inflicts Debuff: Glacial State 100% chance
+Debuff duration: 1 second (Contact) 0.5 seconds (Beams)
+Debuff tooltip: Cannot move and defense is shattered
+Inflicts Debuff: Frostburn 100% chance
+Debuff duration: 5 seconds (Contact) 3 seconds (Main Beam) 2 seconds (Split Beam)
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Rarity: 
+Sell: 16
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Ice Machine
+Ingredient(s)
+Amount
+Cryonic Bar
+15
+Sea Prism
+15
+Ectoplasm
+5
+Result
+Temporal Floe Sword
+hist
+1
+Used in
+Result
+Ingredients
+Crafting station
+Terratomere
+hist
+Floodtide
+Hellkite
+Temporal Floe Sword
+Terra Blade
+or
+Terra Edge
+Uelibloom Bar
+(5)
+Ancient Manipulator
+total: 1 row(s)
+
+[SECTION: Trivia]
+The tooltip was likely a reference to
+The Iceman Cometh, a play that premiered in October 1946.

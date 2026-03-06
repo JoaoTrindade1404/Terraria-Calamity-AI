@@ -1,0 +1,21 @@
+== Arc Flash Ring ==
+
+[DESCRIPTION]
+The Arc Flash Ring is an Expert Mode post- Moon Lord accessory obtained from the Treasure Bag dropped by Storm Weaver . While equipped, it grants the player's attacks a 5% chance to fire down an arc flash that deals 3x the weapon's base damage and inflicts the Electrified debuff for 3 seconds.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Attacks have a 5% chance to call down a lightning bolt for 3x damage The chance is reduced for each enemy an attack hits The bolt's damage is based on non-crit damage, but can itself crit Bolts are transparent and silent if visibility is disabled
+Inflicts Debuff: Electrified 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Moving hurts!
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[DROP SOURCE]
+Treasure Bag (Storm Weaver) → 1 (100%)
+
+[SECTION: Notes]
+Arc flash damage is unaffected by critical strikes and
+adrenaline.

@@ -1,0 +1,33 @@
+== Wulfrum Rover ==
+
+[DESCRIPTION]
+The Wulfrum Rover is a Pre-Hardmode enemy that spawns on the surface during the day . It is initially stationary, but when it detects a player, it attacks by sliding towards them in order to deal contact damage. It is incapable of moving up non-slope blocks.
+
+It can be supercharged by the Wulfrum Amplifier enemy, causing its lights to turn from green to blue and giving it a temporary energy shield which increases its defense.
+
+[STATISTICS]
+Type: Enemy
+Environment: Surface – Day
+Damage: 10 / 20 / 27
+Max Life: 40 / 80 / 120
+Defense: 4 13 (supercharged)
+KB Resist: 85%
+Immune to: 
+Banner: Wulfrum Rover Banner
+
+[SECTION: Notes]
+In the
+Get fixed boi
+seed; the following changes are applied:
+It becomes immune to knockback.
+Gains a 200% size modifier.
+Constantly drops proximity mines which explode if the player walks on them.
+In Legendary Mode, it gains more defense both normally and while supercharged, and will drop mines even faster.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Wulfrum Rover:
+"The most simple of the Wulfrum Machines, and the honorary mascot of those who rebelled against Yharim. Its small stature and eager movements may remind some of a dog, but don't be deceived; in the chaos of battle, a Rover is still dangerous."
+The name of the enemy, as well as the accessory it drops, are partially in reference to a former mod developer and wiki editor
+RoverdriveX.

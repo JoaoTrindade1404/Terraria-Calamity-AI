@@ -1,0 +1,32 @@
+== Wulfrum Acrobatics Pack ==
+
+[DESCRIPTION]
+The Wulfrum Acrobatics Pack is a craftable Pre-Hardmode accessory . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Provides a wulfrum slingshot grappling hook This slingshot's stats scale with your equipped hook If the hook has special effects, the slingshot also benefits from them The slingshot allows for advanced rope-swinging physics Hold ▲ Up or ▼ Down to retract or extend the slingshot's rope Automatically grapples nearby walls if a lethal fall is detected This safety feature won't activate if ▼ Down is held 8% increased movement speed
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Wulfrum Metal Scrap
+5
+Energy Core
+1
+Chain
+2
+Result
+Wulfrum Acrobatics Pack
+1
+
+[SECTION: Notes]
+The accessory's effects will still work even if the player currently has no hook equipped or in their inventory.

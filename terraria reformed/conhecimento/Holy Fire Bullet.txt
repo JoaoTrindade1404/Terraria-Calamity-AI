@@ -1,0 +1,34 @@
+== Holy Fire Bullet ==
+
+[DESCRIPTION]
+Holy Fire Bullets are craftable post- Moon Lord bullets . They deal up to 15% increased damage based on how close it is to the player, as well as explode upon collision with any enemy or tile, creating explosions which deal 33% of the bullet's damage and inflicting the Holy Flames debuff . Explosions shrink the longer the bullet has remained in the air, reducing down to half size after 0.27 seconds, and cannot hit enemies the bullet has hit.
+
+[STATISTICS]
+Type: Ammunition
+Damage: 19 Ranged
+Knockback: 2 (Very Weak)
+Velocity: 1
+Velocity Multiplier: 5x
+Tooltip: Profaned bullets that deal 1.15x damage and explode on impact The explosion is larger and the bullet deals increased damage if impact occurs immediately after firing The extra damage bonus caps at 1.15x
+Inflicts Debuff: Holy Flames 100% chance
+Debuff duration: 5 seconds
+Debuff tooltip: Dissolving from holy light
+Rarity: 
+Sell: 24
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Exploding Bullet
+333
+Unholy Essence
+1
+Result
+Holy Fire Bullet
+333

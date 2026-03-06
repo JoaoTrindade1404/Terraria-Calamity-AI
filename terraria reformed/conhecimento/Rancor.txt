@@ -1,0 +1,72 @@
+== Rancor ==
+
+[DESCRIPTION]
+The Rancor is a post- Moon Lord spell tome , and the exhumed form of the Burning Sea . When used, it creates a magic circle a set distance away from the player. After 3 seconds, the magic circle fires a large laser beam that pierces infinitely. Upon contact with solid tiles, the laser spawns dust, fog, and lava puddles at the impact location. Additionally, damaging skeletal arms emerge out which deal 66.67% of the laser's damage, along with large cinders which fly out and deal 33.33% of the laser's damage. Enemies struck by the laser beam are inflicted by the Rancor Burn debuff, which cause any organic enemies to disintegrate into ashes on death.
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 290 Magic
+Knockback: 5 (Average)
+Mana cost: 25
+Critical chance: 4%
+Use time: 25 Slow
+Velocity: 9
+Tooltip: Casts a magic circle that charges energy and eventually releases a powerful laser burst of controlled maleficent magic The laser causes arms and searing lava to appear on surfaces it touches
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Exhume
+Ingredient(s)
+Amount
+Burning Sea
+1
+Result
+Rancor
+1
+Used in
+Result
+Ingredients
+Crafting station
+Burning Sea
+Rancor
+Shimmer Transmutation
+total: 1 row(s)
+
+[SECTION: Notes]
+XM-05 Thanatos
+takes 50% damage from the Rancor's laser beam.
+"Organic" enemies are any enemy that meets the following requirements;
+Any enemies that do not use NPCHit2, NPCHit4, NPCHit5, NPCHit11, NPCHit30, NPCHit34, NPCHit36, NPCHit41, NPCHit42, NPCHit49, NPCHit52, NPCHit53, or NPCHit54 hit sounds.
+Any enemies that do not use custom hit sounds except
+Providence
+or
+Scorn Eaters.
+Rimehounds
+are also considered organic, even though they lack a specific exclusion, due to having a normal hit sound that gets overloaded by its custom hit sound.
+
+[SECTION: Trivia]
+The word "rancor" means bitterness or ruthlessness.
+The weapon's main laser projectile is called "The Angy Beam".
+The weapon's fog projectile is named "The Fog Is Coming".
+The magic circle that the weapon summons is based on the Human Transmutation Circle from
+Fullmetal Alchemist.
+The fact that the weapon is the exhumed form of the
+Burning Sea
+is meant to refer to how
+Calamitas
+evaporated a sea in the mod's
+lore.
+While the Rancor is in the player's inventory, holding
+⇧ Shift
+on its inventory icon reveals additional
+lore
+in its flavor text written by Calamitas herself:
+'Yharim told me it was Otonilou who unleashed the Brimstone Elemental unto Azafure.
+I believed him at the time, being a child looking for someone to blame for all her woes.
+So I unleashed upon them all the fury and scorn I thought they deserved, and only once it was too late did I see through his lies.'

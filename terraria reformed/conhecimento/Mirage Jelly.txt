@@ -1,0 +1,26 @@
+== Mirage Jelly ==
+
+[DESCRIPTION]
+The Mirage Jelly is an enemy that spawns in the third layer of the Abyss . It slowly swims upward, ignoring all tiles in its way, and will occasionally teleport somewhere else on the screen upon taking damage. It never moves to directly attack the player, serving more as a living hazard than an enemy.
+
+[STATISTICS]
+Type: Flying Enemy – Aquatic
+Environment: Abyss
+Damage: 0 (Contact) 100 / 200 / 270 (Tentacle)
+Max Life: 6000 / 12000 / 13500
+Defense: 30
+KB Resist: 100%
+Inflicts debuff: Electrified 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Moving hurts!
+Inflicts debuff: Acid Venom 100% chance
+Debuff duration: 4 seconds
+Debuff tooltip: Losing life
+Immune to: 
+Banner: Mirage Jelly Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Mirage Jelly:
+"Using the light refracted from lumenyl crystals and water warmed by the scorching heat of scoria, these jellyfish can create afterimages of themselves to confuse predators, or catch prey of their own."

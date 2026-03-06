@@ -1,0 +1,117 @@
+== Pierce resistance ==
+
+[DESCRIPTION]
+Pierce resistance is a mechanic that makes certain bosses and boss servants resistant to piercing projectiles. This system is primarily used by bosses with multiple segments, but is also present on some bosses with large hitboxes that may cause projectiles to hit multiple times. The final damage of piercing projectiles is reduced by 12% for each time the projectile has already pierced, up to a maximum of 80% reduced damage.
+
+[SECTION: Items exempt from pierce resistance]
+All projectiles which use flail AI or yoyo AI are exempt from pierce resist. The following projectiles are also manually given exemptions from pierce resist:
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

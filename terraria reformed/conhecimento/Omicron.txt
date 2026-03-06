@@ -1,0 +1,47 @@
+== Omicron ==
+
+[DESCRIPTION]
+The Omicron is a craftable post- Moon Lord magic gun that is the final upgrade to the Wingman and Genesis . When used with its primary fire (left-click), it fires an array of 10 lasers that pierce once and decrease in their spread on following shots before resetting back to original spread after every 5 shots. In addition, two Wingmen are summoned to the sides of the player perpendicular to the direction of the cursor, that each switch sides and fire 3 lasers towards the cursor that also pierce once. Both the cannon and the Wingmen stop attacking as soon as the player stops holding left click or runs out of mana.
+
+When used with its secondary fire (right-click) while the weapon is in use consumes 130 mana and causes the weapon to instead fire a powerful beam, which deals 3200% damage and resets the laser spread for the following set of shots. Hitting an enemy from over 15-tiles away causes the beam to split into a Y-shape. Enemies that are hit in closer range will not split the beam but take 16000% damage instead of 3200% and causes the player to recoil in the opposite direction the weapon is fired towards. Then, after 0.83 seconds, each Wingman consumes 16 mana and fires 2 high-deceleration grenades towards the cursor which explode on collision with enemies or after 1.6 seconds, dealing 1400% damage to all enemies in a 11.25-tile radius. All attacks are capable of passing through tiles.
+
+Its best modifier is Mythical . However, the weapon's use time will not be affected.
+
+[STATISTICS]
+Type: Weapon
+Damage: 80 Magic
+Knockback: 1.5 (Extremely Weak)
+Mana cost: 10
+Critical chance: 4%
+Use time: 4 Insanely Fast
+Velocity: 6
+Tooltip: Fires a continuous array of lasers and spawns two Wingmen which orbit you and fire lasers at your cursor Press Right Click when firing to shoot an Omicron Beam that splits upon hitting an enemy After firing an Omicron Beam your Wingmen will launch a pair of grenades Hitting an enemy with an Omicron Beam right as it is fired will increase the damage done substantially and stop it from splitting
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Genesis
+1
+Wingman
+1
+Cosmilite Bar
+10
+Galactica Singularity
+5
+Result
+Omicron
+1
+
+[SECTION: Notes]
+Each Wingman consumes mana independently of the other. If the player has sufficient mana to fire from one Wingman but not both, the white-tailed Wingman takes priority in firing.
+XM-05 Thanatos
+takes 60% damage from Omicron's beam.
+
+[SECTION: Trivia]
+It was originally implemented based on a community suggestion made by Gouvod on the mod's Terraria Forums post.

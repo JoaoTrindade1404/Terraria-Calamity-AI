@@ -1,0 +1,42 @@
+== Dynamic Pursuer ==
+
+[DESCRIPTION]
+The Dynamic Pursuer is a craftable post- Moon Lord non-consumable rogue boomerang which is an upgrade to the P-LSR: Aerial Tracker . When used, it throws a high-velocity boomerang which returns on hit or after 0.75 seconds. It initially moves slowly upon returning, but gradually accelerate until it reaches the player. While returning to the player, the boomerang fires blue-pink electric bolts at its closest enemy in a 30-tile radius, increasing in firing rate the faster the boomerang is moving. The electric bolt moves through solid tiles, pierces once, has a small area of effect, and deal 25% of the weapon's damage.
+
+Performing a stealth strike with the Dynamic Pursuer will cause the next boomerang thrown to ricochet towards the closest enemy within a 62.5-tile radius. During the ricochet, it fires electric bolts at its closest enemy. It is able to hit up to four times before returning to the player, spawning a massive plasma explosion on the fourth hit. Additionally, the boomerang also fires two lasers in random directions alongside the electric bolts when returning back to the player. The laser moves through solid tiles, cannot pierce, has a small area of effect, and deal 4.5% of the weapon's damage. Electric bolts deal 3.75% of the weapon's damage. The boomerang and explosion each deal 30% of the weapon's damage.
+
+Its best modifier is Flawless .
+
+[STATISTICS]
+Type: Weapon
+Damage: 2850 Rogue
+Knockback: 3 (Very Weak)
+Critical chance: 4%
+Use time: 40 Extremely Slow
+Velocity: 17
+Tooltip: Throws a calculation-processing disk that fires electricity at enemies Stealth strikes allows the disk to ricochet to other targets, fire lasers, and unleash an explosion If the disk cannot find a new target to ricochet to, it will pursue the original target instead
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Dimension-Tearing Disk
+1
+P-LSR: Aerial Tracker
+1
+Auric Bar
+5
+Result
+Dynamic Pursuer
+1
+
+[SECTION: Notes]
+The Dynamic Pursuer only deals 40% damage to
+XM-05 Thanatos
+and 70% damage to
+XF-09 Ares, and explosion only deals 80% damage to XM-05 Thanatos.

@@ -1,0 +1,49 @@
+== Hair Dyes ==
+
+[DESCRIPTION]
+Hair Dyes are consumable items sold by the Stylist NPC . When used, they replace a player's hair color with a dynamic effect. The Calamity Mod currently adds four types of Hair Dyes to the game, all of which can be removed with the Hair Dye Remover .
+
+[STATISTICS]
+Type: Consumable
+Use time: 17 Average
+Rarity: 
+Research: 1 required
+
+[SECTION: Types]
+See
+here
+for Hair Dye availability conditions.
+Item
+Price
+Sell
+Effect
+Adrenaline Hair Dye
+5
+1
+Hair color changes depending on the player's current
+Adrenaline Meter.
+While the meter is empty, hair is normal, and fades slowly to green as the Adrenaline Meter is built up.
+Rage Hair Dye
+5
+1
+Hair color changes depending on the player's current
+Rage Meter.
+While the meter is empty, hair is normal, and fades slowly to orange as the Rage Meter is built up.
+Stealth Hair Dye
+5
+1
+Hair color changes depending on the player's current
+rogue stealth.
+While the meter is empty, hair is normal, and fades slowly to purple as stealth is built up.
+Wing Time Hair Dye
+5
+1
+Hair color changes depending on the player's remaining flight time.
+While the player has full flight time, hair is blue, and shifts to normal after flight time is exhausted.
+
+[SECTION: Notes]
+The Stealth Hair Dye's effect will only show if stealth invisibility is toggled off in the
+configuration options.
+
+[SECTION: Tips]
+All hair dyes can be used as a secondary way to keep track of meters and the remaining duration of flight time.

@@ -1,0 +1,195 @@
+== Astrum Aureus ==
+
+[DESCRIPTION]
+"With this experiment concluded, he will certainly be examining you next. Watch yourself."
+
+Astrum Aureus is a Hardmode boss fought in the Astral Infection biome . Defeating it grants access to new Astral-themed gear from various sources.
+
+Defeating Astrum Aureus is also a repeatable method to cause Astral Infection meteors to fall in the world, but only under the right conditions or if an Astral Infection meteor is not already present in the world.
+
+[STATISTICS]
+Type: Boss
+Environment: Astral Infection
+Damage: 0 (Contact) 80 / 160 / 240 (Jump) 50 / 100 / 150 (Astral Laser) 60 / 120 / 180 (Astral Crystal)
+Max Life: 75,000 / 120,000 / 192,000 / 153,000 / 244,800
+Defense: 40
+DR: 10%
+KB Resist: 100%
+Inflicts debuff: Astral Infection 100% chance
+Debuff duration: 1 second (Astral Laser) 2 seconds (Astral Crystal) 5 seconds (Contact)
+Debuff tooltip: Your flesh is melting off
+Immune to: 
+
+[SECTION: Spawn]
+Astrum Aureus does not spawn on its own and must be summoned using the
+Astral Chunk
+in the Astral Infection
+biome.
+
+[SECTION: Behavior]
+When first summoned, Astrum Aureus will be in its recharging phase, indicated by the lack of astral flames. While recharging, Astrum Aureus deals no contact damage and has halved defense and damage reduction. After several seconds, its flames will ignite and it will begin to attack the player, cycling through a specific attack pattern before re-entering its recharging phase and repeating the attack cycle. The time it spends in its recharging phase decreases as its health decreases. It will stay in its idle and walking phases for a shorter time if it gets hits or the player is too close to it. All of its attacks inflict the
+Astral Infection
+debuff.
+Attacks
+Crawls towards the player and fires spreads of lasers at them, alternating between normal and offset spreads. Astrum Aureus will fire 8 laser blasts before transitioning to its next attack.
+During this attack, Astrum Aureus can move through tiles.
+The number of lasers fired per blast increases as its health decreases.
+Makes a far and tall jump towards the player. If the player moves under it, it slams down, changing its horizontal speed to try to land on them. When Astrum Aureus lands, it fires a
+laser spread
+at the player. Astrum Aureus performs this attack 3 times before returning to its recharging phase and repeating this attack cycle.
+When at 75% health, Astrum Aureus will alternate between firing spreads of lasers or 2
+Astral Flame Crystals
+with each jump. These flame crystals home in on the player after 2 seconds and after 3 more seconds pass or they get close to the player, they will lose their homing ability and gradually accelerate, eventually flying off screen.
+When at 50% health, before returning to its recharging phase, Astrum Aureus will instead stand still and fire 2 consecutive
+Astral Flame Crystals
+upwards, then teleport close to the player.
+Astrum Aureus is in its recharging phase when it teleports, preventing it from hitting the player when it does so.
+When at 50% health, it cycles through all attacks 50% faster.
+In
+Expert Mode
+Stays in its idle and walking phases for an even shorter time when getting hit or the player is too close to it.
+Gains the ability to jump through tiles.
+Gains movement and jump speed as its health decreases.
+Time spent in its recharging phase is decreased.
+When at 80% health, it will start firing sets of 4 astral flame crystals, which increases as its health decreases.
+Summons 2
+Aureus Spawns
+each time it teleports. Aureus Spawn chase players and attempt to explode on top of them, glowing and chasing faster if it is at 50% health. If an Aureus Spawn is at 50% health and collides with Astrum Aureus, it will explode to damage Astrum Aureus for a small percentage of its maximum health.
+In
+Revengeance Mode
+Movement speed is increased, increasing even more as its health decreases.
+Gains jump height the further up the player is from it.
+Time spent in its recharging phase decreases even further as its health decreases.
+Fires many more astral flame crystals.
+When at 80% health, it will start summoning Aureus Spawns.
+When at 30% health, the number of stomps and lasers are increased, and its fall speed changes with each jump.
+In
+Death Mode
+Now damages itself for 1% of its health to summon Aureus Spawns, up to a minimum of 1 remaining health.
+Increased velocity and spread of astral flame crystals.
+Aureus Spawns charge at the player for 10 seconds instead of 5 before exploding.
+Aureus Spawns can fire homing astral flame crystals every 3 seconds while not charging.
+Aureus Spawns can now move away from other Aureus Spawns.
+In
+Master Mode
+Stays in its idle and walking phases for an even shorter time when getting hit or the player is too close to it.
+On the
+For the worthy
+seed
+Is 20% smaller.
+Walks and falls 15% faster.
+Astral Flame Crystals are twice as fast.
+Summons
+Image
+Name
+Condition
+Aureus Spawn
+In
+Expert Mode
+or in the
+Boss Rush
+
+[SECTION: Resistances]
+Astrum Aureus takes reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+Astrum Aureus also takes 75% damage from
+The Ballista
+'s greatarrows and
+true melee
+weapons.
+
+[SECTION: Aftermath]
+Another
+Astral Meteor
+will spawn in the world (under the right
+conditions
+).
+The
+Astral Chest
+will be unlockable in the
+Dungeon.
+Several Astral Infection enemies will become stronger and drop unique items:
+The
+Mantis
+will now drop the
+Astral Scythe.
+The
+Atlas
+will now drop the
+Titan Arm.
+The
+Nova
+will begin to drop the
+Stellar Cannon.
+The
+Aries
+will begin to drop the
+Stellar Knife.
+The
+Astralachnea
+will begin to drop the
+Astralachnea Staff.
+The
+Astral Slime
+will begin to drop the
+Abandoned Slime Staff.
+The
+Astraglomerate
+will begin to drop the
+Hive Pod.
+The
+Hadarian
+will begin to drop
+Hadarian Wings.
+The
+Stellar Culex
+will begin to drop the
+Starbuster Core.
+
+[SECTION: Notes]
+Be careful straying too far from it (such as flying to high altitudes), as Astrum Aureus will despawn if it cannot teleport to the player.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Astrum Aureus, including
+weapon
+and
+arena
+recommendations, as well as a more in-depth breakdown of the fight, see
+Guide:Astrum Aureus strategies.
+General
+Moving in a semi-circle around Astrum Aureus while it fires lasers can help the player successfully avoid them.
+The astral flame crystals gain increased velocity and homing capabilities the closer they are to the player, making it essential that the player keeps their distance from them until they launch away.
+In Revengeance Mode, avoid damaging the Aureus Spawns. They are initially harmless and will only attempt to harm the player if they take enough damage.
+Astrum Aureus can be fought after defeating one mechanical boss, although it is not recommended to fight until the player has decent post-Plantera gear as its fast speed, jump height, and barrage of attacks can easily overwhelm a player with early Hardmode gear.
+Should the player have the skill and patience to defeat it, they can obtain many powerful items from the boss.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for  Astrum Aureus:
+"Once meant for returning equipment from and surveying sites of prior battles, this creation of Draedon's was overtaken by the Astral Infection. Unfortunately, its defeat has released what power it possessed, granting it instead to the star's other warriors."
+Astrum Aureus's
+theme
+is
+Interstellar Stomper, which was composed by the artist
+DM DOKURO.
+Astrum Aureus replaces a removed boss, the
+Astrageldon Slime, which was a boss that fought much like the
+King Slime
+but was twice as big and emitted lasers in bursts at the player.
+Prior to Interstellar Stomper's implementation, Astrum Aureus's theme was
+Cosmic Disgust, which was originally intended for the Astrageldon Slime. This is why the theme's introduction contains a motif from
+The Slime God
+'s theme.
+Astrum Aureus's name roughly translates to "golden star" in Latin, although its name is actually a reference to an infectious bacteria named
+Staphylococcus aureus.
+Astrum Aureus can be summoned as soon as Hardmode begins, as its summoning item only requires Fallen Stars and
+Starblight Soot.
+Astrum Aureus's design was inspired by
+Security Robot B.O.X.
+from
+Metroid Fusion, as both their appearance and movements are similar, and are also both cyborgs that have been infected by a space infection.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "Aureus has neutralized all threats. Resume prior reconnaissance."

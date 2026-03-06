@@ -1,0 +1,45 @@
+== Tainted Cloudberry ==
+
+[DESCRIPTION]
+The Tainted Cloudberry is a craftable post- Moon Lord permanent power-up item that increases the player's maximum life, as an extension to Life Fruits . There are 3 other items that function identically to this: the Sanguine Tangerine , the Miracle Fruit , and the Sacred Strawberry . It is the third of these to be obtainable following boss progression. It can only be used once, and after that the player must use one of the remaining fruit to increase their maximum life. With all of these, the player's maximum life is capped at 600.
+
+[STATISTICS]
+Type: Permanent power-up
+Use time: 30 Very Slow
+Tooltip: Permanently increases maximum life by 25 Can only be used once and requires the max amount of Life Fruits consumed A tangy, tart flavor with a somewhat earthen touch
+Rarity: 
+Sell: 28
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Life Fruit
+1
+Uelibloom Bar
+10
+Divine Geode
+8
+Result
+Tainted Cloudberry
+1
+
+[SECTION: Notes]
+If the player attempts to use a second Tainted Cloudberry, the custom
+status message
+displayed is "
+You have already consumed a Tainted Cloudberry. Your body would become dust if you ate more than one.
+"
+
+[SECTION: See also]
+The three items that increase the player's maximum
+mana
+: the
+Comet Shard, the
+Ethereal Core, and the
+Phantom Heart.

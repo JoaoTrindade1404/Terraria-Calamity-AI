@@ -1,0 +1,39 @@
+== Blight Spewer ==
+
+[DESCRIPTION]
+The Blight Spewer is a craftable Hardmode flamethrower . It uses Gel for ammunition , with a 33% chance to not consume ammo. When used, it fires a green nanomachine cloud that rapidly slows down after traveling a moderate distance, then lingers for 1.11 seconds before dissipating. If the cloud hits a tile, it will linger slightly longer. If the cloud hits an enemy, it locks onto the target, dealing up to 5 hits before dissipating. The clouds inflict the Plague debuff on hit.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 52 Ranged
+Knockback: 1.5 (Extremely Weak)
+Critical chance: 4%
+Use time: 19 Average
+Velocity: 28 effective
+Tooltip: Fires clouds of plague nanomachines that stick to tiles Nanomachines aggressively lock onto nearby enemies 33% chance to save ammo
+Inflicts Debuff: Plague 100% chance
+Debuff duration: 20 seconds
+Debuff tooltip: Rotting from the inside
+Rarity: 
+Sell: 12
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Spark Spreader
+1
+Infected Armor Plating
+5
+Plague Cell Canister
+10
+Result
+Blight Spewer
+1

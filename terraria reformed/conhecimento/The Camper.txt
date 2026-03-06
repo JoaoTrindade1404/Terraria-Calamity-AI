@@ -1,0 +1,72 @@
+== The Camper ==
+
+[DESCRIPTION]
+The Camper is a craftable Hardmode accessory . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Accessory
+Defense: 10
+Tooltip: You deal 50% less damage unless stationary Standing still grants buffs depending on held item, and creates a damaging aura around you While moving, you regenerate health as if standing still Increases visibility range in the abyss when standing still 'In rest may we find victory'
+Grants Buff: Cozy Fire
+Buff duration: Infinite
+Buff tooltip: Life regen is slightly increased
+Grants Buff: Heart Lamp
+Buff duration: Infinite
+Buff tooltip: Life regen is increased
+Grants Buff: Exquisitely Stuffed
+Buff duration: Infinite
+Buff tooltip: Major improvements to all stats
+Rarity: 
+Sell: 12
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Tinkerer's Workshop
+Ingredient(s)
+Amount
+Shiny Stone
+1
+Campfire
+10
+Heart Lantern
+5
+Sharpening Station
+1
+Crystal Ball
+1
+Ammo Box
+1
+Bewitching Table
+1
+Any Food Item
+50
+Result
+The Camper
+1
+
+[SECTION: Notes]
+Due to how this item is coded, the
+buffs
+it provides while the player is standing still will never run out.
+Its damage penalty affects currently airborne projectiles (e.g. shooting
+Chlorophyte Bullets
+while standing still, then moving before they hit their target, will decrease their damage).
+If the player is moving both when the projectile is fired and when it hits an enemy, the damage penalty will apply twice, making the projectile deal 99% less damage.
+
+[SECTION: Trivia]
+The name of this item refers to the gaming term
+camper, which is a player that remains in one place for an extended period of time to gain an advantage.
+The item is a reference to the
+Cozy Camper
+from
+Team Fortress 2, on which a stainless pot and a bottle of
+Jarate
+are hung behind.
+This item was added as a reward for user Dzicozan, for being the first person to win a 2017 contest to defeat the
+The Devourer of Gods
+while standing in one place and not attacking.
+[
+1
+]

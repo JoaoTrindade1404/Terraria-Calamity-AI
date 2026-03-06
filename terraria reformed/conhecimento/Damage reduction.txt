@@ -1,0 +1,330 @@
+== Damage reduction ==
+
+[DESCRIPTION]
+Damage reduction (DR) is a stat that decreases damage received by the player or other NPCs based on a percentage. This is different from defense , which decreases damage by flat values. Each percentage point of DR is additive, incrementing a total value that the damage then gets decreased by.
+
+[SECTION: Player Damage Reduction]
+Vanilla changes
+The Calamity Mod
+adjusts
+the effective percentage of this stat for the player with a diminishing scale, with all DR reducing effects (such as
+Armor Crunch
+) being calculated after it has been scaled. NPC DR is not affected by this diminishing scaling.
+The scaling formula is:
+1 -
+1
+⁄
+(1 + dr)
+For example, if the player has 25% DR, it will be scaled to
+1 -
+1
+⁄
+(1 + 0.25)
+= 0.2, or 20% DR.
+Certain vanilla accessory
+modifiers
+have been
+changed
+to additionally grant damage reduction:
+Armored now grants 1.5% damage reduction
+Warding now grants 1% damage reduction
+Additionally, wearing a full set of Platinum armor now grants 10% damage reduction.
+List of Damage Reduction Boosts
+Armor and accessories
+Buffs and debuffs
+Item
+Damage Reduction
+Phantomic Shield
++5%
+Regeneraga
++5%
+Afflicted
++7%
+Chi
++8%
+Encased
++10%
+Grax Boost
++10%
+Corruption Effigy
+-5%
+Irradiated
+-10%
+Vulnerability Hex
+-10%
+Crumbling
+-30%
+Armor Crunch
+-50%
+Alternative Damage Reduction
+Alternative damage reduction
+(
+Alternative DR
+or
+ADR
+) is a hidden player statistic separate from normal damage reduction. It directly modifies damage taken, and is affected differently by the scaling formula. The following tables show a list of damage reductions that are
+additive
+of each other, including sources inflicted to the player and external sources such as enemy debuffs.
+Player Sources
+Non-Player Sources
+Source
+Damage Reduction
+Contact
+Projectile
+Notes
+Profaned Weakness
+45%
+While enemies are inflicted with this debuff.
+Temporal Sadness
+50%
+While enemies are inflicted with this debuff.
+Calculation
+After the total damage reduction is calculated, several effects may take place that will modify this stat:
+If the player is inflicted with
+Armor Crunch, the final value is multiplied by 0.5.
+If the player is inflicted with
+Crumbling, the final value is multiplied by 0.55.
+If the player has normal DR stat, the final value is multiplied by
+(1 - DR). The DR stat used is calculated
+after
+being accounted for regular DR scaling.
+After
+all
+calculations, the final value is scaled using the same formula as the normal DR stat:
+1 -
+1
+⁄
+(1 + dr)
+For example, if a player receives
+200
+contact damage from an enemy inflicted by Temporal Sadness while under the effects of Armor Crunch, Bloody Worm Scarf, Corruption Effigy, and Endurance Potion.
+First, all sources of contact damage reduction are added, including Temporal Sadness and Corruption Effigy, totaling
+50% - 5%
+= 45%.
+Next, the value is multiplied by Armor Crunch's multiplier, totaling
+45% * 0.5
+= 22.5%.
+Then, the normal DR from Bloody Worm Scarf, Corruption Effigy, and Endurance Potion is accounted. The player's unscaled normal DR is
+7% + 10% - 5%
+= 12%, and final normal DR is
+(1 - 1 / (1 + 0.12)) * 100%
+=
+10.71%.
+After that, the alternative DR is reduced based on the normal DR, becoming
+22.5% * (1 - 0.10714)
+= 20.09%.
+Finally, the alternative DR goes through scaling and results in a final alternative DR of
+(1 - 1 / (1 + 0.2009)) * 100%
+=
+16.73%.
+In the end, the player will take
+200 * (1 - 0.1071) * (1 - 0.1673)
+=
+148
+damage.
+
+[SECTION: Enemy Damage Reduction]
+Unlike player damage reduction, enemy damage reduction is a stat not available in vanilla, but rather added by the Calamity Mod to various NPCs including vanilla ones. Similar to the player, the enemy DR is calculated after defense.
+Certain
+debuffs
+can reduce
+enemy
+damage reduction:
+Crumbling
+has a damage reduction multiplier of 0.92x.
+Armor Crunch
+has a damage reduction multiplier of 0.85x.
+Absorber Affliction
+has a damage reduction multiplier of 0.8x.
+Marked for Death
+has a damage reduction multiplier of 0.5x.
+Certain enemies such as enraged Supreme Witch, Calamitas and the
+Dungeon Guardian
+have a 99.9999% damage reduction, effectively taking 1/1,000,000 of the original damage dealt.
+List of NPCs with Damage Reduction
+Calamity NPCs
+Vanilla NPCs
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Unbreakable Damage Reduction
+Unbreakable damage reduction
+(
+Unbreakable DR
+) is a mechanic that makes certain
+bosses
+and
+boss servants
+unable to have their damage reduction reduced by any means. Additionally, the defense-ignoring effect of
+Tyranny's End
+and damage reduction-bypassing effect of the
+Phantomic Artifact
+'s daggers will not trigger on enemies with unbreakable damage reduction. The addition of unbreakable DR to vanilla NPCs will only be present in
+Revengeance Mode
+mode or higher, or during the
+Boss Rush.
+List of NPCs with unbreakable damage reduction
+Reactive Damage Reduction
+Reactive damage reduction (Reactive DR or RDR), also known as
+Timed damage reduction (Timed DR or TDR)
+is a mechanic exclusive to
+Empress of Light
+during the day and
+Providence, the Profaned Goddess
+during the night. It is a mechanic that gives the boss extra damage reduction if the player appears to be dealing too much damage within the intended kill time. This DR gain is calculated after everything else, meaning it cannot be affected by debuffs.
+This mechanic takes into account the time elapsed and the boss's health. The time elapsed is divided by kill time for the
+Time Ratio
+value, while the boss's current health is divided by its total health for the
+Health Ratio
+value. The Empress of Light and Providence have an intended kill time of 180 and 240 seconds respectively.
+The damage reduction gained is based on a boss's Base DR, which is prior to any other effects such as debuffs. The total amount of damage reduction gained is equal to:
+[(1 - Base DR) * 10] -
+[(1 - Base DR) * 10]
+⁄
+(2 - Time Ratio - Health Ratio)
+Reactive DR does not occur if the sum of Time Ratio and Health Ratio is greater than or equal to 1, or if the player is in Boss Rush.
+For example, suppose night time Providence reaches 70% health within 46 seconds while she is inflicted with the Marked for Death debuff:
+Providence's base DR is 30% or 0.3.
+Providence's kill time value is 240 seconds. As such, the time ratio is equal to
+46 / 240
+= 0.19.
+The health ratio is equal to 70% or 0.7.
+Therefore, the amount of reactive DR gained is equal to
+(1 - 0.3) * 10 -
+(1 - 0.3) * 10
+⁄
+(2 - 0.19 - 0.7)
+=
+7 - (7 / 1.11)
+= 0.69 or
+69%.
+Providence is also affected by Marked for Death, which multiplies damage reduction by 0.5x, from 30% to
+15%.
+The two values combine into a total, instantaneous damage reduction of
+84%.
+
+[SECTION: Trivia]
+The kill time-based damage reduction system is inspired by a
+similar mechanic
+from
+The Binding of Isaac: Rebirth.
+
+[SECTION: See also]
+Damage reduction
+on the vanilla wiki.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

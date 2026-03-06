@@ -1,0 +1,46 @@
+== Blood Boiler ==
+
+[DESCRIPTION]
+The Blood Boiler is a craftable post- Moon Lord flamethrower . It uses health for ammunition , with a 20% chance to not consume ammo. When used, it fires two long and continuous streams of bloodfire. The fire then curves back to the player and decreases the duration of Potion Sickness by 0.1 seconds. If the player does not have the Potion Sickness debuff, they get increased natural life regeneration instead.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 120 Ranged
+Knockback: 4 (Weak)
+Critical chance: 4%
+Use time: 25 Slow
+Velocity: 47.5 effective
+Tooltip: Fires twin streams of bloodfire that returns to you Returning bloodfire reduces Potion Sickness if it struck an enemy Uses your health as ammo 20% chance to save health
+Inflicts Debuff: Burning Blood 100% chance
+Debuff duration: 20 seconds
+Debuff tooltip: Your blood is on fire
+Inflicts Debuff: Laceration 100% chance
+Debuff duration: 20 seconds
+Debuff tooltip: You're a bloody mess
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Bloodstone Core
+6
+Result
+Blood Boiler
+1
+
+[SECTION: Trivia]
+If the player is killed by the Blood Boiler's self-damage, the death messages
+"<PlayerName> suffered from severe anemia."
+or
+"<PlayerName> was unable to obtain a blood transfusion."
+will display.
+The weapon's name is based on the idiom "to make someone's blood boil", which means to make someone very angry.

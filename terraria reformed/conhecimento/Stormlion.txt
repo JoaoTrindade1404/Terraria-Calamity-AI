@@ -1,0 +1,28 @@
+== Stormlion ==
+
+[DESCRIPTION]
+The Stormlion is a Pre-Hardmode enemy that spawns in the Desert during Thunderstorms , as well as the Underground Desert regardless of weather. It slowly moves towards the player in an attempt to deal contact damage and inflict the Static Discharge debuff .
+
+[STATISTICS]
+Type: Enemy
+Environment: Underground Desert – Thunderstorm
+Damage: 20 / 40 / 54
+Max Life: 100 / 200 / 300
+Defense: 8
+KB Resist: 80% / 82% / 84%
+Inflicts debuff: Static Discharge 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Shocked by static electricity
+Banner: Stormlion Banner
+
+[SECTION: Notes]
+Despite having improved stats compared to
+Antlion Chargers, it moves noticeably slower, lacking the chargers' potentially devastating acceleration.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Stormlion:
+"Some survivors of Ilmeris' downfall claim that enough magical lightning surged through the sea during its final days that there existed not a single drop of water without levin coursing through it. Even now, electricity from the battle remains buried in the sands, with several antlions having learned to both channel and harness the former kingdom's power."
+It has an 1/800 chance to play an
+idle sound.

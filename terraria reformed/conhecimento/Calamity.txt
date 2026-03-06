@@ -1,0 +1,24 @@
+== Calamity ==
+
+[DESCRIPTION]
+Calamity is a post- Moon Lord accessory that is dropped by Supreme Witch, Calamitas . When equipped, a flaming aura spawns at the player's cursor. While an enemy is within range, the aura glows and continuously deals 320 typeless damage at a rate of 12 hits per second, inflicting the Vulnerability Hex debuff . This can perform critical hits, using critical strike chance bonuses from the player's strongest class bonuses. Additionally, the cursor alternates between red and orange colors, regardless of if the accessory is equipped in the main or vanity slot. If the Rainbow Cursor is equipped in either a functional or vanity slot, the flame will alternate between all of the colors of the rainbow.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Lights your cursor ablaze with the Witch's flames, engulfing it in a blazing aura Enemies touching the blaze take immense damage and are inflicted with Vulnerability Hex Focusing an enemy for 2.5 seconds curses them, ascending Vulnerability Hex to its True form Foes afflicted with True Vulnerability Hex take 1.15x damage from all sources This effect is increased to 2.5x for the blazing cursor itself Equip in a vanity slot to change the cursor without dealing damage These changes work in conjunction with the Rainbow Cursor
+Inflicts Debuff: Vulnerability Hex 100% chance
+Debuff duration: 1 second
+Debuff tooltip: Your mental fortitude is fading
+Inflicts Debuff: True Vulnerability Hex 100% chance
+Debuff duration: 1 second (Cursed)
+Debuff tooltip: The end has come
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[DROP SOURCE]
+Treasure Coffer (Calamitas) → 1 (100%)
+
+[SECTION: Notes]
+The damage from the accessory and the Vulnerability Hex deals a combined 6504 damage per second, provided the player has no damage boosts.
+Due to how controller cursors work, the accessory is useless when using a controller to aim.

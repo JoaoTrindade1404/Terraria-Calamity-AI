@@ -1,0 +1,38 @@
+== Anechoic Coating ==
+
+[DESCRIPTION]
+The Anechoic Coating is a craftable Pre-Hardmode buff potion that is also dropped by Cuttlefish , Sulflounders , Frogfish , and Reaper Sharks . Upon consumption, it grants the Anechoic Coating buff , which reduces the Abyss enemies ' detection radius.
+
+[STATISTICS]
+Type: Potion
+Use time: 17 Average
+Tooltip: Reduces creatures' ability to detect you in the abyss
+Grants Buff: Anechoic Coating
+Buff duration: 4 minutes
+Buff tooltip: Abyssal creatures' detection ranges reduced
+Rarity: 
+Sell: 2
+Research: 20 required
+
+[DROP SOURCE]
+CuttlefishFrogfishSulflounder → 1 (50%)
+Reaper Shark → 2-3 (100%)
+Abyssal Treasure → 1 (10%)
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Alchemy Table
+Ingredient(s)
+Amount
+Bottled Water
+1
+Blood Orb
+10
+Result
+Anechoic Coating
+1
+
+[SECTION: Notes]
+This potion can only be crafted at an
+Alchemy Table.

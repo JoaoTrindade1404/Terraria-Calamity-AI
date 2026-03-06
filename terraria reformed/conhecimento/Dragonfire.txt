@@ -1,0 +1,45 @@
+== Dragonfire ==
+
+[DESCRIPTION]
+Dragonfire is a debuff inflicted by Yharon, Dragon of Rebirth , The Torch God in Death Mode , Lava Chicken Broth and equipment dropped by Yharon. It causes the player to lose 25 health per second, disables natural life regeneration and causes enemies to lose 480 health per second.
+
+If the target is inflicted with Oiled , they will lose 505 health per second instead of 480.
+
+[SECTION: Resistances]
+The player can become immune to Dragonfire by equipping the following items:
+Item
+Dragon Scales
+If the player has the
+Dynamo Stem Cells
+accessory
+equipped, they lose 12.5 health per second instead of 25.
+
+[SECTION: Causes]
+From Player
+From NPCs
+From
+Duration
+Chance
+The Torch God
+5 seconds
+11.11%
+Yharon, Dragon of Rebirth
+1 second (All projectiles except Infernado)
+3 seconds (Infernado and Border Pillar)
+100%
+
+[SECTION: Notes]
+If the player is named "JFL" or "MrJFL", Dragonfire will deal 100 damage per second instead of 25.
+
+[SECTION: Trivia]
+Before being reworked in
+1.5.1.001, it was known as
+Lethal Lava Burn
+and was able to be inflicted onto the player upon contact with
+lava, depending on if its respective
+configuration option
+was enabled.
+One of the death messages caused by Dragonfire, "This was a fight <PlayerName> could not win.", is a reference to one of the quotes sang in the
+Roar of the Jungle Dragon
+music
+track.

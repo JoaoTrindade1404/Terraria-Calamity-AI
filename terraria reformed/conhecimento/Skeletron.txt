@@ -1,0 +1,152 @@
+== Skeletron ==
+
+[DESCRIPTION]
+"A sorry old man, cursed by an even older cult, caught trespassing on their ancient library."
+
+Skeletron is a Pre-Hardmode boss that is intended to be fought after the The Hive Mind or The Perforators .
+
+[STATISTICS]
+Type: Boss
+Environment: Dungeon
+Damage: 32 / 70 / 105 (Contact) 41 / 91 / 136 (Spin) 68 / 102 (Skull) 68 / 102 (Teleport Skulls)
+Max Life: 4400 / 8800 / 11,220
+Defense: 10 0 spinning 9999 during the day
+DR: 99.99% while at least 1 hand is alive
+KB Resist: 100%
+Inflicts debuff: Bleeding 100% chance
+Debuff duration: 6-10 seconds (Contact)
+Debuff tooltip: Cannot regenerate life
+Immune to: All debuffs except:
+
+[SECTION: Spawn]
+Skeletron is summoned by speaking to the
+Old Man
+at the
+Dungeon
+'s entrance and selecting the "Curse" option at
+night.
+Once Skeletron has been defeated for the first time and the
+Clothier
+has moved in, the player can summon Skeletron again by killing the Clothier using the
+Clothier Voodoo Doll. This must be done at night.
+
+[SECTION: Segments]
+Skeletron Hand
+Statistics
+Type
+Boss
+Environment
+Dungeon
+Damage
+20 /
+44
+/
+66
+Max Life
+600 /
+1560
+/
+1404
+/
+1989
+/
+1290
+Defense
+14
+KB
+Resist
+100%
+Inflicts
+debuff
+Slow
+50% chance
+Debuff duration
+1-2 seconds
+Debuff tooltip
+Movement speed is reduced
+Immune to
+Sounds
+Hurt
+Killed
+
+[SECTION: Behavior]
+Boss behavior is unchanged in Normal and Expert. For more informations regarding these difficulties, check the
+vanilla wiki page
+In
+Revengeance Mode
+Skeletron is composed of three segments - two hands and a head - all of which can travel through blocks. The head is the only segment that must be destroyed to defeat Skeletron, though each hand alive will give the head maximum damage reduction, and while either is still alive, the head will not be targeted by summons or homing weapons. Its attack frequency will gradually increase as its health lowers.
+While the hands are alive, they will attempt to hit the player by swinging towards them. While the head is spinning, the hands will raise and not swing at the player.
+The head initially will only have one attack but will gain more as the fight progresses. Its only attack at the start of the fight is an attack where it will begin spinning, dealing increased contact damage and having decreased defense, while moving towards the player at an increasing speed.
+Once a hand has been destroyed or the head reaches 75% health, the head will begin firing homing skulls toward the player every 1.33 seconds. Once both hands have been destroyed, the frequency becomes every 0.67 seconds. During its spin attack, it will pause shooting skulls.
+Once both hands are destroyed, the head will begin to teleport, firing a spread of 3 bolts from where it teleports to.
+When the head reaches 33% health, both hands will respawn. The head will fire skulls and teleport at a slower pace after the hands are respawned.
+In
+Death Mode
+Begins the fight and respawns with 4 hands instead of 2.
+Head and hands have reduced health.
+Head acceleration increases as health decreases.
+Hand attacks have much more velocity and quicker acceleration.
+Fires faster Cursed Skulls at a faster rate.
+Starts shooting skulls immediately.
+Once the hands have been destroyed, the head will fire a second skull directly at the player which moves in a straight line and is trailed by white dust.
+Skull projectiles are faster and they are no longer capped at low health.
+Charges faster and more frequently, but dashes last shorter.
+Shoots a second spread of skulls when teleporting.
+Hands are faster and move further.
+Hands fire skulls after each attack phase.
+Reel back time before faster charges is halved.
+Becomes more aggressive at higher amounts of health.
+Shoots 5 magic bolts instead of 3 after teleporting.
+Starts shooting skulls immediately and at a doubled rate.
+Defense is increased by an additional 5 per alive hand.
+Charges faster and more frequently.
+Hands are faster and attack more often.
+During the
+Boss Rush
+Max health increased to 160,000 /
+320,000
+/
+400,000.
+Sets the time to 7:30pm.
+
+[SECTION: Aftermath]
+The
+Dungeon
+can now be safely explored.
+The
+Bandit
+NPC
+becomes available.
+Box Jellyfish
+and
+Mirage Jelly
+can now drop the
+Abyss Shocker.
+The
+Aquatic Heart
+'s effects work completely.
+Ancient Treasure Chests
+can now be opened by the player.
+The
+Arms Dealer
+will begin to sell the
+M1 Garand.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Skeletron, including
+weapon
+and
+arena
+recommendations, see
+Guide:Skeletron strategies.
+Homing Skulls, despite their name, have poor homing abilities. They can be easily avoided by circling Skeletron, which will cause the skulls to curve to reach the player and miss.
+If "stunlocked" by the head, grappling to a nearby platform or using the Slime Mount will forcibly pull the player out, which can be a lifesaver.
+Avoid standing near the shadowflame circle as much as possible, as Skeletron fires bolts as soon as it teleports out, making the bolts much harder to dodge.
+Watch for the hands' movements. They almost always take distance before trying to hit the player, as if Skeletron was building momentum.
+
+[SECTION: Trivia]
+If the Vanilla Calamity Mod Music is enabled, the vanilla Boss 1
+theme
+will be replaced with
+Wrath From The Crypt, which was composed by
+Heart Plus Up!.

@@ -1,0 +1,23 @@
+== Galvanic Corrosion ==
+
+[DESCRIPTION]
+Galvanic Corrosion is a debuff that reduces the target's movement speed by 5% per frame. If the target is vulnerable to electricity debuffs , it is slowed down by 20% per frame. If it is resistant to electricity debuffs, then it is slowed down by only 1.25% per frame. Almost all enemies are susceptible to this debuff, as well as some bosses . It is inflicted by the Hydra , Doomsday Device , and Tesla's Amulet .
+
+[SECTION: Causes]
+From player
+From
+Duration
+Chance
+Doomsday Device
+1 second (Aura)
+100%
+Hydra
+1 second (Launched Head)
+100%
+Tesla's Amulet
+0.1 seconds
+100%
+
+[SECTION: Trivia]
+Galvanic corrosion
+is an electrochemical process in which metal corrodes when in electrical contact with another metal.

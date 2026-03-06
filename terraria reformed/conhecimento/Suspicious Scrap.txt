@@ -1,0 +1,54 @@
+== Suspicious Scrap ==
+
+[DESCRIPTION]
+Suspicious Scrap is a crafting material found in the Abandoned Research Facility and Abandoned Workshop variants of the Arsenal Labs in the Cavern layer. They are used to craft the Lab Turret and SHPC .
+
+Four Suspicious Scraps are required to make the SHPC, alongside the Prototype Plasma Drive Core which can be found in the Planetoid sky lab.
+
+[STATISTICS]
+Type: Crafting material
+Tooltip: Looks like it may be part of a greater whole...
+Rarity: 
+Sell: 4
+Research: 5 required
+
+[DROP SOURCE]
+Security Chest → 1 (100%)
+
+[SECTION: Crafting]
+Used in
+Result
+Ingredients
+Crafting station
+SHPC
+Prototype Plasma Drive Core
+Suspicious Scrap
+(4)
+Any Mythril Bar
+(10)
+Soul of Fright
+(5)
+Soul of Might
+(5)
+Soul of Sight
+(5)
+Mythril Anvil
+or
+Orichalcum Anvil
+total: 1 row(s)
+
+[SECTION: Trivia]
+Suspicious Scrap can use one of four possible sprites, chosen at world generation, with the sprite used being based on the ore variants chosen. More precisely, the variant will be decided by whether
+Tin Ore
+or
+Copper Ore
+generated, and whether
+Iron Ore
+or
+Lead Ore
+generated. Each possible combination of these ores has an associated sprite to match the colors of the ores chosen.
+Table of Sprites
+Copper
+Tin
+Iron
+Lead

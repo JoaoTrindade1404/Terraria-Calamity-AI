@@ -1,0 +1,51 @@
+== Spawn blockers ==
+
+[DESCRIPTION]
+Spawn blockers are tools that allow the player to prevent certain bosses , boss-spawning enemies , or events from spawning naturally. These items can be toggled in the inventory by right-clicking on them to disable or enable their effects.
+
+Note that when the item reads "Currently disabled" or "Currently enabled", it is referring to its own blocking ability, and not the event in question. For example, if the Sirenproof Earmuffs is "Currently disabled", that enables ??? to spawn.
+
+[STATISTICS]
+Type: Tool
+Tooltip: Press Right Click to toggle
+Rarity: 
+Sell: 20
+
+[SECTION: Types]
+Item
+Source
+Disabled Enemy / Event
+Anti-Cyst Ointment
+5
++
+@
+/
+Perforator Cyst
+Anti-Tumor Ointment
+5
++
+@
+/
+Hive Tumor
+Bleach Ball
+5
++
+@
+/
+Aquatic Scourge
+Broken Water Filter
+Found in
+Rusty Chests
+or
+Acid Rain
+Sirenproof Earmuffs
+2
++ 5
+@
+/???
+Voodoo Demon Voodoo Doll
+5
++ 5
+@
+/
+Voodoo Demon

@@ -1,0 +1,56 @@
+== Lunic Eye ==
+
+[DESCRIPTION]
+The Lunic Eye is a craftable Hardmode classless weapon . When used, it shoots homing orange particle beams that do not pierce and inflict the Marked for Death debuff . Upon impact, the beams create a visual explosive plume of orange-and-cyan particles. The weapon and its projectiles scale with the current damage stats from all classes. It does not consume any ammo or mana.
+
+The Lunic Eye cannot be reforged, and therefore cannot have modifiers .
+
+[STATISTICS]
+Type: Weapon – Crafting material
+Damage: 9 Classless
+Knockback: 4.5 (Average)
+Critical chance: 4%
+Use time: 15 Average
+Velocity: 36 effective
+Tooltip: Fires seeking energy bolts that reduce enemy protection This weapon scales with the average of all your damage stats
+Inflicts Debuff: Marked for Death 100% chance
+Debuff duration: 8 seconds
+Debuff tooltip: Damage reduction reduced
+Rarity: 
+Sell: 2
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Any Cobalt Bar
+10
+Starblight Soot
+20
+Result
+Lunic Eye
+1
+Used in
+Result
+Ingredients
+Crafting station
+Eye of Magnus
+Lunic Eye
+Nebula Fragment
+(12)
+Ancient Manipulator
+total: 1 row(s)
+
+[SECTION: Notes]
+As this weapon does not count as a specific weapon type, it does not provoke the penalty on minions' damage when holding a non-summoner weapon, making it an indispensable asset for
+summon
+-based characters.
+The damage multiplication is equal to all-class damage bonuses added by the average of damage boosts from each of the 5 individual classes (Melee, Ranged, Mage, Summoner,
+Rogue
+).
+e.g. If the player has +10% melee damage, +30% ranged damage, +5% rogue damage, and +15% all-class damage, the Lunic Eye will deal 24% more damage.

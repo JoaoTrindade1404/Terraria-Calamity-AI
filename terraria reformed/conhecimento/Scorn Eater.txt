@@ -1,0 +1,29 @@
+== Scorn Eater ==
+
+[DESCRIPTION]
+The Scorn Eater is a post- Moon Lord enemy that spawns in The Hallow and The Underworld . It jumps towards the player at high speed, then stands still and pants for a moment before jumping again. It is capable of jumping through tiles in order to reach the player, however it cannot move significant vertical distance at once.
+
+[STATISTICS]
+Type: Enemy
+Environment: The Hallow – The Underworld
+Damage: 0 (Contact) 90 / 180 / 243 (Lunge)
+Max Life: 9000 / 18000 / 20250
+Defense: 38
+KB Resist: 100% / 100% / 100%
+Inflicts debuff: Holy Flames 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Dissolving from holy light
+Immune to: 
+Banner: Scorn Eater Banner
+
+[SECTION: Notes]
+Its high contact damage and velocity, along with its large size can make it a dangerous enemy.
+In the
+Get fixed boi
+seed, it will not make a jumping sound.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Scorn Eater:
+"For one to be weak of will does not inherently mean they are weak of body. Within these powerful individuals does a powerful fire burn, and She is all too willing to fan the flames. All one need give in return for Her gracious blessing is their free will, and they shall be gifted Her enlightenment."

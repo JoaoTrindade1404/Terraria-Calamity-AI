@@ -1,0 +1,42 @@
+== Winter's Fury ==
+
+[DESCRIPTION]
+The Winter's Fury is a Hardmode spell tome that is sold by the Archmage for 60 after defeating all three minibosses in the Frost Moon event . When used, it fires one to three different projectiles towards the cursor, each having various effects. All projectiles do not pierce.
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 70 Magic
+Knockback: 5 (Average)
+Mana cost: 7
+Critical chance: 4%
+Use time: 12 Fast
+Velocity: 12
+Tooltip: Fires a stream of ice orbs and a barrage of ice shards towards the cursor 'The pages are freezing to the touch'
+Inflicts Debuff: Frostbite 100% chance
+Debuff duration: 3 seconds (Icicle, Snowball)
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Inflicts Debuff: Glacial State 100% chance
+Debuff duration: 0.5 seconds (Snowball)
+Debuff tooltip: Cannot move
+Rarity: 
+Buy / Sell: 60 / 12
+Research: 1 required
+
+[SECTION: Projectile Types]
+Item
+Description
+Icicle
+Is not affected by gravity and inflicts the
+Frostbite
+debuff.
+Frost Shard
+Is affected by gravity.
+Snowball
+Travels at a high velocity, is affected by gravity, and inflicts the Frostbite and
+Glacial State
+debuffs.
+Upon collision with an enemy or tile, it shatters into several damaging
+crystal shards
+in random directions which pass through blocks.

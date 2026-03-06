@@ -1,0 +1,395 @@
+== Debuffs ==
+
+[DESCRIPTION]
+Debuffs are status effects inflicted on a player or enemy during combat or through various items or the environment. In contrast with buffs , debuffs are almost universally negative and cannot be removed by the player via Right Click on their icons. This page lists all debuffs added by the Calamity Mod, new mechanics involving debuffs, and changes to vanilla debuffs.
+
+[SECTION: Debuff Resistances and Vulnerabilities]
+The Calamity Mod introduces a debuff resistance and vulnerability system. There are five sets of debuffs that enemies may be resistant or vulnerable to: cold, water, sickness, electricity and heat. If an NPC is vulnerable to one of these sets, damage over time (DoT) effects from that set are 2x as effective. If an NPC is resistant to one of these sets, all effects from that set are 0.5x as effective.
+In the table below,
+represents a vulnerability and
+represents a resistance.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Amplification
+Certain buffs, debuffs, and equipment can amplify the effects of these vulnerabilities or cancel out resistances:
+NPCs that are
+Wet
+or submerged in
+water,
+lava, or
+honey
+are considered vulnerable to electricity, however when submerged in either water or honey they are also considered resistant to heat.
+If that NPC is already vulnerable to electricity, then electricity debuffs are 1.5x more effective again on that NPC. This means they will be 3x as effective in total.
+If that NPC is resistant to electricity, then being Wet or submerged cancels out the resistance. This means that electricity debuffs will work as normal while that NPC is Wet or submerged.
+The same logic applies to
+Slimed
+or
+Sparkle Slimed
+NPCs with heat debuffs as well as
+Irradiated
+NPCs with sickness debuffs.
+The bonus to heat granted by the Flame Walker Boots and Hellfire Treads does not stack.
+Item
+Debuff Type
+Boost
+Cryo Stone
+Cold
++50%
+Snow armor
+Cold
++25%
+Sea Spirit Amulet
+Water
++35%
+Diamond of the Deep
+Water
++60%
+Corrosive Spine
+Water
+Sickness
++25%
+Evergreen Gin
+Water
+Sickness
+Heat
+Electricity
++50%
+-50%
+Toxic Heart
+Sickness
++50%
+Fireball
+Heat
+Sickness
++50%
+-50%
+Flame Waker Boots
+Heat
++25%
+Hellfire Treads
+Heat
++50%
+Tequila
+Electricity
+Cold
++50%
+-50%
+The Amalgam
+All Elements
++200%
+NPC-Specific Resistances
+Some NPCs are less affected by their vulnerabilities:
+Worm NPCs that are vulnerable to a certain set of debuffs only cause them to be 1.5x as effective, rather than the normal 2x.
+Similarly, amplifications only increase effectiveness by 1.25x instead of 1.5x (bringing the total to 1.875x effectiveness from 3x).
+The Slime God
+shares this logic, but only for heat debuffs.
+Debuffs by Category
+Cold debuffs
+Frostbite
+Frostburn
+Glacial State
+Nightwither
+Voidfrost
+Water debuffs
+Crush Depth
+Eutrophication
+Hadopelagic Pressure
+Riptide
+Sickness debuffs
+Absorber Affliction
+Acid Venom
+Astral Infection
+Brain Rot
+Burning Blood
+Plague
+Poisoned
+Sage Poison
+Sulphuric Poisoning
+Whispering Death
+Electricity debuffs
+Auric Rebuke
+Electrified
+Galvanic Corrosion
+Static Discharge
+Vermillion Flux
+Heat debuffs
+Banishing Fire
+Brimstone Flames
+Burning
+Cursed Inferno
+Daybroken
+Demonic Flames
+Dragonfire
+God Slayer Inferno
+Hellfire
+Holy Flames
+On Fire!
+Shadowflame
+True Vulnerability Hex
+Vulnerability Hex
+Weak Brimstone Flames
+
+[SECTION: Boss Slows and Stuns]
+In the Calamity Mod, many
+bosses
+are now vulnerable to most debuffs that allow them to be slowed down or stunned. However, after being afflicted with one of these debuffs, the boss will become immune to slowing effects from these debuffs for 30 seconds.
+Boss Slowing Debuffs
+Temporal Sadness
+Time Distortion
+Vaporfied
+Vulnerability Hex
+Boss Stunning Debuffs
+Eutrophication
+Galvanic Corrosion
+Glacial State
+Webbed
+
+[SECTION: List of debuffs]
+From
+enemies
+From
+Alcohols
+From Items and the Environment
+Icon
+Name
+From
+Effect
+Tooltip
+Enraged
+Demonshade armor
+The player deals 125% more damage but takes 25% more damage.
+Total damage multiplied by 1.5x, but you take 1.25x damage
+Frozen Lungs
+Water in the
+Snow biome
+and
+Ice biome
+in
+Expert Mode
+The breath meter decreases significantly faster.
+The icy waters restrict your breathing
+Mana Burn
+Chaos Stone
+if the player is inflicted with
+Mana Sickness
+Exponentially deals more damage to the player over time, peaking at 36 damage per second. Replaces Mana Sickness.
+The excess of mana sears your body and mind
+Noseless Popo
+Magic Scarf and Hat
+The player (as a snowman) loses their nose
+Your nose has been stolen!
+Searing Lava
+Lava
+in the
+Brimstone Crag
+Player loses 15 health per second.
+The brimstone lava sears your flesh
+Weak Brimstone Flames
+Using any weapon with the Aflame
+Enchantment
+The player loses 3.5 health per second.
+Using the Supreme Witch's power causes you to suffer, but makes your weapons strong
+Withered
+Using any weapon with the Withering Enchantment
+Decreases life regeneration based on how long the Enchanted weapon had been held for.
+Holding withered weapons causes you to suffer but makes your weapons strong
+From the player
+
+[SECTION: Vanilla Debuff Changes]
+Debuff
+From
+Vanilla
+Calamity
+Acid Venom
+Various weapons and enemies.
+No health regeneration
+-15 health per second (to player)
+-30 health per second (to enemy)
+No health regeneration
+-15 health per second (to player)
+-30 health per second and -5% contact damage (to enemy)
+Enemies affected by the debuff through the Leviathan Teeth, Lionfish, or Jaws of Oblivion take 15 damage per second for each projectile stuck onto the target, up to a maximum of 6 projectiles
+Chaos State
+Rod of Discord,
+Normality Relocator, and
+Spectral Veil
+-14% of maximum health upon use of Rod of Discord
+Rod of Discord, Normality Relocator and
+Spectral Veil
+teleports cannot be used
+While in the
+Abyss, spawns the
+Primordial Wyrm
+Ichor
+Various weapons,
+Flask of Ichor
+and
+The Perforator Hive
+-15 defense
+-10 defense
+Oiled
+Totality Breakers
+and
+Draconic Destruction
+-25 health per second while afflicted by a flame debuff
++25 damage per second on flame debuffs
+Shadowflame
+Various weapons, various enemies in
+Revengeance Mode
+No health regeneration
+-15 health per second
+No health regeneration
+-15 health per second (to player)
+-30 health per second (to enemy)
+Slow
+Various enemies and bosses
+-50% horizontal movement speed
+-5% movement speed per frame
+Tipsy
+Ale,
+Sake
+-4 defense
++2% melee critical strike chance
++10% melee speed
++10% melee damage
++5
+Fishing Power
++15% melee weapon size
+-10% melee speed
++5 Fishing Power
+Is considered an alcohol and counts towards
+Alcohol Poisoning
+Webbed
+Web Ball,
+Black Recluse,
+Jungle Creeper
+0x movement speed
+Unable to use most items
+-15% movement speed per frame
+
+[SECTION: Trivia]
+The debuff vulnerability system is inspired by the
+Status Effects
+system from
+Noita.
+
+[SECTION: See also]
+Debuffs
+on the vanilla wiki.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

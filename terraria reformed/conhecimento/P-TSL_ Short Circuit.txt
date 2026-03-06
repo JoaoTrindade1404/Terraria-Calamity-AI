@@ -1,0 +1,49 @@
+== P-TSL: Short Circuit ==
+
+[DESCRIPTION]
+The P-TSL: Short Circuit is a craftable Pre-Hardmode ranged weapon . When used, it rapidly fires electric shots with slight inaccuracy which pierce once.
+Right-click launches a slow hook, which attaches to the first enemy it hits, deals 120% base damage, hits faster for each consecutive hit on its target, and inflicts the Static Discharge debuff for 2 seconds. After being stuck in its target for 2.5 seconds or killing its target, the hook creates a large electric explosion that deals 960% base damage before returning. The hook attack has a 5 second cooldown, but this cooldown is not applied if the hook kills its target. Both the shots and the hook have an innate 10 armor penetration.
+
+Its best modifier is Demonic , as it does not have any knockback and thus cannot get modifiers that affect it.
+
+[STATISTICS]
+Type: Weapon
+Damage: 11 Ranged
+Knockback: 7 (Strong)
+Critical chance: 4%
+Use time: 8 Very Fast
+Velocity: 6
+Tooltip: Press Left Click to rapidly fire stunning bolts with high knockback Press Right Click to shoot a hook that attaches to enemies and rapidly electrocutes them After electrocuting an enemy enough, the hook will create a shock explosion before returning to you Successful hook attacks have a short cooldown that is applied unless the hook kills an enemy Ignores 10 points of enemy Defense
+Inflicts Debuff: Static Discharge 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Shocked by static electricity
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+The P-TSL: Short Circuit cannot be crafted until the
+Schematic
+from the
+Sunken Sea Bio-center Lab
+is found. If the requirement has not been met, two lines of tooltip are added at the bottom of the item:
+You don't have sufficient knowledge to create this yet
+The Sunken Sea schematic must be deciphered first
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Mysterious Circuitry
+7
+Dubious Plating
+5
+Aerialite Bar
+4
+Sea Prism
+7
+Result
+P-TSL: Short Circuit
+1

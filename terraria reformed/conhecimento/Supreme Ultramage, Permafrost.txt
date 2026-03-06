@@ -1,0 +1,221 @@
+== Supreme Ultramage, Permafrost ==
+
+[DESCRIPTION]
+Supreme Ultramage, Permafrost is a post- Moon Lord boss exclusive to the Get fixed boi seed which acts as an alternate route to the Supreme Witch, Calamitas fight.
+
+Defeating him rewards the player with Supreme Witch, Calamitas' normal loot as well as the Coldheart Icicle , an item that deals percentage-based damage.
+
+[STATISTICS]
+Type: Boss
+Damage: 320 / 512 / 544 / 696 / 560 (Contact) 250 / 440 / 464 / 696 / 476 (Brimstone Dart) 280 / 476 / 484 / 726 / 500 (Brimstone Fireblast, Hellblast) 300 / 508 / 528 / 780 / 544 (Brimstone Gigablast) 250 / 500 / 750 (Cool Meat) 500 / 1000 / 1500 (Permafrost Blast) 7450 / 14900 / 22350 (Absolute Zero)
+Max Life: 960,000 / 1,536,000 / 1,840,000 / 2,304,000
+Defense: 100
+DR: 25%
+KB Resist: 100%
+Inflicts debuff: Vulnerability Hex 100% chance
+Debuff duration: 10 seconds (Contact) 2 seconds (Brimstone Dart, Brimstone Hellblast) 3 seconds (Brimstone Fireblast, Brimstone Gigablast)
+Debuff tooltip: Your mental fortitude is fading
+Inflicts debuff: Glacial State 100% chance
+Debuff duration: 5 seconds (Coldheart Icicle)
+Debuff tooltip: Cannot move
+Immune to: 
+
+[SECTION: Spawn]
+Supreme Ultramage, Permafrost does not spawn on his own and requires the player to summon him by interacting with the
+Altar of the Accursed
+while holding
+Delicious Meat. Upon usage, Delicious Meat is consumed, the screen will darken, shake, and become tinted purple before Permafrost himself appears above the Altar. When Permafrost is fully summoned, he will laugh devilishly instead of using the regular boss roar. Supreme Ultramage, Permafrost can be fought in any biome at any time.
+If the
+Archmage
+NPC is currently alive in the world, he will disappear when Permafrost is summoned.
+
+[SECTION: Behavior]
+Permafrost's behavior mostly follows Supreme Witch, Calamitas', creating a 159x159 square arena on spawn and switching between attacks on a cycle.
+Visually, Permafrost is always protected by a circular cyan force field, which serves to increase the size of his hitbox.
+Attacks
+While Supreme Ultramage, Permafrost is mobile, he will switch between these attacks in a well-defined cycle.
+He charges at the player at an incredibly high speed trailed by a wall of
+Dark Ice Crystals. This occurs either 2 or 4 times in a row, depending on the position in the cycle.
+At the start of the attack prior to charging, he will become translucent as a warning.
+Once he enters his second phase, he will charge half as many times in a row.
+He attempts to hover above the player, shooting bursts of 8
+Brimstone Darts
+at the player, leaving similar-sized gaps between the projectiles. He performs either 3 or 4 bursts during an attack.
+Some of the bursts are randomly replaced with firing a
+Brimstone Fireblast
+or a
+Brimstone Gigablast. This is the only occurence of randomness in his attack pattern.
+Brimstone Fireblasts home in on the player and explode into a ring of 8 /
+12
+/
+14
+/
+16
+Brimstone Darts after some time or on contact with blocks. Brimstone Gigablasts follow a similar behavior but are slower and explode into a much larger ring of 20 /
+28
+/
+32
+/
+36
+Brimstone Darts.
+He remains at the player's side and launches either 2 or 4 Brimstone Fireblasts (depending on the position in the cycle) with a constant delay between them.
+He remains at the player's side and fires a barrage of
+Brimstone Flame Skulls, which fly in a horizontal wave pattern. He shoots the Flame Skulls horizontally once he has taken his position to the left/right of the player - however, he can already start shooting while in the process of homing towards this position. This can cause bullets to fly in non-horizontal directions.
+Once he enters his second phase at 40% HP, the delays between his attacks as well as inside his attacks become shorter; he charges more aggressively and only half as often per attack.
+Attack Cycle
+Supreme Ultramage, Permafrost has the same attack cycle as Supreme Witch, Calamitas which only interrupts when he is not attacking at all. Neither going through bullet-hell phases, nor switching to his second phase changes the current position in this cycle. It repeats once it is finished.
+The attack cycle (starting as soon as the first Dragonfolly swarm is summoned):
+Shoots bursts of Brimstone Darts
+Shoots a horizontal barrage of Brimstone Flame Skulls
+Launches 2 Brimstone Fireblasts
+Charges 4 times (2 times in the second phase)
+Launches 2 Brimstone Fireblasts
+Shoots a horizontal barrage of Brimstone Flame Skulls
+Shoots bursts of Brimstone Darts
+Charges 2 times (once in the second phase)
+Shoots bursts of Brimstone Darts
+Shoots a horizontal barrage of Brimstone Flame Skulls
+Launches 4 Brimstone Fireblasts
+Shoots a horizontal barrage of Brimstone Flame Skulls
+Charges 2 times (once in the second phase)
+Shoots bursts of Brimstone Darts
+Launches 4 Brimstone Fireblasts
+Charges 4 times (2 times in the second phase)
+Shoots bursts of Brimstone Darts
+Charges 2 times (once in the second phase)
+Shoots bursts of Brimstone Darts
+Charges 2 times (once in the second phase)
+Note that every time he shoots bursts of Brimstone Darts, some bursts are replaced by Brimstone Fire- and Gigablasts.
+Since it is a relatively long cycle with multiple occurrences of every type of attack, it is time consuming to fully memorize and comprehend it. Whilst it is not necessary to do so, it proves beneficial when playing in harder difficulties and/or with special constraints.
+Progression
+Supreme Ultramage, Permafrost will perform these attacks once, triggered by him reaching certain amounts of health.
+Upon
+spawning, he will summon a randomized "Bullet Hell" of horizontal Brimstone Flame Skulls which travel from one edge of the player's screen to the other. He will be invincible and immobile until the Bullet Hell ends.
+After the Bullet Hell ends, he will teleport to the upper-right corner of the arena and summon a flock of 10
+Dragonfollies
+to assist him before becoming mobile.
+Upon reaching
+75% health, the second Bullet Hell triggers, in which Brimstone Gigablasts are also fired at the player from offscreen. This occurs in every Bullet Hell hereafter. Additionally, Permafrost will toss out
+Delicious Meat
+which explode into a spread of three more Delicious Meat upwards upon collision with tiles. These extra Delicious Meats do not split further.
+Upon reaching
+50% health, the third Bullet Hell triggers, in which Brimstone Fireblasts are also fired at the player along with the previous projectiles. This occurs in every Bullet Hell hereafter. Additionally, Permafrost will pull out
+Absolute Zero
+and chase the player throughout the phase. The Absolute Zero will launch out
+Coldheart Icicles
+towards the player which quickly cycle back towards Permafrost.
+Upon reaching
+45% health, he will pause briefly and then summon
+The Devourer of Gods
+to assist him.
+Upon reaching
+40% health, he laughs and transitions into his second phase, signified by a glowing aura around him and his attack animations becoming more pronounced. From now on, he will attack faster, but perform half as many charge attacks in a row. Immediately after transitioning, he will always shoot several bursts of Brimstone Darts before resuming his attack cycle from the last position.
+From this point on, his force field will visibly start flickering, with the intensity of the flickering growing as he loses health.
+Upon reaching
+30% health, the fourth Bullet Hell triggers, and Permafrost will summon a massive invincible
+Brimstone Monster
+which move towards the player and persists throughout the rest of the fight (they despawn after 10 minutes, but the fight does not last this long under normal circumstances). Getting hit by the Brimstone Monsters causes the player to lose all of their buffs.
+During this Bullet Hell and in all following ones, the number of Brimstone Flame Skulls is noticeably decreased.
+Upon reaching
+20% health, he will summon a buffed
+Pyrogen
+with 22x the amount of health. Pyrogen does not need to be defeated to progress the fight.
+Upon reaching
+10% health, the fifth and final Bullet Hell triggers, featuring every projectile introduced thus far, with the inclusion of
+Brimstone Hellblasts
+which accelerate horizontally. Permafrost will once again pull out his Absolute Zero and chase the player while also flinging out more Delicious Meat.
+His damage reduction increases by 20% (from 25% to 30%) for the remainder of the battle.
+Upon reaching
+8% health, he will summon another flock of Dragonfollies.
+Upon reaching
+1% health
+he will start rapidly orbiting the player while creating
+Blasters of Unlimited Air Conditioning
+that shoot a laser beam at the player after a short delay. This attack lasts for 20 seconds.
+After the circle of blasters ends, the fight concludes, and Permafrost reverts back to
+his Town NPC form
+while dropping his loot.
+In
+Expert Mode
+Brimstone Fireblasts and Gigablasts explode into 12 and 28 Brimstone Darts respectively.
+Spawns 11.11% more projectiles during Bullet Hell phases.
+In
+Revengeance Mode
+Brimstone Fireblasts and Gigablasts explode into 14 and 32 Brimstone Darts respectively.
+Massively increased speed and moves far more aggressively.
+Spawns 12.5% more projectiles during Bullet Hell phases.
+In
+Death Mode
+Brimstone Fireblasts and Gigablasts explode into 16 and 36 Brimstone Darts respectively.
+The arena created by Supreme Ultramage, Permafrost is now 127x127 (inner available area is 125x125) blocks.
+
+[SECTION: Summons]
+Image
+Name
+Condition
+Bumblebirb
+After the first Bullet Hell and upon reaching 8% health.
+The Devourer of Gods
+Upon reaching 45% health.
+Pyrogen
+Upon reaching 20% health.
+
+[SECTION: Resistances]
+The Devourer of Gods takes:
+115% damage from
+Time Bolt
+'s stealth strike.
+80% damage from
+Valediction
+'s typhoons.
+65% damage from
+Venusian Trident
+'s explosions.
+50% damage from
+Eidolic Wail.
+20% damage from
+Wave Pounder
+'s explosions.
+
+[SECTION: Notes]
+Each Bullet Hell segment lasts for exactly 15 seconds.
+During Bullet Hell segments where he is not using the Absolute Zero or when at 1% health, Permafrost cannot deal contact damage to the player.
+
+[SECTION: Trivia]
+The
+song
+heard during the battle against Supreme Ultramage, Permafrost is
+Stained, Brutal Calamity, which was composed by the artist
+DM DOKURO. More details regarding the song can be found
+here.
+The Absolute Zero deals exactly double the damage of the item version of the
+Photon Ripper
+in Normal Mode.
+The final ring attack is based on Sans' final actual attack from the game
+Undertale.
+The quote "Ha! Just kidding! Watch what happens when I cast a spell I know!" is a reference to a line spoken by
+Noelle
+in
+Deltarune.
+Permafrost's
+status messages
+have the color
+#E0FFFF ●.
+If the
+Boss Checklist Mod
+is installed, his unique despawn message will be "Please don't waste my time."
+
+[SECTION: Quotes]
+"Are you prepared for a task most Sisyphean?" (When summoned)
+"Those hearts were a bit too brutal for my taste. How about some lovely birds instead?" (When the fight begins after the first bullet hell)
+"Getting tired from the battle, adventurer? Hungry? How does some Delicious Meat sound?" (During the second bullet hell)
+"Suprised at how I am holding my own again you? I did train Calamitas, after all!" (During the third bullet hell)
+"The serpent!? How!? What is HE doing here!? Is he here to torment me further!? Kill it, adventurer!" (When summoning the Devourer of Gods)
+"Ha! I suppose I can no longer be "chill" about this duel! Get it?" (When transitioning into his second phase)
+"Need a break? Can you not even keep up with an old man?" (During the fourth bullet hell)
+"You truly have grown strong! Thankfully, I and Calamitas reconstructed this to assist me." (When summoning buffed Pyrogen)
+"Why, it has been quite long since I have had an excuse to use these magics!" (During the fifth bullet hell)
+"I must say, those birds earlier were rather cute! Do some more not sound nice?" (When summoning the second flock of Dragonfollies)
+"I must say, I am not the mage I used to be. This is starting to tire my old body..." (At 6% health)
+"Ha! Just kidding! Watch what happens when I cast a spell I know!" (At 1% health)
+"Gah, I think I pulled a muscle! Ah, well. I seems that I must concede. Well fought!" (After Permafrost Blasters end)

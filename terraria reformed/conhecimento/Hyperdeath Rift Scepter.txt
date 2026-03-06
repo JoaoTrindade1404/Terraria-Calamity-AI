@@ -1,0 +1,29 @@
+== Hyperdeath Rift Scepter ==
+
+[DESCRIPTION]
+The Hyperdeath Rift Scepter is a post- Moon Lord wand that is dropped by The Devourer of Gods . It fires down a large beam at the cursor's position to disintegrate nearly anything it is aimed at. The laser can pierce infinitely, losing small chunks of damage for every few enemies it pierces, and will phase through blocks.
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 4300 Magic
+Knockback: 4 (Weak)
+Mana cost: 50
+Critical chance: 4%
+Use time: 50 Snail
+Velocity: 18
+Tooltip: Tears space in two with Hyperdeath Rift Ripper
+Inflicts Debuff: God Slayer Inferno 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Your flesh is burning off
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[DROP SOURCE]
+The Devourer of Gods → 1 (25%)
+Treasure Bag (The Devourer of Gods) → 1 (33.33%)
+
+[SECTION: Notes]
+The projectiles do not disappear after reaching their pierce limit; they will continue to fly downwards and phase through enemies and tiles but will no longer damage any NPCs in their path.

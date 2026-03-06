@@ -1,0 +1,58 @@
+== Ambrosial Ampoule ==
+
+[DESCRIPTION]
+The Ambrosial Ampoule is a craftable Hardmode accessory and the direct upgrade to the Living Dew and Radiant Ooze . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Accessory – Crafting material
+Tooltip: +50 max life Grants +2 to +5 HP/s life regen based on missing health Grants the Honey buff Current boost: +[REGEN] HP/s Fire and sickness debuff durations are halved You emit yellow light if visibility is enabled
+Sell: 20
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Ancient Manipulator
+Ingredient(s)
+Amount
+Living Dew
+1
+Radiant Ooze
+1
+Life Alloy
+3
+Solar Fragment
+6
+Result
+Ambrosial Ampoule
+1
+Used in
+Result
+Ingredients
+Crafting station
+Radiance
+Ambrosial Ampoule
+Infected Jewel
+Auric Bar
+(5)
+Ascendant Spirit Essence
+(4)
+Cosmic Anvil
+total: 1 row(s)
+
+[SECTION: Notes]
+The natural life regen boost from standing still in honey sets the lower bound of the
+lifeRegenTime
+variable to 1800 if it exceeds 90 and increases by 3 additional per frame. This effectively quadruples natural life regeneration rate and provides a headstart of 30 seconds if the player has been naturally regenerating for at least 1.5 seconds.
+This effect does not stack with the
+Cosmic Freeze
+buff,
+Demonshade Breastplate,
+Photosynthesis, or
+Shiny Stone.
+None of its effects stack with the other accessories in its line, except its maximum health bonus.
+
+[SECTION: Trivia]
+The term "ambrosial" refers to
+ambrosia, the food of the gods in Greek mythology.
+An ampoule is a sealed glass container containing a liquid.

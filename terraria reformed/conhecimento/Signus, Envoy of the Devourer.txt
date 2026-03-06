@@ -1,0 +1,377 @@
+== Signus, Envoy of the Devourer ==
+
+[DESCRIPTION]
+"An aberration that defies all explanation, borne of the Distortion and revered by the Onyx Kinsmen."
+
+Signus, Envoy of the Devourer is a post- Moon Lord boss . Defeating it provides the player with Twisting Nether , a crafting material used to craft the Cosmic Worm .
+
+[STATISTICS]
+Type: Boss
+Environment: The Underworld
+Max Life: 250,000 / 400,000 / 600,000 / 510,000 / 765,000
+Defense: 60
+KB Resist: 100%
+Inflicts debuff: Whispering Death 100% chance
+Debuff duration: 7 seconds (Contact)
+Debuff tooltip: Death approaches; attack power and life regen reduced
+Immune to: 
+
+[SECTION: Spawn]
+Signus does not spawn on its own and requires the player to summon it by using the
+Mark of Providence
+in
+The Underworld.
+
+[SECTION: Phases]
+Signus, Envoy of the Devourer
+Phase 1
+Statistics
+Type
+Boss
+Damage
+160 /
+320
+/
+480
+(Contact)
+Max Life
+250,000 /
+400,000
+/
+600,000
+/
+510,000
+/
+765,000
+Defense
+60
+KB
+Resist
+100%
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Signus, Envoy of the Devourer
+Phase 2
+Statistics
+Type
+Boss
+Damage
+160 /
+320
+/
+480
+(Contact)
+120 /
+240
+/
+360
+(Homing Scythe)
+Max Life
+250,000 /
+400,000
+/
+600,000
+/
+510,000
+/
+765,000
+Defense
+60
+KB
+Resist
+100%
+Inflicts
+debuff
+Laceration
+100% chance
+Debuff duration
+3 seconds (Homing Scythe)
+Debuff tooltip
+You're a bloody mess
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Signus, Envoy of the Devourer
+Phase 3
+Statistics
+Type
+Boss
+Damage
+160 /
+320
+/
+480
+(Contact)
+120 /
+240
+/
+360
+(Essence Dust)
+Max Life
+250,000 /
+400,000
+/
+600,000
+/
+510,000
+/
+765,000
+Defense
+60
+KB
+Resist
+100%
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+
+[SECTION: Behavior]
+Signus has 3 phases, each with their own unique behavior, appearance, and methods of attack. Signus cycles through these phases randomly; the same phase never appears twice in a row. Signus will always start the fight in Phase 1. Signus will do 4 /
+3
+/
+2
+/
+1
+attack/s per phase before cycling to the next.
+Throughout the fight, it summons Cosmic Lantern
+enemies
+that chase the player at high speeds in an attempt to deal contact damage. A maximum of 10 Lanterns can be summoned at a time.
+Attacks
+Phase 1
+Signus flies towards the player and teleports, each to random nearby locations. During this phase, Signus
+will
+take knockback, which can slow its advance. When at 50% health, however, Signus will become completely immune to knockback.
+Teleports and moves towards the player more quickly as its health lowers.
+When at 30% health, Signus will not enter this phase.
+Phase 2
+Signus flies very quickly back and forth above the player and launches 3 bursts of 3
+Cosmic Scythes
+that inflict the
+Whispering Death
+debuff.
+Scythes are fired faster as its health lowers.
+Scythes eventually turn around in an attempt to hit the player again.
+Phase 3
+Signus flies above the player and lunges down at them extremely quickly.
+Lunges become faster as its health lowers.
+Signus occasionally spawns a wall of 5 Cosmic Lanterns in front of the player to block them.
+When at 75% health, Signus summons trails of essence dust behind it while lunging. The essence dust explodes after a short delay.
+In
+Revengeance Mode
+After teleporting, Signus summons 2 pink Cosmic Mines, which chase the player and explode if in close proximity to them or after a short time.
+Cosmic Mines grow up to 3 times of their size before exploding.
+In
+Death Mode
+Signus is generally more aggressive and cycles through phases faster as its health lowers.
+On the
+For the worthy
+seed
+Charges are 15% faster.
+Spawns double the amount of Cosmic Lanterns.
+
+[SECTION: Summons]
+Cosmic Lantern
+Statistics
+Type
+Flying Enemy
+Environment
+The Underworld
+Damage
+120 /
+240
+/
+360
+Max Life
+3
+Defense
+50
+KB
+Resist
+100%
+Inflicts
+debuff
+Voidfrost
+100% chance
+Debuff duration
+3 seconds (Contact)
+Debuff tooltip
+The emptiness of space devours all warmth and life
+Immune to
+All
+debuffs
+except:
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+In Revengeance Mode
+Cosmic Mine
+Statistics
+Type
+Flying Enemy
+Environment
+The Underworld
+Damage
+280
+/
+420
+Max Life
+4800 /
+9600
+/
+10,800
+Defense
+0
+KB
+Resist
+50% /
+55%
+/
+60%
+Immune to
+All
+debuffs
+except:
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Explode
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Signus, Envoy of the Devourer, including
+weapon
+and
+arena
+recommendations, see
+Guide:Signus, Envoy of the Devourer strategies.
+Building a large arena to dodge Signus' attacks is a good idea in order to give more room to move around.
+Avoid traveling in a straight horizontal line while fighting Signus to avoid Cosmic Lanterns that spawn on each side of the player.
+The
+Lacerator
+is great for destroying Cosmic Lanterns and for doing large amounts of damage to Signus while staying at a good distance.
+Using the
+Seadragon
+along with
+Holy Fire Bullets
+can decimate Signus.
+The
+Nuclear Fury
+is a great weapon for the Cosmic Lanterns as its area of effect can easily keep them at bay.
+However, options such as
+Mistlestorm
+and
+Sanguine Flare
+will have much higher direct damage.
+Legion of Celestias
+paired with the
+Golden Shower
+and minion slot boosting
+accessories
+can be a deadly combination for defeating Signus.
+Additionally, the life aura from summoner
+Tarragon armor
+instantly kills Cosmic Lanterns as they draw near.
+The
+Molten Amputator
+is an excellent
+rogue
+option that deals great damage when the boomerangs stack on top of one another.
+Signus' Cosmic Fireballs can be difficult to evade, thus using the
+Normality Relocator
+or a
+Rod of Discord
+is highly recommended.
+The
+Ark of the Elements
+is still a decent option for Melee users.
+Accessories such as the
+Flesh Totem
+and
+Elysian Aegis
+are extremely useful for dealing with Signus' massive contact damage.
+If not already equipped, the
+Moon Walkers
+are very useful for keeping up with Signus' speed.
+Signus' AI is very similar to
+Brimstone Elemental
+'s AI. Practicing her before fighting Signus may result in an easier fight.
+It is possible to lure Signus out of The Underworld and on to the
+Surface. This can give the player much more vertical space to fight in, and will not change its behavior.
+While Signus can be fought before any other post-Moon Lord boss, it is not recommended to fight until
+Providence
+is defeated, its high speed, damage, and unpredictable nature make the fight very challenging.
+
+[SECTION: Trivia]
+Signus'
+theme
+is a segment from
+Servants of the Scourge, which was composed by the artist
+DM DOKURO.
+This theme contains a motif from
+The Devourer of Gods
+' theme.
+Signus' name was inspired by community member CygnusPrawn's username.
+Signus, along with
+Storm Weaver
+and
+Ceaseless Void, can be summoned right after the Moon Lord is defeated, as their summoning item only requires Solar Fragments, Luminite Bars, and
+Unholy Essences.
+Signus was formerly referred to as 'CosmicWraith' in the mod's source files.
+This was due to Cosmic Wraith being the working name for Signus during development.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "Signus inexplicably ceases to be where he once was."
+Bestiary
+entries
+Signus, Envoy of the Devourer:
+"‘For any desire, there is a price'. A deal bound in Onyx and sealed in blood, and one can have any wish granted– a gateway, a promise, a betrayal. Curiously, there is no recorded history of Signus before the age of gods, and very little recorded to this day. Perhaps, for the right price, one might find out the truth of Signus for oneself."
+Cosmic Lantern:
+"These lanterns possess a magical, distorted flame that radiates no heat whatsoever. If one looks closely into their fire, they may see another world entirely."
+Cosmic Mine:
+"Tearing a rift into our world from the distortion takes vast amounts of energy; that is, unless you are a being of both worlds. Signus alone can create these portals with such ease, but even it cannot sustain them for long before the energy used to open them violently disperses."

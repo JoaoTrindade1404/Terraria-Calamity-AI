@@ -1,0 +1,42 @@
+== Fungal Symbiote ==
+
+[DESCRIPTION]
+The Fungal Symbiote is a Pre-Hardmode accessory that is obtained from the Glowing Mushroom biome shrine . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Accessory
+Tooltip: You grow mushrooms on the grass beneath you Consuming mushrooms provides the Mushy buff, granting 5 defense and +1 HP/s life regen 10% increased damage while you have the Mushy buff
+Grants Buff: Mushy
+Buff duration: 60 seconds
+Buff tooltip: Increased defense by 5 and life regen by 1HP/s
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[SECTION: Mushroom Types]
+The type of mushroom that can grow depends on the type of grass or soil the player walks on.
+Type
+Grows on
+Notes
+Mushroom
+Grass
+Hallowed grass
+n/a
+Vile Mushroom
+Corrupt grass
+n/a
+Vicious Mushroom
+Crimson grass
+n/a
+Glowing Mushroom
+Mushroom grass
+n/a
+Green Mushroom
+Teal Mushroom
+Dirt Block
+Has a 1/1000 chance every frame
+
+[SECTION: Tips]
+The Mushy buff from consuming Mushrooms with the Fungal Symbiote equipped will persist even when the accessory is removed, so the player can get the most out of the effect by equipping it, consuming a Mushroom, and then swapping to a different accessory.
+Standing on grass and using a persistent hitbox at the player's feet will create and destroy mushrooms every frame, resulting in harvesting dozens of mushrooms per second.
+All common mushrooms are given a sell value of zero by the mod, preventing this from being an easy way to farm money.

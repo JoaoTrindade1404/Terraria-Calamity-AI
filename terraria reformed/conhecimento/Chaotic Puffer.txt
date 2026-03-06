@@ -1,0 +1,27 @@
+== Chaotic Puffer ==
+
+[DESCRIPTION]
+The Chaotic Puffer is an enemy that spawns in the 3rd layer of the Abyss . It slowly swims towards the player and inflicts the Brimstone Flames debuff on contact, while periodically puffing up every 5 seconds. While it is unable to damage the player while not puffed, if it hits the player or dies while puffed up, it creates a large brimstone explosion, which also hurts other enemies. It receives increased knockback upon being hit.
+
+[STATISTICS]
+Type: Flying Enemy – Aquatic
+Environment: Abyss
+Damage: 0 (not puffed) 100 / 175 / 262 (puffed up) 45 / 70 / 90 (Brimstone explosion)
+Max Life: 5600
+Defense: 50
+KB Resist: 100%
+Inflicts debuff: Brimstone Flames 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Incinerating both body and mind
+Immune to: 
+Banner: Chaotic Puffer Banner
+
+[SECTION: Notes]
+Though the Chaotic Puffer technically has 100% knockback resistance, it has a special interaction when hit by a projectile, which causes its velocity to get set to the projectile's velocity at the moment of impact. It will slowly drift to a stop afterwards.
+The Chaotic Puffer slowly rotates clockwise when moving to the right, and counterclockwise when moving to the left and also spins when hit.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Chaotic Puffer:
+"These creatures inhale trace amounts of scoria in the water while inflating, heating the liquid inside of them immensely. Hot enough to melt iron in this state, they cause horrific burns to those they make contact with, and predators attempting to consume them are boiled from the inside out."

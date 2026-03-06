@@ -1,0 +1,326 @@
+== Brimstone Elemental ==
+
+[DESCRIPTION]
+"A peculiar being. ...she had laid dormant for ages, posing as [Azafure]'s silent matron."
+
+The Brimstone Elemental is a Hardmode boss that is fought in the Brimstone Crag . She cycles through 3 distinct behaviors, with varying levels of aggression and methods of attack.
+
+[STATISTICS]
+Type: Boss
+Environment: Brimstone Crag
+Max Life: 30,000 / 48,000 / 78,720 / 61,200 / 100,368
+DR: 20%
+KB Resist: 100%
+Inflicts debuff: Brimstone Flames 100% chance
+Debuff duration: 2 seconds (Dart, Hellblast) 4 seconds (Contact, Hellfireball, Ray)
+Debuff tooltip: Incinerating both body and mind
+Immune to: 
+
+[SECTION: Spawn]
+The Brimstone Elemental does not spawn on her own and requires the player to summon her with the
+Charred Idol. She must be summoned in the Brimstone Crag.
+
+[SECTION: Phases]
+Brimstone Elemental
+Phase 1
+Statistics
+Type
+Boss
+Damage
+56 /
+112
+/
+168
+(Contact)
+70 /
+140
+/
+210
+(Brimstone Ray)
+Max Life
+30,000 /
+48,000
+/
+78,720
+/
+61,200
+/
+100,368
+Defense
+15
+30 (Ray Phase)
+DR
+15%
+KB
+Resist
+100%
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Brimstone Elemental
+Phase 2
+Statistics
+Type
+Boss
+Damage
+56 /
+112
+/
+168
+(Contact)
+38 /
+76
+/
+114
+(Brimstone Dart)
+48 /
+96
+/
+144
+(Brimstone Hellfireball)
+Max Life
+30,000 /
+48,000
+/
+78,720
+/
+61,200
+/
+100,368
+Defense
+15
+DR
+15%
+KB
+Resist
+100%
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Brimstone Elemental
+Phase 3
+Statistics
+Type
+Boss
+Damage
+56 /
+112
+/
+168
+(Contact)
+38 /
+76
+/
+114
+(Brimstone Dart)
+48 /
+96
+/
+144
+(Brimstone Hellblast)
+Max Life
+30,000 /
+48,000
+/
+78,720
+/
+61,200
+/
+100,368
+Defense
+60
+DR
+15%
+KB
+Resist
+100%
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+
+[SECTION: Behavior]
+The Brimstone Elemental has 3 phases, starting out in Phase 1, and randomly cycling through them after fully completing the attack. She cannot repeat the same phase twice in a row. Phase 3 can only be entered after she attacks 3 times. She will stay in her drifting phase for a shorter time if she takes damage or the player is too close to her.
+Leaving the Brimstone Crag or
+The Underworld
+layer will cause the Brimstone Elemental to enrage, increasing her movement speed, projectile speed, and fire rate in all 3 phases. The enrage is even more effective if both conditions are met.
+Attacks
+Phase 1
+She slowly moves towards the player.
+After 5.13 /
+4.63
+seconds, she will teleport to somewhere randomly near the player.
+The location she teleports to is telegraph by a zone of red dust 2.13 seconds before occurring.
+She teleports twice before changing to another phase.
+Phase 2
+She accelerates towards the player and attempts to stay slightly above.
+She fires
+Brimstone Hellfireballs
+with high acceleration towards the player every 0.83 /
+0.67-0.83
+/
+0.58-0.75
+/
+0.5-0.67
+seconds.
+After 4 seconds or upon collision with solid tiles, brimstone hellfireballs leave behind a damaging stationary explosion that lasts 3 seconds.
+For every 2 fireballs fired, she also fires a spread of 4 slower
+Brimstone Darts.
+She changes to another phase after firing 10 brimstone hellfireballs.
+Phase 3
+She decelerates to a stop and closes her petals, increasing her defense to 99999 and completely reducing the effectiveness of most homing attacks.
+Every 2 /
+1-2
+seconds, she fires an evenly spaced ring of 12 /
+16
+Brimstone Darts
+along with a fast, arc-shaped barrage of 6
+Brimstone Hellblasts.
+She changes to another phase after 5 /
+4
+seconds.
+In
+Expert Mode
+Moves faster in her first phase and even faster as her health lowers.
+In Phase 2 and 3, she fires projectiles at a faster rate as her health lowers.
+Brimstone hellfireballs travel at a faster speed as her health lowers.
+Getting hit or staying too close will make her stay in the drifting phase for an even shorter time.
+In
+Revengeance Mode
+After every teleport, she summons a
+Brimling
+to aid her during the fight and only 2 can exist at a time.
+Increased base movement speed in Phase 1, firing rate in Phase 2, and projectile speed of brimstone hellfireballs.
+When below 50% health, she will only teleport once during Phase 1.
+She gains a new phase when below 50% health, which can appear in her randomized pool:
+During this phase, her defense is tripled.
+Her movement behaves identically to Phase 1 but decelerates once she fires her brimstone ray.
+She attempts to aim ahead of the player with a line telegraph for 1.67 seconds. Afterwards, the line locks onto the position it last tracked and stays there for 0.33 seconds. These times are reduced to 1.25 seconds and 0.25 seconds respectively for her second shot.
+Then, a
+Brimstone Ray
+appears at the line's position, remaining still for 0.75 seconds, then bursts into 2 rows of evenly spaced brimstone darts, which travel perpendicularly out of the ray and deal 60% damage of the ray's damage.
+After 1 second, she fires a second ray, or cycles into her next phase once both rays have been fired.
+When below 33% health, she will no longer be able to cycle to her first phase.
+In
+Death Mode
+Brimstone ray now splits into brimstone darts that can home into the player.
+The number of brimstone darts from a ring during the cocoon phase is reduced from 16 to 12, but 2 rings are fired at a time instead of 1.
+Doubled the amount of brimstone darts fired in a spread but halved the attack rate and the amount of hellfireballs fired to transition to the next phase.
+Number of Brimlings reduced to 1.
+Brimlings fire hellfireballs twice as fast.
+Reduced the time taken to teleport from 4.63 seconds to 2.63 seconds.
+Reappears 50% faster after teleporting.
+In
+Master Mode
+Getting hit or staying too close will make her stay in the drifting phase for an even shorter time.
+On the
+For the worthy
+seed
+Only teleports once before transitioning to her next phase.
+Fires triple the amount of brimstone darts during Phase 2 and in a larger spread.
+Fires barrages of projectiles 2 times per second in Phase 3.
+Fires 2 brimstone rays at once, with the second one going in the opposite direction of the first.
+Brimstone darts and hellblasts now inflict the
+Vulnerability Hex
+debuff
+for 2 seconds each.
+During the
+Boss Rush
+Does not have an enrage state.
+Teleport delay decreased from 5.13 /
+4.63
+to 3.63 seconds.
+Greatly increased movement speed in Phases 1 and 2, and projectile speed in Phases 2 and 3.
+Decreased firing delay in Phase 3 from 2 /
+1-2
+seconds to 0.67 /
+0.5-0.67
+seconds.
+Summons
+Image
+Name
+Condition
+Brimling
+Always in
+Revengeance Mode
+and in the
+Boss Rush
+
+[SECTION: Aftermath]
+The
+Brimlish
+will be able to be caught in the Brimstone Crag.
+Infernal Congealments
+will begin spawning in the Brimstone Crag.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating the Brimstone Elemental, including
+weapon
+and
+arena
+recommendations, see
+Guide:Brimstone Elemental strategies.
+Try mining out the
+Brimstone Slag. This will offer more mobility to dodge her attacks.
+Alternatively, one could use explosives like
+Bombs
+and
+Dynamite
+to destroy the slag and make a large, clear area.
+The Brimstone Crag has very rough terrain that's easy to get stuck on, so it's a good idea to smooth out the walls, roof and ground of the arena.
+Fighting her on the bridge in the center of the biome is a good idea, as it offers a large amount of clear space.
+Put blocks or platforms in the holes on the bridge to prevent falling through them. Additionally, adding a platform spanning the bridge above it may also help with avoiding the boss and her projectiles.
+Try to move around and focus on dodging instead of attacking when she closes her petals, as her projectiles can travel through blocks and her defense is greatly increased in this phase.
+The player should be aware of their proximity to her during this phase, as the further they are from her, the faster her projectiles go.
+If the player is too close however, her projectiles will have no time to spread out, so dodging them may be harder.
+If the player has the Early Hardmode Progression Rework enabled in the configuration options, she can only be fought once one of the mechanical bosses is defeated, as the
+Infernal Suevite
+needed to craft her summon requires at least a
+Mythril Pickaxe
+to mine.
+However, if the rework is turned off, she can be fought at the start of Hardmode.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Brimstone Elemental:
+"Roused from her deep slumber in relatively recent years, her awakening set into motion the downfall of Azafure. Most blame her unexpected revival on the city's overzealous mining of Brimstone, while a few blame the city's pollution, and some fewer cite dubious prophecies. But behind closed doors, there are whisperings that she was revived deliberately as part of a plot by opposing forces."
+The Brimstone Elemental's
+theme
+is
+Left Alone, which was composed by the artist
+DM DOKURO.
+The Brimstone Elemental has only one eye. A misconception about her having two eyes stems from her Phase 1 sprite's pupil stretching across the height of her eye, which seems to split it into two.
+The Brimstone Elemental's laser telegraph is based on Badeline's laser from the game
+Celeste, and the resulting Brimstone Barrage projectiles are based on an attack from
+Noita.
+The projectiles used in her brimstone barrages are the same projectiles used in the
+Supreme Witch, Calamitas
+fight.
+The Brimstone Elemental's former internal name was "BrimstoneWaifu".
+If the
+Boss Checklist Mod
+is installed, her unique despawn message will be "The elemental ever maintains her somber vigil over Azafure…"

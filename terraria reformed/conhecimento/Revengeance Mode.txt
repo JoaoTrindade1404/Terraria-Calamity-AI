@@ -1,0 +1,203 @@
+== Revengeance Mode ==
+
+[DESCRIPTION]
+"Do you enjoy going through hell?"
+
+Revengeance Mode is a new gamemode introduced in the Calamity Mod, serving as an increased difficulty level to Expert Mode . It is activated by selecting it through the Difficulty Indicator . The Difficulty Indicator is locked during boss battles, and hovering the cursor over it will state, "You cannot change the rules now!" It is further succeeded in difficulty by Death Mode .
+
+[SECTION: General Changes]
+Adds two new mechanics into the game,
+Adrenaline Meter
+and
+Rage Meter.
+Enemy spawn rates are increased by 17.65%.
+Life regen
+scales from 50% effectiveness at full HP to 100% effectiveness at 1 HP.
+Immunity frames
+are capped at 150 frames (2.5 seconds).
+Hallowed armor
+'s Holy Protection set bonus lasts 6 seconds instead of 30.
+Bosses
+will also drop
+Master Mode
+-exclusive items.
+
+[SECTION: Enemy Changes]
+Many vanilla enemies are made immune to certain forms of
+lifesteal.
+Mimics,
+Present Mimics,
+Reapers,
+Sand Elementals, and
+Wraiths
+are immune to knockback.
+In Hardmode, projectiles fired by
+Goblin Sorcerers,
+Goblin Warlocks,
+Shadowflame Apparitions, and
+Tim
+inflict the
+Shadowflame
+debuff.
+Ice Golems
+move and shoot faster as they lose health.
+Mother Slimes
+spawn more
+Baby Slimes
+when killed.
+Dungeon Guardians
+shoot homing skulls, which deal about 10x the damage of the Dungeon Guardian itself.
+Mothrons
+are larger.
+The following enemies will attack the player without interruption, even when hit, when their HP is below a certain threshold:
+Black Recluses,
+Clingers,
+Gastropods,
+Giant Tortoises,
+Ice Tortoises, and
+Plagueshells
+when below 25% HP.
+Paladins
+when below 15% HP.
+
+[SECTION: Enemy AI Changes]
+Several enemy AIs have been adjusted to be more aggressive and dangerous:
+Fighter AI
+enemies can now open doors at any time. Fighter AI enemies are faster, jump higher, more aggressive, and any Fighter AI enemies that shoot projectiles now shoot more accurately.
+Swimming AI enemies chase the player faster while they are in water. Gain a large amount of potential speed and acceleration.
+Slime AI
+enemies jump lower and jump significantly higher on third jump, always aggresive towards the player.
+Demon Eye AI enemies have a higher max speed but slower acceleration.
+Worm AI
+enemies are longer, faster, and have more defense.
+Flying, Bat, Jellyfish, and Spider AI enemies charge towards the player faster.
+Caster AI
+enemies teleport more often and are more aggressive.
+Hovering AI enemies hover higher and are more aggressive.
+Blazing Wheels
+occasionally emit a plus-shaped flamethrower.
+Spike Balls
+have a longer reach and spin faster.
+Plant AI enemies have a longer range and charge at the player more quickly.
+Flying Weapon AI enemies spin up, charge faster and cannot take knockback.
+Flying Fish AI enemies have increased max speed.
+Spore AI enemies follow the player faster and at all times.
+Herpling AI enemies are more aggressive.
+Tortoise AI enemies are more aggressive.
+Unicorn AI enemies are more aggressive.
+Granite Elemental
+moves faster but can be harmed when cocooned and has extreme defense.
+Antlions
+fire multiple sand blocks at once.
+Angry Nimbuses
+move more quickly, have increased attacking range, and scatters ice shards while in range.
+Tesla Turrets
+aim their lasers toward the player's predicted location based on their velocity.
+Chaos Elementals
+teleport more often.
+Goblin Warlocks
+fire more chaos balls.
+Lihzahrds
+transform into their second phase at 90% health.
+Corites
+constantly charge at the player at all times.
+
+[SECTION: Boss AI Changes]
+This is a list of all boss fight changes caused by Revengeance Mode. The names of vanilla bosses are
+italicized.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+
+[SECTION: Unique Items]
+Consumables
+Consumables
+Item
+Obtained from
+Effect
+Ectoheart
+Permanent power-up
+Increases Adrenaline damage by 15% and damage reduction from full Adrenaline by 5%
+Electrolyte Gel Pack
+Permanent power-up
+Increases Adrenaline damage by 15% and damage reduction from full Adrenaline by 5%
+Infernal Blood
+Permanent power-up
+Increases the Rage Mode duration by 1 second
+Mushroom Plasma Root
+Permanent power-up
+Increases the Rage Mode duration by 1 second
+Red Lightning Container
+Permanent power-up
+Increases the Rage Mode duration by 1 second
+Starlight Fuel Cell
+Permanent power-up
+Increases Adrenaline damage by 15% and damage reduction from full Adrenaline by 5%
+Accessories
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Pets
+Pets
+Item
+Obtained from
+Pet
+Charred Relic
+Fox Drive
+
+[SECTION: Messages]
+"Revengeance is active." (When activated)
+"Revengeance is not active." (When deactivated)
+
+[SECTION: Trivia]
+Revengeance Mode is a replacement for previous difficulty modes added by the Calamity Mod, which were known as
+Prepare to Die
+and
+Prepare to Cry.
+The name of this mode is a reference to
+Metal Gear Rising: Revengeance.
+Several Revengeance Mode features were present in previous versions of the mod that have since been removed or changed:
+Talking to the
+Nurse
+during a boss battle would summon a giant meteor (similar to the ones fired by
+The Leviathan
+) onto the player, instantly killing them and nearby NPCs.
+Meteorites
+would not be mineable and the
+Reaver Shark
+could not be swung until defeating the
+Brain of Cthulhu
+or
+Eater of Worlds.
+Soft caps on damage and crit chance were present, both of which have been removed, and a DR soft cap, which has been made global to
+all modes.
+All attacks labelled as
+summon
+will deal less damage if the player is holding a weapon belonging to a different class. This nerf scaled with progression. This change is now global to
+all modes
+and no longer scales.
+Prior to the
+1.4.5.004
+update, Revengeance Mode would affect bosses from the
+Thorium Mod. This was an option in the config called
+"RevengeanceAndDeathThoriumBossBuff".
+Prior to
+2.0.1.001
+update, Revengeance Mode could be activated or deactivated upon using the Blood Fountain of Revengeance.
+
+[SECTION: See also]
+Expert Mode
+Master Mode
+Death Mode

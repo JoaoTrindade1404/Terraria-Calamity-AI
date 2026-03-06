@@ -1,0 +1,60 @@
+== Brain Rot ==
+
+[DESCRIPTION]
+Brain Rot is a debuff inflicted by The Hive Mind and its minions, as well as several weapons dropped by The Hive Mind. When inflicted on the player, they lose 4 health per second. When inflicted on an enemy, they will lose 20 health per second.
+
+[SECTION: Resistances]
+The player can become immune to Brain Rot by equipping the following items:
+Item
+Unholy Tonic
+
+[SECTION: Causes]
+From player
+From
+Duration
+Chance
+Dank Staff
+1.5 seconds
+100%
+Perfect Dark
+5 seconds (Contact)
+2 seconds (Ball)
+100%
+Rot Ball
+1.5 seconds
+100%
+Shaderain Staff
+3 seconds (Cloud)
+2 seconds (Shade Rain)
+100%
+Shadethrower
+20 seconds
+100%
+From NPCs
+From
+Duration
+Chance
+Corruptor
+3 seconds (Vile Spit)
+100%
+Dank Creeper
+2 seconds (Contact)
+4 seconds (Shade Nimbus)
+2 seconds (Shaderain)
+100%
+Dark Heart
+2 seconds (Shaderain)
+100%
+The Hive Mind
+4 seconds (Contact)
+4 seconds (Shade Nimbus)
+2 seconds (Shaderain)
+100%
+
+[SECTION: Trivia]
+One of the
+death messages
+caused by Brain Rot, "<PlayerName> was everywhere at the end of time.", is a reference to the
+Everywhere at the End of Time
+series of musical albums by The Caretaker. The albums portray the experience of
+Alzheimer's disease, which is a degenerative brain condition.

@@ -1,0 +1,31 @@
+== Sea's Searing ==
+
+[DESCRIPTION]
+The Sea's Searing is a Hardmode ranged weapon that is dropped by the Aquatic Scourge . When used with its primary fire (left-click), it shoots a barrage of sea bubbles that summon several additional bubbles from the sides of the screen upon contacting an enemy that inflict the Wet debuff . When used with its secondary fire (right-click), it fires a sea blast that creates a water spout on contact with tiles or enemies. All attacks inflict the Acid Venom debuff.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 40 Ranged
+Knockback: 5 (Average)
+Critical chance: 4%
+Use time: 10 Fast
+Velocity: 39 effective
+Tooltip: Fires a string of bubbles summoning a shower of bubbles on hit Press ⚷ Open / Activate to fire a slower, larger water blast that summons a water spout
+Inflicts Debuff: Acid Venom 100% chance
+Debuff duration: 4 seconds (Spout) 3 seconds (Bubble, Blast)
+Debuff tooltip: Losing life
+Inflicts Debuff: Wet 100% chance
+Debuff duration: 5 seconds (Bubble)
+Debuff tooltip: You are dripping water
+Rarity: 
+Sell: 4
+Research: 1 required
+
+[DROP SOURCE]
+Aquatic Scourge → 1 (10%)
+Treasure Bag (Aquatic Scourge) → 1 (10%)
+
+[SECTION: Notes]
+The primary fire has a fixed use time of 15 ticks, and the secondary fire has a fixed use time of 30 ticks; as a result, no modifier can increase or decrease the firing rate of the weapon.

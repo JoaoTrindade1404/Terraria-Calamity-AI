@@ -1,0 +1,46 @@
+== Phantom Turret ==
+
+[DESCRIPTION]
+Phantom Turrets were post- Moon Lord boss servants that spawned during the Polterghast boss fight.
+
+When spawned, Phantom Turrets would attempt to ram the player while shooting Phantom Bolts at them. The red variants would fire red Phantom Bolts and they moved slightly faster than their blue counterparts.
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: Dungeon
+
+[SECTION: Types]
+Phantom Turret
+Blue
+Statistics
+Type
+Flying Enemy
+Environment
+Dungeon
+Damage
+100 /
+140
+Max Life
+200
+Defense
+50
+KB
+Resist
+0%
+Phantom Turret
+Red
+Statistics
+Type
+Flying Enemy
+Environment
+Dungeon
+Damage
+130 /
+182
+Max Life
+200
+Defense
+50
+KB
+Resist
+0%

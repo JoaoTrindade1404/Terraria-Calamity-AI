@@ -1,0 +1,46 @@
+== Bloodfire Bullet ==
+
+[DESCRIPTION]
+Bloodfire Bullets are craftable post- Moon Lord bullets . They can pass through tiles and accelerate the player's natural life regeneration rate by 3 on enemy hits. Additionally, their damage is increased by the player's current life regeneration, which calculates when the enemy gets hit up to a maximum of 1.1x increased flat damage.
+
+[STATISTICS]
+Type: Ammunition
+Damage: 17 Ranged
+Knockback: 4.5 (Average)
+Velocity: 0.1
+Velocity Multiplier: 13x
+Tooltip: Passes through tiles and accelerates your natural life regen on hit Deals bonus damage based on your current life regen and natural life regen This damage caps at 1.1x
+Rarity: 
+Sell: 24
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Bloodstone Core
+1
+Result
+Bloodfire Bullet
+333
+
+[SECTION: Notes]
+Bloodfire Bullets increase the player's
+lifeRegenTime
+variable by 3 frames per enemy hit.
+The variable represents the number of frames since the last time the player has been hit, with a maximum of 3600 frames, or 60 seconds. The higher the number, the higher the regeneration. An exact formula of the regeneration rate which depends on this variable can be found
+here.
+The amount of damage boosted by the Bloodfire Bullet is equal to
+(1 + 0.1 * lifeRegen) / 100 * lifeRegenTime * 0.75
+This does
+not
+apply if the player's life regeneration is less than zero.
+Since the damage application only occurs when the enemy has been hit, this damage addition is flat and is therefore calculated after all other damage bonuses.
+For example, if the player hasn't been hit for 10 seconds before the bullet hits the enemy and the player has a life regeneration of 14, the amount of damage boosted would equal
+(1 + 0.1 * 14) / 100 * 603 * 0.75 = 2.4 / 100 * 452 = 10.848, rounded down.
+This pairs well with the
+Regenerator, which increases the player's life regeneration by 12, dealing a lot of extra damage.

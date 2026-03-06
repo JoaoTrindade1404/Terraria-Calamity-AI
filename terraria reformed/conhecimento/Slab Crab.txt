@@ -1,0 +1,24 @@
+== Slab Crab ==
+
+[DESCRIPTION]
+The Slab Crab is an enemy that spawns in the 1st layer of the Abyss . Similarly to Baby Flak Crab and its adult counterpart , it disguises itself as a rock and is immune to damage while disguised. If the player gets too close to one or break the blocks below it, it will reveal itself and run and jump towards the player, dealing contact damage. Once the player exits its range, it disguises itself again after 3 seconds.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Abyss
+Damage: 20 / 40 / 54 (Moving) 0 (Disguised)
+Max Life: 300 / 600 / 675
+Defense: 10 (Moving) 999998 (Disguised)
+KB Resist: 0% (Moving) 100% (Disguised)
+Inflicts debuff: Riptide 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Lashed at by powerful waters
+Immune to: 
+Banner: Slab Crab Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Slab Crab:
+"Despite its shell being as hard as rock, the Slab Crab hides at the most pacific zone of the Abyss; for it cannot withstand the acidic water above, nor the fearsome predators below. Whereas it would normally be prey that only the strongest could dine on, in this habitat, it manages to barely evade natural selection."
+The Slab Crab in its defensive state has exactly 1 less defense than Flak Crabs, signifying the increased strength of Flak Crabs.

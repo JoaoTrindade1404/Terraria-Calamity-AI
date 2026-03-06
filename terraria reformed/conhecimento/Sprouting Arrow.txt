@@ -1,0 +1,31 @@
+== Sprouting Arrow ==
+
+[DESCRIPTION]
+Sprouting Arrows are craftable Hardmode arrows . They start out as energy arrows which deal 30% damage, pierce infinitely, and pass through tiles. After 0.07 seconds, energy arrows split into two sprouting arrows which continue roughly in the same direction with a slight amount of spread, dealing 60% damage. Hitting enemies right before the energy arrows split allow them to immediately split, dealing an extra hit of 30% damage and allowing both the energy and sprouting arrows to hit at once. Both the main and split arrows have an innate 8 armor penetration and ignore gravity.
+
+[STATISTICS]
+Type: Ammunition
+Damage: 14 Ranged
+Knockback: 1.5 (Extremely Weak)
+Velocity: 15
+Velocity Multiplier: 9x
+Tooltip: Fires an energy arrow that quickly splits into two arrows These arrows ignore 8 points of defense
+Rarity: 
+Sell: 20
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Wooden Arrow
+250
+Living Shard
+1
+Result
+Sprouting Arrow
+250

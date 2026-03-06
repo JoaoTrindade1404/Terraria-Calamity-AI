@@ -1,0 +1,493 @@
+== Desert Scourge ==
+
+[DESCRIPTION]
+"...There is always a bigger fish in the sea."
+
+The Desert Scourge is a Pre-Hardmode boss . It is intended to be one of the first bosses fought by the player and is considered to be the weakest of all of the bosses added by the Calamity Mod. It is intended to be fought after the King Slime , but it can still pose a considerable challenge to new players with only basic equipment.
+
+[STATISTICS]
+Type: Boss – Burrowing Enemy
+Environment: Desert
+Max Life: 4000 / 6400 / 8000 / 8160 / 10,200
+KB Resist: 100%
+Immune to: 
+
+[SECTION: Spawn]
+The Desert Scourge does not spawn on its own and requires the player to summon it with the
+Desert Medallion
+in the
+Desert
+or
+Underground Desert.
+
+[SECTION: Segments]
+Desert Scourge Head
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+40 /
+64
+/
+96
+(Contact)
+20 /
+40
+/
+60
+(Sand Blast)
+Max Life
+4000 /
+6400
+/
+8000
+/
+8160
+/
+10,200
+Defense
+4
+KB
+Resist
+100%
+Desert Scourge Body
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+16 /
+32
+/
+48
+Max Life
+4000 /
+6400
+/
+8000
+/
+8160
+/
+10,200
+Defense
+6
+KB
+Resist
+100%
+Desert Scourge Tail
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+14 /
+28
+/
+42
+Max Life
+4000 /
+6400
+/
+8000
+/
+8160
+/
+10,200
+Defense
+9
+KB
+Resist
+100%
+
+[SECTION: Behavior]
+Desert Scourge behaves like a regular worm
+enemy, moving through blocks and attempting to ram the player. The Desert Scourge has 16 /
+19
+/
+22
+/
+25
+segments in total. If the Desert Scourge gets over 125 tiles away from the player, it will be forced to turn around to catch up with them.
+The Desert Scourge will become enraged if the player leaves the Desert.
+Attacks
+When it reaches 50% /
+75%
+/
+100%
+health, the Desert Scourge will occasionally burrow underground and
+roar, then rapidly lunge at the player before burrowing again from a height of 37.5 tiles above the player, spawning a visual
+sand splash
+while doing so. It will also fire 12 /
+18
+/
+21
+/
+24
+Sand Blasts
+at the top of its lunge.
+This attack occurs every 9 /
+7
+seconds. After performing the attack, this timer resets on the apex of its lunge.
+If the attack takes longer than 10 seconds, it will automatically reset to its default behavior.
+In
+Expert Mode
+Increased segment count to 19.
+Can use its burrow-and-lunge attack at 75% health.
+Gains up to 66.67% bonus speed and 83.33% bonus acceleration as its health lowers.
+When at 50% health, it burrows underground while becoming immune to damage and spawns two Desert Nuisances that attack the player. While they are alive, the boss will not be present.
+In
+Revengeance Mode
+Increased segment count to 22.
+Can use its burrow-and-lunge attack regardless of health.
+Shoots 21 sand blasts at the top of its lunge instead of 18.
+When one Desert Nuisance dies, the other one moves and turns faster.
+In
+Death Mode
+Increased segment count to 25.
+Requires 2 less seconds to prepare for its burrow-and-lunge attack.
+The speed and acceleration boosts from Expert Mode are increased to 133.33% and 125% at maximum respectively.
+Sand blasts have higher velocity.
+Fires 24 sand blasts at the top of its lunge instead of 21.
+On the
+For the worthy
+seed
+Health is increased to 26,880 /
+34,272
+/
+40,800
+/
+45,696.
+Moves 10% faster and turns 20% faster.
+Is 60% smaller but segments increased to 77 /
+92
+/
+107
+/
+122.
+Speed when falling is doubled.
+Gains increased velocity.
+The number of sand blasts shot at the peak of its lunge is increased to 24 /
+32
+/
+36
+/
+40.
+Desert Nuisance has increased defense:
+20 for its head segment.
+30 for its body segments.
+40 for its tail segment.
+On the
+Get fixed boi
+seed
+Gains increased velocity.
+During the
+Boss Rush
+Gains an additive 133.33% speed and an additive 100% acceleration.
+Number of sand blasts fired increased to 30.
+When enraged
+Gains an additive 266.67% speed and an additive 200% acceleration.
+More aggressive and makes much sharper turns.
+
+[SECTION: Summons]
+Both variants of the Desert Nuisance are spawned from the Desert Scourge when it is below 50% health or during the Boss Rush.
+Desert Nuisance
+Map icon
+Statistics
+Type
+Burrowing Enemy
+Environment
+Desert
+Max Life
+1500 /
+2100
+/
+2520
+/
+3150
+/
+3780
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Desert Nuisance Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+25 /
+40
+/
+60
+Max Life
+1500 /
+2100
+/
+2520
+/
+3150
+/
+3780
+Defense
+3
+KB
+Resist
+100%
+Desert Nuisance Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+12 /
+24
+/
+36
+Max Life
+1500 /
+2100
+/
+2520
+/
+3150
+/
+3780
+Defense
+5
+KB
+Resist
+100%
+Desert Nuisance Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+10 /
+20
+/
+30
+Max Life
+1500 /
+2100
+/
+2520
+/
+3150
+/
+3780
+Defense
+8
+KB
+Resist
+100%
+Young
+Desert Nuisance
+Young
+Map icon
+Statistics
+Type
+Burrowing Enemy
+Environment
+Desert
+Max Life
+1300 /
+1820
+/
+2184
+/
+2730
+/
+3276
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Desert Nuisance Head
+Young
+Statistics
+Type
+Burrowing Enemy
+Damage
+25 /
+40
+/
+60
+(Contact)
+20 /
+40
+/
+60
+(Sand Blast)
+Max Life
+1300 /
+1820
+/
+2184
+/
+2730
+/
+3276
+Defense
+2
+KB
+Resist
+100%
+Desert Nuisance Body
+Young
+Statistics
+Type
+Burrowing Enemy
+Damage
+12 /
+24
+/
+36
+Max Life
+1300 /
+1820
+/
+2184
+/
+2730
+/
+3276
+Defense
+4
+KB
+Resist
+100%
+Desert Nuisance Tail
+Young
+Statistics
+Type
+Burrowing Enemy
+Damage
+10 /
+20
+/
+30
+Max Life
+1300 /
+1820
+/
+2184
+/
+2730
+/
+3276
+Defense
+7
+KB
+Resist
+100%
+
+[SECTION: Aftermath]
+A
+Sandstorm
+starts, and they can now occur naturally.
+Prism-Backs
+will begin dropping
+Prism Shards.
+The
+Sparkling Empress
+and
+Sea Spirit Amulet
+can now be obtained by
+fishing
+in the
+Sunken Sea.
+The
+Giant Clam
+can now spawn in the Sunken Sea.
+Ghost Bells
+will begin dropping the
+Voltaic Jelly.
+
+[SECTION: Resistances]
+All segments take reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which will deal 20% of the original damage.
+All segments take 20% damage from grenade-type projectiles. A list of affected projectiles is below.
+Resisted grenades
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+
+[SECTION: Notes]
+All of the Desert Scourge's loot will spawn at the nearest segment except for the
+Sand Blocks
+and
+Hearts, which will always spawn at the head.
+Each Desert Nuisance will have 35,000 health during the Boss Rush.
+
+[SECTION: Tips]
+For strategies on defeating the Desert Scourge, including
+weapon
+and
+arena
+recommendations, see
+Guide:Desert Scourge strategies.
+
+[SECTION: Trivia]
+Desert Scourge's
+theme
+is
+Guardian of the Former Seas, which was composed by the artist
+DM DOKURO.
+The Desert Scourge was one of the first bosses to be added to the Calamity Mod, along with
+The Slime God
+and
+The Devourer of Gods.
+Its lunge attack is based on an attack used by the
+Magma Worm
+from the game
+Risk of Rain.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The scourge of the desert delves back into the sand."
+Bestiary
+entries
+Desert Scourge:
+"A sea serpent that once swam through the waters of the Ilmeran Sea, it curiously chose to stay in its home rather than find a new one deep below. Quickly taking to a diet of antlion and cactus, it was able to take the place of possibly the desert's apex predator after its only competition went into hiding."
+Desert Nuisance:
+"Though these serpents are of the Desert Scourge's species, they are notably younger and less developed. Choosing to hunt in a pack with the large scourge due to this weakness, many have seen them tear apart prey not unlike the piranhas that once populated the former sea."
+
+[SECTION: See also]
+Aquatic Scourge

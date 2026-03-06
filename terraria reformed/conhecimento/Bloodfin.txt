@@ -1,0 +1,49 @@
+== Bloodfin ==
+
+[DESCRIPTION]
+The Bloodfin is a post- Moon Lord healing potion -type fish that can be caught in the Brimstone Crag with a 10% chance after Providence, the Profaned Goddess has been defeated.
+
+Upon consumption, it heals the player for 240 health and grants the Bloodfin Boost buff for 10 seconds, which provides the following effects:
+
+[STATISTICS]
+Type: Potion – Crafting material
+Heals Health: 240
+Use time: 17 Average
+Tooltip: Grants a buff that massively boosts natural life regen and grants +2 HP/s life regen This increases to +5 HP/s while suffering from damage over time debuffs This buff also directly restores HP every 0.5 seconds if below 75% health 10 second duration 'The wonders of angiogenesis'
+Grants Buff: Bloodfin Boost
+Buff duration: 10 seconds
+Buff tooltip: Don't let the blood get to your head
+Rarity: 
+Sell: 5
+Research: 30 required
+
+[DROP SOURCE]
+The Perforators(inget fixed boiworlds) → 1-9999 (100%)
+
+[SECTION: Crafting]
+Used in
+Result
+Ingredients
+Crafting station
+Seafood Dinner
+Bloodfin
+(2)
+Cooking Pot
+or
+Cauldron
+total: 1 row(s)
+
+[SECTION: Notes]
+Bloodfins can be considered an indirect upgrade to
+Honeyfins, given similar names and obtaining methods.
+Bloodfins can be considered the alternative to
+Supreme Healing Potions, as both are obtainable around the same time, and heal the player for a similar amount. However, the Bloodfin is arguably superior due to its life regen boosts, especially at low health, with only slightly less immediate healing.
+The flat "life regen" while below 75% health is done by directly healing the player for 1 HP every half-second (30 frames).
+Regardless, this healing
+will
+get disabled if the player is wearing
+Omega Blue armor, just like regular life regen.
+
+[SECTION: Trivia]
+Angiogenesis
+in its tooltip refers to the process by which blood vessels are formed.

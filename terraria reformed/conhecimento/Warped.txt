@@ -1,0 +1,21 @@
+== Warped ==
+
+[DESCRIPTION]
+Warped is a debuff inflicted by The Devourer of Gods while in its passive/blue phase. It multiplies the player's vertical velocity by 1.01 every frame.
+
+[SECTION: Causes]
+From NPCs
+From
+Duration
+Chance
+The Devourer of Gods
+Infinite (Passive / Blue)
+100%
+The Devourer of Gods
+Infinite (Passive / Blue)
+100%
+
+[SECTION: Notes]
+This debuff's effects will not happen if the player has the
+Featherfall
+buff.

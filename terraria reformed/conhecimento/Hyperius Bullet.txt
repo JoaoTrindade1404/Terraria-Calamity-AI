@@ -1,0 +1,39 @@
+== Hyperius Bullet ==
+
+[DESCRIPTION]
+Hyperius Bullets are craftable Hardmode bullets . They can move through blocks and when they hit an enemy, they split into 3 bullets that swirl outwards from the point of impact before dissipating. The split bullets absorb the damage they deal and transfer it to the original hit enemy if that damage is over 7% of the enemies health. Hits with other sources will deal 20% more damage. Enemy hits with the split bullets make them travel forwards while tile hits make them travel backwards. The bullets and spilt bullets are randomly given solid colors on spawn. The main bullets emit a spiral light effect but will lose the effect after travelling a certain distance.
+
+[STATISTICS]
+Type: Ammunition
+Damage: 12 Ranged
+Knockback: 1.5 (Extremely Weak)
+Velocity: 5
+Velocity Multiplier: 8x
+Tooltip: Dazzling multicolor bullets that split into swirling lights on impact Damage that would be dealt from the bullets is instead stored on the target As more damage is stored, it will begin to overflow, slowly releasing and damaging the enemy Attacks from sources other than Hyperius Bullets will release some of the charge Releasing charge in this way deals 20% more damage
+Rarity: 
+Sell: 16
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Musket Ball
+333
+Life Alloy
+1
+Result
+Hyperius Bullet
+333
+
+[SECTION: Trivia]
+The name of this bullet is most likely a reference to the boss enemy in
+Borderlands 2, named
+Hyperius the Invincible. The effect of the bullet is also a reference to the
+Conference Call
+weapon, found in Borderlands 2. Both Hyperius and the Conference Call are affiliated with the manufacturer
+Hyperion.

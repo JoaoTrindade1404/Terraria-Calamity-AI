@@ -1,0 +1,33 @@
+== Luminous Corvina ==
+
+[DESCRIPTION]
+The Luminous Corvina is an enemy that spawns in the second layer of the Abyss . It simply swims from side to side, never attempting to chase the player, even if they damage it.
+
+If the player is in front of it for 4 / 3 seconds, it will emit a shrill scream which inflicts the Fish Alert debuff , allowing Abyss enemies to notice the player more easily. Once damaged, however, it will scream every 4 / 3 seconds as long as it has a line of sight on the player.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Abyss
+Damage: 10 / 20 / 27
+Max Life: 800 / 1600 / 1800
+Defense: 18
+KB Resist: 15% / 23.5% / 32%
+Inflicts debuff: Fish Alert 100% chance
+Debuff duration: 6 seconds (Scream)
+Debuff tooltip: The abyssal creatures have spotted you!
+Inflicts debuff: Riptide 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Lashed at by powerful waters
+Immune to: 
+Banner: Luminous Corvina Banner
+
+[SECTION: Tips]
+Due to this enemy's high luminescence, the player can spot it easily in the dark waters and should make note of where not to shoot or attack in order to prevent damaging it.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Luminous Corvina:
+"Lumenyl grows on the fins of these exotic corvina, making these creatures one of the few sources of light in the Abyss. It survives by guiding what would be its predators to other prey, signaling where it is by emitting a shrill pulse."
+Corvinas
+are a type of saltwater fish that inhabit the coasts of Central and South America, they are mainly known for being a highly prized food fish.

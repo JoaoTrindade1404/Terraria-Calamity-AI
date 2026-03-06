@@ -1,0 +1,45 @@
+== The Swarmer ==
+
+[DESCRIPTION]
+The Swarmer is a craftable Hardmode magic gun and the direct upgrade to the Bee Gun and Wasp Gun . When used, it rapidly fires homing bees and wasps that dissipate upon contact with enemies or tiles.
+
+Its best modifier is Mythical . However, the weapon's knockback will not be affected due to already being 0.
+
+[STATISTICS]
+Type: Weapon
+Damage: 36 Magic
+Knockback: 0 (No Knockback)
+Mana cost: 14
+Critical chance: 4%
+Use time: 12 Fast
+Velocity: 12
+Tooltip: Fires a swarm of bees and wasps
+Inflicts Debuff: Poisoned 100% chance
+Debuff duration: 2 seconds (Bee)
+Debuff tooltip: Slowly losing life
+Inflicts Debuff: Acid Venom 100% chance
+Debuff duration: 1 seconds (Wasp)
+Debuff tooltip: Losing life
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Ancient Manipulator
+Ingredient(s)
+Amount
+Bee Gun
+1
+Wasp Gun
+1
+Stardust Fragment
+6
+Result
+The Swarmer
+1
+
+[SECTION: Notes]
+The Swarmer is affected by the
+Hive Pack.

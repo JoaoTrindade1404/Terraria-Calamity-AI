@@ -1,0 +1,147 @@
+== Sepulcher ==
+
+[DESCRIPTION]
+The Sepulcher is a post- Moon Lord boss servant that is summoned by Supreme Witch, Calamitas . It spawns twice during the fight: Once after the first bullet hell, and later when Calamitas is at 8% health (shortly after the final bullet hell). 10 Brimstone Hearts will spawn along with it, which are spread across the upper corners of Calamitas' arena. These hearts must be destroyed in order to kill the Sepulcher, as it is basically invulnerable to direct damage.
+
+The Sepulcher slithers on the background and periodically charges at Calamitas, producing dense rings of accelerating Brimstone Darts on contact with her. It does not deal contact damage.
+
+[STATISTICS]
+Type: Burrowing Enemy
+Damage: 0 (Contact) 160 / 320 / 480 (Brimstone Dart)
+Max Life: 300000 / 345000
+Defense: 0
+DR: 99.99%
+KB Resist: 100%
+Immune to: All debuffs except:
+
+[SECTION: Segments]
+Sepulcher Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+300,000 /
+345,000
+Defense
+0
+DR
+99.99%
+KB
+Resist
+100%
+Sepulcher Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+300,000 /
+345,000
+Defense
+0
+DR
+99.99%
+KB
+Resist
+100%
+Sepulcher Body
+Weak
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+300,000 /
+345,000
+Defense
+0
+DR
+99.99%
+KB
+Resist
+100%
+Sepulcher Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+300,000 /
+345,000
+Defense
+0
+DR
+99.99%
+KB
+Resist
+100%
+
+[SECTION: Summons]
+Brimstone Heart
+Statistics
+Type
+Flying Enemy
+Damage
+0
+Max Life
+15,000 /
+30,000
+/
+45,000
+Defense
+0
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Sounds
+Hurt
+Killed
+
+[SECTION: Resistances]
+Brimstone Hearts take reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+Brimstone Hearts take:
+70% damage from
+Surge Driver
+'s comet and
+Supernova
+'s stealth strike explosion.
+66% damage from
+Celestus
+' mini scythes.
+
+[SECTION: Notes]
+The Sepulcher has 53 segments in total.
+During the
+Boss Rush, Brimstone Hearts will have 10,000 maximum health regardless of difficulty.
+The Sepulcher can be killed without destroying the Brimstone Hearts. This requires 1,000,000 or more damage to be dealt in a single hit, getting past Sepulcher's 99.9999% damage reduction (without the damage being reduced to 0 due to Calamity's change to damage rounding). The fight will progress normally afterwards.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Sepulcher:
+"An amalgamation of souls and flesh given new form and purpose via necromancy. This twisted perversion of life is inspired by the auric dragons' method of revival, though it is plain to see that any grace the dragons may have had is not present here. The school of magic used to create Sepulcher was forbidden in the Deific Era, yet many still practiced it in secrecy."
+A
+sepulcher
+is a kind of tomb or burial chamber.
+When defeated, several groups of small
+passive souls
+will float out of its remains.

@@ -1,0 +1,48 @@
+== Diamond of the Deep ==
+
+[DESCRIPTION]
+The Diamond of the Deep is a craftable Hardmode accessory . While equipped it spawns abyssal spirits every 2.5 seconds which follow the player, up to a maximum of 3. The spirits are always spawned in the order of gravel spirit, hadal spirit, void spirit. Abyssal spirits disperse when the player dashes; their next action depends on the player's health:
+
+The Diamond of the Deep additionally increases water debuff damage by 60%.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: 60% increased Water debuff damage Slowly accrue up to three different abyssal spirits Dash to disperse the spirits and have them attack enemies When dispersed below 50% life , the spirits support you instead The spirits appear in order and have different effects based on color: Explodes on impact and inflicts Crush Depth / Heals for 8 HP Pierces enemies and inflicts Hellfire / Increases defense by 10 temporarily Hits multiple times and inflicts Hadopelagic Pressure / Heals 5% of max HP Spirits are transparent and silent when visibility is toggled off
+Inflicts Debuff: Crush Depth 100% chance
+Debuff duration: 4 seconds (Gravel Spirit)
+Debuff tooltip: Crushed by aquatic pressure
+Inflicts Debuff: Hellfire 100% chance
+Debuff duration: 5 seconds (Hadal Spirit)
+Debuff tooltip: Slowly losing life
+Inflicts Debuff: Hadopelagic Pressure 100% chance
+Debuff duration: 0.5 seconds (Void Spirit)
+Debuff tooltip: Rapidly sinking to a watery grave
+Rarity: 
+Sell: 9
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Sea Spirit Amulet
+1
+Abyss Gravel
+10
+Depth Cells
+5
+Pyre Mantle
+10
+Scoria Bar
+5
+Voidstone
+10
+Lumenyl
+5
+Result
+Diamond of the Deep
+1

@@ -1,0 +1,29 @@
+== Moray Eel ==
+
+[DESCRIPTION]
+The Moray Eel is a Pre-Hardmode enemy that spawns in the Ocean and the 1st layer of the Abyss . It swims around when not aggressive, but as soon as the player gets too near or hits it, it will swim in their direction and attempt to attack them. If hit, it will not go passive again, even if the player is far from it.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Ocean – Abyss
+Damage: 55 / 110 / 150
+Max Life: 360 / 720 / 810
+Defense: 8
+KB Resist: 25% / 32.5% / 40%
+Inflicts debuff: Acid Venom 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Losing life
+Immune to: 
+Banner: Moray Eel Banner
+
+[SECTION: Notes]
+Moray Eels are not automatically targeted by
+minions, until they become aggressive by either getting hit or the player getting too close to them.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Moray Eel:
+"When a fish bites your heel and it looks like an eel, that's a moray. When it swims in the reef and has two sets of teeth, that's a moray. When you're slapped in the face with a slimy embrace, that's a moray."
+The first line of the Moray Eel's Bestiary entry is taken from a meme which itself references the song
+That's Amore.

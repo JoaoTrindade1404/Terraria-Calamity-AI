@@ -1,0 +1,518 @@
+== Minions ==
+
+[DESCRIPTION]
+Minions are secondary characters and the main vessel of attack for the Summoner class. The Calamity Mod adds a variety of new minions that can be summoned with weapons, accessories or armor sets.
+
+[SECTION: Weapons]
+Summon weapons
+are
+weapons
+which usually summon a friendly minion, attacking enemies by themselves. Summon weapons will only consume
+mana
+upon using the weapon item itself. Targets can be manually switched with the
+Interact
+(defaults to right click) key. All summon weapons will deal 0.75x their usual damage if the player is holding a weapon belonging to a different class.
+Tools
+and
+classless weapons
+will not inflict the penalty when held, and certain
+armor
+reduces the summoner penalty altogether.
+The Calamity Mod currently adds 21 Pre-Hardmode, 26 Hardmode, and 35 Post-Moon Lord summon weapons along with 5 Pre-Hardmode, 6 Hardmode, and 5 Post-Moon Lord sentry weapons. The mod does not currently add any whips.
+Pre-Hardmode
+Hardmode
+Post-Moon Lord
+Sentry Summons
+Sentry summons
+are a secondary method of attack for the summoner class. Despite being called summons, sentries can be used alongside minions for bonus damage, since sentries use separate slots and do not consume minion slots.
+Pre-Hardmode
+Item
+Sentry
+Damage
+Crafted From / Dropped By
+Notes
+Squirrel Squire Staff
+Squirrel Squire
+8
+or
+10
++
+@
+n/a
+Caustic Croaker Staff
+Nuclear Toad
+8
+Nuclear Toad
+(5% in Tier 1, 1% in Tier 2&3)
+n/a
+Polyp Launcher
+Polyp Bunch
+12
+Sold by
+Sea King
+n/a
+Rusty Beacon Prototype
+Rusty Drone
+8
+Rusty Chests
+in the
+Sulphurous Sea
+or
+Inflicts
+Irradiated
+for 2 seconds and
+Poisoned
+for 4 seconds.
+Damage is primarily inflicted through a damage over time debuff.
+Harvest Staff
+Pumpoem Nest
+26
+20
++ 20
++ 5
+@
+/
+n/a
+Hardmode
+Item
+Sentry
+Damage
+Crafted From / Dropped By
+Cryogenic Staff
+Ice Sentry
+50
+Sold by
+Archmage
+(after all
+Mechanical bosses
+have been defeated)
+Orthocera Shell
+Flying Orthocera
+53
+Orthocera
+(5% chance)
+Dreadmine Staff
+Dreadmine Turret
+60
+30
++ 30
+@
+/
+Hive Pod
+Hive
+125
+Astraglomerate
+(14.29% chance)
+Pulse Turret Remote
+Pulse Turret
+150
+12
++ 18
++ 5
++ 10
+@
+/
+Spikecrag Staff
+Spikecrag
+56
+Ravager
+(25% /
+33.33%
+chance)
+Post-Moon Lord
+Item
+Sentry
+Damage
+Crafted From / Dropped By
+Notes
+Sanctified Spark
+Profaned Energy
+128
+Impious Immolator
+(6.67% chance)
+n/a
+Guidelight of Oblivion
+Soul Lantern
+75
+Scryllar
+(5% chance after
+Providence
+has been defeated)
+n/a
+Aqua's Scepter
+Storm Cloud
+65
++
++ 3
+@
+/
+n/a
+Cadaverous Carrion
+Old Duke Head
+384
+The Old Duke
+(25% /
+33.33%
+chance)
+n/a
+Atlas Munitions Beacon
+Atlas Munitions Turret
+150
+XM-05 Thanatos
+(100% chance)
+Does not consume sentry or minion slots.
+Only one turret may exist at a time.
+
+[SECTION: Accessories]
+Pre-Hardmode
+Item
+Minion
+Damage
+Crafted From / Dropped By
+Notes
+Luxor's Gift
+File:Green Sign.png
+Green Sign
+Varies
+Desert
+shrine
+Damage is shared with the weapon used to summon the minion.
+Only one can be summoned at a time.
+Does not use a buff.
+Fungal Clump
+Fungal Clump
+10
+Crabulon
+(100% chance)
+Heals the player.
+Hardmode
+Item
+Minion
+Damage
+Crafted From / Dropped By
+Notes
+Howl's Heart
+Howl
+45
+Sold by
+Wizard
+n/a
+Elemental in a Bottle
+Sand Elemental
+45
+Sand Elemental
+(20% /
+33.33%
+chance)
+n/a
+Rare Elemental in a Bottle
+Rare Sand Elemental
+n/a
+Sand Elemental
+(10% /
+16.67%
+chance)
+Heals the player.
+Deals no damage.
+Eye of the Storm
+Cloud Elemental
+45
+Cloud Elemental
+(33.33% chance)
+n/a
+Rose Stone
+Brimstone Elemental
+60
+Brimstone Elemental
+(25% /
+33.33%
+chance)
+n/a
+Pearl of Enthrallment
+Anahita
+65
+Leviathan and Anahita
+(25% /
+33.33%
+chance)
+Floats over the player's head.
+Heart of the Elements
+Elementals
+90
+n/a
+90
+90
+90
++
++
++
++
++ 6
+@
+Water Elemental floats over the player's head.
+Rare Sand Elemental heals the player instead of attacking.
+Post-Moon Lord
+Item
+Minion
+Damage
+Crafted From / Dropped By
+Notes
+Profaned Soul Artifact
+Healer Guardian
+n/a
+5
++ 25
++ 25
+@
+/
+Heals the player.
+Deals no damage.
+Profaned Soul Artifact
+Defensive Guardian
+52
+5
++ 25
++ 25
+@
+/
+Grants profaned soul shield when summoned.
+5 profaned rocks orbit the shield and burst outwards when it is destroyed.
+Only the rocks deal damage.
+Profaned Soul Artifact
+Offensive Guardian
+52
+5
++ 25
++ 25
+@
+/
+Grants stat bonuses when summoned.
+Attacks by dashing at enemies or firing a burst of spears.
+Angelic Alliance
+Archangel
+n/a
++
++
++
++ 1exo
++
++ 5
+@
+Heals the player.
+Fires lasers at enemies dealing 10% of the minion's damage and splitting for more damage.
+Profaned Soul Crystal
+Profaned Guardians
+495 (Defensive Guardian)
+346 (Offensive Guardian)
+Providence, the Profaned Goddess
+(
+100%
+chance if defeated only with the Profaned Soul Artifact)
+or
++ 5
++ 50
++ 100
+@
+Only functional after
+Supreme Witch, Calamitas
+and the
+Exo Mechs
+have been defeated.
+Similar functionality to the Profaned Soul Artifact variants.
+
+[SECTION: Armor Set Minions]
+Pre-Hardmode
+Armor
+Minion
+Damage
+Notes
+Victide Mask
+Sea Snail
+7
+Floats over the player's head while they are moving.
+Inflicts
+Poisoned
+for 3 seconds.
+Aerospec Helmet
+Valkyrie
+25
+n/a
+Statigel Hood
+Baby Slime God
+33
+Color depends on which
+Evil biome
+the world has.
+Hardmode
+Armor
+Minion
+Damage
+Notes
+Mollusk armor
+Shellfish
+70
+Two Shellfish are summoned by the armor.
+Forbidden Circlet
+Forbidden Sign
+100
+Floats behind the player.
+Pressing
+Armor Set Bonus
+will summon an Ancient Storm for 50 mana.
+Affected by Summoner and
+Rogue
+base damages.
+Daedalus Mask
+Daedalus Crystal
+95
+Floats over the player's head.
+Inflicts
+Frostbite
+for 3 seconds.
+Hydrothermic Helmet
+Hydrothermic Vent
+190
+Floats over the player's head.
+Inflicts
+Hellfire
+for 3.33 seconds.
+Plaguebringer armor
+Lil' Plaguebringer
+80
+Inflicts
+Plague
+for 2 seconds.
+Nearby summons deal 10-20 extra flat damage.
+Post-Moon Lord
+Armor
+Minion
+Damage
+Notes
+Bloodflare Wyvern Helm
+Phantom Mine
+3750
+Three mines are summoned, orbiting the player.
+Silva Horned Hood
+Silva Crystal
+600
+Floats over the player's head.
+Auric Tesla Space Helmet
+Post-Moon Lord Armor set minions
+3750
+600
+Three mines are summoned, orbiting the player.
+Silva Crystal floats over the player's head.
+Demonshade armor
+Red Devil
+10000
+The Red Devil is affected by summon damage bonuses.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

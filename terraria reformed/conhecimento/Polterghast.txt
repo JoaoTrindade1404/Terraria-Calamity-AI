@@ -1,0 +1,361 @@
+== Polterghast ==
+
+[DESCRIPTION]
+"Long-dead prisoners seek their zealous revenge..."
+
+Polterghast is a post- Moon Lord boss . While it is optional, it is highly recommended to fight it before challenging The Devourer of Gods .
+
+Defeating Polterghast will provide the player with Ruinous Souls , a material used to craft powerful equipment. Additionally, minibosses in the Abyss will begin dropping weapons upon its defeat, and the final tier of the Acid Rain event will become unlocked.
+
+[STATISTICS]
+Type: Boss
+Environment: Dungeon
+Damage: 120 / 240 / 360 (Contact) 120 / 240 / 360 (Phantom Shot) 130 / 260 / 390 (Phantom Blast)
+Max Life: 280,000 / 448,000 / 672,000 / 571,200 / 856,800
+Defense: 90
+DR: 20%
+KB Resist: 100%
+Inflicts debuff: Moon Bite 100% chance
+Debuff duration: 15 seconds (Contact)
+Debuff tooltip: You are unable to absorb healing effects
+Immune to: 
+
+[SECTION: Summoning]
+If Polterghast has not yet been defeated in the world, it will spawn after the player kills 30
+Phantom Spirits, which can be found in the
+Dungeon
+after the
+Moon Lord
+has been defeated. Its spawn will be forewarned by two
+status messages
+:
+"Wails echo through the dilapidated dungeon halls..."
+upon killing the 10th Phantom Spirit, then
+"Long-dead prisoners seek their zealous revenge..."
+upon killing the 20th Phantom Spirit. Polterghast immediately spawns upon killing the 30th Phantom Spirit.
+Alternatively, Polterghast can be summoned manually at any time by using a
+Necroplasmic Beacon
+in the Dungeon. After defeating the boss once, this becomes the only way to summon it.
+
+[SECTION: Behavior]
+Polterghast behaves similarly to
+Plantera, chasing the player quickly while using four long hooks to grapple on tiles. In the second phase, its hooks will detach and begin firing projectiles independently, before re-attaching in the final phase as Polterghast summons an unbound clone of itself.
+If the player is on the surface, the boss will enrage for a few seconds before despawning.
+Phase 1
+Polterghast follows a Plantera-like behavior, placing its hooks on nearby tiles to quickly pull itself towards the player.
+Polterghast alternates between moving slowly while firing a spread of 6 slow
+Phantom Shots
+and moving more quickly while firing a spread of 6 fast
+Phantom Blasts
+that can pass through tiles.
+Polterghast periodically stops firing projectiles and glows red, positioning itself diagonally to the player before charging at them once.
+Transitions to Phase 2 at 50% /
+65%
+/
+80%
+/
+90%
+health.
+Phase 2
+Polterghast's hooks detach from their chains, and they begin independently moving and firing
+Phantom Shots
+at the player which pass through tiles.
+Hooks will not fire phantom shots while Polterghast is charging.
+Polterghast moves more quickly and deals more contact damage.
+Polterghast begins firing a spread of 7
+Potent Phantom Shots
+or
+Potent Phantom Blasts, which travel faster, further, and deal slightly more damage.
+Polterghast charges a second time while it is glowing red.
+Transitions to Phase 3 at 20% /
+35%
+/
+50%
+/
+60%
+health.
+Phase 3
+Upon entering Phase 3, Polterghast summons a clone of itself. The clone behaves similar to Polterghast, staying within the hooks and alternating with Polterghast in chasing the player.
+The clone can be killed; however, killing the clone will cause Polterghast to be more aggressive.
+Polterghast's hooks move slower and less often. The chains reappear and the hooks no longer fire phantom shots.
+Polterghast moves significantly faster and deals even more contact damage. Additionally, it fires a spread of 8 blue or red phantom shots every 7 seconds.
+If the clone has been killed, Polterghast will instead fire a spread of 10 blue or red phantom shots.
+While glowing, the clone positions itself on the other side of Polterghast and charges up to 3 times in tandem with Necroplasm.
+If the clone has been killed, Polterghast charges 4 times instead, and its charges are much faster.
+When at 10% /
+20%
+/
+35%
+/
+45%
+health, Polterghast begins summoning up to 2
+Happy Phantom Spirits, which will also fire
+Potent Phantom Shots
+at the player which pass through tiles.
+When at 5% /
+10%
+/
+15%
+/
+20%
+health, Polterghast begins to move more quickly as a last-ditch effort to attack the player and will also stop summoning Happy Phantom Spirits.
+In
+Expert Mode
+Polterghast's velocity and acceleration are greater in all 3 phases.
+The rate of phantom shots and phantom blasts fired by Polterghast is increased.
+This includes their red versions in later phases.
+Phantom and potent phantom shots will turn around and move towards the player's position after traveling a moderate distance.
+Polterghast's hooks can travel further between latches.
+In its third phase, Polterghast summons 3
+Phantoms
+which slowly revolve around itself. The Phantoms fire
+Phantom Orbs
+which are initially slow, but quickly accelerate towards the player.
+Phantom orbs will not deal damage until they reach maximum velocity.
+Phantoms will not fire phantom mines while Polterghast is charging.
+In
+Revengeance Mode
+Polterghast's velocity and acceleration are even greater in all 3 phases.
+Transitions to Phase 3 at 50% health instead of 33%.
+Summons
+Happy Phantom Spirits
+at 33% health instead of 20%.
+Moves much faster at 10% health instead of 5% health.
+Phantoms fire phantom orbs more often.
+In
+Death Mode
+Transitions to Phase 2 at 90% health instead of 80%.
+Transitions to Phase 3 at 60% health instead of 50%.
+Moves much faster at 25% health instead of 10% health.
+Happy Phantoms Spirits fire at an even higher frequency.
+Gains velocity and acceleration as its health decreases.
+Can hook increased distances as its health decreases.
+Hooks fire faster and more often as its health decreases.
+On the
+For the worthy
+seed
+Charges twice as frequently.
+Phantoms fire twice as fast and orbit at triple speed.
+
+[SECTION: Summons]
+Image
+Name
+Condition
+Happy Phantom Spirit
+Phase 3
+Polterghast Hook
+Statistics
+Type
+Enemy
+Environment
+Dungeon
+Damage
+0 (Contact)
+120 /
+240
+/
+360
+(Phantom Hook Shot)
+Max Life
+50,000
+Defense
+50
+KB
+Resist
+0% /
+10%
+/
+20%
+Immune to
+All
+debuffs
+except:
+Sounds
+Hurt
+Killed
+Phantom Shot
+Polterghast
+Clone
+Map icon
+Statistics
+Type
+Flying Enemy
+Environment
+Dungeon
+Damage
+168 /
+336
+/
+504
+Max Life
+62,500 /
+100,000
+/
+120,000
+/
+150,000
+/
+180,000
+Defense
+45
+DR
+10%
+KB
+Resist
+100%
+Inflicts
+debuff
+Moon Bite
+100% chance
+Debuff duration
+6 seconds (Contact)
+Debuff tooltip
+You are unable to absorb healing effects
+Immune to
+All
+debuffs
+except:
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Charge
+Phantom
+Statistics
+Type
+Flying Enemy
+Environment
+Dungeon
+Damage
+0 (Contact)
+296
+/
+324
+/
+510
+/
+352
+(Phantom Orb)
+Max Life
+20000 /
+40000
+/
+60000
+Defense
+45
+DR
+10%
+KB
+Resist
+100%
+Immune to
+All
+debuffs
+except:
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Phantom Orb Shot
+
+[SECTION: Aftermath]
+New content in the
+Abyss
+will become unlocked, signified by the status message, "The abyssal spirits have been disturbed."
+The
+Reaper Shark
+will begin dropping
+Reaper Teeth, the
+Valediction, and
+Deep Sea Dumbbell.
+The
+Eidolon Wyrm
+will begin dropping the
+Eidolic Wail, the
+Void Edge
+and the
+Eidolon Staff.
+The
+Colossal Squid
+will begin dropping
+Calamari's Lament.
+The
+Bobbit Worm
+will begin dropping the
+Bobbit Hook.
+The third tier of the
+Acid Rain
+and all of its associated content will become available, signified by the
+status message, "The souls released stir the acidic storms..."
+The
+Cyborg
+will begin selling the
+Lion Heart.
+
+[SECTION: Notes]
+Polterghast moves faster if it is currently inside tiles.
+Polterghast will turn red and the clone will briefly turn invisible when preparing a charge.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Polterghast, including
+weapon
+and
+arena
+recommendations, see
+Guide:Polterghast strategies.
+Polterghast has similar AI to
+Plantera, which means that movement strategies used during that boss fight may work here as well.
+Slowing down and observing how Polterghast behaves shortly before each of its telegraphed dashes would help dodging it, as the boss will only dash diagonally from where it is positioning itself relative to the player.
+For phase 3 especially, dodging towards an axis parallel to where Polterghast and its clone line up would make dodging both a lot easier.
+Don't rush too much when fighting its last form. The chaotic activity can easily overwhelm the player if they're careless. Take your time and be careful when dodging.
+Polterghast can be fought before any post-Moon Lord boss is defeated, although it is highly recommended to defeat the
+Storm Weaver,
+Ceaseless Void
+and
+Signus
+first. Polterghast's high speed, damage, and projectiles can easily overwhelm an unprepared player.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Polterghast:
+"The feral amalgamation that drove out the cult that once dwelled here, and inadvertently broke an alliance thought to be eternal. Many have delved into the dungeon in search of riches and knowledge long since lost, yet most simply join the spirits that have claimed this place as their own."
+Polterghast's
+theme
+is
+Feral Amalgamation, which was made by the artist
+DM DOKURO.
+Polterghast's theme used to be
+Ruin, a remix of "In the Hall of the Mountain King" from the game
+The End is Nigh.
+Polterghast's clone in Phase 3 was inspired by Pontiff Sulyvahn, a boss from the game
+Dark Souls III.
+The boss changed its name as it entered new phases in earlier versions of the mod.
+The multiple names were the result of a disagreement between one of the boss' spriters, LordMetarex, and the lead developer, Fabsol/MountainDrew. The spriter was naming his files ‘Necroplasm' and was using it as the official name for the boss. During a spoiler, the official name was revealed to be ‘Polterghast'. After an argument the developer decided to use ‘Polterghast' for the first phase and ‘Necroplasm' for the last phase. ‘Necroghast', being a combination of the two names, was used for phase two.
+The name "Necroplasm" has since been recycled for the item of the same name.
+Polterghast can be summoned after the Moon Lord is defeated, as Phantom Spirits begin spawning and its summoning item only requires Wood and
+Necroplasm.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The volatile phantasm disperses in an echoing wail."
+In the mod's source files, Phantoms are referred to as 'PhantomFuckYou'.

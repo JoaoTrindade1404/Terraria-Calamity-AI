@@ -1,0 +1,145 @@
+== Armored Digger ==
+
+[DESCRIPTION]
+The Armored Digger was a rare Hardmode enemy that spawned in the Cavern layer after Plantera had been defeated. It behaved similarly to The Destroyer , continuously ramming in the player's direction before turning around to ram again. It would also occasionally fire Saucer Scraps from its body segments, which lingered around for a moderate time before dissipating.
+
+When an Armored Digger spawned, the message "Armored Digger has awoken!" would be displayed. The Armored Digger would despawn when the player leaves the underground layer.
+
+[STATISTICS]
+Type: Burrowing Enemy
+Environment: Cavern
+Max Life: 20000 / 40000 / 45000
+KB Resist: 100%
+Immune to: All debuffs
+Banner: Armored Digger Banner
+
+[SECTION: Segments]
+Armored Digger Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+90 /
+180
+/
+243
+Max Life
+20000 /
+40000
+/
+45000
+Defense
+10
+DR
+10%
+KB
+Resist
+100%
+Armored Digger Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+70 /
+140
+/
+189
+(Contact)
+60 /
+120
+/
+162
+(Saucer Scrap)
+Max Life
+20000 /
+40000
+/
+45000
+Defense
+20
+DR
+20%
+KB
+Resist
+100%
+Armored Digger Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+55 /
+110
+/
+150
+Max Life
+20000 /
+40000
+/
+45000
+Defense
+30
+DR
+30%
+KB
+Resist
+100%
+
+[SECTION: Notes]
+Because of the Armored Diggers' unique spawning mechanics, attempting to farm it for
+Dubious Plating
+and
+Mysterious Circuitry
+is extremely inefficient.
+Armored Diggers do not replace
+Diggers, despite the latter replacing
+Giant Worms
+earlier in the game.
+Armored Diggers do not spawn if a boss is alive, there are 3 or more Town NPCs nearby, or if the player is inside the
+Dungeon,
+Jungle,
+Sunken Sea,
+Abyss, or
+Underworld.
+Armored Diggers use a custom spawn rate. As such, it can only be modified by a select few spawn rate changes.
+After spawning, it cannot be spawned again for 600 seconds. This cooldown cannot be affected by any means.
+Its base spawn rate is 0.001% (1 in 100,000) every frame. Its spawn rate can be multiplicatively modified by the following:
+Death Mode
+during a
+Blood Moon
+: 5x
+Zerg Potion
+: 2x
+Chaos Candle
+: 1.67x
+Battle Potion
+: 1.43x
+Water Candle
+: 1.25x
+Revengeance Mode
+: 1.18x
+Peace Candle
+: 0.8x
+Calming Potion
+: 0.7x
+Tranquility Candle
+: 0.6x
+Zen Potion
+: 0.5x
+Boss Effects
+: 0.02x
+
+[SECTION: Tips]
+As with most worm-type enemies,
+weapons
+or
+ammo
+with high piercing are the most effective at killing Armored Diggers.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Armored Digger:
+"Despite being relatively primitive compared to Draedon's current technology, armored diggers continue to see use to this day. Though their primary directive is mining and delivering minerals, they also once cleared room for the numerous underground laboratories."
+One of its previous sprites was intended for
+The Devourer of Gods
+but was repurposed due to it being too small.

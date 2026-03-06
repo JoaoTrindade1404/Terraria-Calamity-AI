@@ -1,0 +1,30 @@
+== Celestial Onion ==
+
+[DESCRIPTION]
+The Celestial Onion is a permanent power-up item that is dropped by the Moon Lord . Upon consumption, it permanently gives the player a sixth ( seventh ) accessory slot. It can only be used once per player, and it has no effect if a seventh accessory slot has been obtained, either from Master Mode or other mods.
+
+If the player does not have a sixth accessory slot yet, the Celestial Onion can be used, and it will grant the sixth accessory slot. However, in Expert Mode , the seventh slot will not be granted until after the player has consumed the Demon Heart .
+
+[STATISTICS]
+Type: Permanent power-up
+Use time: 30 Very Slow
+Tooltip: Permanently increases the number of accessory slots This item does nothing in Master Mode Alien power pulses inside its layers
+Rarity: 
+Sell: 2
+Research: 1 required
+
+[DROP SOURCE]
+Moon Lord → 1 (100% /100%/100% (if the player has not used theDemon Heart))
+
+[SECTION: Notes]
+If the player attempts to use a second Celestial Onion, the custom
+status message
+displayed is "
+You have already consumed a Celestial Onion. Consuming another would distort you.
+"
+If the Demon Heart has also been consumed, the seventh slot does not appear in the player's inventory while in Normal Mode, regardless of whether an item is held inside.
+The Moon Lord will not drop the Celestial Onion in Master Mode.
+
+[SECTION: Trivia]
+Previously, its internal name was "MLGRune2", a reference to its original function of activating
+Prepare to Die/Cry.

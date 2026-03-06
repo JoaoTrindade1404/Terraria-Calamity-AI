@@ -1,0 +1,22 @@
+== Hailstorm Bullet ==
+
+[DESCRIPTION]
+Hailstorm Bullets are Hardmode bullets that are sold by the Archmage for 80 each after defeating all three minibosses in the Frost Moon event . The bullets pierce once and drastically slow down when fired, quickly becoming stationary before vanishing. On hit, the bullets inflict the Frostbite debuff , while critical hits additionally inflict the Glacial State debuff on non-boss enemies and cause a flash freeze that deals 50% of the bullet's damage. The second target hit by the bullet takes half as much damage from both the bullet and the flash freeze.
+
+[STATISTICS]
+Type: Ammunition
+Damage: 12 Ranged
+Knockback: 2 (Very Weak)
+Velocity: 0.3
+Velocity Multiplier: 16x
+Tooltip: Bullets imbued with potent ice magic These bullets rapidly decelerate after being fired Critical hits cause a flash freeze, dealing additional damage and freezing normal enemies
+Inflicts Debuff: Frostbite 100% chance
+Debuff duration: 2 seconds (Bullet)
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Inflicts Debuff: Glacial State 100% chance
+Debuff duration: 5 seconds (Flash Freeze)
+Debuff tooltip: Cannot move
+Rarity: 
+Buy / Sell: 80 / 16
+Research: 99 required
+

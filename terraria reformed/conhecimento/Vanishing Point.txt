@@ -1,0 +1,93 @@
+== Vanishing Point ==
+
+[DESCRIPTION]
+The Vanishing Point is a craftable post- Moon Lord spear . When used, it fires one gravity-affected cyan beam that splits into more beams with similar properties. All beams travel for a long distance before being affected by gravity.
+
+Each usage of the Vanishing Point results in 162 orange beams at most, if the blue and pink beams do not prematurely dissipate on enemies. All beams can move through tiles.
+
+Its best modifier is Godly or Demonic . Both modifiers increase the average damage output by the same amount. However, Ruthless might be preferred if the player already has very high critical strike chance.
+
+[STATISTICS]
+Type: Weapon – Crafting material
+Damage: 240 Melee
+Knockback: 9.5 (Extremely Strong)
+Critical chance: 4%
+Use time: 45 Extremely Slow
+Velocity: 12
+Tooltip: Fires a lance beam that splits multiple times as it travels 'Rend the cosmos asunder!'
+Inflicts Debuff: Elemental Mix 100% chance
+Debuff duration: 1 second (Spear) 0.5 seconds (Projectiles)
+Debuff tooltip: A beautiful elemental symphony is flaying you alive
+Rarity: 
+Sell: 24
+Research: 1 required
+
+[SECTION: Projectile Types]
+Type
+Lifespan (seconds)
+Description
+Cyan Beam
+3
+One is initially fired by the spear.
+Releases 3 Blue Beams every second, totaling 9 Blue Beams.
+Pierces infinitely, split up to 6 times and has custom
+immunity frames.
+Blue Beam
+1.67
+Releases 3 Pink Beams every second, totaling 6 Pink Beams.
+Deals 80% of the weapon's damage, pierces twice, splits up to 3 times and has custom immunity frames.
+Pink Beam
+1.25
+Releases 3 Orange Beams after 1 second.
+Deals 64% of the weapon's damage, pierce once and split twice.
+Orange Beam
+1
+Deals 51.2% of the weapon's damage and do not pierce or split further.
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Botanic Piercer
+1
+Luminite Bar
+5
+Life Alloy
+5
+Solar Fragment
+5
+Result
+Vanishing Point
+1
+Used in
+Result
+Ingredients
+Crafting station
+Nadir
+Vanishing Point
+Auric Bar
+(5)
+Darksun Fragment
+(8)
+Twisting Nether
+(5)
+Cosmic Anvil
+total: 1 row(s)
+
+[SECTION: Notes]
+In the
+Get fixed boi
+seed, the weapon receives several changes:
+Tooltip changes to:
+Fires a lance beam that splits, like, a LOT. Way more than it ever should.
+'Rend the projectile limit asunder!'
+Cyan Beams can pass through tiles, last 5 seconds instead of 3, and split into Blue Beams 30 times instead of 3.
+
+[SECTION: Trivia]
+A
+vanishing point
+is the point in a perspective plane where parallel lines appear to converge.

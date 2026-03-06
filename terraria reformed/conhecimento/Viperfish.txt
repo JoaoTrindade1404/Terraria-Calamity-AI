@@ -1,0 +1,25 @@
+== Viperfish ==
+
+[DESCRIPTION]
+The Viperfish is an enemy that spawns in the 2nd and 3rd layers of the Abyss . It will remain passive, swimming back and forth, until the player gets too close to it or attacks it. Once provoked, it will attack by charging at the player to deal contact damage.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Abyss
+Damage: 75 / 150 / 204
+Max Life: 900 / 1800 / 2700
+Defense: 32
+KB Resist: 15% / 23.5% / 32%
+Inflicts debuff: Riptide 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Lashed at by powerful waters
+Immune to: 
+Banner: Viperfish Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Viperfish:
+"Omnivorous fish that dwell in the middle sections of the Abyss, viperfish rest firmly near the bottom of the food chain. Their wide mouth normally reserved for filter feeding can double as a means to scare off predators by mimicking the much more threatening gulper eels."
+Like real
+Viperfish, they both are predators and live in the extreme depths of the ocean.

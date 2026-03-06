@@ -1,0 +1,41 @@
+== Mauler ==
+
+[DESCRIPTION]
+The Mauler is a post- Moon Lord mini boss that spawns during Tier 3 of the Acid Rain event . It swims towards the player and alternates between three attacks at random, each telegraphed by a different roar.
+
+If it is out of the water for too long, it will start repeatedly using its charge attack until it lands back in water again.
+
+It can be detected with the Lifeform Analyzer .
+
+[STATISTICS]
+Type: Miniboss – Aquatic
+Environment: Acid Rain
+Damage: 135 / 270 / 405 (Contact) 110 / 220 / 330 (Bubble, Droplet)
+Max Life: 90,000 / 144,000 / 216,000
+Defense: 50
+KB Resist: 100%
+Inflicts debuff: Irradiated 100% chance
+Debuff duration: 7 seconds (Contact) 2 seconds (Bubble) 1 second (Droplet)
+Debuff tooltip: Your skin is burning off
+Immune to: 
+
+[SECTION: Notes]
+Shark Fins
+dropped by the Mauler will be brown in color, much like the Shark Fins dropped by
+Sand Sharks.
+In the
+Get fixed boi
+seed, Maulers explode into a circle of 50 sulphuric acid mists and bubbles upon death.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Mauler:
+"Powerful radiation has caused prehistoric genes to reawaken in this shark, granting it overwhelming speed and strength. The insatiable hunger of this beast draws it to the shoreline during acidic rainstorms for a feeding frenzy."
+The Mauler formerly spawned randomly in the
+Sulphurous Sea
+regardless of progression or what events were taking place.
+Additionally, when out of the water for too long, the Mauler exploded instead of trying to charge back into the water. This method of killing the Mauler did not give any loot.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The brutish shark looks elsewhere to turn its aggression."

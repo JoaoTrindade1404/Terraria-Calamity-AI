@@ -1,0 +1,35 @@
+== Brimstone Fish ==
+
+[DESCRIPTION]
+The Brimstone Fish was a fishing catch caught in lava in the Brimstone Crag with a variable chance.
+
+[STATISTICS]
+Type: Crafting material
+Tooltip: Fire is a living being
+Rarity: 
+Sell: 8
+Research: 3 required
+
+[SECTION: Crafting]
+Used in
+Result
+Ingredients
+Crafting station
+Seafood Dinner
+hist
+Brimstone Fish
+(2)
+Cooking Pot
+or
+Cauldron
+total: 1 row(s)
+
+[SECTION: Notes]
+Due to how the fishing catch chance was coded, the chance to catch the Brimstone Fish depended on a few variables:
+The base chance was 40%:
+If the player was under the effects of a
+Crate Potion, subtract 10%
+If the player had not yet killed
+Providence, add 10%
+If the world was in
+Pre-Hardmode, add 11%

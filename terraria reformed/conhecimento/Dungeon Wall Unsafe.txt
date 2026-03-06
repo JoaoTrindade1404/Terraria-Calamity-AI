@@ -1,0 +1,20 @@
+== Dungeon Wall Unsafe ==
+
+[DESCRIPTION]
+Dungeon Walls Unsafe were background walls that were sold by the Clothier for 10 each.
+
+They came in 9 variants - brick, slab, and tiled, each in blue, green, and pink. They had the same ID as naturally occurring Dungeon Brick Walls when placed, and thus allowed NPC spawns even when placed by the player. One could use them to create a functioning Dungeon anywhere in the world, as long as the other requirements (e.g. having 250 Dungeon Bricks onscreen) were met.
+
+[STATISTICS]
+Type: Wall
+Placeable: 
+Use time: 15 Average
+Rarity: 
+Buy / Sell: 10 / No value
+Research: 400 required
+
+[SECTION: Notes]
+Upon placing, destroying, and picking the walls up again the player would not receive unsafe walls and would instead get their normal variant, which when placed again would not count as a dungeon biome and would prevent NPC spawns.
+Enemies of a certain wall type (Tiled Walls for
+Diabolists, Slab Walls for
+Skeleton Snipers, etc) will only spawn if that wall type is placed behind the block that they would spawn on as well. By default, Brick Wall enemies will spawn in front of all Dungeon walls regardless of type, if that same type is not also behind the floor's blocks.

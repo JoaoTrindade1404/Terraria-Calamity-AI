@@ -1,0 +1,40 @@
+== Wulfrum Controller ==
+
+[DESCRIPTION]
+The Wulfrum Controller is a craftable Pre-Hardmode summon weapon . When used with its primary function (left-click), it summons a Wulfrum Droid minion that floats by the player and attacks nearby enemies by firing green energy bolts that cannot pierce but can curve towards nearby enemies. The droid waits a random time from 0.49-1.83 seconds between shots, and recoils in the opposite direction of its shot while shooting.
+
+When holding with its secondary function (right-click), the droid will become supercharged, stop attacking enemies and will be recalled to the closest player from the cursor. When close enough to the player, it will emit a short pulse trail that connects to the player, granting them 3 defense and 1 life regen per existing droid. If the player has the Rover Drive equipped, it is also capable of recovering the protection matrix at a 33.33% chance per 1.83 seconds.
+
+Its best modifier is Ruthless . The Mythical modifier provides the widest array of stat bonuses, but these primarily affect the initial summon rather than the resulting minion. Additionally, minions cannot deal critical hits . The only lasting advantage a Mythical Wulfrum Controller has over a Ruthless one is knockback .
+
+[STATISTICS]
+Type: Weapon
+Damage: 16 Summon
+Knockback: 0.5 (Extremely Weak)
+Mana cost: 10
+Use time: 34 Very Slow
+Velocity: 10
+Tooltip: Summons a wulfrum droid to fight for you Hold ⚷ Open / Activate while holding the remote to switch all of your drones between regular and supercharge mode Supercharged droids will stop attacking and focus wulfrum energy onto you Supercharged droids provide +0.5 HP/s life regen and 3 defense per droid Can also be used to heal other players by keeping your mouse cursor close enough to them
+Grants Buff: Wulfrum Droid
+Buff tooltip: The wulfrum droid will protect you
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Wulfrum Metal Scrap
+10
+Result
+Wulfrum Controller
+1
+
+[SECTION: Notes]
+The Wulfrum Droid will randomly emote when not attacking, indicated by its chirp sound.
+It will also emit a sweat emote while it catches up with the player.

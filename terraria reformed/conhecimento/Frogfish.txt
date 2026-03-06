@@ -1,0 +1,25 @@
+== Frogfish ==
+
+[DESCRIPTION]
+The Frogfish is a Pre-Hardmode enemy that spawns in the Ocean . It stays invisible on the sand, waiting for the player to come near or hit it. When aggressive, it will swim towards the player to deal contact damage and inflict them with the Acid Venom debuff .
+
+[STATISTICS]
+Type: Aquatic
+Environment: Ocean
+Damage: 25 / 50 / 66
+Max Life: 100 / 200 / 300
+Defense: 10
+KB Resist: 50% / 55% / 60%
+Inflicts debuff: Acid Venom 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Losing life
+Immune to: 
+Banner: Frogfish Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Frogfish:
+"Well-camouflaged and prepared to strike at any moment, Frogfish show that the ocean is rarely as serene as it seems. There are few places where one can find true peace here in the heart of what once was an empire unrivaled."
+Just like their
+real-life counterparts, Frogfish camouflage into the ocean floor and wait for prey until they lunge and attack.

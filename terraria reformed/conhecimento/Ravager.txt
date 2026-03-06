@@ -1,0 +1,560 @@
+== Ravager ==
+
+[DESCRIPTION]
+"A sickening flesh golem built for the sole purpose of savage, relentless destruction."
+
+The Ravager is a Hardmode boss that can be fought anywhere on the Surface . On top of dropping a unique set of weapons and accessories , its purpose is to act as an efficient, though not necessarily easy, means of acquiring Life Alloys , Cores of Calamity , and other materials via Fleshy Geodes .
+
+This boss receives a significant buff after Providence, the Profaned Goddess has been defeated, and it will begin to drop large amounts of Bloodstone as well via Necromantic Geodes .
+
+[STATISTICS]
+Type: Boss
+Environment: Surface
+Max Life: Total: 100,000 / 188,000 / 226,400 / 287,400 / 339,600 (Pre- ) 400,000 / 752,000 / 905,600 / 1,149,600 / 1,358,400 (Post- )
+KB Resist: 100%
+Inflicts debuff: Weak Petrification
+Debuff duration: Infinite in Phase 2
+Debuff tooltip: Your vertical movement is weakened
+Immune to: 
+
+[SECTION: Spawn]
+The Ravager can be spawned with the
+Death Whistle. It can be spawned anywhere on the Surface as long as it has space to fall onto the player.
+When summoned, The Ravager will make a screaming sound instead of the regular boss roar.
+
+[SECTION: Behavior]
+The Ravager acts in a similar manner to
+Golem, in that it is primarily grounded, travels by jumping, attacks the player by launching its claws at them as well as its head firing various projectiles, and its body is immune to damage until all of its limbs and attached head are defeated.
+Attacks
+Every few seconds, the Ravager performs a far and tall jump towards the player. If the player moves under it, it slams down, changing its horizontal speed to try to land on them. The rate at which these jumps occur increases the less health its limbs have.
+After the legs have been defeated, the slam will deal less damage.
+The Ravager's claws launch out at the player at set intervals, retracting after they take damage or travel 45 tiles away from the Ravager. The speed and rate at which the claws launch out increases as their health decreases.
+Every 7 seconds, the Ravager's head fires a
+nuke
+straight up, which homes in on the player if it is not close to them and explodes after 9 seconds.
+Once defeated, the head detaches itself and hovers below the player. Every 10 seconds, the head fires 3
+red bolts
+and a nuke at the player, floating to either the top left or top right of the player as it does before returning to its original position.
+The red bolts shot by the head travel through tiles for the first 0.4 seconds after they are fired, for a distance of approximately 16 tiles.
+When the head and all limbs are defeated, Ravager's body becomes vulnerable and will continue to perform jump attacks until it has been defeated.
+In
+Expert Mode
+The height of the Ravager's jumps is greatly decreased, but their speed increases as the Ravager's health decreases.
+Upon landing after a jump, the Ravager alternates between summoning the following:
+2 tall Rock Pillars that, when the Ravager lands after jumping again, are launched in a tall arc in the direction the player is away from the Ravager. The Rock Pillars can be destroyed but are also automatically destroyed if the player touches them or when they land on a solid surface or platform after being launched.
+The pillars are summoned 27 blocks to the left and right of the player.
+2 Flame Pillars that fire blue flames into the air. The Flame Pillars can be destroyed but are automatically destroyed after 4 seconds.
+The pillars are summoned 45 blocks to the left and right of the player.
+The direction the blue flames are shot at cycle between straight up, angled slightly to the right, and angled slightly to the left.
+Once all of the Ravager's limbs are destroyed, it enters a second phase. During this phase, the
+Weak Petrification
+debuff is applied to all players, essentially forcing them to the ground by reducing their flight time by 50% and disabling most additional jumps.
+The detached head will still continue to fire red bolts and nukes.
+The Ravager jumps into the air, hovering above and towards the player if they are not vertically aligned with it. Once it is vertically aligned, it pauses for a brief moment before quickly slamming down. The speed the Ravager jumps and slams down increases as its health decreases.
+The Ravager will only deal contact damage while slamming downwards during this jump.
+In
+Revengeance Mode
+The Ravager jumps more frequently.
+The Ravager's jumps in Phase 1 have a chance of being the tall jumps in Classic Mode, the short jumps in Expert Mode, or an extra tall jump that gains height the higher up the player is compared to it, up to a maximum of 135.43 blocks.
+The homing nukes track the player more accurately and are much faster.
+In
+Death Mode
+The Ravager's jumps gain even more speed as its health decreases.
+The Ravager's claws are always launched at maximum speed.
+Flame Pillars fire blue flames more quickly, firing a total of 5 flames before despawning instead of 3.
+The speed of the red bolts fired by the detached head is doubled.
+On the
+For the worthy
+seed
+Jumps more frequently.
+Spawns a pair of Rock Pillars every time it stomps.
+
+[SECTION: Parts]
+Ravager Head
+Statistics
+Type
+Boss
+Environment
+Surface
+Damage
+0 (Contact)
+Nuke:
+70 /
+140
+/
+210
+(Pre-
+)
+120 /
+240
+/
+360
+(Post-
+)
+Max Life
+20,000 /
+40,000
+/
+45,000
+(Pre-
+)
+80,000 /
+160,000
+/
+180,000
+(Post-
+)
+Defense
+40 (Pre-
+)
+80 (Post-
+)
+DR
+15%
+KB
+Resist
+100%
+Inflicts
+debuff
+Heavy Bleeding
+100% chance
+Debuff duration
+3 seconds (Nuke, Pre-
+)
+Debuff tooltip
+That's gonna need stitches
+Inflicts
+debuff
+Laceration
+100% chance
+Debuff duration
+3 seconds (Nuke, Post-
+)
+Debuff tooltip
+You're a bloody mess
+Sounds
+Hurt
+Nuke
+Nuke Explosion
+Ravager Body
+Statistics
+Type
+Boss
+Environment
+Surface
+Damage
+0 (Contact)
+Phase 1 Jump, Phase 2 Stomp:
+90 /
+180
+/
+270
+(Pre-
+)
+135 /
+270
+/
+405
+(Post-
+)
+Max Life
+30,000 /
+48,000
+/
+86,400
+/
+61,200
+/
+110,160
+(Pre-
+)
+120,000 /
+192,000
+/
+345,600
+/
+244,800
+/
+440,640
+(Post-
+)
+Defense
+55 (Pre-
+)
+110 (Post-
+)
+DR
+35%
+KB
+Resist
+100%
+Inflicts
+debuff
+Armor Crunch
+100% chance
+Debuff duration
+8 seconds (Contact)
+Debuff tooltip
+Your armor is shredded
+Inflicts
+debuff
+On Fire!
+50% chance
+Debuff duration
+5-7 seconds (Fireball)
+Debuff tooltip
+Slowly losing life
+Sounds
+Hurt
+Killed
+Jump
+Stomp
+Pillar Summon
+Ravager Claw
+Statistics
+Type
+Boss
+Environment
+Surface
+Damage
+0 (Contact)
+Punch:
+75 /
+150
+/
+225
+(Pre-
+)
+112 /
+225
+/
+337
+(Post-
+)
+Max Life
+12,500 /
+25,000
+/
+28,125
+(Pre-
+)
+50,000 /
+100,000
+/
+112,500
+(Post-
+)
+Defense
+40 (Pre-
+)
+80 (Post-
+)
+DR
+15%
+KB
+Resist
+100%
+Inflicts
+debuff
+Heavy Bleeding
+100% chance
+Debuff duration
+4 seconds (Contact, Pre-
+)
+Debuff tooltip
+That's gonna need stitches
+Inflicts
+debuff
+Laceration
+100% chance
+Debuff duration
+4 seconds (Contact, Post-
+)
+Debuff tooltip
+You're a bloody mess
+Sounds
+Hurt
+Killed
+Punch
+Ravager Leg
+Statistics
+Type
+Boss
+Environment
+Surface
+Damage
+0
+Max Life
+12,500 /
+25,000
+/
+28,125
+(Pre-
+)
+50,000 /
+100,000
+/
+112,500
+(Post-
+)
+Defense
+40 (Pre-
+)
+80 (Post-
+)
+DR
+15%
+KB
+Resist
+100%
+Sounds
+Hurt
+Killed
+Ravager Head
+Phase 2
+Statistics
+Type
+Boss
+Environment
+Surface
+Damage
+0 (Contact)
+Nuke:
+70 /
+140
+/
+210
+(Pre-
+)
+120 /
+240
+/
+360
+(Post-
+)
+KB
+Resist
+100%
+Sounds
+Hurt
+Killed
+Missile
+Missile Impact
+Nuke
+Nuke Explosion
+
+[SECTION: Summons]
+Fortune and glory, kid.
+Expert Mode-Only Content
+: This information applies
+only
+to
+Expert Mode
+and Expert Mode worlds.
+Rock Pillar
+Statistics
+Type
+Enemy
+Damage
+0 (Contact)
+90 /
+180
+/
+270
+(Launched)
+Max Life
+5000 /
+10000
+/
+11250
+(Pre-
+)
+20000 /
+40000
+/
+45000
+(Post-
+)
+Defense
+50
+DR
+30%
+KB
+Resist
+100%
+Inflicts
+debuff
+Armor Crunch
+100% chance
+Debuff duration
+4 seconds
+Debuff tooltip
+Your armor is shredded
+Immune to
+All
+debuffs
+Resistances
+Cold
+-
+Water
+Vulnerable
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Spawn
+Explode
+Flame Pillar
+Statistics
+Type
+Enemy
+Environment
+Surface
+Damage
+0 (Contact)
+Blue Flame:
+60 /
+120
+/
+180
+(Pre-
+)
+100 /
+200
+/
+300
+(Post-
+)
+Max Life
+3500 /
+7000
+/
+7875
+(Pre-
+)
+14000 /
+28000
+/
+31500
+(Post-
+)
+Defense
+35
+DR
+20%
+KB
+Resist
+100%
+Inflicts
+debuff
+Frostburn
+100% chance
+Debuff duration
+3 seconds (Blue Flame)
+Debuff tooltip
+It's either really hot or really cold. Either way it REALLY hurts
+Immune to
+All
+debuffs
+Resistances
+Cold
+-
+Water
+Vulnerable
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Flame
+
+[SECTION: Resistances]
+All limbs take reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+The Ravager takes:
+50% damage from
+Aegis Blade
+'s explosion,
+Icicle Arrows
+and
+true melee
+hits.
+65% damage from
+Flying Dragon.
+70% damage from
+Aurora Blazer
+and
+Flak Kraken.
+75% damage from
+Lucrecia.
+80% damage from
+The Hive.
+
+[SECTION: Notes]
+Rock Pillars will not deal contact damage until they are launched, which will give the player enough time to avoid them.
+Flame Pillars can fire blue flames high enough for the player to run below them. However, any height gain can be dangerous as player can get hit by the flame.
+Ravager cannot be summoned below the surface layer.
+When Ravager spawns during the
+Boss Rush, it plays the sound of the
+Death Whistle
+being used.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Ravager, including
+weapon
+and
+arena
+recommendations, see
+Guide:Ravager strategies.
+During Phase 1, fly in an arc above it to dodge the boss.
+The Ravager's large health pool can make this boss take a long time to defeat, especially post-Providence.
+Using an item with a dash ability or having a speed boost will make it easy to dodge the Ravager's missiles, as they are slow and cannot make sharp turns.
+Every second jump the Ravager makes, the Flame Pillars will spawn by the player. Keep this in mind to prevent running into them, especially while mid-air.
+By having the minimap out, the player can see when exactly the boss is jumping by looking at its icon on the map.
+The Ravager can be summoned as soon as Hardmode begins, though it is intended to be post-
+Golem
+in difficulty.
+The player can dash through rock pillars without taking any damage.
+Keeping Treasure Bags unopened until after defeating Providence can be used to obtain Necromantic Geodes without having to fight a buffed Ravager.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Ravager:
+"The mangled reincarnation of the God of Sacrifices, given life once more. Necromancers sworn to his faith returned his broken body to his temple, offering their own lives as sacrifice so they could reverse his Death. Yet, necromancy is an imperfect art, and the god has very little of his mind left, simply destroying all it comes across."
+The Ravager's
+theme
+is
+Open Frenzy, which was composed by the artist
+DM DOKURO.
+DM DOKURO has commented that the song has a motif related to one of his older pre-Calamity works.
+Unlike
+The Plaguebringer Goliath, the Ravager can be fought as soon as Hardmode begins. Crafting the Death Whistle requires
+Solar Tablet Fragments
+and
+Lihzahrd Bricks
+obtained from
+Bohldohrs
+in the Jungle Temple, which can be accessed with a
+crafting recipe
+for the
+Temple Key.
+The Ravager's scream is an unused sound in the game called "Roar_2.wav"
+The screaming sound played in the boss' summoning is the same sound played when the player has the
+Cosmic Plushie
+equipped and is in a dark area.
+The Ravager was formerly referred to in the mod's files as "Scavenger."
+The reasoning for this was because there was originally going to be an enemy named the Scavenger, who would use the original Ravager sprites.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The Ravager resumes its aimless, horrific rampage."

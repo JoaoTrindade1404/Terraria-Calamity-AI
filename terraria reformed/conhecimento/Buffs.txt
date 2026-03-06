@@ -1,0 +1,274 @@
+== Buffs ==
+
+[DESCRIPTION]
+Buffs are positive status effects granted to a player upon consuming, equipping, or activating various items. Active buffs are shown as icons below the hotbar, along with their remaining duration.
+
+This is a comprehensive list of all buffs added by the Calamity Mod.
+
+[SECTION: FromBuff potions]
+These buffs are provided from
+potions
+and are consumed upon use.
+
+[SECTION: From Friendly NPCs]
+Icon
+Name
+From
+Effect
+Tooltip
+Amidias' Blessing
+Sea King
+'s "Help" option
+Unlimited water breathing for the duration of the buff, bypasses the effects of the Abyss.
+You are blessed by Amidias
+Lets you breathe underwater, even in the Abyss!
+Just don't get hit...
+Mushy
+Crabulon
+(passive)
+Increases life regen by
+1 HP/s
+and defense by 6.
+Increased defense by 5 and life regen by 1HP/s
+
+[SECTION: From Items and the Environment]
+Icon
+Name
+From
+Effect
+Tooltip
+Adrenaline Mode
+Adrenaline Meter
+Increases damage dealt by 150%.
+Can be upgraded to increase damage dealt by 210%.
+Total damage multiplied by {0}x
+Chaos Candle
+Chaos Candle
+Increases all spawn rates by 66.67% and maximum spawn count by 150%
+Spawn rates around the candle are boosted!
+Corruption Effigy
+Corruption Effigy
+Increases nearby players' movement speed by 10% and crit chance by 10%. Decreases nearby players' damage reduction by 5%.
+The corruption empowers you
+Crimson Effigy
+Crimson Effigy
+Increases nearby players' damage by 15% and defense by 10. Decreases nearby players' maximum health by 10%.
+The crimson empowers you
+Effigy of Decay
+Effigy of Decay
+Grants immunity to the water of the
+Sulphurous Sea
+and the ability to breathe underwater.
+The sulphuric waters empower you
+Limber
+Weightless Candle
+Boost movement speed, flight time, and acceleration by 10%.
+The floating flame seems to uplift your very spirit
+Rage Mode
+Rage Meter
+Increases damage dealt by 35%.
+Total damage multiplied by 1.35x
+Resilience
+Resilient Candle
+Increases the effectiveness of defense by 10%.
+Neither rain nor wind can snuff your undying flame
+Spite
+Spiteful Candle
+Enemy damage taken is increased by 0.07x, bypassing enemy defense and damage reduction.
+The hateful, flickering glow fuels your ire
+Tranquility Candle
+Tranquility Candle
+Decreases enemy spawn rates by 28.57% and maximum spawn count by 60%.
+Spawn rates around the candle are reduced!
+Trippy
+Odd Mushroom
+Creates rainbow
+Brain of Cthulhu
+-like hallucinations with heat distortion.
+You see the world for what it truly is...
+Vigor
+Vigorous Candle
+Boost life regeneration by 0.4% of the player's maximum health per second, regardless of the player's actions.
+The brilliant light suffuses you with hope
+
+[SECTION: From OtherWeapons]
+Icon
+Name
+From
+Effect
+Tooltip
+Avertor Bonus
+Corpus Avertor
+Increases damage by 10% and life regen by
+2 HP/s.
+Boosted damage and life regeneration
+Coral Symbiosis
+Coral Spout
+Coral Spout charges up 1.25x faster and deals 2 extra damage
+Coral Spout charges up faster and deals 2 extra damage
+Cosmic Freeze
+Cosmic Discharge
+Freezes nearby enemies and increases life regeneration.
+You feel as cold as the empty expanse of outer space
+Grax Boost
+Grax
+Increases defense by 30, damage reduction by 10%, melee speed by 10%, and melee damage by 20%.
+Your defenses and muscles are strong
+Haste
+Chronomancer's Scythe
+Increases movement speed and acceleration by 5%
+Increased movement speed and acceleration
+
+[SECTION: FromMounts]
+Icon
+Name
+From
+Tooltip
+Andromeda
+Flamsteed Ring
+You're controlling a piece of history
+Andromeda
+Flamsteed Ring
+You're controlling a small piece of history
+Brimstone Mount
+Brimrose
+The seat is toasty. That is all
+Bumbledoge
+Folly Feed
+Wait a second. That's not right...
+The Cart of Gods
+The Cart of Gods
+Riding a cosmic terror
+Exo Chair
+Exo Box
+Riding a physics defying gamer chair
+Gaze of Crysthamyr
+Gaze of Crysthamyr
+You are riding a shadow dragon
+Marnite Lift
+Marnite Architect armor
+Do you even..?
+Onyx Excavator
+Onyx Excavator Key
+Drill
+Rimehound
+Tundra Leash
+You are riding an angry dog
+Squishy Bean
+Suspicious Looking Jelly Bean
+BEAN MAN. BEAN DO T H E B EA N IS HER E
+
+[SECTION: See also]
+Buffs
+on the vanilla wiki.
+Debuffs
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

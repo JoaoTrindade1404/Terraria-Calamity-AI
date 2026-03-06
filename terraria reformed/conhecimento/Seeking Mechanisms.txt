@@ -1,0 +1,83 @@
+== Seeking Mechanisms ==
+
+[DESCRIPTION]
+Seeking Mechanisms are craftable Pre-Hardmode tools . They are used to locate different kinds of Bio-center Labs , with each color corresponding to a specific lab type. When used, it flies into the air for a brief moment then accelerate towards the lab, trailing dusts of matching color.
+
+These items consume 10 units of charge per use and have a maximum charge of 100. As such, these items can be used continuously from full charge for 10 times, or 50 seconds.
+
+[STATISTICS]
+Type: Tool
+Use time: 36 Very Slow
+Rarity: 
+Sell: 50
+Research: 1 required
+
+[DROP SOURCE]
+Security Chest → 1 (10%)
+
+[SECTION: Types]
+Item
+Tooltip
+Target Lab Biome
+Cyan Seeking Mechanism
+Moves swiftly towards a lab deep below the desert
+Sunken Sea
+Green Seeking Mechanism
+Moves swiftly towards a lab within the jungle
+Underground Jungle
+Onyx Seeking Mechanism
+Moves swiftly towards a lab within the caverns
+Cavern
+Red Seeking Mechanism
+Moves swiftly towards a lab within the underworld
+The Underworld
+White Seeking Mechanism
+Moves swiftly towards a lab within the frozen caverns
+Ice biome
+Yellow Seeking Mechanism
+Moves swiftly towards a lab within the sky
+Space
+
+[SECTION: Crafting]
+Recipes
+Result
+Ingredients
+Crafting station
+Cyan Seeking Mechanism
+Lab Seeking Mechanism
+Water Bucket
+Iron Anvil
+or
+Lead Anvil
+Green Seeking Mechanism
+Lab Seeking Mechanism
+Vine
+(3)
+Onyx Seeking Mechanism
+Lab Seeking Mechanism
+Obsidian
+(25)
+Red Seeking Mechanism
+Lab Seeking Mechanism
+Hellstone Bar
+(4)
+White Seeking Mechanism
+Lab Seeking Mechanism
+Ice Block
+(50)
+Yellow Seeking Mechanism
+Lab Seeking Mechanism
+Cloud
+(20)
+total: 6 row(s)
+
+[SECTION: Notes]
+Seeking Mechanisms do not work in worlds created before the
+1.5.0.001
+update.
+
+[SECTION: Trivia]
+Seeking Mechanisms were inspired by
+Eyes of Ender
+from the game
+Minecraft, with both being thrown out and moving towards important structures.

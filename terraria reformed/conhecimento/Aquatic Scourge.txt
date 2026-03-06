@@ -1,0 +1,348 @@
+== Aquatic Scourge ==
+
+[DESCRIPTION]
+"Another once grand sea serpent, well-adapted to its harsh environs."
+
+The Aquatic Scourge is a boss that can be fought in the Sulphurous Sea biome at any point in the game, but is intended to be fought during Hardmode . Being the hydrated and mutated version of the Desert Scourge , it possesses similarities in its drops but significant differences in its behavior.
+
+[STATISTICS]
+Type: Boss – Burrowing Enemy
+Environment: Sulphurous Sea
+Max Life: 80,000 / 128,000 / 153,600 / 192,000 / 230,400
+KB Resist: 100%
+Immune to: 
+
+[SECTION: Spawn]
+Aquatic Scourge can be summoned manually by using the
+Seafood
+at any time.
+Additionally, the Aquatic Scourge is capable of spawning naturally, albeit rarely, in the Sulphurous Sea. Its natural spawn can be prevented by using the
+Bleach Ball.
+
+[SECTION: Segments]
+Aquatic Scourge Head
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+0 (Passive)
+85 /
+170
+/
+255
+(Contact)
+46 /
+92
+/
+138
+(Acid Mist)
+52 /
+104
+/
+156
+(Sand Poison Cloud, Toxic Cloud)
+Max Life
+80,000 /
+128,000
+/
+153,600
+/
+192,000
+Defense
+10
+DR
+5%
+KB
+Resist
+100%
+Inflicts
+debuff
+Acid Venom
+100% chance
+Debuff duration
+3 seconds (Sand Poison Cloud)
+Debuff tooltip
+Losing life
+Inflicts
+debuff
+Irradiated
+100% chance
+Debuff duration
+8 seconds (Contact, Toxic Cloud)
+5 seconds (Acid Mist)
+Debuff tooltip
+Your skin is burning off
+Aquatic Scourge Body
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+0 (Passive)
+52 /
+104
+/
+156
+(Contact)
+50 /
+100
+/
+150
+(Tooth)
+Max Life
+80,000 /
+128,000
+/
+153,600
+/
+192,000
+Defense
+20
+DR
+10%
+KB
+Resist
+100%
+Inflicts
+debuff
+Irradiated
+100% chance
+Debuff duration
+5 seconds
+Debuff tooltip
+Your skin is burning off
+Aquatic Scourge Body
+Alternate
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+0 (Passive)
+48 /
+96
+/
+144
+(Contact)
+Max Life
+80,000 /
+128,000
+/
+153,600
+/
+192,000
+Defense
+15
+DR
+10%
+KB
+Resist
+100%
+Inflicts
+debuff
+Irradiated
+100% chance
+Debuff duration
+5 seconds
+Debuff tooltip
+Your skin is burning off
+Aquatic Scourge Tail
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+0 (Passive)
+36 /
+72
+/
+108
+(Contact)
+Max Life
+80,000 /
+128,000
+/
+153,600
+/
+192,000
+Defense
+25
+DR
+15%
+KB
+Resist
+100%
+Inflicts
+debuff
+Irradiated
+100% chance
+Debuff duration
+5 seconds
+Debuff tooltip
+Your skin is burning off
+
+[SECTION: Behavior]
+The Aquatic Scourge is an aerial worm-like enemy, with 31 /
+36
+/
+41
+/
+51
+segments in total. Once spawned, the Aquatic Scourge will be passive, slowly following the player. It will become hostile and rapidly accelerate upon being hit by the player and dropping to 99.9% health or lower.
+Once hostile, the Aquatic Scourge will follow the player with curve-like movements with a constant speed. As it travels, it will release many different projectiles along its path.
+The Aquatic Scourge enrages outside the
+Ocean
+and Sulphurous Sea, greatly increasing its movement speed. The boss will only enrage once the player has left both biomes.
+Attacks
+The Aquatic Scourge randomly releases homing
+Sand Teeth
+from its toothed body segments.
+Body segments do not fire projectiles while between 25% and 50% health.
+When below 25% health, Sand Teeth gain increased acceleration.
+When below 75% health, every 7 /
+6
+seconds, the Aquatic Scourge vomits out several projectiles from its mouth in a circular spread. These projectiles include:
+7 /
+14
+Sand Poison Clouds
+in random directions and speeds that linger in the air for 30 seconds.
+In
+Expert Mode
+Segments are increased from 31 to 36 and size increased by 10%.
+Toothed body segments fire Sand Teeth more often.
+Releases 7 more Sand Poison Clouds and 10 more Sand Blasts in the vomit attack.
+Increased cloud spread, top speed, and acceleration as health lowers.
+In
+Revengeance Mode
+Segments are increased from 36 to 41 and size increased by 5%.
+Moves faster and has a higher top speed.
+Vomits more often and Sand Blasts resulting from the vomit travel faster.
+When it is not submerged in liquid, every 11 seconds, the Aquatic Scourge performs a circle around a certain point at its path for 2 seconds before charging the player.
+The Aquatic Scourge will turn a brownish color over time to telegraph the dash, this timer can be reset if it is submerged in liquid.
+While spinning, it fires 3 barrages of
+3
+/
+5
+Sulphuric Acid Mists
+at the player.
+If below 50% health, it instead releases 12, 15, 18
+Toxic Clouds
+in each barrage respectively. These clouds have low acceleration and can last for 15 seconds.
+If below 25% health, it instead releases 8, 10, 12 Toxic Clouds in each barrage respectively.
+It can not vomit while performing this attack.
+In
+Death Mode
+Number of segments increased from 41 to 51.
+Amount of segments that can fire projectiles is reduced by 66.67%.
+Further increased velocity and turn speed, but decreased changes as health lowers.
+Sand Poison Clouds have lower velocity.
+On the
+For the worthy
+seed
+Is 50% larger.
+Is automatically hostile.
+Has increased speed.
+Aims slightly ahead of the player's movement.
+Spawns naturally twice as often.
+During the
+Boss Rush
+Does not have a passive nor an enrage state.
+Vomits every 5 seconds instead of 7 /
+6.
+
+[SECTION: Aftermath]
+Anthozoan Crabs,
+Baby Flak Crabs, and
+Belching Corals
+will begin to spawn in the Sulphurous Sea.
+The second tier of the
+Acid Rain
+and all of its associated Content will become available.
+Enemies from the first tier of the Acid Rain will become stronger and some will drop unique items:
+The
+Acid Eel
+will drop the
+Slithering Eels.
+The
+Skyfin
+will drop the
+Skyfin Bombers.
+
+[SECTION: Resistances]
+All segments take reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+Additionally, all segments take:
+50% damage from
+Adamantite Throwing Axe
+'s lightning,
+Dormant Brimseeker
+'s minion,
+Mounted Scanner
+'s laser and
+true melee
+hits.
+60% damage from
+Cryophobia.
+70% damage from
+Meowthrower
+'s flames.
+75% damage from
+Snowstorm Staff.
+
+[SECTION: Notes]
+All of the Aquatic Scourge's loot will spawn at the nearest segment with the exception of the
+Sulphurous Sand
+and
+Hearts, which will always spawn at the head.
+All
+minions
+cannot do damage to the Aquatic Scourge while it is above 99% health.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating the Aquatic Scourge, including
+weapon
+and
+arena
+recommendations, see
+Guide:Aquatic Scourge strategies.
+This fight is very difficult to tank. Avoid the tooth projectiles and gas clouds at all costs and use weapons with ranged options if possible.
+Avoid the head as much as possible, especially on
+Revengeance
+or
+Death Mode, as its high contact damage can kill the player extremely quickly.
+Spawning the Aquatic Scourge when trying to fish in the Sulphurous Sea is a good idea, as it strongly reduces enemy spawn rate while it is alive. Due to the time-consuming nature of fishing or waiting for the Scourge to spawn, it is highly likely that it will spawn while the player is fishing.
+While the Aquatic Scourge can spawn in
+Pre-Hardmode, it is not recommended to fight it until the player has acquired decent Hardmode gear since it is very fast and has many attacks that an early game player cannot handle.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Aquatic Scourge:
+"A peaceful yet intimidating being that roamed the Sulphurous Sea, its mere existence was enough to scare away most creatures from the shore. Without its presence to act as a deterrent, fearsome predators now feel safe to prowl during the acidic storms."
+The
+theme
+heard during the Aquatic Scourge battle is
+Outcast of the Sulphurous Seas, which was composed by the artist
+DM DOKURO.
+The theme is a remix of the
+Desert Scourge
+'s theme.
+Because it is a more powerful version of the
+Desert Scourge, many of their drops are shared. The Aquatic Scourge's weapons are upgraded versions of the Desert Scourge's weapons, as well.
+This boss and the Desert Scourge can both drop several fishing drops, making them the only two bosses to share a drop outside of crafting materials, potions, or fishing items.
+The Aquatic Scourge's design was originally a redesign of the Desert Scourge made by Frous, a spriter for the mod.
+With a passive state longer than that of
+Crabulon
+'s (the Scourge will always remain passive unless attacked, Crabulon will wait a while before attacking) and it slowly following the player, then rapidly accelerating when attacked, it could be suggested that the Aquatic Scourge has some degree of intelligence and is simply curious about the player.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The poisoned scourge swims back to the tranquil, open ocean."
+
+[SECTION: See also]
+Desert Scourge

@@ -1,0 +1,56 @@
+== Holy Flames ==
+
+[DESCRIPTION]
+Holy Flames is a debuff inflicted by various sources. It causes the player to lose 20 health per second and emit glowing, yellow flames. If inflicted onto enemies, 150 health is lost per second instead.
+
+If the target is inflicted with Oiled , they lose 175 health per second instead of 150.
+
+[SECTION: Resistances]
+The player can become immune to Holy Flames by equipping the following items:
+Item
+Fearmonger armor
+The player also gains immunity to Holy Flames by equipping the
+Profaned Soul Crystal
+during the day.
+
+[SECTION: Causes]
+From player
+From NPCs
+From
+Duration
+Chance
+Guardian Commander
+4 seconds (Holy Ray)
+3 seconds (Contact, Holy Blast)
+2 seconds (Holy Fire, Profaned Spear)
+100%
+Guardian Defender
+3 seconds (Contact)
+2 seconds (Holy Bomb, Holy Flare, Molten Blast, Molten Blob, Profaned Spear)
+100%
+Guardian Healer
+2 seconds (Cocoon Star)
+100%
+Impious Immolator
+2 seconds
+100%
+Profaned Energy
+2,67 seconds (Holy Bomb)
+2 seconds (Holy Flare)
+100%
+Profaned Rocks
+2 seconds (Contact)
+100%
+Providence, the Profaned Goddess
+4 seconds (Day Holy Ray)
+3 seconds (Day Holy Blast)
+2 seconds (Day Holy Bomb, Day Holy Flame, Day Holy Flare, Day Holy Spear, Day Molten Blast, Day Molten Blob)
+100%
+Scorn Eater
+3 seconds
+100%
+The Torch God
+5 seconds
+14.29%
+/
+11.11%

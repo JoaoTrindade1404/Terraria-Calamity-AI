@@ -1,0 +1,1683 @@
+== Vanilla changes ==
+
+[DESCRIPTION]
+The Calamity Mod changes several details from vanilla Terraria, ranging from the order in which bosses can be fought in to which items are sold by NPCs . The changes listed here occur as long as the mod is enabled, and are not restricted to any modded difficulty modes, unless otherwise stated. See the Revengeance Mode or Death Mode pages for changes that occur exclusively within those modes.
+
+The Calamity Mod also changes many vanilla item recipes .
+
+[SECTION: Progression]
+Starting
+Every new player will spawn with a
+Starter Bag
+that contains many useful items to speed up the early game.
+World Generation
+This article is about the changes Calamity makes that affect vanilla features.  For new biomes or structures, see
+Biomes.
+Gems
+are now generated based on depth. The Underground and Cavern layers together are split into thirds and gems are generated based on which third they are in:
+The first third contains
+Amethysts
+and
+Topazes.
+The second third contains
+Sapphires
+and
+Emeralds.
+The final third contains
+Rubies
+and
+Diamonds.
+Planetoids
+generate in Space, containing loot from various biomes.
+An
+Evil Island
+having the evil biome opposite to the one chosen upon world generation spawns in
+Space, containing its
+Biome Chest.
+The
+Mechanic's Abandoned Shed
+generates in the
+Snow biome, containing building accessories.
+The
+Vernal Pass
+generates in the
+Underground Jungle
+above the Jungle Temple, featuring an open area to fight the Jungle bosses.
+The
+Jungle Temple
+'s
+Golem
+arena is now guaranteed to be large.
+The
+Forsaken Archive
+spawns near the the bottom of the
+Dungeon, serving as an arena for the
+Ceaseless Void
+and
+Polterghast.
+Chest Loot
+Sandstone Chests
+now have a 20% chance to contain a
+Desert Medallion.
+All
+Suspicious Looking Eyes
+in normal
+Chests,
+Gold Chests,
+Rich Mahogany Chests,
+Ivy Chests,
+Frozen Chests,
+Mushroom Chests,
+Marble Chests,
+Granite Chests,
+Dead Man's Chests, and
+Sandstone Chests
+are replaced with either
+Mining Potions,
+Builder Potions, or
+Shine Potions.
+Non-linearity
+In vanilla Terraria, many Hardmode bosses require other bosses to be defeated before they can be fought, creating a linear sequence of progression. Calamity introduces several means through which bosses can be fought "out of order", which greatly increases the player's freedom during Hardmode.
+Life Fruits
+are available from the start of Hardmode without the need of defeating a Mechanical Boss.
+Three
+Truffle Worms
+are found in the
+Shrine
+of the Glowing Mushroom biome.
+Plantera's Bulbs
+can spawn before mechanical bosses are defeated. The
+Portabulb
+is also available to manually summon the boss.
+Prismatic Lacewings
+will now spawn on the surface
+Hallow
+from the start of Hardmode instead of requiring
+Plantera
+to be defeated, allowing the
+Empress of Light
+to be fought much earlier.
+Using an
+Eidolon Tablet, dropped by the
+Eidolists
+found in the
+Abyss, will summon the
+Lunatic Cultist
+without having to defeat
+Golem. Eidolists begin spawning as soon as
+Calamitas Clone
+is defeated, meaning that the Lunatic Cultist, the proceeding
+Lunar Events, and the
+Moon Lord
+can all be fought at any time after defeating Calamitas Clone.
+Ores and the Mechanical Bosses
+If the
+Early Hardmode Progression Rework
+configuration option
+is enabled, the unlocking methods of early-Hardmode ores, as well as the mechanical bosses' stats, will be greatly changed:
+After defeating
+Effect
+Wall of Flesh
+These effects occur immediately instead of only after breaking
+altars
+:
+Cobalt Ore
+and
+Palladium Ore
+spawn in the world.
+Any of the
+mechanical bosses
+has a chance to spawn at night.
+The
+Pirate Invasion
+event can randomly spawn.
+The altars instead drop 4
+Souls of Night
+when broken.
+The next mechanical boss' base health and damage are decreased by 20% /
+10%.
+1st Mechanical boss
+Mythril Ore
+and
+Orichalcum Ore
+spawn in the world.
+The next mechanical boss' base health and damage are decreased by 10% /
+5%.
+2nd Mechanical boss
+Adamantite Ore
+and
+Titanium Ore
+spawn in the world.
+The next mechanical boss' base health and damage are unchanged.
+3rd Mechanical boss
+Hallowed Ore
+spawns in the
+Underground Hallow.
+All mechanical bosses start to drop
+Hallowed Bars.
+
+[SECTION: Mechanics]
+Drops
+Bosses drop more money.
+The
+Bat Hook
+is no longer obtained from Goodie Bags, and is instead dropped by
+Vampires.
+Each item from
+Treasure Bags
+now has an independent and equal chance to drop. If none of them are chosen, then a random one is forced to drop.
+Certain enemies can drop vanilla items:
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Damage
+Damage Variance
+Random damage variance is reduced from between 0.85x and 1.15x damage (±15%) to between 0.95x and 1.05x damage (±5%).
+This affects almost all of the damage the player inflicts, and all of the damage the player takes.
+Luck no longer has any impact on the rolling for random damage variance.
+True Melee Damage
+The Calamity Mod introduces a new damage type called
+true melee. This damage type is applied to melee weapons (and tools) that do not fire any projectiles when used or require strikes with the weapon itself to create projectiles. A list of weapons that have received the true melee damage type is as follows:
+Adamantite Glaive
+Adamantite Sword
+Arkhalis
+Bat Bat
+Bee Keeper
+Bladetongue
+Blood Butcherer
+Bone Sword
+Boreal Wood Sword
+Brand of the Inferno
+Breaker Blade
+Butcher's Chainsaw
+Cactus Sword
+Candy Cane Sword
+Classy Cane
+Cobalt Naginata
+Cobalt Sword
+Copper Broadsword
+Copper Shortsword
+Cutlass
+Dark Lance
+Ebonwood Sword
+Excalibur
+Exotic Scimitar
+Falcon Blade
+Ghastly Glaive
+Gladius
+Gold Broadsword
+Gold Shortsword
+Gungnir
+Hallowed Jousting Lance
+The Horseman's Blade
+Iron Broadsword
+Iron Shortsword
+Jousting Lance
+Katana
+Keybrand
+Lead Broadsword
+Lead Shortsword
+Mandible Blade
+Muramasa
+Mushroom Spear
+Mythril Halberd
+Mythril Sword
+Night's Edge
+Obsidian Swordfish
+Orichalcum Halberd
+Orichalcum Sword
+Palladium Pike
+Palladium Sword
+Palm Wood Sword
+Pearlwood Hammer
+Pearlwood Sword
+Phaseblade
+Phasesaber
+Platinum Broadsword
+Platinum Shortsword
+Psycho Knife
+Purple Clubberfish
+Rich Mahogany Sword
+The Rotted Fork
+Ruler
+Shadewood Sword
+Shadow Jousting Lance
+Silver Broadsword
+Silver Shortsword
+Slap Hand
+Sleepy Octopod
+Spear
+Starlight
+Stylish Scissors
+Swordfish
+Tentacle Spike
+Terragrim
+Tin Broadsword
+Tin Shortsword
+Titanium Sword
+Titanium Trident
+Tragic Umbrella
+Trident
+True Excalibur
+Tungsten Broadsword
+Tungsten Shortsword
+Umbrella
+Volcano
+Wooden Sword
+Zombie Arm
+Summon Damage Penalty
+All
+summon weapons
+will deal 0.75x their usual damage if the player is holding a weapon belonging to a different class. This effect is also known as the "summoner penalty".
+This effect does not trigger while holding a
+tool
+or
+classless weapon
+or during the
+Old One's Army
+event.
+Multiplicative Whip Tag Damage
+Whip
+tag damage is now multiplicative instead of additive, and multipliers stack additively with each other:
+damage * (tag 1 + tag 2 +...)
+Whip
+Multiplier
+Cool Whip
+1.08x
+Durendal
+1.09x
+Kaleidoscope
+1.12x
+Leather Whip
+1.08x
+Morning Star
+1.11x
+Snapthorn
+1.04x
+Spinal Tap
+1.08x
+Pierce Resistance
+Main article:
+Pierce resistance
+The Calamity Mod introduces a new mechanic called pierce resistance, which makes certain bosses and boss servants more resistant to piercing projectiles.
+Defense Damage
+Main article:
+Defense damage
+Defense damage is a new mechanic that makes certain
+enemy
+and
+boss
+attacks reduce the player's
+defense
+and
+damage reduction
+on hit.
+Defense
+Items with their defense values changed:
+Item
+Vanilla
+Calamity
+Notes
+Adamantite armor
+set bonus
+0
+≤10
+While continuously dealing damage.
+Fairy Boots
+0
+6
+When
+Fairies
+are nearby.
+Magma Skull
+0
+3
+Molten Charm
+0
+3
+Molten Skull Rose
+0
+4
+Obsidian Skull
+1
+2
+Obsidian Skull Rose
+0
+3
+Shackle
+1
+3
+Squire's Great Helm
+13
+12
+Squire's Greaves
+18
+16
+Squire's Plating
+27
+23
+Valhalla Knight's Breastplate
+24
+21
+Valhalla Knight's Greaves
+24
+21
+Valhalla Knight's Helm
+20
+18
+Certain vanilla
+modifiers
+have been
+changed
+which have the following effects on defense:
+Armored now increases defense by 2 instead of 3.
+Hard now increases defense by 5 instead of 1.
+Spiked now increases defense by 2.
+The
+Tipsy
+debuff no longer decreases defense by 4.
+Health Regeneration
+Expert Mode and higher no longer reduce player health regeneration.
+Damage Reduction
+The Calamity Mod
+adjusts
+the effective percentage of this stat for the player with a diminishing scale, with all DR reducing effects (such as
+Armor Crunch
+) being calculated after it has been scaled. NPC DR is not affected by this diminishing scaling.
+The scaling formula is:
+1 -
+1
+⁄
+(1 + dr)
+For example, if the player has 25% DR, it will be scaled to
+1 -
+1
+⁄
+(1 + 0.25)
+= 0.2, or 20% DR.
+Certain vanilla accessory
+modifiers
+have been
+changed
+to additionally grant damage reduction:
+Armored now grants 1.5% damage reduction
+Warding now grants 1% damage reduction
+Additionally, wearing a full set of Platinum armor now grants 10% damage reduction.
+Mana Regeneration
+Mana regeneration has received some changes to help increase the viability of regeneration based builds as opposed to
+Mana Flower
+based ones.
+Mana Regeneration Delay
+The first change is to the Mana Regeneration Delay formula. In vanilla, the Mana Regeneration Delay formula looks like this:
+m
+a
+n
+a
+r
+e
+g
+e
+n
+e
+r
+a
+t
+i
+o
+n
+d
+e
+l
+a
+y
+=
+0.
+7
+*
+(
+(
+1
+−
+c
+u
+r
+r
+e
+n
+t
+m
+a
+n
+a
+m
+a
+x
+i
+m
+u
+m
+m
+a
+n
+a
+)
+*
+2
+4
+0
++
+4
+5
+)
+However, Calamity changes it to this:
+m
+a
+n
+a
+r
+e
+g
+e
+n
+e
+r
+a
+t
+i
+o
+n
+d
+e
+l
+a
+y
+=
+0.
+2
+*
+(
+(
+1
+−
+c
+u
+r
+r
+e
+n
+t
+m
+a
+n
+a
+m
+a
+x
+i
+m
+u
+m
+m
+a
+n
+a
+)
+*
+2
+4
+0
++
+2
+0
+)
+This reduces the delay from 31.5 when regenerating from full and 199.5 when empty, to 4 from full and 52 from empty. To be specific, the Mana Regeneration Delay is a unique counter that, while normally reduced by 1 every tick, can be reduced by up to 3 every tick if the player is standing still and wearing the
+Mana Regeneration Band.
+Mana Regeneration Rate
+The second major change made is to the Mana Regeneration Rate. Specifically, the part which stays consistent between players who are moving or not moving. Normally, it looks like this:
+(
+c
+u
+r
+r
+e
+n
+t
+m
+a
+n
+a
+m
+a
+x
+i
+m
+u
+m
+m
+a
+n
+a
+×
+0.
+8
++
+0.
+2
+)
+And it is changed to this:
+(
+c
+u
+r
+r
+e
+n
+t
+m
+a
+n
+a
+m
+a
+x
+i
+m
+u
+m
+m
+a
+n
+a
+×
+0.
+2
+5
++
+0.
+7
+5
+)
+This drastically reduces how much mana regeneration is impacted by the player's current mana, and instead buffs the 'base regeneration' from 0.2 to 0.75.
+Movement
+Movement Speed
+Movement Speed has been reworked and will now grant proper bonuses to both player movement and flight speed.
+The static movement cap of any boots that grant the ability to run has been removed.
+Movement speed now increases the max speed that boots grant at 20% effectiveness.
+The player's jump speed is increased by 10%. This can be reverted via the 'Higher Jump Height'
+configuration option.
+All
+Balloon
+accessories now grant the player +15% jump speed instead of +30%.
+Equipping any type of
+Wings
+will now grant the player +24% jump speed. This is added on to any other jump speed boosts the wings might have.
+The player is granted 4% jump speed if neither wings nor balloons are equipped. This can be reverted via the 'Faster Jump Speed' configuration option.
+Flight time boosts are also now additive instead of multiplicative on top of receiving bonuses from movement speed.
+Movement speed now increases horizontal flight speed and acceleration at 10% effectiveness.
+The player's base movement speed has also been increased from 15 mph (11 tiles/second) to 23 mph (~18.667 tiles/second). This can be reverted via the 'Faster Base Speed' configuration option.
+Asphalt Blocks
+now only buff max run speed by 75% instead of 250%, however their run slowdown effect has been removed.
+Default Dash
+If the
+Default Dash
+configuration option
+is enabled, the player can perform a very short dash without requiring items or equipment. This dash will be replaced with other available dashes granted by items or equipment.
+Respawning
+Respawn time is now the same for all difficulties:
+3 seconds while no bosses or events are present.
+6 seconds while an event is active.
+15 seconds while a boss is alive.
+The player now always respawns at maximum health.
+The respawn time can be changed via the configuration options.
+Tile Placement
+The player's base tile and wall placement speed is increased by 50%. This can be reverted via the 'Faster Tile Placement' configuration option.
+Buffs and Debuffs
+Buffs
+Debuffs
+Debuff
+From
+Vanilla
+Calamity
+Acid Venom
+Various weapons and enemies.
+No health regeneration
+-15 health per second (to player)
+-30 health per second (to enemy)
+No health regeneration
+-15 health per second (to player)
+-30 health per second and -5% contact damage (to enemy)
+Enemies affected by the debuff through the Leviathan Teeth, Lionfish, or Jaws of Oblivion take 15 damage per second for each projectile stuck onto the target, up to a maximum of 6 projectiles
+Chaos State
+Rod of Discord,
+Normality Relocator, and
+Spectral Veil
+-14% of maximum health upon use of Rod of Discord
+Rod of Discord, Normality Relocator and
+Spectral Veil
+teleports cannot be used
+While in the
+Abyss, spawns the
+Primordial Wyrm
+Ichor
+Various weapons,
+Flask of Ichor
+and
+The Perforator Hive
+-15 defense
+-10 defense
+Oiled
+Totality Breakers
+and
+Draconic Destruction
+-25 health per second while afflicted by a flame debuff
++25 damage per second on flame debuffs
+Shadowflame
+Various weapons, various enemies in
+Revengeance Mode
+No health regeneration
+-15 health per second
+No health regeneration
+-15 health per second (to player)
+-30 health per second (to enemy)
+Slow
+Various enemies and bosses
+-50% horizontal movement speed
+-5% movement speed per frame
+Tipsy
+Ale,
+Sake
+-4 defense
++2% melee critical strike chance
++10% melee speed
++10% melee damage
++5
+Fishing Power
++15% melee weapon size
+-10% melee speed
++5 Fishing Power
+Is considered an alcohol and counts towards
+Alcohol Poisoning
+Webbed
+Web Ball,
+Black Recluse,
+Jungle Creeper
+0x movement speed
+Unable to use most items
+-15% movement speed per frame
+The Sandstorm's
+Mighty Wind
+debuff
+will be disabled if a boss is active.
+The following debuffs have new sprites (which can be reverted through the
+configuration options
+):
+Betsy's Curse,
+Celled,
+Daybroken,
+Dryad's Bane,
+Frostbite,
+Hellfire, and
+Oiled.
+Environment
+In the
+Snow
+and
+Ice biomes
+in
+Expert Mode, the player is inflicted with
+Frozen Lungs
+when submerged in water, draining their breath much faster; however, the water no longer inflicts
+Chilled
+on the player. This feature can also be reverted through editing the configuration options.
+Boulder
+traps
+deal less damage (140 /
+182
+/
+273
+), but inflict
+Broken Armor
+for 10 seconds on hit.
+Explosive
+traps deal less damage (175 /
+112
+), but inflict
+On Fire!
+for 10 seconds on hit.
+Rolling Cactus
+deals less damage (35 /
+42
+/
+63
+). Cactus spikes also deal less damage (30 /
+36
+/
+54
+).
+The damage of Jungle Temple traps are reduced in Expert Mode and Master Mode:
+Flame Trap,
+Spiky Ball Trap, and
+Super Dart Trap
+deal 80 /
+100
+/
+150
+damage.
+Spear Trap
+deals 120 /
+144
+/
+216
+damage.
+Sandstorms
+cannot occur until the
+Desert Scourge
+is defeated.
+Graveyards
+require 13
+Tombstones
+to form, instead of 7.
+The pre-Graveyard screen shader begins at 7 Tombstones, instead of 4.
+
+[SECTION: NPCs]
+Town NPCs
+Items Sold
+Some vanilla NPCs have new items sold under certain conditions.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Nurse Price Scaling
+In
+Death Mode, the price of healing is further doubled, on top of
+Expert Mode
+'s doubling. The price for healing will also be multiplied by 5 if any bosses are alive.
+Similar to vanilla, the price of the
+Nurse
+'s healing scales with progression based on which bosses have been defeated in the current world. The following bosses have been added to progression scaling:
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Reforge System Rework
+If the
+Remove Reforge RNG
+configuration option
+is enabled, the
+Goblin Tinkerer
+'s reforge system will be entirely reworked:
+All modifiers are grouped into categories that consist of 6 tiers, categories are determined by weapon damage type and ability to receive certain modifiers over others.
+Each time the player reforges an item, the tier gets higher until tier 6 is reached. Reforging an item past the max tier will give the max tier modifier forever.
+Rolling an item to tier 0 will grant a random modifier that weapon can receive.
+Modifiers get progressively more powerful the higher the tier. Rolling an item to tier 6 will always grant the best modifier possible for its category (For example, if the
+Crystalline
+is currently at tier 5, its next reforge would grant it the
+Flawless
+modifier).
+Weapons can no longer receive negative modifiers when reforging.
+If an accessory has the highest tier modifier it can obtain, only the highest tier modifier can be rolled if that item is reforged (For example, if the
+Coin of Deceit
+currently has the
+Silent
+modifier, its next reforge has the potential to roll the
+Lucky
+modifier, but can not roll the
+Spiked
+modifier).
+All weapons can now receive their class type's best modifier except for Flails, Spears, and Yoyos. Weapons that have no knockback cannot gain knockback increasing modifier bonuses. Ranged weapons that have a use time lower than 6 will not receive any speed-adjusting modifier bonuses. Mage weapons that have a mana cost lower than 5 will not receive any mana cost decreasing modifier bonuses.
+All reforge value costs have been decreased by 50%. This includes all modifiers introduced by the Calamity Mod.
+A full list of the categories and items associated with them can be found below:
+Accessories
+Tier 1: Hard, Jagged, Brisk, Wild, Quiet
+Tier 2: Guarding, Spiked, Precise, Fleeting, Rash, Cloaked
+Tier 3: Armored, Angry, Hasty, Intrepid, Arcane, Camouflaged
+Tiers 4, 5 and 6: Warding, Menacing, Quick, Violent, Lucky, Silent
+Melee weapons (except Swords)
+Tier 1: Keen, Forceful, Strong
+Tier 2: Hurtful, Zealous, Ruthless
+Tier 3: Demonic, Superior
+Tier 4, 5 and 6: Godly
+Melee weapons (Swords)
+Tier 1: Keen, Nimble, Nasty, Heavy, Light, Strong, Forceful
+Tier 2: Hurtful, Ruthless, Zealous, Quick, Pointy, Bulky
+Tier 3: Murderous, Agile, Large, Dangerous, Sharp
+Tier 4: Massive, Unpleasant Savage, Superior
+Tier 5: Demonic, Godly, Deadly
+Tier 6: Legendary (for tools, Light as well in both tiers 1 and 6)
+Ranged weapons
+Tier 1: Keen, Nimble, Nasty, Forceful, Strong, Powerful
+Tier 2: Hurtful, Ruthless, Zealous, Intimidating, Quick
+Tier 3: Agile, Murderous, Hasty, Staunch, Unpleasant
+Tier 4: Superior, Demonic, Sighted
+Tier 5: Godly, Rapid, Deadly (the ranged specific one)
+Tier 6: Unreal
+Magic weapons
+Tier 1: Keen, Nimble, Nasty, Furious, Strong, Forceful
+Tier 2: Hurtful, Zealous, Quick, Taboo, Manic, Ruthless
+Tier 3: Agile, Murderous, Adept, Celestial, Unpleasant
+Tier 4: Superior, Demonic, Mystic
+Tier 5: Godly, Masterful, Deadly
+Tier 6: Mythical
+Summon weapons
+Tier 1: Nimble, Furious
+Tier 2: Quick, Taboo, Manic, Forceful, Strong
+Tier 3: Adept, Celestial, Hurtful,
+Tier 4: Deadly, Mystic, Superior, Demonic
+Tier 5: Masterful, Godly
+Tier 6: Mythical, Ruthless
+Rogue weapons
+Tier 1: Keen, Nimble, Nasty, Forceful, Strong, Radical, Pointy
+Tier 2: Hurtful, Ruthless, Zealous, Quick, Sharp, Glorious
+Tier 3: Murderous, Agile, Unpleasant, Feathered, Sleek, Hefty
+Tier 4: Superior, Demonic, Mighty, Serrated
+Tier 5: Godly, Deadly, Vicious, Lethal
+Tier 6: Flawless
+Angler Quest Rework
+Most of the Angler's quest rewards are now guaranteed:
+Quest #
+Item
+3
+High Test Fishing Line
+6
+Fisherman's Pocket Guide
+10
+Angler armor
+11
+Weather Radio
+14
+Sextant
+15
+Tackle Box
+20
+Angler Earring
+26
+Enchanted Sundial
+28
+Golden Bug Net
+Angler Earring, Fisherman's Pocket Guide, High Test Fishing Line, Sextant, Tackle Box, and Weather Radio will not be given as guaranteed rewards if they have already been obtained.
+Angler armor, Enchanted Sundial and Golden Bug Net can be randomly rewarded after obtaining their guaranteed reward for the first time.
+Master Bait
+'s given base chance changes from 1/15 to 1/10 and
+Grand Marquis Bait
+has a given base chance of 1/15.
+Rewarded bait's base stack changes from 1 to 2, and completed quests for scale changes from 25/50/100/150/200/250 to 10/20/30/40/50.
+Fin Wings
+are still randomly rewarded in Hardmode after the 10th quest.
+Stat Changes
+All NPCs from both Calamity and Vanilla, as well as the
+Eternia Crystal
+are made immune to every debuff.
+All NPCs gain additional boosts to damage and defense after defeating certain bosses:
+Boss
+Defense
+Damage
+Moon Lord
++20
++60%
+Providence, the Profaned Goddess
++12
++20%
+Polterghast
++12
++20%
+The Devourer of Gods
++12
++20%
+Yharon, Dragon of Rebirth
++12
++20%
+Exo Mechs
++20
++60%
+Supreme Witch, Calamitas
++20
++60%
+Tax Collector Tax Scaling
+The
+Tax Collector
+'s taxes now scale throughout progression:
+Stage
+Tax per NPC
+Tax Limit
+Pre-Plantera
+1
+50
+Post-Plantera
+2
+1
+Post-Moon Lord
+8
+4
+Post-Devourer of Gods
+10
+5
+Other Changes
+All NPCs will have an
+exclamation mark icon above them when a new item is sold, which can only be removed by interacting with them. They can also be removed completely via
+configuration options.
+The
+Merchant
+will drop 20-30
+Gel, 30-50
+Rope, and 10-15
+Bombs
+if named "Morshu".
+Enemies and Bosses
+Debuff times in
+Expert Mode
+are no longer doubled. This can be reverted through editing the
+configuration options.
+In Expert Mode, enemies will not spawn in towns. This can be reverted via configuration options.
+When a boss is alive, the
+Boss Effects
+debuff's effects are applied upon the player. This can be reverted via configuration options.
+While in
+Pre-Hardmode, the spawnrate of
+Voodoo Demons
+is increased.
+At the beginning of Hardmode, before the player has summoned or fought any boss, all enemies are weaker. In Normal mode, all enemies have 20% less HP and attack damage. In Expert mode, they have 40% less HP and attack damage to compensate for their higher original stats.
+Tomb Crawler
+health is nerfed by 40% while in Pre-Hardmode.
+Fungi Bulbs
+fire spores at the player similar to its Hardmode
+counterpart.
+Dungeon Guardian
+health is nerfed by 90% and damage reduction is reduced from 99.9999% to 90%.
+The
+Eater of Worlds
+and
+The Destroyer
+take only 1% damage for a few seconds after spawning.
+The Destroyer's segments take reduced damage from piercing projectiles. Piercing projectile damage is halved.
+Queen Slime
+'s projectiles no longer bounce, instead dissipating upon contact with any blocks. All of her projectiles, minions, and minions' projectiles have highly increased visibility.
+Her minions' projectiles also have reduced vertical velocity.
+The nail projectiles from the
+Nailhead
+enemy have their damage nerfed by 25%.
+Golem
+enrages if it is fought outside the
+Jungle Temple.
+The
+Martian Saucer
+no longer counts as a boss for the purposes of
+Adrenaline
+or Boss Effects.
+Duke Fishron
+'s Sharknadoes and Cthulhunadoes take a second before dealing damage.
+Lunatic Cultist
+'s health in Normal Mode and Expert Mode is increased (32,000 to 44,500 /
+48,000 to 55,625
+). No longer has 25% resistance to homing projectiles.
+The
+Dungeon
+Cultists
+are set to respawn faster.
+The following enemy projectiles deal 10% less damage in Master Mode:
+Alien Queen
+'s acid,
+Angry Dandelion
+'s seeds,
+Angry Nimbus
+' rain,
+Betsy
+'s fireballs and flame breath,
+Blood Squid
+and
+Hemogoblin Shark
+'s blood shots,
+Brain Scrambler
+'s bolts,
+Clinger
+'s cursed fireballs,
+Dark Mage
+'s dark energy,
+Demon
+'s scythes,
+Desert Spirit
+'s flames,
+Diabolist
+'s inferno bolts,
+Dr. Man Fly
+'s flasks,
+Drakin
+'s fireballs,
+Dreadnautilus
+' blood tears and blood shots,
+Elf Archer,
+Pirate Crossbower, and
+Skeleton Archer
+'s arrows,
+Etherian Goblin Bomber
+'s bombs,
+Etherian Javelin Thrower
+'s javelins,
+Etherian Lightning Bug
+'s lightning,
+Everscream
+'s ornaments and pine needles,
+Evolution Beast
+'s spheres,
+Eyezor
+'s lasers,
+Flow Invader
+'s jellyfish,
+Gastropod
+'s lasers,
+Giant Cursed Skull
+'s bolts,
+Gigazapper
+'s bolts,
+Harpy
+'s feathers,
+Hoplite
+'s javelins,
+Hornet
+and
+Moss Hornet
+'s stingers,
+Ice Elemental
+'s ice blasts,
+Ice Queen
+'s frost waves and frost shards,
+Ichor Sticker
+'s ichor,
+Icy Merman
+'s frost spit,
+Martian Saucer
+'s lasers, missiles, scrap, and deathray,
+Martian Walker
+'s lasers,
+Mourning Wood
+'s flaming wood and greek fire,
+Nailhead
+'s nails,
+Nebula Floater
+'s lasers,
+Necromancer
+'s shadowbeams,
+Ogre
+'s stomp and spit,
+Paladin
+'s hammers,
+Predictor
+'s bolts,
+Pumpking
+'s scythes,
+Ragged Caster
+'s souls,
+Ray Gunner
+'s lasers,
+Rock Golem
+'s rocks,
+Rune Wizard
+'s blasts,
+Salamander
+'s spit,
+Sand Elemental
+'s sandnados,
+Santa-NK1
+'s missiles, presents, and spike balls,
+Skeleton
+'s bones,
+Skeleton Commando
+'s rockets,
+Skeleton Sniper
+'s bullets,
+Snow Balla
+'s snowballs,
+Spiked Ice Slime
+'s spikes,
+Spiked Jungle Slime
+'s spikes,
+Stargazer
+'s deathray,
+Storm Diver
+'s bullets,
+Tesla Turret
+'s bolts,
+Twinkle Popper
+'s twinkles,
+Vortex Pillar
+'s lightning, and
+Vortexian
+'s lightning.
+Caster AI
+enemies deal no contact damage.
+Armed Zombie
+and
+Etherian Goblin
+deal no contact damage while not swinging at the player.
+Baby Mothron,
+Betsy,
+Blood Jelly,
+Blue Jellyfish,
+Derpling,
+Flocko,
+Fungo Fish,
+Green Jellyfish,
+Herpling,
+Pink Jellyfish, and
+Squid
+deal no contact damage while not charging/lunging.
+Corite,
+Etherian Wyvern, and
+Martian Drone
+deal no contact damage while not lunging downwards.
+Crawdad
+deals no contact damage while not snipping at the player.
+Deadly Sphere
+deals no contact damage while in its passive state.
+Giant Shelly,
+Giant Tortoise,
+Ice Tortoise, and
+Sroller
+deal no contact damage while not spinning.
+Granite Elemental
+and
+Granite Golem
+deal no contact damage during their invulnerable states.
+Mimics deal no contact damage in the brief downtime between jumps, and Biome Mimics deal no contact damage while in their shut state.
+Mothron
+deals no contact damage while not moving quickly towards the player or charging.
+It deals half contact damage while quickly moving towards the player.
+Pumpking
+'s blade deals no contact damage while not swiping at the player.
+The following enemies deal no contact damage:
+Alien Queen,
+Angry Nimbus,
+Blood Eel
+'s body and tail,
+Bone Serpent
+'s body and tail,
+Brain Scrambler,
+Dark Mage,
+Devourer
+'s body and tail,
+Digger
+'s body and tail,
+Drakin,
+Dune Splicer
+'s body and tail,
+Etherian Goblin Bomber,
+Etherian Javelin Thrower,
+Etherian Lightning Bug,
+Everscream, Fungi Bulb,
+Giant Cursed Skull,
+Giant Fungi Bulb,
+Giant Worm
+'s body and tail,
+Gigazapper,
+Harpy,
+Ice Queen,
+Icy Merman,
+Kobold,
+Kobold Glider,
+Milkyway Weaver
+'s body and tail,
+Mourning Wood,
+Ogre,
+Predictor,
+Pumpking,
+Ray Gunner,
+Salamander,
+Sand Elemental,
+Santa-NK1,
+Scutlix Gunner, small
+Stardust Cell,
+Stargazer,
+Storm Diver,
+Tomb Crawler
+'s body and tail,
+Twinkle Popper,
+Vortexian,
+Wither Beast,
+World Feeder
+'s body and tail, and
+Wyvern
+'s body and tail.
+Baby Slime,
+Black Slime,
+Blue Slime,
+Bunny Slime,
+Corrupt Slime,
+Crimslime,
+Dungeon Slime,
+Golden Slime,
+Green Slime,
+Hoppin' Jack,
+Ice Slime,
+Illuminant Slime,
+Jungle Slime,
+Lava Slime,
+Mother Slime,
+Pinky,
+Present Slime,
+Purple Slime,
+Rainbow Slime,
+Red Slime,
+Sand Slime,
+Shimmer Slime,
+Slimeling, wingless
+Slimer,
+Toxic Sludge,
+Umbrella Slime, and
+Yellow Slime
+deal no contact damage while not jumping.
+Green Jellyfish
+can now spawn during Pre-Hardmode. However, their base damage is reduced to 40 and their defense is reduced to 4.
+Truffle Worms
+can now spawn on surface
+Glowing Mushroom biomes, not just underground Glowing Mushroom biomes.
+Anomura Fungus, Fungi Bulb,
+Mushi Ladybug, Mushroom Spore projectiles, and
+Spore Zombie
+have their health and damage reduced by 50% in pre-Hardmode.
+Dr. Man Fly
+'s flasks,
+Icy Merman
+'s ice bolts,
+Skeleton Commando
+'s rockets, and
+Skeleton Sniper
+'s bullet deal 35% reduced damage in Hardmode.
+Several vanilla enemies and bosses are now immune to
+Webbed
+:
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Multiplayer scaling of bosses' health is decreased:
+Players
+Boss HP multiplier
+2
+164%
+3
+216%
+4
+256%
+5
+285%
+6
+312%
+7+
+329%
+The Calamity Mod also changes Vanilla Boss AI in both Revengeance Mode and Death Mode. The changes are summarized below.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+
+[SECTION: Items]
+Recipes
+The Calamity Mod adds and changes recipes for several vanilla items, for which a list can be found
+here.
+Accessories
+The following accessories' stat bonuses have been changed, with some even receiving a rework. Several
+vanilla wings
+have also been given stat changes.
+Armor
+The Calamity Mod rebalances many armor sets in the vanilla game, including a complete overhaul of all Pre-Hardmode ore armor sets, providing them with new set bonuses as well as individual bonuses.
+Pre-Hardmode Ore Armors
+Rogue Armors
+Appearance
+Set
+Set bonus
+Piece
+Bonuses
+Gladiator armor
++3 defense and 5% increased rogue damage and 10% increased velocity.
+Maximum
+rogue stealth
+of 60.
+Gladiator Helmet
++3% rogue damage
+Gladiator Breastplate
++3% rogue critical strike chance
+Gladiator Leggings
++3% rogue velocity
+Balancing
+Single Pieces
+Appearance
+Name
+Vanilla Bonuses/Effects
+Calamity Bonuses/Effects
+Amethyst Robe
+Reduces mana usage by
+5%
+Reduces mana usage by
+4%
+Topaz Robe
+Increases maximum mana by
+40
+Reduces mana usage by
+7%
+Increases maximum mana by
+20
+Reduces mana usage by
+5%
+Sapphire Robe
+Reduces mana usage by
+9%
+Reduces mana usage by
+6%
+Emerald Robe
+Increases maximum mana by
+60
+Reduces mana usage by
+11%
+Increases maximum mana by
+40
+Reduces mana usage by
+7%
+Ruby Robe
+Reduces mana usage by
+13%
+Reduces mana usage by
+8%
+Amber Robe
+Reduces mana usage by
+13%
+Reduces mana usage by
+8%
+Diamond Robe
+Increases maximum mana by
+80
+Reduces mana usage by
+15%
+Increases maximum mana by
+60
+Reduces mana usage by
+9%
+Magic Hat
+6% increased magic damage and critical strike chance
+Set Bonus:
+Increases maximum mana
+by
+60
+when equipped with a Gem Robe.
+No longer increases 6% magic damage
+Set Bonus:
+Increases maximum mana
+by
+40
+when equipped with a Gem Robe.
+Wizard Hat
+Set Bonus:
+Increases magic critical strike chance
+by
+10%
+when equipped with a Gem Robe.
+Set Bonus:
+Increases magic critical strike chance
+by
+4%
+when equipped with a Gem Robe.
+Gi
+10% increased melee and movement speed
+10% increased jump and movement speed
+Spectre Hood
+Set Bonus:
+40% decreased magic damage
+Set Bonus:
+No longer reduces magic damage by 40%
+Does not spawn
+lifesteal
+projectiles from enemies that are immune to lifesteal
+Spectre Mask
+Set Bonus' Missiles:
+Homing projectiles do
+normal
+damage
+Set Bonus' Missiles
+Homing projectiles deal
+30% less
+damage
+Does not spawn lifesteal projectiles from enemies that are immune to lifesteal
+Armor
+Weapons
+The Calamity Mod balances a significant amount of vanilla
+weapons
+by buffing or nerfing stats such as damage and mana cost. Sometimes, they even receive brand-new effects.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Jousting Lances
+Jousting lances have a new damage formula which allows them to deal normal damage when the player is standing still, while still gaining a significant multiplier to their damage when the player is moving quickly.
+Using
+v
+to represent the player's velocity in tiles per second, the damage multiplier is obtained from the formula:
+7
+5
++
+4
+v
+7
+5
++
+7
+5
++
+4
+v
+1
+0
+0
+For example, if the player is travelling at 20 tiles per second, we obtain
+7
+5
++
+8
+0
+7
+5
++
+7
+5
++
+8
+0
+1
+0
+0
+=
+1
+5
+5
+7
+5
++
+1
+5
+5
+1
+0
+0
+=
+1
+5
+5
+7
+6.
+5
+5
+≈
+2.
+0
+2
+5
+to 3 decimal places.
+This multiplier is then applied to the lance's base damage, ignoring any bonuses.
+Sandgun Ammunition
+Sands added by Calamity also offer unique bonuses when used as ammunition for the Sandgun. The damage listed is accounting for the Sandgun damage nerf.
+Ammo
+Projectile
+Damage
+Pierce
+Effects
+Astral Sand
+22
+None
+On hit, splits into 3 mini homing sands that deal half damage.
+Eutrophic Sand
+17
+None
+Inflicts
+Eutrophication
+for 5 seconds.
+Sulphurous Sand
+22
+Once
+Inflicts Irradiated for 2.5 seconds.
+Dunesand
+27
+Infinite
+Half speed and no gravity for the first 3 seconds.
+Polyp Sand
+22
+None
+Small homing range and can pass through platforms.
+Volcanic Sand
+11
+Infinite
+Fires a shotgun of 4 additional mini sands.
+Tools
+The Calamity Mod changes many tools' mining speed, range, and power. Additionally, some of them have been granted the true melee damage type.
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Other
+Summoning items
+for bosses and events are non-consumable.
+Natural
+Blood Moon
+spawning max health requirement is increased from over 120 to over 180.
+All
+herbs
+and herb seeds are given descriptive tooltips:
+Herb
+Tooltip
+Seed
+Tooltip
+Daybloom
+"A cheerful herb which blooms under daylight"
+Daybloom Seeds
+"Must be planted in regular Grass"
+Blinkroot
+"A fickle herb, whose blooming is unpredictable"
+Blinkroot Seeds
+"Must be sown in Dirt or Mud"
+Moonglow
+"A radiant herb which blossoms under moonlight"
+Moonglow Seeds
+"Must be planted in Jungle Grass"
+Waterleaf
+"A tenacious herb that blossoms in the rain"
+Waterleaf Seeds
+"Must be placed in Sand"
+Deathweed
+"A foul herb, blossoming under the Full or Blood Moon"
+Deathweed Seeds
+"Must be buried in Evil Grass or Evil Stone"
+Shiverthorn
+"A frigid herb that blooms slowly and permanently"
+Shiverthorn Seeds
+"Must be placed in Snow or Ice"
+Fireblossom
+"A vibrant herb, blossoming in the sunset hours"
+Fireblossom Seeds
+"Must be buried in Ash"
+Gems
+and herbs can be obtained from the new items
+Glimmering Gemfish
+and
+Stuffed Fish, respectively.
+Several vanilla
+crates
+include loot from Calamity.
+Target Dummies
+will only be able to be hit when a boss is not alive; this is to prevent abuse of attacks that grant buffs or bonuses to the player.
+Target Dummies can show debuff icons.
+Several vanilla items' tooltips have been changed.
+Certain accessories, potions, and
+light pets
+' tooltips have been changed to reflect their effectiveness in the
+Abyss.
+All vanilla wings now display statistics such as horizontal speed, acceleration multiplier, vertical speed, and flight time.
+All vanilla
+hooks
+now display various stats regarding tile reach, launch, and pull velocities.
+The values for each use time classification (Slow, Average, Fast etc.) have been changed. The new values are as follows:
+1-5 = "Insanely fast"
+6-9 = "Very fast"
+10-14 = "Fast"
+15-22 = "Average"
+23-29 = "Slow"
+30-37 = "Very slow"
+38-45 = "Extremely slow"
+46+ = "Snail"
+The
+Slimy Saddle
+and
+Gelatinous Pillion
+have reduced horizontal velocity.
+The
+Rod of Discord
+can only be
+Shimmered
+into the
+Rod of Harmony
+after both
+Supreme Witch, Calamitas
+and the
+Exo Mechs
+are defeated, instead of after
+Moon Lord.
+
+[SECTION: Secret World Seeds]
+Calamity implements some changes on vanilla's secret world seeds, primarily
+For the worthy
+and
+Get fixed boi.
+The
+Celebrationmk10
+seed always sets the player's spawn point to the Jungle-side Ocean.

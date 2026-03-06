@@ -1,0 +1,57 @@
+== Eye of Magnus ==
+
+[DESCRIPTION]
+The Eye of Magnus is a craftable Hardmode classless weapon that is an upgraded version of the Lunic Eye . When used, it fires a fast, homing magnus beam that restores 25 mana and heals the player 10% of the damage dealt upon hitting an enemy and inflicts the Marked for Death debuff . Upon impact, the beams create a visual explosive plume of blue-and-white particles. The weapon and its projectiles scale with the current damage stats from all classes. It does not consume any ammo or mana.
+
+The Eye of Magnus cannot be reforged, and therefore cannot have modifiers .
+
+[STATISTICS]
+Type: Weapon
+Damage: 60 Classless
+Knockback: 5 (Average)
+Critical chance: 4%
+Use time: 22 Average
+Velocity: 36 effective
+Tooltip: Fires seeking cosmic masses that restore health and mana on hit Explodes into a nebula cloud which reduces enemy protection This weapon scales with the average of all your damage stats
+Inflicts Debuff: Marked for Death 100% chance
+Debuff duration: 8 seconds
+Debuff tooltip: Damage reduction reduced
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[DROP SOURCE]
+Wall of Flesh(inget fixed boiworlds) → 1 (100%)
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Ancient Manipulator
+Ingredient(s)
+Amount
+Lunic Eye
+1
+Nebula Fragment
+12
+Result
+Eye of Magnus
+1
+
+[SECTION: Notes]
+As this weapon does not count as a specific weapon type, it does not provoke the penalty on minions' damage when holding a non-summoner weapon, making it an indispensable asset for
+summon
+-based characters.
+The damage multiplication is equal to all-class damage bonuses added by the average of damage boosts from each of the 5 individual classes (Melee, Ranged, Mage, Summoner,
+Rogue
+).
+e.g. If the player has +10% melee damage, +30% ranged damage, +5% rogue damage, and +15% all-class damage, the Eye of Magnus will deal 24% more damage.
+The additional hits from the impact explosion will not replenish HP or mana, only the initial enemy hit will.
+
+[SECTION: Trivia]
+This weapon shares its effects and name with the
+Staff of Magnus
+and
+Eye of Magnus, respectively, from
+The Elder Scrolls V: Skyrim.
+Skyrim also has a dragon shout named "Marked for Death" with an armor-reducing effect similar to the debuff this weapon applies, although the debuff itself is an unrelated reference to
+Darkest Dungeon.

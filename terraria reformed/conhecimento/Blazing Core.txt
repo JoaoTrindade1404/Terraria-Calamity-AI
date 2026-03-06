@@ -1,0 +1,18 @@
+== Blazing Core ==
+
+[DESCRIPTION]
+The Blazing Core is a post- Moon Lord accessory that is dropped by Providence, the Profaned Goddess . When equipped, pressing the Activate Accessory Parry key will briefly encase the player in a profaned crystal. Getting hit while encased will shatter the crystal, reducing its damage to 1 (preventing the Adrenaline Meter from being reset) and causing waves of 45 damaging holy stars to spiral outwards. Holy stars deal 250 typeless damage boosted by the player's best class damage. After shattering, the damage reduction effect has a 30 second cooldown. If another encasement is shattered while on cooldown, healing stars will have a 20% chance to replace the holy stars instead of reducing the damage of the hit. The amount of healing from each star increases the longer it has released, from 1 health recovered initially to 10 health recovered after 1.67 seconds have passed. Both stars last for 3.33 seconds before dissipating.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Grants immunity to knockback The searing core of the Profaned Goddess Pressing Activate Accessory Parry will activate a parry, encasing you in luminous profaned crystal Being hit shortly after encasement will shatter the crystal Upon shattering, holy stars spiral outwards and damage taken is negated After shattering, this damage reduction effect goes on cooldown Damage parried whilst on cooldown summons additional healing stars, and will not be reduced
+Inflicts Debuff: Holy Flames 100% chance
+Debuff duration: 15 seconds (Holy Star)
+Debuff tooltip: Dissolving from holy light
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[DROP SOURCE]
+Treasure Bag (Providence, the Profaned Goddess) → 1 (100%)
+

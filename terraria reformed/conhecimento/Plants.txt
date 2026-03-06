@@ -1,0 +1,151 @@
+== Plants ==
+
+[DESCRIPTION]
+Plants are found all across worlds and may grow from certain block types given various conditions. Most can be harvested for use, and different biomes generally have distinct plant life.
+
+[SECTION: Trees]
+Trees are naturally generated
+background objects
+that grow from their respective soils upon generation. They can be broken using any
+axe, and new trees can be grown using
+Acorns.
+The Calamity Mod adds 5 new types of trees: Acidwood Trees which grow on
+Sulphurous Sand
+and drop
+Acidwood, 3 types of
+Astral Monoliths
+which grow on certain
+Astral Infection
+blocks and drop Astral Monolith, and Spine Trees which grow on
+Brimstone Slag.
+
+[SECTION: Grass]
+The Calamity Mod adds 2 new types of grass that generate naturally in their respective biomes.
+Image
+Name
+Soil Type
+Location
+Plants
+Map Color
+Astral Grass
+Astral Dirt
+Surface of the
+Astral Infection
+Astral Monoliths, wild Astral grass
+#856D8C ●
+Cinder Blossom Grass
+Scorched Remains
+Brimstone Crag
+wild Cinder Blossom grass
+#D452E3 ●
+
+[SECTION: Wild Grass]
+Wild Grass is a type of ambient plant that randomly grows on specific block types. They can be destroyed with nearly any
+weapon
+or
+tool.
+Image
+Name
+Grows On
+Notes
+Map Color
+Abyss Kelp
+Abyss Gravel
+Emits orange light.
+#5C5D2A ●
+Wild Astral Grass
+Astral Grass
+5% chance to drop
+Astral Grass Seeds
+when broken.
+0.25% chance to drop an
+Enchanted Nightcrawler
+when broken if less than 5 exist.
+#856D8C ●
+Wilder Cinder Blossom Grass
+Cinder Blossom Grass
+5% chance to drop
+Cinder Blossom Seeds
+when broken.
+#AA32B4 ●
+Lava Pistil
+Scorched Remains
+Emits orange light.
+#AA32B4 ●
+Phoviamare Halm
+Pyre Mantle
+Molten Pyre Mantle
+Emits orange light.
+#562121 ●
+Sulphur Tentacle Coral
+Sulphurous Shale
+Emits light blue light.
+The 4 rightmost sprites which resemble
+Pire Coral
+emit yellow light.
+#204141 ●
+Tenebris Remnant
+Voidstone
+n/a
+#2E6760 ●
+
+[SECTION: Vines]
+Vines
+Map Color
+Astral Vines
+#413853 ●
+Sulphurous Vines
+#003200 ●
+Viper Vines
+#003200 ●
+Vines are plants that grow downward from blocks. They block light but do not impede movement and can easily be destroyed with nearly any weapon or tool. Destroying a vine tile also destroys all tiles of the vine below it. Destroying the topmost tile or mining the block the vine hangs from will destroy it entirely. Vines can only grow from blocks that are not sloped on their underside.
+There are 3 different types of vines in the Calamity Mod, each native to a unique
+biome
+: Astral Vines (grow from
+Astral Dirt
+), Sulphurous Vines (grow from
+Sulphurous Sand,
+Sulphurous Sandstone,
+Hardened Sulphurous Sandstone, and
+Sulphurous Shale
+and emit bright green light), and Viper Vines (grow from
+Planty Mush
+). Unlike other vines, those added by the Calamity Mod are able to grow past the 10-block limit until they reach a block below them.
+The
+Guide to Plant Fiber Cordage
+allows the collection of
+Vine Ropes
+from vines.
+
+[SECTION: Cacti]
+Cacti
+Astral Cactus
+Sulphurous Cactus
+Cacti are functionally similar to trees in that they can be broken with any axe, however they cannot be planted with Acorns, and will instead periodically grow on their respective types of
+Sand Blocks.
+The Calamity Mod adds 2 types of Cacti: Astral Cacti which generate on
+Astral Sand
+in the Astral Infection biome, and Sulphurous Cacti which generate on Sulphurous Sand in the Sulphurous Sea. Both drop normal
+Cactus
+when broken.
+
+[SECTION: Lava Lilies]
+Lava Lilies
+Lava Lilies are large, 3 block wide, 5 block tall flowers which function as
+ambient objects. They naturally generate on
+Scorched Remains
+within the Brimstone Crag and can be broken with any axe. Lava Lilies use a map color of
+#9964B0 ●.
+
+[SECTION: Trivia]
+Tenebris Remnants are based on the removed
+Tenebris
+block which also used to generate in the
+Abyss.
+The "phoviamare" in Phoviamare Halm is a combination of "phobia" and "nightmare", while "halm" means stem.
+Pistils
+are the female reproductive part of real-life flowers.
+
+[SECTION: See also]
+Plants
+on the Vanilla Wiki.

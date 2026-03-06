@@ -1,0 +1,37 @@
+== Flak Crab ==
+
+[DESCRIPTION]
+The Flak Crab is a Hardmode enemy that spawns during Tiers 2 and 3 of the Acid Rain event . It sits on the ground disguising itself as a geyser, which will fire Flak Shots at the player if they are directly above it. When it takes approximately 10 hits, it will start jumping away from the player about 3 times before turning back into a geyser afterwards.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Acid Rain
+Damage: 0 (Contact) Flak Shot: 46 / 72 / 45 (Tier 2) 84 / 128 / 81 (Tier 3)
+Max Life: 300 / 600 / 675 (Tier 2) 4200 / 8400 / 9450 (Tier 3)
+Defense: 999999 (Disguised) 20 (Moving)
+DR: 20% (Tier 3)
+KB Resist: 100% (Disguised) 80% (Moving) 40% (Jumping)
+Inflicts debuff: Irradiated 100% chance
+Debuff duration: 3 seconds (Flak Shot)
+Debuff tooltip: Your skin is burning off
+Immune to: 
+Banner: Flak Crab Banner
+
+[SECTION: Notes]
+The enemy itself does not deal any contact damage, only the flak shot it fires can deal damage.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Flak Crab:
+"Needing to hide themselves from the roaming creatures, flak crabs disguise themselves as the sulphurous gas vents scattered across the Sulphurous Sea. As they reproduce quickly, stumbling upon these and their offspring is a rather common occurrence."
+This enemy is a reference to the
+Hermit Crab
+enemy from
+Risk of Rain 2.
+The way Flak Crabs attack is a reference to the Aeroflak Cannon from
+Robocraft.
+The Flak Crab's disguised state is tied with the
+Devil Fish
+'s masked state for having the highest defense of any enemy in the mod.
+Slab Crabs, a similar enemy, have 1 less point of defense in their own disguised state and take second place.

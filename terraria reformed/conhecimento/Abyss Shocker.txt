@@ -1,0 +1,29 @@
+== Abyss Shocker ==
+
+[DESCRIPTION]
+The Abyss Shocker is a Pre-Hardmode magic gun that is dropped by Box Jellyfish and Mirage Jellies after Skeletron has been defeated. When used, it fires a lightning bolt that travels erratically and homes in on enemies. The lightning bolt pierces four times and inflicts the Static Discharge debuff .
+
+Its best modifier is Mythical . However, the weapon's knockback will not be affected due to already being 0.
+
+[STATISTICS]
+Type: Weapon
+Damage: 27 Magic
+Knockback: 0 (No Knockback)
+Mana cost: 10
+Critical chance: 4%
+Use time: 19 Average
+Velocity: 14
+Tooltip: Fires an erratic lightning bolt that arcs and bounces between enemies
+Inflicts Debuff: Static Discharge 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Shocked by static electricity
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[DROP SOURCE]
+Box Jellyfish(Post-) → 1 (2% /2.5%)
+Mirage Jelly(Post-) → 1 (10%)
+
+[SECTION: Notes]
+Each lightning bolt is unable to bounce onto an enemy it has already hit, unless there are no other new targets.

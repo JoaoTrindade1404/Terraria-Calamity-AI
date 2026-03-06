@@ -1,0 +1,21 @@
+== Glacial State ==
+
+[DESCRIPTION]
+The Glacial State is a debuff that renders the target unable to move. It is inflicted by several weapons and enemies typically related to ice.
+
+[SECTION: Resistances]
+The player can become immune to Glacial State by equipping the
+Hand Warmer
+
+[SECTION: Causes]
+From player
+From NPCs
+From
+Duration
+Chance
+Archmage
+0.5 seconds (Dark Ice attack)
+100%
+Supreme Ultramage, Permafrost
+5 seconds (Coldheart Icicle)
+100%

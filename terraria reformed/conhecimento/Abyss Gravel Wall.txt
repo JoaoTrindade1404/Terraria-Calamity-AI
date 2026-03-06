@@ -1,0 +1,37 @@
+== Abyss Gravel Wall ==
+
+[DESCRIPTION]
+Abyss Gravel Walls are background walls that are naturally generated in the Abyss . Naturally-generated walls cannot be destroyed or collected and spawn water in front of them whenever a nearby tile updates. Safe versions of Abyss Gravel Walls can be crafted from Abyss Gravel , which have the same appearance but do not release water.
+
+[STATISTICS]
+Type: Wall – Crafting material
+Placeable: 
+Use time: 14 Fast
+Map color: #293850 ●
+Rarity: 
+Sell: No value
+Research: 400 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Work Bench
+Ingredient(s)
+Amount
+Abyss Gravel
+1
+Result
+Abyss Gravel Wall
+4
+Used in
+Result
+Ingredients
+Crafting station
+Abyss Gravel
+Abyss Gravel Wall
+(4)
+Work Bench
+total: 1 row(s)
+
+[SECTION: Notes]
+The walls' own water generation counts as a tile update for adjacent walls so that they generate water as well. This may lead to a chain reaction, which is useful for filling sections of the Abyss that may have generated without water.

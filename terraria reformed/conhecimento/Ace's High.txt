@@ -1,0 +1,50 @@
+== Ace's High ==
+
+[DESCRIPTION]
+The Ace's High is a craftable post- Moon Lord gun . When used, it fires a line of four playing cards in the order of a heart, club, diamond, and spade, with a mild delay between each set. Each of the cards has varying effects.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 325 Ranged
+Knockback: 6 (Average)
+Critical chance: 4%
+Use time: 12 Fast
+Velocity: 48 effective
+Tooltip: Fires a string of cards with varying effects based on card type Hearts grant lifesteal Spades pierce enemies Diamonds violently explode Clubs split into three
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[SECTION: Card Types]
+Item
+Description
+Clubs
+Bursts into 3 fast homing clubs on hit.
+Diamonds
+Explodes on hit.
+Hearts
+Heals
+the player for 1% of the damage dealt.
+Spades
+Pierces infinitely and ignores
+immunity frames.
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Revolver
+1
+Claret Cannon
+1
+Fantasy Talisman
+1
+Auric Bar
+5
+Result
+Ace's High
+1

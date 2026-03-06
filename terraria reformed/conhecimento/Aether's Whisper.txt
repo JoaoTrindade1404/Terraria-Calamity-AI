@@ -1,0 +1,38 @@
+== Aether's Whisper ==
+
+[DESCRIPTION]
+The Aether's Whisper is a craftable post- Moon Lord magic gun and the direct upgrade to the Plasma Rod . When used, it fires a laser beam that cannot pass through blocks and splits into 8 beams upon contact with tiles. The secondary beams can pass through blocks. The main beam additively and linearly increases its damage every frame as it exists, reaching a maximum of 200% after 0.5 seconds in which the projectile dissipates. The main beam's increased damage also carries over when splitting to secondary beams. The projectiles inflict the Shadowflame debuff for 10 seconds.
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 504 Magic
+Knockback: 5.5 (Average)
+Mana cost: 30
+Critical chance: 4%
+Use time: 24 Slow
+Velocity: 72 effective
+Tooltip: Inflicts long-lasting shadowflame and splits on tile hits Projectiles gain damage as they travel
+Inflicts Debuff: Shadowflame 100% chance
+Debuff duration: 10 seconds
+Debuff tooltip: Losing life
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Plasma Rod
+1
+Twisting Nether
+3
+Result
+Aether's Whisper
+1

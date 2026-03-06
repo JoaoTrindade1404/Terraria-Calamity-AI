@@ -1,0 +1,38 @@
+== Chaos Stone ==
+
+[DESCRIPTION]
+The Chaos Stone is a Hardmode accessory that is dropped by Calamitas Clone . When equipped, the Mana Sickness debuff , which is normally inflicted upon players when they drink Mana Potions or their variants, is replaced by the Mana Burn debuff.
+
+Mana Burn deals damage over time to the player, which decreases logarithmically as the debuff timer elapses. Specifically, the formula for the damage is: i * 6 i + 1 , where i is a decimal representation of the remaining time on the debuff; at 5 seconds left, it is 0.5, at 10 seconds left, it is 1.0, etc. This peaks at 36 damage per second at the maximum duration of 10 seconds.
+
+Unlike Mana Sickness, Mana Burn does not reduce the player's magic damage, meaning they can achieve greater damage output at the cost of damaging themselves.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Disables automatic potion consumption Items that consume mana can be used even without the required mana amount Mana usage can overflow into negative mana, causing you to both receive and inflict Mana Burn The lower your mana, the more intense the manafire burns Negative Mana is capped at your maximum mana amount Current maximum intensity with your maximum mana: -[REGEN] HP/s, and burns enemies for [DAMAGE]% of dealt damage
+Inflicts Debuff: Mana Burn
+Debuff tooltip: The excess of mana sears your body and mind
+Rarity: 
+Sell: 9
+Research: 1 required
+
+[DROP SOURCE]
+Calamitas Clone → 1 (25%)
+Treasure Bag (Calamitas Clone) → 1 (33.33%)
+
+[SECTION: Notes]
+Identically to Mana Sickness, the Mana Burn duration increases by 5 seconds every time a
+Mana Potion
+is consumed and cannot exceed 10 seconds.
+If the player is somehow inflicted with Mana Sickness while this item is equipped (e.g. through other mods), the Mana Sickness is instantly removed, and its duration is added to the current duration of Mana Burn.
+This accessory synergizes excellently with the
+Last Prism,
+Dark Spark, and
+Yharim's Crystal, as they all have extreme damage output but cost huge amounts of mana to sustain, which normally means Mana Sickness heavily drags down their DPS. The
+Mana Flower
+or one of its upgrades is also recommended to be used alongside these weapons, as otherwise the player would have to spam the Quick Mana hotkey.
+
+[SECTION: Trivia]
+The Chaos Stone was originally intended to be a way to spawn
+Scoria Ore
+but was ultimately instead added as an accessory.

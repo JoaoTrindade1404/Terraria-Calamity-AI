@@ -1,0 +1,363 @@
+== Shrines ==
+
+[DESCRIPTION]
+Shrines are structures generated at world creation in certain areas of the world. The Calamity Mod currently adds 11 types of shrines, most of them generating within a different biome. These include the Surface / Underground , Desert , Snow , Granite Cave , Marble Cave , Corruption , Crimson , Glowing Mushroom biome , and Abyss . Each shrine has a unique visual design and structure, and almost contains a chest which holds a special item depending on the shrine type, alongside normal chest loot.
+
+[SECTION: Locations]
+Biome Shrines
+Surface
+/
+Underground
+Environment
+From terrain:
+Bamboo Chest
+Bamboo Fence
+Bamboo Platform
+Blue Dynasty Wall
+Boreal Wood Candle
+Boreal Wood Wall
+Bunny Statue
+Coral
+Chinese Lantern
+Craggy Stone Wall
+Crimstone Brick
+Crimstone Brick Wall
+Dynasty Wood
+Dynasty Wood Platform
+Flower Wall
+Green Brick Platform
+Large Bamboo Wall
+Lichen Stone Wall
+Palm Wood Fence
+Red Banner
+Red Brick Wall
+Red Dynasty Shingles
+Rich Mahogany Fence
+Strange Plant
+White Dynasty Wall
+Wood Shelf
+Wood Wall
+Unique Treasures
+From
+Bamboo Chests
+:
+Trinket of Chi
+Pink Gel
+(12-15)
+Torch
+(50-60)
+Gold Coin
+(2-4)
+Lesser Healing Potion
+(10-12)
+Recall Potion
+(10-12)
+/
+Calming Potion
+(10-12)
+/
+Swiftness Potion
+(10-12)
+Mushroom
+(5-9)
+Underground Desert
+Environment
+From terrain:
+Ankh Banner
+Bamboo Fence
+Bamboo Platform
+Desert Spirit Lamp
+Hanging Brazier
+Palm Wood Platform
+Sandstone Brick
+Sandstone Brick Wall
+Sandstone Chest
+Sandstone Slab
+Sandstone Wall
+Smooth Sandstone
+Smooth Sandstone Wall
+Unique Treasures
+From
+Sandstone Chests
+:
+Luxor's Gift
+Prism Shard
+(6-8)
+Desert Key
+Desert Torch
+(100-110)
+Gold Coin
+(8-10)
+Healing Potion
+(10-12)
+Shine Potion
+(10-12)
+/
+Mining Potion
+(10-12)
+/
+Builder Potion
+(10-12)
+Snow biome
+Environment
+From terrain:
+Armor Statue
+Blue Banner
+Blue Jellyfish Jar
+Book
+Boreal Wood
+Bottle
+Chimney
+Fireplace
+Frozen Chest
+Frozen Platform
+Ice Block
+Ice Brick
+Snow Block
+Snow Brick
+Snow Brick Wall
+Snow Wall
+Sword Rack
+Unique Treasures
+From
+Frozen Chests
+:
+Tundra Leash
+Flinx Fur
+(6-8)
+Frozen Key
+Ice Torch
+(100-110)
+Gold Coin
+(8-10)
+Healing Potion
+(10-12)
+Christmas Pudding
+(10-12)
+/
+Sugar Cookie
+(10-12)
+/
+Gingerbread Cookie
+(10-12)
+Marble Cave
+Environment
+From terrain:
+Brass Lantern
+Marble Block
+Marble Chest
+Marble Column
+Marble Wall
+Smooth Marble Block
+Smooth Marble Wall
+Unique Treasures
+From
+Marble Chests
+:
+Gladiator's Locket
+Gold Bar
+(12-15) (if the world generated with Platinum Ore)
+Platinum Bar
+(12-15) (if the world generated with Gold Ore)
+White Torch
+(100-110)
+Gold Coin
+(8-10)
+Healing Potion
+(10-12)
+Endurance Potion
+(10-12)
+/
+Heartreach Potion
+(10-12)
+/
+Lifeforce Potion
+(10-12)
+Marble Block
+(7-15)
+Granite Cave
+Environment
+From terrain:
+Granite Block
+Granite Chest
+Granite Wall
+Sapphire
+Sapphire Gemspark Wall
+Smooth Granite Block
+Unique Treasures
+From
+Granite Chests
+:
+Unstable Granite Core
+Geode
+(6-8)
+Blue Torch
+(100-110)
+Gold Coin
+(8-10)
+Healing Potion
+(10-12)
+Endurance Potion
+(10-12)
+/
+Heartreach Potion
+(10-12)
+/
+Lifeforce Potion
+(10-12)
+Granite Block
+(7-15)
+Glowing Mushroom biome
+Environment
+From terrain:
+Glowing Mushroom
+Mushroom Beam
+Mushroom Chest
+Mushroom Statue
+Mushroom Wall
+Unique Treasures
+From
+Mushroom Chests
+:
+Fungal Symbiote
+Truffle Worm
+(3)
+Mushroom Torch
+(100-110)
+Gold Coin
+(8-10)
+Healing Potion
+(10-12)
+Shine Potion
+(10-12)
+/
+Mining Potion
+(10-12)
+/
+Builder Potion
+(10-12)
+Crimson
+Environment
+From terrain:
+Crimstone Block
+Flesh Block
+Flesh Chest
+Living Wood Wall
+Shadewood Platform
+Wood
+Unique Treasures
+From
+Flesh Chests
+:
+Crimson Effigy
+Vertebra
+(24-28)
+Crimson Key
+Crimson Torch
+(100-110)
+Gold Coin
+(8-10)
+Healing Potion
+(10-12)
+Battle Potion
+(10-12)
+/
+Hunter Potion
+(10-12)
+/
+Dangersense Potion
+(10-12)
+Corruption
+Environment
+From terrain:
+Ebonstone Block
+Ebonstone Brick
+Ebonstone Wall
+Lesion Block
+Lesion Block Wall
+Lesion Candle
+Lesion Chest
+Lesion Platform
+Unique Treasures
+From
+Lesion Chests
+:
+Corruption Effigy
+Rotten Chunk
+(24-28)
+Corruption Key
+Corrupt Torch
+(100-110)
+Gold Coin
+(8-10)
+Healing Potion
+(10-12)
+Battle Potion
+(10-12)
+/
+Hunter Potion
+(10-12)
+/
+Dangersense Potion
+(10-12)
+Abyss
+Environment
+From terrain:
+Smooth Voidstone
+Void Chest
+Voidstone
+Unique Treasures
+From
+Void Chests
+:
+Terminus
+Other Shrines
+Shimmer Shrine
+The Shimmer Shrine always generates on the surface above
+The Aether
+biome.
+Environment
+From terrain:
+Actuator
+Stone Slab
+Stone Accent Slab
+Aetherium Brick
+Aetherium Block
+Stone Slab Wall
+Aetherium Wall
+Diamond Stone Wall
+Unique Treasures
+From
+Gold Chests
+:
+Angel Statue
+Life Crystal
+/
+Mana Crystal
+Gold Bar
+(5-15) (if the world generated with Gold Ore)
+Platinum Bar
+(5-15) (if the world generated with Platinum Ore)
+Can Of Worms
+(3-4)
+Healing Potion
+(5-10)
+Greater Luck Potion
+(1-2)
+Gold Coin
+(2-4)
+Roxcalibur Shrine
+The Roxcalibur Shrine generates randomly in the cavern layer above
+The Underworld.
+Environment
+From terrain:
+Roxcalibur
+
+[SECTION: Trivia]
+The Underground Shrine uses a similar shape as the
+Enchanted Sword Shrine. Just like the Enchanted Sword Shrine, it will also have a 1-tile wide shaft extending up to the surface, making it easier to find than the other shrines.
+The Desert Shrine is based on an old sprite for
+Luxor's Gift, the shrine's main item.
+The Glowing Mushroom Shrine is based on the
+Fungal Symbiote, the shrine's main item.
+The Crimson Shrine is based on one of the large skeletons found within one of the Crimson's backgrounds.

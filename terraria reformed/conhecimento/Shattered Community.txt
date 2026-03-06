@@ -1,0 +1,73 @@
+== Shattered Community ==
+
+[DESCRIPTION]
+The Shattered Community is a post- Moon Lord developer accessory . It is the exhumed form of The Community . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Accessory
+Tooltip: 'Ruined by unknowable hatred, it still contains (most of) the power of The Community...' Increases damage, max health, and movement speed by 10% Increases defense by 10, and life regen by 1 HP/s Increases critical strike chance and damage reduction by 5%, and flight time by 20% You generate rage over time and rage does not fade out of combat Gain rage after taking damage regardless of defensive stats While Rage Mode is active, taking damage gives only half as much rage Deal damage with Rage Mode to further empower your wrath Current level: [LEVEL] (+[BOOST]% Rage Mode damage) Progress to next level: [PROGRESS RATIO]% Total Rage Mode damage: [CUMULATIVE DAMAGE DEALT]
+Rarity: 
+Sell: 56
+Research: 1 required
+
+[SECTION: Stat Scaling]
+The Shattered Community has a level mechanic which is based on the amount of damage dealt when equipped while the Rage Mode buff is active. All stats will persist even after the buff runs out, the player dies, the player goes to another world, it is given to another player, or it is unequipped. When it levels up, a purple laser beam falls from the sky, followed by a pop-up text
+"The Community cracks..."
+above the player.
+The Shattered Community can be leveled up to a maximum of 25. Each level grants 1% extra damage with the Rage Mode buff. The marginal and total damage required for each level are listed below.
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Exhume
+Ingredient(s)
+Amount
+The Community
+1
+Result
+Shattered Community
+1
+Used in
+Result
+Ingredients
+Crafting station
+The Community
+Shattered Community
+Shimmer Transmutation
+total: 1 row(s)
+
+[SECTION: Notes]
+The amount of rage passively gained per second is 2 units, which also equals to 2% of the full meter.
+The non-rage stat boosts given by the Shattered Community are identical to those of a fully-powered Community, but the life regen boost always applies regardless of condition.
+The amount of rage gained per hit is the following:
+True Damage Taken
+/
+Max Health
+* Rage Mode penalty * Max Rage penalty * 80
+The true damage taken is calculated after damage multipliers, but before defense and damage reduction.
+Rage Mode penalty is equal to 1 by default, 0.5 if the player has Rage Mode buff.
+Max Rage penalty is equal to 1 by default,
+3
+/
+(3 + Current Rage/100)
+if the player has at least a full meter (100 units) of Rage.
+For example, if the player were to take 100 damage with 1000 max health, they would gain 8 units of rage. This is reduced to 4 with Rage Mode active, and further reduced to 2.5 if the player has 180 units of rage when taking the hit.
+If the player has the Shattered Community equipped, they cannot equip
+The Community
+and vice versa.
+
+[SECTION: Trivia]
+This accessory actually has a unique rarity but is referred to here as Hot Pink for consistency between items.
+This unique rarity alternates between dark purple (
+#803E80 ●
+) and bright pink (
+#F569F5 ●
+) colors.
+Building the
+Rage Meter
+by taking damage was previously the main way of charging it prior to its rework in the
+1.5.0.001
+update, the same update that added this accessory.
+This is the only exhumed item to often be considered a direct upgrade to its base form, as the other exhumed items all have effects that can harm the player as well as enemies, while the Shattered Community only has a few stat bonuses removed.
+It can be considered the counterpart to
+Draedon's Heart, as each of these two accessories rework one of the Revengeance Mode meters.

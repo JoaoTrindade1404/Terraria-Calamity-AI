@@ -1,0 +1,47 @@
+== Pylons ==
+
+[DESCRIPTION]
+Pylons are furniture items that appear as a large stone or crystal hovering and rotating above a biome -themed stand. They allow a player to teleport to any other pylon by pressing the ⚷ Open / Activate button on them, which will open the fullscreen map, and selecting the other pylon there. Pylons can be obtained by purchasing from NPCs if they are happy enough and in their specific biome.
+
+The Calamity Mod currently adds 4 new pylons.
+
+[STATISTICS]
+Type: Furniture
+Placeable: 
+Dimensions: 3 wide × 4 high
+Use time: 15 Average
+Rarity: 
+Buy / Sell: 10 / 2
+Research: 1 required
+
+[SECTION: Types]
+Pylon
+Placed
+Minimap Icon
+Map Color
+Tooltip
+Astral Pylon
+#FF7F50 ●
+Teleport to another pylon when 2 villagers are nearby
+You can only place one per type and in the matching biome
+Crags Pylon
+#FF4500 ●
+Teleport to another pylon
+The nature of the Crags allows you to teleport to this pylon without nearby villagers
+You can only place one per type and in the matching biome
+Sulphur Pylon
+#9ACD32 ●
+Teleport to another pylon when 2 villagers are nearby
+You can only place one per type and in the matching biome
+Sunken Pylon
+#40E0D0 ●
+Teleport to another pylon when 2 villagers are nearby
+You can only place one per type and in the matching biome
+
+[SECTION: Notes]
+The mod's Pylons only need 100 of their respective biome's tiles nearby to fit the biome requirement.
+No NPCs explicitly prefer any of the mod's biomes and can only sell each biome's respective Pylon if a preferred Vanilla biome is extremely close or when near preferred NPCs.
+
+[SECTION: See also]
+Pylons
+on the vanilla Terraria wiki.

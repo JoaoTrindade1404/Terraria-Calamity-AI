@@ -1,0 +1,122 @@
+== Difficulty ==
+
+[DESCRIPTION]
+Difficulty refers to how challenging the gameplay is. There are two additional options to difficulty within the Calamity Mod, both of which increase the difficulty of the game. These difficulties are available from a separate UI element available when a player has entered a world, and are compatible with the base difficulties in Terraria .
+
+Revengeance Mode is the intended first time experience, though this isn't a requirement for playing the mod - players should use whichever will result in them enjoying their time the most. However, players should bear in mind that Revengeance Mode's difficulty assumes they have completed the vanilla game at least once.
+
+[SECTION: Difficulty Indicator]
+The
+Difficulty Indicator
+is a UI element that is located below the map style selector and to the left of the player's health meter while the player opens their inventory. It holds a rune slot which can be interacted to change difficulty of the world, if the player is in
+Expert Mode
+or above, and no
+bosses
+are alive.
+Upon starting a new world, the icon will glow brightly until it is interacted with. When Revengeance or Death Mode are enabled, their icons will appear on the world selection screen next to the "Rename" button.
+Icon
+Description
+Locked
+Higher difficulty modes can only be toggled in Expert Mode or above
+(When in
+Journey
+or
+Classic Mode
+)
+You cannot change the rules now!
+(When a boss is alive)
+None
+Your Adventure Begins... A relaxed, casual Terraria experience
+Expert
+Fortune & Glory, Kid. For those looking for a more difficult vanilla experience
+Hold the 'Shift' key for more information
+Most bosses gain new attacks and more difficult attack patterns
+Most enemies have twice as much health, deal twice as much damage and receive 10% less knockback
+Certain enemies have new attacks, can inflict new debuffs or have a higher chance of inflicting debuffs they already had
+Enemies drop more loot and have higher drop rates for their items
+Bosses have exclusive, signature "Expert drop" items
+Players drop more of their coins on death
+Revengeance
+The intended Calamity experience. Can only be enabled in Expert Mode
+Hold the 'Shift' key for more information
+Enables the
+Adrenaline
+mechanic. You gain Adrenaline while fighting bosses. Getting hit drops Adrenaline back to 0
+When Adrenaline is maxed, press
+Adrenaline Mode
+for a large damage boost
+Enables the
+Rage
+mechanic. You gain Rage when in proximity of enemies or by using certain items
+When Rage is maxed, press
+Rage Mode
+for a temporary damage boost
+Most foes have higher stats and more aggressive AIs
+Bosses have new AI mechanics, new phases, and will drop Master Mode loot. Enemies spawn more frequently
+This mode is more difficult than Expert. Be sure to prepare for the challenge
+Master
+Game over man, game over! A tough step up in stats from Expert Mode
+Hold the 'Shift' key for more information
+Most enemies have even more health and knockback resistance than in Expert Mode
+All foes deal even more damage than in Expert Mode
+Bosses have new exclusive vanity rewards
+Players drop ALL their coins on death
+Players gain an additional accessory slot at the start of the game
+Death
+A far greater challenge than Revengeance! Can only be enabled in Master Mode
+Hold the 'Shift' key for more information
+All foes will pose a much larger threat with highly aggressive AIs and increased damage
+Bosses have substantially harder AI changes. Enemies are even more numerous and can easily overwhelm you
+Debuffs are especially lethal and the Abyss is significantly more dangerous
+Vigilance and tenacity are crucial to survival
+Legendary
+For those who are worthy... Even higher stats than Master Mode
+Hold the 'Shift' key for more information
+Enemies have further increased health and contact damage from Master Mode
+Malice
+For those who wish for suffering. Can only be enabled in Legendary Mode
+Hold the 'Shift' key for more information
+Enemies have Death Mode and For The Worthy behavior with Legendary Mode stats
+
+[SECTION: Main Difficulties]
+Difficulty
+Description
+Classic
+Mostly identical to vanilla, with many
+vanilla changes.
+Cannot enable Revengeance and Death Modes.
+Expert
+Mostly identical to vanilla, with some additional vanilla changes to the difficulty that are
+configurable.
+Revengeance
+The intended Calamity experience, introducing new mechanics, boss AI, and other assorted changes.
+Master
+Increases the aggression of all vanilla bosses as well as the health and damage of all enemies.
+Death
+A more difficult challenge for those looking to prove themselves. Not recommended for a first playthrough.
+
+[SECTION: Additional Difficulties]
+Not intended as distinct difficulty options but still fully accessible and freely usable by players seeking an augmented experience.
+Difficulty
+Description
+Journey
+Allows for the research and duplication of items and enabling powers usually inaccessible to the player.
+Can activate Expert and Master Modes through the difficulty slider.
+Scaling the slider to Expert Mode or higher unlocks the
+difficulty indicator.
+For the worthy
+Can be combined with any other difficulty mode for a significantly more challenging experience.
+This increases the vanilla main world difficulty by one level, allowing access to the difficulty indicator by default.
+Unlike vanilla bosses, all Calamity bosses gain changes on the seed by default regardless of Legendary Mode.
+Get fixed boi
+Contains various elements that will be considered unfair, play at your own risk.
+All Calamity boss changes from For the worthy are inherited as well as adding ridiculous new ones.
+Revengeance Legendary Mode changes from For the worthy will still only apply with those modes both enabled.
+Legendary
+Enabled by creating a For the worthy or Get fixed boi world with Master Mode selected.
+Malice
+Inherits all changes from Death Mode and Legendary Mode.
+
+[SECTION: Trivia]
+The line of text "mis nuevos los gatos", a mistranslation of "my new cats" in Spanish, is defined within the Difficulty Indicator's code in order to generate the size of the description box.
+All world selection difficulty colors originate from the wiki's colors for each respective difficulty and difficulty combination.

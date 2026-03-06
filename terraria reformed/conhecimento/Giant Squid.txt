@@ -1,0 +1,29 @@
+== Giant Squid ==
+
+[DESCRIPTION]
+The Giant Squid is an enemy that spawns in the 3rd layer of the Abyss. It is initially passive, only becoming aggressive if the player attacks it or draws too close to it. Once hostile, it swims towards the player in short, frequent bursts, attempting to deal contact damage. Due to its height and vertical orientation, it can be a challenging enemy to maneuver around in the confined spaces of the Abyss.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Abyss
+Damage: 0 (Contact) 100 / 200 / 270 (Lunge)
+Max Life: 1000 / 2000 / 3000
+Defense: 18
+KB Resist: 15% / 23.5% / 32%
+Inflicts debuff: Crush Depth 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Crushed by aquatic pressure
+Inflicts debuff: Darkness 100% chance
+Debuff duration: 5 seconds
+Debuff tooltip: Decreased light vision
+Immune to: 
+Banner: Giant Squid Banner
+
+[SECTION: Tips]
+The Giant Squid has bioluminescent spots on its head which glow in the dark, allowing the player to notice it from afar and avoid confrontation.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Giant Squid:
+"Squid are known to be cannibalistic animals, having few qualms with consuming their own kind when in need of food. Quite ironically, this creature's main predator is itself."

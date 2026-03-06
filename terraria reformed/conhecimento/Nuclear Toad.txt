@@ -1,0 +1,24 @@
+== Nuclear Toad ==
+
+[DESCRIPTION]
+The Nuclear Toad is a Pre-Hardmode enemy that spawns during the Acid Rain event . It is stationary and when near the player, it will flash red for 2 seconds before exploding into 7 goop bubbles in a random spread, which are affected by gravity. The explosion radius depends on what tier of the Acid Rain event the player is currently on. The radius is roughly 16.875 blocks for Tier 1, 22.5 blocks for Tier 2 and 35 blocks for Tier 3.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Acid Rain
+Damage: Contact: 15 / 30 / 42 (Tier 1) 35 / 70 / 95 (Tier 2) 80 / 160 / 216 (Tier 3) Goop: 20 / 32 / 21 (Tier 1) 54 / 84 / 51 (Tier 2) 90 / 144 / 90 (Tier 3)
+Max Life: 60 / 120 / 135 (Tier 1) 200 / 400 / 450 (Tier 2) 2750 / 5500 / 6186 (Tier 3)
+Defense: 3 (Tiers 1 and 2) 15 (Tier 3)
+KB Resist: 30%
+Inflicts debuff: Irradiated 100% chance
+Debuff duration: 2 seconds (Contact, Goop)
+Debuff tooltip: Your skin is burning off
+Immune to: 
+Banner: Nuclear Toad Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Nuclear Toad:
+"These toads expand like a pufferfish when creatures are near and burst when in danger. The otherwise terrifying inhabitants of the sea have learned well to avoid these critters due to their particularly explosive nature."
+The Nuclear Toad's throat glows a bright lime-green color during the Acid Rain event.

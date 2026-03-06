@@ -1,0 +1,66 @@
+== Hadopelagic Pressure ==
+
+[DESCRIPTION]
+Hadopelagic Pressure is a water debuff inflicted by many Abyss enemies and weapons . If inflicted on an enemy, they will lose 200 health per second. If inflicted on the player, they will instead lose 20 health per second.
+
+Additionally, if a player is inflicted with Hadopelagic Pressure while in the Abyss, their breath meter will drain more quickly.
+
+[SECTION: Resistances]
+The increased breath loss in the Abyss is negated by the
+Abyssal Diving Suit.
+
+[SECTION: Causes]
+From player
+From
+Duration
+Chance
+Calamari's Lament
+4 seconds
+100%
+Deep Sea Dumbbell
+4 seconds (First Dumbbell Hit)
+3 seconds (Second Dumbbell Hit)
+2 seconds (Third Dumbbell Hit, Weight)
+100%
+Diamond of the Deep
+0.5 seconds (Void Spirit)
+100%
+Eidolic Wail
+4 seconds
+100%
+Jaws of Oblivion
+4 seconds (Shockwave)
+2 seconds (Stealth Strike Teeth)
+100%
+Neptune's Bounty
+5 seconds (Sword)
+4 seconds (Water Blast)
+100%
+Omega Blue armor
+3 seconds (On hit)
+100%
+The Maelstrom
+3 seconds (Charged Reaper Shark)
+100%
+Valediction
+3 seconds (Scythe)
+100%
+From NPCs
+From
+Duration
+Chance
+Bobbit Worm Head
+5 seconds
+100%
+Colossal Squid
+5 seconds (Contact)
+100%
+Eidolon Wyrm Head
+5 seconds (Contact)
+100%
+Primordial Wyrm Head
+20 seconds (Contact)
+100%
+Reaper Shark
+5 seconds
+100%

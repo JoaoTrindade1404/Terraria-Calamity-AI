@@ -1,0 +1,39 @@
+== Wulfrum Lure ==
+
+[DESCRIPTION]
+The Wulfrum Lure is a craftable Pre-Hardmode furniture item. Pressing Right Click on the Wulfrum Lure while having an Energy Core in the inventory will cause it to release a signal that spawns up to 4 Wulfrum enemies every 4 seconds. The signal lasts for 30 seconds and its range is 18 tiles. Only one signal can be active at a time and the Wulfrum Lure cannot be used again until the current signal runs out.
+
+The Wulfrum Lure's signal can spawn the following Wulfrum enemies:
+
+[STATISTICS]
+Type: Furniture
+Placeable: 
+Dimensions: 2 wide × 2 high
+Use time: 15 Average
+Tooltip: Consumes Energy Cores to emit a wulfrum signal that lures Wulfrum automatons out The signal lasts for 30 seconds
+Map color: #C2FF43 ●
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Wulfrum Metal Scrap
+5
+Energy Core
+1
+Result
+Wulfrum Lure
+1
+
+[SECTION: Notes]
+The signal does not disappear instantly when the tile itself is broken.
+
+[SECTION: Trivia]
+The signal flashes in morse code, resulting in the following sequence:.--...-... --. -..-. -....-...- -.-...... -.., which translates to "perimeter breached".

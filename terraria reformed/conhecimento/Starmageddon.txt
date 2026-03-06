@@ -1,0 +1,50 @@
+== Starmageddon ==
+
+[DESCRIPTION]
+The Starmageddon is a craftable post- Moon Lord ranged weapon . It does not consume ammo. When used, it fires a pair of stars, one blue and the other orange. The stars orbit each other and home in on enemies, then stick onto them on hit. While stuck, the stars rapidly deal damage, release sparks and clouds of their respective colors, and summon a barrage of star-related projectiles towards the target from its left and right. These projectiles each deal 50% of the weapon's damage and are fired at a rate of 8 per second. The pair of stars instantly dissipate when the player stops using the weapon. Every projectile can pass through tiles.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 138 Ranged
+Knockback: 4 (Weak)
+Critical chance: 4%
+Use time: 30 Very Slow
+Velocity: 16
+Tooltip: Projects the finality of cosmic annihilation with Darksun power
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Projectile Types]
+Type
+Description
+Fallen Star
+Starfury Star
+Has a very short lifespan.
+Astral Star
+Plasma Blast
+Causes a massive explosion on hit.
+Galactica Comet
+Causes a small explosion on hit.
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Starfleet
+1
+Barracuda Gun
+1
+Cosmilite Bar
+8
+Darksun Fragment
+8
+Exodium Cluster
+15
+Result
+Starmageddon
+1

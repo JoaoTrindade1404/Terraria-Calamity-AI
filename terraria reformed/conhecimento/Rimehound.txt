@@ -1,0 +1,25 @@
+== Rimehound ==
+
+[DESCRIPTION]
+The Rimehound is a rare Pre-Hardmode enemy that spawns in the Snow biome . It charges and rams into the player at high speeds, although it is slow at turning around. When damaged to 50% / 70% / 90% health, it will curl up into a ball and roll towards the player with increased maneuverability. It also inflicts the Bleeding debuff on contact. It gets significantly stronger after Cryogen has been defeated, with boosts to its damage, maximum life, and defense.
+
+[STATISTICS]
+Type: Enemy
+Environment: Snow biome
+Damage: 10 / 20 / 27 (pre- Cryogen ) 60 / 120 / 162 (post- Cryogen )
+Max Life: 80 / 160 / 240 (pre- Cryogen ) 600 / 1200 / 1800 (post- Cryogen )
+Defense: 4 (pre- Cryogen ) 10 (post- Cryogen )
+KB Resist: 70% / 73% / 76%
+Inflicts debuff: Frostburn 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Immune to: 
+Banner: Rimehound Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Rimehound:
+"These hounds were bred and trained to survive in the tundra's hostile conditions by Yharim's forces, so that they may act as scouts. Most were simply abandoned by their masters out of either necessity or choice, and were resigned to roam forever without purpose."
+Rime is frost formed on cold objects by the rapid freezing of water vapor in cloud or fog.
+Internally, the gores for this enemy use its old name, Angry Dog, in their names.

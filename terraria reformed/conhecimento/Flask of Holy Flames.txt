@@ -1,0 +1,34 @@
+== Flask of Holy Flames ==
+
+[DESCRIPTION]
+The Flask of Holy Flames is a craftable post- Moon Lord flask . Upon consumption, it grants the Weapon Imbue: Holy Flames buff , which causes melee , whip , and rogue weapons to inflict the Holy Flames debuff .
+
+Flasks do not stack with each other; using a different flask will replace the existing flask buff. All flask buffs remain after player death.
+
+[STATISTICS]
+Type: Potion
+Use time: 17 Average
+Tooltip: Melee, Whip, and Rogue attacks inflict Holy Flames
+Grants Buff: Weapon Imbue: Holy Flames
+Buff duration: 20 minutes
+Buff tooltip: Melee, Whip, and Rogue attacks dissolve enemies with holy flames
+Inflicts Debuff: Holy Flames 100% chance
+Debuff duration: 3 seconds (Melee, whip and rogue attacks)
+Debuff tooltip: Dissolving from holy light
+Rarity: 
+Sell: 5
+Research: 20 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Imbuing Station
+Ingredient(s)
+Amount
+Bottled Water
+1
+Unholy Essence
+1
+Result
+Flask of Holy Flames
+1

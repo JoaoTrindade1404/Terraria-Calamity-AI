@@ -1,0 +1,25 @@
+== Wulfrum Bobber ==
+
+[DESCRIPTION]
+The Wulfrum Bobber is a craftable Pre-Hardmode fishing accessory . While equipped, bobbers emit a blue pulse ring in a random cardinal direction every second while fishing conditions are valid. The player instantly performs a catch upon successfully pressing an input in the direction the pulse is moving within 0.25 seconds for four consecutive times. Each successful catch reduces the time taken for each pulse ring to show up by 0.083 seconds, up to a minimum of 0.583 seconds after five successful catches in a row. Failing to perform an input in time resets any progress and prevents the player from catching.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Provides a fishing minigame Hold movement inputs in the indicated directions while fishing to catch items The rod empowers the longer you go without a mistake, speeding it up 'There's supposed to be a fish finder installed, but it only beeps when you point it at yourself...'
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Wulfrum Metal Scrap
+5
+Result
+Wulfrum Bobber
+1

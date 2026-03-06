@@ -1,0 +1,46 @@
+== Teslastaff ==
+
+[DESCRIPTION]
+The Teslastaff is a craftable post- Moon Lord wand . When used, it fires a straight beam of lightning which slowly tracks the cursor. Each hit increases the damage of the beam by 10%, up to a maximum of 500%. If the beam has not hit within 0.27 seconds of the previous hit, damage starts to decay at a rate of 60% per second. The beam pierces infinitely, passes through tiles, and inflicts the Electrified debuff .
+
+Its best modifier is Mythical . However, the weapon's knockback will not be affected due to already being 0.
+
+[STATISTICS]
+Type: Weapon
+Damage: 166 Magic
+Knockback: 0 (No Knockback)
+Mana cost: 10
+Critical chance: 4%
+Use time: 10 Fast
+Velocity: 30
+Tooltip: Fires a channeled beam of pinpoint-accurate lightning The beam has limited turning speed capability Each successive hit on the same enemy increases damage per hit The damage increases 10% per hit to a maximum of 500% damage This damage will rapidly decrease after the enemy stops being hit
+Inflicts Debuff: Electrified 100% chance
+Debuff duration: 0.5 seconds
+Debuff tooltip: Moving hurts!
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Thunder Zapper
+1
+Any Copper Bar
+20
+Essence of Sunlight
+6
+Armored Shell
+3
+Result
+Teslastaff
+1
+
+[SECTION: Trivia]
+The weapon is a reference to the staff of the same name from the video game
+Teslagrad.

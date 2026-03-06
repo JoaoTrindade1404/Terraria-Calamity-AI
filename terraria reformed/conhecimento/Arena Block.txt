@@ -1,0 +1,33 @@
+== Arena Block ==
+
+[DESCRIPTION]
+Arena Block , also known as Arena Tile or simply Arena , was a block encountered only during the Supreme Witch, Calamitas fight. It was almost completely indestructible, unable to be mined with any pickaxe or destroyed with any explosives ; it was only able to be broken by the Crystyl Crusher 's right-click function.
+
+It was spawned by using Ashes of Calamity or a Ceremonial Urn at an Altar of the Accursed , forming a box centered around said altar. This box varied in size depending on the difficulty mode, being 159x159 (inner available area 157x157) blocks in Normal Mode, Expert Mode , Revengeance Mode , and 127x127 (inner available area 125x125 ) blocks in Death Mode and during the Boss Rush . Once either the player or Calamitas died, Arena Blocks would break when they were within the vicinity of the player.
+
+[STATISTICS]
+Type: Block
+Map color: #800000 ●
+
+[SECTION: Notes]
+Arena Blocks have no inventory item; they exist only as a physical tile.
+Arena Blocks will not replace or overwrite any other blocks upon spawning, including
+platforms
+and non-solid tiles such as
+furniture.
+The box can be escaped using teleportation items such as the
+Rod of Discord, going through gaps where the Arena Blocks are not spawned (as the former note states) or breaking the blocks and escaping using the Crystyl Crusher as stated earlier. However, doing so will cause Calamitas to enrage.
+While difficult to see due to the red shader applied during the fight, Arena Blocks emit red light which slowly oscillates between dim and vivid.
+In the
+get fixed boi
+seed:
+The
+Calamitas Clone
+creates a box of Arena Blocks identical to the one that Supreme Witch, Calamitas creates in a normal world and becomes enraged if the player escapes it.
+Supreme Witch, Calamitas and
+Supreme Ultramage, Permafrost
+generate arenas differently. Each individual Arena Block has its location randomized within a 7x7 square (centered on its original position), making the arena 7 blocks thick and filling it with large gaps.
+
+[SECTION: Trivia]
+In previous versions of the mod, Arena Blocks used an old texture for
+Infernal Suevite.

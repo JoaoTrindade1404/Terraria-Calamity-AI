@@ -1,0 +1,48 @@
+== Weak ==
+
+[DESCRIPTION]
+Weak is a vanilla debuff that decreases some of the player's stats. Several Calamity NPCs can inflict it.
+
+Weak causes the following effects:
+
+Equipping the Laudanum fully negates the negative effect of the debuff and gives the player +10% net melee damage, +10 net defense, and +20% net movement speed in return.
+
+[SECTION: Resistances]
+The player can become immune to Weak by equipping the following items:
+Item
+Shield of the High Ruler
+Additionally, the following Vanilla items provide immunity to Weak:
+Ankh Charm,
+Ankh Shield,
+Armor Bracing, and
+Vitamins.
+
+[SECTION: Causes]
+From NPCs
+From
+Duration
+Chance
+Corruptor
+1 second
+2 seconds
+12 seconds
+1 minute
+100%
+50%
+20%
+10%
+Eater of Worlds
+10 minutes
+5%
+Eater of Worlds Body
+1 second (Vile Spit)
+2 seconds (Vile Spit)
+12 seconds (Vile Spit)
+1 minute (Vile Spit)
+100%
+50%
+20%
+10%
+Ebonian Blight Slime
+4 seconds
+100%

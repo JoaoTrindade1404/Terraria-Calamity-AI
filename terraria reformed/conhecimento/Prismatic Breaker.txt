@@ -1,0 +1,55 @@
+== Prismatic Breaker ==
+
+[DESCRIPTION]
+The Prismatic Breaker is a craftable post- Moon Lord broadsword and ranged weapon . When used with its primary fire (left-click), the player will hold the sword similarly to a staff, dealing no contact damage. After charging for roughly 1.67 seconds, an infinite-piercing laser is summoned which lasts for 15 seconds and deals 110% base damage, with the laser itself being disrupted by tile contact. When used with its secondary fire (right-click), the sword is swung normally and a rainbow wave is fired, piercing tiles and up to one enemy. All attacks are affected by both melee and ranged damage bonuses. It inflicts the Daybroken and Nightwither debuffs .
+
+Its best modifier is Legendary .
+
+[STATISTICS]
+Type: Weapon
+Damage: 699 Melee/Ranged
+Knockback: 7 (Strong)
+Critical chance: 12%
+Use time: 13 Fast
+Velocity: 14
+Tooltip: Fires several bursts of magic stars as the weapon charges up After charging up, a massive rainbow laser is unleashed to devastate your foes This weapon is boosted by both melee and ranged damage Seems to belong to a certain magical girl. Radiates with intense cosmic energy
+Inflicts Debuff: Daybroken 100% chance
+Debuff duration: 5 seconds (Contact) 2.5 seconds (Beam, Wave)
+Debuff tooltip: Incinerated by solar rays
+Inflicts Debuff: Nightwither 100% chance
+Debuff duration: 5 seconds (Contact) 2.5 seconds (Beam, Wave)
+Debuff tooltip: Incinerated by lunar rays
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Cosmic Rainbow
+1
+Solstice Claymore
+1
+Cosmilite Bar
+8
+Endothermic Energy
+20
+Result
+Prismatic Breaker
+1
+
+[SECTION: Notes]
+This weapon can receive ranged modifiers only if the
+Remove Reforge RNG
+configuration option is disabled.
+XM-05 Thanatos
+takes 65% damage from the Prismatic Breaker's laser.
+
+[SECTION: Trivia]
+Despite the fact that the
+Cosmic Rainbow
+is a
+magic weapon, the Prismatic Breaker is a melee/ranged weapon instead of melee/magic.

@@ -1,0 +1,265 @@
+== Turrets ==
+
+[DESCRIPTION]
+Turrets are placeable furniture items that function as weapons . They will fire at enemies if they are within their line of sight and within specific ranges. The normal turrets will not attack while a boss is alive.
+
+There are also unobtainable hostile variants of every turret which will attack players instead of enemies. Hostile turrets drop 8 Dubious Plating and Mysterious Circuitry when broken instead of the turret as an item itself. Hostile Lab Turrets can be naturally found guarding Arsenal Labs .
+
+[STATISTICS]
+Type: Furniture – Weapon
+Placeable: 
+Dimensions: 3 wide × 2 high
+Use time: 15 Average
+Map color: #434851 ●
+Rarity: Varies
+Research: 1 required
+
+[SECTION: Types]
+Turret
+Tooltip
+Damage
+Target range
+Rarity
+Sell Price
+Function
+Required Schematic
+Sounds
+Lab Turret
+Shoots laser beams at nearby players/enemies
+46 /
+68
+(player)
+40 (enemy)
+37.5 blocks
+1
+Shoots lasers with 60 blocks of range which ignore gravity but cannot go through tiles.
+n/a
+Laser
+Water Turret
+Shoots high-speed water blasts at nearby players/enemies
+40 /
+60
+(player)
+14 (enemy)
+18.75 blocks
+1
+Shoots gravity affected streams of water that hit entities with
+Wet
+for 8 seconds.
+Schematic (Sunken Sea)
+Water Blast
+Onyx Turret
+Shoots a shotgun spread of bullets at nearby players/enemies
+80 /
+120
+(player)
+20 (enemy)
+18.75 blocks
+1
+Shoots spreads of 3
+Onyx Bullets.
+Schematic (Sunken Sea)
+Shoot
+Onyx Shot Collision
+Fire Turret
+Roasts nearby players/enemies with a flamethrower at full blast
+64 /
+96
+(player)
+21 (enemy)
+18.75 blocks
+2
+Rapidly shoots flames with 18 blocks of range which inflict hit enemies with
+Hellfire
+for 10 seconds and hit players for 1.67 seconds.
+Encrypted Schematic (Planetoid)
+Flamethrower
+Ice Turret
+Lobs fragile ice mist bombs at nearby players/enemies
+48 /
+72
+(player)
+80 (enemy)
+28.13 blocks
+2
+Shoots gravity affected
+Ice Shots
+which bounce slightly and explode into mist which deals 25% of the shot's damage upon hitting an entity.
+Inflicts hit entities with
+Frostbite
+for 3 seconds, and
+Glacial State
+for half a second.
+Encrypted Schematic (Planetoid)
+Ice Shot
+Ice Shot Explosion
+Laser Turret
+Blasts nearby players/enemies with lightning-fast laser beams
+46 /
+68
+(player)
+60 (enemy)
+62.5 blocks
+2
+Shoots an infinitely piercing
+Laser Beam
+once per second.
+Encrypted Schematic (Planetoid)
+Laser
+Plague Turret
+Ejects homing plague missiles towards nearby players/enemies
+96 /
+144
+(player)
+100 (enemy)
+56.25 blocks
+4
+Shoots homing
+Plague Missiles
+which explode into damaging gas on hit which deal 25% of the missile's damage.
+Inflicts
+Plague
+for 1 second.
+Encrypted Schematic (Jungle)
+Shoot
+Missile Explosion
+
+[SECTION: Crafting]
+Recipes
+Result
+Ingredients
+Crafting station
+Lab Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Iron Anvil
+or
+Lead Anvil
+Onyx Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Onyxplate
+(10)
+Blighted Gel
+(50)
+Water Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Navyplate
+(10)
+Hostile Lab Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Iron Anvil
+or
+Lead Anvil
+and
+Ecto Mist
+Hostile Onyx Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Onyxplate
+(10)
+Blighted Gel
+(50)
+Hostile Water Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Navyplate
+(10)
+Fire Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Havocplate
+(10)
+Essence of Havoc
+(12)
+Mythril Anvil
+or
+Orichalcum Anvil
+Ice Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Elumplate
+(10)
+Essence of Eleum
+(12)
+Laser Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Cinderplate
+(10)
+Essence of Sunlight
+(12)
+Plague Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Plagueplate
+(10)
+Infected Armor Plating
+(12)
+Hostile Fire Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Havocplate
+(10)
+Essence of Havoc
+(12)
+Mythril Anvil and Ecto Mist
+Hostile Ice Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Elumplate
+(10)
+Essence of Eleum
+(12)
+Hostile Laser Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Cinderplate
+(10)
+Essence of Sunlight
+(12)
+Hostile Plague Turret
+Mysterious Circuitry
+(14)
+Dubious Plating
+(20)
+Plagueplate
+(10)
+Infected Armor Plating
+(12)
+total: 14 row(s)
+
+[SECTION: Notes]
+Lab Turrets cannot be destroyed by
+explosives.
+
+[SECTION: Tips]
+In multiplayer, Lab Turrets will only target one player at a time (as long as the target is within its range), allowing other players to break the Lab Turret while it is distracted.

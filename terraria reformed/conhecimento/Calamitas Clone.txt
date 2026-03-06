@@ -1,0 +1,314 @@
+== Calamitas Clone ==
+
+[DESCRIPTION]
+"But, to think it was housing a clone of the Witch… Detestable."
+
+The Calamitas Clone is a Hardmode boss that can be fought anywhere. She is a significant mid-Hardmode boss that is intended to be challenged at a similar point to Plantera .
+
+[STATISTICS]
+Type: Boss
+Damage: 70 / 140 / 210 (Contact) 50 / 100 / 150 (Brimstone Hellblast) 50 / 100 / 150 (Brimstone Hellfireball) 70 / 140 / 210 (Brimstone Fireblast) 44 / 88 / 132 (Brimstone Dart)
+Max Life: 30,000 / 48,000 / 75,000 / 61,200 / 112,500
+Defense: 25
+KB Resist: 100%
+Inflicts debuff: Brimstone Flames 100% chance
+Debuff duration: 4 seconds (Brimstone Hellfireball, Contact) 2 seconds (Brimstone Hellblast, Brimstone Dart)
+Debuff tooltip: Incinerating both body and mind
+Inflicts debuff: Vulnerability Hex 100% chance
+Debuff duration: 3 seconds (Brimstone Fireblast) 2 seconds (Brimstone Dart)
+Debuff tooltip: Your mental fortitude is fading
+Immune to: 
+
+[SECTION: Spawn]
+The Calamitas Clone does not spawn on her own and requires the player to summon her with the
+Eye of Desolation
+anytime.
+
+[SECTION: Behavior]
+The Calamitas Clone will behave primarily like
+Retinazer, firing projectiles and chasing the player. At different points throughout the fight, she will summon minions to assist her. If it becomes daytime during the battle, the Calamitas Clone and her constructs will enrage, moving faster and shooting higher velocity projectiles. The Cataclysmic Construct's flamethrower range will also greatly increase.
+Attacks
+The Calamitas Clone alternates between hovering above the player and firing two Brimstone Hellfireballs that accelerate over time and explode on contact with tiles, and horizontally leveling herself with the player and firing 4 accelerating Brimstone Hellblasts at them.
+If the player is wielding a
+true melee
+weapon, the Clone will have decreased acceleration while performing these attacks.
+The fire rate of Hellfireballs increases by 33% when directly above the player.
+Upon reaching 70% HP, her sprite will change as she goes invisible and invulnerable, before summoning a "bullet hell" of horizontal and vertical moving Brimstone Hellblasts which lasts 15 seconds. While the attack is in progress, the Calamitas Clone will hover above the player, but will not attack.
+The Clone will not attack for a brief moment after the bullet hell concludes.
+When the Calamitas Clone's health reaches 40%, she summons the Catastropic and Cataclysmic Constructs. The Catastrophic Construct will alternate between spitting bouncing brimstone fireballs and quickly charging at the player four times, while the Cataclysmic Construct will alternate between breathing a brimstone flamethrower and charging at the player three times. The Clone cannot take damage until both constructs have been defeated.
+Neither construct will fire anything until shortly after spawning, to prevent cheap hits.
+The Clone herself will stop firing Brimstone Hellblasts and also be ignored by homing attacks while the brothers are alive.
+When the Calamitas Clone's health reaches 10%, she will go invulnerable and initiate a second bullet-hell attack, this time with added Brimstone Fireblasts fired from offscreen which home in on the player and explode into rings of Brimstone Darts.
+In
+Expert Mode
+The Calamitas Clone and her constructs attack and shoot more aggressively.
+When the Calamitas Clone's health reaches 35%, she will summon an orbiting ring of
+5
+/
+10
+Soul Seekers
+around her.
+In
+Revengeance Mode
+Spawns an arena in which blocks players from moving outside it, and has the same behavior as tiles. The arena has a size of
+125x125
+/
+100x100
+by default, which becomes larger while brothers are alive, and becomes taller but narrower while Soul Seekers are alive. If the targeted player is outside the arena, the Calamitas Clone will become immune to damage.
+The Calamitas Clone and her constructs attack and shoot even more aggressively.
+When the Calamitas Clone's health is below 70%, she charges at the player twice following her fireball and hellblast attacks whenever no brothers are alive.
+She will not attack for a few moments after the final bullet hell ends to prevent cheap hits.
+In
+Death Mode
+The Calamitas Clone can use charge attacks regardless of her HP.
+The Cataclysmic and Catastrophic Constructs are 20% bigger.
+The Calamitas Clone can randomize her attacks and movement while above 10% health and brothers are not alive.
+The Calamitas Clone summons 5 more Soul Seekers when she reaches 35% HP.
+When the Calamitas Clone's health is below 10%, she will begin charging repeatedly until she is defeated, with her charges leaving behind trails of accelerating Brimstone Hellblasts.
+On the
+For the worthy
+seed
+The Calamitas Clone and her constructs have 15% increased speed and acceleration.
+Constructs have 25% increased charge speed.
+Brimstone Fireblasts during the second bullet hell are shot every 2 seconds.
+Hellblasts and Brimstone Darts now inflict
+Vulnerability Hex
+for 2 seconds.
+
+[SECTION: Summons]
+Catastrophic Construct
+Map icon
+Statistics
+Type
+Flying Enemy
+Damage
+54 /
+108
+/
+162
+(Contact)
+44 /
+88
+/
+132
+(Brimstone Fireball)
+Max Life
+7000 /
+14,000
+/
+20,000
+/
+21,000
+/
+30,000
+Defense
+10
+KB
+Resist
+100%
+Inflicts
+debuff
+Brimstone Flames
+100% chance
+Debuff duration
+2 seconds (Brimstone Fireball)
+2 seconds (Contact)
+Debuff tooltip
+Incinerating both body and mind
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Item
+(Quantity)
+Rate
+Crushsaw Crasher
+100% (if defeated last)
+Catastrophic Construct Trophy
+20% (if defeated last)
+Sounds
+Hurt
+Killed
+Charge
+Fireball
+Cataclysmic Construct
+Map icon
+Statistics
+Type
+Flying Enemy
+Damage
+54 /
+108
+/
+162
+(Contact)
+60 /
+120
+/
+180
+(Brimstone Flamethrower)
+Max Life
+7000 /
+14,000
+/
+20,000
+/
+21,000
+/
+30,000
+Defense
+10
+KB
+Resist
+100%
+Inflicts
+debuff
+Brimstone Flames
+100% chance
+Debuff duration
+4 seconds (Brimstone Flamethrower)
+2 seconds (Contact)
+Debuff tooltip
+Incinerating both body and mind
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Item
+(Quantity)
+Rate
+Havoc's Breath
+100% (if defeated last)
+Cataclysmic Construct Trophy
+20% (if defeated last)
+Sounds
+Hurt
+Killed
+Charge
+Flamethrower
+Image
+Name
+Condition
+Soul Seeker
+At 35% health (in Expert Mode)
+
+[SECTION: Aftermath]
+The
+Bandit
+will begin selling the
+Deep Wounder.
+The
+Princess
+will begin selling the
+Music Box (Interlude 1).
+Psychos,
+Reapers, and
+Vampires
+will begin dropping
+Solar Veils.
+Plays the "Silence before the storms"
+music
+when defeated for the first time.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Calamitas Clone, including
+weapon
+and
+arena
+recommendations, see
+Guide:Calamitas Clone strategies.
+Making a large circle or oval around the Calamitas Clone, and/or going up and down with the help of platforms will allow you to dodge many of her attacks and her constructs' charges.
+The Calamitas Clone's constructs can quickly overwhelm you especially on
+Revengeance
+or
+Death Mode, make sure to deal with them as quickly as possible;
+Adrenaline
+can be very helpful.
+Use a
+Rod of Discord
+to avoid the constructs when they spawn to avoid any unnecessary contact damage.
+While the Calamitas Clone can be fought at the start of Hardmode, it is not recommended to fight her until at least all the Mechanical Bosses are defeated, as her high damage, along with her variety of attacks and minions can easily overwhelm an unprepared player.
+Dying during the construct phase will kill any remaining constructs, making it potentially easier to farm for their respective drops.
+
+[SECTION: Trivia]
+The
+theme
+of the Calamitas Clone is
+Raw, Unfiltered Calamity, which was composed by the artist
+DM DOKURO.
+Prior to her current theme being introduced, her theme was a
+remix of the Boss 2 theme
+made by
+silentzorah.
+The song features motifs from previous bosses in the Calamity Mod:
+Guardian of the Former Seas / Outcast of the Sulphurous Seas (
+Desert Scourge
+/
+Aquatic Scourge
+) are remade into the song's introduction.
+Blood Coagulant (
+The Perforators
+) can be heard at 0:44 but is rarely acknowledged as it is very subtle in the song's background.
+Antarctic Reinforcement (
+Cryogen
+) plays at 1:01 into the song.
+1NF3$+@+!0N (
+Crabulon
+) plays at 1:23.
+Return to Slime (
+The Slime God
+) plays at 1:45.
+The Filthy Mind (
+The Hive Mind
+) plays at 2:06.
+Left Alone (
+Brimstone Elemental
+) plays at 2:28.
+Calamitas is Latin for "disaster".
+The names of the Calamitas Clone and her constructs all denote a kind of violent event or destruction, all of which start with the letter C (Calamitas, Catastrophic, and Cataclysmic).
+This is shared with the original
+Calamitas, whose brothers (who are the namesakes for the Clone's constructs) also denote disaster.
+The quote said by the Calamitas Clone "Impressive child, most impressive" in earlier versions is likely a reference to Senator Armstrong from
+Metal Gear Rising: Revengeance, who says the line "Impressive, Jack, most impressive".
+The "The brothers have been reborn!" quote is a reference to a similar line that appears during the
+Oblivion
+fight from the
+Exxo Avalon
+mod.
+Her original sprite was a recolor of Retinazer's second form.
+The Calamitas Clone and
+her original
+used to look almost identical with older sprites.
+Before
+2.0.2.001, the Clone and her original were called Calamitas and Supreme Calamitas, respectively.
+The Calamitas Clone's
+status messages
+have the color
+#FFA500 ●.
+If the
+Boss Checklist Mod
+is installed, her unique despawn message will be "The clone spits a bit of blood in disgust and vanishes."
+Bestiary
+entries
+Calamitas Clone:
+"This machine which stalks the night carries the failed clone of the Supreme Witch. Though lacking her hexes and black magic, even a fragment of Calamitas' brimstone power was enough to drive the clone to insanity. Nothing human remains."
+Cataclysmic Construct:
+"A pitiable creation of the clone, made in an attempt to imitate one of the Supreme Witch's brothers. Yet this and the clone's other creations have no will of their own, amounting to little more than puppets she controls."
+Catastrophic Construct:
+"A pitiable creation of the clone, made in an attempt to imitate one of the Supreme Witch's brothers. Not many would recognize them as such despite her efforts, though a few key characteristics have managed to survive in these abhorrent amalgamations."

@@ -1,0 +1,76 @@
+== Deerclops ==
+
+[DESCRIPTION]
+"The chilly one-eyed monstrosity from a foreign land."
+
+Deerclops is a Pre-Hardmode boss that is intended to be fought after the Queen Bee .
+
+[STATISTICS]
+Type: Boss
+Environment: Surface – Snow biome
+Damage: 20 / 40 / 60 (Contact) 26 / 52 / 64 / 78 / 96 (Ice Spike) 36 / 72 / 108 (Debris) 20 / 40 / 52 / 60 / 78 (Shadow Hand)
+Max Life: 7000 / 11,900 / 16,660 / 15,172 / 21,240
+Defense: 10
+KB Resist: 100%
+Immune to: 
+
+[SECTION: Spawn]
+Deerclops can be summoned manually by using a
+Deer Thing
+at any time in the
+Snow biome.
+Deerclops can also spawn naturally at 12:00 AM during a
+Blizzard
+on the
+surface
+Snow biome after fulfilling these conditions:
+At least one player in the world has at least 9
+defense
+or at least 200
+health.
+There is a player at the surface Snow biome.
+There must be no town
+NPCs
+within a 240×135-tile rectangle centered on that player.
+There must be no other bosses or hostile
+events
+(except the
+Blood Moon
+) active.
+If in
+Don't dig up
+or
+Get fixed boi
+worlds, Deerclops will only naturally spawn in Snow biomes on the surface layer, where the Blizzard visual effect is not displayed.
+Deerclops will not spawn at the Cavern layer where the Blizzard effect is displayed.
+Deerclops can still spawn naturally even if
+Journey Mode
+'s enemy spawn rate slider is set to 0×.
+If Deerclops has previously been defeated in the world, there is only a 1/4 (25%) chance for it to spawn naturally.
+
+[SECTION: Behavior]
+Deerclops gains a shadow border to signify its enrage distance in
+Revengeance
+and
+Death Mode.
+In
+Revengeance Mode
+Its ice spike attack covers a larger distance when below 50% health.
+Deerclops will occasionally roar and spawn between 5-16 shadow hands around the player depending on its health.
+Shadow hand rotation is randomized, and their velocity scales as its health lowers.
+If Deerclops is not close enough to the player to perform its ice spike attack, it will spawn 20 debris on the ground which are all spaced out evenly. The debris will then launch into the air one by one, with each one gaining increased velocity one after the other before falling through the ground afterwards.
+The debris starts out translucent before they can deal damage, and they launch up much faster as its health lowers.
+If the player stays above Deerclops for some time, it will roar and spawn between 3-10 shadow hands which scales as its health lowers and they are spawned slightly further away from the player's current position.
+If the player moves a certain distance away from the boss, its shadowy aura becomes opaque and it will take less damage the further away the player is from the boss, eventually becoming fully opaque and taking almost no damage.
+Despawns if all players in the world are dead.
+In
+Death Mode
+Moves faster as its health lowers.
+Increased shadow hand spawn rate to 7-20.
+Ice spikes last longer.
+Passively spawns shadow hands at a faster rate and they move faster.
+Spawns more debris in a denser spread and they launch up faster and at a faster rate.
+
+[SECTION: Trivia]
+Deerclops uniquely does not drop a
+lore item.

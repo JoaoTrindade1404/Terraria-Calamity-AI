@@ -1,0 +1,34 @@
+== Burning ==
+
+[DESCRIPTION]
+Burning is a debuff inflicted when the player comes into contact with Scoria Ore and inflicted by the steam clouds released from Abyss and Thermal Vents . It causes the player to rapidly lose 50 health per second and have their movement speed reduced.
+
+[SECTION: Resistances]
+The player can become immune to Burning by equipping the following items:
+Item
+Angel Treads
+Brimflame armor
+Fearmonger armor
+Moon Walkers
+Seraph Tracers
+Shield of the High Ruler
+Void Striders
+Additionally, the player can be immune to Burning by equipping the
+Obsidian Skull
+or its various upgrades or by drinking an
+Obsidian Skin Potion.
+
+[SECTION: Causes]
+From the environment
+From
+Duration
+Chance
+Abyss Vent
+3 seconds (Steam)
+100%
+Scoria Ore
+While in contact
+100%
+Thermal Vent
+3 seconds (Steam)
+100%

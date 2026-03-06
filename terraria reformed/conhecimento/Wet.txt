@@ -1,0 +1,34 @@
+== Wet ==
+
+[DESCRIPTION]
+Wet is a vanilla debuff that causes the target to visually drip water. It is inflicted by the Leviathan Ambergris accessory , several water-themed weapons , Water Turrets , and Cnidrions .
+
+The Calamity Mod additionally causes the Wet debuff to increase electricity damage against enemies inflicted. This electricity debuff damage buff works as follows:
+
+[SECTION: Causes]
+From the player
+From
+Duration
+Chance
+Archerfish
+2 seconds (Water jets)
+100%
+Leviathan Ambergris
+5 seconds (Dash)
+100%
+Sea's Searing
+5 seconds (Bubble)
+100%
+Water Turret
+8 seconds (Water streams)
+100%
+From NPCs
+From
+Duration
+Chance
+Cnidrion
+4 seconds (Water blasts)
+100%
+Detonating Bubble
+3-8 seconds
+100%

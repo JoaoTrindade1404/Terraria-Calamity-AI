@@ -1,0 +1,35 @@
+== Atlas ==
+
+[DESCRIPTION]
+Atlas is a Hardmode enemy that spawns on the surface Astral Infection . It is initially idle, in which it stands still and occasionally turns around. If it notices the player, it will walk slowly towards them, attempting to jump over any obstacles in the way. When Atlas gets close enough to the player, it will uppercut them with its big arm and launch them far away, after which the attack will enter a short cooldown. If it loses sight of the player for long enough, it will return to its idle behavior.
+
+[STATISTICS]
+Type: Enemy
+Environment: Astral Infection – Surface
+Damage: 0 (Contact) Swing: 70 / 140 / 189 (pre- Astrum Aureus ) 100 / 200 / 270 (post- Astrum Aureus )
+Max Life: 1200 / 2400 / 2700 (pre- Astrum Aureus ) 1600 / 3200 / 5400 (post- Astrum Aureus )
+Defense: 40 (pre- Astrum Aureus ) 50 (post- Astrum Aureus )
+KB Resist: 92% / 92.8% / 93.6% (pre- Astrum Aureus ) 96% / 96.4% / 96.8% (post- Astrum Aureus )
+Inflicts debuff: Astral Infection 100% chance
+Debuff duration: 5 seconds
+Debuff tooltip: Your flesh is melting off
+Immune to: 
+Banner: Atlas Banner
+
+[SECTION: Notes]
+Using a
+Cobalt Shield
+and its upgrades completely nullifies the uppercut's knockback.
+There is a 1 in 1000 chance that the uppercut attack will knock the player about 3 times farther away.
+In the
+Get fixed boi
+seed, Atlas will always knock the player significantly further away.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Atlas:
+"Knights of the infection, these fusions of creatures pack an immense punch. Though slow due to their overbearing weight, a single blow from an atlas is easily able to pulverize a monolith. Their hearts continue to slowly beat even after being ripped from their bodies, for their lives seemingly cannot truly end."
+In Greek mythology,
+Atlas
+is the Titan of endurance, strength, and astronomy, who was condemned to hold up the heavens for eternity.

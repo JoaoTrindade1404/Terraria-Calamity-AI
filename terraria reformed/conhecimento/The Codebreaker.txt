@@ -1,0 +1,190 @@
+== The Codebreaker ==
+
+[DESCRIPTION]
+The Codebreaker is a piece of constructible furniture that consists of six different components scattered throughout progression: Codebreaker Base , Decryption Computer , Long Ranged Sensor Array , Advanced Display , Voltage Regulation System , and Auric Quantum Cooling Cell . It is used to decrypt schematics with Draedon Power Cells to unlock various items, to initiate the battle against the Exo Mechs , and to communicate with Draedon .
+
+[STATISTICS]
+Type: Furniture – Boss summon
+Placeable: 
+Dimensions: 5 wide × 8 high
+Use time: 14 Fast
+Map color: #5C6B70 ●
+Rarity: Varies
+Sell: No value
+Research: 1 required
+
+[SECTION: Mechanics]
+Image
+Name
+Notes
+Sounds
+Decrypt Icon
+This icon shows if a Schematic is in the decrypt slot.
+Clicking the icon decrypts the Schematic.
+Decrypt Cancel Icon
+This icon shows while the Schematic is being decrypted.
+Clicking the icon twice cancels the decrypt.
+Contact Icon
+This icon will show if the Auric Quantum Cooling Cell is placed on the Codebreaker.
+Clicking the icon causes the Codebreaker to fire a pulse beam upwards, which will summon Draedon.
+Communicate Icon
+This icon will show if the player has defeated the
+Exo Mechs.
+Clicking the icon causes a pop-up to display a variety of dialogue from Draedon.
+n/a
+Decryption Bar
+When a Schematic is being decrypted, a bar appears underneath the slot.
+This bar displays a percentage of the Schematic being decrypted.
+n/a
+
+[SECTION: Communication]
+After defeating the Exo Mechs, the
+Communicate Icon
+will appear in The Codebreaker's UI, allowing the player to talk to Draedon. During his first conversation, Draedon will ask the player to craft something at
+Draedon's Forge. If the player crafts a Draedon's Forge-exclusive recipe, this will unlock the rest of Draedon's dialogue.
+
+[SECTION: Components]
+Item
+Tooltip
+Rarity
+Function
+Placed Image
+Install Sound
+Codebreaker Base
+n/a
+Allows other components to be placed on top of the base.
+n/a
+Decryption Computer
+Can be placed on the Codebreaker
+Allows you to decrypt the Planetoid schematic
+Doing so allows you to learn how to craft new things
+Allows access to the Decryption UI.
+Capable of decrypting
+Encrypted Schematic (Planetoid).
+Long Ranged Sensor Array
+Can be placed on the Codebreaker
+Allows you to decrypt the Jungle schematic
+Doing so allows you to learn how to craft new things
+Allows
+Encrypted Schematic (Jungle)
+to be decrypted.
+Advanced Display
+Can be placed on the Codebreaker
+Allows you to decrypt the Underworld schematic
+Doing so allows you to learn how to craft new things
+Allows
+Encrypted Schematic (Underworld)
+to be decrypted.
+Voltage Regulation System
+Can be placed on the Codebreaker
+Allows you to decrypt the Ice biome schematic
+Doing so allows you to learn how to craft new things
+Allows
+Encrypted Schematic (Ice)
+to be decrypted.
+Auric Quantum Cooling Cell
+Can be placed in the Codebreaker, completing it
+Greatly decreases decryption time
+The completion of the Codebreaker allows you to make contact with its original creator
+Its creator is ready, and he hopes you are too.
+Reduces decryption time from 2 minutes to 15 seconds.
+Allows Draedon to be contacted.
+
+[SECTION: Crafting]
+Recipes
+Most components of The Codebreaker are required to be unlocked through decryption. If the requirements have not been met, two lines of tooltip are added at the bottom of these items:
+You don't have sufficient knowledge to create this yet
+A specific schematic must be deciphered first
+The requirements are listed as follows:
+Codebreaker Base
+has no special requirements.
+Decryption Computer
+requires the Sunken Sea schematic to be found.
+Long Ranged Sensor Array
+requires the Planetoid schematic to be decrypted.
+Advanced Display
+requires the Jungle schematic to be decrypted.
+Voltage Regulation System
+requires the Underworld schematic to be decrypted.
+Auric Quantum Cooling Cell
+requires the Ice schematic to be decrypted. However, it can also be crafted if the world was created before the
+1.5.0.001
+update.
+Result
+Ingredients
+Crafting station
+Auric Quantum Cooling Cell
+Auric Bar
+(5)
+Mysterious Circuitry
+(8)
+Dubious Plating
+(8)
+Endothermic Energy
+(40)
+Essence of Eleum
+(6)
+Cosmic Anvil
+Codebreaker Base
+Charging Station
+Mysterious Circuitry
+(20)
+Dubious Plating
+(35)
+Iron Anvil
+or
+Lead Anvil
+Decryption Computer
+Mysterious Circuitry
+(18)
+Dubious Plating
+(10)
+Wire
+(100)
+Any Copper Bar
+(10)
+Glass
+(15)
+Advanced Display
+Mysterious Circuitry
+(10)
+Dubious Plating
+(10)
+Life Alloy
+(3)
+Glass
+(20)
+Mythril Anvil
+or
+Orichalcum Anvil
+Long Ranged Sensor Array
+Mysterious Circuitry
+(10)
+Dubious Plating
+(10)
+Any Mythril Bar
+(10)
+Wire
+(50)
+Voltage Regulation System
+Mysterious Circuitry
+(10)
+Dubious Plating
+(10)
+Uelibloom Bar
+(5)
+Luminite Bar
+(5)
+total: 6 row(s)
+
+[SECTION: Notes]
+The Codebreaker cannot be destroyed by
+explosives.
+
+[SECTION: Trivia]
+The
+theme
+heard when communicating with Draedon is a slightly altered version of
+Signal Received
+composed by
+CDMusic.

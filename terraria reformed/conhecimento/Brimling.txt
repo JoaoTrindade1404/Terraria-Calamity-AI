@@ -1,0 +1,35 @@
+== Brimling ==
+
+[DESCRIPTION]
+Brimlings are Hardmode boss servant enemies that are spawned by the Brimstone Elemental in Revengeance Mode or during the Boss Rush .
+
+[STATISTICS]
+Type: Flying Enemy
+Damage: 0 (Contact) 48 / 96 / 144 (Brimstone Hellfireball) 38 / 76 / 114 (Brimstone Dart)
+Max Life: 2,000
+Defense: 0
+DR: 15% (Normal) / 60% (Boosted)
+KB Resist: 50% / 55% / 60%
+Inflicts debuff: Brimstone Flames 100% chance
+Debuff duration: 5 seconds (Hellfireballs)
+Debuff tooltip: Incinerating both body and mind
+Immune to: 
+
+[SECTION: Behavior]
+Brimlings are summoned whenever the Brimstone Elemental teleports during her 1st phase, appearing wherever she was when she teleported. A maximum of two can exist at a time during the fight: the Brimstone Elemental cannot summon more if there are already that many. They float towards the player if they are far enough away, and occasionally teleport to a random spot near the player. They do not deal contact damage, instead firing
+Brimstone Hellfireballs
+every few seconds that create temporary infernos on impact with tiles or platforms. If the Brimstone Elemental switches to her 2nd phase, her Brimlings will instead fire
+Brimstone Darts.
+When the Brimstone Elemental goes into her rose phase, her Brimlings will do so as well, increasing their damage reduction but stopping them from attacking. They also enter this phase when below 20% life, with differences being that they have decreased movement speed and can still fire brimstone hellfireballs at the player.
+
+[SECTION: Notes]
+Brimlings will increase their damage reduction regardless of Brimstone Elemental's phase while below 10% of its health.
+During the
+Boss Rush, Brimlings will have 100,000 maximum health regardless of difficulty.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Brimling:
+"Extensions of the Brimstone Elemental herself, and part of her very being. Both she and her Brimlings are of a single mind, so she naturally cares for them just as she cares for herself. When heavily wounded, they withdraw into a cocoon to protect themselves from further harm."
+Brimlings were implemented based on a community suggestion made by DerpyNarwhal on the mod's Discord server.

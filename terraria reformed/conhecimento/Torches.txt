@@ -1,0 +1,184 @@
+== Torches ==
+
+[DESCRIPTION]
+Torches are furniture items that emit light when placed. The Calamity Mod currently adds eleven types of torches to the game which correspond to the existing biomes .
+
+[STATISTICS]
+Type: Furniture – Light source – Crafting material
+Placeable: 
+Dimensions: 1 wide × 1 high
+Use time: 15 Average
+Map color: #FDDD03 ●
+Rarity: 
+Sell: 1
+Research: 100 required
+
+[SECTION: Types]
+Type
+Color alteration (RGB)
+Torch Luck
+R
+G
+B
+Location
+Increase
+Decrease
+Algal Prism Torch
+-30%
++20%
+-10%
+Sunken Sea
+0.2
+0.2
+Astral Torch
++60%
+-40%
+-70%
+Astral Infection
+0.2
+0.2
+Caustic Torch
+n/a
++50%
+-60%
+Abyss
+0.2
+0.2
+Gloom Torch
+-50%
+-25%
++20%
+Brimstone Crag
+0.2
+0.2
+Kelp Torch
++80%
++50%
+-60%
+Abyss
+0.2
+0.2
+Marnite Light
+-78%
+-4%
+n/a
+n/a
+n/a
+n/a
+Navy Prism Torch
+-20%
++20%
++20%
+Sunken Sea
+0.2
+0.2
+Refractive Prism Torch
+n/a
+-10%
++20%
+Sunken Sea
+0.2
+0.2
+Sulphurous Torch
+-10%
++20%
+-70%
+Sulphurous Sea
+0.2
+0.2
+Thermal Torch
++100%
+-50%
+-50%
+Abyss
+0.2
+0.2
+Void Torch
+-40%
+-40%
++130%
+Abyss
+0.2
+0.2
+
+[SECTION: Crafting]
+Recipes
+Result
+Ingredients
+Crafting station
+Algal Prism Torch
+(3)
+Torch
+(3)
+Prism Shard
+By Hand
+Astral Torch
+(3)
+Torch
+(3)
+Starblight Soot
+Caustic Torch
+(3)
+Torch
+(3)
+Sulphurous Shale
+Gloom Torch
+(3)
+Torch
+(3)
+Scorched Bone
+Kelp Torch
+(3)
+Torch
+(3)
+Planty Mush
+Navy Prism Torch
+(3)
+Torch
+(3)
+Prism Shard
+Refractive Prism Torch
+(3)
+Torch
+(3)
+Prism Shard
+Sulphurous Torch
+(3)
+Torch
+(3)
+Hardened Sulphurous Sandstone
+Thermal Torch
+(3)
+Torch
+(3)
+Molten Pyre Mantle
+Void Torch
+(3)
+Torch
+(3)
+Voidstone
+Marnite Light
+(3)
+Torch
+(3)
+Polished Marnite Block
+Work Bench
+total: 11 row(s)
+Used in
+Result
+Ingredients
+Crafting station
+Aether Torch
+Algal Prism Torch
+Shimmer Transmutation
+Astral Torch
+Caustic Torch
+Gloom Torch
+Kelp Torch
+Marnite Light
+Navy Prism Torch
+Refractive Prism Torch
+Sulphurous Torch
+Thermal Torch
+Void Torch
+total: 11 row(s)

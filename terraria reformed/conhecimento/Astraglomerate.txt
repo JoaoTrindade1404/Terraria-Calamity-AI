@@ -1,0 +1,119 @@
+== Astraglomerate ==
+
+[DESCRIPTION]
+The Astraglomerate is a Hardmode enemy that spawns in the Underground Astral Infection . It is stationary and attacks by spawning Glomerlings which attempt to fly into the player, it will also spawn Glomerlings when damaged.
+
+[STATISTICS]
+Type: Enemy
+Environment: Astral Infection – Underground
+Damage: 0 (Contact)
+Max Life: 600 / 1200 / 1800 (pre- Astrum Aureus ) 800 / 1800 / 2700 (post- Astrum Aureus )
+Defense: 30 (pre- Astrum Aureus ) 40 (post- Astrum Aureus )
+KB Resist: 100%
+Inflicts debuff: Astral Infection 100% chance
+Debuff duration: 1.25 seconds
+Debuff tooltip: Your flesh is melting off
+Immune to: 
+Banner: Astraglomerate Banner
+
+[SECTION: Glomerling]
+Glomerling
+Statistics
+Type
+Flying Enemy
+Environment
+Astral Infection
+–
+Underground
+Damage
+30 /
+60
+/
+81
+(pre-
+Astrum Aureus
+)
+50 /
+100
+/
+135
+(post-
+Astrum Aureus
+)
+Max Life
+160 /
+320
+/
+480
+(pre-
+Astrum Aureus
+)
+240 /
+480
+/
+720
+(post-
+Astrum Aureus
+)
+Defense
+0 (pre-
+Astrum Aureus
+)
+8 (post-
+Astrum Aureus
+)
+KB
+Resist
+50% /
+55%
+/
+60%
+(pre-
+Astrum Aureus
+)
+60% /
+64%
+/
+68%
+(post-
+Astrum Aureus
+)
+Inflicts
+debuff
+Astral Infection
+100% chance
+Debuff duration
+1 seconds
+Debuff tooltip
+Your flesh is melting off
+Immune to
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+
+[SECTION: Notes]
+There is no limit on how many Glomerlings can be alive at one time.
+In the
+Get fixed boi
+seed, Astraglomerates are 3x larger.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Astraglomerate:
+"Amalgamations of several creatures, with all of their features rendered unrecognizable after being fused into a singular being. Unable to act on their own due to their immense mass, Astraglomerates choose instead to split off small parts of themselves to fight for them."
+The
+Bestiary
+entry for the Glomerling:
+"Glomerlings may be rather unthreatening alone, though dangerous in large numbers. Being simply extensions of a hive, they lack a preservation instinct, and fight ferociously to the death so that they may serve the greater whole."

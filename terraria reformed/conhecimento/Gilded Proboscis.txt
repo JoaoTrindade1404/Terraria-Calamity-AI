@@ -1,0 +1,28 @@
+== Gilded Proboscis ==
+
+[DESCRIPTION]
+The Gilded Proboscis is a post- Moon Lord spear that is dropped by the Dragonfolly . Holding ⚒ Use / Attack (default: Left Click) charges up a thrust that scales from 0% to 300% base damage, depending on the charge duration. It reaches maximum damage after 5 seconds, at which point the spear begins shaking. Pressing ⚷ Open / Activate (default: Right Click) swings a powerful upstrike that does 100% base damage and moves the player forward. The distance the player moves becomes longer if the player is moving with the swing direction, and shorter if the player is moving against it. Right-clicking immediately after releasing a charged thrust will skip the remaining use time and immediately begin the upstrike.
+
+With both attacks, Gilded Proboscis heals the player for 0.15% of damage dealt on each hit, and always critically strikes, with the listed critical strike chance instead increasing the critical strike damage. Additionally, Gilded Proboscis inflicts the Vermillion Flux debuff for 15 seconds on hit.
+
+Its best modifier is Godly . It cannot get modifiers that affect size.
+
+[STATISTICS]
+Type: Weapon
+Damage: 2090 True melee
+Knockback: 15 (Insane)
+Critical chance: 4%
+Use time: 65 Snail
+Velocity: 15
+Tooltip: Steals life proportional to the damage dealt to foes Left Click to charge up a precise thrust The thrust begins weak, but becomes more powerful the longer it's held Right Click to dash forward with a mighty upstrike The distance you dash depends on if you are moving with or against the dash Always critically strikes, with critical strike chance increasing critical strike damage
+Inflicts Debuff: Vermillion Flux 100% chance
+Debuff duration: 15 seconds
+Debuff tooltip: Sharp arcs of scarlet course through you
+Rarity: 
+Sell: 24
+Research: 1 required
+
+[DROP SOURCE]
+Dragonfolly → 1 (25%)
+Treasure Bag (The Dragonfolly) → 1 (33.33%)
+

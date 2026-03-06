@@ -1,0 +1,126 @@
+== Pets ==
+
+[DESCRIPTION]
+Pets are creatures that follow the player around. They are completely invincible and have no set duration. When summoned, they will give the player a buff with the same name as the pet. A pet will follow the player until they die, summon a different pet, or cancel the associated buff. All pets are purely cosmetic. Pets do not count against the player's current minion limit.
+
+The Calamity Mod currently adds 23 pets and 9 light pets into the game.
+
+[SECTION: Light Pets]
+Light pets
+are summoned secondary characters that float alongside players to provide a traveling light source. They require no cost to be summoned and they remain until the player cancels the buff, summons another light pet, or dies.
+Buff
+Pet
+Item
+Source
+Notes
+Baby Ghost Bell
+Rusted Jingle Bell
+Caught with
+Bug Net
+on
+Baby Ghost Bell
+or fished from the
+Sunken Sea.
+Provides more light while submerged in a liquid.
+Burrower (pet)
+Burrower Beacon
+Dropped by
+Burrower.
+Periodically moves towards and illuminates nearby ores.
+Frosty Bat Friend
+Frosty Bat Bottle
+Dropped by
+Ice Bat
+s.
+Dashes towards the cursor when the player dashes.
+Calcifer
+Howl's Heart
+Sold by
+Wizard.
+Does not provide light if the accessory is equipped in the vanity slot.
+Goldie
+Thief's Dime
+Sold by
+Bandit.
+Picks up nearby coins.
+Lil'orde
+Suspicious Looking NO U
+Dropped by
+THE LORDE.
+Emits a strong rainbow light.
+Little Light
+Little Light
+Dropped by
+Storm Weaver.
+n/a
+Ocean Spirit
+Strange Orb
+The
+Ancient Treasure Chests
+in the
+Abyss.
+Obtained from
+Sulphurous Crates.
+Will only provide light if the player is submerged in liquid at least two tiles deep. Sleeps otherwise.
+Radiator
+Radiating Crystal
+Caught with
+Bug Net
+on
+Radiator.
+n/a
+Sparks
+Enchanted Butterfly
+Crafted at a
+Crystal Ball.
+Consumes nearby butterflies and picks up items.
+Toasty Bat Friend
+Toasty Bat Bottle
+Dropped by
+Hellbat
+s.
+Dashes towards the cursor when the player dashes.
+Yuu
+Chromatic Orb
+Dropped by
+Astrum Deus.
+Can be controlled manually using the movement keys. Grants the
+Hunter
+and
+Dangersense
+effects.
+
+[SECTION: Notes]
+Both Calamity and vanilla light pets affect the light levels in the
+Abyss
+:
+Pet
+Effect
+Crimson Heart
++1
+Goldie
++1
+Magic Lantern
++1
+Radiator
++1
+Shadow Orb
++1
+Sparks
++1
+Yuu
++1
+Baby Ghost Bell
++2
+Fairy
++2
+Flickerwick
++2
+Little Light
++3
+Ocean Spirit
++3
+Suspicious Looking Eye
++3
+Wisp
++3

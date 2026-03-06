@@ -1,0 +1,40 @@
+== Marked for Death ==
+
+[DESCRIPTION]
+Marked for Death is a debuff that halves the target's damage reduction . If the target is an enemy that has no damage reduction, it instead reduces the enemy's defense by 5. When inflicted with the debuff, the target is tinted a bright purple.
+
+[SECTION: Causes]
+From player
+From
+Duration
+Chance
+Anti-materiel Rifle
+5 seconds
+100%
+Auralis
+7 seconds
+100%
+Caustic Staff
+1-3 seconds
+100%
+Eye of Magnus
+8 seconds
+100%
+Lunic Eye
+8 seconds
+100%
+Temporal Umbrella
+3 seconds (Bullet)
+100%
+Tyranny's End
+5 seconds (Main Bullet)
+100%
+
+[SECTION: Trivia]
+The debuff is a reference to the game
+Darkest Dungeon, which features the similarly-named ability
+Mark for Death
+and its associated status effect
+Mark, which also reduce the defense of targets.
+This debuff was renamed to "Marked", before getting back its original name in version
+2.0.0.001.

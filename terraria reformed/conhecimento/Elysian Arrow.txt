@@ -1,0 +1,34 @@
+== Elysian Arrow ==
+
+[DESCRIPTION]
+Elysian Arrows are craftable post- Moon Lord arrows . They summon two holy light slashes on collision with an enemy or a tile which target the nearest enemy, dealing 15% of the arrow's damage and having a default armor penetration of 15. The arrows and slashes inflict the Holy Flames debuff .
+
+[STATISTICS]
+Type: Ammunition
+Damage: 15 Ranged
+Knockback: 3 (Very Weak)
+Velocity: 10
+Velocity Multiplier: 3x
+Tooltip: On impact, summons purifying light from above and below at the nearest enemy
+Inflicts Debuff: Holy Flames 100% chance
+Debuff duration: 3 seconds (Arrow) 1.5 seconds (Light Slash)
+Debuff tooltip: Dissolving from holy light
+Rarity: 
+Sell: 24
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Holy Arrow
+150
+Unholy Essence
+1
+Result
+Elysian Arrow
+150

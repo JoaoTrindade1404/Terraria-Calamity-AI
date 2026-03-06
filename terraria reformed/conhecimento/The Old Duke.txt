@@ -1,0 +1,242 @@
+== The Old Duke ==
+
+[DESCRIPTION]
+"One must wonder what goes through the mind of a fading legend."
+
+The Old Duke is a post- Moon Lord boss that can be fought in the Sulphurous Sea biome . While it is optional, it is recommended to be fought after Polterghast and before The Devourer of Gods .
+
+[STATISTICS]
+Type: Boss
+Environment: Sulphurous Sea
+Damage: 140 / 280 / 420 (Contact in Phase 1) 154 / 308 / 462 (Contact in Phase 2) 168 / 336 / 504 (Contact in Phase 3) 110 / 220 / 330 (Gore) 210 / 420 / 630 (Vortex)
+Max Life: 400,000 / 640,000 / 960,000 / 816,000 / 1,224,000
+Defense: 90 (attacking in Phase 1) 70 (attacking in Phase 2) 50 (attacking in Phase 3) 0 (exhausted)
+DR: 50% (attacking) 0% (exhausted)
+KB Resist: 100%
+Inflicts debuff: Irradiated 100% chance
+Debuff duration: 10 seconds (Contact Phase 3, Vortex) 8 seconds (Contact Phase 2) 6 seconds (Contact Phase 1) 3 seconds (Gore)
+Debuff tooltip: Your skin is burning off
+Inflicts debuff: Heavy Bleeding 100% chance
+Debuff duration: 5 seconds (Contact Phase 3) 4 seconds (Contact Phase 2) 3 seconds (Contact Phase 1)
+Debuff tooltip: That's gonna need stitches
+Immune to: 
+
+[SECTION: Spawning]
+The Old Duke can be spawned by finishing the
+Acid Rain
+event after Polterghast is defeated, appearing from a giant sulphurous tornado. It can also be summoned by
+fishing
+in the Sulphurous Sea with a
+Bloodworm
+after defeating the
+Moon Lord.
+
+[SECTION: Behavior]
+The Old Duke behaves similarly to
+Duke Fishron
+at its core, though most of its attacks are entirely unique and it features distinct differences in behavior. When the Old Duke charges at the player, the direction it charges in takes the player's velocity at the time the charge began into account, aiming toward the player's predicted destination and potentially catching them off-guard.
+The Old Duke is normally very resilient, with high defense and DR. However, every 10 attacks, it runs out of stamina and becomes exhausted, pausing for 5 seconds before resuming its attacks. While exhausted, the Old Duke's defense and DR are reduced to zero, leaving it vulnerable to attack.
+If the player exits the Sulphurous Sea or Ocean (edge 338 tiles / 676 feet of the world), the Old Duke becomes enraged and charges at a much greater speed and distance.
+Attacks
+Phase 1
+The Old Duke's attacks function on a set cycle, being performed in this repeating order:
+Charges three times with short breaks in between, with the charge direction accounting for player's velocity at the time the charge began.
+Spits five invulnerable
+Tooth Balls
+which target the player for 8 seconds, before turning themselves vulnerable and stationary after 10 seconds.
+Killing the Tooth Ball, contacting it, or letting it live for 15 seconds will cause the Tooth Ball to erupt into 6 gravity-affected
+Tooth Ball Spikes
+in an even ring, along with a
+sulphur cloud
+at the center of the explosion.
+Charges three more times, again accounting for the player's velocity.
+Pulses, and fires 2 groups of 5 vulnerable
+Sulphurous Sharkrons, one group from the left and the other from right. These Sharkrons will track the player's position for a few seconds.
+Phase 2
+Transitions at 50% /
+70%
+/
+80%
+health, briefly gaining 25% DR and firing 6 Sulphurous Sharkrons upward as it does so. It gains a yellow glow in its eyes and some parts of his body, its charges and movement speed are faster, and its attack cycle is now modified:
+Charges twice.
+Flies in quick loops, spitting 5 Tooth Balls and forming a massive circular
+Sulphurous Vortex
+which draws the player into and around it. The vortex lingers for a significant amount of time after this attack.
+Charges twice again.
+Summons 2 groups of 5 Sulphurous Sharkrons along with vomiting a large amount of gravity-affected Sulphurous Gore chunks.
+Phase 3
+Transitions at
+20%
+/
+35%
+/
+50%
+health. The Old Duke will become more translucent and green, gaining 25% DR during the phase transition.
+Its attack cycle during Phase 3 is the same as Phase 2, though its charges and movement speed are even faster. It also gains the ability to teleport to a location nearby the player before it starts its charge series. The teleports do not count towards the Old Duke losing stamina. Additionally, the Old Duke charges three times before summoning the Sulphurous Vortex instead of twice.
+In
+Revengeance Mode
+Switches between its attacks faster and has increased movement speed.
+Charges are faster in velocity and occur more frequently.
+In
+Death Mode
+Switches between its attacks even faster and has further increased movement speed.
+Charges are even faster in velocity and occur even more frequently.
+On the
+For the worthy
+seed
+Spawns twice as many Sulphurous Sharkrons.
+Vomits 40 Sulphurous Gore instead of 20 with higher spread.
+Sulphurous Sharkrons explode into 2 damaging
+Sulphurous Gore
+chunks when killed or upon tile contact.
+
+[SECTION: Summons]
+Sulphurous Sharkron
+Statistics
+Type
+Enemy
+Environment
+Sulphurous Sea
+Damage
+120 /
+240
+/
+360
+(Contact)
+110 /
+220
+/
+330
+(Gore)
+Max Life
+8000 /
+16,000
+/
+24,000
+Defense
+100
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+-
+Water
+Resistant
+Sickness
+Resistant
+Electricity
+Vulnerable
+Heat
+Resistant
+Sounds
+Hurt
+Killed
+Spawn
+Explode
+Tooth Ball
+Old Duke
+Statistics
+Type
+Enemy
+Environment
+Sulphurous Sea
+Damage
+120 /
+240
+/
+360
+(Contact)
+110 /
+220
+/
+330
+(Trilobite Spike)
+140 /
+280
+/
+420
+(Sand Poison Cloud)
+Max Life
+5000 /
+10,000
+/
+15,000
+Defense
+0
+KB
+Resist
+100%
+Inflicts
+debuff
+Irradiated
+100% chance
+Debuff duration
+8 seconds (Cloud)
+6 seconds (Spike)
+Debuff tooltip
+Your skin is burning off
+Immune to
+Sounds
+Hurt
+Killed
+Explode
+
+[SECTION: Resistances]
+The Old Duke takes 80% damage from
+Time Bolt.
+
+[SECTION: Aftermath]
+The
+Sea King
+will start selling
+Bloodworms.
+
+[SECTION: Tips]
+For elaborate strategies on defeating The Old Duke, including
+Weapon
+and Arena recommendations, see
+Guide:The Old Duke strategies.
+Although the Old Duke
+is
+vulnerable during its attacks, it takes greatly reduced damage compared to the damage it takes while it is exhausted. Burst damage options such as
+Adrenaline
+and
+Rage
+in
+Revengeance Mode
+should be saved for when it runs out of stamina.
+If the Old Duke is off-screen, listen for the distinct "huffing" sounds it makes while it is exhausted.
+Dashing after the Old Duke's charges instead of before them can help significantly with dodging them, as this will cause it to incorrectly predict the player's movement.
+
+[SECTION: Trivia]
+The
+theme
+that plays during the Old Duke's battle is
+Toxic Wisdom, which was composed by the artist
+DM DOKURO.
+The Old Duke was inspired by the
+Old King
+from
+Enter the Gungeon.
+The Old Duke is sometimes referred to as "Boomer Duke" in the mod's files and the
+Get fixed boi
+seed, referencing the
+meme
+in which older people are referred to as "
+boomers
+".
+If the player attempts to summon the Old Duke using a multi-lined hook, such as the
+Early Bloom Rod, it will lead to multiple Old Dukes spawning in at once.
+This is an homage to an oversight in vanilla Terraria, where multiple Duke Fishrons could be summoned using a fishing exploit.
+The tornado which appears when The Old Duke is summoned at the end of the Acid Rain is referred to as 'OverlyDramaticDukeSummoner' in the mod's files.
+The Old Duke is currently the only boss without a lore entry on the mod's official forum page.
+The Old Duke was released on April 1st (April Fools Day) because Duke Fishron was also released on that day.
+If the
+Boss Checklist Mod
+is installed, his unique despawn message will be "The old duke retreats further into the acidic downpour."
+The
+Bestiary
+entry for the The Old Duke:
+"One of the original draconic offshoots who were born in the Draconic Era. Dragons who were born after all the auric souls had been gifted to their kind were forced to make do without, forever outside of the cycle of rebirth. Yet in a twist of fate, the auric dragons' age would end, and those rejected would be the survivors in this new world."

@@ -1,0 +1,30 @@
+== Soul Slurper ==
+
+[DESCRIPTION]
+The Soul Slurper is a Pre-Hardmode enemy that spawns in the Brimstone Crag . It continuously faces the player while attempting to ram into them. It also fires Brimstone Darts at the player, that inflict the Brimstone Flames debuff .
+
+Its stats receive a significant boost and starts dropping Bloodstone after Providence, the Profaned Goddess is defeated.
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: Brimstone Crag
+Damage: 0 (Contact) Brimstone Dart: 60 / 88 / 57 (pre-Providence) 120 / 208 / 312 (post-Providence)
+Max Life: 80 / 160 / 240 (pre- Providence ) 2000 / 4000 / 4500 (post- Providence )
+Defense: 30 (pre- Providence ) 45 (post- Providence )
+KB Resist: 35% / 41.5% / 48%
+Inflicts debuff: Brimstone Flames 100% chance
+Debuff duration: 1.5 seconds (Dart) 1 seconds (Contact)
+Debuff tooltip: Incinerating both body and mind
+Immune to: 
+Banner: Soul Slurper Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Soul Slurper:
+"An early form of Calamitas' Soul Seekers, summoned by the Witch during her conflict with the Brimstone Elemental. Unlike the refined form that would follow it, she possessed very little control of them, leading to her creations going rogue shortly after the arduous battle was finally over."
+Prior to version
+1.5.0.001, the Soul Slurper's current sprite was used by the
+supreme
+version of the
+Soul Seeker.

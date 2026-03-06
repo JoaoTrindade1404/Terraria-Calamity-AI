@@ -1,0 +1,64 @@
+== Ontological Despoiler ==
+
+[DESCRIPTION]
+The Ontological Despoiler is a craftable post- Moon Lord ranged weapon that is a direct upgrade to the Nullification Pistol . Each shot will alter its target in some way, as long as it is not a boss . The following effects can happen at an equal chance:
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 580 Ranged
+Knockback: 8 (Very Strong)
+Critical chance: 4%
+Use time: 20 Average
+Velocity: 50 effective
+Tooltip: Condenses chargeable pockets of concentrated unreality. ⚷ Open / Activate to swap modes only after firing a charged shot Unstable condensate shots trifurcate and pierce enemies Null condensate shots fire rapidly and home in on enemies At 50% charge or higher, rate of fire significantly increases Fully charged unstable condensate lobs a homing disruption sphere Fully charge null condensate emits a hitscan null-annihilation beam that always crits Each mode charges slower when used repeatedly and resets to full speed when swapped 'Rob them of continuity and the laws of physics they hold so dear.'
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Arc Nova Diffuser
+1
+Nullification Pistol
+1
+Dark Plasma
+3
+Result
+Ontological Despoiler
+1
+
+[SECTION: Notes]
+The amount of contact damage increase or decrease will scale with difficulty.
+For example,
+Great Sand Shark
+has a 60% scaling factor in
+Expert Mode
+and 15% scaling factor in
+Revengeance Mode. Therefore, the amount of damage increase will equal to 20 /
+32
+/
+36
+/
+48
+/
+39.
+The amount of velocity increased is 1.875 blocks per second. This effect is additive and can therefore counteract opposite motion.
+For example, under the effect of increasing vertical velocity, an NPC that moves downwards at a rate of 3 blocks per second will still move downwards, but at a rate of 1.125 blocks per second.
+
+[SECTION: Trivia]
+The Ontological Despoiler will work on the
+Guide
+and the
+Clothier
+with their respective
+voodoo
+dolls
+equipped.

@@ -1,0 +1,265 @@
+== Yharon, Dragon of Rebirth ==
+
+[DESCRIPTION]
+"The return of the Age of Dragons, dashed. Just like that, it is but ashes in the wind…"
+
+Yharon, Dragon of Rebirth (also known as Yharon, Resplendent Phoenix when he is at 55% health) is a major boss , intended to be fought after The Devourer of Gods . The player should be well equipped and prepared before summoning him as the boss can be incredibly challenging.
+
+Defeating Yharon will provide the player with Yharon Soul Fragments and generate Auric Ore in the world, granting the player access to one of the highest tiers of equipment.
+
+[STATISTICS]
+Type: Boss
+Damage: 0 (Contact) 210 / 420 / 630 (Charge) 132 / 264 / 396 (Flare Bomb, Flare Dust, Splitting Fireball) 170 / 340 / 510 (Flarenado, Infernado) 250 / 500 / 750 (Border Pillar)
+Max Life: 1,000,000 / 1,600,000 / 2,496,000 / 2,040,000 / 3,182,400
+Defense: 90
+KB Resist: 100%
+Inflicts debuff: Dragonfire 100% chance
+Debuff duration: 1 second (All projectiles except Infernado) 3 seconds (Infernado and Border Pillar)
+Debuff tooltip: Engulfed by roaring flames
+Immune to: 
+
+[SECTION: Spawn]
+Yharon does not spawn on his own and requires the player to summon him by using the
+Blessed Phoenix Egg.
+
+[SECTION: Behavior]
+Yharon is incredibly fast and deadly, almost always charging the player at high speeds, dealing an extreme amount of contact damage. Between these charges, he will also perform a plethora of other deadly attacks, from firing a variety of projectiles to summoning many lingering flarenadoes and infernadoes.
+At the start of the fight, Yharon will summon 2 massive stationary flame pillars 218.75 /
+187.5
+blocks to the left and right of the player (measured from their centers) to serve as arena borders; Hence, the pillars will not be perfectly centered on the player's current position. Touching the flame pillars will deal massive damage. While the player is outside of the pillars, Yharon enrages, massively increasing his speed and quintupling his damage.
+Yharon's charging speed is adjusted based on his distance from the player, meaning that he is difficult to outrun, and he can quickly approach the player from anywhere in the world.
+Attacks
+Phase 1
+Subphase 1
+Charges twice consecutively.
+Spawns a line of
+Flare Bombs
+which start out slow, but rapidly accelerate and home in on the player, however they cannot turn very well.
+Charges once and performs a fast charge, in which he goes twice as fast and far.
+Yharon will remain stationary for a second and roar before he performs his fast charges. During this telegraph, he gains 40% damage reduction.
+Spawns 2
+Flare Tornado
+projectiles, which fall to the ground diagonally away from him. Upon contact with a tile or after not hitting a tile for a second, a large
+Flarenado
+is spawned.
+When at 75% /
+85%
+/
+90%
+/
+100%
+health, Yharon transitions to his second subphase.
+Subphase 2
+Charges twice before waiting for a moment and then performs one fast charge.
+Teleports above the player and turns into a ball of fire, firing
+Flare Dusts
+in a bullet-hell style circle pattern, with random openings of various sizes.
+Yharon will attempt to teleport away from the where the player is moving to when starting a bullet hell.
+Yharon cannot deal contact damage or be harmed during this attack but will lose a small percentage of his maximum health when using it. This percentage decreases as Yharon nears death.
+Waits for 3 seconds after the flare dust rings and performs 2 slow charges towards the player.
+Flies in a loop, creating a ring of
+Homing Flare Dusts
+that seek towards the player's initial position after a long delay.
+Spawns a
+Big Flare Tornado
+which homes in on the player. Upon contact, a massive
+Infernado
+appears at the player's position.
+When at 62.5% /
+70%
+/
+75%
+/
+80%
+health, Yharon transitions to his third subphase.
+Subphase 3
+Performs a normal charge and two fast charges.
+Flies in a loop, creating a ring of homing flare dusts that seek towards the player's initial position after a long delay.
+Spawns a line of flare bombs, which fly towards the player, attempting to deal damage by ramming them or firing giga flares.
+Performs one normal charge and one fast charge.
+Creates a homing flare tornado, which spawns a flarenado upon impact.
+Teleports near the player, and flies repeatedly in a circle, firing flare dusts out in a different bullet-hell style star-shaped pattern.
+When at 55% health, Yharon transitions to his second phase.
+Phase 2
+"The air is getting warmer around you."
+Infernados in this phase are smaller and last for a longer amount of time.
+Subphase 4
+Summons a
+Big Flare Tornado
+which homes in on the player.
+Charges twice normally again before flying horizontally while releasing a wall of homing flare dusts that seek towards the player's initial position after a long delay.
+Charges twice quickly before flying horizontally while firing several gravity-affected
+Dragon Fireballs. After falling for long enough or upon contact with tiles, quickly launch 5 dragon fireballs into the air that rain back down. These resulting dragon fireballs do not split.
+Performs 2 normal charges and then flies in a loop, performing the flare dust bullet hell.
+When at 27.5% /
+38.5%
+/
+44%
+/
+55%
+health, Yharon transitions to his fifth subphase.
+Subphase 5
+Performs several fast charges in place of the short charges.
+The flare dust bullet hells and the wall of homing flare dust are switched in his attack pattern.
+When at 13.8% /
+22%
+/
+27.5%
+/
+35.8%
+health, Yharon transitions to his sixth subphase.
+Subphase 6
+The flare dust rings are now in the star-shape seen in Subphase 3.
+Similar to previous subphases with the new inclusion of teleports that occur right before a fast charge.
+All charges in the subphase are fast.
+When Yharon is killed, a large ring of
+Flare Bombs
+is released at his death point. These travel outward before detonating after a few seconds.
+In
+Expert Mode
+Yharon gains an attack at the beginning of Subphase 4, 5, and 6, in which he spawns 3 massive rings of flare dust that home in on the player after 3 seconds.
+Yharon switches between his attacks at a faster rate.
+Yharon transitions into Subphase 2 at 70% health, and Subphase 3 at 40% health.
+Yharon transitions into Subphase 5 at 38.5% health, and Subphase 6 at 22% health.
+Yharon's charges are faster and done in much faster succession.
+In
+Revengeance Mode
+Yharon gains a new subphase when below
+11%
+/
+16.5%
+health:
+Teleports to one side of the player and performs 2 fast charges, with both having a shorter telegraph.
+Teleports near the player and performs the flare dust bullet hell and waits for 3 seconds before repeating.
+All attacks deal 10% more damage.
+The spawning position and the border pillars spawn 187.5 blocks away from the starting position.
+Yharon transitions into Subphase 2 at 90% health, and Subphase 3 at 75% health.
+Yharon transitions into Subphase 5 at 44% health and Subphase 6 at 27.5% health.
+Charges and teleports closer to the player.
+In
+Death Mode
+Yharon has decreased delays between attacks.
+Most of Yharon's slow charges are replaced with fast charges.
+Yharon spawns in Subphase 2, and in Subphase 5 after Phase 2 begins.
+Yharon transitions into Subphase 3 at 80% health.
+Yharon transitions into Subphase 6 at 35.8% health and Subphase 7 at 16.5% health.
+Yharon launches more fireballs during his second phase.
+Summons more infernadoes in place of flarenadoes.
+On the
+For the worthy
+seed
+Border pillars spawn 62.5 tiles away from the starting position.
+Idles for half as much time.
+If the world is Legendary (Master +
+For the worthy
+or Master +
+Get fixed boi
+), Yharon will spawn a
+Dragonfolly
+boss in Phase 2 every time he performs a flare dust teleport, if no Dragonfolly currently exists. This Dragonfolly has all the same moves as usual.
+Dragonfolly can be despawned without despawning Yharon, by moving or teleporting far enough away. However, Yharon will shortly spawn another during its next flare dust teleport.
+
+[SECTION: Resistances]
+Yharon takes 85% damage from
+Time Bolt
+and
+The Old Reaper
+'s stealth strike.
+
+[SECTION: Aftermath]
+Auric Ore
+generates in the
+Cavern
+layer.
+The
+Bandit
+will begin selling
+Dragon Scales.
+The
+Lilies of Finality
+will appear in the
+Brimstone Crags.
+The
+Princess
+will begin selling the
+Music Box (Interlude 3).
+Plays the "Catastrophes before the calamity"
+music
+when defeated for the first time.
+
+[SECTION: Notes]
+Yharon's enrage works differently from other bosses, as it is pre-determined from where the player stands when using the Blessed Phoenix Egg.
+Yharon gains 49% damage reduction during any of his phase transitions.
+If Yharon is enraged and not on screen in his second phase, he will despawn in exactly 2.5 seconds.
+Flarenadoes and infernadoes will not deal damage for a short period after spawning, to prevent cheap hits on the player.
+While Yharon is alive, the world is colored deeply with orange. This will only happen if the lighting option in the settings menu is set to "Color" or "White".
+Yharon has a unique death animation where his body disintegrates into a cloud of ashes. These ashes are subject to physics and scatter based on Yharon's velocity when he died.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Yharon, including
+weapon
+and
+arena
+recommendations, see
+Guide:Yharon, Dragon of Rebirth strategies.
+Always be cautious when moving horizontally, as the arena flame pillars will deal significant damage to the player and exiting them will enrage Yharon without warning.
+It is advisable to put up solid blocks in front of the pillars to prevent accidentally contacting them. Because the places of the pillars are measured from their bottom-left corners, the actual block to summon Yharon is not in the center of the arena. The arena should have a width of 311 /
+253
+blocks. The block to summon Yharon needs to be the 128th /
+100th
+block from the left wall. This will ensure the player never touches the pillars.
+A good tactic to avoid flarenadoes is to fly to the edge or higher parts of the arena and forcing the flarenado to spawn out of the way of the fight.
+Using a dash accessory that deals damage, such as the
+Elysian Aegis
+or
+Asgardian Aegis, can be very vital against Yharon when he is charging as he will take damage and deal no contact damage when the player is dashing.
+The
+Rod of Discord
+or
+Normality Relocator
+are great tools to use during the fight to avoid the flarenados and some of his attacks.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Yharon, Dragon of Rebirth:
+"Each dragon once wielded nigh limitless power over their domain, a fundamental power drawn directly from the world's fragmented soul. The dragons were masters of all; life, death, even the great Primordial Light that banishes the eternal night beyond. And yet, one of these majestic beings reached a height of power possibly second only to their king. He who made his kind eternal through his powers of Rebirth... and yet, even eternity did not last."
+Yharon's first phase
+theme
+is
+Infernal Catharsis (Rebirth)
+which was composed by the artist
+DM DOKURO.
+This theme is a remake of the original theme,
+Infernal Catharsis, which played after the player defeated a buffed Mothron in the Solar Eclipse before
+1.5.0.001
+and is now
+Music Box
+exclusive.
+Infernal Catharsis is the only theme that is not on DM DOKURO's official album, due to it being replaced by Rebirth.
+Prior to the release of the original Infernal Catharsis, Yharon's theme was
+Kyurem's theme
+from the game
+Pokémon Super Mystery Dungeon.
+Yharon's second phase theme is
+Roar of the Jungle Dragon, which was also composed by DM DOKURO.
+This song contains full lyrics sung by DM DOKURO himself. The song is a warning from Yharon to his master, Yharim, about the strength and unstoppability of the player character. The song's lyrics are considered canonical to the mod's official lore.
+The firewall borders in the fight are based on an attack used by Senator Armstrong from the game
+Metal Gear Rising: Revengeance.
+Yharon's design took heavy inspiration from
+Falzar
+from the
+Mega Man Battle Network
+series.
+Yharon is one of three bosses that consists of a single destructible entity on all difficulties (except on
+For the worthy
+). The other two are
+Deerclops
+and the
+Empress of Light.
+Before 1.5.0.001, Yharon had to be fought on two different occasions. On the first fight, he would fly away at 10% health and buff Solar Eclipses (which are now buffed post-
+Devourer of Gods
+). On the second fight, Yharon would reach 10% health and regenerate back to 90% health, in which the second phase began. Auric Ore would only generate after defeating the second phase.
+If the
+Boss Checklist Mod
+is installed, his unique despawn message will be "Yharon soars out of sight, his task fulfilled."

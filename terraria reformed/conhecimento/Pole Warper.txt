@@ -1,0 +1,44 @@
+== Pole Warper ==
+
+[DESCRIPTION]
+The Pole Warper is a craftable post- Moon Lord summon weapon . It summons a pair of Warper Magnet minions that orbit around the player. When an enemy is found, the magnets disperse, pause for a brief moment, then charge at the target. Whilst using the item itself, the magnets independently circle around themselves and will not charge if enemies are nearby.
+
+Its best modifier is Ruthless . The Mythical modifier provides the widest array of stat bonuses, but these primarily affect the initial summon rather than the resulting minion. Additionally, minions cannot deal critical hits . The only lasting advantage a Mythical Pole Warper has over a Ruthless one is knockback .
+
+[STATISTICS]
+Type: Weapon
+Damage: 207 Summon
+Knockback: 8 (Very Strong)
+Mana cost: 12
+Use time: 24 Slow
+Tooltip: Summons a pair of floating magnets that repel each other and relentlessly swarm enemies Magnetic devices which tear at foes by propelling themselves off their opposite counterparts
+Grants Buff: Pole Warper
+Buff tooltip: Sentient magnets are attracted to you
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+The Pole Warper cannot be crafted until the
+Encrypted Schematic
+from the
+Ice Bio-center Lab
+is decrypted. If the requirement has not been met, two lines of tooltip are added at the bottom of the item:
+You don't have sufficient knowledge to create this yet
+The Ice biome schematic must be deciphered first
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Mysterious Circuitry
+25
+Dubious Plating
+15
+Cosmilite Bar
+8
+Ascendant Spirit Essence
+2
+Result
+Pole Warper
+1

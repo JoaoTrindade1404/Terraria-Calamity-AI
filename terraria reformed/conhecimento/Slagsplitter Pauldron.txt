@@ -1,0 +1,35 @@
+== Slagsplitter Pauldron ==
+
+[DESCRIPTION]
+The Slagsplitter Pauldron is a craftable Hardmode accessory . While dashing , the player gains 10% damage reduction and leaves behind flaming sparks. Dashing into enemies deals 67 typeless damage on the first hit and 330 typeless damage on subsequent hits, both of which are increased by the highest class damage, with every hit after the second having its damage reduced by 33%. Dash hits also create an explosion that deals 50% of the dash's damage, with every subsequent hit having its damage reduced by 8.75% to the minimum of 30%, calculated after the damage boosts applies. Dashing into enemies inflicts the Armor Crunch debuff and explosions created from the dash inflict the Hellfire debuff.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Your dashes become empowered by flame, erupting on contact with enemies Grants immunity to knockback and 10% damage reduction while dashing Enemies hit by your dashes have their armor crushed Visual effects are reduced if visibility is disabled
+Inflicts Debuff: Armor Crunch 100% chance
+Debuff duration: 5 seconds (Dash)
+Debuff tooltip: Your armor is shredded
+Inflicts Debuff: Hellfire 100% chance
+Debuff duration: 4 seconds (Explosion)
+Debuff tooltip: Slowly losing life
+Rarity: 
+Sell: 2
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Scorched Bone
+12
+Ancient Bone Dust
+4
+Essence of Havoc
+8
+Result
+Slagsplitter Pauldron
+1

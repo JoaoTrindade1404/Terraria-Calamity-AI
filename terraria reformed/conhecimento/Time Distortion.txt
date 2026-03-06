@@ -1,0 +1,23 @@
+== Time Distortion ==
+
+[DESCRIPTION]
+Time Distortion is a debuff that reduces the target's movement speed by 15% per frame. Most bosses are vulnerable to this debuff but they will become immune to its effect for 30 seconds after being afflicted by it. It is inflicted by the Chronomancer's Scythe and Time Bolt .
+
+[SECTION: Causes]
+From player
+From
+Duration
+Chance
+Chronomancer's Scythe
+1 second (Slash, Scythe)
+100%
+Time Bolt
+1 second (Time Field)
+2 seconds (Stealth Strike Time Field)
+100%
+
+[SECTION: Trivia]
+The appearance of the debuff icon is a reference to the famous
+Salvador Dalí
+painting
+The Persistence of Memory.

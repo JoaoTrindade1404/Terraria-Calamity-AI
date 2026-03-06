@@ -1,0 +1,190 @@
+== Boss Rush ==
+
+[DESCRIPTION]
+The Boss Rush is a special event that is activated upon the use of Terminus . Although it can be summoned at any point in the game, it is recommended to be fought after all other bosses are defeated. During the event, every vanilla and Calamity boss spawns sequentially in a predetermined order. The bosses summoned have immensely buffed HP and damage and use modified AI, giving them all similar difficulties despite their usual distance in the game's progression. The Boss Rush can be deactivated at any time by using Terminus again.
+
+Defeating the Boss Rush rewards the player with the Rock , along with any monetary rewards gained from defeating each boss.
+
+[SECTION: Progression]
+Upon starting the Boss Rush, bosses will spawn in a predetermined order that never changes. Only one boss will spawn at a time; the next boss will spawn once the prior boss is defeated. A total of 44 bosses will spawn during the Boss Rush. The bosses are divided into five Tiers, with each new Tier signified by a
+status message
+in the chat and a brief rest period.
+If a boss cannot be summoned due to an improper time, the time will be changed to accommodate the boss.
+The order is as follows:
+
+[SECTION: Tiers]
+After beating each tier during the Boss Rush, an animation will play above the player that signifies the beginning of the next tier.
+Boss Rush Tier Animations
+
+[SECTION: Notes]
+Any effects that change the color of the background will be overridden by the custom background for the event. This includes those for day/night.
+Several bosses are sped up due to the potential speed of the player.
+Despite time being reset to the start of day/night for bosses that can only be fought at day/night, it is still possible to run out of time. In this case, the boss will despawn, time will reset back to day/night and boss will be resummoned with full health.
+All damage taken is increased (where applicable) to a minimum value that increases as the player progresses through the event:
+Contact damage has a minimum of 240 /
+400
+which increases by 2 for each boss.
+Projectile damage has a minimum of 220 /
+360
+which increases by 1 /
+2
+for each boss.
+King Slime
+can spawn
+Rainbow Slimes
+and
+Umbrella Slimes
+when damaged, even when it is not raining.
+The
+Eater of Worlds
+will be immune to all
+debuffs
+except
+Enraged
+and
+Shellfish Claps, and will take 99.9% less damage for ten seconds after being summoned.
+Golem
+'s head will be immune to damage once detached from its body.
+Bosses that enrage outside of their respective biomes, like
+The Hive Mind
+and
+Providence, will no longer be able to do so.
+Providence and the
+Empress of Light
+will use their nighttime/daytime movesets, but
+will not
+gain
+reactive damage reduction
+nor the significant damage buff.
+If the player is in
+Death Mode,
+Astrum Deus
+' fight will be reverted to its lower difficulty form, where only one of the two split worms in phase 2 need to be defeated.
+Draedon
+will not do his closing monologue after defeating the last Exo Mech, unlike the regular battle.
+Additionally, unlike the regular fight, the player will have 20 seconds to choose a Mech before one of the three is immediately chosen for them.
+Several of
+Supreme Witch, Calamitas
+' features during Boss Rush are unlike her usual fight.
+She will not vanish upon reaching 1% HP. Instead, the player will be prompted to finish her off after a delay.
+She will always appear in her hooded form, regardless of whether she has been defeated or not.
+Her usual dialogues will not appear.
+The same applies for Draedon.
+The
+Brimstone Witch
+Town NPC will not despawn.
+Yharon does not spawn the flare bomb ring when defeated.
+Providence and the
+Wall of Flesh
+do not create Profaned Rock and Demonite/Crimtane brick squares when defeated.
+The waiting time between the prior boss's death and the next boss spawning is 1 second during Tiers 1 through 3, which is increased to 6 seconds during Tiers 4 and 5.
+The bosses in Tier 5 are notably made easier in the Boss Rush compared to their usual fights.
+The health of the bosses during the event only scales up with 2 people in multiplayer.
+Defeating a boss that wasn't defeated prior to the Boss Rush will bring that boss' aftermath and will count that boss as being defeated outside of Boss Rush. The boss will also drop all of its normal loot as if it was defeated normally.
+If a boss has been defeated prior to Boss Rush, it will only drop Hearts and scaling Healing Potions.
+Killing any creature during this event makes the background eye sigil glow red for a brief moment.
+Any critter, enemy, or boss (excluding Town NPCs) that spawned prior to activating the Boss Rush will immediately despawn.
+
+[SECTION: Tips]
+Many health and buff
+potions, as well as mana for mages should be brought, as the Boss Rush can easily take over twenty minutes.
+Auric Tesla armor
+is a good choice as it provides a wide array of set bonuses and regenerative effects, with its emphasis on sustain making it particularly useful for the lengthy event.
+Demonshade armor
+is also useful if the player is good at avoiding damage and wishes to maximize DPS and speedy boss kills.
+Despite being able to begin the Boss Rush at almost any point in the game, the player should definitely have end-game weapons and equipment before facing it if they hope to succeed.
+Avoiding contact damage with any of the bosses and their projectiles/minions should be prioritized, as they can easily deal over 200 damage even with endgame armor.
+Players should attempt to distance themselves from any floors or other solid tiles after defeating the Exo Mechs, in order to maximize the amount of space available to them once Calamitas spawns and her arena generates.
+
+[SECTION: Trivia]
+The
+themes
+heard throughout the Boss Rush were composed by the artist
+CDMusic.
+Ensemble Of Fools
+plays throughout the entirety of Tier 1 up to the
+Wall of Flesh.
+Onslaught Of Beasts
+plays through Tier 2, up to
+Plantera.
+Reign Of Lords
+plays from Tier 3, up to the
+Moon Lord.
+Trial of the Insane
+plays from Tier 4 until the Boss Rush ends.
+Although the identity of the messages' speaker and the background symbol are never confirmed in-game, they can be deduced as being an entity named "Xeroc" through hints and implications in various areas.
+In the
+lore
+mentioned in the
+Requiem
+item, Xeroc is a godly figure and is implied to be the most powerful entity in Calamity's story.
+The
+Rock, rewarded upon beating the Boss Rush, mentions a "monk" in its tooltip, that references the said lore item.
+Terminus
+features the same sigil design that appears in the background of the Boss Rush, and the Boss Rush's progress icon. In the original concept art for Terminus, the sigil is designed to represent various aspects of Xeroc, including its "gaze".
+The sigil in the background is internally referred to as "XerocEye".
+The official concept art for Xeroc's pre-ascension design bears the sigil design in various areas, namely the clothing, weapon and the light sigil behind the character.
+The
+status messages
+that appear throughout the Boss Rush have the color
+#FAD54D ●.
+Prior to
+2.0.1.003, the boss progression was based on a series of polls that took place in the Calamity Mod Discord server, gauging players' favorite bosses and the ones they found the most difficult, with the resulting total being used to determine the rush's order. The current order is instead based on intended in-game progression.
+Prior to
+2.0.2.001, there were Boss Rush Curses that could be enabled in the
+configuration options, and they were inspired by the
+Pantheon Bindings
+from the game
+Hollow Knight. These Bindings, activated during the boss rush mode in said game, hindered the player character in various ways.
+The Health curse negated all positive life regen.
+The Dash curse disabled all dashes from items such as the
+Shield of Cthulhu,
+Ornate Shield, or
+Statis' Ninja Belt.
+The Immunity curse prevented the player from getting hit more than once within the span of three seconds. If this happened, they would instantly die.
+
+[SECTION: Messages]
+When starting:
+"...How long has it been? Centuries? Perhaps even a millennia?" [
+sic
+]
+"I sank this artifact of mine to the deepest depths of the world to prevent it from being used ever again."
+"Few are aware of its existence, and those who are?"
+"They know that the boundless power it was once able to provide can no longer be taken advantage of."
+"It is a surprise to see there is another who is courageous enough to have retrieved it, particularly given these circumstances."
+"A mortal this time, no less! How interesting..."
+"What exactly is it that made you go out of your way to claim what is now nothing more than a decaying stone tablet?"
+"...Perhaps this is an opportunity. Claiming this relic is no small feat, and I have caught brief glimpses of your journey."
+"You, who claimed this artifact that ended an era on your quest to end another..."
+"Who slew the nameless serpent..." (Only appears if Devourer of Gods has been defeated)
+"Who bested even my old friend, the Phoenix..." (Only appears if Yharon has been defeated)
+"Whose power may match the only mortal who has ever made me doubt my own..." (Only appears if both Exo Mechs and Supreme Witch, Calamitas have been defeated)
+"I wish to test your strength, using fragments of my Primordial Light taking the form of your past foes."
+"It will be no easy task, yet should you prove yourself strong enough, I will have a proposal for you."
+"Do you believe yourself capable of conquering such a challenge?"
+On repeat attempts:
+"Do you wish to face my challenge?"
+After defeating Tier 1:
+"A passable display so far, but not nearly enough to meet my expectations."
+"Prepare both your body and soul for what has yet to come."
+After defeating Tier 2:
+"I wasn't mistaken. You are indeed an admirable warrior."
+"Still, you haven't shown me enough. Shall we escalate things further?"
+After defeating Tier 3:
+"Your determination and will to grow stronger... It reminds me of myself, when I was mortal."
+"But the hardest challenges still await. Do not let your guard down, even for a moment."
+After defeating Tier 4:
+"The trial will soon reach its climax."
+"Now is the time to display your conviction, and the true extent of your strength and will."
+"Prove to me that you are capable of surpassing even yourself."
+After defeating the event:
+"A truly excellent display. I see that I was correct! You indeed may be this world's mightiest warrior. However…"
+"It seems as though even that power... it is not enough. I'm afraid I will not be sharing my proposal with you."
+"Though, as a consolation prize, I wish for you to take this ancient stone I carved from the Aerie."
+"I have long held it as a... keepsake, of sorts."
+"Though you may have failed to meet my requirements, it is unlikely that this will be the only time our paths cross!"
+"Continue to seek greater strength, and when we meet again, perhaps you will have grown enough in power to be worthy."
+"In the meantime, I have my own matters that I must attend to."
+"Farewell, for now.
+After defeating the event on repeat attempts:
+"You have proven yourself to be a formidable warrior, yet it is not enough. Seek new heights of power, so that you may one day be worthy."

@@ -1,0 +1,103 @@
+== Cryocore ==
+
+[DESCRIPTION]
+Cryocores were Hardmode enemies that spawned in the Snow biome . They came in two variants, both of which attacked by accelerating towards the player.
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: Snow biome
+Immune to: 
+
+[SECTION: Variants]
+Cryocore
+Small
+Statistics
+Type
+Flying Enemy
+Environment
+Snow biome
+Damage
+35 /
+70
+Max Life
+220 /
+440
+Defense
+6
+KB
+Resist
+25% /
+32.5%
+Inflicts
+debuff
+Frostburn
+100% chance
+Debuff duration
+1.5 seconds
+Debuff tooltip
+It's either really hot or really cold. Either way it REALLY hurts
+Inflicts
+debuff
+Chilled
+100% chance
+Debuff duration
+1 second
+Debuff tooltip
+Your movement speed has been reduced
+Drops
+Coins
+3
+50
+Item
+(Quantity)
+Rate
+Essence of Eleum
+33%
+Cryocore
+Large
+Statistics
+Type
+Flying Enemy
+Environment
+Snow biome
+Damage
+40 /
+80
+Max Life
+300 /
+600
+Defense
+10
+KB
+Resist
+50% /
+55%
+Inflicts
+debuff
+Frostburn
+100% chance
+Debuff duration
+1.5 seconds
+Debuff tooltip
+It's either really hot or really cold. Either way it REALLY hurts
+Inflicts
+debuff
+Chilled
+100% chance
+Debuff duration
+1 second
+Debuff tooltip
+Your movement speed has been reduced
+Drops
+Coins
+5
+Item
+(Quantity)
+Rate
+Essence of Eleum
+50%
+
+[SECTION: Trivia]
+The small Cryocore's sprite was identical to a previous sprite for the
+Cryo Stone, and the large Cryocore's sprite was an animated version of a previous sprite for
+Ice Stars.

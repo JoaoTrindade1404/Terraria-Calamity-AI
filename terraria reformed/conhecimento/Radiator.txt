@@ -1,0 +1,36 @@
+== Radiator ==
+
+[DESCRIPTION]
+The Radiator is a Pre-Hardmode enemy that spawns during the Acid Rain event . It slowly crawls around the sides of tiles much like a Snail and emits an aura around it that inflicts the Irradiated and Poisoned debuffs while the player is within its aura. After Polterghast has been defeated, the aura will also inflict the Sulphuric Poisoning and Acid Venom debuffs.
+
+Radiators will drop a Radiating Crystal when hit with any type of Bug Net .
+
+[STATISTICS]
+Type: Enemy
+Environment: Acid Rain
+Damage: 10 / 20 / 27 (Tier 1) 30 / 60 / 81 (Tier 2) 60 / 120 / 162 (Tier 3)
+Max Life: 50 / 100 / 114 (Tier 1) 130 / 260 / 294 (Tier 2) 3250 / 6500 / 7314 (Tier 3)
+Defense: 5 (Tier 1) 10 (Tier 2) 20 (Tier 3)
+KB Resist: 20% / 28% / 36%
+Inflicts debuff: Irradiated 100% chance
+Debuff duration: Infinite
+Debuff tooltip: Your skin is burning off
+Inflicts debuff: Poisoned 100% chance
+Debuff duration: Infinite
+Debuff tooltip: Slowly losing life
+Inflicts debuff: Acid Venom 100% chance
+Debuff duration: Infinite (Tier 3)
+Debuff tooltip: Losing life
+Inflicts debuff: Sulphuric Poisoning 100% chance
+Debuff duration: Infinite (Tier 3)
+Debuff tooltip: The acidic water burns away your flesh
+Immune to: 
+Banner: Radiator Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Radiator:
+"A species of once near-extinct sea slugs that have learned to carry crystallized depleted plutonium on their backs to dissuade predators, rather than relying on toxins that most creatures in the Sulphurous Sea are now immune to. Though radiation is detrimental to most life, it has curiously been an opportunity for some."
+Radiators are based on real-life
+sea cucumbers.

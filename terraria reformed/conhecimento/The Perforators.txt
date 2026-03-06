@@ -1,0 +1,668 @@
+== The Perforators ==
+
+[DESCRIPTION]
+"...The divine turned inside out; their gore now glistens with its perverse treachery, for all to bear witness."
+
+The Perforators are a group of Pre-Hardmode bosses , intended to be fought after the Brain of Cthulhu .
+
+They are the Crimson counterpart to The Hive Mind .
+
+[STATISTICS]
+Type: Boss
+Environment: The Crimson
+Max Life: 8460 / 15,840 / 21,800 / 22,320 / 31,140 (Total)
+KB Resist: 100%
+Immune to: 
+
+[SECTION: Spawn]
+The Perforators are summoned by killing a
+Perforator Cyst
+in
+The Crimson.
+After its defeat, the player can craft a
+Bloody Worm Food
+to summon it instantly, at any time.
+
+[SECTION: Bosses]
+The Perforator Hive
+The Perforator Hive
+Map icon
+Statistics
+Type
+Boss
+Environment
+The Crimson
+Damage
+48
+/
+72
+(Contact)
+24 /
+48
+/
+72
+(Blood Geyser, Ichor Shot, Ichor Glob)
+Max Life
+4000 /
+6400
+/
+9200
+/
+8160
+/
+11,730
+Defense
+4
+KB
+Resist
+100%
+Inflicts
+debuff
+Burning Blood
+100% chance
+Debuff duration
+2 seconds (Blood Geyser)
+Debuff tooltip
+Your blood is on fire
+Inflicts
+debuff
+Ichor
+100% chance
+Debuff duration
+4 seconds (Ichor Shot)
+6 seconds (Ichor Blob)
+Debuff tooltip
+Reduced defense
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+Spawn
+Blood Geyser and Ichor Shot
+Ichor Blob
+Worm Spawn
+
+[SECTION: Worms]
+The Small Perforator
+The Perforator
+Small
+Map icon
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Environment
+The Crimson
+Max Life
+900 /
+1800
+/
+2300
+/
+2700
+/
+3450
+KB
+Resist
+100%
+Sounds
+Hurt
+Killed
+Digging
+The Perforator Head
+Small
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+22 /
+44
+/
+66
+Max Life
+900 /
+1800
+/
+2300
+/
+2700
+/
+3450
+Defense
+0
+KB
+Resist
+100%
+Inflicts
+debuff
+Burning Blood
+100% chance
+Debuff duration
+4 seconds
+Debuff tooltip
+Your blood is on fire
+The Perforator Body
+Small
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+12 /
+24
+/
+36
+Max Life
+900 /
+1800
+/
+2300
+/
+2700
+/
+3450
+Defense
+4
+KB
+Resist
+100%
+Inflicts
+debuff
+Burning Blood
+100% chance
+Debuff duration
+2 seconds
+Debuff tooltip
+Your blood is on fire
+The Perforator Tail
+Small
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+10 /
+20
+/
+30
+Max Life
+900 /
+1800
+/
+2300
+/
+2700
+/
+3450
+Defense
+8
+KB
+Resist
+100%
+Inflicts
+debuff
+Burning Blood
+100% chance
+Debuff duration
+2 seconds
+Debuff tooltip
+Your blood is on fire
+The Medium Perforator
+The Perforator
+Medium
+Map icon
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Environment
+The Crimson
+Max Life
+1560 /
+3640
+/
+5100
+/
+5460
+/
+8160
+KB
+Resist
+100%
+Sounds
+Hurt
+Killed
+Digging
+The Perforator Head
+Medium
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+24 /
+48
+/
+72
+Max Life
+130 /
+260
+/
+340
+/
+390
+/
+510
+Defense
+2
+KB
+Resist
+100%
+Inflicts
+debuff
+Ichor
+100% chance
+Debuff duration
+6 seconds
+Debuff tooltip
+Reduced defense
+The Perforator Body
+Medium
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+14 /
+28
+/
+42
+Max Life
+130 /
+260
+/
+340
+/
+390
+/
+510
+Defense
+6
+KB
+Resist
+100%
+Inflicts
+debuff
+Ichor
+100% chance
+Debuff duration
+4 seconds
+Debuff tooltip
+Reduced defense
+The Perforator Tail
+Medium
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+12 /
+24
+/
+36
+Max Life
+130 /
+260
+/
+340
+/
+390
+/
+510
+Defense
+10
+KB
+Resist
+100%
+Inflicts
+debuff
+Ichor
+100% chance
+Debuff duration
+4 seconds
+Debuff tooltip
+Reduced defense
+The Large Perforator
+The Perforator
+Large
+Map icon
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Environment
+The Crimson
+Max Life
+2000 /
+4000
+/
+5200
+/
+6000
+/
+7800
+KB
+Resist
+100%
+Sounds
+Hurt
+Killed
+Digging
+The Perforator Head
+Large
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+40 /
+80
+/
+120
+Max Life
+2000 /
+4000
+/
+5200
+/
+6000
+/
+7800
+Defense
+4
+KB
+Resist
+100%
+Inflicts
+debuff
+Burning Blood
+100% chance
+Debuff duration
+5 seconds
+Debuff tooltip
+Your blood is on fire
+The Perforator Body
+Large
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+20 /
+40
+/
+60
+Max Life
+2000 /
+4000
+/
+5200
+/
+6000
+/
+7800
+Defense
+8
+KB
+Resist
+100%
+Inflicts
+debuff
+Burning Blood
+100% chance
+Debuff duration
+3 seconds
+Debuff tooltip
+Your blood is on fire
+The Perforator Tail
+Large
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+16 /
+32
+/
+48
+Max Life
+2000 /
+4000
+/
+5200
+/
+6000
+/
+7800
+Defense
+12
+KB
+Resist
+100%
+Inflicts
+debuff
+Burning Blood
+100% chance
+Debuff duration
+3 seconds
+Debuff tooltip
+Your blood is on fire
+
+[SECTION: Behavior]
+The Perforator Hive will hover above the player and shoot falling projectiles, accelerating towards the player to attempt to actively stay above them at all times. As it loses health, it will spawn Perforator worms with different sizes, stats, and appearances. All three worms can exist at the same time as each other, and the Perforator Hive gains 30% damage reduction for each worm alive, stacking up to 90% if all three worms are left alive.
+The Perforators all behave like typical worms, burrowing through blocks and charging at the player. However, if their heads are too far away from the player (18.75 /
+15
+/
+12.5
+/
+10
+tiles), they gain the ability to fly in order to return to the fight or reach an elevated platform more easily. Each worm has a trait that differentiates one from another, from increased speed to the ability to lunge itself above the player.
+The Perforator Hive enrages outside the Crimson biome and on the Surface, increasing their maximum movement speed.
+The Perforator Hive
+Fires an arcing spread of 10 /
+12
+/
+14
+/
+16
+Blood Geysers
+or
+Ichor Shots
+every 1.25-15 seconds, which inflict the
+Burning Blood
+and
+Ichor
+debuffs
+respectively. The type of projectile chosen is random.
+These projectiles arc slightly upward, which then spread out and fall down to cover a large area. They can only pass through tiles within the first two seconds of being fired.
+The fire rate is lower for every worm alive. Each worm equally reduces the fire rate by the same factor.
+When below 70% health, every 10 seconds it positions itself above the player. After 5 seconds of positioning, it drops a spread of 3 /
+6
+Ichor Blobs
+downwards, which
+splatter
+on surfaces and become stationary hazards for up to 15 seconds.
+The Perforator Hive cannot perform this attack if one of the worms is currently alive.
+The Perforator Hive will not deal contact damage while any worm is alive or performing the ichor blob attack.
+The Small Perforator
+Spawns when the Perforator Hive is at 75% health.
+This small worm is much faster than the other two.
+This worm has 6 /
+8
+/
+9
+/
+10
+segments in total.
+The Medium Perforator
+Spawns when the Perforator Hive is at 50% health.
+Similar to the
+Eater of Worlds, each segment has an individual health pool, and it can split up into smaller worms when a body segment is killed.
+This worm has 12 /
+14
+/
+15
+/
+16
+segments in total.
+The Large Perforator
+Spawns when the Perforator Hive is at 25% health.
+This worm has 16 /
+22
+/
+25
+/
+28
+segments in total.
+In
+Expert Mode
+All Perforators can be enraged similarly to the hive, increasing their acceleration and speed. The enrage is linearly more effective the lower their health, up to doubled base movement.
+All Perforators gain 2, 4, or 6 segments from smallest to largest and a size increase of 10%.
+The Perforator Hive shoots 12 projectiles per volley instead of 10, and 6 Ichor Blobs instead of 3.
+In
+Revengeance Mode
+All Perforators gain 1, 2, or 3 segments from smallest to largest and a size increase of 5%.
+The Perforator Hive shoots 14 projectiles per volley instead of 12.
+The Perforator Hive attempts to ram the player.
+If there is only one Perforator alive, it will not ram the player but instead gain slightly increased acceleration and maximum speed.
+It there are multiple Perforators alive, it will accelerate faster but lower its maximum speed.
+In
+Death Mode
+All Perforators gain 1, 2, or 3 segments from smallest to largest and a size increase of 10%.
+All Perforators' enrages are more effective.
+The Perforator Hive shoots 16 projectiles per volley instead of 14.
+The Perforator Hive accelerates faster but has a lower maximum speed.
+On the
+For the worthy
+seed
+Perforators are now summoned when The Perforator Hive reaches 85%, 60%, and 45% health.
+The Perforator Hive shoots double the amount of projectiles.
+On the
+Get fixed boi
+seed
+All Perforators have a 400% health modifier.
+During the
+Boss Rush
+The Perforator Hive does not enrage outside of their biomes.
+The Perforators and their hive gain significantly higher acceleration.
+
+[SECTION: Aftermath]
+The
+status message
+"The sky is glittering with cyan light" displays, indicating that
+Disenchanted Aerialite Ore
+on
+Floating Islands
+is converted into
+Aerialite Ore
+and can now be mined.
+Aero Slimes
+begin spawning in the
+Space
+layer.
+
+[SECTION: Resistances]
+All Perforator segments take reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+All Perforator segments take 20% damage from grenade-type projectiles. A list of affected projectiles is below.
+Resisted grenades
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+All segments also take 50% damage from
+true melee
+hits.
+
+[SECTION: Tips]
+For elaborate strategies on defeating The Perforators, including
+Weapon
+and Arena recommendations, see
+Guide:The Perforators strategies.
+The player can defeat The Perforator Hive without killing any of the worms. However, due to the increased damage reduction while the worms are alive, it may be best to kill all but one and focus attacks on the Hive.
+Building a few layers of platforms within The Crimson will make avoiding The Perforators much easier.
+The Perforators have extremely high speed when tunneling horizontally, and can tunnel through platforms if they reach them. Keeping platforms around 15 blocks above the ground and each other can help prevent this.
+When a Perforator worm is spawned, the player should target it until it's dead while avoiding damaging the Hive, this will make sure the player isn't overwhelmed by multiple worms at once.
+The worms will drop hearts on death, the player should remember where they killed the worms so they can use these hearts later unless they are hurt enough to warrant their immediate use.
+The Perforator Hive will consistently float above the player, so weapons with projectiles are recommended as getting close is extremely difficult without high jump speed and vertical movement accessories.
+Because the Perforator Hive gains damage resistance for each worm alive, it's highly recommended to kill each worm as they spawn to remove the damage resistance.
+The player can fight The Perforators at the start of the game, though it is not recommended to fight these bosses until the Brain of Cthulhu is defeated, as the multi-boss fight and high damage can easily overwhelm an unprepared player.
+During
+Hardmode, The Perforators can be fought to get an effective amount of
+Ichor. This is a highly effective way to get Ichor in a
+Corruption
+world, as The Perforators can be fought on a
+Crimson island.
+
+[SECTION: Trivia]
+The Perforators'
+theme
+is
+Blood Coagulant, which was composed by the artists
+DM DOKURO
+and
+SixteenInMono.
+This is the second of three collaborations with DM DOKURO and SixteenInMono. The other two being
+The Filthy Mind
+and
+Return to Slime. These themes belong to
+The Hive Mind
+and
+The Slime God, respectively.
+Perforations
+are small holes in a thin material.
+The Perforators could be considered the Crimson's version of the
+Eater of Worlds, while
+The Hive Mind
+could be considered the
+Corruption
+'s version of the
+Brain of Cthulhu.
+If the
+Boss Checklist Mod
+is installed, their unique despawn message will be "The Perforators search for more hosts to gorge themselves on."
+Bestiary
+entries
+The Perforator Hive:
+"To tear and consume, taking for only themselves until there is nothing left– this was the primal instinct left behind by the gods which now form the Crimson. Their selfish desires coalesced into this hive, infested by ravenous worms whose sole desire is to devour."
+The Perforators:
+"A living embodiment of some of the worst this world has to offer, these parasites made full use of their hive. Using it to seek ever more to gorge themselves upon, they sought to grow even larger, that they may one day perhaps regain what they lost."

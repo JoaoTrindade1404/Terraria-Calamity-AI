@@ -1,0 +1,85 @@
+== Astrum Deus Probe ==
+
+[DESCRIPTION]
+Astrum Deus Probes were variants of the Astral Probe summoned by Astrum Deus .
+
+The flying Astrum Deus Probes moved freely through the air and fired lasers at the player, similarly to the Probes spawned by The Destroyer . They differed from normal Astral Probes due to their greatly increased health and further increased damage reduction in Revengeance Mode .
+
+The orbiting Astrum Deus Probes circled around the head of one of the Astrum Deus worms, typically in very large groups. If that worm was destroyed, they would immediately jump to another worm. They fired Astral Mines into the air which lingered in place for a very long time, creating a minefield that had to be carefully navigated through or avoided entirely.
+
+[STATISTICS]
+Type: Flying Enemy
+Damage: 0 (Contact) 90 / 152 / 174 (Laser)
+Max Life: 1400
+Defense: 40
+DR: 20%
+KB Resist: 5% / 14.5%
+Immune to: 
+
+[SECTION: Variants]
+Astrum Deus Probe
+Flying
+Statistics
+Type
+Flying Enemy
+Damage
+0 (Contact)
+90 /
+152
+/
+174
+(Laser)
+Max Life
+1400
+Defense
+40
+DR
+20%
+KB
+Resist
+5% /
+14.5%
+Immune to
+Sounds
+Hurt
+Killed
+Laser
+Astrum Deus Probe
+Orbiting
+Statistics
+Type
+Flying Enemy
+Damage
+0 (Contact)
+120 /
+180
+/
+225
+/
+258
+(Astral Mine)
+Max Life
+100 /
+140
+Defense
+0
+KB
+Resist
+100%
+Inflicts
+debuff
+Astral Infection
+100% chance
+Debuff duration
+4 seconds (Astral mine)
+Debuff tooltip
+Your flesh is melting off
+Sounds
+Hurt
+Astral Mine
+
+[SECTION: Notes]
+Probes that spawned in Astrum Deus's fight did not count toward the Astral Probe kill count and were not affected by the
+Banner
+buff.
+Up to 3 of the Astrum Deus Probe flying variant could spawn at a time while any of the smaller Astrum Deus worms were alive. Up to 6 could spawn when only the main Astrum Deus worm was left.

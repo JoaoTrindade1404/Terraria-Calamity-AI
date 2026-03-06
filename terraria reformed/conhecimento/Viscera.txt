@@ -1,0 +1,39 @@
+== Viscera ==
+
+[DESCRIPTION]
+The Viscera is a craftable post- Moon Lord wand . When used, it fires a burst of 4 solid beams of blood that bounce off of tiles. The first enemy hit by the beams spawns 2 blood orbs, which reduce Potion Sickness cooldown by 0.083 seconds. Each successive beam in the burst deals 20% more damage, reaching a maximum of 160% damage on the final beam. Blood beams pierce up to 6 times, except the 4th beam, which instead creates a large bloodsplosion on hit, dealing an additional 120% damage in a large radius.
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 229 Magic
+Knockback: 5 (Average)
+Mana cost: 18
+Critical chance: 4%
+Use time: 22 Average
+Velocity: 600 effective
+Tooltip: Fires a rapid barrage of piercing blood beams The first enemy struck by each beam will burst into blood orbs Picking up these blood orbs reduces the duration of Potion Sickness Each successive beam in the barrage deals more damage The last beam of the barrage instead explodes upon hitting an enemy
+Inflicts Debuff: Laceration 100% chance
+Debuff duration: 1 second (Blood Beam) 2.5 seconds (Explosion)
+Debuff tooltip: You're a bloody mess
+Inflicts Debuff: Burning Blood 100% chance
+Debuff duration: 2.5 seconds (Explosion)
+Debuff tooltip: Your blood is on fire
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Bloodstone Core
+4
+Result
+Viscera
+1

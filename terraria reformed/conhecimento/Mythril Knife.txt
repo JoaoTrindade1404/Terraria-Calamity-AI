@@ -1,0 +1,43 @@
+== Mythril Knife ==
+
+[DESCRIPTION]
+The Mythril Knife is a craftable Hardmode dagger . When used, it throws a knife that travels a moderate distance before being affected by gravity.
+
+Performing a stealth strike with a Mythril Knife will cause the knife to emit particles and inflict the Acid Venom , Irradiated , and Poisoned debuffs . These combined debuffs cause the target to lose 42 health per second, 74 health per second accounting for Irradiated's boost to sickness debuffs.
+
+Its best modifier is Flawless .
+
+[STATISTICS]
+Type: Weapon
+Damage: 80 Rogue
+Knockback: 1.75 (Very Weak)
+Critical chance: 4%
+Use time: 10 Fast
+Velocity: 12
+Tooltip: Stealth strikes are coated in deadly toxins, inflicting irradiated, poison, and acid venom
+Inflicts Debuff: Acid Venom 100% chance
+Debuff duration: 8 seconds (Stealth strikes)
+Debuff tooltip: Losing life
+Inflicts Debuff: Irradiated 100% chance
+Debuff duration: 8 seconds (Stealth strikes)
+Debuff tooltip: Your skin is burning off
+Inflicts Debuff: Poisoned 100% chance
+Debuff duration: 8 seconds (Stealth strikes)
+Debuff tooltip: Slowly losing life
+Rarity: 
+Sell: 2 20
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Mythril Bar
+10
+Result
+Mythril Knife
+1

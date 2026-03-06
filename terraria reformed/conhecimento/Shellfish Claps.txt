@@ -1,0 +1,18 @@
+== Shellfish Claps ==
+
+[DESCRIPTION]
+Shellfish Claps is a debuff inflicted by the Shellfish minion summoned by the Shellfish Staff and Mollusk armor set.
+
+When the Shellfish is latched onto the target, it causes the target to lose 75 health per second which increases for each shellfish latched onto the target. The amount of health lost will not increase further if there are more than 5 shellfish latched at a time, maxing out at 375 health lost per second, however it is affected by summon damage bonuses and the summon damage penalty.
+
+[SECTION: Causes]
+From the player
+From
+Duration
+Chance
+Mollusk armor
+Infinite
+100%
+Shellfish Staff
+Infinite
+100%

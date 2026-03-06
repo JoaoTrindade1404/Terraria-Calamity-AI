@@ -1,0 +1,144 @@
+== Eye of Cthulhu ==
+
+[DESCRIPTION]
+"In ages past, heroes made names for themselves facing such monsters."
+
+The Eye of Cthulhu is a Pre-Hardmode boss , intended to be fought after the Desert Scourge .
+
+While in Revengeance and Death Mode , the Eye of Cthulhu dashes more aggressively and more often as its health gets lower.
+
+[STATISTICS]
+Type: Boss
+Damage: 15 / 30 / 40 / 45 / 60 (Contact) 32 / 48 (Blood Nautilus Shot)
+Max Life: 2800 / 3640 / 5460 / 4641 / 6961
+Defense: 12
+KB Resist: 100%
+Inflicts debuff: Burning Blood 100% chance
+Debuff duration: 4 seconds (Blood Shot)
+Debuff tooltip: Your blood is on fire
+Immune to: 
+
+[SECTION: Spawn]
+The Eye of Cthulhu has a 1/3 (33.33%) chance of spawning naturally each night, if the following conditions are met:
+The Eye of Cthulhu has not yet been defeated in the current world.
+At least one player in the world has at least 200 maximum health and more than 10 defense.
+At least 4 town
+NPCs
+are present.
+If spawning this way, its arrival is announced by the status message "You feel an evil presence watching you...". Once this message plays, the Eye of Cthulhu will spawn after 81 seconds. If the player is far underground, the Eye of Cthulhu will not spawn until they return to the surface. If they remain underground all night, the boss will not spawn at all.
+It can also be summoned by using a
+Suspicious Looking Eye
+at night.
+
+[SECTION: Behavior]
+In
+Revengeance Mode
+The Eye of Cthulhu has 2 phases and 4 sub-phases during Phase 2. Eye of Cthulhu will only charge or fire blood slots at the player if they are at least 20 tiles away from the boss. Servants of Cthulhu gain increased velocity and acceleration while enraged and push away from each other.
+Phase 1
+Floats directly above the player, while spawning 3–4
+Servants of Cthulhu
+which drop
+Mana Stars
+on death.
+Charges at the player 3 times in succession and successive charges increase in speed.
+If more than 4 Servants of Cthulhu are alive, it instead fires blood shots.
+Phase 2
+Transitions to Phase 2 at 60% health, and while transitioning, it spawns 4-5 Servants of Cthulhu.
+In Phase 2, its defense drops to 0, but increases its contact damage to 48.
+Hovers above the player and fires spreads of 3 blood shots if at maximum servant count, and charges 3 times towards the player with a small break between each set of 3.
+When at 30% health, it gains a rapid chain dash attack.
+Performs 2-4 rapid chain dashes and afterwards a long horizontal dash which spawns many Servants of Cthulhu during this subphase.
+Performs 4-6 rapid charges and then a horizontal one.
+When at 15% health, it charges a maximum of 2 times before doing a horizontal dash and reduces its maximum servant count to 2.
+In
+Death Mode
+Distance when lining up with the player for a horizontal dash is shorter.
+Blood Shot spread is increased in Phase 2.
+Charges faster and more often as its health decreases.
+When at 20% health, it performs fewer chain dashes before doing a horizontal dash.
+Horizontal charge lineups now fire a spread of 3 blood shots and spawn Servants of Cthulhu from offscreen in the opposite direction.
+Servants of Cthulhu are spawned more frequently and only 3 are spawned in Phase 2 and 1 when at 10% health.
+In the
+Boss Rush
+Maximum health increased to 450,000 /
+585,000
+/
+731,250.
+Sets the time to 7:30pm.
+
+[SECTION: Summons]
+Servant of Cthulhu
+Statistics
+Type
+Flying Enemy
+Damage
+12 /
+24
+/
+36
+(Contact)
+Max Life
+8 /
+12
+/
+48
+/
+15
+/
+61
+Defense
+0
+KB
+Resist
+0% /
+10%
+/
+20%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+Vulnerable
+Electricity
+-
+Heat
+Vulnerable
+Sounds
+Hurt
+Killed
+
+[SECTION: Aftermath]
+Blood Moon
+enemies will begin dropping
+Blood Orbs.
+Harpies
+will begin dropping the
+Sky Glaze.
+The
+Acid Rain
+event
+may now begin naturally.
+Rotdogs
+begin spawning on the
+surface
+at night.
+
+[SECTION: Tips]
+For strategies on defeating the Eye of Cthulhu, including
+weapon
+and
+arena
+recommendations, see
+Guide:Eye of Cthulhu strategies.
+
+[SECTION: Trivia]
+If the Vanilla Calamity Mod Music is enabled, the vanilla Boss 1
+theme
+will be replaced with
+Bloodshot Barrage, which was composed by
+Heart Plus Up!
+and
+novaGnomes.

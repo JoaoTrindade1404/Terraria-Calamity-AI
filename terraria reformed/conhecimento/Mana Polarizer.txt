@@ -1,0 +1,21 @@
+== Mana Polarizer ==
+
+[DESCRIPTION]
+The Mana Polarizer is an Expert Mode Pre-Hardmode accessory obtained from the Treasure Bag dropped by The Slime God . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Increases max mana by 50 Provides life regeneration and magic damage that scales based on how much mana you have Lower mana means more life regeneration, but less magic damage These scale from -2 to +2 HP/s, and 15% to 5% damage The provided regeneration is halved when under Mana Sickness Magic projectiles steal enemy life while holding a magic weapon
+Rarity: 
+Sell: 2
+Research: 1 required
+
+[DROP SOURCE]
+Treasure Bag (The Slime God) → 1 (100%)
+
+[SECTION: Notes]
+The health drain effect directly subtracts from any life regen the player has. If the player naturally regenerates less than 1.5 health per second, it will cause continuous damage over time while their maximum mana is above 50%.
+
+[SECTION: Trivia]
+If the player is killed by the health drain, a status message will appear in the chat as
+"<PlayerName>'s life was completely converted into mana.".

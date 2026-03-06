@@ -1,0 +1,46 @@
+== Comet Shard ==
+
+[DESCRIPTION]
+The Comet Shard is a craftable Hardmode permanent power-up item that can only be consumed once, and upon consumption, increases the player's maximum mana by 50. There are two other items that function identically to this: the Ethereal Core and the Phantom Heart . Each of these may only be used once and after that the player must use the other items to increase their maximum mana. With all three consumed, the player's maximum mana is capped at 350.
+
+[STATISTICS]
+Type: Permanent power-up
+Use time: 30 Very Slow
+Tooltip: Permanently increases maximum mana by 50
+Rarity: 
+Sell: 6
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Meteorite Bar
+10
+Fallen Star
+10
+Starblight Soot
+50
+Result
+Comet Shard
+1
+
+[SECTION: Notes]
+If the player attempts to use a second Comet Shard, the custom
+status message
+displayed is "
+You have already used a Comet Shard. Your neurons would die if you used another.
+"
+
+[SECTION: See also]
+The four items that increase the player's maximum life, as an extension to
+Life Fruits
+: the
+Sanguine Tangerine, the
+Miracle Fruit, the
+Tainted Cloudberry, and the
+Sacred Strawberry.

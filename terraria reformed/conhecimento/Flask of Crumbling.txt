@@ -1,0 +1,37 @@
+== Flask of Crumbling ==
+
+[DESCRIPTION]
+The Flask of Crumbling is a craftable Hardmode flask . Upon consumption, it grants the Weapon Imbue: Crumbling buff , which causes all melee , whip , and rogue attacks to inflict the Crumbling debuff .
+
+Flasks do not stack with each other; using a different flask will replace the existing flask buff. All flask buffs remain after player death.
+
+[STATISTICS]
+Type: Potion
+Use time: 17 Average
+Tooltip: Melee, Whip, and Rogue attacks inflict Crumbling
+Grants Buff: Weapon Imbue: Crumbling
+Buff duration: 20 minutes
+Buff tooltip: Melee, Whip, and Rogue attacks reduce enemy damage reduction
+Inflicts Debuff: Crumbling 100% chance
+Debuff duration: 2, 4, or 6 seconds (Melee, whip and rogue attacks)
+Debuff tooltip: Your armor is damaged
+Rarity: 
+Sell: 5
+Research: 20 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Imbuing Station
+Ingredient(s)
+Amount
+Bottled Water
+1
+Essence of Sunlight
+2
+Result
+Flask of Crumbling
+1
+
+[SECTION: Notes]
+There is a 25% chance for Crumbling to be inflicted for 6 seconds, a 37.5% chance to be inflicted for 4 seconds, and a 37.5% chance to be inflicted for 2 seconds.

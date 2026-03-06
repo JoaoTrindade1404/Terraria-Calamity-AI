@@ -1,0 +1,44 @@
+== Apoctolith ==
+
+[DESCRIPTION]
+The Apoctolith is a craftable Hardmode rogue weapon . When used, it throws a gravity-affected abyssal brick that inflicts the Crush Depth debuff . Critical hits cause the target to lose 15 defense permanently, which cannot stack with itself.
+
+Performing a stealth strike with the Apoctolith will cause the next brick to inflict the Eutrophication debuff, stunning enemies. The brick will cause an explosion and deal 50% of the weapon's damage, creating 5 homing shards that deal 15% damage each.
+
+Its best modifier is Flawless .
+
+[STATISTICS]
+Type: Weapon
+Damage: 185 Rogue
+Knockback: 10 (Extremely Strong)
+Critical chance: 24%
+Use time: 26 Slow
+Velocity: 18
+Tooltip: Critical hits tear away enemy defense Stealth strikes shatter and briefly stun enemies 'Maybe catching bricks with your face isn't such a hot idea...'
+Inflicts Debuff: Crush Depth 100% chance
+Debuff duration: 4 seconds (Brick) 2 seconds (Shards)
+Debuff tooltip: Crushed by aquatic pressure
+Inflicts Debuff: Eutrophication 100% chance
+Debuff duration: 2 seconds (Stealth strike bricks)
+Debuff tooltip: Excessive nutrients restrict your movement
+Rarity: 
+Sell: 9
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Throwing Brick
+100
+Voidstone
+50
+Lumenyl
+20
+Result
+Apoctolith
+1

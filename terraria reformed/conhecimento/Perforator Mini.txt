@@ -1,0 +1,83 @@
+== Perforator Mini ==
+
+[DESCRIPTION]
+The Perforator Mini was a boss servant that was spawned exclusively by The Perforators . It behaved identically to the Giant Worm , but it could also inflict the Burning Blood and Bleeding debuffs .
+
+[STATISTICS]
+Type: Burrowing Enemy
+Environment: The Crimson
+Max Life: 100 / 140
+KB Resist: 100%
+
+[SECTION: Segments]
+Perforator Mini Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+20 /
+28
+Max Life
+100 /
+140
+Defense
+0
+KB
+Resist
+100%
+Inflicts
+debuff
+Burning Blood
+100% chance
+Debuff duration
+1 second
+Debuff tooltip
+Your blood is on fire
+Inflicts
+debuff
+Bleeding
+100%
+chance
+Debuff duration
+1.67 seconds
+Debuff tooltip
+Cannot regenerate life
+Perforator Mini Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+11 /
+15
+Max Life
+100 /
+140
+Defense
+8
+KB
+Resist
+100%
+Perforator Mini Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+5 /
+7
+Max Life
+100 /
+140
+Defense
+18
+KB
+Resist
+100%
+Inflicts
+debuff
+Bleeding
+100%
+chance
+Debuff duration
+1 seconds
+Debuff tooltip
+Cannot regenerate life

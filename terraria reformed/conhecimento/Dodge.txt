@@ -1,0 +1,183 @@
+== Dodge ==
+
+[DESCRIPTION]
+Dodging is an ability which causes the player to receive no damage, knockback , or debuffs from a damage source. Adrenaline will not be lost after performing a dodge. Almost all damage sources can be dodged, such as enemy attacks, environmental hazards like traps or lava, and fall damage. Damage from already inflicted debuffs, other indirect sources, and other players in PvP cannot be dodged.
+
+Most dodges are passive abilities, meaning that no input is required for them to activate. The player will be granted 80 additional immunity frames after dodging an attack.
+
+The Calamity Mod reworks vanilla's dodge system and adds various items that allow the player to dodge.
+
+[SECTION: Vanilla changes]
+Most items with dodge effects are no longer random, but instead have a
+cooldown
+which is shared with all other regular dodges and reflects. Dodges no longer trigger if an attack deals less than 5% of the player's maximum health, and now have a varying cooldown based on how much damage was dodged, ranging from 15 seconds at 5% maximum health to 90 seconds at 50% maximum health.
+The vanilla accessories affected by this are the
+Brain of Confusion,
+Black Belt, and
+Master Ninja Gear.
+Additionally, the
+Hallowed armor
+'s
+Holy Protection
+buff
+duration is reduced from 30 seconds to 6 seconds.
+
+[SECTION: Dodges]
+This type of evasion protects against both contact and projectile attacks.
+Item
+Effects and Notes
+Abyssal Mirror
+After dodging, lumenyl fluid shards are released from the player, dealing damage and inflicting the
+Crush Depth
+and
+Eutrophication
+debuffs. It also increases
+stealth
+regeneration rate by 50%.
+Amalgamated Brain
+The Amalgam
+After dodging, the player is inflicted with the
+Cerebral Mindtrick
+debuff, which increases critical strike chance and summon damage by 10%.
+Counter Scarf
+Evasion Scarf
+The player can dodge only while dashing.
+These items have a special Scarf Cooldown with a length of 30 seconds. This is separate from the other dodge cooldowns.
+Only one of either can be equipped at once.
+Eclipse Mirror
+After dodging, a blast of darksun light is released, dealing damage in a large area. It also grants the player +50% of their maximum stealth.
+Statis' Ninja Belt
+Statis' Void Sash
+n/a
+
+[SECTION: Reflects]
+This type of evasion only protects against projectile attacks. Projectiles are reflected to the opposite direction from where they came.
+Item
+Effects and Notes
+Daedalus armor
+(Helm)
+Upon reflection, projectiles deal 50% less damage to the player.
+The Evolution
+Upon reflection, projectiles deal 1000% of their original damage to any enemy they hit. The player also gains +
+1 HP/s, and the time required for maximum life regeneration to return after taking damage is reduced by a factor of 3.
+The Transformer
+Upon reflection, bullets deal 800% of their original damage to any enemy they hit.
+This reflect has no cooldown.
+
+[SECTION: Notes]
+Unlike ram
+dashes, dodges also ignore projectile damage, instead of only contact damage.
+
+[SECTION: See also]
+Dodge
+on the vanilla wiki.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

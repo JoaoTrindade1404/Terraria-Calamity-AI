@@ -1,0 +1,359 @@
+== Providence, the Profaned Goddess ==
+
+[DESCRIPTION]
+"There was silence, until Providence spoke once more. 'Let us go forth, and light the world anew.' And it was so."
+
+Providence, the Profaned Goddess is a post- Moon Lord boss that is fought in either The Hallow or The Underworld .
+
+Defeating Providence will provide the player with Divine Geodes , as well as the Mark of Providence used to summon three bosses ( Storm Weaver , Ceaseless Void and Signus ). Additionally, Uelibloom Ore will generate in the world, and the Ravager and Brimstone Crag enemies will be buffed and begin to drop Bloodstone .
+
+[STATISTICS]
+Type: Boss
+Environment: The Underworld – The Hallow
+Damage: 0 (Contact) 80 / 160 / 240 (Holy Fire) 108 / 216 / 324 (Holy Bomb, Molten Blast) 96 / 192 / 288 (Holy Crystal Shard) 72 / 144 / 216 (Holy Flare, Molten Blob) 84 / 168 / 252 (Holy Spear) 108 / 216 / 324 (Cocoon Star) -35 / -50 / 0 (Cocoon Healing Star) 120 / 240 / 360 (Holy Blast) 200 / 400 / 600 (Holy Ray) All damage ×2 (At night)
+Max Life: 250,000 / 400,000 / 600,000 / 510,000 / 765,000
+Defense: 50
+DR: 30%
+KB Resist: 100%
+Inflicts debuff: Holy Flames 100% chance
+Debuff duration: 4 seconds (Day Holy Ray) 3 seconds (Day Holy Blast) 2 seconds (Day Holy Bomb, Day Holy Flame, Day Holy Flare, Day Holy Spear, Day Molten Blast, Day Molten Blob)
+Debuff tooltip: Dissolving from holy light
+Inflicts debuff: Holy Inferno 100% chance
+Debuff duration: Infinite (Too far away)
+Debuff tooltip: You've gone too far from the Profaned Goddess!
+Inflicts debuff: Icarus' Folly 100% chance
+Debuff duration: 50 seconds
+Debuff tooltip: 33% decreased wing time Infinite flight is disabled
+Inflicts debuff: Nightwither 100% chance
+Debuff duration: 4 seconds (Night Holy Ray) 3 seconds (Night Holy Blast) 2 seconds (Night Holy Bomb, Night Holy Flame, Night Holy Flare, Night Holy Spear, Night Molten Blast, Night Molten Blob)
+Debuff tooltip: Incinerated by lunar rays
+Immune to: 
+
+[SECTION: Spawn]
+Providence does not spawn on her own and requires the player to summon her with the
+Profaned Core
+while in the Hallow or the Underworld. When summoned, a brief animation plays where light and fire converges above the player before Providence appears in an explosion of flame.
+If the Profaned Core is used again while Providence is at 95% health or higher, she will perform a short animation, fully restore her health, and then become enraged, turning her flames bright cyan. All of her previous projectiles will disappear during the enrage animation.
+
+[SECTION: Behavior]
+Providence herself deals no contact damage, instead utilizing her wide array of projectiles to deal damage. Providence's attacks and behavior vary depending on which phase and health she is currently in. She switches through these multiple phases pseudo-randomly, spending several seconds in one before choosing another. Most of her projectiles inflict the
+Holy Flames
+debuff.
+In all Phases
+Providence and her attacks become more aggressive as her health decreases.
+Straying more than 175 tiles away from Providence will inflict the
+Holy Inferno
+debuff
+onto the player, causing them to visually burst into flames and take damage over time which exponentially increases in severity. This effect ends once the player returns to Providence's proximity. On higher difficulties, the maximum distance is temporarily decreased during cocoon phases.
+The distance beyond which the player will start burning is represented by a flaming border that fades into view if the player approaches it.
+When at 75% health, Providence can now use an attack depending on the biome she was summoned in.
+In the Underworld, Providence can summon a
+Holy Crystal
+at certain points in her attack pattern that follows directly above the player.
+The giant crystal periodically rains down 10 smaller
+Holy Crystal Shards, which deal damage to the player if touched.
+The crystal will disappear after 60 /
+35
+seconds.
+In the Hallow, Providence is capable of entering her holy ray phase.
+When at 34% health, Providence will spawn the
+Profaned Guardians. These Guardians do not attack or deal damage, and passively orbit around Providence while providing her buffs to her stats while alive.
+While the Offense Guardian is alive, Providence will deal 25% increased damage, indicated by a blazing light within her core.
+While the Defense Guardian is alive, Providence's defense will be doubled to 100, indicated by a flaming shield around her body.
+While the Healer Guardian is alive, Providence will recover 0.5% of her maximum health (1,563 /
+2,500
+/
+3,000
+health) every 1.5 /
+1
+seconds.
+Providence's delay between attacks will increase by 15% for every Profaned Guardian alive.
+When at 15% health, Providence attacks more aggressively and uses every possible attack towards the player.
+Phases
+Blast Phase
+Providence flies back and forth above the player and fires massive
+Holy Blasts
+that erupt into
+Holy Fire
+on impact. The holy fire spreads out in all directions before briefly homing in on the player.
+Flame Phase
+Providence flies directly above the player and drops
+Holy Fire
+that stop in the air, then split into more holy fire which travel either horizontally or vertically.
+Cocoon Phase
+Providence hides in her cocoon, increasing her damage reduction to 90%, and reducing the distance needed to trigger the
+Holy Inferno
+debuff
+if the Profaned Guardians are not alive.
+While hiding in her cocoon she can do 1 of 2 attacks.
+She emits waves of damaging cocoon stars in all directions, with additional stars fired directly at the player. The number of stars increases as her health decreases.
+She also fires cocoon healing stars, which have a 25% /
+16.67%
+/
+12.5%
+/
+0%
+chance to spawn and will heal the player for 35 /
+50
+/
+0
+health on contact. These stars do not take away adrenaline, are more vibrant, and are interspersed with the damaging stars.
+The maximum safe distance the player can be from the boss is reduced to
+162.5
+/
+150
+/
+137.5
+tiles.
+She fires barrages of
+Holy Spears
+from herself in a pattern; one barrage is directed towards the player, is slower and has a different color.
+The maximum safe distance the player can be from the boss is reduced to
+156.25
+/
+134.375
+/
+112.5
+tiles.
+After the cocoon star attack ends, a
+status message
+stating "Holy flames burn at your wings..." appears in the chat and the
+Icarus' Folly
+debuff
+is applied to all players near the boss for 50 seconds. Icarus' Folly will reduce mobility by decreasing wing flight time by 33% and disabling infinite flight. It can be avoided if the player is submerged in liquids while she is inflicting the debuff.
+Bomb Phase
+Providence flies directly above the player and drops
+Holy Bombs
+that linger in place. Holy bombs continually emit
+Holy Flares
+that drift towards the player.
+Molten Phase
+Providence flies back and forth above the player and fires
+Molten Blasts
+that explode on impact into several
+Molten Globs. The molten globs stay on the ground for some time and deal damage if touched.
+Holy Ray Phase
+Occurs when at 75% health if she was summoned in the Hallow.
+Providence's damage reduction increases to 90%.
+Providence's movement speed will slow, and she will begin to charge up energy. Shortly afterwards, she fires a continuous
+Holy Ray
+from her core which is aimed near the player. The ray sweeps across the area in an arc and deals massive damage on contact.
+In
+Expert Mode
+Providence moves slightly faster and has a slightly higher fire rate.
+The cocoon healing stars heal the player for 50 health instead of 35.
+In
+Revengeance Mode
+During her holy ray phase, Providence now fires 2 holy rays instead of 1, which converge inward towards each other and leave a small gap in between.
+Providence's movement and firing methods during the blast, molten, and bomb phases are modified.
+Providence continuously increases in speed when flying in the same direction for longer than 2.5 seconds, up to a maximum of roughly doubled speed, making running and kiting strategies more difficult.
+She returns to normal speed upon changing direction.
+The Healer Guardian heals Providence every 1 seconds instead of 1.5.
+In
+Death Mode
+Providence has a new, different attack pattern which is significantly more difficult and harder to predict.
+She has decreased attack delay as her health decreases.
+She will no longer summon cocoon healing stars while hiding in her cocoon.
+The crystal will disappear after 35 seconds instead of a minute.
+When enraged
+Providence's flames and projectiles are cyan instead of orange.
+All of Providence's attacks have their base damage doubled.
+Providence gains
+reactive damage reduction.
+All difficulty mode changes, regardless of the world's difficulty mode.
+Providence always acts as if she is in the Hallow and the Underworld and is therefore able to both summon the crystal and enter her holy ray phase.
+Providence can use her crystal and
+Holy Ray
+attacks regardless of health.
+The holy ray fires 4 converging lasers instead of 2 when at 50% health.
+The crystal will disappear after 3.5 seconds, firing small shards every 0.5 seconds, 10 times faster than during the day.
+She moves even faster and has an even higher fire rate.
+She takes one less second to switch between each phase.
+Her attacks will inflict
+Nightwither
+instead of Holy Flames.
+She loses the ability to summon Profaned Guardians.
+On the
+For the worthy
+seed
+She is 75% smaller.
+Has greatly increased speed.
+During the
+Boss Rush
+All difficulty mode changes, regardless of the world's difficulty mode.
+Providence always acts as if she is in both the Hallow and the Underworld, and is therefore able to summon the crystal and enter her holy ray phase.
+She moves even faster and has an even higher fire rate.
+
+[SECTION: Summons]
+Providence Offense
+Map icon
+Statistics
+Type
+Flying Enemy
+Environment
+The Hallow
+–
+The Underworld
+Damage
+0
+Max Life
+31,875 /
+63,750
+/
+71,718
+Defense
+40
+DR
+30%
+KB
+Resist
+100%
+Immune to
+Sounds
+Hurt
+Killed
+Providence Defender
+Map icon
+Statistics
+Type
+Flying Enemy
+Environment
+The Hallow
+–
+The Underworld
+Damage
+0
+Max Life
+18,750 /
+37,500
+/
+42,186
+Defense
+50
+DR
+40%
+KB
+Resist
+100%
+Immune to
+Sounds
+Hurt
+Killed
+Providence Healer
+Map icon
+Statistics
+Type
+Flying Enemy
+Environment
+The Hallow
+–
+The Underworld
+Damage
+0
+Max Life
+15,000 /
+30,000
+/
+33,750
+Defense
+30
+DR
+20%
+KB
+Resist
+100%
+Immune to
+Sounds
+Hurt
+Killed
+
+[SECTION: Resistances]
+Providence takes:
+65% damage from
+Vanishing Point.
+
+[SECTION: Aftermath]
+Uelibloom Ore
+will be generated in
+Mud Blocks
+throughout the world.
+Enemies
+within the
+Brimstone Crag
+are buffed and begin dropping
+Bloodstone.
+Scryllars
+will begin dropping the
+Guidelight of Oblivion.
+The Ravager is also buffed and begins dropping
+Necromantic Geodes
+instead of
+Fleshy Geodes, alongside the
+Bloodflare Core.
+Bloodfins
+can now be caught when fishing in the Brimstone Crag.
+
+[SECTION: Notes]
+Providence has a unique death animation where she releases a large shockwave as her core shatters, becomes engulfed in harsh flames, and promptly explodes into a blinding flash of light and multicolored sparkles.
+As the Healer Guardian restores her health, her attacks reduce in aggressiveness.
+If she is brought back above 75% health, the giant crystal will disappear shortly after and she will no longer enter her holy ray phase until she is brought back below 75% health.
+During her spawn animation, she will have significant amounts of damage reduction to prevent players from taking advantage of it.
+If Providence takes any damage during the day, her night-exclusive items will not drop.
+When Providence has been defeated, the remaining Profaned Guardians will immediately vanish.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Providence, the Profaned Goddess, including
+weapon
+and
+arena
+recommendations, see
+Guide:Providence, the Profaned Goddess strategies.
+Pay close attention to your surroundings. This fight can potentially be very chaotic and hard to manage, so extra care must be taken to keeping track of and dodging projectiles, even those not currently on the screen.
+When Providence enters her Cocoon Phase, she will hide in her cocoon and emanate waves of stars or spears. Try not to stray too far away from her during this phase, as the projectiles speed up over time and can become very hard to dodge, in addition to the Holy Inferno debuff potentially dealing massive damage if the player strays too far. However, take care not to stay too close, as the projectiles will be too close together to dodge.
+If the player is confident in their dodging abilities, they can try to weave between the projectiles and run into the green healing stars to restore some HP. Note that in Death Mode the healing green stars are not present.
+The healing stars will still appear in Master and Master Revengenance modes, but will not heal or deal damage to the player. They can, however, disorient the players trying to catch them, potentially leading them into getting hit by damaging stars.
+When Providence is in her Holy Ray Phase, her movement speed will drastically decrease, the player should use this to their advantage to easily dodge it.
+Dodging the ray should be the player's primary objective during this phase due to the fact that the ray can quickly deplete the player's health, and during this phase, Providence will take minimal damage from the player due to her increased defensive stats.
+Similar to the small Phantasmal Deathrays used by
+True Eyes of Cthulhu, Providence's Holy Rays cannot pass through blocks, making blocks useful for dodging.
+The
+Rod of Discord
+or the
+Normality Relocator
+can be used to dodge the rays if needed.
+Having a multi-layered arena can make the fight much easier as the player can land on platforms to reset their flight time.
+This is especially valuable when the player is afflicted with the Icarus' Folly debuff as it offsets the hampered mobility and helps avoid the molten globs.
+Attacks will have little effect on Providence and summons will not attack her while she is firing her Holy Rays or in her Cocoon Phase, so it is better to wait to use
+Rage
+and
+Adrenaline
+until immediately afterwards.
+Running slowly in a horizontal straight line can help dodge the crystal at night.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for  Providence, the Profaned Goddess:
+"In a time lost to memory, there were four visionaries. With righteous fury, they slew a dragon, and their leader gorged Herself upon its auric soul of Flame. "The world is without guidance, and its people are filled with darkness." She said. There was silence, until Providence spoke once more. "Let us go forth, and light the world anew." And it was so."
+Providence's
+theme
+is
+Unholy Insurgency, which was made by the artist
+DM DOKURO.
+The definition of insurgency is "an active revolt or uprising," so the name of the song could refer to the player rising up to strike down Providence or Providence rising up to cleanse the world of all sin.
+The old theme for Providence used to be the track
+Adventure's End
+from the game
+Mario & Luigi: Dream Team. This was changed due to copyright-related reasons.
+A few weeks before Unholy Insurgency was introduced, Providence's theme was changed to
+Siren's Call (Seafoam Mix), which was also composed by DM DOKURO.
+The word "Providence" is often used as a name synonymous with God, particularly the
+Christian God.
+The name of the debuff "Icarus' Folly" references Icarus from Greek mythology, who used wings created with wax to achieve flight. However, he tested his limits and flew too close to the sun, melting his wings and causing him to fall back to Earth to his death.
+She was previously named "Providence, the Profaned
+God". This was changed due to Providence being referred to as female in
+lore
+entries and by the developers, and "goddess" is the feminine word for "god".
+If the
+Boss Checklist Mod
+is installed, her unique despawn message will be "The Profaned Goddess veils herself in purifying flame, leaving only ashes behind..."

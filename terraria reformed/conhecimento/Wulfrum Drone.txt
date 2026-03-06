@@ -1,0 +1,31 @@
+== Wulfrum Drone ==
+
+[DESCRIPTION]
+The Wulfrum Drone is a Pre-Hardmode enemy that spawns on the surface during the day . It is initially stationary when it first spawns, moving to attack only when the player is considerably close and has direct line of sight. It attacks by flying around the player, passing through blocks, and occasionally swooping down to attack them.  It will stop attacking if the line of sight is broken. If enough time has passed without the drone detecting a player, it will fly straight up, passing through tiles, and despawn.
+
+It can be supercharged by the Wulfrum Amplifier enemy, causing its lights to turn from green to blue and causing it to fire lasers at the player.
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: Surface – Day
+Damage: 0 (Contact) 16 / 32 / 42 (Charge) 12 / 18 / 24 (Laser)
+Max Life: 25 / 50 / 75
+Defense: 4
+KB Resist: 32% / 38.8% / 45.6%
+Immune to: 
+Banner: Wulfrum Drone Banner
+
+[SECTION: Notes]
+In the
+Get fixed boi
+seed, it will fire two lasers in a spread.
+In Legendary Mode, it will fire three lasers instead of two.
+In the Get fixed boi and
+Don't dig up
+seeds, it will no longer fly away if it loses sight.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Wulfrum Drone:
+"The purpose the wulfrum machines once fulfilled can most clearly be seen through the drones: to harass the basic troopers of Yharim's forces. They were not threatening enough to be a priority target, though their laser attacks could be quite deadly if allowed to fully power up."

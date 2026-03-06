@@ -1,0 +1,53 @@
+== Lacerator ==
+
+[DESCRIPTION]
+The Lacerator is a craftable post- Moon Lord yoyo . When hitting an enemy, it spawns blood orbs that reduce the duration of any Potion Sickness the player currently has by 0.067 (1/15) seconds per orb.
+
+Its best modifier is Godly or Demonic . Both modifiers increase the average damage output by the same amount. However, Ruthless might be preferred if the player already has very high critical strike chance.
+
+[STATISTICS]
+Type: Weapon
+Damage: 115 Melee
+Knockback: 7 (Strong)
+Critical chance: 4%
+Use time: 20 Average
+Reach (tiles): 35
+Attack duration: ∞
+Velocity: 36 effective
+Tooltip: Reach: 35 tiles Speed: 48 Infinite throw duration Striking enemies conjures a bloody saw to shred them The saw does more damage the more often the yoyo hits, and fades away when not striking enemies Enemies touching the edge of the sawblade get blood orbs torn out of them Picking up these blood orbs reduces the duration of Potion Sickness The direction of the saw's spin depends on which direction you originally threw the yoyo Someone thought this was a viable weapon against DoG at one point lol
+Inflicts Debuff: Laceration 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: You're a bloody mess
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Bloodstone Core
+4
+Result
+Lacerator
+1
+
+[SECTION: Trivia]
+Previously, the Lacerator had been renamed to "Not Viable" after getting nerfed in
+1.2.2.001. However, after a buff in
+1.2.3.005
+it was changed to "Viable?". Finally, it was changed back to "Lacerator" in
+1.2.3.006.
+Additionally, the Lacerator previously had an invisible aura that would rapidly damage enemies within it, similar to the current ability of
+The Microwave.
+The second tooltip and the name change to "Not Viable" are both references to the yoyo being nerfed to be ineffective against
+The Devourer of Gods.
+This is further played with in the
+Get fixed boi
+seed, where all segments of The Devourer of Gods take 1000% damage from the Lacerator, along with a tooltip change: "May be a viable weapon against DoG..."
+In version
+2.1.0, this tooltip was changed to "Someone thought this was a viable weapon against DoG at some point lol"

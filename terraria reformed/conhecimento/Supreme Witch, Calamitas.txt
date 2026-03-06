@@ -1,0 +1,461 @@
+== Supreme Witch, Calamitas ==
+
+[DESCRIPTION]
+Supreme Witch, Calamitas is a post- Moon Lord boss that can be fought after defeating Yharon, Dragon of Rebirth , and intended to be fought around the same time as the Exo Mechs . She is currently one of the most challenging bosses in the Calamity Mod, and currently acts as the final boss alongside the Exo Mechs.
+
+Defeating her provides the player with Ashes of Annihilation , a crafting material for various endgame equipment, and also cause her to move in as the Brimstone Witch Town NPC , granting players access to the Enchantment mechanic.
+
+[STATISTICS]
+Type: Boss
+Damage: 0 (Contact) 210 / 420 / 630 (Charge) 160 / 320 / 480 (Brimstone Dart) 190 / 380 / 570 (Brimstone Fireblast, Hellblast) 210 / 420 / 630 (Brimstone Gigablast)
+Max Life: 750,000 / 1,200,000 / 1,840,000 / 1,530,000 / 2,346,000
+Defense: 100
+DR: 25%
+KB Resist: 100%
+Inflicts debuff: Vulnerability Hex 100% chance
+Debuff duration: 3 seconds (Brimstone Dart, Brimstone Hellblast) 4 seconds (Brimstone Fireblast) 5 seconds (Brimstone Gigablast)
+Debuff tooltip: Your mental fortitude is fading
+Immune to: 
+
+[SECTION: Spawn]
+Supreme Witch, Calamitas does not spawn on her own and requires the player to summon her by using
+Ashes of Calamity
+on an
+Altar of the Accursed. She can be summoned anywhere at any time. After this, the screen will darken and shake before Supreme Witch, Calamitas herself appears above the Altar. When Supreme Witch, Calamitas is fully summoned, she will laugh devilishly instead of using the regular boss roar.
+After defeating Supreme Witch, Calamitas, a
+Ceremonial Urn
+can be crafted, serving as a non-consumable summon item.
+If the
+Brimstone Witch
+NPC is currently alive in the world, she will disappear when Supreme Witch, Calamitas is summoned.
+
+[SECTION: Behavior]
+The force field of Calamitas.
+Supreme Witch, Calamitas has several powerful attacks that she will switch between in a consistent cycle. She always remains either directly above or to the side of the player, only breaking position during Bullet Hell phases or during her devastating dash attacks.
+Visually, Calamitas is always protected by a circular red force field, which serves to increase the size of her hitbox.
+Attacks
+While Supreme Witch, Calamitas is mobile, she will switch between these attacks in a well-defined cycle.
+She condenses her force field into a demonic skull and charges at the player at an incredibly high speed, dealing massive damage. This occurs either 2 or 4 times in a row, depending on the position in the cycle.
+At the start of the attack prior to charging, she will become translucent as a warning.
+Once she enters her second phase, she will charge half as many times in a row.
+She attempts to hover above the player, shooting bursts of 8
+Brimstone Darts
+at the player, leaving similar-sized gaps between the projectiles. She performs either 3 or 4 bursts during an attack.
+Some of the bursts are randomly replaced with firing a
+Brimstone Fireblast
+or a
+Brimstone Gigablast. This is the only occurence of randomness in her attack pattern.
+Brimstone Fireblasts home in on the player until right next to them or after some time has passed, upon which they will pause for a moment and explode into a ring of 8 /
+12
+/
+14
+/
+16
+Brimstone Darts. Brimstone Gigablasts follow a similar behavior but are slower and explode into a much larger ring of 20 /
+28
+/
+32
+/
+36
+Brimstone Darts.
+She remains at the player's side and launches either 2 or 4 Brimstone Gigablasts (depending on the position in the cycle) with a constant delay between them.
+She remains at the player's side and fires a barrage of
+Brimstone Hellblasts, which accelerate towards the player. She shoots the Hellblasts horizontally once she has taken her position to the left/right of the player - however, she can already start shooting while in the process of homing towards this position. This can cause bullets to fly in non-horizontal directions.
+Once she enters her second phase at 40% HP, the delays between her attacks as well as inside her attacks become shorter; she charges more aggressively and only half as often per attack.
+Attack Cycle
+Supreme Witch, Calamitas has a constant attack cycle which only interrupts when she is not attacking at all. Neither going through bullet-hell phases, nor switching to her second phase changes the current position in this cycle. It repeats once it is finished.
+The attack cycle (starting as soon as the first Sepulcher is summoned):
+Shoots bursts of Brimstone Darts
+Shoots a horizontal barrage of Brimstone Hellblasts
+Launches 2 Brimstone Gigablasts
+Charges 4 times (2 times in the second phase)
+Launches 2 Brimstone Gigablasts
+Shoots a horizontal barrage of Brimstone Hellblasts
+Shoots bursts of Brimstone Darts
+Charges 2 times (once in the second phase)
+Shoots bursts of Brimstone Darts
+Shoots a horizontal barrage of Brimstone Hellblasts
+Launches 4 Brimstone Gigablasts
+Shoots a horizontal barrage of Brimstone Hellblasts
+Charges 2 times (once in the second phase)
+Shoots bursts of Brimstone Darts
+Launches 4 Brimstone Gigablasts
+Charges 4 times (2 times in the second phase)
+Shoots bursts of Brimstone Darts
+Charges 2 times (once in the second phase)
+Shoots bursts of Brimstone Darts
+Charges 2 times (once in the second phase)
+Note that every time she shoots bursts of Brimstone Darts, some bursts are replaced by Brimstone Fire- and Gigablasts.
+Since it is a relatively long cycle with multiple occurences of every type of attack, it is time consuming to fully memorize and comprehend it. Whilst it is not necessary to do so, it proves beneficial when playing in harder difficulties and/or with special constraints.
+Progression
+Supreme Witch, Calamitas will perform these attacks once, triggered by her reaching certain amounts of health.
+Upon
+spawning, she will summon a randomized "Bullet Hell" of vertical and horizontal Brimstone Hellblasts which travel from one edge of the player's screen to the other. She will be invincible and immobile until the Bullet Hell ends. The sequence of the Hellblasts' direction will always be the same during the Bullet Hell: down/right/left simultanously, then left and right, then down/left/right again.
+After the Bullet Hell ends, she will summon the
+Sepulcher
+at the bottom of the arena before becoming mobile. Ten immobile Brimstone Hearts will spawn along with it, positioned in the upper corners of the arena; the Sepulcher will die once no more Brimstone Hearts remain. The Sepulcher doesn't deal contact damage but instead attempts to charge at Calamitas every few seconds, releasing a dense ring of accelerating Brimstone Darts whenever contacting her. Calamitas will be invincible until the Sepulcher is killed.
+While the Sepulcher is alive, Calamitas will shoot slower and only fire half as many projectiles per attack.
+Upon reaching
+75% health, the second Bullet Hell triggers, in which Brimstone Fireblasts are also fired at the player from offscreen. This occurs in every Bullet Hell hereafter. The order of the Hellblasts' direction is up, then right, then left and right simultaneously.
+Upon reaching
+50% health, the third Bullet Hell triggers, in which Brimstone Gigablasts are also fired at the player along with the previous projectiles. This occurs in every Bullet Hell hereafter. The order of the Hellblasts' direction is down, then left, then left and right simultaneously.
+Upon reaching
+45% health, she will clear all her projectiles, teleport above the player and then summon her brothers, Catastrophe and Cataclysm, to assist her, becoming invincible and immobile while they are alive. They both remain a set distance to the left and right of the player, slowly moving up and down while repositioning slightly between attacks. Cataclysm is initially on the right and will fire
+fists
+at the player, and Catastrophe is initially on the left and will fire
+slashes
+at the player. Every few seconds, both brothers will stop in place and fire a barrage of their respective projectiles at the player, before swapping positions. When one of the brothers is reduced below 40% /
+60%
+health or the other brother is defeated, it will enter phase 2.
+If Cataclysm is in phase 2, every third fist will be replaced by two fists aimed around the player's position, its fist barrage becomes faster over time, and it ends the fist barrage by firing a massive energy sphere at the player, which stops in place and fires a stream of fists towards Cataclysm's original position before vanishing. If Catastrophe has been defeated, its double fists have a tighter spread, its fist barrage is even faster, and the energy sphere fires a 3-way spread of fists instead.
+If Catastrophe is in phase 2, every third slash will rapidly accelerate, and it ends the slash barrage by lunging ahead of the player's current movement, creating a delayed slice along its path. If Cataclysm has been defeated, its slash attack becomes much faster, and its lunge creates two additional diagonal slices flanking the original.
+Once both brothers are dead, Calamitas laughs and transitions into her second phase, indicated by a glowing aura around her and her attack animations becoming more pronounced. From now on, she will attack faster, but perform half as many charge attacks in a row. Immediately after transitioning, she will always shoot several bursts of Brimstone Darts before resuming her attack cycle from the last position.
+Upon reaching
+30% health, the fourth Bullet Hell triggers, and Supreme Witch, Calamitas will summon a massive
+Whispering Maelstrom
+from the Altar of the Accursed, which moves towards the player at a moderate speed and persists throughout the rest of the fight. The Maelstrom deals massive continous damage on contact which increases exponentially the closer the player is to the center. The order of the Hellblasts' direction is up, then right, then left and right simultaneously.
+During this Bullet Hell and in all following ones, the number of Brimstone Hellblasts is noticeably decreased.
+Calamitas' force field becomes noticably more vibrant from this point on.
+Upon reaching
+20% health, she will summon a large rotating ring of 10
+Supreme Soul Seekers
+around herself, which fire synchronous volleys of Brimstone Darts at the player. While the Soul Seekers are alive, Calamitas is invulnerable to damage, and the Whispering Maelstrom moves at 80% speed and has increased inertia.
+Upon reaching
+10% health, the fifth and final Bullet Hell triggers, featuring every projectile introduced thus far, with the inclusion of
+Brimstone Flame Skulls
+which fly in a horizontal wave pattern. The order of the Hellblasts' direction is down, then left and right, then down/left/right simultaneously.
+Her damage reduction increases by 20% (from 25% to 30%) for the remainder of the battle.
+Upon reaching
+8% health, she will summon the
+Sepulcher
+and its 10 Brimstone Hearts again. Supreme Witch, Calamitas will once again become invulnerable until its hearts are killed. While the Sepulcher is alive, the Whispering Maelstrom moves at 80% speed.
+Upon reaching
+1% health, she will lose all her other abilities, the Whispering Maelstrom and all of her projectiles will disappear, she will teleport to the Altar of the Accursed and stop moving, and she becomes invulnerable. After several
+status messages
+and a delay, Calamitas will vanish in a beam of red light and reappear at the Altar of the Accursed as the
+Brimstone Witch
+NPC, leaving her loot at the Altar.
+In
+Expert Mode
+Brimstone Fireblasts and Gigablasts explode into 12 and 28 Brimstone Darts respectively.
+Spawns 11.11% more projectiles during Bullet Hell phases.
+In
+Revengeance Mode
+Brimstone Fireblasts and Gigablasts explode into 14 and 32 Brimstone Darts respectively.
+Massively increased speed and moves far more aggressively.
+Spawns 12.5% more projectiles during Bullet Hell phases.
+In
+Death Mode
+Brimstone Fireblasts and Gigablasts explode into 16 and 36 Brimstone Darts respectively.
+Cataclysm and Catastrophe begin attacking much sooner after spawning, and their barrage projectiles travel faster. Cataclysm fires 3 fists in a fan-shaped pattern at the end of a fist barrage, increased to 6 if Catastrophe has been defeated. Catastrophe creates a big slice at the end of a slash barrage, and does it 3 times if Cataclysm has been defeated.
+The arena created by Supreme Witch, Calamitas is now 127x127 (inner available area is 125x125) blocks.
+In
+Master Mode
+When both brothers are killed, the first brother killed will respawn with 65% of its normal health.
+During the
+Boss Rush
+All boss dialogue is omitted and she will always use her hooded appearance.
+Significantly increased speed, aggression, and projectile density.
+Brimstone Fireblasts and Gigablasts explode into 20 and 44 Brimstone Darts respectively.
+Instead of reverting to the Brimstone Witch upon defeat, the player will be prompted to finish her off.
+On the
+For the worthy
+seed
+Moves 15% faster.
+Spawns up to 33% more projectiles during Bullet Hell phases.
+On the
+Get fixed boi
+seed
+Cataclysm fires slashes instead of fists, and Catastrophe fires fists instead of slashes.
+Catastrophe will indefinitely lunge at the player as soon as it is able to.
+Cataclysm fires a
+basketball projectile
+instead of its energy sphere, which travels quickly and bounces around the arena. It plays
+this sound
+every time it bounces around the arena.
+Whispering Maelstroms have a new
+idle sound.
+
+[SECTION: Summons]
+Catastrophe
+Brother of Supreme Witch, Calamitas
+Map icon
+Statistics
+Type
+Flying Enemy
+Damage
+0 (Contact)
+200 /
+400
+/
+600
+(Slash)
+240 /
+480
+/
+720
+(Slash Trail)
+Max Life
+138,000 /
+276,000
+/
+414,000
+Defense
+80
+DR
+25%
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Item
+(Quantity)
+Rate
+Supreme Catastrophe Trophy
+10%
+Sounds
+Hurt
+Killed
+Slash
+Cataclysm
+Brother of Supreme Witch, Calamitas
+Map icon
+Statistics
+Type
+Flying Enemy
+Damage
+0 (Contact)
+200 /
+400
+/
+600
+(Fist)
+Max Life
+138,000 /
+276,000
+/
+414,000
+Defense
+80
+DR
+25%
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+Vulnerable
+Water
+-
+Sickness
+-
+Electricity
+-
+Heat
+Resistant
+Item
+(Quantity)
+Rate
+Supreme Cataclysm Trophy
+10%
+Sounds
+Hurt
+Killed
+Punch
+Image
+Name
+Condition
+Sepulcher
+After the first Bullet Hell and upon reaching 8% health.
+Soul Seeker (Supreme)
+Upon reaching 20% health.
+
+[SECTION: Resistances]
+Brimstone Hearts take reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of the original damage.
+Brimstone Hearts also take:
+70% damage from
+Surge Driver
+'s comet and
+Supernova
+'s stealth strike explosion.
+66% damage from
+Celestus
+' mini scythes.
+Supreme Soul Seekers take:
+75% damage from
+Yharim's Crystal.
+70% damage from
+Zenith.
+60% damage from Supernova's stealth strike explosion and
+Subsuming Vortex.
+20% damage from
+Chicken Cannon
+'s explosion.
+
+[SECTION: Aftermath]
+The
+Brimstone Witch
+NPC
+becomes available, unlocking the
+Enchantment
+system.
+Plays a full, long-fade variant of "Stained, Brutal Calamity (Acceptance)"
+music
+when defeated for the first time.
+In subsequent rematches, she will appear unhooded and will use a different set of dialogue lines.
+
+[SECTION: Notes]
+Each Bullet Hell segment lasts for 15 seconds.
+Supreme Witch, Calamitas only deals contact damage while charging.
+Only Catastrophe's slashes deal
+defense damage, while only Cataclysm's fists inflict Vulnerability Hex.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Supreme Witch, Calamitas, including
+weapon
+and
+arena
+recommendations, see
+Guide:Supreme Witch, Calamitas strategies.
+Making an arena can potentially increase mobility, which is useful for dodging Supreme Witch, Calamitas' fast attacks.
+Calamitas' dash is fast and can sometimes deal fatal damage, so it's recommended to attack with weapons that have decent range and/or homing ability which will make it easier to dodge her dashes. Watch for her tell when she's about to use it as her next attack.
+Don't bother trying to attack Calamitas during the Bullet Hell phases or when the
+Sepulcher
+and its Brimstone Hearts are still alive. She will be immune to damage during them.
+Try to master the first Bullet Hell phase. The projectiles are significantly denser in this phase compared to the others, so it's better to take as little damage as possible in the first attack.
+During the first Bullet Hell phase, do not panic and move about too much as the blasts in this phase are extremely deadly and occasionally spawn in groups. Getting hit during this phase could potentially lead to the player's early demise.
+During Bullet Hell phases, it's good in some cases to stick to a wall when the projectiles are only moving from one side, as it may be easier to dodge them. Be sure to watch out for the Fireblasts and Gigablasts that home in on the player.
+It is recommended to move vertically before a bullet hell ends to prevent getting hit by Supreme Witch, Calamitas' projectiles as she resumes her attacks.
+Fly in the direction of the Brimstone Hellblasts Supreme Witch, Calamitas spawns during her Bullet Hell phases and be sure to
+fly slowly. This will help prevent the player from being hit by unnoticed projectiles or dashing/running into them.
+If Supreme Witch, Calamitas' brothers are alive and the player is at low health, it may be advisable to delay attacking the brothers and heal. Especially when only one is alive, many of the projectiles are simple to dodge, so it may prove as a good opportunity to regenerate health or even wait for
+Rage
+or
+Adrenaline
+to charge up in Revengeance Mode.
+If the player is confident in their ability to avoid damage, it's helpful to save up Rage or Adrenaline specifically for the phases where Supreme Witch, Calamitas summons minions in order to end the phases quickly. Using them on Supreme Witch, Calamitas herself will often result in her going invulnerable and progressing to the next phase, wasting much of the increased damage.
+At the end of each Bullet Hell phase, all of Supreme Witch, Calamitas' projectiles spawned during the phase will fade out and disappear. While fading out, these projectiles will not deal damage.
+Defeating the
+Exo Mechs
+and using the weapons that drop from them is a potential last resort should the player be struggling too much. If the player has already challenged the Exo Mechs prior to Calamitas, then their drops are typically fantastic options for her fight.
+
+[SECTION: Trivia]
+The
+song
+heard during the battle against Supreme Witch, Calamitas is
+Stained, Brutal Calamity, which was composed by the artist
+DM DOKURO. This song contains full lyrics sung by a choir as well as DM DOKURO himself. Different sections of the song play as the fight progresses (at 100% / 50% / 30% / 1% boss health), each section representing a different perspective of the fight.
+The version that plays in-game is slightly modified in order for the track to loop properly:
+"Grief" plays from the start of the battle to the third Bullet Hell.
+"Lament" plays from the third Bullet Hell until the fourth.
+"Epiphany" plays from the fourth Bullet Hell until she stops attacking.
+"Acceptance" plays when she stops attacking.
+Grief and Lament represents Supreme Witch, Calamitas' and the player's view points respectively, Epiphany represents a 3rd voice, and Acceptance represents Supreme Witch, Calamitas' defeat.
+The video for this song features Alice Kensington, also known as
+OtherButtons, as a voice actress for Supreme Witch, Calamitas.
+Despite not being composed with the same gimmick as Raw, Unfiltered Calamity, the theme contains a few motifs from past themes in Calamity's soundtrack.
+The majority of the song contains motifs from Raw, Unfiltered Calamity (
+Calamitas Clone
+), Now Stop Asking Where (a previous placeholder theme) and The Step Below Hell / Left Alone (
+Brimstone Crag
+/
+Brimstone Elemental
+).
+The theme also contains motifs from two of DM DOKURO's older songs, which are not related to the Calamity Mod.
+Previously, her theme was a
+remix of the Boss 2 theme
+made by
+silentzorah. It was then changed to Calamitas' theme,
+Raw Unfiltered Calamity, made by DM DOKURO. It was then changed again to an original track by
+ENNWAY, known as
+Now Stop Asking Where, a reference to the fervent and frequent requests sent to DM DOKURO asking him when he would compose Supreme Witch, Calamitas' dedicated theme.
+While alive, Supreme Witch, Calamitas will cause cosmetic cinders to constantly rise from the bottom of the screen, with their color depending on the current phase of the fight.
+Above 50% health, the cinders will be red.
+Between 50% and 30% health, the cinders will be red or magenta.
+If only Cataclysm or Catastrophe are alive in the brothers phase, the cinders will be exclusively magenta or cyan respectively.
+Between 30% to 1% health, the cinders will be red or gold.
+At 1% health, the cinders will be grey or white.
+The person other than the player mentioned in some of her quotes is referring to the Godseeker, Yharim, whom she, along with
+Permafrost, was allied to until at some point, as stated in the mod's
+lore.
+Supreme Witch, Calamitas is one of only two bosses to drop a
+Death Mode
+-exclusive item, the other being
+The Devourer of Gods.
+The Brimstone Flame Skulls are based on Medusa Heads from
+Castlevania.
+In older versions of the Calamity Mod, Supreme Witch, Calamitas had a hit-counter mechanic (better known as a "Hit Cap") where players could only be hit a certain number of times until they were killed instantly, regardless of damage taken. She would say "
+You got hit too many times...noice. Did you take lessons from Leviathan?
+" The same quote was used if the player died under the effects of Armageddon.
+The "Leviathan" mentioned in her Armageddon/hit-cap quote is a reference to the YouTuber
+Leviathan, who is known for his challenges and documentation about the Calamity Mod, including numerous fights against Supreme Witch, Calamitas.
+Supreme Witch, Calamitas used to be a "Superboss" in this mod. In some RPG games, superbosses are extremely powerful enemies that are very challenging even if the player has endgame equipment.
+Previous versions of the mod also had Supreme Witch, Calamitas and her brothers use upgraded sprites of their eye forms instead of the humanoid ones they have now, further tying into this.
+Supreme Witch, Calamitas'
+status messages
+have the color
+#FFA500 ●.
+In the previous version of the mod, Supreme Witch, Calamitas used to be unable to take any damage by any attack that would deal more than 50% of her health in one hit, such as another mod's butcher function or an incredibly powerful weapon. When hit by such an attack, the damage of the attack would be reduced to 0.
+In previous versions of the mod, if Supreme Witch, Calamitas was killed too quickly (instantly or in less than 100 seconds), she would drop no items at all except for Omega Healing Potions as well as the Levi pet in Death Mode. Additionally, she would say "Go to hell." instead of her usual quote when killed.
+If the
+Boss Checklist Mod
+is installed, her unique despawn message will be "The Witch vanishes, leaving nothing but stifling heat in her wake."
+Bestiary
+entries
+Supreme Witch, Calamitas:
+"After inheriting nigh limitless magical power as a mere teenager, she was recruited into Yharim's army, where she served for nearly a decade. She reveled in the violence of it all, the endless dance of madness and death, allowing the Godseeker to wield her as a weapon in his endless war against the gods. But now that the fire inside her has died, all that remains are the smoldering embers of regret."
+Cataclysm:
+"The eldest of the three siblings, this brother was a brawler of great renown in Azafure, with few in the city being capable of matching his raw strength. He was protective of his sister, vowing to always be there for her in her times of need. The brother continues to fulfill this promise, even in death."
+Catastrophe:
+"The middle child of the three siblings was a skilled swordsman in life, taking up mercenary work to put food on the table. Despite his rather bloody career choice, he did his best to be kind to his sister and keep her out of any danger his occupation could have put his remaining family in. He continues to defend her, even in death."
+
+[SECTION: Quotes]
+"Do you enjoy going through hell?" (When summoned)
+"You should have just died..." (When the fight begins after the first bullet hell)
+"It wasn't too long ago you barely managed to defeat my doppelganger. Quite the failure, wasn't it?" (During the second bullet hell)
+"You've harnessed great power, but you wield it for no one but yourself." (During the third bullet hell)
+"Would you like to meet my family? Horrible, isn't it?" (When summoning Cataclysm and Catastrophe)
+"You will suffer greatly." (When transitioning into her second phase)
+"It's absurd to even think of trying to get away. As long as you live, you will suffer." (During the fourth bullet hell)
+"An upstart who recklessly stole and killed their way to power. I wonder, who does that remind me of...?" (When summoning the Supreme Soul Seekers)
+"You have no stake in this battle. No one gave you any say in this matter!" (During the fifth bullet hell)
+"Once the dust has settled and only one remains, if it is you, what value will this have had?!" (When summoning Sepulcher for the second time)
+The following quotes play consecutively once Supreme Witch, Calamitas is at 5% HP or lower:
+"Just stop!"
+"I have no future if I lose here."
+"Once you have bested me, you will only have one path forward."
+"And that path... also has no future."
+The following quotes play consecutively once Supreme Witch, Calamitas is at 1% HP or lower:
+"Even if he has thrown all else away, his power remains."
+"I have no more energy left to resent him, or you..."
+"It will all be in your hands now."
+Rematch
+"If you're looking for some fourth-degree burns, you've got the right person." (When rematched)
+"When the time comes, would you like to join my creation?" (When the rematch fight begins after the first bullet hell)
+"You'll still have to work hard for this victory." (During the second bullet hell when rematched)
+"I haven't had such an interesting target dummy to test my magic on in a long time." (During the third bullet hell when rematched)
+"Empty shells of their former selves. I doubt even a scrap of their spirits remain." (When summoning Cataclysm and Catastrophe during a rematch)
+"Here we go again." (When transitioning into her second phase during a rematch)
+"I wonder if you've seen these in your nightmares since our first battle?" (During the fourth bullet hell when rematched)
+"Your skill hasn't faltered in the least." (When summoning the Supreme Soul Seekers during a rematch)
+"Isn't this exciting?" (During the fifth bullet hell when rematched)
+"Here comes the crawling tomb, one last time." (When summoning Sepulcher for the second time during a rematch)
+The following quotes play consecutively once Supreme Witch, Calamitas is at 5% HP or lower during a rematch:
+"A terrific display, I concede this match to you."
+"No doubt you will face enemies stronger than I."
+"I trust you will not make the same mistakes he did."
+"I can't imagine what your future holds now."

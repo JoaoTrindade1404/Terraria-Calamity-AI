@@ -1,0 +1,65 @@
+== Hadal Urn ==
+
+[DESCRIPTION]
+The Hadal Urn is a craftable Hardmode magic weapon and the direct upgrade to the Black Anurian . When used, the player holds an urn which rapidly fires a spread of three random marine creatures.
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 37 Magic
+Knockback: 2.75 (Very Weak)
+Mana cost: 10
+Critical chance: 4%
+Use time: 16 Average
+Velocity: 8
+Tooltip: Fires a random assortment of ocean creatures 'There's no telling how long it was down there... or what lurks inside'
+Inflicts Debuff: Crush Depth 100% chance
+Debuff duration: 4 seconds (Isopod, Jellyfish, Lamprey, Starfish)
+Debuff tooltip: Crushed by aquatic pressure
+Inflicts Debuff: Acid Venom 100% chance
+Debuff duration: 6 seconds (Starfish Shard)
+Debuff tooltip: Losing life
+Rarity: 
+Sell: 9
+Research: 1 required
+
+[SECTION: Projectile Types]
+Type
+Description
+Abyssal Isopod
+Moves very quickly and deals 175% of the weapon's damage. Pierces or bounces off solid tiles up to 3 times. Each bounce reduces damage dealt by a factor of 0.8x.
+Marianan Starfish
+Bursts into five homing
+Starfish Shards
+every 0.6 seconds or on hit that deal 25% of the weapon's damage. Cannot pierce nor pass through solid tiles.
+Mirage Jelly
+Moves slowly and passes through tiles. Chases after enemies in small waves of movement. Stops moving and emits a small damaging aura when an enemy is in range.
+Sea Lamprey
+Sticks onto enemies and constantly damages them. Up to 4 lampreys can be stuck at a time and they pierce 4 times.
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Black Anurian
+1
+Voidstone
+20
+Depth Cells
+15
+Bone
+10
+Result
+Hadal Urn
+1
+
+[SECTION: Trivia]
+The weapon's open and close sounds originate from the
+Urn of Souls
+from
+The Binding of Isaac: Repentance.

@@ -1,0 +1,90 @@
+== Unstable Caster's Gauntlet ==
+
+[DESCRIPTION]
+The Unstable Caster's Gauntlet is a craftable Post- Moon Lord magic weapon . It does not consume mana , instead using Vis , a unique resource which recharges by 0.1 every 0.067 seconds while the item is held. The Vis meter is displayed under the player and has a maximum capacity of 100, taking 66.67 seconds to fully charge from an empty bar. Left-clicking fires a barrage of Vis needles every 0.2 seconds, consuming 0.6 Vis per shot. Vis Needles deal 80% damage, can pierce twice but not pass through tiles.
+
+Right-clicking consumes 12 Vis and summons a ring of 6 sigils: Aer, Aqua, Ignis, Ordo, Perdito, and Terra. These sigils are connected by hexagonal slots which revolves around the player. Left-clicking forces random sigil effects to activate, ridding itself of the slot. Right-clicking again while the ring is still active fills out any empty sigil slots are replaced by Warped sigils, also consuming 12 Vis in the process.
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 320 Magic
+Knockback: 3 (Very Weak)
+Critical chance: 4%
+Use time: 20 Average
+Velocity: 15
+Tooltip: Left Click to fire piercing needles Right Click to summon a ring of sigils, each representing a primordial element Hold Left Click with sigils available to consume random sigils, each unleashing an attack Right Click again while the elemental ring is out to replace all empty slots with Warped sigils Warped sigils automatically fire barrages of inaccurate purple blasts All actions require sufficient Vis to use Vis is restored over time Ordo sigils always land critical strikes Perdito sigils ignore 25 points of enemy defense Ignis sigils inflict Daybroken Aqua sigils inflict Crush Depth Aer sigils boast substantial knockback Terra sigils split into sharp rocks
+Inflicts Debuff: Daybroken 100% chance
+Debuff duration: 3 seconds (Ignis Fireball)
+Debuff tooltip: Incinerated by solar rays
+Inflicts Debuff: Crush Depth 100% chance
+Debuff duration: 4 seconds (Aqua Waterball)
+Debuff tooltip: Crushed by aquatic pressure
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[SECTION: Sigil Types]
+Type
+Effects
+Aer Sigil
+Transforms into a flying light missile in the direction of the cursor which deals 200% damage. The missile explodes into a massive explosion which deals 850% damage and 600% knockback, as well as a large spread of 11 harmless
+Aer Feathers.
+Aqua Sigil
+Transforms into a
+waterball
+which deals 200% damage and launches itself towards the cursor. The waterball inflicts
+Crush Depth
+and explodes into a massive explosion which deals 770% damage, as well as a splash of 8 harmless gravity-affected droplets.
+Ignis Sigil
+Transforms into a fireball which deals 200% damage and launches itself towards the cursor. The fireball inflicts
+Daybroken
+and explodes into a massive explosion which deals 670% damage, as well as a burst of 8 harmless gravity-affected embers.
+Ordo Sigil
+Transforms into an extremely fast Ordo Beam in the direction of the cursor which deals 450% damage, always critically strikes, and pierces up to 4 enemies.
+Perdito Sigil
+Transforms into a flurry of 13 short-ranged swiping shots around the cursor. Swiping shots have a default
+armor penetration
+of 25 and can pierce indefinitely, but damage is reduced by 0.97x for each consecutive hit.
+Terra Sigil
+Transforms into a
+large rock
+which deals 200% damage and launches itself towards the cursor. The rock splits into 5
+medium rocks
+in an even circular spread which move outwards then converge at the cursor after a brief period, also dealing 200% damage each and do not pierce. On impact, medium rocks split into 1-2 harmless gravity-affected
+small rocks.
+Warped Sigil
+Transforms into a flurry of warped shots every 0.2 seconds for 9 shots which actively home in on the cursor.
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Luminite Bar
+5
+Life Alloy
+5
+Nebula Fragment
+5
+Result
+Unstable Caster's Gauntlet
+1
+
+[SECTION: Trivia]
+The weapon is a reference to the
+Caster's Gauntlet
+from the
+Thaumcraft 6
+Minecraft mod.
+Vis is the magical energy used to cast spells with the gauntlet.
+The different sigils are all direct references to the primal elemental
+aspects
+found in the mod.
+In Thaumcraft,
+Warp
+is not an actual element, rather a representation of the player's insanity.

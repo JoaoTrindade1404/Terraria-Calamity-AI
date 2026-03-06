@@ -1,0 +1,126 @@
+== Archmage ==
+
+[DESCRIPTION]
+The Archmage is a Hardmode NPC vendor that will spawn once the following conditions have been met:
+
+When threatened by enemies , he will defend himself with a Dark Ice Crystal .
+
+[STATISTICS]
+Type: NPC
+Environment: Valid house
+Max Life: 20,000
+Defense: 15
+KB Resist: 20%
+Inflicts debuff: Frostburn 100% chance
+Debuff duration: 3 seconds (Dark Ice attack)
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Inflicts debuff: Glacial State 100% chance
+Debuff duration: 0.5 seconds (Dark Ice attack)
+Debuff tooltip: Cannot move
+
+[SECTION: Living preferences]
+Happiness Level
+Biome
+Neighbor
+Love
+n/a
+n/a
+Like
+Snow
+Wizard
+Dislike
+Desert
+Cyborg
+Hate
+n/a
+n/a
+
+[SECTION: Names]
+The Archmage will always be named Permafrost.
+
+[SECTION: Quotes]
+Interaction Quotes
+While homeless:
+"I deeply appreciate you rescuing me from being trapped within my frozen castle.... It's been many, many years..."
+"I have not seen such a sky in decades. Who are you, to so brazenly march against that Tyrant?"
+Anytime:
+"The tundra's unnatural state is not all my doing. Decades ago, I came across it and amplified the climate with my magic."
+"If you have a request, make it quick. I am in the process of weaving a spell, which requires great focus."
+"You have the makings of a gifted mage. Tell me, what do you think of ice magic?"
+"Flowers and the like don't hold a candle to the beauty of intricately formed ice."
+During the daytime while not in the
+Snow biome
+:
+"The sun beats down harshly upon my creations here. If you would allow me to conjure a blizzard every now and then..."
+"I must admit, I'm not quite used to this weather. It's far too warm for my tastes..."
+During the
+night
+or in the snow biome:
+"Nightfall is a good time for practicing magic. We mages often rely on celestial bodies and their fragments to enhance our mana."
+"Necromancy was never a field I found interesting. Why utilize the rotting corpses of people, when you could form far more elegant servants of ice?"
+During a
+Party
+:
+"Sometimes... I feel like all I'm good for during these events is making ice cubes and slushies."
+During a
+Blood Moon
+:
+"If your blood were to thoroughly freeze, it would be quite fatal."
+"The undead which roam tonight are still monsters of blood and guts, but they seem... fresher."
+If
+Moon Lord
+has been defeated:
+"It is shocking, to see you have come so far. I wish you the best of luck on your future endeavours."
+"You, having bested so many beings, even deities, I wonder if I have anything left to offer you."
+Happiness Quotes
+When homeless:
+"Without a place to rest, my studies cannot proceed. Could you procure me a living space? I no longer like to make my homes using ice magic."
+When far from home:
+"My sense of direction is...subpar. I loathe to admit it, but I have a tendency to not venture outside too often."
+When in a sparse area:
+"Too many people can disrupt the flow of mana. I much prefer the breathing room here."
+When overcrowded:
+"My spells are precise, and cannot be interrupted. I would like some more room to practice with them."
+"I'd hate for one of your associates to be caught up in my magic. Alas, there are too many here to mitigate that risk."
+When in the Snow biome:
+"The temperature here allows me to save my magic power, as my creations can sustain their shape without melting in the cold."
+When in the Desert:
+"The sun here is too unfriendly for my ice! Please, allow me lodgings elsewhere at once!"
+When in an Evil Biome or the Dungeon:
+"Dark forces are strong here. This is not ideal."
+When near the Wizard:
+"<Name of Wizard> the Wizard is well learned, and quite a respectable mage himself!"
+When near the Princess:
+"<Name of Princess> the Princess has some very quaint spells. I'm quite impressed, for someone of her age."
+When near the Cyborg:
+"I dislike <Name of Cyborg> the Cyborg's blatant disregard of magic. I cannot blame his functions, but he is quite ignorant."
+When Happiness is neutral:
+"The weather is cool today."
+
+[SECTION: Notes]
+When defeated for the first time, Cryogen will drop the Archmage from wherever it is defeated.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Archmage:
+"One of the world's foremost experts on magical theory, he is renowned for his skill with the arcane arts. In his days when he traveled with Yharim's entourage, he acted as the Godseeker's advisor, due to both his status and his distaste for actively participating in battle."
+The Archmage, along with the
+Sea King
+and the
+Brimstone Witch, are three Town NPC characters who have large roles in the mod's
+lore.
+The Archmage has a
+Draedon's Log
+entry dedicated to him that can be found in the
+Ice Bio-center Lab.
+The Archmage drops from Cryogen when it is defeated for the first time, once again referencing the lore.
+Real life
+Permafrost
+is ground that consistently remains at low temperatures below 0°C (32°F) for more than 2 years.
+His self-defense projectile is visually identical to the ice crystal fired by
+Absolute Zero
+; however, the Archmage's ice crystal pierces enemies and does not deal additional damage when it explodes.
+The Archmage has only one possible name, sharing this trait with
+Santa Claus, the Brimstone Witch, and the Sea King.
+In the mod's source files, the Archmage is referred to as 'DILF'.

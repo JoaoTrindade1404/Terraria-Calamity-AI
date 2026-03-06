@@ -1,0 +1,50 @@
+== The Sponge ==
+
+[DESCRIPTION]
+The Sponge is a craftable post- Moon Lord accessory which is the direct upgrade of the Rover Drive . After eight seconds of equipping the item without taking damage, a barrier covers its user, which grants 10% damage reduction . As the barrier is formed, it builds up to 120 shield durability at a rate of 12 durability per second. Durability depletes instead of health as the player takes damage equal to the amount of damage taken. Once all 120 shield durability is depleted, the barrier breaks and all effects are taken away.
+
+Durability regenerates the same way as it is formed, requiring the player to not take damage for eight seconds, causing it to regenerate at a rate of 12 durability per second. It can regenerate if the shield is partially or fully damaged, but will immediately be interrupted as the player takes damage.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Grants immunity to knockback Gain a barrier with 120 health The barrier grants 10% damage reduction while active Halved Adrenaline loss if all damage is absorbed The barrier will regenerate 8 seconds after being hit, taking 10 seconds to completely regenerate Getting hit resets the timer
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Rover Drive
+1
+Mysterious Circuitry
+10
+Dubious Plating
+20
+Cosmilite Bar
+5
+Ascendant Spirit Essence
+4
+Result
+The Sponge
+1
+
+[SECTION: Notes]
+If the shield absorbs an attack without breaking, then the blocked attack will not trigger any on-hit events, such as resetting the not-hit time counter of health regeneration,
+defense damage, inflicting the attack's debuffs (if it has any) or granting any on-hit effects granted by accessories or armor.
+Equipping The Sponge in a social accessory slot will create a visual shield that has no protection.
+
+[SECTION: Tips]
+The Sponge's energy shield blocks damage after all reductions, meaning that it gets more powerful with tanky builds.
+This accessory has synergy with
+The Evolution, as it reduces the damage of incoming projectiles to 1, dealing minimal damage to the shield.
+
+[SECTION: Trivia]
+During April 1st (
+April Fool's Day
+), the Sponge's sprite changes to a cube resembling a real life
+cleaning sponge.
+The Sponge gets its name from the term "damage sponge" due to its ability to increase the defense and survivability of the player.

@@ -1,0 +1,111 @@
+== Eidolon Wyrm ==
+
+[DESCRIPTION]
+The Eidolon Wyrm is an enemy that spawns in the 4th layer of the Abyss and is also summoned by the Primordial Wyrm during its first four phases. It is initially passive and will not attempt to hurt the player in any way.
+
+The Eidolon Wyrm will become aggressive when at least one of the following conditions are met:
+
+Once provoked, it screams and starts attacking the player by chasing them like a Wyvern . Only the head segment can deal contact damage and take damage. The head segment inflicts the Hadopelagic Pressure debuff.
+
+[STATISTICS]
+Type: Burrowing Enemy
+Environment: Abyss
+Max Life: 160,000 / 320,000 / 360,000
+KB Resist: 100%
+Immune to: 
+Banner: Eidolon Wyrm Banner
+
+[SECTION: Segments]
+Eidolon Wyrm Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+0 (Passive)
+170 /
+340
+/
+459
+(Provoked)
+Max Life
+160,000 /
+320,000
+/
+360,000
+Defense
+70
+DR
+0%
+KB
+Resist
+100%
+Inflicts
+debuff
+Hadopelagic Pressure
+100% chance
+Debuff duration
+5 seconds (Contact)
+Debuff tooltip
+Rapidly sinking to a watery grave
+Eidolon Wyrm Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+160,000 /
+320,000
+/
+360,000
+Defense
+0
+DR
+0%
+KB
+Resist
+100%
+Eidolon Wyrm Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+160,000 /
+320,000
+/
+360,000
+Defense
+0
+DR
+0%
+KB
+Resist
+100%
+
+[SECTION: Notes]
+The Eidolon Wyrm will not spawn if another Eidolon Wyrm is already present.
+The Eidolon Wyrm can be detected with the
+Lifeform Analyzer.
+In the
+Get fixed boi
+seed, it plays the
+Sunskater
+squeak sound instead of its usual roar sound.
+It has a total of 42 segments.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Eidolon Wyrm:
+"Relatives of the auric dragons, they adapted to hide away in a forgotten corner of the world to survive the great purges. And yet even without auric souls, the power of eidolon wyrms rivals many of their brethren who possessed them."
+An
+eidolon
+in Greek Literature is a spirit-like image of a person, either living or dead.
+The term "eidolon" describes something idolized (potentially in the sense of a cult).
+This also gives them a connection to the
+Eidolist, as their names, appearance, significance, and spawn areas are similar.
+Its design is based on a creature from the aquatic exploration game
+Subnautica, known as the
+Ghost Leviathan. The original sprite was also a copy of the Ghost Leviathan's design.

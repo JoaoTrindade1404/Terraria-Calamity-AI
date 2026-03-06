@@ -1,0 +1,28 @@
+== Cryon ==
+
+[DESCRIPTION]
+The Cryon is a Hardmode enemy that spawns in the Snow biome . It jumps and charges towards the player in an attempt to deal contact damage. Upon contact, it will inflict the Frostburn and Chilled debuffs .
+
+[STATISTICS]
+Type: Enemy
+Environment: Snow biome
+Damage: 42 / 84 / 114
+Max Life: 300 / 600 / 675
+Defense: 25
+KB Resist: 60% / 64% / 68%
+Inflicts debuff: Frostburn 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Inflicts debuff: Chilled 100% chance
+Debuff duration: 1.5 seconds
+Debuff tooltip: Your movement speed has been reduced
+Immune to: 
+Banner: Cryon Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Cryon:
+"Archmage Permafrost went through great pains to not take part in combat himself, instead molding cryons to act as his personal guardians. Noticing the spread of godly essence just as many other creatures have, they have come out of stasis to combat any signs of it so that they may defend their master."
+A Cryon is depicted in the Ice Biome's
+Draedon's Log.

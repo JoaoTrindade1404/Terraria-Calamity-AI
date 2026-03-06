@@ -1,0 +1,16 @@
+{
+  "name": "Calamity Oracle",
+  "short_name": "CalOracle",
+  "description": "AI assistant for Terraria Calamity Mod",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0a1a",
+  "theme_color": "#cc33ff",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+== Golem ==
+
+[DESCRIPTION]
+"What a sad, piteous thing. Truly, a mockery in every sense of the word."
+
+Golem is a Hardmode boss that is fought in the Jungle Temple .
+
+While in Revengeance and Death Mode , Golem has a buffed AI that is much stronger and more complex than the fight in Classic and Expert modes.
+
+[STATISTICS]
+Type: Boss
+Environment: Jungle Temple
+Max Life: 60,000 / 90,000 / 142,500 / 114,749 / 181,683 (Total)
+Immune to: 
+
+[SECTION: Spawn]
+Golem does not spawn on its own, instead, it can be summoned by right-clicking the
+Lihzahrd Altar
+located in the Jungle Temple with a
+Lihzahrd Power Cell, after Plantera has been defeated.
+
+[SECTION: Segments]
+First Phase
+Golem Fist
+Statistics
+Type
+Boss
+Damage
+59 /
+94
+/
+141
+Max Life
+10,000 /
+15,000
+/
+11,250
+/
+19,125
+/
+14,343
+Defense
+28
+DR
+15%
+KB
+Resist
+100%
+Inflicts
+debuff
+Armor Crunch
+100% chance
+Debuff duration
+4 seconds
+(Contact)
+Debuff tooltip
+Your armor is shredded
+Inflicts
+debuff
+Broken Armor
+100% chance
+Debuff duration
+3 seconds
+(Contact)
+Debuff tooltip
+Defense is cut in half
+Sounds
+Hurt
+Killed
+Second Phase
+Golem Head
+Attached
+Statistics
+Type
+Boss
+Damage
+64 /
+102
+/
+153
+(Contact)
+36-48 /
+72-96
+/
+96
+/
+108-144
+/
+144
+(Fireball)
+56 /
+112
+/
+116
+/
+168
+/
+174
+(Eye Beam)
+Max Life
+25,000 /
+37,500
+/
+48,000
+/
+47,812
+/
+61,199
+Defense
+20
+DR
+15%
+KB
+Resist
+100%
+Inflicts
+debuff
+On Fire!
+100% chance
+Debuff duration
+7 seconds (Fireball)
+Debuff tooltip
+Slowly losing life
+Inflicts
+debuff
+Armor Crunch
+100% chance
+Debuff duration
+4 seconds
+(Contact)
+Debuff tooltip
+Your armor is shredded
+Sounds
+Hurt
+Eye Beam
+Fireball
+Third Phase
+Golem
+Core
+Statistics
+Type
+Boss
+Damage
+72 /
+115
+/
+172
+96
+/
+144
+(Fireball)
+Max Life
+15,000 /
+22,500
+/
+72,000
+/
+28,687
+/
+91,798
+Defense
+26
+DR
+15%
+KB
+Resist
+100%
+Inflicts
+debuff
+Armor Crunch
+100% chance
+Debuff duration
+8 seconds
+(Contact)
+Debuff tooltip
+Your armor is shredded
+Resistances
+Cold
+-
+Water
+Vulnerable
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Eye Beam
+Stomp
+Golem Head
+Free
+Statistics
+Type
+Boss
+Damage
+0 (Contact)
+40 /
+80
+/
+120
+(Fireball)
+48-58 /
+96-116
+/
+116
+/
+144-174
+/
+174
+(Eye Beam)
+140
+/
+210
+(Inferno Bolt)
+Max Life
+16,000 /
+24,000
+/
+40,800
+/
+30,600
+Defense
+32
+KB
+Resist
+100%
+Inflicts
+debuff
+On Fire!
+100% chance
+Debuff duration
+7 seconds (Fireball)
+14 seconds (Explosion)
+Debuff tooltip
+Slowly losing life
+Inflicts
+debuff
+Armor Crunch
+100% chance
+Debuff duration
+4 seconds
+(Contact)
+Debuff tooltip
+Your armor is shredded
+Sounds
+Hurt
+Killed
+Eye Beam
+Fireball
+Inferno Bolt
+
+[SECTION: Behavior]
+In all modes, if Golem is fought outside of the
+Jungle Temple, it will enrage, increasing the speed of its attack pattern and defense. The free Golem Head will not deal contact damage.
+In
+Revengeance Mode
+Golem has three phases in Revengeance and Death Mode. Note that this page will not cover the Golem fight in Classic and Expert Mode. Additionally, all body parts inflict the
+Armor Crunch
+debuff.
+Phase 1
+Golem spawns above the player's head, falling down to the ground. It will begin to cycle through its attacks. Golem will fire high-velocity bouncing fireballs every three seconds and jump towards the player. Each time Golem jumps it will slam into the ground, creating a line of dust particles. Golem will also throw its fists towards the player at the same rate. Only the left and right fists can be damaged during this phase and must be destroyed to progress the fight.
+Phase 2
+After destroying the fists, Golem will begin to fire two yellow lasers at the same rate as the fireballs. Only Golem's head can be damaged during this phase and must be destroyed to progress the fight. Golem will fire a spread of lasers upwards to its side after a brief delay. During this attack, the body cannot jump. Golem can perform a new jump where it hovers directly over the player then smashes downwards.
+Phase 3
+Golem's head will regen its health to full, detach, and begin flying above the player. Once the Golem Body reaches 90% health, the Golem Head will begin to fly in a rectangle pattern. The head will fire two sets of lasers twice and one lingering fireball before moving. The lingering fireball will create an explosion that will linger for four seconds. When the body reaches 66% and 33% health, it will immediately perform a new attack, where the head flies above the player before firing a spread of lasers from both eyes to its sides. After the laser spread ends, the head will fire 1 inferno bolt at the player's location before resuming normal attacking. During this attack, the body cannot jump. Once the body is below 66% health, it will be able to perform this attack on a periodic timer. Golem's body will also begin to fire two lasers. When the body is below 33% health, the head will slowly circle around the player at a fixed distance. Golem will also launch three bouncing fireballs each time it slams the ground. When the Golem Body reaches 10% health, it will fire two additional lasers. Only Golem's body needs to be destroyed to end the fight.
+In
+Death Mode
+Golem jumps much further and more rapidly.
+All body parts are faster and attack more frequently.
+Jumps more frequently.
+Golem uses the jump slam more frequently.
+Fall speed is increased.
+Fists launch a random number of times and are faster.
+Fists launch more frequently as their health lower.
+Once its head has been freed, it can perform a new jump where it jumps straight up while shooting lasers horizontally from both sides.
+Fists create lingering explosions once they reach their full length and no explosions currently exist.
+The Golem Head in phase 2 fires lasers more rapidly.
+Shoots spreads of 7 fireballs instead of 5.
+Fireballs are faster.
+The Golem Head will 2 inferno bolts at the player's location.
+The Golem Head will use its laser spread ability at all times and can also be fired at the opposite direction.
+The Golem Body fires four lasers regardless of health in phase 3.
+The Golem Head fires lingering fireballs regardless of health in phase 3.
+In the
+Boss Rush
+Max health increased to 1,300,000 /
+1,950,000
+/
+4,425,000
+Sets the time to 4:30 AM
+On the
+For the worthy
+seed
+Golem's head will fire lasers regardless of health.
+Golem's body will fire lasers and produce fireballs after each slam regardless of phase.
+
+[SECTION: Aftermath]
+Several
+Plague
+themed
+enemies
+begin spawning in the
+Jungle, indicated by a
+sound.
+The
+Bandit
+will begin selling the
+Ethereal Extorter.
+The
+Wizard
+will begin selling the
+Spectre Staff,
+Inferno Fork,
+Shadowbeam Staff
+and
+Magnet Sphere.
+The
+Arms Dealer
+will begin selling the
+Tactical Shotgun,
+Sniper Rifle
+and
+Rifle Scope.
+The
+Cyborg
+will begin selling the
+Rocket Launcher
+and
+Martian Distress Remote.
+The
+Witch Doctor
+will begin selling
+Butterfly Dust.
+Shockstorm Shuttles
+will begin dropping
+Martian Conduit Plating.
+Devil Fish
+and
+Chaotic Puffers
+will begin dropping
+Scoria Ore.
+
+[SECTION: Terrain Preparation]
+Take advantage of the space in the Jungle Temple altar room and make sure to clear out any
+traps
+that may be present.
+While fighting Golem outside of the Jungle Temple enrages it, fighting Golem on the
+surface
+can make the fight easier for experienced players due to the large open space available.
+Turning the walls and ceiling of the boss arena into several 2x2 triangles (also known as
+hoiks
+) may destroy some of the boss's fireballs, making dodging easier by reducing the number of projectiles. If the player does not have a
+Seismic Hampick, the player will need to place additional blocks in order to form the triangles.
+
+[SECTION: Gearing Up]
+For a Classic and Expert mode guide to Golem, see
+Golem strategies
+on the vanilla wiki.
+Armor
+Reaver armor
+is available as a multi-class armor. The Reaver Helm is suited for defensive play and the Reaver Visage adds more mobility.
+Rangers may use
+Shroomite armor.
+The best armor available for rogue players is
+Umbraphile armor.
+Mages have
+Spectre armor
+as a strong option, especially when switching between the helmets.
+Summoners can use
+Spooky armor,
+Tiki armor
+or
+Fathom Swarmer armor. If using the latter, it may be preferable to flood Golem's chamber.
+Accessories
+Angel Treads
+and
+Mothron Wings
+can provide the needed mobility for the fight.
+Every class can use the
+Avenger Emblem
+or their specific class
+emblem. Mages may prefer the
+Celestial Emblem.
+The
+Amalgamated Brain
+is a fantastic accessory due to its dodge.
+The
+Mechanical Glove
+is useful for melee players.
+Rogue players can benefit from the lifesteal of the
+Vampiric Talisman
+and the stealth strike and dodge effects of the
+Abyssal Mirror.
+Summoners have access to the
+Papyrus Scarab,
+Starbuster Core
+or
+Statis' Blessing
+to augment minion slots.
+Any dashing accessory such as the
+Master Ninja Gear
+or
+Asgard's Valor
+can allow the player to quickly dodge the Golem Head and its several projectiles.
+Weapons & Equipment
+Melee
+The
+Ark of the Ancients
+can deal massive damage to Golem when using its parry and scissors system.
+The
+Scourge of the Corruptor
+can spawn lingering projectiles just before beginning the fight, giving players a way to deal large damage to Golem as it spawns in.
+The
+Blighted Cleaver
+is an exceptional option, providing good damage and homing through walls, especially when paired with a
+Flask of Ichor
+or
+Frost armor.
+The
+Terra Blade
+can provide exceptional damage while keeping a good range, especially on the first phase, as the AoE can damage multiple of the Golem's body parts at the same time.
+The
+Abyss Blade
+is also a viable option as it does good damage while not needing to be close to the boss.
+Ranger
+The
+Havoc's Breath
+is extremely effective, inflicting
+Brimstone Flames
+for extra damage, along with its infinite pierce.
+The
+Wildfire Bloom
+is also a very effective choice, being more accurate and having better range than the Havoc's Breath, with more damage, but no debuff.
+The
+Eternal Blizzard
+is an excellent pick for Golem, due to its strong
+Icicle Arrows.
+The
+Snowman Cannon
+decimates Golem and requires little aim thanks to its homing rockets, but requires fighting the
+Frost Moon.
+Mage
+The
+Astralachnea Staff
+'s homing fangs allow players to focus more on dodging, while still dealing decent damage to Golem.
+Lashes of Chaos
+is a very powerful option for mages due to the large area of effect projectile it fires.
+The
+Spectre Staff
+is even stronger in Calamity than vanilla, with hard-hitting homing projectiles.
+Summoner
+The
+Hive Pod
+combined with the
+Plantation Staff
+can make quick work of Golem.
+The
+Borealis Bomber
+is another useful summon, but requires constant resummoning of the Aureus Bomber.
+The
+Dark Harvest
+could be used to chain Dark Energy between its segments.
+Rogue
+If Astrum Aureus has been defeated, the
+Stellar Knife
+is excellent due to its homing.
+Both the
+Whitewater
+and the
+Duststorm in a Bottle
+are extremely effective against Golem due to their lingering projectiles.
+The
+Heavenfallen Stardisk
+decimates Golem, but requires more effort to use effectively.
+The
+Samsara Slicer
+is a good option for rogue players as the splitting projectiles can deal large damage to Golem's fists.
+
+[SECTION: Tips]
+Moving in a horseshoe shape is not recommended for this fight on Revengeance and Death Mode, as the lingering explosions are often still present when rebounding to the other side.
+While not required, destroying the Golem Head during the third phase can make the rest of the fight much easier and less overwhelming.
+Using
+rage
+or
+adrenaline
+can help quickly take out the head.
+If the
+Ravager
+has been defeated first, crafting the
+Seismic Hampick
+with
+Scoria Bars
+allows players to expand the Jungle Temple to create a larger arena, giving more space to dodge.

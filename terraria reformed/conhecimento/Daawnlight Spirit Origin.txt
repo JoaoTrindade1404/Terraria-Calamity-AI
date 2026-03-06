@@ -1,0 +1,49 @@
+== Daawnlight Spirit Origin ==
+
+[DESCRIPTION]
+The Daawnlight Spirit Origin is a craftable post- Moon Lord accessory . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Accessory
+Tooltip: All ranged weapons can supercrit when critical strike chance is over 100% Marks enemies and bosses with bullseyes which boost critical strike chance when hit Extra critical strike chance quickly fades over time Summons a heroic spirit from another world if visibility is on or in vanity slots 'A strand of a lost cosmos remains, waiting for its master'
+Grants Buff: Archer of Lunamoon
+Buff tooltip: You have a personal spotter
+Rarity: 
+Sell: 24
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Deadshot Brooch
+1
+Mysterious Circuitry
+15
+Dubious Plating
+15
+Luminite Bar
+10
+Galactica Singularity
+4
+Result
+Daawnlight Spirit Origin
+1
+
+[SECTION: Notes]
+A ranged projectile does not need to come in contact with the bullseye to trigger the critical strike. Instead, the effect triggers if the projectiles' velocity vector at the time of impact with the enemy is aligned with the center of the bullseye. This allows non-piercing projectiles to deal critical strikes on enemies with large hitboxes when the bullseye appears on the other side or inside of the enemy.
+Weapons with a use time higher than 11 can gain higher critical strike damage. The amount of damage gained is equal to (Use time - 11)/61 * 33%, up to a maximum of 33% damage at 72 use time.
+The critical strike chance to bullseye critical strike damage conversion ratio is 1:1. This means that if the player has 10% increased critical strike chance, the critical strike damage upon hitting a bullseye will also increase by 10%.
+The bullseye effect will only trigger if at least one dimension of a projectile is less than 36 pixels.
+The hitbox sizes of the bullseyes are 8x8 pixels (0.5x0.5 tiles) for regular bullseyes and 18x18 pixels (1.125x1.125 tiles) for boss bullseyes.
+Equipping the accessory in the vanity slot will summon its pet, but it will not point at enemies.
+
+[SECTION: Trivia]
+The item's name and sprite are based on the
+Unregistered Spirit Origin
+from
+Fate/Grand Order.

@@ -1,0 +1,155 @@
+== Death prevention ==
+
+[DESCRIPTION]
+Several items in the Calamity Mod can prevent death if the player takes fatal damage while they are equipped. The player is revived back to a certain amount of health, or prevented from dying via other means, and is usually granted additional effects.
+
+[SECTION: Sources]
+Source
+Health restored
+Cooldown
+Additional effects
+Permafrost's Concoction
+30% of max health
+3 minutes
+Player is frozen for 3 seconds.
+Nebulous Core
+100
+90 seconds
+Silva armor
+Auric Tesla armor
+(Wire-Hemmed Visage
+and Space Helmet only)
+1 (50% of max health while the player is wearing
+Silva Wings
+)
+5 minutes
+[
+1
+]
+Player is unable to die and immune to most debuffs for 8 seconds.
+↑
+Silva revive cooldown timer is paused if a
+boss
+is alive or an
+event
+is active.
+
+[SECTION: Notes]
+The revives have an order of priority in which they get triggered: Nebulous Core is always triggered first, Silva is triggered only if the former did not and then, Permafrost's Concoction is triggered only if the other options did not.
+Prior to the
+1.5.0.001
+update, the
+God Slayer armor
+had a revive similar to the Nebulous Core, and all variants of the
+Auric Tesla armor
+had Silva armor's revive.
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

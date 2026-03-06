@@ -1,0 +1,24 @@
+== Mushy ==
+
+[DESCRIPTION]
+Mushy is a buff applied by hitting enemies with the Mycelial Claws or the Infested Clawmerang and Mycoroot 's stealth strike , or consuming Mushrooms with the Fungal Symbiote equipped.
+
+The buff gives the player an extra 5 defense , increases their life regen by 2, and causes them to emit glowing blue particles.
+
+[SECTION: Causes]
+From the player
+From
+Duration
+Chance
+Fungal Symbiote
+60 seconds
+100%
+Infested Clawmerang
+12 seconds (Stealth strikes)
+100%
+Mycelial Claws
+6 seconds
+100%
+Mycoroot
+15 seconds (Stealth strikes)
+100%

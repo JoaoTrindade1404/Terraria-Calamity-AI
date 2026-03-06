@@ -1,0 +1,34 @@
+== Flash Round ==
+
+[DESCRIPTION]
+Flash Rounds are craftable Pre-Hardmode bullets . They release a concussive blast of light on collision that repeatedly deals 15% damage of the projectile and inflicts the Confused debuff to all enemies in a 3.125-tile radius.
+
+[STATISTICS]
+Type: Ammunition
+Damage: 5 Ranged
+Knockback: 1.15 (Extremely Weak)
+Velocity: 12
+Velocity Multiplier: 2x
+Tooltip: Gives off a concussive blast that confuses enemies in a large area for a short time
+Inflicts Debuff: Confused 100% chance
+Debuff duration: 5 seconds
+Debuff tooltip: Movement is reversed
+Rarity: 
+Sell: 2
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Any Copper Bar
+1
+Glass
+1
+Result
+Flash Round
+70

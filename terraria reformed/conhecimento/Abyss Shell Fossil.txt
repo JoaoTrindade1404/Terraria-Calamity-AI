@@ -1,0 +1,24 @@
+== Abyss Shell Fossil ==
+
+[DESCRIPTION]
+The Abyss Shell Fossil is a pet summoning item that is dropped by Eidolon Wyrm and Primordial Wyrm and can also be found as an ambient fossil tile in the 4th layer of the Abyss . It summons an Eidolon Snail to follow the player. While summoned, it reduces enemy detection in the Abyss. If the player is far away, the snail will tuck itself inside its shell and fly towards the player and attempt to stay behind them at all times.
+
+[STATISTICS]
+Type: Pet summon
+Use time: 20 Average
+Tooltip: Summons a pet Eidolon Snail to follow you Slightly reduces creatures' ability to detect you in the abyss while equipped
+Grants Buff: Eidolon Snail
+Buff tooltip: What a silly little snail
+Map color: #1D253A ●
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[DROP SOURCE]
+Eidolon Wyrm → 1 (2%)
+Primordial Wyrm → 1 (100%)
+
+[SECTION: Notes]
+The Abyss Shell Fossil can be used with the
+Rubblemaker
+'s large mode to place its tile form.

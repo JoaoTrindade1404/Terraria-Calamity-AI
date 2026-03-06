@@ -1,0 +1,52 @@
+== Sulphurskin Potion ==
+
+[DESCRIPTION]
+The Sulphurskin Potion is a craftable Pre-Hardmode buff potion that can also be found in Rusty Chests . Upon consumption, it grants the Sulphurskin buff , which halves the build-up rate of Sulphurous Sea 's poison water meter and reduces the effect of Sulphuric Poisoning by 1 damage per second.
+
+[STATISTICS]
+Type: Potion
+Use time: 17 Average
+Tooltip: Reduces the effects of the sulphuric waters
+Grants Buff: Sulphurskin
+Buff duration: 4 minutes
+Buff tooltip: The sulphuric waters have a lesser effect on you
+Rarity: 
+Sell: 2
+Research: 20 required
+
+[DROP SOURCE]
+Sulphuric Treasure → 1 (10%)
+Rusty Chest → 4-7 (100%)
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Alchemy Table
+Ingredient(s)
+Amount
+Bottled Water
+1
+Blood Orb
+5
+Result
+Sulphurskin Potion
+1
+Crafting Station
+Placed Bottle
+or
+Alchemy Table
+Ingredient(s)
+Amount
+Bottled Water
+1
+Sulphurous Sand
+1
+Waterleaf
+1
+Result
+Sulphurskin Potion
+1
+
+[SECTION: Notes]
+Its ability to slow down the sulphuric water poison meter and reduce effects of Sulphuric Poisoning fully stacks with the
+Sulphurous armor. By combining the effects, it will take 48 seconds to fill up the poison meter instead of 12, and Sulphuric Poisoning will deal 1 damage per second instead of 3.

@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@layer base {
+  :root {
+    --background: 260 30% 6%;
+    --foreground: 260 10% 90%;
+
+    --card: 260 25% 10%;
+    --card-foreground: 260 10% 90%;
+
+    --popover: 260 25% 10%;
+    --popover-foreground: 260 10% 90%;
+
+    --primary: 300 80% 60%;
+    --primary-foreground: 260 30% 6%;
+
+    --secondary: 260 30% 14%;
+    --secondary-foreground: 260 10% 85%;
+
+    --muted: 260 20% 16%;
+    --muted-foreground: 260 10% 55%;
+
+    --accent: 200 90% 55%;
+    --accent-foreground: 260 30% 6%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 260 20% 18%;
+    --input: 260 20% 18%;
+    --ring: 300 80% 60%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 260 30% 8%;
+    --sidebar-foreground: 260 10% 85%;
+    --sidebar-primary: 300 80% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 260 25% 14%;
+    --sidebar-accent-foreground: 260 10% 85%;
+    --sidebar-border: 260 20% 18%;
+    --sidebar-ring: 300 80% 60%;
+
+    /* Custom calamity tokens */
+    --glow-primary: 300 80% 60%;
+    --glow-accent: 200 90% 55%;
+    --glass-bg: 260 25% 10%;
+    --glass-border: 260 20% 22%;
+    --user-bubble: 270 40% 18%;
+    --ai-bubble: 260 25% 11%;
+    --ai-glow: 300 60% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    background: hsl(var(--glass-bg) / 0.7);
+    backdrop-filter: blur(16px);
+    border: 1px solid hsl(var(--glass-border) / 0.5);
+  }
+
+  .glow-primary {
+    box-shadow: 0 0 20px hsl(var(--glow-primary) / 0.3),
+                0 0 60px hsl(var(--glow-primary) / 0.1);
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 20px hsl(var(--glow-accent) / 0.3),
+                0 0 60px hsl(var(--glow-accent) / 0.1);
+  }
+
+  .glow-text {
+    text-shadow: 0 0 20px hsl(var(--glow-primary) / 0.6),
+                 0 0 40px hsl(var(--glow-primary) / 0.3);
+  }
+
+  .ai-bubble-glow {
+    box-shadow: inset 0 0 30px hsl(var(--ai-glow) / 0.08),
+                0 0 15px hsl(var(--ai-glow) / 0.1);
+  }
+
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(var(--glow-primary)), hsl(var(--glow-accent)));
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted));
+    border-radius: 3px;
+  }
+}
+
+/* Markdown styles inside AI messages */
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  @apply font-bold mt-3 mb-1;
+  color: hsl(var(--foreground));
+}
+.markdown-content h1 { @apply text-xl; }
+.markdown-content h2 { @apply text-lg; }
+.markdown-content h3 { @apply text-base; }
+.markdown-content p { @apply mb-2 leading-relaxed; }
+.markdown-content ul, .markdown-content ol {
+  @apply pl-5 mb-2 space-y-1;
+}
+.markdown-content ul { @apply list-disc; }
+.markdown-content ol { @apply list-decimal; }
+.markdown-content code {
+  @apply px-1.5 py-0.5 rounded text-sm;
+  background: hsl(var(--muted));
+  color: hsl(var(--primary));
+}
+.markdown-content pre {
+  @apply p-3 rounded-lg mb-2 overflow-x-auto text-sm;
+  background: hsl(var(--muted));
+}
+.markdown-content pre code {
+  @apply p-0 bg-transparent;
+  color: hsl(var(--foreground));
+}
+.markdown-content strong {
+  color: hsl(var(--primary));
+  @apply font-semibold;
+}
+.markdown-content a {
+  color: hsl(var(--accent));
+  @apply underline;
+}
+
+/* Pulsing dots animation */
+@keyframes pulse-dot {
+  0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
+  40% { opacity: 1; transform: scale(1); }
+}
+.dot-pulse span:nth-child(1) { animation: pulse-dot 1.4s infinite 0s; }
+.dot-pulse span:nth-child(2) { animation: pulse-dot 1.4s infinite 0.2s; }
+.dot-pulse span:nth-child(3) { animation: pulse-dot 1.4s infinite 0.4s; }
+
+/* Font size modes */
+.font-sm { font-size: 14px; }
+.font-md { font-size: 16px; }
+.font-lg { font-size: 18px; }
+
+/* High contrast mode */
+.high-contrast {
+  --foreground: 0 0% 100%;
+  --muted-foreground: 0 0% 80%;
+  --primary: 300 100% 70%;
+  --border: 260 30% 30%;
+}

@@ -1,0 +1,48 @@
+== Normality Relocator ==
+
+[DESCRIPTION]
+Normality Relocator is a post- Moon Lord tool . While it is in the player's inventory, they may press the Normality Relocator key to instantly warp to the position of the cursor. Unlike the Rod of Discord , the Relocator cannot be used normally like other tools via selecting it in the hotbar and pressing the ⚒ Use / Attack key. The player's momentum is fully conserved when teleporting.
+
+Using the Relocator costs no mana or ammunition but will inflict the Chaos State debuff , which prevents further teleporting for 20 seconds. Using the Relocator while no boss is currently alive will inflict Chaos State for 6 seconds.
+
+Additionally, after teleporting with the item the player's maximum fall speed will be increased by 3.5 and they'll accelerate downwards much faster, similarly to holding a Portal Gun .
+
+[STATISTICS]
+Type: Tool
+Tooltip: Press Normality Relocator to teleport to the position of the mouse Fall speed is doubled for 0.5 seconds after teleporting Teleportation is disabled while Chaos State is active Works while in the inventory 'I'll be there in the blink of an eye'
+Inflicts Debuff: Chaos State 100% chance
+Debuff duration: 20 seconds (When used) 6 seconds (When used if no boss is alive)
+Debuff tooltip: Rod of Discord teleports are disabled
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Rod of Discord
+1
+Stardust Fragment
+30
+Cinderplate
+5
+Exodium Cluster
+10
+Result
+Normality Relocator
+1
+
+[SECTION: Notes]
+Unlike the Rod of Discord, the Normality Relocator can be used while using another item. This can prove valuable for players using weapons with slow use times.
+The Normality Relocator does not serve as a direct upgrade to the Rod of Discord, due to its higher cooldown.
+The Normality Relocator cannot be equipped as it's not an
+accessory
+; its movement and fall speed bonuses apply when it's in the inventory.
+Due to the Normality Relocator applying Chaos State, it is not recommended to use it in the
+Abyss, unless the player is prepared to fight a
+Primordial Wyrm.

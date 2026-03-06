@@ -1,0 +1,46 @@
+== Snake Eyes ==
+
+[DESCRIPTION]
+The Snake Eyes is a craftable post- Moon Lord summon weapon . It summons a circular drone which primarily moves by teleporting in a random area that is close to its destination. When a target is nearby, it initially teleports close to the target, then fires a blue electric bolt after 0.5 seconds. The electric bolt initially pierces infinitely, then turns white and redirects towards the target after 0.25 seconds, teleporting the drone to the position of the bolt. The white bolt then chases after the target and explodes on hit, damaging all enemies in a 9.375-tile radius. The drone teleports again 0.75 seconds after redirecting, repeating its attack pattern. When no enemies are nearby, it slowly floats up and down in a random position near the player, teleporting to the player when over 25 tiles away.
+
+Its best modifier is Ruthless . The Mythical modifier provides the widest array of stat bonuses, but these primarily affect the initial summon rather than the resulting minion. Additionally, minions cannot deal critical hits . The only lasting advantage a Mythical Snake Eyes has over a Ruthless one is knockback .
+
+[STATISTICS]
+Type: Weapon
+Damage: 200 Summon
+Knockback: 3 (Very Weak)
+Mana cost: 12
+Use time: 14 Fast
+Tooltip: Summons a levitating drone which fires piercing, highly calibrated energy bolts If a bolt hits, the drone will teleport into its path and reflect the bolt Reflected bolts home in and explode on impact 'Equipped with high-end sensors, little can evade them. Even less are able to escape their ever watchful eyes. An excellent bridge between my experiments with the sight-based soul powered machines and my latest project.'
+Grants Buff: Snake Eyes
+Buff tooltip: Always watching...
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+The Snake Eyes cannot be crafted until the
+Encrypted Schematic
+from the
+Underworld Bio-center Lab
+is decrypted. If the requirement has not been met, two lines of tooltip are added at the bottom of the item:
+You don't have sufficient knowledge to create this yet
+The Underworld schematic must be deciphered first
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Mysterious Circuitry
+18
+Dubious Plating
+12
+Uelibloom Bar
+8
+Luminite Bar
+4
+Result
+Snake Eyes
+1

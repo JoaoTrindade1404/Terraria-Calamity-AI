@@ -1,0 +1,26 @@
+== Aurora Spirit ==
+
+[DESCRIPTION]
+The Aurora Spirit is a Hardmode enemy that spawns in the Snow biome . It charges around at high speeds and attempts to ram the player for high damage, and once it leaves a small area around the player, it turns around to charge back again.
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: Snow biome
+Damage: 40 / 80 / 108
+Max Life: 200 / 400 / 600
+Defense: 8
+KB Resist: 100%
+Inflicts debuff: Frostburn 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: It's either really hot or really cold. Either way it REALLY hurts
+Inflicts debuff: Chilled 100% chance
+Debuff duration: 1 second
+Debuff tooltip: Your movement speed has been reduced
+Immune to: 
+Banner: Aurora Spirit Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Aurora Spirit:
+"Thought to be no more than an old wives' tale, sightings of aurora spirits have become commonplace since the defeat of the wall of flesh. Upon closer inspection, it appears these "spirits" are rather wisp-like entities clad in a cryonic shell, a sure sign that these were created by Archmage Permafrost."

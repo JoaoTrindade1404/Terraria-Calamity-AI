@@ -1,0 +1,42 @@
+== Slime Puppet Staff ==
+
+[DESCRIPTION]
+The Slime Puppet Staff is a craftable Pre-Hardmode summon weapon . When used, it summons a floating slime ball that does not take up minion slots and follows slightly above the player. It attacks by charging at enemies within a 50-tile radius and then exploding upon impact, despawning immediately after. If the slime ball persists for 5 seconds without hitting any target, it will explode on its own. The slime ball inflicts the Slime debuff .
+
+Its best modifier is Mythical , due to its unique nature of not requiring minion slots to be used and being able to be summoned in large numbers with a low enough use time, resulting in high damage output.
+
+[STATISTICS]
+Type: Weapon
+Damage: 10 Summon
+Knockback: 3.6 (Weak)
+Mana cost: 10
+Use time: 29 Slow
+Velocity: 10
+Tooltip: Summons a slime ball that follows you The ball flies toward nearby enemies and explodes into slime on enemy hits Does not consume minion slots
+Inflicts Debuff: Slime 100% chance
+Debuff duration: 5 seconds (Slime Ball)
+Debuff tooltip: You are dripping goo
+Rarity: 
+Sell: 2
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Solidifier
+Ingredient(s)
+Amount
+Purified Gel
+18
+Blighted Gel
+18
+Result
+Slime Puppet Staff
+1
+
+[SECTION: Tips]
+As summon weapons are not affected by the
+Mana Sickness
+debuff caused by drinking mana potions, this weapon can be used in conjunction with the
+Mana Flower
+with no negative effect.

@@ -1,0 +1,40 @@
+== Devil Fish ==
+
+[DESCRIPTION]
+The Devil Fish is an enemy that spawns in the 3rd layer of the Abyss .
+
+It remains passive, swimming back and forth, until the player reaches under 1/4 of their max health, after which it will become aggressive and attempt to attack the player.
+
+Its mask also protects it from 5 hits, after which it will break and the Devil Fish will become permanently aggressive. When the mask is broken, it receives a speed boost.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Abyss
+Damage: 90 / 180 / 243
+Max Life: 800 / 1600 / 2400
+Defense: 999999 (masked) 25 (unmasked)
+KB Resist: 85% / 86.5% / 88%
+Inflicts debuff: Crush Depth 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Crushed by aquatic pressure
+Immune to: 
+Banner: Devil Fish Banner
+
+[SECTION: Notes]
+Unlike other fish in the Abyss, summons currently do not target or damage the Devil Fish even when it is hit with another weapon.
+The Devil Fish can spawn with one of two different masks, featuring different horn shapes.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Devil Fish:
+"So called for their demonic horns, devilfish absorb the fumes left behind by Azafure's pollution, using the flames to empower themselves. The Abyss' lower layers are largely unmarred by waste and toxins thanks to these enigmatic creatures."
+The Devil Fish's masked state is tied with the
+Flak Crab
+'s disguised state for having the highest defense of any enemy in the mod.
+The sound that plays when the Devil Fish's mask breaks is an edited version of the sound made by
+Zombies
+breaking
+Doors
+from the game
+Minecraft.

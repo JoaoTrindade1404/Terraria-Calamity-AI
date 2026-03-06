@@ -1,0 +1,39 @@
+== Violence ==
+
+[DESCRIPTION]
+Violence is a post- Moon Lord melee weapon that is dropped by Supreme Witch, Calamitas . When used, it throws out a rapidly spinning spear which follows the cursor and rapidly deals contact damage. The spear is followed by an orange-red trail as it travels.
+
+Its best modifier is Godly . It cannot get modifiers that affect size.
+
+[STATISTICS]
+Type: Weapon
+Damage: 485 Melee
+Knockback: 9 (Very Strong)
+Critical chance: 4%
+Use time: 25 Slow
+Velocity: 30 effective
+Tooltip: A demonic pitchfork, cursed to cause endless bloodshed ⚒ Use / Attack commands the trident to follow your cursor and shred enemies with devastating speed ⚷ Open / Activate throws the trident, violently tearing through enemies with immense power and inflicting Vulnerability Hex
+Inflicts Debuff: Vulnerability Hex 100% chance
+Debuff duration: 4 seconds (Thrown Trident)
+Debuff tooltip: Your mental fortitude is fading
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[DROP SOURCE]
+Supreme Witch, CalamitasSupreme Ultramage, Permafrost → 1 (25%)
+Treasure Coffer (Calamitas) → 1 (33.33%)
+
+[SECTION: Trivia]
+If a hit enemy is tagged as organic, the weapon will cause a burst of purely visual blood particles to erupt from them.
+"Organic" enemies are any enemy that meets the following requirements.
+Any enemies that do not use NPCHit2, NPCHit4, NPCHit5, NPCHit11, NPCHit30, NPCHit34, NPCHit36, NPCHit41, NPCHit42, NPCHit49, NPCHit52, NPCHit53, or NPCHit54 hit sounds.
+Any enemies that do not use custom hit sounds except
+Providence
+or
+Scorn Eaters.
+Rimehounds
+are also considered organic, even though they lack a specific exclusion, due to having a normal hit sound that gets overloaded by its custom hit sound.
+If a hit enemy is
+not
+tagged as organic, the weapon will instead create a burst of purely visual sparks.

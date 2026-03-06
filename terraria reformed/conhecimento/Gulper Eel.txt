@@ -1,0 +1,88 @@
+== Gulper Eel ==
+
+[DESCRIPTION]
+The Gulper Eel is an enemy that spawns in the 3rd and 4th layers of the Abyss . It is initially passive, only becoming aggressive if the player attacks it or draws too close to it. It is a long enemy with multiple segments and a large head, which can deal a lot of damage.
+
+[STATISTICS]
+Type: Burrowing Enemy – Aquatic
+Environment: Abyss
+Max Life: 48000 / 96000 / 108000
+KB Resist: 100%
+Immune to: 
+Banner: Gulper Eel Banner
+
+[SECTION: Segments]
+Gulper Eel Head
+Statistics
+Type
+Burrowing Enemy
+–
+Aquatic
+Damage
+135 /
+270
+/
+366
+Max Life
+48000 /
+96000
+/
+108000
+Defense
+10
+KB
+Resist
+100%
+Inflicts
+debuff
+Crush Depth
+100% chance
+Debuff duration
+5 seconds
+Debuff tooltip
+Crushed by aquatic pressure
+Gulper Eel Body
+Statistics
+Type
+Burrowing Enemy
+–
+Aquatic
+Damage
+0
+Max Life
+48000 /
+96000
+/
+108000
+Defense
+30
+KB
+Resist
+100%
+Gulper Eel Tail
+Statistics
+Type
+Burrowing Enemy
+–
+Aquatic
+Damage
+0
+Max Life
+48000 /
+96000
+/
+108000
+Defense
+50
+KB
+Resist
+100%
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Gulper Eel:
+"Though sluggish and bulky, these eels traverse the abyss with surprising ease. They blend into the darkness, with a mouth that can stretch abnormally wide used to slowly swallow prey whole. Their meals are left unaware of their predicament until it is far too late."
+Like their
+real life counterparts
+they both live in the extremely deep parts of the ocean, and both have large jaws, but unlike Gulper Eels in real-life, they are far larger and also way more aggressive.

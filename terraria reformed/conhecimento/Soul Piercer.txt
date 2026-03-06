@@ -1,0 +1,38 @@
+== Soul Piercer ==
+
+[DESCRIPTION]
+The Soul Piercer is a craftable post- Moon Lord wand . When used, it fires a long-range beam that functions similarly to the Shadowbeam Staff . Upon hitting the first enemy, it spawns 5 additional short-range beams from random directions which target the same enemy hit by the main beam. The main beam cannot pass through tiles while the secondary beams can. Both the main and secondary beams travel instantly, pierce infinitely, and inflict the God Slayer Inferno debuff .
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 310 Magic
+Knockback: 8 (Very Strong)
+Mana cost: 19
+Critical chance: 4%
+Use time: 25 Slow
+Velocity: 606 effective
+Tooltip: Casts a powerful ray that summons extra rays on its first hit
+Inflicts Debuff: God Slayer Inferno 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Your flesh is burning off
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Cosmilite Bar
+12
+Result
+Soul Piercer
+1
+
+[SECTION: Notes]
+When attacking enemies on the ground, the additional beams may spawn within the ground and instantly dissipate, reducing the weapon's effectiveness.
+Due to the large amounts of beams summoned on enemy hits, this weapon can cause large lag spikes.

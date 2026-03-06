@@ -1,0 +1,36 @@
+== Lab Hologram Projector ==
+
+[DESCRIPTION]
+The Lab Hologram Projector is a furniture item that can be found in the Arsenal Labs . When the player is within a 35-block radius around the projector, it will activate, revealing a ghostly replica of Draedon 's upper body. The hologram's finger is raised, indicating that interacting with it will provide informational dialogue.
+
+When interacted with [right-click], the following dialogues in cyan text will appear:
+
+[STATISTICS]
+Type: Furniture
+Placeable: 
+Dimensions: 6 wide × 7 high
+Use time: 15 Average
+Map color: #6383C7 ●
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Laboratory Plating
+20
+Mysterious Circuitry
+3
+Dubious Plating
+3
+Draedon Power Cell
+8
+Result
+Lab Hologram Projector
+1

@@ -1,0 +1,77 @@
+== Androomba ==
+
+[DESCRIPTION]
+The Androomba is a rare critter that spawns in Arsenal Labs . It passively rolls back and forth, turning around upon getting close to a block. If a player enters its line of sight, it will panic then start rolling quickly in one direction until hitting a block. Upon hitting a block, the Androomba explodes, leaving behind a flaming destructible scrap pile that deals 10 / 20 / 30 damage to the player on contact. The Androomba can also be caught with any type of Bug Net , as long as it has not exploded.
+
+Upon placing down the Androomba item, a deactivated Androomba Pal is spawned, facing away from the player. The Androomba Pal can be right clicked by the player with any solution usable by the Clentaminator or Terraformer to change its appearance and activate it. Once activated, it will start moving back and forth while converting blocks around it in a 5-tile wide, 5 tile tall square based on which solution was put into it.
+
+[STATISTICS]
+Type: Tool
+Use time: 25 Slow
+Tooltip: Press Right Click on the roomba with a solution to insert it While a solution is inserted, the roomba will start spreading its contents
+Rarity: 
+Sell: 10
+Research: 5 required
+
+[SECTION: Androomba Pal Types]
+Type
+Solution
+Notes
+Deactivated
+n/a
+Does not move. Always faces away from the nearest player.
+Purity
+Green Solution
+Spreads
+The Purity.
+Corrupted
+Purple Solution
+Spreads
+The Corruption.
+Crimson
+Red Solution
+Spreads
+The Crimson.
+Hallowed
+Blue Solution
+Spreads
+The Hallow.
+Astral
+Astral Solution
+Spreads the
+Astral Infection.
+Mushroom
+Dark Blue Solution
+Spreads the
+Glowing Mushroom biome.
+Forest
+Brown Solution
+Spreads the
+Forest.
+Desert
+Yellow Solution
+Spreads the
+Desert.
+Snow
+White Solution
+Spreads the
+Snow biome.
+
+[SECTION: Notes]
+The Androomba Pal is not damageable by any means and can only be despawned by recatching it.
+The Androomba Pal will not despawn upon leaving a world, however, it will lose its solution type and deactivate.
+Only vanilla and Calamity solutions are supported by the Androomba Pal's tile conversion.
+
+[SECTION: Trivia]
+The Androomba is based on a scrapped boss for Calamity known as Andromeda, who has had several images made of her compressed down into a simple cleaning
+roomba.
+The critter's name is a portmanteau of the name "Andromeda", and the word, "roomba".
+The including of Andromeda is a reference to the
+Andromeda Galaxy.
+The Androomba Pal can be listed as an NPC throwing a party, despite not being a town NPC.
+Bestiary
+entries
+Androomba:
+"One of the most mundane of Draedon's creations, the directive of Androombas is simply to tidy up his labs and domiciles. He and his scientists could not afford to waste time on menial labor when there was endless research to be done."
+Androomba Pal:
+"Reverse-engineered Androombas that have been retrofitted to spread the Steampunker's solutions rather than clean dust and debris off of floors. They can be used to purify the world– or ruin it further, if one so desires."

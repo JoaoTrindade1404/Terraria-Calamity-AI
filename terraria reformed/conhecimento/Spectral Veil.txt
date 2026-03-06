@@ -1,0 +1,25 @@
+== Spectral Veil ==
+
+[DESCRIPTION]
+The Spectral Veil is an Expert Mode -exclusive post- Moon Lord rogue accessory that is obtained from the Treasure Bag dropped by Signus, Envoy of the Devourer . While equipped, it makes stealth generate 15% faster.
+
+Pressing the Spectral Veil Teleport key teleports the player to the position of the cursor at the cost of 25% of the player's stealth and inflict them with the Chaos State debuff for 15 seconds. The teleport has a maximum range of 845 pixels, which is a bit more than 50 tiles, and will only trigger if there is enough clear space for the player. After a successful teleport, the player gains 80 immunity frames . If the player gets hit during this invulnerability period, their stealth regenerates to full. Teleports are disabled while inflicted by the Chaos State debuff.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Pressing Spectral Veil Teleport consumes 25% of your maximum stealth to teleport, rendering you invulnerable If you dodge something while invulnerable, you instantly gain full stealth Teleportation is disabled while Chaos State is active Stealth generates 15% faster 'The inside of the cloak is full of teeth...'
+Inflicts Debuff: Chaos State 100% chance
+Debuff duration: 15 seconds (During boss) 6 seconds (Outside of boss)
+Debuff tooltip: Rod of Discord teleports are disabled
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[DROP SOURCE]
+Treasure Bag (Signus, Envoy of the Devourer) → 1 (100%)
+
+[SECTION: Notes]
+The stealth regeneration effect can only occur one time per teleport.
+
+[SECTION: Trivia]
+The Spectral Veil was implemented based on a community suggestion made by Hyperin on the mod's Discord server, where it was called "Signus' Cloak".

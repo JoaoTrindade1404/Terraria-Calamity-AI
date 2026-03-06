@@ -1,0 +1,34 @@
+== Cinder Arrow ==
+
+[DESCRIPTION]
+Cinder Arrows are craftable Hardmode arrows . They create a small explosion on hit, dealing 40% damage to all nearby enemies. They also additionally burst into three gravity-affected flaming pieces of shrapnel which do not pierce, deal 6% damage, and inflict Brimstone Flames .
+
+[STATISTICS]
+Type: Ammunition
+Damage: 12 Ranged
+Knockback: 1.5 (Extremely Weak)
+Velocity: 13
+Velocity Multiplier: 2x
+Tooltip: Explosive arrows that burst into weak flaming Brimstone Shards
+Inflicts Debuff: Brimstone Flames 100% chance
+Debuff duration: 1.5 seconds (Arrow) 3 seconds (Shrapnel)
+Debuff tooltip: Incinerating both body and mind
+Rarity: 
+Sell: 12
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Hellfire Arrow
+250
+Unholy Core
+1
+Result
+Cinder Arrow
+250

@@ -1,0 +1,14 @@
+== Speedrun Timer ==
+
+[DESCRIPTION]
+The Speedrun Timer is a timer that tracks how long the player has been playing on the current world. It can be toggled in the Configuration options menu.
+
+When enabled, the timer is located at the top center of the player's screen by default, which can be moved through configuration options. The timer displays time in a hh:mm:ss:ff format, specifying to the hour, minute, second, and hundredths of a second. If the timer exceeds a day, an additional digit shows up for the amount of days elapsed, changing the time format to d:hh:mm:ss:ff . The timer begins as soon as the player loads into any world for the first time.
+
+The time is tracked per player, and will persist if the player travels to different worlds. The timer does not run while the player is not in any world.
+
+[SECTION: Splits]
+A
+split
+is a term used in general speedrunning to define a section of a run. On the speedrun timer, the first kill of each boss automatically saves a split. When a boss has been defeated, an additional timer displays beneath the main timer which shows the map icon of the previously defeated boss and the exact time the boss is defeated based on the main timer. If multiple bosses have been defeated, only the latest split will be shown.
+The following is a list of bosses and their icons on the split timer:

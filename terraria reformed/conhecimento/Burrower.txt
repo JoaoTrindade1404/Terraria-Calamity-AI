@@ -1,0 +1,58 @@
+== Burrower ==
+
+[DESCRIPTION]
+The Burrower is a rare Pre-Hardmode enemy that spawns in the Cavern layer. It has the ability to highlight ore veins when around the player.
+
+[STATISTICS]
+Type: Burrowing Enemy
+Environment: Cavern
+Max Life: 500
+KB Resist: 100%
+
+[SECTION: Segments]
+Burrower Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+500
+Defense
+0
+Burrower Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+500
+Defense
+0
+Burrower Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+0
+Max Life
+500
+Defense
+0
+
+[SECTION: Behavior]
+It will remain in a small area, highlighting ores it runs into for a moment, then continuing to move through all blocks. As with other creatures with Worm AI, it is unaffected by all liquids and blocks. Upon taking any amount of damage, whether from summons or the player, it will immediately flee at incredible speed. However, when affected with an
+electrical debuff, it will freeze in place and can be killed. Despite being identified as an enemy by the
+Radar
+or its upgrades, it does not deal contact damage or fire projectiles.
+
+[SECTION: Tips]
+Tesla's Amulet
+is an easy and consistent way to kill Burrowers in the earlygame.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Burrower:
+"Despite being relatively primitive compared to Draedon's current technology, Burrowers continue to see use to this day. Though their primary directive is mining and delivering minerals, they also once cleared room for the numerous underground laboratories."

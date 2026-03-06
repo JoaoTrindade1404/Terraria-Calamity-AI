@@ -1,0 +1,166 @@
+== Ceaseless Void ==
+
+[DESCRIPTION]
+"A contained, previously inert portal sealed in the Dungeon."
+
+The Ceaseless Void is a post- Moon Lord boss . Defeating it provides the player with Dark Plasma , a crafting material used to craft the Cosmic Worm .
+
+[STATISTICS]
+Type: Boss
+Environment: Dungeon
+Damage: 180 / 360 / 540 (Contact) 120 / 240 / 360 (Dark Energy Ball) 120 / 240 / 360 (Laser Portal)
+Max Life: 50,000 / 80,000 / 124,800 / 102,000 / 159,120
+Defense: 0
+DR: 50%
+KB Resist: 100%
+Inflicts debuff: Distorted 100% chance
+Debuff duration: 1 second (Contact)
+Debuff tooltip: Gravity around you is distorted
+Immune to: All debuffs except:
+
+[SECTION: Spawn]
+The Ceaseless Void does not spawn on its own and requires the player to summon it by using the
+Mark of Providence
+in the
+Dungeon.
+
+[SECTION: Behavior]
+Upon being summoned, the Ceaseless Void is completely invincible to damage. It will position itself near the player, and 11 Dark Energies are spawned in a 3-armed star formation centered on the boss. The Dark Energies will oscillate back and forth relative to the Ceaseless Void while also rotating around it in a clockwise manner. The Ceaseless Void does not normally move unless the player goes too far from it, upon which it will quickly reposition close to them.
+When the total health of Dark Energies is at 50%, all Dark Energies despawn as the Ceaseless Void becomes vulnerable, positions itself near the player, and begins sucking in both nearby players and a 4-armed spiral of invincible
+Dark Energy Balls
+that converge on it, with the spiral growing in speed and density as the attack goes on. At the start of the attack, it will also summon two
+Laser Portals
+that orbit around the player, firing two sets of slow
+Laser Beams
+towards them. If the player attempts to flee from it, the Ceaseless Void will stop the attack and quickly move near the player before resuming.
+The Ceaseless Void will go invulnerable and repeat the above 2 phases at specific health intervals, summoning increasing amounts of Dark Energies in more complex formations each time while increasing the amount of damage that must be dealt to them to progress.
+At 70% health, summons 14 Dark Energies in a 4-armed star shape, with the phase ending once their total health is at 35%.
+At 40% health, summons 17 Dark Energies in a 5-armed star shape, with the phase ending once their total health is at 25%.
+At 10% health, summons 20 Dark Energies in a 6-armed star shape, with the phase ending once their total health is at 20%.
+When the last group of Dark Energies has been defeated and the Ceaseless Void uses its vacuum attack, it will be invulnerable as its health slowly depletes, forcing players to survive for 15 seconds as its suction force gradually increases in power. After 15 seconds, the boss will implode, leaving its loot behind and despawning all of its projectiles.
+The Ceaseless Void will despawn while the player is both outside of the Dungeon and on the
+Surface. It will not despawn during the
+Boss Rush.
+In
+Expert Mode
+Dark Energies follow a curving path, making them harder to avoid.
+Each formation of Dark Energy now has 4/5/6/7 arms and 14/17/20/23 Dark Energies.
+Suction force from the vacuum attack is stronger.
+When at 70% health, the vacuum attack periodically sucks in 2 extra Dark Energy Orbs from opposite sides once the Dark Energy spiral is fully formed.
+In
+Revengeance Mode
+Dark Energies move faster.
+Suction force from the vacuum attack is even stronger.
+Each formation of Dark Energy now has 5/6/7/8 arms and 17/20/23/26 Dark Energies.
+3 Laser Portals are summoned instead of 2.
+In
+Death Mode
+Each formation of Dark Energy now has 6/7/8/9 arms and 20/23/26/29 Dark Energies.
+Has higher acceleration based on tile enrage.
+On the
+For the worthy
+seed
+Periodically moves to new positions around the player on a timer while Dark Energies are alive.
+Is 15% faster.
+Dark Energies are 50% smaller.
+Spawns twice the amount of Dark Energies.
+
+[SECTION: Summons]
+Dark Energy
+Statistics
+Type
+Flying Enemy
+Environment
+Dungeon
+Damage
+120 /
+240
+/
+360
+Max Life
+6000 /
+12,000
+/
+13,500
+Defense
+50
+KB
+Resist
+100%
+Immune to
+All
+debuffs
+except:
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+
+[SECTION: Resistances]
+Dark Energies take reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+Dark Energies also take:
+60% damage from
+Stellar Torus Staff
+and
+Pristine Fury
+'s right-click's lingering flames.
+50% damage from
+true melee
+hits.
+
+[SECTION: Notes]
+Dark Energies are harmless but invincible for 2 seconds after spawning.
+If the player uses a powerful weapon to damage the boss below the 10% health threshold, it is possible to reduce the duration of the final survival phase, or even skip it entirely.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating the Ceaseless Void, including
+weapon
+and
+arena
+recommendations, see
+Guide:Ceaseless Void strategies.
+Make use of
+Gravity Normalizer Potions, as they give immunity to the
+Distorted
+debuff. This makes dodging and staying alive considerably easier and makes taking a hit less annoying.
+Bring high damage weapons especially if they have area of effect capabilities, as they can easily clear out the Dark Energies.
+Keep moving in a spiral pattern when the Ceaseless Void is vulnerable or using its last attack, as the converging Dark Energy spiral increases in intensity the longer the attack is ongoing.
+While the Ceaseless Void can be fought before any other post-Moon Lord boss, it is not recommended to fight until Providence is defeated, as the many projectiles and Dark Energies make this fight very challenging.
+
+[SECTION: Trivia]
+The Ceaseless Void's
+theme
+is a segment from
+Servants of the Scourge, which was composed by the artist
+DM DOKURO.
+This theme contains a motif from
+The Devourer of Gods
+' theme.
+The Ceaseless Void, along with the
+Storm Weaver
+and
+Signus, can be summoned right after the Moon Lord is defeated, as their summoning item only requires Solar Fragments, Luminite Bars, and
+Unholy Essences.
+Prior to the 1.5.0.001 update, The Ceaseless Void originally had the lowest health out of all bosses, but this weakness was nullified with having the highest
+DR.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The ancient spatial rift slips away to places unknown."
+Bestiary
+entries
+Ceaseless Void:
+"-"
+Dark Energy:
+"-"

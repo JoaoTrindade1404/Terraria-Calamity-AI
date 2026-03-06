@@ -1,0 +1,32 @@
+== Wulfrum Hovercraft ==
+
+[DESCRIPTION]
+The Wulfrum Hovercraft is a Pre-Hardmode enemy that spawns on the surface during the day . It is initially stationary when it first spawns, moving to attack only when the player is considerably close and has direct line of sight. It attacks by hovering above the ground and diving downward before charging the player. It will stop attacking if the line of sight is broken. If enough time has passed without the hovercraft detecting a player, it will fly straight up, passing through tiles, and despawn.
+
+It can be supercharged by the Wulfrum Amplifier enemy, causing its lights to turn from green to blue and making it fly and charge faster.
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: Surface – Day
+Damage: 0 (Contact) 15 / 30 / 42 (Swoop)
+Max Life: 25 / 50 / 75
+Defense: 4
+KB Resist: 90%
+Immune to: 
+Banner: Wulfrum Hovercraft Banner
+
+[SECTION: Notes]
+Hitting the Hovercraft with a melee strike will stun it for some time, paralyzing it but also removing its knockback resistance. The stun duration gets refreshed on every hit.
+In the
+Get fixed boi
+seed, it constantly charges towards the player if they are too far away.
+In Legendary Mode, it will spawn several sparks when hit.
+In the Get fixed boi and
+Don't dig up
+seeds, it will no longer fly away if it loses sight.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Wulfrum Hovercraft:
+"Though they may seem advanced, even a novice engineer can create hovercrafts such as these. They can't pack much firepower, and their armor may be thin, but these Wulfrum creations' true strength lies in being versatile and easy to repurpose into other projects."

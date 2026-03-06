@@ -1,0 +1,20 @@
+== Frosty Bat Bottle ==
+
+[DESCRIPTION]
+The Frosty Bat Bottle is a light pet summoning item that is dropped by Ice Bats . When used, it summons a Frosty Bat pet that follows the player around and flies towards the cursor as the player dashes, providing a small amount of light in its path.
+
+[STATISTICS]
+Type: Light pet
+Use time: 20 Average
+Tooltip: Summons an icy bat to light your way that flies towards your cursor when you dash 'All the world's bats are prime to squeak!'
+Grants Buff: Frosty Bat Friend
+Buff tooltip: A frosty bat flits about
+Rarity: 
+Sell: 3
+Research: 1 required
+
+[DROP SOURCE]
+Ice Bat → 1 (1/7 (14.29%))
+
+[SECTION: See also]
+Toasty Bat Bottle

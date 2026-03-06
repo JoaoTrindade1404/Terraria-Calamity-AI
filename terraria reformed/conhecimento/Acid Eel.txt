@@ -1,0 +1,32 @@
+== Acid Eel ==
+
+[DESCRIPTION]
+The Acid Eel is a Pre-Hardmode enemy that spawns during the Acid Rain event . It swims around in the water in a wave-like motion and does not directly attack the player in any way. If it makes contacts with a nearby tile, it will slowly turn around and swim in a different direction. When outside of water, it will become motionless. The segments of the Acid Eel glow but do not emit light.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Acid Rain
+Damage: 20 / 40 / 54 (Tier 1) 50 / 100 / 135 (Tier 2) 100 / 200 / 270 (Tier 3)
+Max Life: 45 / 90 / 102 (Tier 1) 180 / 360 / 405 (Tier 2) 2000 / 4000 / 4500 (Tier 3)
+Defense: 4 (Tiers 1 and 2) 20 (Tier 3)
+KB Resist: 10% (Tiers 1 and 2) 30% (Tier 3)
+Inflicts debuff: Irradiated 100% chance
+Debuff duration: 2 seconds (Contact)
+Debuff tooltip: Your skin is burning off
+Immune to: 
+Banner: Acid Eel Banner
+
+[SECTION: Tips]
+Using
+block
+-placing
+tools
+such as the
+Ice Rod
+can easily restrict the enemy's movement, allowing it to be killed more efficiently.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Acid Eel:
+"Though they are predators themselves, acid eels lay near the bottom of the Sulphur Sea's food chain. Their diet largely consists of mollusks, thanks to their ability to squirm into tight crevices. This paired with their speed and camouflage assist them in avoiding becoming meals for others."

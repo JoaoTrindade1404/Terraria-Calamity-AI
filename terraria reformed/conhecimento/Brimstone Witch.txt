@@ -1,0 +1,191 @@
+== Brimstone Witch ==
+
+[DESCRIPTION]
+The Brimstone Witch is a post- Moon Lord NPC vendor that will spawn once the following conditions have been met:
+
+When threatened by enemies , she will defend herself with Brimstone Hellblasts.
+
+[STATISTICS]
+Type: NPC
+Environment: Valid house
+Max Life: 960,000
+Defense: 120
+KB Resist: 20%
+
+[SECTION: Enchant]
+For a full explanation on this mechanic, see
+Enchantment.
+For an expensive price, the Brimstone Witch is capable of
+enchanting
+the player's items, granting them new power with some drawback. She is also capable of "exhuming" certain items, transforming them into entirely new items.
+
+[SECTION: Living preferences]
+Happiness Level
+Biome
+Neighbor
+Love
+n/a
+n/a
+Like
+Forest
+Clothier
+Dislike
+Brimstone Crag
+Party Girl
+Hate
+n/a
+n/a
+
+[SECTION: Names]
+The Brimstone Witch will always be named Calamitas.
+
+[SECTION: Quotes]
+Interaction Quotes
+While homeless:
+"I'm considering moving back to that old cave of mine."
+"I certainly can't return to the Tyrant's old dwellings now, have you got any places to stay?"
+Anytime:
+"I can't pay rent, but if you've got any dead relative you want me to try and... what? You don't?"
+"One of these days, I was thinking of starting a garden with the flowers from the old capitol of hell. I love the smell of brimstone in the morning."
+"I think I've settled comfortably, thank you very much."
+"Many seasons have gone by since I first met with the Tyrant, and only now did I break free. I wish I'd been stronger..."
+"If you've got any curses you want dispelled... well I'm not your person."
+Only at
+night
+:
+"These undead are horrific, I can't stand to look at them. How could anyone be satisfied with such amateur work?"
+"I don't think it's a stretch to say that astrology is utter nonsense... but it was a hobby of mine once."
+During a
+Blood Moon
+:
+"Such an unnatural shade of red. Nothing like my brimstone flames."
+"I can't work with nights like these. The stars seem to have shrunk away in fear."
+During a
+party
+:
+"If another person asks me if I can dance or not, I will light their hat on fire."
+When
+Sea King
+is present:
+"I cannot understand the Sea King. He does not seem to want me dead. That amount of compassion I just can't understand."
+When selecting the Donors button:
+"Hey [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor], [Donor] and [Donor]. You guys are good people."
+Happiness Quotes
+When homeless:
+"Anywhere would be better than a cave with no lighting."
+When far from home:
+"After being used to having people around for a bit, I miss it again."
+When in a sparse area:
+"The quieter, the better. This is good."
+When overcrowded:
+"I really don't like how familiar some of these people are getting with me."
+"I'm getting a headache from the pressure of having so many people around."
+When in the Forest:
+"I've never had the chance to live somewhere like this before. The trees and the songbirds... I quite like it."
+When in the Brimstone Crag:
+"Is this a sick joke? I can't bear to be here any longer, I've already tried to atone for my sins."
+When in an Evil Biome or the Dungeon:
+"The spirits are unrestful here. It's really not a good feeling."
+When near the Clothier:
+"<Name of Clothier> the Clothier is someone who's had a terrible experience being cursed. He's put up with it quite well all that time, it's quite impressive honestly."
+When near the Princess:
+"What a strangely pleasant kid, <Name of Princess> the Princess is to be around."
+When near the Party Girl:
+"Such a racket! All <Name of Party Girl> the Party Girl does is make noise, day in and day out! I can't stand her!"
+When Happiness is neutral:
+"I can't complain really."
+
+[SECTION: Notes]
+All dialogue has a 1/4444 chance to be replaced with "Mrrp is cringe."
+In the
+get fixed boi
+seed, her hellblasts inflict the
+Vulnerability Hex
+debuff.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Brimstone Witch:
+"Recruited to Yharim's forces late into the war, her magic overflows with such power that she is largely incapable of casting normal spells. Yet despite her great power, Calamitas prefers not to use it, as it takes a heavy toll on her psyche."
+In the mod's source files, the Brimstone Witch is referred to as 'WITCH'.
+Her HP is the same amount as her boss form in Normal Mode.
+When clicking
+Donors
+button, the Brimstone Witch says the names of several people who have donated a certain amount to the Calamity Mod on Patreon, randomly selected. The list of all possible names are as follows:
+Aerosyn, always-tired, Amandalias, andrew rodriguez, Ant Slime, ArcTwik, Arcxus, Arialen, Ariallis, awesomechapro, Axy Usagi, Azariah, azazel, Bepzi25, BlueRay_256, Boomdiada, Borb9834, botbot94, Brio_Scarlet, Brodiero-Solar, Bruggs, c0d3_404, Careless_imp, Catkey, Charge Maniac, Chin, Chloe, Chow Chow, Cosmore, CrazyGamer69, Creeper Hunter 2K0, Darthlego, Diamond Nife, djsnj20, DogVTF, Dragev, Easy Perrin, Entrian, Equinoxux, EternalGrayson, FishBread, Grant Curtiss, Halleyvetica, Hamsting, helptree, Herr Feuer, Iptktp9, Jalapeno9, Jankle, JFL, Johnny, Juneark, J.U.N.E.S, Justin, Kaitlyn Kerbulon, KapryÅny, Kat Manklow, Kelt, Kiddorox, Kiwi_lol, Levi Sharpe, Liam Rafle, Lightedflare, Lolmoeven, Luke Wakumoto, Lumenos, Magic Love, Magicoal, MalachiteWisp, MarioMan84, mARvOEoUS, MaxingOut, Medi, Mint_loll, Misterbottle8, niceguysrage, nill bye, Nova Solarius, NyxxyNightstar, OakhamSam, PantySlack, Patch357, Phil Broome, Pomelo, Pseulamitas, Red, Red X, Renavo, Roadie Roadster, Robert Yaron, roryoftheabyss, Rowan Shane, Sable, Salted Warlock, Sharktank6, shredalert, SirChaos189, SomeRandomPerson,
+Taylor Olligoci, Tethox, thalass, thanat.oshi, The Deer Who Sold The World, The Roborex, Thessyll, Trinity Series, Tsukara, Tweee, twist, Umbara, Unreal Parrot, V00194, Vanillin, Voltron284, WatWouldJesusDo, weisslerren, Xtra Trinity 3678, Yaggitarius, YashimaYamanata, Zachtoplasm, Zackstar02, ZoeyPlague, 116taj, 26-4-1,
+2Larry2, 3en, 3x1t_5tyl3, adain, Adamko, Aden C.N., Aero, Aero (Aero#4599), Æthereal, Afzofa, Aidan, Aidan Spears, Akkolite, Albino gonkvader, Alec, Aleksanders,
+Aleksh, Alex, Alexander, Alexis, Alex N, Alfragiste, Allegro, allosar, Ally2Cute, Altzeus, anglerraptor, Anish, A_Normal_Person, Anton, Antonie, anything5000, Apotheosis, apotofkoolaid, Arcadia,
+Arche, Archie, Ari, Ariscottle,
+Arkhine, Arthur,
+Arti, asdf935, Ash, Ashamper, Asheel, Ashton, Audrey Lynn Beemus, Avery, Azura, Azure, Azzilan,
+BakaQing, Ballin, Barbara, Barrett Turner, Ben,
+Bendy,
+Beta165, bikmin, Bill, Billy, Blackbluue, Bladesaber, Blobby6799,
+BobIsNotMyRealName, Bossy Punch,
+Braden, BreachNClear747,
+Bread, Brendan, Brian, Briny_Coffee,
+Broken Faucet, Bruh.PNG, Brutus, Brutzli,
+BumbleDoge, Buppercups - Roblox, Bwlstorm, CaineSenpai, Calcium Comrade, callisto, Cameron, Carboniferous, Carduelis, CasualNoLifer, Cerberus, Chaos, ChaosChaos, ChAoS DiScOrD,
+Chaotic Reks, Chaozhi, Charles, Check pins, Cheddar,
+Chigbungus,
+Chip, ChrigTopher, Christopher, Cinder, Circuit-Jay, cocodezi_, Cody, Cole, Colin, Colin V,
+Commander Frostbite, Conner,
+Coolguystorm YT, Corn M. Cobb, cosmickalamity, Cosmic StarIight,
+CrabBar, Creamy, CrimsonCrips, Crippling-Ambition, Cristian(Mihaii),
+Crysthamyr, Culex, Curtis, cytokat,
+Daawnz, Dakota, Dakota C,
+DanYami, DaPyRo, darkhawke, Darkus, Darkweb, Darren, Dasdruid, dawnboi, dawn thunder, Dayne, ddoogg88 tdog,
+Deallly, Dee, DeLordeyeee, DemoN K!ng, dennis, Depressed Dad Gaming, Derdjin, DESPACITO, Destiny Stallcup, Destructoid,
+DevAesthetic,
+DevilSunrise, Devin, Devon, Devonte, dexxer65, Dionysos, discokittie, DjackV, DOGMA, Domrinth, Done, Doodled_lynx, Doug,
+Doveda, drake093104, Drakkece, drenmus!, Drip Veezy, Driser, Dr. Pawsworth, Duck Satan, Dull, dummyAzure, Dylan, Eddie Spaghetti, EdelVollMilch, edm vibes, Ein, Eisaya, Ekun, Elementari,
+Elfinlocks, Elijah, Empress Vega, Eragon3942, Eric, Eternal Silence, Ethan, ethan, everquartz, F00d Demon, Face, FaeLoPondering, False, Fartein,
+Faye, Feels Fishy, Ferret4T, Finnrua, fire, Fish Repairs, Fizzlpoprock, Florian, Forge, Freakish,
+Frederik, Fweepachino, Gameology, GameRDheAsianSandwich, Gamma Freya, garfu, GentSkeleton, Georgios,
+Gibb50, GIGA MAN, Gilded Gryphon, Glaid, gluten tag, Goblin, goo, Goober, Goomfrontlut, GP, GreenBerry, GreenTea, GregTheSpinarak, Gretchen, Griffin, Grylken, GTW High Cube,
+Guwahavel, Habb, haefer.goat.oats, Hana, Handburger,
+Hannes,
+Hans Volter, happy thoughts, Hargestar, Hayden,
+Helixas, HellGoat2, High Charity, Him, Himakaze, Hokojin, Homunculus Derelictus, hoosfire, hubert thieblot, Hunter, Iconic Parker Gaming, Iguy, Indeciiissive, IsaacInsomnia, Izuna, Jace Ufret,
+Jack, JackShizz, Jackson, Jakob, James, Jarod,
+Javyz, Jaydon, Jaykob, jc., Jeff,
+Jenonen, JensB__, Jersey, jes, Jessire,
+Jetpat3, Jheybyrd, jjth0m3, Joe, Joep, Jordan, Jose, Joshua, julius, just akkolite, Just a random guy, JustLonelyPi, Kaden, Kaimonick, Kaledoulas, KAT-G307, Katherine, Kazurgundu, KeL, Kevin, kgh8090, Kinzoku, Kipluck, Kiyotu, KJ, Konorango, Korb Orb,
+Krankwagon, KugelBlitz, KurlozClown, Lacuna, Lady Shira, Lagohz, Lance, Landon, Larry That Barry, Lauren, Leonidas, Levi,
+Lilith, Lime-Wars l 1,
+Littlepiggy, Lodude,
+LompL, Lord_Lucerne, Loser, Lucas, LucasHM, LucasTwocas,
+Lucazii, Luis, Luke, LumiEvi, LvL-94, M001NG, Madd Cat, MajinBagel,
+Malik, Marco, Marissa443, Mark, Marko, Mars, martyrdomination, Maskedmilo, Mathuantie, Matias, Matthew, Max Kim, Mayhem, MeanieG, Melvin, Mendzey, Meow, Merubel, Met Vox, Mikabul, Min, MingWhy, Minty Candy,
+MishiroUsui, Misinput, MissMudflaps,
+Mister Winchester, MittoMan, MiyoshiEira,
+Mobian, Mohammad, Moist Lad, Monic, Monti, Moonicento, MovingTarget_086, Mr. Bones, MrCreamen, Mr.Matter, MrNobody, n0tacat, Naglfar, Nanaki, Natalie, Nathan, Navigator, Ne'er Dowell, NEBULA,
+NebulaMagePlays,
+Nemesis 041, Neoplasmatic, NepNep, Nexus, Nicholas, Nick H, Nightinglade, Nightskyflyer, Nitronium Productions, Noah, NoOneElse, Nothin Purrsonal, Nuclear Chaos, Nuclei, Number1piratepan, NuT NiTe, NyanLegacy215, Nyapano, Nycro, Oblivionisbruh, Obsoleek, Oceanman232, OctolingGrimm, oli saer,
+Olkothan, OnTheAirPogs, oracle, OriginForme487, OrrangProto, Orudeon, Pacnysam, Paltham, Patrera, Patrick, Pedro, Perditio Astrum,
+Picasso's Bean, Pigeon, Plant Waifu, Pneuma, pomp neigh, Ponynator, Poopifier Poopifly, Popsickle Yoshi, porglesupreme, Potato - Stego, Potion Man,
+Preston,
+Primpy,
+Prism, Professor Pissington, ProfessorWinston, Proffesor prostate,
+profoundmango69, PsychoGrizzly, Pusheen_, pyobbo, Pyromaniac146, Qelrin, Qwertz, Rando Calrissian,
+Random Weeb, rawpie2, Real mystlc, Reanamet, Reece, Reiter splash, RetroRed, Rinja, Riku, RKMoon, Robert, RockRecker39, Rolandark, Rooki, Rossadon, Rottingwood, Roxas, Ruben, RuskieThe3rd, Ruthoranium, Ryaegos,
+Ryan,
+Ryan Baker-Ortiz, Sabrina, Sadouken, Sailor Jolt, SakuraWinterz, Saladify, Samuel, Sanctuary, Sandblast,
+Sarcosuchus, Schlarfblrfsch, schmoovi, SCONICBOOM, Scribbles, Scrumlet, Seanツ, Sevenfold, Shadoku, SharZz, Shaun, sherk, Shifter, Shiny, Shiro,
+Shirosity,
+ShotgunAngel, Shpee, Sigil, sk, _Skeggy_, SkeletonHunter96, Skeli_G, Slim, Smart2004, Smug, Snowy, Soko, Solaire, SoloMael, SolsticeUnlimitd, SomeRando, SoyScoutSmasher, Spider region, Spirit Shield, Splotchycrib, SpookyNinja, Squishy, srxe, Starmitzy, StarryFox, Steven, Stormone, Streakist, Suicide Dreams, Superbeepig, sweatingdishes, Taelishe,
+Tails the Fox 92,
+Taitou1, Takeru, Talmadge, Taylor, Team, TemperedAether, T E R M I N A T O R, Terrarian Dragon, Tervastator, Tezguin, That Katsafaros, thebettercat,
+TheBlackHand,
+The Buildmonger, The Davester, The Evolution,
+The Goliath, TheGreatSako, theHoopty, The Illustrious Sqouinchuousor, The Infinity, The Pyro, TheSilverGhost, The Wither, The Wolf Commando, Thomas,
+ThomasThePencil, Thys, Timon, TitaniumLlama, Tomat (Stevie), Tombarry Expresserino, topnormal, Toxin, TwanTheGOAT, Tyler,
+Uberransy, Ulmod, Ultra Succ, Umberto, Underlost, Valkyrie, vcf55,
+Veine, velneu, Vertigo, VeryMasterNinja, Vetus, Victor, Vimek Xol, Vmar98,
+Vorbis, Vroomy Has -3,000 IQ, Vyster,
+Warlok, Whale, Whitegiraffe, Will, William, william, WillyDilly, WinterTire, Wodernet, Wolfmaw, WrathOfOlympus, Xaphlactus, xAqult, XDkilljoy65XX, xd Ow0, xElectrix_, Xsiana, Xtra, XusTingo9, Xzier_Tengal,
+Yatagarasu, yayoi, Yhashtur, yiumik,
+YuH, YumeiSenshi, Yumi,
+Zacky, Zekai, Zerafir, Zerimore, Zombieh, zombieseatflesh7, zombie wolf, Zombified _G, ZyferDex_, 병현 송

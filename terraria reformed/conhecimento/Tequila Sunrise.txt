@@ -1,0 +1,38 @@
+== Tequila Sunrise ==
+
+[DESCRIPTION]
+Tequila Sunrise is a craftable Hardmode alcohol . Upon consumption, it inflicts the Tequila Sunrise debuff , which greatly accelerates natural life regeneration after a debuff expires, but increases the damage per second of debuffs inflicted onto the player by 50%.
+
+While the effects of the Tequila Sunrise debuff are mostly beneficial, it is still considered a debuff, and therefore cannot be removed by right-clicking the icon.
+
+[STATISTICS]
+Type: Potion – Alcohol
+Use time: 17 Average
+Tooltip: Greatly increases natural life regeneration after suffering a damaging debuff 50% increased damage from damaging debuffs Drinking more than 3 different alcohols might not end well with your liver
+Inflicts Debuff: Tequila Sunrise
+Debuff duration: 6 minutes
+Debuff tooltip: Increased life regeneration, increased damage taken from debuffs
+Rarity: 
+Sell: 2
+Research: 20 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Keg
+Ingredient(s)
+Amount
+Bottle
+10
+Light Shard
+1
+Starblight Soot
+10
+Result
+Tequila Sunrise
+10
+
+[SECTION: Notes]
+For each buff expired, the player's
+lifeRegenTime
+variable is increased by 1800, or 30 seconds worth of natural life regeneration build-up time. This effect is able to stack, which means the player's natural life regeneration is able to be immediately capped out after 2 debuffs expire.

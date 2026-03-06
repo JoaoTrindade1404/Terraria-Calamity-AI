@@ -1,0 +1,43 @@
+== Verium Bolt ==
+
+[DESCRIPTION]
+Verium Bolts are craftable Hardmode arrows . When hitting enemies, it marks them, causing the enemy to emit star particles for 1.5 seconds before exploding, dealing additional flat damage. The explosion damage can be increased if additional Verium Bolts hit the target within the 1.5 second window. Only one mark can be active on any enemy at a time.
+
+[STATISTICS]
+Type: Ammunition
+Damage: 11 Ranged
+Knockback: 1.25 (Extremely Weak)
+Velocity: 16
+Velocity Multiplier: 2x
+Tooltip: Marks enemies on hit, dealing extra damage after a short time This damage stacks based on how many bolts hit the enemy 'There is no escape...'
+Rarity: 
+Sell: 12
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Wooden Arrow
+100
+Cryonic Bar
+1
+Result
+Verium Bolt
+100
+
+[SECTION: Notes]
+The extra damage inflicted has a base damage of 115, which increases by 15 for each additional Verium Bolt that hits the enemy.
+
+[SECTION: Trivia]
+The ammo's extra damage effect is a reference to the
+Doom
+status curse from the game
+Hades.
+The extra damage effect is referred to internally as "Verium Doom".
+Its flavor tooltip is also a reference to
+Hades.

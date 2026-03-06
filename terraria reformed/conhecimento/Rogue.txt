@@ -1,0 +1,460 @@
+== Rogue ==
+
+[DESCRIPTION]
+The Rogue is a new class added by the Calamity Mod. The rogue class utilizes a unique Stealth mechanic granted by its armors , and makes use of thrown rogue weapons .
+
+The Rogue class is largely developed, with content spread throughout the game. This includes 155 weapons, 30 accessories, 5 new full armor sets, 10 armor helmets, 1 modified vanilla armor set, and new modifiers .
+
+[SECTION: Mechanics]
+Rogue Damage
+Most projectiles from rogue weapons and accessories hit with a damage class called
+rogue damage. Weapons with rogue damage contain a unique set of modifiers. Rogue accessories and armor can be used to augment rogue stats.
+Rogue stats can be inherited from generic damage class, as well as tModLoader's throwing damage class. Additionally, most accessories and armor effects on the throwing class are also inherited to the rogue class and vice versa. Exceptions include the
+Glove of Precision
+and
+Glove of Recklessness, which affect rogue stats only.
+Stealth
+The Stealth Meter
+Sounds
+Full Charge
+Stealth is a rogue-exclusive stat that the player gains access to upon wearing almost any rogue-class armor set or respective helmet. Stealth increases whenever the player is not using any items or weapons. Stealth will be gained at a higher rate if the player stands still. Stealth decreases when the player uses items or weapons, regardless of whether or not they are moving. Depending on the armor worn, the maximum Stealth value can vary between 50 and 130, though it is able to be boosted further through the use of
+accessories. It initially takes exactly 2 and 4 seconds of inactivity to achieve full Stealth while standing still and moving respectively, though this can be significantly shortened with certain accessories. Upon reaching full Stealth, a sound effect plays to indicate it. Additionally, the stealth charge can be monitored through the stealth Meter towards the upper left-hand side of the screen. Max stealth is indicated when the stealth meter turns yellow.
+For every point of Stealth, the player becomes slightly more transparent (this will not affect the player if they are near a town NPC, and can be disabled via configuration options) and gains -3 aggro.
+Stealth also grants bonus rogue damage based on a complex formula involving the weapon's use time, the player's average stealth generation multiplier and their maximum stealth:
+First, the player's stealth generation multiplier is averaged by adding 80% of their multiplier while moving to 20% of their multiplier while standing still.
+Then, 4 is divided by this average and the result is raised to the power of 2/3. This value is referred to as the
+stealthGenFactor.
+If
+stealthGenFactor
+is less than 1.5, it is set to 1.5.
+The
+useTimeFactor
+is calculated with the formula
+0.75 + 0.75 * log
+4
+(2 + use time)
+Finally, the
+stealthGenFactor,
+useTimeFactor, the player's current stealth divided by 100, and 0.42 are multiplied together.
+This final value represents the percentage damage increase granted by stealth. For example, a final value of 2.5 would represent an additive 250% rogue damage increase.
+Stealth Strike
+Example of normal strikes versus a stealth strike on
+Stormfront Razor.
+A stealth strike occurs when a rogue weapon is used while the player has full rogue stealth, indicated by the notch at the top of the stealth bar lighting up. Upon executing a stealth strike, the player's stealth will be consumed. Wearing some accessories will cause stealth strikes to only require a percentage of the player's maximum stealth to perform, and to only consume that same amount when performed: 90% for the
+Coin of Deceit
+; 75% for the
+Ruin Medallion
+; and 50% for the
+Dark Matter Sheath
+and
+Eclipse Mirror.
+Most accessory effects that trigger on stealth strike hits (like sparks created from stealth strikes while wearing
+Electrician's Glove
+) can only be triggered a maximum of 3 times per stealth strike. Lifesteal effect from
+Bloodstained Glove
+and its upgrades don't have this limit, however.
+
+[SECTION: Accessories]
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+
+[SECTION: Armor]
+Vanilla
+The Calamity Mod modifies one vanilla armor set to grant rogue-based effects.
+Appearance
+Set
+Set bonus
+Piece
+Bonuses
+Gladiator armor
++3 defense and 5% increased rogue damage and 10% increased velocity.
+Maximum
+rogue stealth
+of 60.
+Gladiator Helmet
++3% rogue damage
+Gladiator Breastplate
++3% rogue critical strike chance
+Gladiator Leggings
++3% rogue velocity
+Calamity
+
+[SECTION: Potions]
+Vanilla
+The Calamity Mod modifies vanilla
+Flasks
+to grant rogue-based effects.
+Potion
+Ingredients
+Effects
+Duration
+Icon
+Flask of Cursed Flames
+Bottled Water
+Cursed Flame
+(2)
+Melee and rogue weapons inflict
+Cursed Flames
+for 3 to 6 seconds.
+20 minutes
+Flask of Fire
+Bottled Water
+Hellstone
+(3)
+Melee and rogue weapons inflict
+On Fire!
+for 3 to 6 seconds.
+20 minutes
+Flask of Gold
+Bottled Water
+Gold Dust
+(5)
+Melee and rogue weapons inflict
+Midas
+for 2 seconds.
+20 minutes
+Flask of Ichor
+Bottled Water
+Ichor
+(2)
+Melee and rogue weapons inflict
+Ichor
+for 10 to 19 seconds.
+20 minutes
+Flask of Nanites
+Bottled Water
+Nanites
+(5)
+Melee and rogue weapons inflict
+Confused
+for 1 to 3 seconds.
+20 minutes
+Flask of Poison
+Bottled Water
+Stinger
+Melee and rogue weapons inflict
+Poisoned
+for 5 to 9 seconds.
+20 minutes
+Flask of Venom
+Bottled Water
+Vial of Venom
+(5)
+Melee and rogue weapons inflict
+Acid Venom
+for 5 to 9 seconds.
+20 minutes
+Calamity
+Potion
+Ingredients
+Effects
+Duration
+Icon
+Flask of Brimstone
++
+@
+Melee, whip, and rogue attacks inflict
+Brimstone Flames.
+20 minutes
+Flask of Crumbling
++ 2
+@
+Melee, whip, and rogue attacks inflict
+Armor Crunch.
+20 minutes
+Flask of Holy Flames
++
+@
+Melee, whip, and rogue attacks inflict
+Holy Flames.
+20 minutes
+Shadow Potion
++
++
+@
+/
+or
++ 10
+@
+Turns the player into a shadow.
+Increases stealth generation by 8%.
+Rogue projectiles spawn additional projectiles on hit.
+8 minutes
+
+[SECTION: Weapons]
+For a sortable list, see
+Rogue weapons.
+Bombs
+Ballistic Poison Bomb
+Blast Barrel
+Consecrated Water
+Contaminated Bile
+Cranium Smasher
+Desecrated Water
+Doomsday Device
+Duststorm in a Bottle
+Exorcism
+Meteor Fist
+Penumbra
+Plaguenade
+Plasma Grenade
+R-PLS: Pulse Grenade
+Pumpkaboom
+Seafoam Bomb
+Sealed Singularity
+Skyfin Bombers
+Spent Fuel Container
+Star of Destruction
+Supernova
+Totality Breakers
+Wave Pounder
+Whitewater
+Boomerangs
+Blazing Star
+Brimblade
+Celestus
+Defective Sphere
+Dimension-Tearing Disk
+Dynamic Pursuer
+Enchanted Axe
+Epidemic Shredder
+Equanimity
+Fishbone Boomerang
+Frostcrush Valari
+Ghoulish Gouger
+Glaive
+Icebreaker
+Infested Clawmerang
+Kelvin Catalyst
+Kylie
+Mangrove Chakram
+Molten Amputator
+Nanoblack Reaper
+P-LSR: Aerial Tracker
+Rebounding Rainbow
+Samsara Slicer
+Sand Dollar
+Subduction Slicer
+Toxicant Twister
+Valediction
+Daggers
+Ashen Stalactite
+Cinquedea
+Cobalt Kunai
+Corpus Avertor
+Cosmic Kunai
+Crystalline
+Cursed Dagger
+Feather Knife
+Gel Dart
+Gilded Dagger
+Gleaming Dagger
+Infernal Kris
+Jaws of Oblivion
+Leviathan Teeth
+Lunar Kunai
+Malachite
+Mycoroot
+Mythril Knife
+Orichalcum Spiked Gemstone
+Prismalline
+Radiant Star
+Sacrifice
+Seraphim
+Shattered Dawn
+Shinobi Blade
+Spore Knife
+Stellar Knife
+Stormfront Razor
+Tarragon Throwing Dart
+Time Bolt
+Twisting Thunder
+Utensil Poker
+Wulfrum Knife
+Javelins
+Antlion Skewer
+The Atom Splitter
+Crystal Piercer
+Eclipse's Fall
+Ichor Spear
+Vega
+Palladium Javelin
+Phantasmal Ruin
+Profaned Partisan
+Reality Rupture
+Scarlet Devil
+Scourge of the Desert
+Scourge of the Seas
+Shard of Antumbra
+Spear of Destiny
+Spear of Paleolith
+Turbulance
+Wave Skipper
+Wrathwing
+Spiky balls
+Burning Strife
+Gods' Paranoia
+Metal Monstrosity
+Nasty Cholla
+System Bane
+Web Ball
+Others
+Adamantite Throwing Axe
+Apoctolith
+Auroradical Throw
+Bloodsoaked Crasher
+Bouncing Eyeball
+Celestial Reaper
+Crushsaw Crasher
+Deep Sea Dumbbell
+Deep Wounder
+Duke's Decapitator
+Executioner's Blade
+Fantasy Talisman
+The Final Dawn
+Frosty Flare
+Gacruxian Mollusk
+Grave Grimreaver
+Hardened Honeycomb
+Heavenfallen Stardisk
+Hypothermia
+Ice Star
+Iron Francisca
+Lead Tomahawk
+Leonid Progenitor
+Lionfish
+The Old Reaper
+Refraction Rotor
+Regulus Riot
+Rot Ball
+Slick Cane
+Sludge Splotch
+Snap Clam
+The Syringe
+Terror Talons
+Throwing Brick
+Titanium Shuriken
+Tooth Ball
+Urchin Stinger
+
+[SECTION: Notes]
+In the
+Get fixed boi
+seed, all instances of the word "rogue" in item names and tooltips are intentionally misspelled as "rouge".
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

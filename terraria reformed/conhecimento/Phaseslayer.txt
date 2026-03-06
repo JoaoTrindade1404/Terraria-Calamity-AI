@@ -1,0 +1,64 @@
+== Phaseslayer ==
+
+[DESCRIPTION]
+The Phaseslayer is a craftable post- Moon Lord melee weapon . When used, a long red laser blade is created that deals continuous contact damage to enemies. The blade always points towards the player's cursor and deals increased damage the faster and farther the blade is swung, encouraging the player to manually swing the blade. Swinging the blade fast enough will cause additional homing sword beams to fire, which deals 20% damage and pierces twice.
+
+Its best modifier is Godly . It cannot get modifiers that affect size.
+
+[STATISTICS]
+Type: Weapon
+Damage: 1350 Melee
+Knockback: 7 (Strong)
+Critical chance: 4%
+Use time: 24 Slow
+Tooltip: Projects a colossal laser blade which is controlled by the cursor Move the cursor to swing the blade and rip and tear through enemies Faster swings deal more damage and release additional sword beams When at low charge, the blade becomes smaller and weaker
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+The Phaseslayer cannot be crafted until the
+Encrypted Schematic
+from the
+Ice Bio-center Lab
+is decrypted. If the requirement has not been met, two lines of tooltip are added at the bottom of the item:
+You don't have sufficient knowledge to create this yet
+The Ice biome schematic must be deciphered first
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Mysterious Circuitry
+15
+Dubious Plating
+25
+Cosmilite Bar
+8
+Ascendant Spirit Essence
+2
+Result
+Phaseslayer
+1
+
+[SECTION: Notes]
+The damage and aim responsiveness of the blade is proportional to the distance of the mouse cursor from the player. The closer it is to the player, the less effective the item is, but the more frequently it fires extraneous beams.
+The swifter and farther the angular movement of the blade is, the higher damage it deals. The damage calculations are smooth and proportional, but notable values are listed here for convenience:
+No angular movement results in 53.5% damage.
+360 degrees per second results in 100.0% damage.
+540 degrees per second results in 116.6% damage.
+720 degrees per second results in 130.6% damage.
+1080 degrees per second results in 153.5% damage.
+1800 degrees per second results in 187.0% damage.
+
+[SECTION: Tips]
+Increasing the mouse sensitivity is recommended for maximum damage output from this weapon due to how it works.
+
+[SECTION: Trivia]
+The Phaseslayer was inspired by the
+Crucible
+from
+Doom Eternal.
+The name "Phaseslayer" is a reference to the main character, the
+Doom Slayer, along with being a pun on the vanilla
+Phasesaber.

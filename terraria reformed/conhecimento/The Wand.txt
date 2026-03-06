@@ -1,0 +1,50 @@
+== The Wand ==
+
+[DESCRIPTION]
+The Wand is a craftable post- Moon Lord wand . It fires a small projectile that inflicts Dragonfire , and erupts into a massive translucent infernado on impact with any tile or enemy. If the infernado triggers in mid-air, it will attempt to spawn on the nearest solid surface below it. Only 1 infernado can exist at a time.
+
+Its extremely low base damage applies only to the initial projectile. The infernado it creates can extend upwards through solid blocks and hits for 599 magic damage.
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 14 Magic
+Knockback: 0.5 (Extremely Weak)
+Mana cost: 150
+Critical chance: 4%
+Use time: 19 Average
+Velocity: 24
+Tooltip: The ultimate wand
+Inflicts Debuff: Dragonfire 100% chance
+Debuff duration: 4 seconds (Spark)
+Debuff tooltip: Engulfed by roaring flames
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Wand of Sparking
+1
+Yharon Soul Fragment
+8
+Result
+The Wand
+1
+
+[SECTION: Notes]
+The base of The Wand's infernado is about 30 tiles wide. Noticeably, this is much larger than the Flarenadoes, Infernadoes, and Bordernadoes present in the
+Yharon
+fight.
+Infernadoes only deal 70% damage to
+XM-05 Thanatos.
+
+[SECTION: Trivia]
+The Wand's base damage value is identical to the
+Wand of Sparking
+'s.

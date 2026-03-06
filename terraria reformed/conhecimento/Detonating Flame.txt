@@ -1,0 +1,78 @@
+== Detonating Flame ==
+
+[DESCRIPTION]
+The Detonating Flame was a post- Moon Lord boss servant that spawned during the Jungle Dragon, Yharon fight. There were 2 variants.
+
+The fireball variant aggressively flew towards the player and occasionally shot a fireball that inflicted the On Fire! debuff . It was spawned in Yharon's subphases 1 and 3.
+
+The melee variant flew towards the player more slowly than the fireball variant. It dealt more contact damage but did not shoot fireballs. It was spawned in Yharon's subphases 2 and 3.
+
+Both variants were summoned in all subphases of phase 2 after Yharon flew in a loop and summoned a ring of Homing Flare Dusts .
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: Jungle
+Immune to: 
+
+[SECTION: Variants]
+Detonating Flame
+Melee
+Statistics
+Type
+Flying Enemy
+Damage
+220 /
+440
+/
+462
+/
+475
+(Contact)
+Max Life
+3,900 /
+7,800
+Defense
+90
+KB
+Resist
+100%
+Detonating Flame
+Fireball
+Statistics
+Type
+Flying Enemy
+Damage
+100 /
+200
+/
+220
+/
+232
+(Contact)
+180 /
+300
+/
+332
+/
+348
+(Fireball)
+Max Life
+3,000 /
+6,000
+Defense
+20
+KB
+Resist
+100%
+Inflicts
+debuff
+On Fire!
+100% chance
+Debuff duration
+0.5-2.5 seconds (Fireball)
+Debuff tooltip
+Slowly losing life
+
+[SECTION: Notes]
+Up to 3 of each Detonating Flame variant could be spawned at a time in Yharon's fight in Phase 1.
+Up to 4 of each variant could be spawned at a time in Phase 2.

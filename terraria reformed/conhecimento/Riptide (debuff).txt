@@ -1,0 +1,50 @@
+== Riptide (debuff) ==
+
+[DESCRIPTION]
+Riptide is a water debuff inflicted by various sources. It is considered a weaker version of Crush Depth . If inflicted on an enemy, they lose 15 health per second. If inflicted on the player, they instead lose 3 health per second.
+
+[SECTION: Causes]
+From player
+From
+Duration
+Chance
+Archerfish
+2 seconds (Water jets)
+100%
+Depth Crusher
+3 seconds (Water Energy)
+100%
+Leviathan Ambergris
+3 seconds (Dash)
+100%
+Leviatitan
+2 seconds (Toxic Aqua Blast)
+100%
+Reed Blowgun
+2 seconds
+100%
+Urchin Mace
+2 seconds (Whirlpool)
+100%
+From NPCs
+From
+Duration
+Chance
+Cannonball Jellyfish
+2 seconds (Contact)
+4 seconds (Explosion)
+100%
+Luminous Corvina
+3 seconds
+100%
+Slab Crab
+2 seconds
+100%
+Viperfish
+2 seconds
+100%
+
+[SECTION: Trivia]
+A
+riptide
+is a strong offshore current caused by the tides pulling water out to sea during an ebb tide.

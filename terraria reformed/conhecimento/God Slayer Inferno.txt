@@ -1,0 +1,40 @@
+== God Slayer Inferno ==
+
+[DESCRIPTION]
+God Slayer Inferno is a debuff inflicted by various sources. It causes the player to lose 20 health per second while preventing natural life regeneration, or 250 health if the debuff is inflicted to an enemy instead. Entities inflicted with God Slayer Inferno visually display a pink and blue disintegrating effect.
+
+If the player has the Profaned Soul Crystal equipped, they lose 30 health per second instead of 20. If the target is inflicted with Oiled , they lose 275 health per second instead of 250.
+
+[SECTION: Resistances]
+The player can become immune to God Slayer Inferno by equipping the following items:
+Item
+Fearmonger armor
+
+[SECTION: Causes]
+From player
+From NPCs
+From
+Duration
+Chance
+Cosmic Guardian Body
+1.33 seconds
+100%
+Cosmic Guardian Head
+2 seconds
+100%
+Cosmic Guardian Tail
+1 second
+100%
+The Devourer of Gods Head
+3.33 seconds (Contact)
+2 seconds (Laser Wall)
+5 seconds (Death Fireball)
+100%
+The Devourer of Gods Head
+3.33 seconds
+100%
+The Torch God
+2.5 seconds
+14.29%
+/
+11.11%

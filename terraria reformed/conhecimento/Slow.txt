@@ -1,0 +1,29 @@
+== Slow ==
+
+[DESCRIPTION]
+Slow is a vanilla debuff that halves the target's movement speed. The Slime God Core and Skeletron Hand inflict this debuff.
+
+[SECTION: Resistances]
+The player can become immune to Slow by equipping the following items:
+Item
+Shield of the High Ruler
+The player can additionally become immune to Slow by equipping an
+Ankh Charm,
+Ankh Shield,
+Fast Clock, or
+The Plan.
+Equipping the
+Laudanum
+fully negates the negative effect of the debuff and gives the player 1.5x movement speed in return.
+
+[SECTION: Causes]
+From NPCs
+From
+Duration
+Chance
+Skeletron Hand
+1-2 seconds
+50%
+The Slime God
+3 seconds (Contact)
+100%

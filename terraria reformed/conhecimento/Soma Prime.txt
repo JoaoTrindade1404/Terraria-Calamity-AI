@@ -1,0 +1,72 @@
+== Soma Prime ==
+
+[DESCRIPTION]
+The Soma Prime is a craftable post- Moon Lord developer gun . When Musket Balls are used as ammo , it fires high-damage High Velocity Bullets with increased damage by 4. It fires very rapidly and can inflict the Shred debuff from all hits resulting from the main bullet. This debuff deals 150 damage per second over its duration, scales with the player's ranged damage, and can apply on top of each other.
+
+The damage from the main bullet and the Shred debuff are affected by a supercrit mechanic, where critical strike chance over 100% can still provide benefits. Any critical strike chance over 100% counts as chance to increase the critical strike damage over the normal multiplier of 2x. For example, with a chance of 160%, there is a 60% chance to deal 3x normal damage and a 40% chance to deal 2x normal damage. A critical strike chance of 325% would provide a 25% chance to deal 5x normal damage and a 75% chance to deal 4x normal damage.
+
+It has an 80% chance to not consume ammo.
+
+Its best modifier is Unreal . However, the weapon's firing speed will not be affected.
+
+[STATISTICS]
+Type: Weapon
+Damage: 400 Ranged
+Knockback: 2 (Very Weak)
+Critical chance: 34%
+Use time: 5 Insanely Fast
+Velocity: 9
+Tooltip: This weapon can supercrit if its crit chance is over 100% All bullets fired have a 5% chance to inflict Shred, a stacking bleed debuff Critical strikes deal 3x damage instead of 2x by default and have a 30% chance to inflict Shred Shred deals 600 DPS per stack and scales with your ranged stats Damage ticks of Shred can critically strike for 3x damage and can supercrit Replaces musket balls with enhanced High Velocity Bullets 80% chance to save ammo
+Inflicts Debuff: Shred 100% chance
+Debuff duration: 5.33 seconds
+Debuff tooltip: Someone built ten Tri-Tip Daggers...
+Rarity: 
+Sell: 56
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Kingsbane
+1
+Venus Magnum
+1
+Shadowspec Bar
+5
+Result
+Soma Prime
+1
+
+[SECTION: Notes]
+Additional projectiles from bullets such as
+Crystal Bullet
+or
+Dryad's Tear
+cannot neither benefit from the supercrit mechanic nor apply the Shred debuff.
+
+[SECTION: Trivia]
+The Soma Prime and its functionality are a reference to the
+weapon of the same name
+from the video game
+Warframe. In
+Warframe, the Soma Prime is an assault rifle known for having a high rate of fire, very high critical hit chance, and consistently inflicting a bleed effect on enemies.
+The supercrit mechanic of this weapon was also inspired by
+Warframe, as in that game, critical strike chances above 100% cause all hits to be guaranteed crits, then the remaining percentage chance goes towards rolling for a next tier up of critical strike with a greater damage multiplier.
+The Shred debuff tooltip is a reference to the
+Tri-Tip Dagger
+item from the video game
+Risk of Rain 2, this item can apply a bleeding effect on enemies hit. The specific amount of ten Tri-Tip Daggers is the minimum amount of daggers needed to make the effect proc on every hit.
+In previous versions of the mod, the Soma Prime was renamed to "THIS WEAPON IS A REFERENCE TO WARFRAME OH MAH GAWD" and was also later renamed to "Gun". However, its name was changed back to "Soma Prime" later.
+Because of this, it used to have the longest name of any item in the Calamity Mod, at 50 characters long. This title is now given to
+Triactis' True Paladinian Mage-Hammer of Might, at 46 characters, in the current version.
+This weapon actually has a unique
+Rarity
+but is referred here as Hot Pink rarity for consistency between weapons.
+This unique rarity alternates between rarity colors of white (
+#FFFFFF ●
+) and greenish beige (
+#D1CC6F ●
+).

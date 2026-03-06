@@ -1,0 +1,174 @@
+== Mounts ==
+
+[DESCRIPTION]
+Mounts are creatures or objects that act as vehicles that a player can use for transportation or dealing damage. When a mount-summoning item is used, it applies an unlimited buff to the player, spawns the mount, and places the player on or in it. Mount movement can be controlled using the player's usual movement keys. Like pets and minions , mounts can be used endlessly, and their summoning items are not consumed. Only one mount can be in effect at a time. Mounts will un-equip automatically when the player dies.
+
+Weapons and tools (as well as any other item, except hooks ) can be used while riding a mount, except for the Onyx Excavator Key .
+
+All mounts that deal damage (e.g. Onyx Excavator Key ) will deal summon damage.
+
+All mount items can be placed in the mount slot and then summoned with R and can be dyed. Mount-summoning items cannot be reforged and therefore cannot have any modifiers.
+
+There are currently 10 new mounts added to the Calamity Mod, each with varying abilities and movement statistics.
+
+[SECTION: Types]
+Pre-Hardmode
+Item
+Mount
+Description
+Height (ft)
+Flight time (seconds)
+Speed (
+mph
+)
+Source
+Marnite Architect armor
+Marnite Lift
+Infinite flight
+Low movement speed
+Limited vertical range
+9
+∞
+10
+Marnite Architect armor set bonus
+Onyx Excavator Key
+Onyx Excavator
+Fast movement speed
+Mines terrain (
+⚒
+Use / Attack
+)
+Charging though enemies inflicts summon damage
+2
+n/a
+23
+Cavern Bio-center Lab
+Tundra Leash
+Rimehound
+Fast movement speed
+Charging though enemies inflicts summon damage
+20
+n/a
+38 (horizontal)
+41 (vertical)
+Snow biome
+Shrine
+Hardmode
+Item
+Mount
+Description
+Height (ft)
+Flight time (seconds)
+Speed (
+mph
+)
+Source
+Suspicious Looking Jelly Bean
+Squishy Bean
+Can jump very high and fall down quickly
+110
+n/a
+40 (horizontal)
+102 (vertical)
+Astrum Aureus
+Post-
+Moon Lord
+Item
+Mount
+Description
+Height (ft)
+Flight time (seconds)
+Speed (
+mph
+)
+Source
+Brimrose
+Brimrose
+Infinite flight
+Can float in place and fly very fast
+∞
+∞
+62 (horizontal)
+41 (vertical)
+5
++ 20
+@
+/
+Folly Feed
+Bumbledoge
+Limited flight time
+Shoots at enemies automatically
+Horizontal hovering with
+▼ Down
++
+↷
+Jump.
+234
+10
+72 (horizontal)
+31 (vertical)
+Dragonfolly
+The Cart of Gods
+Devourer Cart
+Only works on Minecart tracks.
+Has 18 individual segments
+7
+n/a
+112
+10
++
++ 60
+@
+Gaze of Crysthamyr
+Shadow Dragon
+Limited flight time
+Horizontal hovering with
+▼ Down
++
+↷
+Jump.
+Upwards acceleration boost with
+▲ Up.
+1816
+12.5
+51 (horizontal)
+69 (vertical)
++ 10
++ 10
++ 25
+@
+Exo Armaments Kit
+Exo Tank
+Shoots at enemies automatically
+Charging though enemies inflicts summon damage
+Horizontal hovering with
+▼ Down
++
+↷
+Jump.
+36
+n/a
+115 (horizontal)
+61 (vertical)
+Exo Mechs
+(in
+Master
+or
+Revengeance Mode
+)
+Exo Box
+Draedon's Gamer Chair
+Infinite flight
+Can float in place and fly very fast
+Very precise movement with minimal acceleration time
+Halves speed with
+Exo Chair Slow Down
+∞
+∞
+61 (horizontal)
+61 (vertical)
+Exo Mechs
+
+[SECTION: Notes]
+Riding a mount will increase the player's height – for example, they cannot go through doors or enter a 3-tile-high tunnel. If there is not enough headroom available for the mount, trying to activate the mount will fail.
+However, the player's width is unchanged; they can still fall, jump, and/or fly up and down a 2-tile-wide vertical tunnel.

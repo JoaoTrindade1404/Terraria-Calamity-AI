@@ -1,0 +1,34 @@
+== Relic of Resilience ==
+
+[DESCRIPTION]
+The Relic of Resilience is a post- Moon Lord tool that is dropped by the Guardian Defender . When used, it summons a spinning circular Artifact of Resilience at the mouse cursor. After taking enough damage, it will break apart into eight intangible shards that orbit around the breaking area, then slowly converge and reform back into the Artifact over the course of five seconds. Enemies near the shards will be inflicted with Profaned Weakness , which reduces their next attack's damage by 45%. After the Artifact reforms three times, the next time it is damaged it will instead shatter and despawn.
+
+Using this item again while an Artifact is already deployed will cause the Artifact to move to the new location of the mouse cursor.
+
+[STATISTICS]
+Type: Tool
+Use time: 28 Slow
+Tooltip: Holding this item creates orbiting rock shards around you and nearby allies While they orbit you, your minimum defense is set to 150 and minimum damage reduction to 10% Taking a hit or pressing ⚷ Open / Activate will pull in the shards, then blast them outward, crippling hit enemies This effect has a 10 second cooldown after taking a hit Holding out the shield heavily reduces the damage of all summons while rocks are active, only for you I saw a massacre and did nothing to stop it. My vow broken, I was shunned. My will to forge ahead vanished. My final wish was simply to not die alone. But when She put faith in my shield, I would never again let it falter.
+Inflicts Debuff: Profaned Weakness
+Debuff duration: 3 seconds
+Debuff tooltip: You take more damage
+Rarity: 
+Sell: 24
+Research: 1 required
+
+[DROP SOURCE]
+Guardian Defender → 1 (25%)
+
+[SECTION: Notes]
+Both
+enemies
+and the player can destroy the Artifact.
+Using this item while the Artifact is currently broken into pieces will not instantly reform the Artifact, it will simply move the location that the pieces orbit around and later reform to.
+
+[SECTION: Trivia]
+In previous versions of the mod, the Relic of Resilience was able to delete any projectiles on contact. However, this was replaced with the Artifact only weakening projectiles and enemies.
+The projectile deletion effect could instantly remove parts of
+Yharon
+'s Flarenados,
+Supreme Witch, Calamitas
+' Brimstone Monsters and even minions.

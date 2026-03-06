@@ -1,0 +1,34 @@
+== Nuclear Terror ==
+
+[DESCRIPTION]
+The Nuclear Terror is a post- Moon Lord mini boss that spawns during Tier 3 of the Acid Rain event . It has 3 special attacks and 2 other attacks which it uses when not using the special attacks. The 3 special attacks are as follows:
+
+After it has used a special attack, it will stay in place for 1.25 seconds (0.5 seconds shorter when at 50% health), and then it will lunge at the player multiple times, returning to using a special attack afterwards. It can also teleport to the player, which is telegraphed by green dust. If the player is below it, it will teleport to the same layer as the player, even if it is in the middle of attacking.
+
+Upon death, the Nuclear Terror will explode into 16 large nuclear bullets or Sulphuric Acid Mists in all directions.
+
+[STATISTICS]
+Type: Miniboss
+Environment: Acid Rain
+Damage: 135 / 228 / 342 (Contact) 48 / 76 / 96 (Bullet, Mist)
+Max Life: 90000 / 144000 / 216000
+Defense: 50
+DR: 30%
+KB Resist: 100%
+Inflicts debuff: Irradiated 100% chance
+Debuff duration: 5 seconds (Contact, Large Bullet) 3 seconds (Medium Bullet) 2 seconds (Acid Mist)
+Debuff tooltip: Your skin is burning off
+Immune to: 
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Nuclear Terror:
+"The effects of our actions are never immediately obvious. Centuries of poison and constant fighting for its own life created such monstrosity, now dragged to the shore by the unrelenting torrents. Whatever it may have been before, all that is left now is its will to survive."
+The Nuclear Terror's design was inspired by the
+Horror
+character from the game
+Nuclear Throne.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The radioactive aberration fades away in a sickly light."

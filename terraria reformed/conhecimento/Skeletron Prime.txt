@@ -1,0 +1,456 @@
+== Skeletron Prime ==
+
+[DESCRIPTION]
+"...he crafted a visage so grim, it evoked oblivion itself."
+
+Skeletron Prime is a Hardmode boss that can be fought anywhere on the surface during the night .
+
+While in Revengeance and Death Mode , Skeletron Prime gains various projectile changes to both the head and arms, and the boss gets an overall stats buff. The head gains more attacks and behaviors as the arms are killed.
+
+[STATISTICS]
+Type: Boss
+Environment: Surface
+Damage: 47 / 79 / 119 (Contact) 94 / 158 / 238 (Spin) 100 / 150 (Death Laser) 88 / 132 (Skull) 120 / 180 (Rocket, Missile)
+Max Life: 28,000 / 42,000 / 60,900 / 53,550 / 91,035
+Defense: 24 (+8 per arm alive) (Doubled if spinning)
+DR: 20%
+KB Resist: 100%
+Immune to: 
+
+[SECTION: Spawn]
+Skeletron Prime can be manually summoned using a
+Mechanical Skull
+during the night. It can also spawn naturally upon dusk with a chance of 10% once a
+Demon
+or
+Crimson Altar
+has been smashed, as long as it has not yet been defeated in the current world. If spawning naturally, its arrival is announced by the status message: "The air is getting colder around you..."
+
+[SECTION: Arms]
+Prime Cannon
+Statistics
+Type
+Boss
+Environment
+Surface
+Damage
+0 (Contact)
+80 /
+160
+/
+240
+(Bomb)
+120
+/
+180
+(Rocket)
+Max Life
+7000 /
+10,500
+/
+6825
+/
+13,386
+/
+8700
+Defense
+23
+DR
+20%
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+Vulnerable
+Heat
+-
+Sounds
+Hurt
+Killed
+Bomb Launch
+Bomb Explosion
+Rockets
+Prime Saw
+Statistics
+Type
+Boss
+Environment
+Surface
+Damage
+56 /
+95
+/
+142
+(Contact)
+Max Life
+9000 /
+13,500
+/
+8775
+/
+17,211
+/
+11,187
+Defense
+38
+DR
+20%
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+Vulnerable
+Heat
+-
+Sounds
+Hurt
+Killed
+Prime Vice
+Statistics
+Type
+Boss
+Environment
+Surface
+Damage
+52 /
+88
+/
+132
+(Contact)
+Max Life
+9000 /
+13,500
+/
+8775
+/
+17,211
+/
+11,187
+Defense
+34
+DR
+20%
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+Vulnerable
+Heat
+-
+Sounds
+Hurt
+Killed
+Prime Laser
+Statistics
+Type
+Boss
+Environment
+Surface
+Damage
+0 (Contact)
+50 /
+100
+/
+150
+(Death Laser)
+Max Life
+6000 /
+9000
+/
+5850
+/
+11,475
+/
+7458
+Defense
+20
+DR
+20%
+KB
+Resist
+100%
+Immune to
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+Vulnerable
+Heat
+-
+Sounds
+Hurt
+Killed
+Death Laser
+
+[SECTION: Behavior]
+The Prime Laser and Cannon move faster.
+In
+Revengeance Mode
+If Skeletron Prime is fought during the day and is still alive, it will become enraged, and its current health will increase to 300 if it is below that.
+Head gains 8 defense for each arm alive and various changes ensue when all arms are killed.
+Head enters Phase 2 at 66% health and Phase 3 at 33% health.
+Head will not spin while any arms are alive and is significantly faster.
+Head gains double defense while spinning and gains speed as it loses health.
+Head begins firing laser circles during its spinning attack at 40% health.
+Head gains a third attack by firing a barrage of 10 homing missiles.
+Head will cycle through these, starting with its circling attack, its spinning charge, and then its missiles.
+All arms gain increased movement and attack speed for each arm killed.
+All limbs are 115% larger.
+When all the arms are killed, it gains a new attack by moving in a tight circle and firing homing skull projectiles similar to
+Skeletron, which alternates with its spin attack.
+The changes made to its arms are listed as follows:
+Prime Cannon
+Fires rockets instead of bombs. Alternates between firing single rockets and three rockets at once.
+Rockets are shot in a wider spread.
+Alternates attacks with the Prime Laser.
+Prime Laser
+No longer fires lasers in a cone.
+Lasers now start moving slower but quickly accelerate over time.
+Alternates between firing single lasers and laser circles.
+Alternates attacks with the Prime Cannon.
+Prime Saw and Prime Vice
+More aggressive AI.
+Arms stay tighter to the head.
+In
+Death Mode
+Head fires skulls more frequently and fires more lasers in laser rings while spinning.
+Head will begin doing this either at 66% health or if all limbs are destroyed.
+Head gains a speed boost if the player has reversed gravity.
+Head and arms increase in velocity and acceleration as health decreases.
+Head and arms have increased speed.
+Spin attack occurs more frequently.
+Arms cycle behavior more frequently.
+Prime Laser and Prime Cannon shoot their respective projectiles at a faster rate.
+Prime Vice charges 6 times instead of 3.
+Shoots skulls more frequently and with a higher spread and speed.
+Missiles are shot more frequently and 12 are shot instead of 10.
+Prime Laser shoots circles of 24 lasers instead of 16.
+During the
+Boss Rush
+Maximum health increased to 1,100,000 /
+1,650,000
+/
+1,980,000.
+Sets the time to 7:30pm.
+Moves much faster.
+Prime Cannon fires out 5 rockets instead of 3.
+Head occasionally fires homing martian rockets.
+Head and the Prime Laser fire more lasers and attack much more frequently.
+Head spins for less time as health decreases and at increased velocity.
+
+[SECTION: Aftermath]
+If the
+Early Hardmode Progression Rework
+option is enabled, new ores will generate in the
+underground
+and
+cavern
+layers:
+If Skeletron Prime is the first
+mechanical boss
+to be defeated,
+Mythril
+and
+Orichalcum Ore
+will be generated.
+If Skeletron Prime is the second mechanical boss to be defeated,
+Adamantite
+and
+Titanium Ore
+will be generated.
+If Skeletron Prime is the third mechanical boss to be defeated,
+Hallowed Ore
+will be generated in the
+Underground Hallow.
+If
+The Twins
+and
+The Destroyer
+have also been defeated:
+The
+Bandit
+will begin selling the
+Momentum Capacitor.
+The
+Archmage
+will begin selling the
+Arctic Bear Paw,
+Frosty Flare,
+Cryophobia, and
+Cryogenic Staff.
+
+[SECTION: Terrain Preparation]
+Due to Skeletron Prime's diverse attacks, it is recommended that the player makes a decently sized arena with about 20-25 gaps between each platform to allow easy movement without getting stuck between each floor. The arena should be big enough to allow circling Skeletron Prime in its later phases, during its cursed skull attack, and to allow an easy way to run away from its deadly spin charge that spews out lasers.
+
+[SECTION: Gearing Up]
+For a Classic and Expert mode guide to Skeletron Prime, see
+Skeletron Prime
+on the vanilla wiki.
+Armor
+Due to the Hardmode ore rework, the best available armor depends on how many other mechanical bosses have been defeated.
+If no other mechs have been defeated,
+Palladium armor
+is a strong option providing health regeneration.
+If one other mech has been defeated,
+Orichalcum armor
+provides extra DPS while
+Mythril armor
+has all-around stat bonuses
+If two mechs have been defeated,
+Titanium armor
+has a strong set bonus. If Cryogen has also been defeated,
+Daedalus armor
+is among the strongest available. For mixed classes,
+Frost armor
+and
+Forbidden armor
+give the most flexibility.
+Titan Heart armor
+is always available for Rogue players.
+Mollusk armor
+has very high stats but makes the player quite slow.
+Spider armor
+is a powerful summoner armor available from the start of Hardmode.
+Accessories
+The best wings available before Mythril Ore is available are
+Fairy Wings
+(with their health boost).
+The
+Aero Stone,
+Grand Gelatin, or
+Frog Leg
+will improve the usefulness of wings even further and improve vertical motion.
+Terraspark Boots
+can aid in movement.
+Dashing can help avoid attacks.
+For horizontal dashes, use
+Evasion Scarf
+or the
+Shield of Cthulhu.
+For vertical movement, the
+Slimy Saddle
+or the
+Gelatinous Pillion
+allows the player to drop quickly.
+Using a class-specific
+emblem
+is highly recommended for an extra damage boost. Calamity also has an
+exclusive emblem
+for the Rogue class.
+The
+Magic Quiver
+works well in maintaining ammo as well as greatly improving the firepower of
+bows, but it is not required.
+Mage players can make use of the
+Celestial Cuffs
+and/or
+Mana Flower
+along with
+Mana Potions
+to recover their mana during the fight, as well as using the
+Mana Polarizer
+to recover lost health.
+Summoners can boost their minion damage and defensive stats with the
+Spirit Glyph.
+Rogue players will find the
+Raider's Talisman
+useful to boost their damage output.
+Weapons
+Melee
+The
+Caustic Edge
+is a great pick for melee players due to its easy-to-aim projectile.
+The
+Storm Saber
+is also a good choice if you have trouble aiming, because of its two-homing projectiles.
+Ranged
+The
+Dart Pistol
+or
+Dart Rifle
+can be great choices for Skeletron Prime.
+The
+Frostbite Blaster
+does excellent damage and can hit multiple parts at once.
+The
+Needler
+is another viable option that is quite easy to get.
+The
+Thermocline Blaster
+is a weaker option but very easy to obtain.
+Magic
+The
+SHPC
+'s left-click attack can damage many parts of Skeletron Prime at once, while the right-click attack is better for the head.
+Poseidon
+does good multi-target homing damage.
+Frigidflash Bolt
+is a bit weaker but can do good damage.
+Summoning
+The
+Shellfish Staff
+is great for Skeletron Prime due to its high debuff damage.
+The
+Black Hawk Remote
+is also great due to its ability to lock onto targets.
+Rogue
+The
+Prismalline
+is a great choice due to its many powerful projectiles.
+The
+Gacruxian Mollusk
+'s homing capabilities help in this fight.
+If
+The Twins
+were defeated previously, the
+R-PLS: Pulse Grenade
+has both homing and piercing properties.
+All classes
+The
+Golden Shower
+is very helpful for increasing DPS and getting around its high defense.
+
+[SECTION: Tips]
+The player should be aware of the hands and remember that for each arm destroyed, the rest get faster.
+Good area-of-effect damage works well for the limbs, and mobility should be prioritized.
+Once all arms are destroyed, the player should be aware of Skeletron Prime's spin attack, which can be devastating if caught inside.
+During the cursed skull attack, a good strategy is to circle Skeletron Prime from afar to avoid its homing skulls.
+
+[SECTION: Trivia]
+Skeletron Prime's
+formal designation, according to Draedon, is HF-04.
+Skeletron Prime's Revengeance Master Mode fight in older versions of the mod was an homage to
+Oblivion
+from the
+Avalon
+mod.
+Both fights featured two Skeletron Prime skulls with one having yellow eyes and the other having purple.
+Both fights also summoned The Destroyer and The Twins.

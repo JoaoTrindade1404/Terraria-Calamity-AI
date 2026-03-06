@@ -1,0 +1,33 @@
+== Frost Barrier ==
+
+[DESCRIPTION]
+The Frost Barrier is a Hardmode shield accessory that is dropped by Ice Claspers . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Shield – Accessory
+Defense: 10
+Tooltip: You will freeze nearby enemies when you are struck Grants immunity to Chilled and Frostburn
+Inflicts Debuff: Glacial State 100% chance
+Debuff duration: 0.17-2 seconds
+Debuff tooltip: Cannot move
+Grants immunity to: 
+Rarity: 
+Sell: 2
+Research: 1 required
+
+[DROP SOURCE]
+Ice Clasper → 1 (20%)
+
+[SECTION: Notes]
+The freeze distance (in pixels) is calculated by taking a random number between
+200 + (damage taken / 2)
+and
+300 + (damage taken * 2).
+This distance gets softcapped over 500 to be only 75% as effective, over 700 to be only 50% as effective, and over 900 to be only 25% as effective.
+The duration that Glacial State is inflicted for (in frames) is calculated by taking a random number between
+10 + (damage taken / 4)
+and
+20 + (damage taken / 3). This duration is capped at 120 frames, or 2 seconds.
+
+[SECTION: Tips]
+If used with knockback immunity, it can potentially trap enemies in the player, killing them very quickly.

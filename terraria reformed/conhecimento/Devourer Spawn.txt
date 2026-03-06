@@ -1,0 +1,91 @@
+== Devourer Spawn ==
+
+[DESCRIPTION]
+The Devourer Spawn was a post- Moon Lord boss servant that was spawned by The Devourer of Gods . It behaved almost identically to Wyverns and spawned periodically as the Devourer of Gods was damaged, similarly to Probes spawned by The Destroyer .
+
+[STATISTICS]
+Type: Burrowing Enemy
+Max Life: 20,000 / 24,000
+KB Resist: 100%
+Immune to: 
+
+[SECTION: Segments]
+Devourer Spawn Head
+Statistics
+Type
+Burrowing Enemy
+Damage
+80 /
+136
+Max Life
+20,000 /
+24,000
+Defense
+10
+KB
+Resist
+100%
+Inflicts
+debuff
+Chilled
+100% chance
+Debuff duration
+1.66 seconds /
+5 seconds
+Debuff tooltip
+Your movement speed has been reduced
+Devourer Spawn Body
+Statistics
+Type
+Burrowing Enemy
+Damage
+50 /
+85
+Max Life
+20,000 /
+24,000
+Defense
+25
+KB
+Resist
+100%
+Inflicts
+debuff
+Chilled
+100% chance
+Debuff duration
+1.5 seconds /
+3 seconds
+Debuff tooltip
+Your movement speed has been reduced
+Devourer Spawn Tail
+Statistics
+Type
+Burrowing Enemy
+Damage
+35 /
+59
+Max Life
+20,000 /
+24,000
+Defense
+45
+KB
+Resist
+100%
+Inflicts
+debuff
+Chilled
+100% chance
+Debuff duration
+1.5 seconds /
+3 seconds
+Debuff tooltip
+Your movement speed has been reduced
+
+[SECTION: Trivia]
+The Devourer Spawn shared its sprite with a previous version of the
+Void Eater Marionette
+'s Mechworm.
+The Devourer Spawn was a reference to the Mechanical Digger from the
+Avalon Mod.

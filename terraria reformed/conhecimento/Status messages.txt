@@ -1,0 +1,300 @@
+== Status messages ==
+
+[DESCRIPTION]
+Status messages are messages that are sent into the chat to inform the player of changes within the world, boss actions, or mode activation. They also serve as a means for bosses to communicate with the player.
+
+[SECTION: Bosses]
+The Devourer of Gods
+Draedon and
+Exo Mechs
+Supreme Witch, Calamitas
+Supreme Ultramage, Permafrost
+Message
+Trigger
+Effect
+Color
+"Are you prepared for a task most Sisyphean?"
+Supreme Ultramage, Permafrost
+spawns.
+The first bullet hell occurs.
+#E0FFFF ●
+"Those hearts were a bit too brutal for my taste. How about some lovely birds instead?"
+The first bullet hell ends.
+Ten
+Dragonfollies
+spawn.
+"Getting tired from the battle, adventurer? Hungry? How does some Delicious Meat sound?"
+Supreme Ultramage, Permafrost reaches 75% health.
+The second bullet hell occurs.
+"Suprised at how I am holding my own again you? I did train Calamitas, after all!"
+Supreme Ultramage, Permafrost reaches 50% health.
+The third bullet hell occurs.
+"The serpent!? How!? What is HE doing here!? Is he here to torment me further!? Kill it, adventurer!"
+Supreme Ultramage, Permafrost reaches 45% health.
+Two
+Devourers of Gods
+spawn.
+"Ha! I suppose I can no longer be "chill" about this duel! Get it?"
+Supreme Ultramage, Permafrost reaches 40% health.
+Supreme Ultramage, Permafrost enters his second phase.
+"Need a break? Can you not even keep up with an old man?"
+Supreme Ultramage, Permafrost reaches 30% health.
+The fourth bullet hell occurs.
+"You truly have grown strong! Thankfully, I and Calamitas reconstructed this to assist me."
+Supreme Ultramage, Permafrost reaches 20% health.
+One buffed
+Pyrogen
+spawns.
+"Why, it has been quite long since I have had an excuse to use these magics!"
+Supreme Ultramage, Permafrost reaches 10% health.
+The final bullet hell occurs.
+"I must say, those birds earlier were rather cute! Do some more not sound nice?"
+Supreme Ultramage, Permafrost reaches 8% health.
+More Dragonfollies spawn.
+"I must say, I am not the mage I used to be. This is starting to tire my old body..."
+Supreme Ultramage, Permafrost reaches 6% health.
+Dialogue, no effect.
+"Ha! Just kidding! Watch what happens when I cast a spell I know!"
+Supreme Ultramage, Permafrost reaches 1% health.
+Performs the Mushroom Blasters attack.
+"Gah, I think I pulled a muscle! Ah, well. I seems that I must concede. Well fought!"
+The fight concludes after the Mushroom Blasters attack ends.
+Dialogue, no effect.
+Despawn messages
+The following messages will only appear if the
+Boss Checklist
+mod is installed and enabled, Boss Despawn Messages is set to "Unique" in the config (otherwise it will say "<Boss> has killed every player!"), and when a boss or miniboss has killed all players and despawned. Each boss or miniboss has their own corresponding message.
+
+[SECTION: Events]
+Message
+Trigger
+Effect
+Color
+"A toxic downpour falls over the wasteland seas!"
+A
+Caustic Tear
+is used, or naturally occurs after the
+Eye of Cthulhu
+is defeated.
+The
+Acid Rain
+begins.
+#73C293 ●
+"The sulphuric skies begin to clear..."
+After Acid Rain is completed or the player doesn't kill any enemies within four minutes.
+The Acid Rain ends.
+Boss Rush
+
+[SECTION: Difficulty Modes]
+Message
+Trigger
+Effect
+Color
+"Death is active."
+Death is selected in the
+Difficulty Indicator
+UI.
+Activates
+Death Mode.
+#BA55D3 ●
+"Death is not active."
+None or Revengeance are selected in the Difficulty Indicator UI while Death Mode is active.
+Deactivates Death Mode.
+"Revengeance is active."
+Revengeance is selected in the Difficulty Indicator UI.
+Activates
+Revengeance Mode.
+#DC143C ●
+"Revengeance is not active."
+None is selected in the Difficulty Indicator UI while Revengeance Mode is active.
+Deactivates Revengeance Mode.
+"You cannot change the rules now!"
+The player tries changing the difficulty while a boss is alive.
+No effect.
+
+[SECTION: Toggle Items]
+Message
+Trigger
+Effect
+Color
+"The Sulphurous Sea is now on the right/left side of the world."
+Using the
+Sulphurous Sea World Side Changer.
+Switches the side of the world where the
+Sulphurous Sea
+and
+Abyss
+are located.
+#73C293 ●
+
+[SECTION: Permanent power-ups]
+Message
+Trigger
+Effect
+Color
+"You have already consumed a Sanguine Tangerine. Eating any more would make your blood too thick to flow."
+When the player attempts to use a second
+Sanguine Tangerine.
+No effect.
+#FFA500 ●
+"You have already consumed a Miracle Fruit. It would take a miracle to put you back together if you ate another."
+When the player attempts to use a second
+Miracle Fruit.
+#00BFFF ●
+"You have already consumed an Tainted Cloudberry. Your body would become dust if you ate more than one."
+When the player attempts to use a second
+Tainted Cloudberry.
+#40E0D0 ●
+"You have already consumed a Sacred Strawberry. Any more draconic power and you'd be rejected."
+When the player attempts to use a second
+Sacred Strawberry.
+#00FF80 ●
+"You have already used a Comet Shard. Your neurons would die if you used another."
+When the player attempts to use a second
+Comet Shard.
+#87CEEB ●
+"You have already used an Ethereal Core. Your brain would escape your head if you dared to use it a second time."
+When the player attempts to use a second
+Ethereal Core.
+#C71585 ●
+"You have already used a Phantom Heart. The voices are telling you it's a bad idea to use it again."
+When the player attempts to use a second
+Phantom Heart.
+#FFC0CB ●
+"You have already consumed a Celestial Onion. Consuming another would distort you."
+When the player attempts to use a second
+Celestial Onion.
+#778899 ●
+
+[SECTION: Other]
+Message
+Trigger
+Effect
+Color
+"The LORDE is approaching..."
+0.000001% (or 1 in 100,000,000) chance every frame if the day is April Fools Day.
+No effect.
+#DC143C ●
+"Note: The Fandom wiki is no longer supported by Calamity"
+"Be sure to check out the Official Calamity Mod Wiki at calamitymod.wiki.gg!"
+After 12 to 20 seconds when loading into a world.
+#EE4939 ●
+(Text)
+#3989FF ●
+(Link)
+Check out the Vanilla Calamity Music Mod at calamitymod.com/downloadvanillamusic!
+After 12 to 20 seconds when loading into a world if the Vanilla Calamity Music Mod is not enabled.
+#67F567 ●
+(Text)
+#3989FF ●
+(Link)
+v
+·
+d
+·
+e
+Game mechanics
+Combat
+Damage reduction
+•
+Defense damage
+•
+Enchantment
+•
+Hit sounds
+•
+Immunity frames
+•
+Lifesteal
+•
+Minions
+•
+Pierce resistance
+•
+Rogue
+Environment
+Biome backgrounds
+•
+Events
+•
+Music
+•
+World generation
+Events
+Acid Rain
+•
+Boss Rush
+Game
+Bestiary
+•
+Configuration options
+•
+Difficulty Modes
+(
+Death Mode
+•
+Revengeance Mode
+) •
+Fishing
+•
+Game controls
+•
+Lore
+•
+Secret world seeds
+(
+For the worthy
+•
+Get fixed boi
+) •
+Vanilla changes
+Items
+Alternative crafting ingredients
+•
+Charge
+•
+Consumable
+•
+Crafting stations
+(
+By Hand
+) •
+Drops
+•
+Modifiers
+•
+Rarity
+•
+Recipes
+•
+Vanilla item recipes
+Player
+Adrenaline Meter
+•
+Aggro
+•
+Buffs
+and
+Debuffs
+•
+Dash
+•
+Death prevention
+•
+Defense
+•
+Dodge
+•
+Flight Time Bar
+•
+Rage Meter
+UI
+Boss Health Bar
+•
+Cooldown Rack
+•
+Speedrun Timer
+•
+Status messages
+•
+Tips

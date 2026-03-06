@@ -1,0 +1,124 @@
+== Mod Calls ==
+
+[DESCRIPTION]
+Mod Calls are special functions that can be used with tModLoader's .Call() function to get or set different values from other mods. This page lists the Mod Calls that are provided by the Calamity Mod along with what they are used for.
+
+Note that Rogue damage and Rogue crit are affected by vanilla Throwing stats , and adding to Rogue stats through these calls will add on top of any throwing stats the player is given.
+
+An asterisk (*) after a parameter type indicates that the function accepts multiple arguments of that type at once. Optional arguments will be specified, along with their default value if applicable.
+
+[SECTION: Mod Calls]
+Player
+NPC
+Item
+Function
+Returns
+Parameters
+GetChargeable
+(bool) Whether or not the item can be
+charged.
+(Item) The item whose chargeability is being queried.
+SetChargeable
+(void)
+(Item) The item whose chargeability is being modified.
+(bool) Whether or not the item should be chargeable.
+GetCharge
+(float) The item's current charge.
+(Item) The item whose charge is being queried.
+SetCharge
+(void)
+(Item) The item whose charge is being modified.
+(float) The new charge value for the item.
+GetMaxCharge
+(float) The item's max charge.
+(Item) The item whose max charge is being queried.
+SetMaxCharge
+(void)
+(Item) The item whose max charge is being modified.
+(float) The new max charge value for the item.
+GetChargePerUse
+(float) How much charge the item consumes per use.
+(Item) The item whose use charge is being queried.
+SetChargePerUse
+(void)
+(Item) The item whose use charge is being modified.
+The new charge per use value for the item.
+GetChargePerAltUse
+(float) How much charge the item consumes per alt use.
+(Item) The item whose alt use charge is being queried.
+SetChargePerAltUse
+(void)
+(Item) The item whose alt use charge is being modified.
+The new charge per alt use value for the item.
+CanFirePointBlank
+(bool) Whether or not the specified item can fire point-blank shots.
+(Item) The item whose ability to fire point-blank shots is being queried.
+SetFirePointBlank
+(void)
+(Item) The item whose ability to fire point-blank is being modified.
+(bool) Whether or not the item should fire point-blank shots.
+AddToVeneratedLocketBanlist
+(void)
+(int) The id of the item to exclude from the
+Venerated Locket
+'s clone mechanic.
+MakeItemExhumable
+(null)
+(int) The id of the item to be exhumed.
+(int) The id of the resulting exhumed item.
+Projectile
+Function
+Returns
+Parameters
+GetStealthProjectile
+(bool) Whether or not the specified projectile is a stealth strike
+(Projectile) The projectile whose stealth strike status is being checked.
+SetStealthProjectile
+(void)
+(Projectile) The projectile whose stealth strike status is being modified.
+(bool) Whether or not the projectile should count as a stealth strike.
+GetDefenseDamageProjectile
+(bool) Whether or not the specified projectile inflicts defense damage
+(Projectile) The projectile whose ability to inflict defense damage is being checked.
+SetDefenseDamageProjectile
+(void)
+(Projectile) The projectile whose ability to inflict defense damage is being modified.
+(bool) Whether or not the projectile should inflict defense damage.
+GetPointBlankDuration
+(float) How many frames left the projectile can deal point-blank damage.
+(Projectile) The projectile whose point-blank duration is being queried.
+SetPointBlankDuration
+(void)
+(Projectile) The projectile whose point-blank duration is being modified.
+(float) How many frames left that the weapon should deal point-blank damage.
+Misc
+
+[SECTION: Aliases]
+Some of the functions above mention accepting different aliases for the string parameters. One alias for each flag will be listed below in tables for each function, however alternatives that use different cases or spacing will still be accepted.
+GetBossDowned
+GetInZone
+Queriable Strings
+crags
+astral
+sunkensea
+sulphursea
+abyss
+layer1
+layer2
+layer3
+layer4
+DifficultyActive
+Queriable Strings
+revengeance
+death
+bossrush
+DebuffVulnerabilities
+Queriable Strings
+cold
+electricity
+heat
+sickness
+water
+
+[SECTION: Notes]
+Providing incorrect or too few/many arguments to any of these functions will result in an ArgumentException being thrown.

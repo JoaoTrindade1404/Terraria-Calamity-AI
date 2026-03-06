@@ -1,0 +1,30 @@
+== Vanquisher Arrow ==
+
+[DESCRIPTION]
+Vanquisher Arrows are craftable post- Moon Lord arrows . They appear as pink or magenta colors, can pass through tiles and aggressively seek the closest target within 4 tiles of range, inflicting the God Slayer Inferno debuff . They can pierce once, dealing 40% on the initial hit and full damage on the second hit. Upon expiring, they spawn void slash effects which are purely visual.
+
+[STATISTICS]
+Type: Ammunition
+Damage: 16 Ranged
+Knockback: 3.5 (Weak)
+Velocity: 0.1
+Velocity Multiplier: 9x
+Tooltip: Powerful arrows forged with cosmic steel Pierces through tiles and homes in on enemies
+Inflicts Debuff: God Slayer Inferno 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Your flesh is burning off
+Rarity: 
+Sell: 28
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Cosmilite Bar
+1
+Result
+Vanquisher Arrow
+999

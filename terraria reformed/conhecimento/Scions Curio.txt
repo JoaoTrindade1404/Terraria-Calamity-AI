@@ -1,0 +1,21 @@
+== Scions Curio ==
+
+[DESCRIPTION]
+The Scions Curio is a Pre-Hardmode accessory that can be found in Rusty Chests . When equipped, it makes hitting enemies with ranged weapons increase the Irradiated debuff's damage per second from 10 to 15, allows the debuff's damage to scale based on the player's ranged damage and critical strike chance, and increases its sickness debuff multiplier from 2x to 2.75x. Killing an enemy or getting hit will also create a blast that inflicts Irradiated for 5 seconds.
+
+The Scions Curio will spawn a passive Mini Scion that floats behind the player. If the player idles long enough, it will begin to chat.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Ranged hits increase the effectiveness of Irradiated Irradiated damage over time scales off of your ranged damage and crit chance On kill, enemies burst, spreading Irradiated Taking damage causes the curio to explode in retaliation Current Irradiated damage: [DAMAGE]
+Inflicts Debuff: Irradiated 100% chance
+Debuff duration: 5 seconds (Blast)
+Debuff tooltip: Your skin is burning off
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[DROP SOURCE]
+Rusty Chest → 1 (1/4 (25%))
+Hydrothermal CrateSulphurous Crate → 1 (1/4 (25%))
+

@@ -1,0 +1,31 @@
+== Affliction ==
+
+[DESCRIPTION]
+Affliction is a post- Moon Lord accessory that is dropped by Polterghast in Expert Mode . While equipped, all the player's teammates in the same team are granted the Afflicted buff , which provides all the bonuses that the accessory itself provides.
+
+Affliction (and the Afflicted buff) grants the following bonuses:
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Gives all teammates +0.5 HP/s life regen, +10% max life, 7% damage reduction, 9 defense and 10% increased damage
+Grants Buff: Afflicted
+Buff duration: Infinite (to teammates)
+Buff tooltip: Empowered by otherworldly spirits
+Rarity: 
+Sell: 35
+Research: 1 required
+
+[DROP SOURCE]
+Treasure Bag (Polterghast) → 1 (100%)
+
+[SECTION: Notes]
+Its behavior of granting bonuses to teammates is similar to the
+Paladin's Shield, however, the player experiences no negative effects.
+The bonuses from the buff and the accessory itself do not stack with each other.
+
+[SECTION: Trivia]
+Prior to the
+1.2.4.101
+update, the Affliction granted buffs depending on the player's
+Stress
+level. Having under 500 stress would grant the buffs to the player and having over 6000 stress granted the buffs to all players on the same team.

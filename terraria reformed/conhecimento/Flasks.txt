@@ -1,0 +1,31 @@
+== Flasks ==
+
+[DESCRIPTION]
+Flasks are consumable potion items which provides the player with a buff that causes their melee , whip , and rogue attacks to inflict an additional debuff . The Calamity Mod adds three new flasks, as well as making Rogue able to use vanilla flasks.
+
+Flasks do not stack with each other; using a different flask will replace the existing flask buff. All flask buffs remain after player death.
+
+[SECTION: Flasks]
+Flask
+Recipe
+Imbue
+Inflicts debuff
+Flask of Brimstone
++
+@
+Weapon Imbue: Brimstone
+Brimstone Flames
+Flask of Crumbling
++ 2
+@
+Weapon Imbue: Crumbling
+Crumbling
+Flask of Holy Flames
++
+@
+Weapon Imbue: Holy Flames
+Holy Flames
+
+[SECTION: See also]
+Flasks
+on the Vanilla Wiki.

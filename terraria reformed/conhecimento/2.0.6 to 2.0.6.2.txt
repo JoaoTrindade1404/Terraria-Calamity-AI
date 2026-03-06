@@ -1,0 +1,122 @@
+== 2.0.6 to 2.0.6.2 ==
+
+[DESCRIPTION]
+The 2.0.6 update ported the mod to the November patch of tModLoader, version 2025.9.3.0. The 2.0.6.1 and 2.0.6.2 updates updated the donor list and Town NPC names, and fixed several bugs related to the 2.0.5 hotfix.
+
+[SECTION: Changes]
+Changes to the
+Brimstone Witch
+'s donor list:
+Added the following names:
+Aidan Spears, always-tired, Amandalias, andrew rodriguez, Ant Slime, ArcTwik, Arialen, Ariallis, Audrey Lynn Beemus, Axy Usagi, Azariah, Ballin, Barrett Turner, Bepzi25, Brio_Scarlet, Brodiero-Solar, Bwlstorm, c0d3_404, Carduelis, Careless_imp, Catkey, Charge Maniac, Chloe, Cosmore, CrazyGamer69, Creeper Hunter 2K0, Diamond Nife, DOGMA, DogVTF, Dragev, Easy Perrin, Entrian, Equinoxux, EternalGrayson, goo, haefer.goat.oats, Halleyvetica, Hamsting, helptree, Herr Feuer, Iptktp9, Johnny, Juneark, Justin, Kaitlyn-Kerbulon, KapryÅny, Kat Manklow, Kelt, Kiddorox, Kiwi_lol, Levi Sharpe, Liam Rafle, Lolmoeven, Luke Wakumoto, Lumenos, MalachiteWisp, MarioMan84, mARvOEoUS, Mint_loll, Misterbottle8, niceguysrage, nill bye, Nothin Purrsonal, Nova Solarius, NyxxyNightstar, OakhamSam, PantySlack, Pseulamitas, Qwertz, Red, Red X, Reece, Renavo, Roadie Roadster, Robert Yaron, Rowan Shane, schmoovi, Sharktank6, shredalert, SomeRandomPerson, Taelishe, Tethox, thalass, thanat.oshi, The Deer Who Sold The World, Thessyll, The Wither, Tsukara, twist, Umbara, Unreal Parrot, V00194, Vanillin, Vertigo, Voltron284, WatWouldJesusDo, weisslerren, Xtra, Xzier_Tengal, Yaggitarius, YashimaYamanata, and Zackstar02.
+Changed the following names:
+"Bewearium" to "Vyster".
+"MizzUltraViolet" to "MizzUltraViolet DamienTK".
+"Nathaniel" to "The Evolution".
+"Tobias" to "Chigbungus".
+"Woah" to "Sevenfold".
+Removed the names "Ben Shapiro", "Toasty", and "Xenocrona".
+Updated
+Thank You
+to reflect developer changes:
+Added "Big E" to the current developers list.
+Moved "Done" and "Tomat" back to the active developers list.
+Changed the name "Angel" to "Sunny".
+Added "Mihaii" to the retired developers list.
+Moved "enamoured" and "Hugekraken" to the retired developers list.
+Town NPC name changes:
+Added several new Town NPC names:
+"Ariallis" and "Shade" for the Bandit.
+"Perrin" for the Clothier.
+"Kanna" for the Dryad.
+"Gobby, Destroyer of Wallets" for the Goblin Tinkerer.
+"Baggute" for the Guide.
+"Hector Barbossa" and "Yarrim" for the Pirate.
+"Vela" for the Princess.
+"Aoi Kurashiki" for Santa Claus.
+"Kreutz" for the Steampunker.
+"Brio Scarlet" for the Stylist.
+"Puffer" for the Town Bunny.
+"Dali" and "Kiba" for the Orange Tabby Town Cat.
+"Big Blungus" and "Rimuru Tempest" for the Nerdy Town Slime.
+"Postman Hiss" for the Traveling Merchant.
+"Mike Cyclops" for the Wizard.
+"Daxie" and "Gwenhwyvar" for the Zoologist.
+Changed the name "Slap Battles" to "Intergaze" on the Traveling Merchant.
+Replaced "Drifter" on the Arms Dealer with "Magorfis Splunt the Greater Finklejim" on the Clothier.
+Replaced "Dorira" on the Demolitionist with "Mad Lad" on the Truffle.
+Replaced "Catalyst" on the Princess with "Cathlyn" on the Steampunker.
+Replaced "Chease" on the Town Cat with "Blunderbeard" on the Pirate.
+
+[SECTION: Fixes]
+Fixed syncing issues with
+Anti-Cyst Ointment,
+Anti-Tumor Ointment,
+Bleach Ball,
+Broken Water Filter,
+Sirenproof Earmuffs, and
+Voodoo Demon Voodoo Doll
+when exiting and re-entering a world, or in multiplayer.
+Fixed the name "Commander Frostbite" being spelled incorrectly in the Brimstone Witch's donor list.
+Fixed the name "Vorbis" appearing twice in the Brimstone Witch's donor list.
+Fixed
+Buzzkill
+firing multiple saws in multiplayer.
+Fixed Calamity's dash hotkey reintroducing
+Celestial Starboard
+significantly reducing dash distance while flying.
+Fixed
+Chalice of the Blood God
+causing
+Abyssal Mirror
+and
+Eclipse Mirror
+'s dodges to never trigger.
+Fixed Chalice of the Blood God causing
+Amidias' Blessing
+to never get cleared when taking damage.
+Fixed
+Coin of Deceit
+'s tooltip incorrectly stating it requires 85% of stealth for a stealth strike instead of 90%.
+Fixed the
+Display Flight Bar
+configuration option
+using an item icon in the configuration menu that no longer exists.
+Fixed the
+Remove Lava Drops From Lava Slimes
+configuration option not working properly.
+Fixed cooldown end sounds being audible through the entire world.
+Fixed the Difficulty Indicator's text descriptions sometimes appearing beyond the bounds of the textbox.
+Fixed the dodge and reflect global cooldown based on damage dodged being shorter than intended.
+Fixed
+The Evolution
+not increasing the damage of reflected projectiles.
+Fixed
+Gael's Greatsword
+only losing its Rage after switching to
+Sahara Slicers.
+Fixed
+Glorious End
+allowing the player to clip through tiles.
+Fixed
+The Hive Mind
+appearing on Boss Checklist in Crimson worlds, and
+The Perforators
+appearing on Boss Checklist in Corruption worlds.
+Fixed Mud Planetoid chests always containing Tin Bars and Lead Bars regardless of the world's ore type.
+Fixed
+Primordial Wyrm
+not being marked as defeated when killed.
+Fixed the Stealth Bar's info text still saying that stealth increases rogue critical strike chance.
+Fixed
+Superradiant Slaughterer
+'s saw launcher not disappearing when the player dies.
+Fixed
+Supreme Witch, Calamitas
+being able to fire projectiles in the brief time between brothers dying and the phase 2 transition.
+Fixed
+Wings of Rebirth
+never drawing the first frame of its animation.
+
+[SECTION: Removals]
+Removed a game tip about the Drunk Princess.

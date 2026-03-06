@@ -1,0 +1,18 @@
+== Geyser Shell ==
+
+[DESCRIPTION]
+The Geyser Shell is a pet summoning item that is dropped by Baby Flak Crabs when hit with any type of Bug Net . It summons a pet Flak Hermit that is undisguised and runs along the ground but will disguise itself once the player idles for too long. If the player moves too fast, it will curl up around itself to fly towards the player.
+
+[STATISTICS]
+Type: Pet summon
+Use time: 19 Average
+Tooltip: Summons a little flak hermit
+Grants Buff: Flak Hermit
+Buff tooltip: Little acid buggy
+Rarity: 
+Sell: 2
+Research: 1 required
+
+[DROP SOURCE]
+Baby Flak Crabwhen hit with any type ofBug Net → 1 (5%)
+

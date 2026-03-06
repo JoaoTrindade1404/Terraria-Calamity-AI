@@ -1,0 +1,37 @@
+== The Mutilator ==
+
+[DESCRIPTION]
+The Mutilator is a craftable post- Moon Lord broadsword that swings in a sweeping arc. Hitting enemies inflicts Laceration for 1 second and adds charge to the sword, increasing damage by 14.29% per charge. Charge decays over time if the sword does not hit enemies.
+
+At 7 charges, the sword creates a burst of 30 blood orbs and its charge is reset. Each blood orb collected reduces Potion Sickness cooldown by 0.33 seconds or increases natural life regeneration if the player does not have Potion Sickness.
+
+Its best modifier is Legendary .
+
+[STATISTICS]
+Type: Weapon
+Damage: 1005 True melee
+Knockback: 8 (Very Strong)
+Critical chance: 4%
+Use time: 30 Very Slow
+Velocity: 10
+Tooltip: Striking enemies empowers The Mutilator, increasing its damage At full charge, striking enemies causes a blood orb explosion Picking up these blood orbs reduces the duration of Potion Sickness
+Inflicts Debuff: Laceration 100% chance
+Debuff duration: 1 Second
+Debuff tooltip: You're a bloody mess
+Rarity: 
+Sell: 30
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Bloodstone Core
+5
+Result
+The Mutilator
+1

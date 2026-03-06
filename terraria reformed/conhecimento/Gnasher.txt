@@ -1,0 +1,25 @@
+== Gnasher ==
+
+[DESCRIPTION]
+The Gnasher is a Pre-Hardmode enemy that spawns on or near the surface of the Sulphurous Sea . It walks towards the player in an attempt to deal contact damage and inflict them with the Irradiated debuff .
+
+[STATISTICS]
+Type: Enemy
+Environment: Sulphurous Sea
+Damage: 25 / 50 / 66
+Max Life: 50 / 100 / 150
+Defense: 30
+KB Resist: 75% / 77.5% / 80%
+Inflicts debuff: Irradiated 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Your skin is burning off
+Immune to: 
+Banner: Gnasher Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Gnasher:
+"Though gnashers are relatively slow, these mutated snapping turtles boast an unnaturally strong shell. Attempting to kill and eat one would injure most creatures greatly due to its terrifying biting power and spiked shell easily capable of impaling flesh."
+The Gnasher is likely based off of the real-life
+snapping turtle, which both live in murky waters.

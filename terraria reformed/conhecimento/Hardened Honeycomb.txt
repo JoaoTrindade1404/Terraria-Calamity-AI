@@ -1,0 +1,31 @@
+== Hardened Honeycomb ==
+
+[DESCRIPTION]
+The Hardened Honeycomb is a Pre-Hardmode rogue weapon that is dropped by the Queen Bee . When used, it throws honeycomb projectiles that are slightly affected by gravity and shatter into 2 fragments upon collision with an enemy or tile. The honeycomb fragments fly in random directions and deal 100% of the weapon's base damage.
+
+Performing a stealth strike with Hardened Honeycombs will cause the next honeycomb thrown to deal 90% damage, spawn homing bees and grant the player the Honey buff upon hitting enemies.
+
+Its best modifier is Flawless .
+
+[STATISTICS]
+Type: Weapon
+Damage: 19 Rogue
+Knockback: 3 (Very Weak)
+Critical chance: 4%
+Use time: 18 Average
+Velocity: 14
+Tooltip: Fires a honeycomb that shatters into fragments Stealth strikes grant the honey buff on hit and spawn bees
+Grants Buff: Honey
+Buff duration: 10 seconds (Stealth strike hits)
+Buff tooltip: Life regeneration is increased
+Rarity: 
+Sell: 60
+Research: 1 required
+
+[DROP SOURCE]
+Queen Bee → 1 (25%)
+Treasure Bag (Queen Bee) → 1 (33.33%)
+
+[SECTION: Notes]
+Hardened Honeycomb stealth strike bees are affected by the
+Hive Pack.

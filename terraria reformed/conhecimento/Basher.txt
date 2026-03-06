@@ -1,0 +1,39 @@
+== Basher ==
+
+[DESCRIPTION]
+The Basher is a craftable Pre-Hardmode true melee broadsword with a custom swing animation. When used with its primary function (left-click), it inflicts the Irradiated and Poisoned debuffs . When used with its secondary function (right-click), it deals 2x damage and double knockback but knocks the player back.
+
+Its best modifier is Legendary .
+
+[STATISTICS]
+Type: Weapon
+Damage: 40 True melee
+Knockback: 7 (Strong)
+Critical chance: 4%
+Use time: 30 Very Slow
+Tooltip: Swings a rotten club that poisons and irradiates enemies on hit Holding Right Click while swinging will increase the club's damage, but will also knock you back on hit
+Inflicts Debuff: Irradiated 100% chance
+Debuff duration: 5 seconds
+Debuff tooltip: Your skin is burning off
+Inflicts Debuff: Poisoned 100% chance
+Debuff duration: 1.5 seconds
+Debuff tooltip: Slowly losing life
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Acidwood
+15
+Sulphuric Scale
+12
+Result
+Basher
+1

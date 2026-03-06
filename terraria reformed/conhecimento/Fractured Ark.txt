@@ -1,0 +1,76 @@
+== Fractured Ark ==
+
+[DESCRIPTION]
+The Fractured Ark is a craftable Pre-Hardmode melee weapon . It uses a custom swing animation and performs a simple combo of a downwards slash followed by an upwards one.
+
+Right-clicking with the weapon performs a parry attack that grants the player brief invincibility frames on direct hits and reduce the damage of projectiles. Successful parries will also fill up the weapon's charge.
+
+Its best modifier is Godly . It cannot get modifiers that affect size.
+
+[STATISTICS]
+Type: Weapon – Crafting material
+Damage: 35 Melee
+Knockback: 6.25 (Strong)
+Critical chance: 4%
+Use time: 22 Average
+Velocity: 15
+Tooltip: Right Click to extend the Ark out in front of you Hitting an enemy with it will parry them, granting you a small window of invulnerability Parrying empowers the next 10 swings of the sword, boosting damage and letting them throw projectiles A worn down and rusty blade once wielded against the evil of this world, ready to be of use once more
+Rarity: 
+Sell: 2
+Research: 1 required
+
+[SECTION: Parry and Charge System]
+Right-clicking performs a parry, where the Ark will get rapidly extended in front of the player. If an enemy is hit by the sword during the parry, the owner will gain a little more than half a second worth of invincibility. If a projectile is hit by the sword, the projectile's damage will be lowered by a maximum of 50 damage for one second. In both cases a sound effect will play and a line of text will pop up above the player  to indicate the parry was successful. After the parry finishes, successful or not, it will go on a cooldown, indicated by a rainbow bar above the player's head.
+The Fractured Ark possesses a unique charge system, being able to hold up to 10 charges indicated by a small rainbow bar over the sword's inventory sprite. Swinging the sword will consume one charge per swing, and landing a parry, be it on an enemy or a projectile will entirely refill the Ark's charges. When the ark holds any amount of charges, its damage will be multiplied by 1.5, the sword will get bigger, and each swing will fire a medium-ranged Ancient Beam projectile which deals 80% of the weapon's damage (Functionally 120% of the weapon's base damage, if accounting for the 1.5 damage multiplier from the Ark being charged up).
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Enchanted Sword
+1
+or
+Terragrim
+Purified Gel
+5
+Any Copper Bar
+10
+Result
+Fractured Ark
+1
+Used in
+Result
+Ingredients
+Crafting station
+Ark of the Ancients
+Fractured Ark
+Starfury
+Broken Hero Sword
+Mythril Anvil
+or
+Orichalcum Anvil
+total: 1 row(s)
+
+[SECTION: Notes]
+Due to the Ark's unique swing animation, it is entirely unaffected by the player's attack speed.
+The parry doesn't work on harmless or static projectiles, or if the projectile is too large.
+The parry lasts for 5.66 seconds, with the actual parry lasting a quarter of a second, and the remaining time being taken up by the cooldown.
+The parry cooldown applies to all of the Fractured Ark's upgrades.
+Parrying a projectile that deals less than 50 damage will make it completely harmless for one second, but it can still work on projectiles that deal more than 50 damage, although the player will still be hit by the projectile for the remaining amount of damage.
+This can make it dangerous to parry strong projectiles that inflict debuffs, since the player will be inflicted by them even when successfuly parrying.
+The paragraph describing the parry function is colored in a cornflower blue color (
+#6495ED ●
+)
+
+[SECTION: Tips]
+While parrying a projectile makes it harmless for a second, it may at times be preferable to directly hit an enemy with the parry to recieve the 0.58 seconds of invincibility, due to the latter providing immunity to every source of damage, while the former only reduces the damage of a single projectile.
+
+[SECTION: Trivia]
+The Fractured Ark was formerly known as the
+Ark of the Ancients. This name has since been taken by its successor, the
+Ark of the Ancients, which was itself previously named the
+True Ark of the Ancients.

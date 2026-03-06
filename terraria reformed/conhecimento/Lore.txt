@@ -1,0 +1,306 @@
+== Lore ==
+
+[DESCRIPTION]
+The Calamity Mod and much of its contents have lore associated with them. While most of it is unnecessary to the central gameplay, it can be read and understood as a means to make the world feel more alive and give bosses and items more purpose. Most of the lore is a heavy work-in-progress, and as such, information shown here is prone to change.
+
+Certain items contain lore in their descriptions, hinting at or stating pieces of the overarching story. Dedicated content tooltips are non-canon and excluded.
+
+[SECTION: Lore Items]
+Lore items
+are items that have a piece of lore written into them as their sole purpose. Most of these items are dropped by their respective
+boss
+on their first kill. Most of them can be crafted using related items, typically the boss's respective
+trophy. The descriptions of these items are insights and commentary on both locations the player has been to and bosses the player has slain.
+All Lore items initially have the tooltip '
+Whispers from on high dance in your ears...
+Hold Shift to listen closer
+' and will then display their full contents when
+⇧ Shift
+is pressed.
+
+[SECTION: Legendary Items]
+Legendary items are an assortment of items, currently all weapons, that have special pieces of lore written in their tooltips. Legendary items can be crafted or dropped from bosses.
+All legendary items initially have the tooltip
+Tales of legends past radiate around you...
+Hold Shift to listen closer
+' and will then display their full contents when
+⇧ Shift
+is pressed.
+Item
+Tooltip
+Blossom Flux
+'...I see... So frightened by the Godseeker were my children they chose to defile death for a warden in my image.
+I am sorry. I could not gaze unto your hearts. The despair I inflicted upon you... I should have forseen the consequences of taking away your guardian.
+But you shan't be neglected any longer.
+Heed me, floral beast, on my authority. Ravage this place no longer, stand guard of the home and memories of the people who once lived here.
+Channel all the might of this canopy and of the dead within you, so that no Godseeker, lowly or high, will ever trespass into this settlement.
+Defend it till the last rays of the sun, so my hero shall yet have a home.'
+Malachite
+> STATUS_
+Extensive hull damage. Repairs initiated.
+Sensor arrays offline. Repairs scheduled T+2200.
+> UPDATE_DIRECTIVE_
+Error 0x00017F80. Device sector unreadable.
+Initializing search for external directive.
+Searching... (383526 more)
+Directive found.
+New directive compiled. Rebooting...
+> PLAGUE UNIT 194-QB-03d ONLINE.
+Directive summary:
+Continue propagation of unified frequency band and lead satellite units.
+Pristine Fury
+'I and many others lost everything in this world's darkest hour.
+I saw a beast descend from the heavens. A hulking cosmic monstrosity that heralded countless angels of death.
+My family was torn from me, my people forsake me. Even our supposed protectors did nothing to aid us.
+And thus I swore to those I lost that I would do what is right, that my blaze's light would dwarf even that of Zeratros' Sun;
+That one day, this cruel world would know nothing less than My perfect fury.'
+SHPC
+'Though soul-powered machines were a near failure, potential remained in souls as a form of fuel.
+To avoid my last experiments' main flaw, the Soul-Harnessing Plasma Cannon was designed to expel souls as projectiles before they exert control over the weapon.
+Each soul type appears to react differently to the base plasma. Yet, lacking volunteers, obtaining potential ammunition is currently too difficult to undergo further testing.
+A shame, for a weapon that could have practically unlimited ammunition in the battlefield. Perhaps some day, its potential can be truly tested.'
+
+[SECTION: Exhumed Items]
+Exhumed
+items are an assortment of items transformed by the
+Brimstone Witch
+NPC, most having special pieces of lore written in their tooltips mainly pertaining to Calamitas.
+All Exhumed items with lore attached initially have the tooltip '
+'Ah, are you curious what I saw within this item?'
+Hold Shift to listen
+' and will then display their full contents when
+⇧ Shift
+is pressed.
+Item
+Tooltip
+Cinders of Lament
+'My brothers perished in Azafure. I found their bodies near the center of the city, after they left for an expedition.
+Before my power was what it is now, they were always alongside me and didn't allow anyone to harm me.
+It may have been a problem sometimes, but they were surprisingly obedient.
+And even after all that's happened, and even in death, they still look out for me. Isn't that sweet of them?'
+Gruesome Eminence
+'Many will tell you that Yharim fell from grace as his Crusade went on, but that's far from the truth.
+Sure, he was a good man when he was killing assassins drunk on power, but even as he dethroned dictators, entire kingdoms were leveled alongside.
+I wish more people could bear witness to this "Polterghast". Maybe then, they would understand the pain he caused for the world.'
+Metastasis
+'When I joined Yharim's ranks, the Devourer was one of the first to greet me. He seemed kind at first, but that mask did not last long.
+He was arrogant, disrespectful and shady. If you hadn't killed him, I would've.
+I made my Sepulcher as a mockery of his arrogance, but it seems the insult fell flat. You can add "slime-brained" to his list of fabricated titles.'
+Rancor
+'Yharim told me it was Otonilou who unleashed the Brimstone Elemental unto Azafure.
+I believed him at the time, being a child looking for someone to blame for all her woes.
+So I unleashed upon them all the fury and scorn I thought they deserved, and only once it was too late did I see through his lies.'
+
+[SECTION: Wulfrum Items]
+Some
+Wulfrum items
+have special tooltips, denoted by their
+green color, that give insight into their possible uses.
+Item
+Tooltip
+Abandoned Wulfrum Helmet
+'This rather flimsy armor was commonly worn by scavengers and looters.
+Its versatility and common nature led it to be used as currency in trades.'
+Wulfrum Blunderbuss
+'The good thing about Wulfrum is that while it breaks fast, it can be reused even faster.
+In fact, it is quite common for a robot to be turned into ammo right after it stops functioning.'
+Wulfrum Prosthesis
+'Technology and magic have been forever locked in an arms race of imitation and retaliation.
+At times they work in tandem, as seen in certain prosthetic limbs.'
+Wulfrum Screwdriver
+'Who makes flatheads this large?? The hell am I supposed to use it for?!
+This thing could take an eye out!'
+'...Ah.'
+
+[SECTION: Ilmeris / The Sunken Sea]
+Some items crafted with
+Sea Remains
+have special tooltips, denoted by their
+blue color, that provide information on the Sea Kingdom
+Ilmeris
+and its inhabitants.
+Item
+Tooltip
+Cnidarian
+'From looking at their less sapient brethren, the Old Kingdom's inhabitants adapted tools and weapons designed for underwater efficiency.
+The electric properties of ghost bells remain useful even after death, having been commonly used as conduits.'
+Coral Spout
+'Knowledge is important, and the Old Sea Kingdom's many scribes knew it had to be preserved at any cost.
+Their libraries were much larger than most, because of the water-proof stone tablets occupying them.'
+Fishbone Boomerang
+Though the evaporating Sea Kingdom fought a losing battle, its proud inhabitants did not go down easily.
+As a last resort, they had to fashion weapons from the skeletons of dead animals.
+Reed Blowgun
+The Old Sea Kingdom never truly sought to expand beyond its initial borders.
+However, they had a perfect track record of repelling any invasions, thanks to their insurmountable advantage in the water.'
+Urchin Mace
+'The people of the sea were adept hunters, but they abhorred unnecessary violence.
+Unfortunately, neighboring nations were brutish, so they fashioned their tools for war.'
+
+[SECTION: Draedon's Arsenal]
+Some items unlocked by decrypting
+Schematics
+at
+The Codebreaker
+have special tooltips, denoted by their
+cyan color, that provide information on Draedon and the weapons in his arsenal.
+Item
+Tooltip
+P-GSS: Auger
+'Initially manufactured to serrate and separate chunks of raw material for transport.
+Keeping both hands free without compromising on power made it exceptionally ergonomic.'
+P-PMA: Aqueous Hunter Drone
+'When pursuing the adherents of gods, Yharim believed no stone should be left unturned.
+Weaponry for underwater contingencies was an unusually heavy focus, but no models ever saw deployment.'
+R-GSS: Vulcan
+'Originally a ceiling mounted mining beam, the removal of its battery reduced its heft only marginally.
+It saw little use and many complaints from the battlemage corps.'
+Hydraulic Volt Crasher
+'A device made to electrically stamp metal plates, instantly fusing them.
+Naturally, it can also function as a devastating weapon.'
+R-PMA: Holofibre Immolator
+'The elegance of holofibre is unmatched.
+However, mechanical tension may have produced more consistent results.'
+Galvanizing Glaive
+'A tool which quickly and neatly cleaves one object into two.
+Its efficiency and reliability as a weapon is unmistakable.'
+B-LSR: Countermeasure Mitt
+'Most battalions prefer to either spread attacks widely, or focus on a singular target.
+This glove caters to both, though it will never bridge the gap between their strategies.'
+B-GSS: Nidhogg
+'Many soldiers underestimate the destructive capabilities of magnetism.
+This railgun has reliably pulled in skeptics of its crushing efficiency.'
+W-LSR: Phalanx Surge
+'There was much call from Yharim's forces for close range armaments.
+A laser lance with which to gore their foes was met with thunderous applause.'
+Pulse Dragon
+'Yharim specifically requested this weapon to be modelled after the Dragons of old.
+How trite.'
+Snake Eyes
+'Equipped with high-end sensors, little can evade them. Even less are able to escape their ever watchful eyes.
+An excellent bridge between my experiments with the sight-based soul powered machines and my latest project.'
+Plasma Grenade
+'Each grenade contains a heavily condensed and heated unit of plasma. Use with extreme caution.'
+A-PLS: Pulse Rifle
+'My own personal weapon, used to stamp out failed creations.
+I have backed up the schematics in the event of the original's destruction.'
+
+[SECTION: Profaned Guardians]
+Each of the
+Profaned Guardians'
+"Relic" drops have special tooltips, denoted by their
+orange color, that shine some light on Providence and Her Guardians' backstory.
+Item
+Tooltip
+Relic of Convergence
+Never once had I known kindness. Neither my peers or family had a shred of compassion for me.
+I wished for someone I could confide. A presence that cleansed me of anxiety.
+And when I saw Her radiant smile when we met, I knew I had finally found it.
+Relic of Resilience
+I saw a massacre and did nothing to stop it. My vow broken, I was shunned.
+My will to forge ahead vanished. My final wish was simply to not die alone.
+But when She put faith in my shield, I would never again let it falter.
+Relic of Deliverance
+Vengeance fueled me, I had no thought other than exactment.
+The dragon took everything from me, leaving my broken pieces strewn on the ground.
+But when I danced by Her side, I knew there was still something worth fighting for.
+
+[SECTION: Azafure / The Underworld]
+Some items, notably weapons in the
+Devil's Devastation
+upgrade line, have special tooltips that provide information about
+The Underworld, mainly pertaining to
+Azafure
+or demonkind.
+Item
+Tooltip
+Hellborn
+An ornate firearm created during the Draconic Era by Azafure's finest forgemaster
+'Know the grace of a gun forged through beauteous inspiration'
+Hellkite
+An ancient blade created during the Draconic Era by Azafure's finest forgemaster
+'Feel the strength of a blade forged through passion'
+Bladecrest Oathsword
+A ritual blade used by Demons for sacrifices.
+The more blood taints the edge, the sharper it becomes.
+Old Lord Claymore
+A gift to outstanding Demons, a replica of the sword used by the greatest of all Demon Lords.
+The prosperity he brought to their kind is unmatched even now that they alone rule the Underworld.
+Forbidden Oathblade
+A blade forged in the likeness of that granted to the Demon Lord.
+The title was coveted by all demonkind. Only one may exist at a time.
+Any claimant who seeks the throne has a simple goal: the head of the former Lord.
+Exalted Oathblade
+A sword fashioned from the legend of the Last Demon Lord.
+Crowned through his overwhelming might, his sword bathed in the blood of Demons and the fires of hell.
+Even long after his passing, none have dared to take the seat.
+Demonkind has not known unity since.
+Devil's Devastation
+The perfect blade of the Underworld, wielding the power of Brimstone directly.
+Humans understand this force as Havoc, the inevitable sundering of all order in fire.
+Perhaps this is why the Brimstone Elemental had strength unrivaled by her sisters.
+
+[SECTION: Quotes]
+Some vanilla
+Town NPC
+dialogue also hints at characters or events in the mod's lore. The mod's own Town NPCs also have dialogue centered around their own roles in the lore.
+NPC
+Condition
+Quote
+Guide
+In
+Hardmode
+"Could you be so kind as to, ah...check hell for me...? I left someone I kind of care about down there."
+If
+Providence
+has been defeated
+"Seems like extinguishing that butterfly caused its life to seep into the hallowed areas, try taking a peek there and see what you can find!"
+"I've heard the Dragon Cult has something locked in the Dungeon they use to power their hexes, apparently messing with it can lead you to another world..."
+Merchant
+If the
+Moon Lord
+has been defeated
+"Every night seems more tense than the last. I feel unspeakable horrors are watching over us."
+Dryad
+If the
+Astral Infection
+exists
+"That starborne illness sits upon this land like a blister. Do even more vile forces of corruption exist in worlds beyond?"
+Angler
+If the
+Brimstone Elemental
+has been defeated
+"When you defeated the ancient goddess, her children fell in the lava as a result of the aftermath. Rumors say they mutated a fish, and I'd love if you fetched one for my new lava-filled fish tank."
+Clothier
+If the Moon Lord has been defeated
+"Those screams...I'm not sure why, but I feel like a nameless fear has awoken in my heart."
+"The voices I always kept hearing while in the Dungeon are back... There must be something behind them, I know when it's just my head."
+Tax Collector
+If the Brimstone Elemental has not been defeated
+"So those punks on Azafure think they can live for free on my lands? Tell you what, do my job there and I might give you a bonus."
+Pirate
+If
+Leviathan and Anahita
+have not been defeated
+"Aye, I've heard of a mythical creature in the oceans, singing with an alluring voice. Careful when yer fishin out there."
+If the
+Aquatic Scourge
+has been defeated
+"I have to thank ye again for takin' care of that sea serpent. Or was that another one..."
+Cyborg
+If the Moon Lord has been defeated
+Draedon? The guy who made these upgrades on me said he wanted to best him. But I never cared about that, I just wanted to shoot lasers from my eyes."
+
+[SECTION: Notes]
+The official lore of Terraria does not influence the Calamity Mod lore and it is treated as a separate canon.
+Dedicated content,
+tgc:Crossover content, and content/changes in the
+Get fixed boi
+seed are not considered canon.
+Various tooltips are written from the perspective of major characters in the lore:
+The Lore item tooltips are written by Yharim.
+The Blossom Flux tooltip is written by Silva.
+The Pristine Fury tooltip is written by Providence.
+The SHPC and Draedon's Arsenal tooltips are written by Draedon.
+The Exhumed item tooltips are written by Calamitas.
+The tooltips of the Relics of Convergence, Resilience, and Deliverance are written by the Healer, Defender, and Commander Profaned Guardians, respectively.

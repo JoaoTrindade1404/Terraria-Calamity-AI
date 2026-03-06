@@ -1,0 +1,32 @@
+== Acrobatic Bobber ==
+
+[DESCRIPTION]
+The Acrobatic Bobber is a craftable Pre-Hardmode fishing accessory . While equipped, in addition to increasing the player's fishing power by 10, bobbers emit a green pulse ring in a random spot up to 17.68 tiles away from the bobber every 2.5-10 seconds while fishing conditions are valid. Each ring lasts until the next one spawns. Pressing movement keys moves the bobbers instead of the player. The player instantly performs a catch when a bobber intersects an active ring, halving the time to spawn the next ring.
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Increases fishing power by 10 Provides a fishing minigame Moving while fishing instead moves your bobbers Rings appear over time above the water's surface Touching a ring hooks an item onto the bobber Bobbers will automatically reel in hooked items upon landing back in the water
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Fishing Bobber
+1
+Aerialite Bar
+5
+Feather
+1
+Result
+Acrobatic Bobber
+1
+
+[SECTION: Notes]
+Pulse rings cannot appear on top of a solid tile or a tile space containing liquids, and cannot spawn outside the player's screen.

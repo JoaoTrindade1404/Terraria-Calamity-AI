@@ -1,0 +1,52 @@
+== Mounted Scanner ==
+
+[DESCRIPTION]
+The Mounted Scanner is a craftable Hardmode summon weapon . When used, it summons a floating machine that surrounds the player. When an enemy is nearby, the machine fires red laser beams at them every 2.08 seconds.
+
+Its best modifier is Ruthless . The Mythical modifier provides the widest array of stat bonuses, but these primarily affect the initial summon rather than the resulting minion. Additionally, minions cannot deal critical hits . The only lasting advantage a Mythical Mounted Scanner has over a Ruthless one is knockback .
+
+[STATISTICS]
+Type: Weapon
+Damage: 24 Summon
+Knockback: 2 (Very Weak)
+Mana cost: 10
+Use time: 24 Slow
+Tooltip: Summons a powerful scanner module above your head that fires lasers at nearby enemies
+Grants Buff: Mounted Scanner
+Buff tooltip: Powerful machinery surrounds you
+Rarity: 
+Sell: 4
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+The Mounted Scanner cannot be crafted until the
+Encrypted Schematic
+from the
+Space Bio-center Lab
+is decrypted. If the requirement has not been met, two lines of tooltip are added at the bottom of the item:
+You don't have sufficient knowledge to create this yet
+The Planetoid schematic must be deciphered first
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Mysterious Circuitry
+15
+Dubious Plating
+5
+Any Mythril Bar
+10
+Soul of Fright
+20
+Result
+Mounted Scanner
+1
+
+[SECTION: Notes]
+Aquatic Scourge
+takes only 50% damage from the Mounted Scanner.
+The Destroyer
+takes only 55% damage from the Mounted Scanner.

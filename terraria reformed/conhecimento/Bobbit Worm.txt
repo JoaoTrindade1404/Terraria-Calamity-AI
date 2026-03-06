@@ -1,0 +1,69 @@
+== Bobbit Worm ==
+
+[DESCRIPTION]
+The Bobbit Worm is an enemy that spawns in the 4th layer of the Abyss . It sits on the ground motionlessly while waiting for the player to get near it. Once the player is near it, it will rapidly extend itself towards the player to deal contact damage before quickly returning to its normal position. It inflicts the Hadopelagic Pressure debuff upon contact.
+
+[STATISTICS]
+Type: Enemy – Aquatic
+Environment: Abyss
+Banner: Bobbit Worm Banner
+
+[SECTION: Segments]
+Bobbit Worm Head
+Statistics
+Type
+Enemy
+–
+Aquatic
+Damage
+150 /
+300
+/
+405
+Max Life
+6000 /
+12000
+/
+13500
+Defense
+50
+KB
+Resist
+100%
+Inflicts
+debuff
+Hadopelagic Pressure
+100% chance
+Debuff duration
+5 seconds
+Debuff tooltip
+Rapidly sinking to a watery grave
+Immune to
+Bobbit Worm Segment
+Statistics
+Type
+Enemy
+–
+Aquatic
+Damage
+0
+Max Life
+100
+Defense
+0
+KB
+Resist
+0%
+
+[SECTION: Notes]
+While it is referred to as a worm, it does not act like a typical
+Worm AI
+enemy.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Bobbit Worm:
+"Hiding away in the darkest corners of the void to strike at unsuspecting prey, bobbit worms take full advantage of the Abyss' darkness. To live here, in the most extreme environment in the world, a creature must either be truly mighty, learn to use the environment to survive, or both."
+Its behavior mimics that of real
+bobbit worms, which also launch themselves from underground to attack nearby prey with their mandibles before receding again.

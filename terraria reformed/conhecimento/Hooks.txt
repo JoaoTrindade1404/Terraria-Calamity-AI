@@ -1,0 +1,54 @@
+== Hooks ==
+
+[DESCRIPTION]
+Hooks are tools which aid the player in traversing terrain. When used, hooks fire a chain that latches to a surface or platform and pulls the player towards it. The Calamity Mod currently adds two new hooks, and also augments the descriptions of vanilla hooks by adding various stats regarding tile reach, launch, and pull velocities.
+
+[STATISTICS]
+Type: Tool
+Research: 1 required
+
+[SECTION: Types]
+Item
+Source
+Reach
+(tiles)
+Velocity
+Hooks
+Latching
+Sell
+Rarity
+HM
+ML
+Notes
+Serpent's Bite
+Fishing
+in the
+Sunken Sea
+while in
+Hardmode
+28.125
+18
+2
+Simultaneous
+2
+40
+Can fire 3 times in rapid succession.
+Bobbit Hook
+Bobbit Worm
+after defeating
+Polterghast
+(33.33%)
+40
+25
+1
+Individual
+26
+Can fire 2 times in rapid succession.
+Two hooks can be fired, but only one may be latched at a time.
+
+[SECTION: See also]
+Hooks
+on the vanilla wiki.
+Wulfrum Acrobatics Pack, an
+accessory
+that changes the functionality of hooks.

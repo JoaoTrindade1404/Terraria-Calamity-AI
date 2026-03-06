@@ -1,0 +1,41 @@
+== Tesla's Amulet ==
+
+[DESCRIPTION]
+Tesla's Amulet is a craftable Pre-Hardmode accessory . While equipped, it spawns an electric aura around the player that deals 12 typeless damage and inflicts the Static Discharge and Galvanic Corrosion debuffs . The aura's damage value scales with the player's highest class' damage and does not affect critters and other passive NPCs .
+
+[STATISTICS]
+Type: Accessory
+Tooltip: Generates an electrifying field that slows enemies The field has reduced opacity if visibility is disabled Reduces the duration of the Static Discharge debuff
+Inflicts Debuff: Galvanic Corrosion 100% chance
+Debuff duration: 0.1 seconds
+Debuff tooltip: Your limbs have begun to corrode
+Inflicts Debuff: Static Discharge 100% chance
+Debuff duration: 1.5 seconds
+Debuff tooltip: Shocked by static electricity
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Aerialite Bar
+8
+Sea Prism
+8
+Stormlion Mandible
+4
+Result
+Tesla's Amulet
+1
+
+[SECTION: Tips]
+While the aura cannot slow down
+bosses
+barring the
+boss slow/stun mechanic, it is able to slow down minions that bosses summon, making them much more manageable.

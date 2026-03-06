@@ -1,0 +1,80 @@
+== Sea Serpent ==
+
+[DESCRIPTION]
+The Sea Serpent is a Hardmode enemy that spawns in the Sunken Sea . It is initially passive and swims in a loop underneath the player. After it takes damage, it becomes aggressive and tries to swim directly towards the player. It can swim through blocks and does not require water to move.
+
+[STATISTICS]
+Type: Burrowing Enemy – Aquatic
+Environment: Sunken Sea
+Max Life: 3000 / 6000 / 6750
+KB Resist: 100%
+Immune to: 
+Banner: Sea Serpent Banner
+
+[SECTION: Segments]
+Sea Serpent Head
+Statistics
+Type
+Burrowing Enemy
+–
+Aquatic
+Damage
+50 /
+100
+/
+135
+Max Life
+3000 /
+6000
+/
+6750
+Defense
+10
+KB
+Resist
+100%
+Sea Serpent Body
+Statistics
+Type
+Burrowing Enemy
+–
+Aquatic
+Damage
+0
+Max Life
+3000 /
+6000
+/
+6750
+Defense
+20
+KB
+Resist
+100%
+Sea Serpent Tail
+Statistics
+Type
+Burrowing Enemy
+–
+Aquatic
+Damage
+0
+Max Life
+3000 /
+6000
+/
+6750
+Defense
+30
+KB
+Resist
+100%
+
+[SECTION: Notes]
+Sea Serpents are able to deal contact damage while they are passive.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Sea Serpent:
+"Despite being one of the few carnivorous creatures to have ever existed in the Ilmeran Sea, even these serpents are unusually passive towards those they do not consider prey by the standards of elsewhere. The sea has only ever known one truly aggressive predator, and it abandoned a life of calming solitude years ago."

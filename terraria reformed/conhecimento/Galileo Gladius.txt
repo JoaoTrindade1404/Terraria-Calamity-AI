@@ -1,0 +1,100 @@
+== Galileo Gladius ==
+
+[DESCRIPTION]
+The Galileo Gladius is a craftable post- Moon Lord shortsword . When used with ⚒ Use / Attack (default: Left Click), the weapon rapidly stabs in front of the player with slightly varying angles, like the Gladius . Glowing blue energy extends a short distance from the weapon's tip with every stab, improving its range. Attacking enemies this way accumulates 1 Starburst per hit, a unique resource with a cap of 100; the player's current Starburst amount is tracked on the Cooldown Rack .
+
+If the player has at least 10 Starbursts, the blade can be thrown with ⚷ Open / Activate (default: Right Click); the thrown blade is connected to the player via a constellation chain. The blade gets impaled into enemies on impact and inflicts the Voidfrost debuff for 10 seconds, and the constellation chain remains connected. While the blade is impaled in an enemy, the player can free the blade in two ways:
+
+The thrown blade passes through tiles. If the thrown blade does not impact an enemy, it will quickly be reeled back into the player, consuming no Starbursts.
+
+Vega Stars have 5 pierce, last for 5 seconds before disappearing, and disappear upon impact with tiles.
+
+Its best modifier is Legendary .
+
+[STATISTICS]
+Type: Weapon
+Damage: 600 Melee
+Knockback: 10 (Extremely Strong)
+Critical chance: 4%
+Use time: 8 Very Fast
+Velocity: 10
+Tooltip: Rapidly stabs in front of the player, generating Starbursts on hit Right Click to throw the gladius on a constellation chain, impaling foes and inflicting Voidfrost When the blade is impaled, use Left Click or Right Click to free it Left Click pulls it free and deals high damage, consuming 10 Starbursts Right Click pulls yourself to the blade, allowing you to jump off the foe Jumping off a foe consumes 20 Starbursts and provides invincibility 'Figaro, magnifico'
+Inflicts Debuff: Voidfrost 100% chance
+Debuff duration: 10 seconds (Thrown blade)
+Debuff tooltip: The emptiness of space devours all warmth and life
+Rarity: 
+Sell: 35
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Gladius
+1
+Lumenyl
+8
+Ruinous Soul
+5
+Exodium Cluster
+15
+Result
+Galileo Gladius
+1
+
+[SECTION: Notes]
+Starbursts are a resource shared by all "Stratus" weapons. Starbursts disappear after the player has not held a Stratus weapon for 10 seconds.
+For each Starburst the player has, a small star will visually hover around the player, which can be one of several light colors. Collecting 10 Starbursts will cause the stars to converge into one larger star. For example, at 63 Starbursts, the player will be surrounded by six large stars and three small stars.
+Starbursts are accumulated for each enemy hit with a stab. For example, hitting three enemies with one stab will grant 3 Starbursts.
+The impaled blade will remain stuck inside enemies even if the player switches to another item. Pressing
+⚒
+Use / Attack
+or
+⚷
+Open / Activate
+while holding any other item will
+not
+cause a yank nor pull to occur. The blade will remain impaled until the player switches back to the Galileo Gladius item to perform a yank or pull.
+If the player does this, and waits for 10 seconds for their Starbursts to disappear while the blade is still impaled, the player will not be able to perform a pull; pressing
+⚷
+Open / Activate
+will do nothing at all. Pressing
+⚒
+Use / Attack
+will simply release the blade from the enemy, dealing only the weapon's base damage and releasing no Vega Stars.
+There is no maximum distance to the constellation chain connecting the player to the impaled blade. Performing a pull on an impaled enemy a far distance away
+will
+reel the player in the entire distance at a fixed speed until they make contact (assuming no tiles are in the way), and they will be invincible for the entire duration.
+Likewise, there is no maximum amount of time the blade can remain impaled. It will remain impaled indefinitely until the player yanks or pulls.
+However, the blade
+will
+be reeled back to the player if the impaled enemy despawns, which is likely to happen at far enough distances.
+The blue energy extending the weapon's stab hitbox will still count as a
+true melee
+hit for items such as the
+Hide of Astrum Deus.
+
+[SECTION: Trivia]
+Galileo
+was known as the "Father of observational astronomy" due to his massive contributions to the field, fitting for this weapon's stellar theme.
+Gladius
+is the Latin word for "Sword". Latin was a widely used language in scholarly fields during the era Galileo was alive.
+The "Vega Star" projectiles are a reference to
+Vega, the brightest star in the constellation of Lyra and one of the brightest stars in the night sky as a whole.
+The last line in the tooltip is a reference to the song
+Bohemian Rhapsody
+by
+Queen, which in turn is a reference to the opera
+The Barber of Seville.
+The pull-latch attack was inspired by the "Bash" ability from
+Ori and the Blind Forest
+as well as
+Byleth
+'s "Up Special" from
+Super Smash Bros. Ultimate.
+Galileo Gladius shares code with the
+special swords, but its base functionality is still that of a shortsword.

@@ -1,0 +1,42 @@
+== Animus ==
+
+[DESCRIPTION]
+The Animus was a craftable post- Moon Lord broadsword that autoswung. Hitting an enemy applied the Brimstone Flames debuff for a significantly long time of 100 seconds. Animus changed its base damage every time it striked an enemy, choosing a weighted value at random from the following options:
+
+Its best modifier was Legendary .
+
+[STATISTICS]
+Type: Weapon
+Damage: 800 Melee
+Knockback: 20 (Insane)
+Critical chance: 4%
+Use time: 10 Fast
+Tooltip: Randomizes its damage on enemy hits
+Inflicts Debuff: Brimstone Flames 100% chance
+Debuff duration: 5 seconds
+Debuff tooltip: Rapid health loss
+Rarity: 
+Sell: 1
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Draedon's Forge
+Ingredient(s)
+Amount
+Blade of Enmity
+1
+Shadowspec Bar
+5
+Result
+Animus
+hist
+1
+
+[SECTION: Notes]
+The average base damage of Animus was 2,410.
+(800 * 0.25) + (1200 * 0.25) + (1800 * 0.20) + (3000 * 0.15) + (6000 * 0.10) + (10000 * 0.05) = 2,410
+
+[SECTION: Trivia]
+Animus can mean either "hostility or ill feelings" or "motivation to do something".
+Animus in Latin translates roughly to "heart", "mind", and "spirit".

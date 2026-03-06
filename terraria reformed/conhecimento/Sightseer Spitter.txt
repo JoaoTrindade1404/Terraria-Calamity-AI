@@ -1,0 +1,53 @@
+== Sightseer Spitter ==
+
+[DESCRIPTION]
+The Sightseer Spitter is a Hardmode enemy that spawns in the Astral Infection . It circles around the player before periodically ramming towards them to deal contact damage. It will also occasionally fire Seeker Spit, a projectile with a double helix trail. It will emit dust from its mouth shortly before firing, telegraphing its attack. If the enemy takes damage, its attack will reset.
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: Astral Infection
+Damage: 50 / 100 / 135 (pre- Astrum Aureus ) 85 / 170 / 228 (post- Astrum Aureus )
+Max Life: 500 / 1000 / 1500 (pre- Astrum Aureus ) 750 / 1500 / 2250 (post- Astrum Aureus )
+Defense: 35 (pre- Astrum Aureus ) 45 (post- Astrum Aureus )
+KB Resist: 20% / 28% / 36% (pre- Astrum Aureus ) 30% / 37% / 44% (post- Astrum Aureus )
+Inflicts debuff: Astral Infection 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Your flesh is melting off
+Immune to: 
+Banner: Sightseer Spitter Banner
+
+[SECTION: Seeker Spit]
+Seeker Spit
+Statistics
+Type
+Projectile
+Damage
+45 (pre-
+Astrum Aureus
+)
+75 (post-
+Astrum Aureus
+)
+Max Life
+1
+Defense
+0
+KB
+Resist
+100%
+Inflicts
+debuff
+Astral Infection
+100% chance
+Debuff duration
+3 seconds
+Debuff tooltip
+Your flesh is melting off
+Sounds
+Killed
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Sightseer Spitter:
+"What once were wandering eyes have been transformed into something else entirely. Rather than attempting to rush their enemies, they now primarily spit an infectious saliva from what was their mouths as a weapon."

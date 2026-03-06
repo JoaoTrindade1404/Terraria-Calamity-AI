@@ -1,0 +1,33 @@
+== Heavy Bleeding ==
+
+[DESCRIPTION]
+Heavy Bleeding is a debuff that causes players or enemies to lose 4 or 40 health per second respectively.
+
+[SECTION: Resistances]
+The player can become immune to Heavy Bleeding by equipping the following items:
+Item
+Blood Pact
+Chalice of the Blood God
+
+[SECTION: Causes]
+From player
+From NPCs
+From
+Duration
+Chance
+Great Sand Shark
+3 seconds (Contact)
+100%
+Ravager Claw
+4 seconds (Contact, Pre-
+)
+100%
+Ravager Head
+3 seconds (Nuke, Pre-
+)
+100%
+The Old Duke
+5 seconds (Contact Phase 3)
+4 seconds (Contact Phase 2)
+3 seconds (Contact Phase 1)
+100%

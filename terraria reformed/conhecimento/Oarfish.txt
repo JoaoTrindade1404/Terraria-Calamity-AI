@@ -1,0 +1,87 @@
+== Oarfish ==
+
+[DESCRIPTION]
+The Oarfish is an enemy that spawns in the 2nd and 3rd layers of the Abyss . It is a long enemy with multiple segments. Like most Abyss enemies, it will not attack the player unless they get too close, or they attack it first. It attacks by using its very long body to trap the player.
+
+[STATISTICS]
+Type: Burrowing Enemy – Aquatic
+Environment: Abyss
+Max Life: 4000 / 8000 / 9000
+KB Resist: 100%
+Immune to: 
+Banner: Oarfish Banner
+
+[SECTION: Segments]
+Oarfish Head
+Statistics
+Type
+Burrowing Enemy
+–
+Aquatic
+Damage
+60 /
+120
+/
+162
+Max Life
+4000 /
+8000
+/
+9000
+Defense
+10
+KB
+Resist
+100%
+Inflicts
+debuff
+Crush Depth
+100% chance
+Debuff duration
+2 seconds
+Debuff tooltip
+Crushed by aquatic pressure
+Oarfish Body
+Statistics
+Type
+Burrowing Enemy
+–
+Aquatic
+Damage
+0
+Max Life
+4000 /
+8000
+/
+9000
+Defense
+20
+KB
+Resist
+100%
+Oarfish Tail
+Statistics
+Type
+Burrowing Enemy
+–
+Aquatic
+Damage
+0
+Max Life
+4000 /
+8000
+/
+9000
+Defense
+30
+KB
+Resist
+100%
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Oarfish:
+"Oarfish are known for laying thousands or even millions of eggs in astonishingly quick gestation cycles. These eggs are the most abundant source of food in the Abyss, being part of the reason even the smallest and least threatening creatures can live in the otherwise near inhospitable depths of the sea."
+Oarfish
+in real life live in deep sea away from turbulent, shallow water. The name likely refers to the discarded belief that the fish use their pelvic fins to "row" through water.

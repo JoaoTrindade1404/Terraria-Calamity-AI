@@ -1,0 +1,251 @@
+== Eater of Worlds ==
+
+[DESCRIPTION]
+"That measly thing, devouring a planet? Ridiculous."
+
+The Eater of Worlds is a Pre-Hardmode boss that is intended to be fought after Crabulon .
+
+It is the Corruption counterpart to the Brain of Cthulhu .
+
+[STATISTICS]
+Type: Boss – Burrowing Enemy
+Environment: The Corruption
+Max Life: 10,050 / 15,120 / 18,816 / 19,224 / 22,007
+KB Resist: 100%
+Inflicts debuff: Weak 5% chance
+Debuff duration: 10 minutes
+Debuff tooltip: Physical abilities are decreased
+Immune to: 
+
+[SECTION: Spawn]
+The Eater of Worlds is summoned by destroying 3
+Shadow Orbs
+in the
+Underground Corruption. The player can also use the
+Worm Food
+in the Corruption. It can be summoned at any time.
+
+[SECTION: Segments]
+Eater of Worlds Head
+Statistics
+Type
+Burrowing Enemy
+Environment
+The Corruption
+Damage
+22 /
+48
+/
+60
+/
+72
+/
+90
+(Contact)
+48
+/
+72
+(Cursed Fireball)
+Max Life
+150 /
+210
+/
+294
+/
+267
+/
+373
+Defense
+2 /
+4
+/
+8
+KB
+Resist
+100%
+Inflicts
+debuff
+Cursed Inferno
+100% chance
+Debuff duration
+1-3 seconds (Cursed Fireball)
+Debuff tooltip
+Losing life
+Inflicts
+debuff
+Shadowflame
+100% chance
+Debuff duration
+2 seconds (Shadow Fireball)
+Debuff tooltip
+Losing life
+Sounds
+Cursed Fireball
+Shadow Fireball
+Eater of Worlds Body
+Statistics
+Type
+Burrowing Enemy
+Environment
+The Corruption
+Damage
+13 /
+20
+/
+30
+/
+45
+/
+31
+(Contact)
+64
+/
+96
+(Vile Spit)
+Max Life
+150 /
+210
+/
+294
+/
+267
+/
+373
+Defense
+4 /
+6
+KB
+Resist
+100%
+Sounds
+Vile Spit
+Eater of Worlds Tail
+Statistics
+Type
+Burrowing Enemy
+Environment
+The Corruption
+Damage
+11 /
+17
+/
+26
+/
+26
+/
+39
+Max Life
+150 /
+210
+/
+294
+/
+267
+/
+373
+Defense
+8 /
+10
+KB
+Resist
+100%
+
+[SECTION: Behavior]
+Has increased
+damage reduction
+for a few seconds after spawning, to prevent cheap kills. It has 67 /
+72
+/
+64
+/
+77
+/
+59
+segments. Vile Spit fired from its body segments will always inflict the
+Weak
+debuff
+for 1 second, with a 50% chance to inflict it for 2 seconds, a 20% chance to inflict it for 12 seconds, and a 10% chance to inflict it for 1 minute.
+In
+Revengeance Mode
+Segment count decreased to 64 segments.
+Eater of Worlds will become enraged if fought outside of the Underground Corruption, gaining the ability to fly towards the player if the boss cannot reach them.
+Individual segments do not drop
+Demonite Ores
+or
+Shadow Scales
+when killed.
+Splitting segments are able to regain health based on their overall health.
+Always fires vile spit and fire rate increases as its health lowers.
+Fires cursed fireballs when below 80% health and fire rate speed decreases as health lowers.
+Slightly increased velocity for each time a new head spawns, but it will only gain this velocity if it is far enough away from the player.
+Gains increased speed and acceleration when below 20% health.
+Increased speed and acceleration boosts when below 40%, and again when below 20% health.
+In
+Death Mode
+Four worms are spawned at once.
+Segment count decreased to 59 segments.
+Always fires vile spit and fire rate increases as its health lowers.
+Gains increased speed at all times.
+Gains increased speed when below 10% health, and again when below 5%.
+Gains predictive movement when below 5% health.
+Burrow speed is increased.
+Enrage distance is decreased.
+This is further decreased under 10% health.
+Shadowflame fireballs replaces cursed fireballs, which can go through tiles, and the rate at which fireballs are shot out is massively increased if the boss has recently been damaged.
+It will also fire shadowflame fireballs at the start of the fight instead of 80% health.
+Can fly at players who are out of reach easier. It will also get increased acceleration and top speed as its health decreases.
+The head segment as well as every other body segment gains 50% DR and double defense.
+During the
+Boss Rush
+Maximum health increased to 2,500,000 /
+3,500,000
+/
+4,550,000.
+Becomes immune to all
+debuffs
+except
+Enraged
+and
+Shellfish Claps.
+Has 99% damage reduction for the first ten seconds after spawning, which smoothly scales down to 60%.
+It is less aggressive.
+
+[SECTION: Resistances]
+All segments take reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+All segments take 20% damage from grenade-type projectiles. A list of affected projectiles is below.
+Resisted grenades
+[link]
+Click/tap here
+to reveal this content.
+(there may be a slight delay)
+[/link]
+This table requires JavaScript to be enabled and site tooltips to be turned on to be displayed.
+You can also
+view the data
+on another page.
+Additionally, all segments take:
+50% damage from the
+Demon Scythe
+and all
+true melee
+hits.
+60% damage from the
+Sky Glaze
+'s feathers.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating the Eater of Worlds, including
+weapon
+and
+arena
+recommendations, see
+Guide:Eater of Worlds strategies.
+
+[SECTION: Trivia]
+If the Vanilla Calamity Mod Music is enabled, the vanilla Boss 1
+theme
+will be replaced with
+Menace of the Chasms, which was composed by
+Heart Plus Up!.

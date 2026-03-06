@@ -1,0 +1,26 @@
+== Septic Skewer ==
+
+[DESCRIPTION]
+The Septic Skewer is a post- Moon Lord ranged weapon that is dropped by The Old Duke . When used, it launches a harpoon that pierces infinitely and is unaffected by gravity. The harpoon returns to the player after traveling 125 blocks or upon tile collision, gaining extra speed and randomly releasing bacteria particles on its way back. Bacteria particles deal 40% of the harpoon's damage, can travel through solid blocks, and decelerate to a stop before disappearing after contacting an enemy or five seconds have passed. Both the harpoon and its bacteria inflict the Sulphuric Poisoning debuff .
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 272 Ranged
+Knockback: 7.5 (Very Strong)
+Critical chance: 4%
+Use time: 12 Fast
+Velocity: 50 effective
+Tooltip: Launches a vile chained harpoon infested with toxins Harpoons stick into enemies and inflict Sulphuric Poisoning for a long time After being impaled for one second, harpoons rip themselves back out and spray damaging gores Press ⚷ Open / Activate to manually rip out all harpoons, dealing bonus damage Enemies close to death are dragged back with returning harpoons and executed when they reach you Executions heal you for 25 health and launch an additional harpoon automatically
+Inflicts Debuff: Sulphuric Poisoning 100% chance
+Debuff duration: 3 seconds (Harpoon) 2 seconds (Bacteria)
+Debuff tooltip: The acidic water burns away your flesh
+Rarity: 
+Sell: 35
+Research: 1 required
+
+[DROP SOURCE]
+The Old Duke → 1 (25%)
+Treasure Bag (The Old Duke) → 1 (33.33%)
+

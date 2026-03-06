@@ -1,0 +1,37 @@
+== Crush Depth ==
+
+[DESCRIPTION]
+Crush Depth is a water debuff inflicted by most Abyss enemies and weapons . If inflicted on an enemy, they will lose 50 health per second. If inflicted on the player, they will instead lose 9 health per second.
+
+Additionally, if a player is inflicted with Crush Depth while in the Abyss, their breath meter will drain more quickly.
+
+[SECTION: Resistances]
+The
+Depths Charm
+negates the increased breath drain caused by Crush Depth.
+
+[SECTION: Causes]
+From player
+From NPCs
+From
+Duration
+Chance
+Bloatfish
+5 seconds
+100%
+Devil Fish
+3 seconds
+100%
+Giant Squid
+3 seconds
+100%
+Gulper Eel Head
+5 seconds
+100%
+Oarfish Head
+2 seconds
+100%
+
+[SECTION: Trivia]
+Crush depth
+is the rated lowest depth a submarine can go before imploding.

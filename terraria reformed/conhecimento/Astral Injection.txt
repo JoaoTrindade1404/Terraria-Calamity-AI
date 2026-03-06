@@ -1,0 +1,68 @@
+== Astral Injection ==
+
+[DESCRIPTION]
+The Astral Injection is a craftable Hardmode buff potion . Upon consumption, it grants the Astral Injection buff , which provides +120 mana regen per second at the cost of the player losing 5 health and being inflicted with the Mana Sickness debuff .
+
+[STATISTICS]
+Type: Potion
+Use time: 17 Average
+Tooltip: Restores 120 mana per second Lower your health by 5 and inflicts Mana Sickness when used
+Grants Buff: Astral Injection
+Buff duration: 5 seconds
+Buff tooltip: Extreme mana recovery
+Inflicts Debuff: Mana Sickness 100% chance
+Debuff duration: 2.5 seconds
+Debuff tooltip: Magic damage reduced
+Rarity: 
+Sell: 2
+Research: 30 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Alchemy Table
+Ingredient(s)
+Amount
+Bottled Water
+15
+Blood Orb
+5
+Aureus Cell
+1
+Result
+Astral Injection
+15
+Crafting Station
+Alchemy Table
+Ingredient(s)
+Amount
+Bottled Water
+15
+Starblight Soot
+4
+Aureus Cell
+1
+Result
+Astral Injection
+15
+
+[SECTION: Notes]
+This item essentially acts as a mana potion that restores 600 mana, over a time of 5 seconds, which is superior to
+Supreme Mana Potions
+later in the game. However, they are not automatically consumed by the
+Mana Flower
+or
+Ethereal Talisman
+and are arguably harder to obtain en masse.
+The damage inflicted by using this item does not get affected by
+defense
+or
+damage reduction
+and will not reset
+adrenaline
+while fighting a
+boss.
+
+[SECTION: Trivia]
+This item's name is a pun based on the Astral Infection biome.
+If the player is killed by the damage inflicted upon consumption of the potion, the death message "<PlayerName>'s blood vessels burst from drug overdose." will display.

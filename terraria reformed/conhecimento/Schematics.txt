@@ -1,0 +1,178 @@
+== Schematics ==
+
+[DESCRIPTION]
+Schematics are items found in all five Bio-center Labs . They are used to unlock various items crafted with Dubious Plating and Mysterious Circuitry by decrypting them with Draedon Power Cells at The Codebreaker .
+
+[STATISTICS]
+Type: Miscellaneous
+Use time: 20 Average
+Rarity: 
+Sell: No value
+Research: 1 required
+
+[SECTION: Types]
+Variant
+Tooltip
+Codebreaker
+Component Required
+Power Cell
+Cost
+Decryption Message
+Unlocks
+Schematic (Sunken Sea)
+Finely detailed diagrams of numerous devices and weaponry dance across the holographic screen.
+Picking up this item or holding it in your inventory permanently unlocks new recipes
+n/a
+n/a
+The weaponry I supply to the workers of the laboratories is weak. Hardly suited for battle.
+However, they suffice for self defense against any lab mechanisms or creations which may have gone rogue.
+Addendum: For those who think themselves powerful, search the upper bounds of this planet's atmosphere for a structure similar to that of the Sunken Seas.
+I will know by the end if you are worthy of battling my creations.
+Decryption Computer
+P-GSS: Auger
+Lab Turret
+Onyx Turret
+P-PLS: Pulse Pistol
+P-PMA: Aqueous Hunter Drone
+P-TSL: Short Circuit
+P-LSR: Aerial Tracker
+Water Turret
+Encrypted Schematic (Planetoid)
+Requires a Codebreaker with a basic decryption computer to decrypt
+Decryption Computer
+500
+Within an army, as weapons do, the soldiers serve different purposes. That distinction is crucial, as the wrong tool in the wrong hands—no matter how potent—may as well be a wooden club.
+Addendum: Seek out my base of operations closest to the Lihzahrd's home. I wish you the best of luck with all sincerity, for it has been a long time since I have had a worthy test subject.
+Fire Turret
+R-PLS: Pulse Grenade
+R-GSS: Vulcan
+Hydraulic Volt Crasher
+Ice Turret
+Laser Turret
+Long Ranged Sensor Array
+R-PMA: Holofibre Immolator
+Mounted Scanner
+Encrypted Schematic (Jungle)
+Requires a Codebreaker with a fine tuned, long range sensor to decrypt
+Long Ranged Sensor Array
+950
+As rank progresses, so often does the lethality of equipment. In the hands of competent soldiers, the weapons have the ability to make change. However, competent soldiers take no action but orders from above.
+Addendum: If you read this, you have come far. Do not disappoint. Go now to Hell, for the next component stored in what were once my forges.
+Abombination
+Advanced Display
+Galvanizing Glaive
+B-LSR: Countermeasure Mitt
+B-GSS: Nidhogg
+Plague Turret
+Pulse Turret Remote
+System Bane
+Encrypted Schematic (Underworld)
+Requires a Codebreaker with a sophisticated display to decrypt
+Advanced Display
+1750
+Only the highest ranking in the battalions of the Yharim's army held these weapons. However these are still not my most potent tools. Those...characters could not be trusted with them.
+Addendum: The final piece remains. Travel now from the hottest fire this land has to offer, to the most frigid cold. I cannot deny having some sense of poetic symmetry.
+W-LSR: Phalanx Surge
+Plasma Caster
+Pulse Dragon
+Snake Eyes
+Voltage Regulation System
+Wave Pounder
+Encrypted Schematic (Ice)
+Requires a Codebreaker with a complex voltage regulation system to decrypt
+Voltage Regulation System
+5000
+I have since made progress to even greater weapons than these, but they remain creations to be proud of. No progress can be made without a desire that comes from dissatisfaction.
+Addendum: The time has come. You are ready.
+The Anomaly's Nanogun
+Auric Quantum Cooling Cell
+Phaseslayer
+Plasma Grenade
+Pole Warper
+A-PLS: Pulse Rifle
+Tesla Cannon
+
+[SECTION: Crafting]
+Recipes
+These items can only be crafted if the player has ever picked up the respective schematics in their inventory before. They can also be crafted if the world was created before the
+1.5.0.001
+update.
+Result
+Ingredients
+Crafting station
+Encrypted Schematic (Ice)
+Mysterious Circuitry
+(10)
+Dubious Plating
+(10)
+Glass
+(50)
+Iron Anvil
+or
+Lead Anvil
+Encrypted Schematic (Jungle)
+Mysterious Circuitry
+(10)
+Dubious Plating
+(10)
+Glass
+(50)
+Encrypted Schematic (Planetoid)
+Mysterious Circuitry
+(10)
+Dubious Plating
+(10)
+Glass
+(50)
+Encrypted Schematic (Underworld)
+Mysterious Circuitry
+(10)
+Dubious Plating
+(10)
+Glass
+(50)
+Schematic (Sunken Sea)
+Mysterious Circuitry
+(10)
+Dubious Plating
+(10)
+Glass
+(50)
+total: 5 row(s)
+
+[SECTION: Trivia]
+The drawings on the schematics each depict their respective
+Codebreaker
+components that they unlock.
+Additionally, the colored indicators on each schematic correspond with the respective biomes they are found in:
+The Underworld schematic's indicator is orange.
+The Ice schematic's indicator is white.
+The Jungle schematic's indicator is green.
+The Planetoid schematic's indicator is yellow.
+The Sunken Sea schematic's indicator is teal.
+Despite the Planetoid schematic's description mentioning a wooden club, there is no such weapon in the Calamity Mod. The
+Ogre
+mini-boss in vanilla Terraria wields a giant wood club as his weapon, but it is unobtainable. While the
+Ogre's Club
+is depicted as a wooden club weapon, it is a pet-summoning item.
+Decrypting every schematic requires a total of 8200 Draedon Power Cells.
+It would take a single Power Cell Factory a total of 34 hours and 10 minutes of real time to generate this amount of Draedon Power Cells.
+
+[SECTION: Gallery]
+The background page of every Schematic entry.
+The Ice Schematic's illustration, featuring the
+Snow biome
+with an
+Ice Elemental
+and a
+Cryon.
+The Jungle Schematic's illustration, featuring the Jungle biome with a
+Snatcher.
+The Sunken Sea Schematic's illustration, featuring the Sunken Sea biome with
+Ghost Bells.
+The Planetoid Schematic's illustration, featuring a
+planetoid.
+The Underworld Schematic's illustration, featuring the
+Brimstone Crag
+with
+Scryllars.

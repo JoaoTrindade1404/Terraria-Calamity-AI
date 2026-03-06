@@ -1,0 +1,40 @@
+== Void Vortex ==
+
+[DESCRIPTION]
+The Void Vortex is a craftable post- Moon Lord wand that is a direct upgrade to the Voltaic Climax . When used, it summons a circular spread of 12 tile-ignoring electric orbs along with a larger orb in the center of the ring at the cursor's position that deals 400% of the weapon's damage. The outer orbs quickly converge into the larger orb and space out from each other upon collision, causing the larger orb to explode into 12 homing smaller orbs that deal 66% of the weapon's damage and can pass through tiles. If there are enemies nearby, each outer orb will fire one electric beam at them consecutively that ignores immunity frames but cannot target enemies through tiles. The large orb, smaller orbs, and beams inflict the Auric Rebuke debuff .
+
+Its best modifier is Mythical . However, the weapon's knockback will not be affected due to already being 0.
+
+[STATISTICS]
+Type: Weapon
+Damage: 210 Magic
+Knockback: 0 (No Knockback)
+Mana cost: 60
+Critical chance: 4%
+Use time: 49 Snail
+Velocity: 12
+Tooltip: Conjures a swirling vortex of supercharged magnet spheres around the cursor that explodes into a storm of homing mini spheres
+Inflicts Debuff: Auric Rebuke 100% chance
+Debuff duration: 3 seconds (Large orb, small orbs) 1.5 seconds (Beams)
+Debuff tooltip: Your cells are violently bouncing off each other
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Voltaic Climax
+1
+Auric Bar
+5
+Result
+Void Vortex
+1
+
+[SECTION: Notes]
+The Void Vortex only deals 80% damage to
+XM-05 Thanatos.

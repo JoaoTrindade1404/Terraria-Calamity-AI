@@ -1,0 +1,67 @@
+== Norfleet ==
+
+[DESCRIPTION]
+The Norfleet is a craftable post- Moon Lord ranged weapon . When used, it fires 3 purple energy spheres in a tight spread, which go through tiles and explode violently on impact with an enemy. Spheres deal 33.33% damage, and explosions deal 16.67% damage which decrease by 3.33% for each subsequent hit. Each sphere inflicts a different debuff depending on the color in its center: Daybroken for the red sphere, Plague for the green sphere, and Electrified for the blue sphere. Every 3 shots, the weapon will recharge for 4 seconds with a unique animation and sound effect, during which the player cannot fire the weapon nor switch to any other item.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 7077 Ranged
+Knockback: 15 (Insane)
+Critical chance: 4%
+Use time: 70 Snail
+Velocity: 30
+Tooltip: Fires a cluster of erratic energy spheres that each contain a different element Every three shots the weapon must recharge its energy to reload 'Blows up everything!'
+Inflicts Debuff: Daybroken 100% chance
+Debuff duration: 5 seconds (Red Sphere)
+Debuff tooltip: Incinerated by solar rays
+Inflicts Debuff: Plague 100% chance
+Debuff duration: 5 seconds (Green Sphere)
+Debuff tooltip: Rotting from the inside
+Inflicts Debuff: Electrified 100% chance
+Debuff duration: 5 seconds (Blue Sphere)
+Debuff tooltip: Moving hurts!
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Stellar Cannon
+1
+Cosmilite Bar
+8
+Darksun Fragment
+20
+Result
+Norfleet
+1
+
+[SECTION: Notes]
+Unlike many weapons, this weapon fires when the appropriate key is released instead of pressed. Holding down the key without releasing it will result in the weapon only being held out.
+The weapon's limit of 3 shots per reload can be bypassed by swapping to a different Norfleet item. However, attempting to fire more than 3 shots in a row without reloading causes a
+unique sound
+to play, along with the shots becoming hostile and turning around to home in on the player. These shots deal the same damage as the weapon, usually killing the player instantly.
+Dying in this method gives a unique death message.
+If the player somehow survives the initial hit, they will be inflicted with
+Miracle Blight
+and
+Vulnerability Hex
+for 15 seconds, along with having their health constantly drained. In addition, the player will be unable to swap off of the Norfleet.
+
+[SECTION: Trivia]
+The
+unique sound
+that plays when attempting to use multiple Norfleets is the voice of Calamity developer Xyk.
+The projectiles from this weapon were intentionally prevented from splitting with the
+Planebreaker's Pouch, when the accessory still had that effect.
+This weapon is a reference to a
+weapon of the same name
+from
+Borderlands 2.
+The Norfleet's energy sphere projectiles and explosions, followed by its reloading.

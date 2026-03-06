@@ -1,0 +1,31 @@
+== Trasher ==
+
+[DESCRIPTION]
+The Trasher is a Pre-Hardmode enemy that spawns in the Sulphurous Sea . In water , it will remain passive until the player gets close enough or provokes it. It swims quickly towards the player in an attempt to attack them, but it will also always walk slowly towards the player on land. It moves faster as it loses more health. It can spawn in both water and on land.
+
+[STATISTICS]
+Type: Enemy
+Environment: Sulphurous Sea
+Damage: 50 / 100 / 135
+Max Life: 200 / 400 / 450
+Defense: 22
+KB Resist: 85% / 86.5% / 88%
+Inflicts debuff: Irradiated 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Your skin is burning off
+Immune to: 
+Banner: Trasher Banner
+
+[SECTION: Notes]
+If the
+Angler
+is not present in the world, he will drop out of the Trasher when it is killed.
+Summoned
+minions
+will not directly attack the Trasher if it has full health; however, they will still deal contact damage.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Trasher:
+"Despite being equipped with a mouth large enough to swallow a child whole, these crocodiles simply act as scavengers, devouring scraps and bones left over from predators' meals. Needing to conserve energy due to eating relatively little, they rarely move at their full speed unless they feel threatened."

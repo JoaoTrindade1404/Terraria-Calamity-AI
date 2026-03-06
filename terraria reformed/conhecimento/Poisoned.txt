@@ -1,0 +1,51 @@
+== Poisoned ==
+
+[DESCRIPTION]
+Poisoned is a vanilla debuff that deals damage over time and prevents natural life regeneration to anything it afflicts. In Death Mode or on the For the worthy world seed, thorns in the Jungle inflict Poisoned for 5 seconds. The Calamity Mod causes the Poisoned debuff to reduce enemy contact damage by 5%. Several Calamity NPCs and items can inflict it.
+
+[SECTION: Resistances]
+The player can become immune to Poisoned by equipping the following items:
+Item
+Shield of the High Ruler
+Additionally, the following Vanilla items provide immunity to Poisoned:
+Ankh Charm,
+Ankh Shield,
+Bezoar, and
+Medicated Bandage.
+
+[SECTION: Causes]
+From the player
+From NPCs
+From
+Duration
+Chance
+Cannonball Jellyfish
+2 seconds (Contact)
+4 seconds (Explosion)
+100%
+Hornet
+1 second
+3 seconds
+100%
+66%
+Moss Hornet
+1 second
+3 seconds
+100%
+66%
+Plantera
+8 seconds (Spore Gas)
+100%
+Queen Bee
+1 second (Stinger)
+3 seconds (Stinger) /
+2-20 seconds (Stinger)
+2-8 seconds (Contact)
+100%, 66% /
+100%
+Radiator
+Infinite
+100%
+Toxic Minnow
+4 seconds (Contact, Cloud)
+100%

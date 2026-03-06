@@ -1,0 +1,321 @@
+== Astrum Deus ==
+
+[DESCRIPTION]
+"...Revered as the God of the night sky. It is said to devour dying stars and birth new ones in turn."
+
+Astrum Deus is a Hardmode boss that is intended to be fought after the Lunatic Cultist , and must be defeated in order to allow Astral Ore to be mined. It begins as a large worm, similar to The Destroyer , but splits later in the fight.
+
+[STATISTICS]
+Type: Boss – Burrowing Enemy
+Environment: Astral Infection
+Max Life: 375,000 / 600,000 / 960,000 / 765,000 / 1,224,000 (total)
+KB Resist: 100%
+Inflicts debuff: Extreme Gravity 100% chance
+Debuff duration: Infinite
+Debuff tooltip: 25% decreased wing time Infinite flight is disabled
+Immune to: 
+
+[SECTION: Spawn]
+Astrum Deus does not spawn on its own and can be summoned by using the
+Astral Beacon
+with a
+Titan Heart
+or
+Starcore
+in the inventory at night. Astrum Deus can be spawned even in early Hardmode with Titan Hearts, but the boss is intended to be fought after the
+Lunatic Cultist
+has been defeated. When successfully activated, 2 astral stars rise from the beacon and eventually combine to summon Astrum Deus. When first spawned, it has high defense and
+damage reduction
+for 10 seconds to prevent using
+AoE
+attacks to kill it instantly.
+
+[SECTION: Segments]
+Astrum Deus Head
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+120 /
+240
+/
+360
+Max Life
+150,000 /
+240,000
+/
+384,000
+/
+306,000
+Defense
+35
+DR
+20%
+KB
+Resist
+100%
+Inflicts
+debuff
+Astral Infection
+100% chance
+Debuff duration
+6 seconds
+Debuff tooltip
+Your flesh is melting off
+Astrum Deus Body
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+70 /
+140
+/
+210
+(Contact)
+60 /
+120
+/
+180
+(Astral Laser)
+80 /
+160
+/
+240
+(Astral Mine)
+80 /
+160
+/
+240
+(Astral God Ray)
+Max Life
+150,000 /
+240,000
+/
+384,000
+/
+306,000
+Defense
+20
+DR
+25%
+KB
+Resist
+100%
+Inflicts
+debuff
+Astral Infection
+100% chance
+Debuff duration
+3 seconds (Contact)
+2 seconds (Astral Mine, Astral God Ray)
+1 second (Astral Laser)
+Debuff tooltip
+Your flesh is melting off
+Astrum Deus Tail
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+60 /
+120
+/
+180
+Max Life
+150,000 /
+240,000
+/
+384,000
+/
+306,000
+Defense
+50
+DR
+40%
+KB
+Resist
+100%
+Inflicts
+debuff
+Astral Infection
+100% chance
+Debuff duration
+3 seconds
+Debuff tooltip
+Your flesh is melting off
+
+[SECTION: Behavior]
+Astrum Deus behaves similarly to
+worms, burrowing through the ground and attempting to ram the player, with the additional ability to fire lasers at the player from its segments. As the fight progresses, however, it gains the ability to fly (similarly to
+Wyverns
+) and after it is at 50% health, it splits into 2 smaller worms with the same abilities as the original. When one of the smaller worms has been defeated, the other despawns and the fight ends. Astrum Deus has 51 /
+61
+/
+71
+/
+81
+segments before splitting, and each worm spawned from the main worm splitting has 26 /
+31
+/
+36
+/
+41
+segments. All of its attacks inflict the
+Astral Infection
+debuff.
+If Astrum Deus is fought during the day, it will become enraged, greatly increasing its movement speed.
+
+[SECTION: Attacks]
+Astrum Deus burrows through the ground, attempting to ram the player when it approaches them from below.
+If the player is far enough from the ground, Astrum Deus will fly through the air to reach them.
+If Astrum Deus is far away from the player, it will gain a massive speed boost until it is close to them.
+Its speed increases as its health decreases.
+Every 10 seconds, Astrum Deus fires
+Astral Lasers
+from its body in a stream starting from its head and ending at its tail.
+The fire rate of these lasers staggers as the fight progresses, causing the attack to last longer as the fight progresses. When given enough time, Astrum Deus will constantly fire lasers at the player.
+When at 80% health, every 15 seconds, it will alternate between burrowing like a worm and flying like a Wyvern.
+While Astrum Deus is flying, segments close to its tail will leave behind
+Astral Mines
+instead of firing lasers, which lingers in place for 15 seconds before exploding. The segments will leave behind more mines as its health lowers.
+When at 70% health, mines have a chance to turn red and explode into an X of lasers. The chance of mines exploding increases as its health decreases.
+When at 50% health, it will split into 2 smaller worms, which act the same as the original but with some differences:
+One worm starts off flying, while the other starts off burrowing. They both alternate between the 2 behaviors every 10 seconds. The one that is currently flying will be blue, and the one that is currently burrowing will be orange.
+Worms that are currently flying will only leave behind astral mines instead of firing lasers.
+The staggered fire rate of the lasers and mines for each worm is reset.
+One of the worms has a slightly shorter delay between its laser barrages.
+In
+Expert Mode
+Segment size increased.
+Number of segments increased to 61 before splitting and to 31 after splitting.
+When a split worm is at 50% health and in its orange "grounded" mode, it starts replacing its attacks with faster, blue-and-orange helical lasers. As its health lowers, the attacks are more likely to be replaced.
+When at 30% health, mines start to move towards the player.
+Segments can fire independently from laser barrages after they take enough damage.
+Before splitting, only the damaged segments noted above can leave behind mines.
+Mines and laser barrages are fired every 4 seconds after it splits instead of 10.
+In
+Revengeance Mode
+Segment size increased again.
+Number of segments increased to 71 before splitting and to 36 after splitting.
+Movement speed is increased.
+Independently firing segments have an increased fire rate.
+All nearby players are inflicted with the
+Extreme Gravity
+debuff.
+In
+Death Mode
+Segment size increased again.
+Number of segments increased to 81 before splitting and to 41 after splitting.
+Movement speed and fire rate are further increased.
+Can fly at any time before splitting, and only leaves mines instead of firing lasers while flying regardless of health.
+When one split worm is killed, instead of dying, the other one will survive and become enraged. The enraged worm will become translucent, no longer changes color to signify behavior changes, and has access to all of its attacks at all times. Only the last worm defeated will drop its loot and count as a defeat.
+The enraged worm's body and tail segments have 25 defense and 15% damage reduction, whereas its head has 12 defense and 7.5% damage reduction.
+On the
+For the worthy
+seed
+Moves 15% faster.
+Switches its behaviors every 5 seconds.
+
+[SECTION: Resistances]
+All segments take reduced damage from most non-
+minion
+piercing projectiles. Each hit decreases the damage of the next hit by 12%, until the eighth hit onwards which deal 20% of original damage.
+All segments also take:
+80% damage from
+Cluster Rocket I,
+Cluster Rocket II
+and
+ballistic Poison Bomb
+'s clouds.
+70% damage from
+Flak Kraken
+and
+Aurora Blazer.
+65% damage from
+Aerial Bane
+and
+Icicle Arrows.
+50% damage from
+true melee
+hits,
+Charged Blaster Cannon
+'s laser and
+Atlantis.
+30% damage from
+Stardust Dragon Staff.
+25% damage from
+Plaguenades.
+
+[SECTION: Aftermath]
+Once defeated,
+Astral Ore
+will become mineable.
+Note that Astral Ore requires a
+pickaxe
+with a pickaxe power of 210% or greater, such as the
+Picksaw, to mine.
+Astral Slimes
+will begin dropping Astral Ore.
+Using
+Novae Slag
+or
+Celestial Remains
+in the
+Extractinator
+will have a chance of giving the player Astral Ore.
+
+[SECTION: Notes]
+All of Astrum Deus' loot will spawn at the nearest segment with the exception of 5-15 of the
+Starblight Soot
+and the
+Hearts, which will always spawn at the head.
+Astrum Deus takes 99% less damage from all sources for the first 10 seconds after it spawns, and for the first 5 seconds after it enters Phase 2.
+If Astrum Deus is killed before splitting into two, it will drop 5-15 stardust, some hearts and mana, but no weapons, accessories or Treasure Bag. It will not split after this, and the boss will need to be re-summoned. The player will not be able to mine Astral Ore.
+Repeatedly killing Astrum Deus can be a good way to get
+Fallen Stars
+to use as ammo for weapons like the
+Starmada
+or
+Starfleet.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating Astrum Deus, including
+weapon
+and
+arena
+recommendations, see
+Guide:Astrum Deus strategies.
+Try and keep moving, and don't stay in one spot. Avoid circling the boss as the astral orbs will make it too difficult to do so.
+Be aware of the position of the mines as they can wall off the player, making it extremely difficult to break out and leaves the player as easy prey.
+During Phase 2, the trail of mines will be shorter, although there will be more trails left throughout the arena.
+Having a large arena can make this much less of an issue.
+Astrum Deus' abundance of projectiles can, especially on less powerful computers, cause large frame rate drops. This can be used to the player's advantage by turning frame skip off, giving them more time to process and dodge attacks.
+Like several other bosses, Astrum Deus will not despawn no matter the distance the player travels from it. This means the
+Magic Mirror
+can be used to teleport to a more suitable spot to fight.
+While Astrum Deus can be fought at the start of Hardmode, it is not recommended until the player has at least defeated the Lunatic Cultist, as its fast speed, high damage, and many projectiles can make the fight completely overwhelming.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for  Astrum Deus:
+"When a star begins to die, under normal circumstances, its power simply fades as it falls to the nearest celestial body. However, some dying stars bloat and fester before falling. Astrum Deus exists to consume these stars before the Astral Infection manifests in them, and it has been revered for its sacred duty since time immemorial."
+Astrum Deus'
+theme
+is
+Pest of the Cosmos, which was composed by the artist
+DM DOKURO.
+"Astrum Deus" in Latin roughly translates to "The Star God".
+Astrum Deus can be summoned as soon as Hardmode begins, as
+Titan Hearts
+and the
+Astral Beacon
+are always available.
+If the
+Boss Checklist Mod
+is installed, its unique despawn message will be "The infected deity retreats to the heavens."

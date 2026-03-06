@@ -1,0 +1,40 @@
+== Ink Bomb ==
+
+[DESCRIPTION]
+The Ink Bomb is a Pre-Hardmode rogue accessory that is dropped by Cuttlefish and Colossal Squids . When equipped, getting hit by an enemy will spawn three ink bombs from the player that explode into short-lingering ink clouds which deal 22 base damage and inflict the Confused debuff . The bombs have a 20 second cooldown and they cannot be deployed again until the cooldown is over.
+
+If the player does not have full rogue stealth , they will receive 50% of their rogue stealth cap upon the Ink Bombs activation.
+
+[STATISTICS]
+Type: Accessory – Crafting material
+Tooltip: Stealth generates 7% faster Throws several ink bombs when hit that explode into ink and confuse enemies Gain a lot of stealth when struck This effect has a 20 second cooldown before it can occur again
+Inflicts Debuff: Confused 100% chance
+Debuff duration: 5 seconds (Ink bombs)
+Debuff tooltip: Movement is reversed
+Rarity: 
+Sell: 1
+Research: 1 required
+
+[DROP SOURCE]
+CuttlefishGiant Squid → 1 (10% /20%)
+Colossal Squid → 1 (33.33%)
+
+[SECTION: Crafting]
+Used in
+Result
+Ingredients
+Crafting station
+Abyssal Mirror
+Mirage Mirror
+Ink Bomb
+Depth Cells
+(5)
+Lumenyl
+(5)
+Mythril Anvil
+or
+Orichalcum Anvil
+total: 1 row(s)
+
+[SECTION: Notes]
+The ink bombs are affected by rogue stealth as the bombs internally deal rogue damage.

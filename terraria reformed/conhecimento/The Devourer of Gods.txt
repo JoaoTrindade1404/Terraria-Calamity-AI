@@ -1,0 +1,555 @@
+== The Devourer of Gods ==
+
+[DESCRIPTION]
+The Devourer of Gods is a post- Moon Lord boss that is intended to be fought after the Storm Weaver , Ceaseless Void , Signus and Polterghast have been defeated. The fight against this boss is lengthy and difficult, with several phases and numerous varying attacks and behaviors.
+
+Defeating him will provide the player with Cosmilite Bars , a crafting material necessary for crafting a variety of late-game equipment. The Pumpkin Moon , Frost Moon , and Solar Eclipse events will significantly increase in difficulty as well, allowing enemies to drop Nightmare Fuel , Endothermic Energy , and Darksun Fragments respectively, which are also essential late-game crafting materials.
+
+[STATISTICS]
+Type: Boss – Burrowing Enemy
+Max Life: 750,000 / 1,200,000 / 1,440,000 / 1,530,000 / 1,836,000
+KB Resist: 100%
+Inflicts debuff: Extreme Gravity 100% chance
+Debuff duration: Infinite (Aggressive / Purple)
+Debuff tooltip: 25% decreased wing time Infinite flight is disabled
+Inflicts debuff: Warped 100% chance
+Debuff duration: Infinite (Passive / Blue)
+Debuff tooltip: Movement is being warped
+
+[SECTION: Spawn]
+The Devourer of Gods does not spawn on his own, and requires the player to summon him with the
+Cosmic Worm. He can be fought anywhere and at any time.
+When summoned, he will make a
+loud cosmic screech
+instead of the typical boss roar.
+
+[SECTION: Segments]
+The Devourer of Gods Head
+Map icon
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+250 /
+500
+/
+750
+(Contact)
+120 /
+240
+/
+360
+(Death Fireball)
+150 /
+300
+/
+450
+(Laser Wall)
+Max Life
+750,000 /
+1,200,000
+/
+1,440,000
+/
+1,530,000
+/
+1,836,000
+Defense
+50
+KB
+Resist
+100%
+Inflicts
+debuff
+God Slayer Inferno
+100% chance
+Debuff duration
+3.33 seconds
+Debuff tooltip
+Your flesh is burning off
+Inflicts
+debuff
+Whispering Death
+100% chance
+Debuff duration
+10 seconds
+Debuff tooltip
+Death approaches; attack power and life regen reduced
+Sounds
+Hurt
+Killed
+The Devourer of Gods Body
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+120 /
+240
+/
+360
+Max Life
+750,000 /
+1,200,000
+/
+1,440,000
+/
+1,530,000
+/
+1,836,000
+Defense
+70
+DR
+92.5%
+KB
+Resist
+100%
+Immune to
+All
+debuffs
+except:
+Sounds
+Hurt
+Killed
+The Devourer of Gods Tail
+Map icon
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+100 /
+200
+/
+300
+Max Life
+750,000 /
+1,200,000
+/
+1,440,000
+/
+1,530,000
+/
+1,836,000
+Defense
+50
+KB
+Resist
+100%
+Immune to
+All
+debuffs
+except:
+Sounds
+Hurt
+Killed
+
+[SECTION: Behavior]
+The Devourer of Gods at his core is a
+worm enemy, featuring a head trailed by body segments and ending with a tail, flying through the air and digging through blocks. His body segments have very high damage reduction, though his head and tail segments do not, rendering them the primary targets for dealing damage. The Devourer of Gods has 82 segments in total during Phase 1, and 102 segments in total during Phase 2. An arrow icon on the UI will always point towards the position of the Devourer of Gods' head if it is currently off-screen.
+The Devourer of Gods follows a cyclical behavior, characterized by passive, aggressive, and laser phases.
+In the passive phase, the background will be tinted blue, and the boss will closely follow the player and attempt to bite them with its jaws. Its movement is fairly slow, but it tracks the player with considerable precision. For the phase, the
+Warped
+debuff
+is inflicted on all players, which multiplies their vertical velocity by 1.01 every frame, in turn making them more lightweight.
+In the aggressive phase, the background will be tinted magenta, and the boss will aggressively lunge towards the player. Its movement speed greatly accelerates, but its tracking becomes much more inaccurate. For the phase, the
+Extreme Gravity
+debuff
+is inflicted on all players, disabling infinite flight and reducing flight time by 25%.
+In the laser phase, the background will be tinted dark purple, and the boss will rapidly coil around the player, during which it attacks with several sets of instantaneous laser beams telegraphed by blue markers. The laser beams are either fired in a grid pattern, or multiple rows with several aimed directly at the player. For the phase, the player has infinite flight time.
+The laser phase will not be added to the rotation until the boss is below 90% HP.
+These modes primarily function on a timer, rotating between the three behaviors in a pattern of passive > aggressive > laser. It spends 15 seconds in the passive and aggressive phases, and 5 in the laser phase. If the player is more than 150 tiles away from The Devourer of Gods, he will quickly switch to his aggressive phase in order to accelerate to them, disregarding the timer entirely.
+Attacks
+Precisely charges the player while passive. Directly charges the player faster and less precisely while aggressive. Circles the player and fires grids of instantaneous purple laser beams when in his ranged phase.
+The head inflicts the
+God Slayer Inferno
+and
+Whispering Death
+debuffs.
+His movement speed increases when at 92%, 84%, 76%, and 68% health.
+When under 75% health, the head can fire aimed
+Death Fireballs
+during the passive phase.
+When at 65% health, he will become intangible and fly into a portal, starting the transition to its final phase.
+Final Phase
+"It's not over yet, kid!"
+The Devourer of Gods Head
+Final Phase
+Map icon
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+250 /
+500
+/
+750
+(Contact)
+120 /
+240
+/
+360
+(Death Fireball)
+150 /
+300
+/
+450
+(Laser Wall)
+170 /
+340
+/
+510
+(Purple Laser Wall)
+Max Life
+487,500 / 750,000
+780,000 / 1,200,000
+936,000 / 1,440,000
+994,500 / 1,530,000
+1,193,400 / 1,836,000
+Defense
+50
+KB
+Resist
+100%
+Inflicts
+debuff
+God Slayer Inferno
+100% chance
+Debuff duration
+3.33 seconds (Contact)
+2 seconds (Laser Wall)
+5 seconds (Death Fireball)
+Debuff tooltip
+Your flesh is burning off
+Inflicts
+debuff
+Whispering Death
+100% chance
+Debuff duration
+10 seconds (Contact)
+Debuff tooltip
+Death approaches; attack power and life regen reduced
+The Devourer of Gods Body
+Final Phase
+Map icon
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+120 /
+240
+/
+360
+Max Life
+487,500 / 750,000
+780,000 / 1,200,000
+936,000 / 1,440,000
+994,500 / 1,530,000
+1,193,400 / 1,836,000
+Defense
+70
+DR
+92.5%
+KB
+Resist
+100%
+Immune to
+All
+debuffs
+except:
+The Devourer of Gods Tail
+Final Phase
+Map icon
+Statistics
+Type
+Boss
+–
+Burrowing Enemy
+Damage
+100 /
+200
+/
+300
+Max Life
+487,500 / 750,000
+780,000 / 1,200,000
+936,000 / 1,440,000
+994,500 / 1,530,000
+1,193,400 / 1,836,000
+Defense
+50
+KB
+Resist
+100%
+Immune to
+All
+debuffs
+except:
+Attacks
+When appearing, lunges out of a rift towards the player, creating several rings of
+Death Fireballs.
+Whenever the Devourer of Gods emerges from a rift, all segments except the head cannot be attacked for several seconds.
+If the rift is offscreen, a UI arrow similar to the one for the boss' head will point towards its position.
+Continues previous movement patterns, but now starts with the aggressive phase, then the passive phase, then the laser phase, and finally teleporting and lunging at the player from a rift, spawning several rings of
+Death Fireballs. The laser phase has its duration slightly increased to accommodate the rift lunge and now fires three sets of beams.
+The lights on its body segments now change color depending on the pattern, being pink in the aggressive phase, blue in the passive phase, and both in the laser phase.
+When at 25% health, enters a new behavior pattern:
+Immediately enters the laser phase. All subsequent laser sets feature an additional, larger purple beam aimed directly at the player.
+After a laser phase, the rift teleport lunge is performed 3 times in succession.
+Cycles between behavior phases every 10 seconds.
+In
+Expert Mode
+His segments are larger.
+During the first phase, his speed increases even further at 10% health.
+In
+Revengeance Mode
+TBA
+In
+Death Mode
+All laser attacks are denser and occur faster.
+All Phase 1 laser attacks fire 3 laser sets instead of 2.
+All Phase 2 laser patterns will feature the aimed purple beam from the final phase.
+Below 25% health, each laser phase attack consist of three overlapping laser patterns fired in succession.
+Below 25% health, rift teleport lunge attack is faster and performed five times in succession, but only the final lunge creates rings of fireballs.
+On the
+For the worthy
+seed
+Head and tail take 100% increased damage.
+Moves and turns 10% faster.
+Movement aims slightly ahead of the player's movement.
+Movement and turn speed increases exponentially during Aggressive phase.
+Shoots fireballs more quickly and fireballs produced from rift lunges are denser.
+Passive phase lasts significantly shorter below 25% health.
+Below 10% health, stops all other attacks and exclusively performs rift lunges until death, losing 1% health for every lunge.
+On the
+Get fixed boi
+seed
+Segment size increased by 50% and segment number reduced to 3 (1 head, 1 body, 1 tail).
+Hit sounds are pitched up by 30%.
+Laser patterns have additional fake circular telegraphs.
+Summons 35 fake portals before teleporting; the maximum distance that the true portal will spawn is heavily reduced.
+All segments take 4000% damage from Lacerator.
+During the
+Boss Rush
+No longer uses any dialogues.
+
+[SECTION: Resistances]
+The Devourer of Gods takes:
+115% damage from
+Time Bolt
+'s stealth strike.
+80% damage from
+Valediction
+'s typhoons.
+65% damage from
+Sulphuric Acid Cannon
+'s explosions.
+40% damage from
+Corinth Prime
+'s grenades.
+35% damage from
+Wave Pounder
+'s explosions.
+
+[SECTION: Aftermath]
+Once defeated, the Pumpkin Moon, Frost Moon, and Solar Eclipse will become more difficult. Certain enemies in the events will also begin to drop
+Nightmare Fuel,
+Endothermic Energy, and
+Darksun Fragments
+respectively.
+The
+Cosmic Anvil
+can be accessed, now that the player has obtained
+Cosmilite Bars, allowing the player to craft late-game items.
+The
+Bandit
+will begin selling the
+Venerated Locket.
+The
+Clothier
+will begin selling all five
+Legacy vanity headpieces.
+The
+Princess
+will begin selling the
+Music Box (Devourer of Gods - Eulogy).
+The
+Murasama
+can be swung properly.
+Plays the "Scourge of the Universe (Eulogy for the Ego)"
+music
+when defeated for the first time.
+
+[SECTION: Notes]
+The boss always begins in his airborne passive mode when he spawns.
+While the Devourer of Gods is alive, the player's horizontal movement speed is reduced, making it harder to outrun the boss.
+All damage inflicted on his head is multiplied by 1.10, while all damage inflicted on his tail is multiplied by 1.25.
+This effect scales linearly from 100% effectiveness at 100 blocks or closer, to 0% at 200 blocks or further.
+During the final phase, all of The Devourer of Gods' segments appear on the map.
+The Devourer of Gods' body segments in both phases and his tail in the final phase are invulnerable for 6 seconds upon spawning. Additionally, his tail in the first is invulnerable for 12 seconds upon spawning.
+All of the Devourer of Gods' loot will spawn at the nearest segment with the exception of the
+Cosmilite Bricks
+and
+Hearts
+which will always spawn at the head.
+Despite not appearing in the buffs tray,
+Boss Effects
+are still applied to players during the transition between the first and second phases.
+When playing in a multiplayer world, upon reaching his second phase, the Devourer of Gods will appear near the player closest to the world spawn. This can pose an issue if one is not prepared, as arenas will often be made far away from spawn, and
+NPCs
+kept close to it.
+After the boss transitions between his first and second phases, all segments except for his head and tail will deal no contact damage momentarily.
+The Devourer of Gods has a unique death animation where he gradually disintegrates and falls apart segment by segment, before exploding in a large flash of light.
+
+[SECTION: Tips]
+For more elaborate strategies on defeating The Devourer of Gods, including
+weapon
+and arena recommendations, see
+Guide:The Devourer of Gods strategies.
+By building a very long platform at least half the screen's height off the ground and using the high-speed sprint of the
+Moon Walkers, The Devourer of Gods can be lured and trapped under the platform if the player temporarily drops below it while the boss is in his aggressive ground-based mode.
+The Devourer of Gods' body has very high damage reduction. Because of this, his head and tail should be prioritized and aimed for as much as possible.
+While The Devourer of Gods uses his laser wall spam attack during the final phase, his segments are unable to deal damage until they fully materialize back.
+This battle can cause severe FPS drops throughout the fight on low-end devices, especially in Death Mode, thus it would be wise to not spam a lot of projectiles to reduce the lag as much as possible. This is especially the case with weapons that emit many particles or shoot many projectiles.
+This can, however, give the player more time to react to the boss' attacks. This is especially valuable when the boss spams the lasers in his second phase, where the player will have more time to react and avoid the lasers.
+Avoid flying up in the air for too long during the Warped phase. Because the player has increased vertical movement, they will be susceptible to the Devourer's attacks for an extended period of time.
+The Devourer of Gods decreases player's horizontal speed over time, making it very difficult to outrun the boss with speed accessories like
+Angel Treads
+and
+Moon Walkers.
+Dash accessories can be used to increase horizontal speed and counter the speed decrease for a short amount of time, providing a powerful combo when paired with the aforementioned speed accessories.
+Using the
+Rod of Discord
+or running diagonally away from the Devourer can also be help with outrunning the boss, though the player may still get hit while falling if they do not carry a
+Slimy Saddle
+or
+Suspicious Looking Jelly Bean
+mount.
+The Devourer of Gods could be fought before any other post-Moon Lord boss is defeated, though it is highly recommended that the player defeats
+Polterghast, and optionally
+The Old Duke, before attempting the fight, as the Devourer's very fast speed, high damage, and complex attack pattern makes the fight extremely difficult.
+During the transition between phases, the head and tail will still deal contact damage. Due to this, the player should avoid them as much as possible.
+Despite only being post-Golem, the
+Void of Extinction
+can be extremely effective against the Devourer of Gods.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for  The Devourer of Gods:
+"An entity of many titles and reputations, it is easy to conflate the truth and myths of its many legendary deeds. Though Yharim once believed that the essence he devours is utterly and completely erased from existence, it is a fundamental rule of creation that energy cannot be destroyed– it can only be transferred from one form to another."
+The Devourer of Gods' first phase
+theme
+is
+Scourge of The Universe, which was composed by the artist
+DM DOKURO.
+Prior to the release of Scourge of The Universe, The Devourer of Gods' theme was a remix of "Last Battle" from the game
+Cave Story, known as
+Last Battle (Ballos Mix), also made by DM DOKURO.
+During The Devourer of Gods' transition to his final phase, his theme changes to
+UNIVERSAL COLLAPSE, which was also composed by DM DOKURO.
+The Devourer of Gods' has a
+Draedon's Log
+entry dedicated to him (more specifically, his armor) that can be found in the
+Space Bio-center Lab.
+The Devourer of Gods' final phase features 102 individual segments, tying it with
+Thanatos
+as the boss with the most segments in the Calamity Mod.
+However, when The Devourer of Gods is summoned in the
+Get fixed boi
+seed, both of his phases have only 3 segments including his head and tail, making him the shortest worm boss in the mod.
+Unlike other worm bosses, The Devourer of Gods has map icons for both his head and tail during his first phase, and for every single segment during his final phase.
+In
+Death Mode, if The Devourer of Gods' head kills the player, a special
+death message
+will appear stating "<PlayerName>'s essence was consumed by the devourer."
+Previously, his head would also instantly kill the player.
+The Devourer of Gods' name is often shortened to "DoG" within the community and is even referred to as such in the tooltip for the
+Lacerator. This often leads to jokes comparing the boss to a dog, and giving it nicknames such as "Doggo".
+According to the
+lore, The Devourer of Gods was once thought to be the same species as the
+Storm Weaver, but Draedon disproves this when talking about the Devourer.
+The Devourer of Gods' name is a reference to
+Aldrich, Devourer of Gods
+from
+Dark Souls III.
+The Devourer of Gods' laser wall attack was inspired by a similar attack used by
+The Radiance
+from the game
+Hollow Knight.
+All of The Devourer of Gods' quotes are internally named "EdgyBossText".
+The Devourer of Gods is one of the two bosses that drop a Death Mode exclusive item, the other being
+Supreme Witch, Calamitas.
+Several Devourer of Gods features were present in previous versions of the mod that have since been removed or changed:
+The Devourer's first phase has had 7 resprites over the mod's lifetime, and his final phase has had 3.
+This means he has had the most resprites of anything in the entire mod.
+One of The Devourer of Gods' old sprites had similar looks to that of an old sprite of the
+Armored Digger.
+The Devourer of Gods was unable to take any damage that would deal half of his health, such as butcher or an incredibly powerful weapon from another mod.
+When this happened, the quote "You think...you can butcher...ME!?" would appear. This quote was a reference to a line spoken by the
+Master
+in
+Fallout 1.
+The Devourer of Gods' previous quote "Don't get cocky, kid!" is a reference to a line spoken by
+Senator Armstrong
+in
+Metal Gear Rising: Revengeance. Later versions omit the word "kid", before being reimplemented later.
+This line was, in turn, a reference to a line spoken by Han Solo in
+Star Wars Episode IV: A New Hope.
+This quote also appears when the
+Cosmic Plushie
+stabs the player.
+The Devourer of Gods' previous quote "Nothing personal, kid." when hit by the head is likely a reference to the "
+*Teleports Behind You* Nothing Personal, Kid"
+meme.
+The Devourer of Gods was one of the first bosses added to the Calamity Mod, alongside the
+Desert Scourge
+and
+The Slime God.
+If the
+Boss Checklist Mod
+is installed, his unique despawn message will be "The Devourer of Gods haughtily returns to the depths of the Distortion."
+
+[SECTION: Quotes]
+All dialogue is rendered as blue and purple text that pops up beneath the player.
+When spawned:
+"You are no god... but I shall feast upon your essence regardless!"
+When the player is hit by the Devourer of Gods' head:
+"Getting tired yet?"
+"You'll fall, just like the others!"
+"Fall to your knees, worm!"
+"Let's see how much longer you'll last..."
+When the player is hit by the Devourer of Gods' head after the 5th time:
+"How are you doing this?"
+"This is starting to get ridiculous!"
+"Are you playing me for a fool?"
+"Let me end you already!"
+"Give up! It'll be easier for both of us!"
+"Why won't you DIE?" (on the 10th hit)
+When the player is hit by the Devourer of Gods' head after the 10th time:
+"FALL!"
+"BEGONE!"
+"DIE!"
+When the player is killed by the Devourer of Gods' head:
+"Tasteless slop." (while above 75% health, or if the player hadn't been hit by the head before)
+"Delicious... A feast worthy of a god!" (while between 75% and 65% health)
+"And STAY dead!" (in Phase 2)
+"WEAK." (while below 25% health, or if the player had already gotten hit by the head more than 10 times)
+"PATHETIC. ALL THAT RUNNING JUST TO DIE TO A SINGLE TOUCH?!" (if the player hadn't been hit by the head before and the Devourer of Gods is below 25% health)
+At 75% health:
+"You've done better than most, but don't get cocky!"
+Appearing in the final phase:
+"It's not over yet, kid!"
+Beginning rift lunges at 25% health:
+"A GOD DOES NOT FEAR DEATH!"
+When the player attempts to flee too far from it:
+"You can't run forever!"
+"WHAT'S THE PROBLEM?! CAN'T RUN ANYMORE?!" (below 25% health)

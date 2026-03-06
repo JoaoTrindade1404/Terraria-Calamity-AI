@@ -1,0 +1,26 @@
+== Water Leech ==
+
+[DESCRIPTION]
+The Water Leech was a Pre-Hardmode enemy that spawned during the Acid Rain event . It was fairly common and accelerated towards the player while they were submerged, sticking onto them. It would not deal contact damage, instead constantly inflicting the Bleeding debuff along with the Heavy Bleeding debuff,  which reduced player's health by 3 per second in Tier 1, 6 per second in Tier 2, and 12 per second in Tier 3. If the player was not submerged, it would become invincible and immobile.
+
+[STATISTICS]
+Type: Aquatic
+Environment: Acid Rain
+Damage: 0
+Max Life: 30 (Tier 1) 90 (Tier 2) 1,235 (Tier 3)
+Defense: 0 (Tiers 1 & 2) 10 (Tier 3)
+KB Resist: 0%
+Inflicts debuff: Bleeding 100% chance
+Debuff duration: 3 seconds
+Debuff tooltip: Cannot regenerate life
+Inflicts debuff: Heavy Bleeding 100% chance
+Debuff duration: 0.5 seconds
+Debuff tooltip: You're losing a lot of blood
+Immune to: 
+Banner: Water Leech Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Water Leech:
+"It can smell the scent of flesh from far distances and will eagerly squirm its way to the source. Once attached to the host, they rapidly intake blood and discharge venom, both of which heavily disadvantage its prey."

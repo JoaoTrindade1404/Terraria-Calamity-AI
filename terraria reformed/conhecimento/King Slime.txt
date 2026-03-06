@@ -1,0 +1,159 @@
+== King Slime ==
+
+[DESCRIPTION]
+"Given time, these gelatinous creatures absorb each other and slowly grow in both size and strength."
+
+King Slime is a Pre-Hardmode boss . He is intended to be one of the first bosses fought by the player and is considered to be the weakest of all of the bosses.
+
+While in Revengeance and Death Mode , King Slime gains several changes to his AI such as an additional boost to his mobility and Jewels which attack the player from a distance.
+
+[STATISTICS]
+Type: Boss – Slime
+Environment: Surface – Slime Rain
+Damage: 40 / 64 / 96 (Contact) 40 / 60 (Ruby Bolt) 72 (Emerald Charge)
+Max Life: 2000 / 2800 / 4200 / 3570 / 5355
+Defense: 10
+KB Resist: 100%
+Immune to: 
+
+[SECTION: Spawn]
+King Slime spawns when any of the following conditions are met:
+Naturally, but rarely, on grass at the far left or far right of the map.
+Defeating 150 slimes during a
+Slime Rain.
+Using a
+Slime Crown
+anywhere at any time.
+
+[SECTION: Behavior]
+In
+Revengeance Mode
+King Slime can now jump through blocks to reach his target. He cannot deal contact damage unless he is jumping or falling.
+King Slime behaves similarly to a
+slime, performing a high leap every 4 jumps. All jumps are boosted relative to the vertical distance between the slime and the player, increasing his jump speed and height by 3.2% every block and capping at a 100% bonus. The delay between jumps will reduce when his health drops below 80%, 60%, 40%, 20%, and 10%.
+Additionally, King Slime will occasionally teleport regardless of condition and at a faster rate. He will teleport more often if the player is hidden behind solid tiles or is at least 20 blocks above him. He will also teleport closer to the player, and will always teleport in front of them, as well as gaining the ability to teleport mid-air if the player is high above the ground. There is a 0.25 second delay between every teleport and jump.
+When 5% of his health is lost, the next hit from the player will spawn 1-3 of the following slimes:
+Blue Slime
+Green Slime
+As his HP lowers, he will begin to summon stronger and stronger slimes. These HP thresholds are 85%, 70%, 60%, 55%, 40%, 12.5% and 5.5%.
+Purple Slime
+Red Slime
+Yellow Slime
+Spiked Slime
+Spiked Slimes are twice as likely to be dropped. During the
+rain,
+Umbrella Slimes
+have a 10% chance to replace any of the above slimes. Umbrella Slimes have a 20% chance to be replaced with a
+Rainbow Slime
+while in
+Hardmode.
+Pinky
+can also replace the other slimes with a 1% chance.
+When King Slime drops to 75% of his health, he jumps farther, and Spiked Slimes become four times as likely to be dropped compared to the other slimes.
+When King Slime drops to 50% of his health, he summons a
+Ruby Jewel. The jewel hovers above the player and pursues them, firing
+Jewel Bolts
+every second until the end of the fight. If the player kills the Ruby Jewel, King Slime will teleport faster and gain increased horizontal and vertical speed.
+In
+Death Mode
+Ruby Jewel now spawns at 75% health and is immune to damage. Ruby Jewel now turns green and starts performing fast charges every 2 seconds when below 55% health and will alternate between firing ruby bolts and performing fast charges every 4 seconds when below 35% health.
+King Slime is three times as large and has a smaller minimal size.
+King Slime jumps farther and falls faster.
+King Slime takes half as much time to teleport if the player is hidden behind solid tiles or is at least 20 blocks above him.
+Reduced number of slimes spawned per slime spawn from 1-2 to 1. Slime spawns now have a 50% chance to be replaced with a Spiked Slime instead of exclusively spawning Spiked Slimes.
+Under 20% health, he will only do short hops.
+On the
+For the worthy
+seed
+Health increased to 3000 /
+4200
+/
+7560
+/
+5355.
+King Slime's scale is set to 3x /
+6x.
+King Slime's scale is inverted; it begins the fight small and grows larger as its health lowers.
+
+[SECTION: Summons]
+Ruby Jewel
+Statistics
+Type
+Flying Enemy
+Damage
+0 (Contact)
+40
+/
+60
+(Ruby Bolt)
+48
+/
+72
+(Emerald Charge)
+Max Life
+240
+/
+360
+Defense
+10
+DR
+10%
+KB
+Resist
+20%
+Immune to
+All
+debuffs
+except:
+Resistances
+Cold
+-
+Water
+-
+Sickness
+Resistant
+Electricity
+-
+Heat
+-
+Sounds
+Hurt
+Killed
+Ruby Bolt
+Enemy
+Condition
+Blue Slime
+Always outside of Death Mode or Revengeance Mode
+Green Slime
+Always in Revengeance Mode
+Pinky
+Always in Revengeance Mode
+Purple Slime
+Always at 70% health in Revengeance Mode
+Rainbow Slime
+During the
+Get fixed boi
+seed
+Red Slime
+Always at 85% health in Revengeance Mode
+Spiked Slime
+Always, only at 40% health in Revengeance Mode.
+Umbrella Slime
+During the rain or Boss Rush
+Yellow Slime
+Always at 55% health in Revengeance Mode, Always in Death Mode
+
+[SECTION: Tips]
+For strategies on defeating King Slime, including
+weapon
+and
+arena
+recommendations, see
+Guide:King Slime strategies.
+
+[SECTION: Trivia]
+If the Vanilla Calamity Mod Music is enabled, the vanilla Boss 1
+theme
+will be replaced with
+Gelatinous Monarch, which was composed by
+Heart Plus Up!.

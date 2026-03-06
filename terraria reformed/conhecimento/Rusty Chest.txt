@@ -1,0 +1,48 @@
+== Rusty Chest ==
+
+[DESCRIPTION]
+Rusty Chests are chests found only in the Sulphurous Sea that contain rare and unique items. Each Rusty Chest will contain one unique item along with other standard loot.
+
+[STATISTICS]
+Type: Furniture – Storage
+Placeable: 
+Dimensions: 2 wide × 2 high
+Use time: 15 Average
+Map color: #715A47 ●
+Rarity: 
+Tile value: 500
+Sell: 1
+Research: 1 required
+
+[SECTION: Loot]
+The Rusty Chest always contains one primary item and a few common items. The primary item found depends on the generated location:
+Broken Water Filter
+can be found in the upper cavern area, near a cave with open air pockets.
+Effigy of Decay
+can be found buried deep within the island at the edge of the world.
+Rusty Beacon Prototype
+can be found at the bottom of the sea, near piles of scrap.
+Scions Curio
+can be found at the lower cavern area.
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Iron Anvil
+or
+Lead Anvil
+Ingredient(s)
+Amount
+Hardened Sulphurous Sandstone
+8
+Any Iron Bar
+2
+Result
+Rusty Chest
+1
+
+[SECTION: Trivia]
+In previous versions of the mod, Rusty Chests were initially locked
+and required
+Rusty Lockpicks
+to unlock.

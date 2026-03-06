@@ -1,0 +1,36 @@
+== Special swords ==
+
+[DESCRIPTION]
+Special swords [ 1 ] are a type of sword melee weapon added by the Calamity Mod. Like broadswords , special swords swing in an arc around the player when used, damaging any enemies that make contact with the weapon. But unlike broadswords, which swing in a fixed overhead arc, special swords can be aimed in any direction around the player; the swing arc is centered on the direction of the cursor.
+
+Many special swords will not swing immediately upon being used, and will instead "wind up" before striking after a moment of delay, with the amount of wind-up time varying between weapons. Additionally, most special swords will alternate between being swung clockwise and counter-clockwise when used repeatedly, in a back-and-forth motion. However, special swords can vary wildly in their exact animation, with weapons like Comet Quasher spinning in a circular arc around the player when swung.
+
+Special swords are capable of being true melee weapons.
+
+For an estimate of progression order, sort the table below by Rarity. For recommendations of items to try at specific tiers of progression, consult the class setups guide.
+
+[SECTION: Notes]
+In order for a weapon to be defined as a "special sword", it must either use the
+BaseCustomUseStyleProjectile
+or
+BaseSwordHoldoutProjectile
+base class in its code files. Thus, despite resembling swords and featuring custom melee swing animations, the following weapons are
+not
+considered "special swords" because they do not use those base classes:
+Fractured Ark
+Ark of the Ancients
+Terratomere
+Exoblade
+Roxcalibur
+There are a few niche interactions where the melee strikes of special swords and broadswords differ in functionality:
+In
+Expert Mode, striking a
+Jellyfish
+with a broadsword while it is electrified will deal damage to the player, while striking with a special sword will not.
+When hitting a
+Super Dummy
+specifically,
+Hide of Astrum Deus
+will not trigger its falling stars when striking directly with a broadsword, but it
+will
+still trigger falling stars when striking directly with a special sword. Both sword types will trigger falling stars on direct hits for all other enemies.

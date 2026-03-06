@@ -1,0 +1,60 @@
+== Drataliornus ==
+
+[DESCRIPTION]
+Drataliornus is a craftable post- Moon Lord bow that is an upgrade to the Blossom Flux . Its primary fire (left-click) initially shoots fireballs at a very low rate but increases in speed until reaching its highest fire rate after six seconds. The fireballs will create small explosions and always inflict the Daybroken debuff .
+
+On enemies, these combined debuffs cause the target to be unable to regenerate life, lose 60 defense, lose 95 health per second, and have their damage reduction cut by 34%.
+
+When the left click is at full speed, Drataliornus' fireballs become much stronger, leave trails of exploding dragon dust, rain meteors on direct hits, summon high-speed exo beams when hitting anything, and occasionally home in on enemies. The exploding dragon dust inflicts the Dragonfire debuff. However, taking damage while using the left click will reset the bow to its lowest speed and temporarily halve wing flight time.
+
+Its secondary fire (right-click) fires two waves of five fireballs each, with a very long pause between volleys of two. These fireballs have the same properties as fireballs fired with left click at full speed but 60% damage. There is no special penalty for taking damage while using Drataliornus' right click.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 129 Ranged
+Knockback: 1 (Extremely Weak)
+Critical chance: 4%
+Use time: 24 Slow
+Velocity: 18
+Tooltip: Fires an escalating stream of fireballs Fireballs rain meteors, leave dragon dust trails, and launch additional bolts at max speed Taking damage while firing the stream will interrupt it and reduce your wing flight time Press ⚷ Open / Activate to fire two devastating barrages of five empowered fireballs 'Just don't get hit'
+Inflicts Debuff: Daybroken 100% chance
+Debuff duration: 4 seconds (Fireballs) 3 seconds (Exo Beam)
+Debuff tooltip: Incinerated by solar rays
+Inflicts Debuff: Dragonfire 100% chance
+Debuff duration: 2 seconds (Dust)
+Debuff tooltip: Engulfed by roaring flames
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Blossom Flux
+1
+Auric Bar
+5
+Yharon Soul Fragment
+4
+Effulgent Feather
+12
+Result
+Drataliornus
+1
+
+[SECTION: Notes]
+Its left click has a fixed use time, starting at 34 ticks and then decreasing to 4 ticks at maximum speed.
+Its right click has a use time of 12 ticks per shot, with a 48 tick delay every two shots.
+Drataliornus' fireballs can travel through tiles when fired point-blank into a surface. They lose this property upon exiting blocks.
+
+[SECTION: Trivia]
+Drataliornus was implemented as a reward for Akeeli (known as Sygilin at the time) after defeating all bosses in Revengeance Mode without taking damage.
+The Blossom Flux in this weapon's recipe is a reference to Akeeli defeating all bosses with only the Blossom Flux.
+In previous versions of the mod, Drataliornus would inflict the
+Backfire
+debuff if the player got hit while firing, which would heavily decrease their damage reduction, defense, damage, and wing flight time.

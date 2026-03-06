@@ -1,0 +1,53 @@
+== Cloud Elemental ==
+
+[DESCRIPTION]
+The Cloud Elemental is a rare Hardmode enemy that spawns in space while it is raining .
+
+She is one of the few enemies that can be detected by the Lifeform Analyzer and its upgrades.
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: Space – Rain
+Damage: 0 (Contact) 38 / 76 / 102 (Charge) 80 / 100 / 63 (Tornado) 76 / 100 / 57 (Lightning Cloud)
+Max Life: 6000 / 12000 / 13500
+Defense: 18
+KB Resist: 95% / 95.5% / 96%
+Inflicts debuff: Electrified 100% chance
+Debuff duration: 2 seconds (Lightning)
+Debuff tooltip: Moving hurts!
+Inflicts debuff: Static Discharge 100% chance
+Debuff duration: 3 seconds (Charge)
+Debuff tooltip: Shocked by static electricity
+Immune to: 
+Banner: Cloud Elemental Banner
+
+[SECTION: Behavior]
+She slowly follows the player while choosing between three attacks at random:
+Spawns a ring of 5 tornadoes around the player that linger around for some time.
+If below 50% HP, she will instead spawn 8 tornadoes.
+Summons 5
+Angry Nimbi
+to attack the player. No more than 10 may be alive at a time.
+If below 50% HP, she will summon 6 Nimbi at a faster rate.
+Teleports to a random location near the player while occasionally emitting visual cloud particles that dissipate when the player contacts them or after some time.
+Below 50% HP, she will additionally perform the following attacks:
+Summons a row of 7
+Lightning Clouds
+on either side of her, which sequentially fire lightning bolts below them.
+Quickly charges at the player four times.
+
+[SECTION: Notes]
+In the
+Get fixed boi
+seed, the Cloud Elemental appears to wear a hat that resembles the one from the
+Wulfrum Hat & Goggles.
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Cloud Elemental:
+"Part of a solitary elemental that rarely appears aside from when her domain is at its strongest. Many attempts were made by what remained of Yharim's forces to hunt down the elementals after Azafure fell. Only now that the war has passed do the weaker elementals dare return."
+She resembles a
+valkyrie
+due to her armor with wing motifs, as well as being a female warrior relating to the sky.
+She is referred to in the mod's files as "ThiccWaifu."

@@ -1,0 +1,18 @@
+== Sage Poison ==
+
+[DESCRIPTION]
+Sage Poison is a sickness debuff inflicted by Viral Sprout line. If inflicted on an enemy, they will lose 40 health per second, with the debuff's damage scaling linearly per minion summoned.
+
+Sage Poison only gets 25% effectiveness from the debuffs and resistances system.
+
+[SECTION: Causes]
+From player
+From
+Duration
+Chance
+Viral Sprout
+5 seconds
+100%
+Virid Vanguard
+1 second
+100%

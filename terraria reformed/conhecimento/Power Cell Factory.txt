@@ -1,0 +1,21 @@
+== Power Cell Factory ==
+
+[DESCRIPTION]
+Power Cell Factory is a furniture item that is found in Arsenal Labs . They are naturally found inactive but can be broken and replaced by the player to make them functional. Every 15 seconds the Power Cell Factory generates a Draedon Power Cell , which can be retrieved by right-clicking the factory. These Power Cells can be used to charge certain weapons . Charging weapons can improve their abilities and can act as ammunition. Each Cell Factory can hold up to 9999 Power Cells, which is equivalent to roughly 41.66 real time hours of generation.
+
+[STATISTICS]
+Type: Furniture
+Placeable: 
+Dimensions: 4 wide × 4 high
+Use time: 15 Average
+Tooltip: Produces Draedon Power Cells over time One cell is produced every 15 seconds
+Map color: #434851 ●
+Rarity: 
+Sell: 10
+Research: 1 required
+
+[SECTION: Notes]
+Power Cell Factories can be used with the
+Rubblemaker
+'s large mode to place inactive factories.
+Power Cell Factories work at a very slow speed. It is heavily recommended to start them as early as possible in order to save time.

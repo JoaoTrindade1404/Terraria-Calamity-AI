@@ -1,0 +1,41 @@
+== Slime (debuff) ==
+
+[DESCRIPTION]
+Slime is a vanilla debuff that causes the hit target to visually drip blue goo and gain a blue tint. It is inflicted by the Draconic Destruction , Overloaded Blaster , Sludge Splotch , and some equipment made from Purified Gel and Blighted Gel .
+
+The Calamity Mod additionally causes the Slime debuff to increase heat debuff damage against enemies inflicted. This heat debuff damage buff works as follows:
+
+[SECTION: Causes]
+From player
+From
+Duration
+Chance
+Draconic Destruction
+1.5 seconds (Beams)
+100%
+Gel Dart
+2 seconds
+100%
+Gelitic Blade
+5 seconds
+100%
+Gelpick
+3 seconds
+100%
+Goobow
+30 seconds (Slime streams)
+100%
+Overloaded Blaster
+3 seconds
+100%
+Slime Puppet Staff
+5 seconds (Slime Ball)
+100%
+Sludge Splotch
+2 seconds (Large Sludge)
+1 second (Small Sludge)
+100%
+The God's Gambit
+5 seconds (Yoyo)
+30 seconds (Slime blobs)
+100%

@@ -1,0 +1,54 @@
+== Mark of Providence ==
+
+[DESCRIPTION]
+The Mark of Providence is a craftable post- Moon Lord boss - summoning item that is also dropped by Providence, the Profaned Goddess . It is used to summon three bosses at various locations in the world. Depending on the location it is used in, a different boss will be summoned:
+
+[STATISTICS]
+Type: Boss summon
+Use time: 10 Fast
+Tooltip: An ornate sigil of the Profaned Flame Hatred yet burns upon its brow Such power attracts otherworldly beings Not consumable
+Rarity: 
+Sell: No value
+Research: 1 required
+
+[DROP SOURCE]
+Providence, the Profaned Goddess → 1 (100%)
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Luminite Bar
+3
+Unholy Essence
+40
+Solar Fragment
+5
+Result
+Mark of Providence
+1
+
+[SECTION: Notes]
+The tooltip line "Such power attracts otherworldly beings" is replaced depending on the biome the player is currently in:
+In Space, the tooltip changes to "Summons the Storm Weaver".
+In the Dungeon, the tooltip changes to "Summons the Ceaseless Void
+Despawns on the surface".
+In The Underworld, the tooltip changes to "Summons Signus, Envoy of the Devourer".
+
+[SECTION: Trivia]
+The item's previous name, Rune of Kos, was a reference to the character Kos, from the video game
+Bloodborne.
+The symbol inside the center of the sprite is a reference to the Caryll Rune "Moon" from the same game.
+Prior to the
+1.3.3.001
+update, this item could
+only
+be obtained as a drop from Providence, the Profaned Goddess. This meant that the player could not summon its respective bosses and by proxy,
+The Devourer of Gods, until Providence was defeated.
+Each of the three bosses summonable with the Mark possess different pieces of the same song,
+Servants of the Scourge
+; the Weaver has the first part, the Void has the second, and the Envoy has the third.

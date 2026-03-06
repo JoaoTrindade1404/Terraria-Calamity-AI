@@ -1,0 +1,48 @@
+== Shadow Potion ==
+
+[DESCRIPTION]
+The Shadow Potion is a craftable Pre-Hardmode buff potion . Upon consumption, it grants the Shadow buff , which provides the following effects:
+
+[STATISTICS]
+Type: Potion
+Use time: 17 Average
+Tooltip: 8% increased stealth generation Turns the player into a shadow with glowing eyes Visual effects can be disabled with the Stealth Invisibility config
+Grants Buff: Shadow
+Buff duration: 8 minutes
+Buff tooltip: You are a shadow 8% increased stealth generation
+Rarity: 
+Sell: 2
+Research: 20 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Placed Bottle
+or
+Alchemy Table
+Ingredient(s)
+Amount
+Bottled Water
+1
+Shadowfish
+1
+Blinkroot
+1
+Result
+Shadow Potion
+1
+Crafting Station
+Alchemy Table
+Ingredient(s)
+Amount
+Bottled Water
+1
+Blood Orb
+10
+Result
+Shadow Potion
+1
+
+[SECTION: Notes]
+The red glowing eyes effect from the Shadow buff can be altered with
+Yoraiz0r's Spell.

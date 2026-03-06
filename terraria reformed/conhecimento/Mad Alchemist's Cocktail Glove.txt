@@ -1,0 +1,65 @@
+== Mad Alchemist's Cocktail Glove ==
+
+[DESCRIPTION]
+The Mad Alchemist's Cocktail Glove is a craftable post- Moon Lord magic weapon . When used with its primary fire ( Left Click ), it fires flasks of various colors, with each color having a unique on-hit effect. The colors are thrown in order. When used with its secondary fire ( Right Click ), a special flask is thrown that inflicts the Elemental Mix debuff.
+
+All flasks travel in the air for 1.5 seconds before being affected by gravity. Upon impact with enemies or blocks, the flasks shatter into visual glass shards and trigger their special effects.
+
+Its best modifier is Mythical .
+
+[STATISTICS]
+Type: Weapon
+Damage: 240 Magic
+Knockback: 2 (Very Weak)
+Mana cost: 12
+Critical chance: 4%
+Use time: 15 Average
+Velocity: 19
+Tooltip: Fires a variety of high-velocity flasks Press Right Click to throw a prismatic flask that inflicts Elemental Mix Red flasks explode violently Blue flasks contain poison gas Green flasks summon lunar flares Purple flasks explode into homing shrapnel
+Inflicts Debuff: Elemental Mix 100% chance
+Debuff duration: 4 seconds (Alt-fire)
+Debuff tooltip: A beautiful elemental symphony is flaying you alive
+Inflicts Debuff: Nightwither 100% chance
+Debuff duration: 3 seconds (Green Flask)
+Debuff tooltip: Incinerated by lunar rays
+Rarity: 
+Sell: 24
+Research: 1 required
+
+[SECTION: Projectile Types]
+Type
+On-hit Effect
+Red Cocktail Flask
+Erupts into a fiery explosion, dealing 50% damage.
+Blue Cocktail Flask
+Forms 9
+blue clouds
+in all directions that go through tiles, each dealing 50% damage.
+Green Cocktail Flask
+Summons 3
+Lunar Flares from above, each dealing 50% damage and inflicting
+Nightwither.
+Purple Cocktail Flask
+Bursts into 4 homing shrapnel that go through tiles, each dealing 33.33% damage.
+Multicolored Cocktail Flask
+Causes a small multicolored explosion, dealing 50% damage.
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Alchemy Table
+Ingredient(s)
+Amount
+Toxic Flask
+1
+Bottled Water
+15
+Leather
+5
+Effulgent Feather
+5
+Core of Calamity
+1
+Result
+Mad Alchemist's Cocktail Glove
+1

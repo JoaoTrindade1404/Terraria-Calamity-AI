@@ -1,0 +1,68 @@
+== Rage Meter ==
+
+[DESCRIPTION]
+The Rage Meter is a mechanic added in Revengeance Mode , along with the Adrenaline Meter . Once the meter has filled up completely, the Rage Mode buff can be activated by pressing the Rage Mode key. The Rage Meter has a minimum value of 0 and a maximum value of 100.
+
+[SECTION: Gaining Rage]
+The Rage Meter is charged via proximity to enemies. The closer the player is to an enemy, the faster the Rage Meter will charge.
+Bosses
+triple the rate the player fills the Rage Meter. Only the heads of segmented enemies will count towards generating the Rage Meter.
+The rate that the Rage Meter charges is linear and scales with how close the player is to the nearest enemy. The Rage Meter will charge fastest while the player is within 10 blocks of an enemy. The slowest the Rage Meter will charge is if the player is 50 blocks away from an enemy.
+The exact formula for generating rage via proximity to enemies is:
+(1 / (0.034 * d + 2) + (590.5 - d) / 1181) * 1/27, where
+d
+equals the distance to the nearest enemy in pixels, - 160.
+The
+Heart of Darkness
+will constantly generate 1% of the total Rage Meter every second while equipped.
+The
+Shattered Community
+will constantly generate 2% of the total Rage Meter every second while equipped.
+The Shattered Community will charge the Rage Meter whenever the player is hit while equipped. For more information on how much it charges, see
+its page.
+Gael's Greatsword
+will constantly generate 2.5% of the total Rage Meter every second while held.
+
+[SECTION: Losing Rage]
+The Rage Meter can empty over time. This happens when the player is considered "Out of Combat", which means they are not near any enemies, nor have they dealt any damage to enemies for 10 seconds.
+The Rage Meter will empty at a rate of 3.33%/per second. It takes 30 seconds for the Rage Meter to completely empty from full.
+The Heart of Darkness and the Shattered Community prevent the Rage Meter from emptying over time while either is equipped.
+Switching off of Gael's Greatsword will cause the Rage Meter to reset to 0.
+
+[SECTION: Rage Mode]
+When the
+Rage Mode
+buff is activated, the player receives a damage boost of 35%. This total damage boost is multiplicative and applied after other damage boosts such as those from
+Potions
+or
+Accessories. Rage Mode stacks additively with
+Adrenaline Mode
+for a total damage boost of 185%. This can further be increased up to 245% with the three Adrenaline Mode permanent power-ups.
+The player can increase the duration of Rage Mode by 1 second three times for a total duration of 12 seconds by using these
+permanent power-up
+items dropped by defeated bosses:
+Mushroom Plasma Root, dropped by
+Crabulon.
+Infernal Blood, dropped by
+Ravager.
+Red Lightning Container, dropped by
+Dragonfolly.
+
+[SECTION: Notes]
+A unique sound effect will play when the Rage Meter becomes full.
+Activating Rage Mode while holding Gael's Greatsword will fire a barrage of skulls, instead of granting the Rage Mode buff.
+Players can move the Rage Meter around by clicking and dragging it. This can be enabled in the
+configuration options.
+If the player is holding a
+true melee
+weapon, the Rage Mode buff will grant 50% less damage.
+The Shattered Community will give the player a Rage Meter even if the player is not in Revengeance Mode.
+
+[SECTION: Trivia]
+Rage and Adrenaline are a reference to
+Ripper Mode
+from
+Metal Gear Rising: Revengeance. Because of this, Rage and Adrenaline are often collectively referred to as "Rippers" by the community.
+Rage and Adrenaline are replacements for a previous mechanic called
+Stress.
+Each upgrade to Rage adds a dot to the meter, with each dot colored differently to represent its upgrade.

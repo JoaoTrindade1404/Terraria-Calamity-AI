@@ -1,0 +1,73 @@
+== Profaned Energy ==
+
+[DESCRIPTION]
+Profaned Energy is a post- Moon Lord enemy that spawns in The Hallow and The Underworld . It has a singular immobile core with two mobile lanterns protruding from it via chains. The lanterns move somewhat erratically, alternating between swooping in a radius around the core and attempting to hover around one location. The lanterns shoot large Holy Bombs which drift to a stop, then emit one smaller Holy Flare every second up to a max of three until it depletes. Holy Flares slowly drift downward while swooping horizontally to hit the player. Both fireballs will remain active and functioning even after the Profaned Energy is killed.
+
+Only one Profaned Energy can exist at a time.
+
+[STATISTICS]
+Type: Enemy
+Environment: The Hallow – The Underworld
+Damage: 0
+Max Life: 2500 / 5000 / 5625
+Defense: 50
+KB Resist: 100%
+Immune to: 
+Banner: Profaned Energy Banner
+
+[SECTION: Lanterns]
+Profaned Energy
+Lantern
+Statistics
+Type
+Enemy
+Damage
+0 (Contact)
+40 /
+60
+/
+75
+(Holy Bomb)
+80 /
+160
+/
+216
+(Holy Flare)
+Max Life
+1
+Defense
+0
+KB
+Resist
+0% /
+10%
+/
+20%
+Inflicts
+debuff
+Holy Flames
+100% chance
+Debuff duration
+2,67 seconds (Holy Bomb)
+2 seconds (Holy Flare)
+Debuff tooltip
+Dissolving from holy light
+Resistances
+Cold
+Vulnerable
+Water
+Vulnerable
+Sickness
+Resistant
+Electricity
+-
+Heat
+Resistant
+Sounds
+Holy Flare
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Profaned Energy:
+"Those most devout to Her travel the world, being planted into societies and acting as spies and assassins. Among their duties is constructing shrines in Her honor infused with Her divine power, that She might bless pagans blinded by darkness with visions of Her new age of light."

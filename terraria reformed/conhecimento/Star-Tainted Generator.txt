@@ -1,0 +1,63 @@
+== Star-Tainted Generator ==
+
+[DESCRIPTION]
+The Star-Tainted Generator is a craftable Hardmode accessory that combines the effects of the Jelly-Charged Battery , Nuclear Fuel Rod , and Starbuster Core . It grants the following effects while equipped:
+
+[STATISTICS]
+Type: Accessory – Crafting material
+Tooltip: Increases your max number of minions by 2, and summon damage by 7% Minion attacks spawn astral explosions and inflict several debuffs Grants immunity to Irradiated Does not stack with downgrades
+Inflicts Debuff: Astral Infection 100% chance
+Debuff duration: 3 seconds (On minion hits)
+Debuff tooltip: Your flesh is melting off
+Inflicts Debuff: Static Discharge 100% chance
+Debuff duration: 1 second (On minion hits)
+Debuff tooltip: Shocked by static electricity
+Inflicts Debuff: Irradiated 100% chance
+Debuff duration: 3 seconds (On minion hits)
+Debuff tooltip: Your skin is burning off
+Grants immunity to: 
+Rarity: 
+Sell: 12
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Mythril Anvil
+or
+Orichalcum Anvil
+Ingredient(s)
+Amount
+Jelly-Charged Battery
+1
+Nuclear Fuel Rod
+1
+Starbuster Core
+1
+Life Alloy
+3
+Result
+Star-Tainted Generator
+1
+Used in
+Result
+Ingredients
+Crafting station
+Nucleogenesis
+Star-Tainted Generator
+Statis' Curse
+Ascendant Spirit Essence
+(4)
+Cosmic Anvil
+total: 1 row(s)
+
+[SECTION: Notes]
+The explosion effect is identical to the
+Starbuster Core, will be overridden by the
+Nucleogenesis
+'s sparks, and will override
+Nuclear Fuel Rod
+'s aura and
+Jelly-Charged Battery
+'s orbs.
+Its components grant more minion slots when equipped separately, with the Star-Tainted Generator only granting +2 maximum minions compared to +3.

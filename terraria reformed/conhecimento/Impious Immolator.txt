@@ -1,0 +1,23 @@
+== Impious Immolator ==
+
+[DESCRIPTION]
+The Impious Immolator is a post- Moon Lord enemy that spawns in The Hallow and The Underworld . Initially, it flies peacefully in one direction and turns around when it hits a block, similarly to the Sunskater . After being attacked, it will fly quickly towards the player while shooting bursts of fire that weakly home in on the player.
+
+[STATISTICS]
+Type: Flying Enemy
+Environment: The Hallow – The Underworld
+Damage: 0 (Contact) 110 / 168 / 105 (Flame bursts)
+Max Life: 3000 / 6000 / 6750
+Defense: 30
+KB Resist: 80% / 82% / 84%
+Inflicts debuff: Holy Flames 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Dissolving from holy light
+Immune to: 
+Banner: Impious Immolator Banner
+
+[SECTION: Trivia]
+The
+Bestiary
+entry for the Impious Immolator:
+"An idol carved in the image of Her, it is lit ablaze with the crafter's lifeforce. After all, what weight does one's life hold when one wishes to see the world wreathed in Her holy flames?"

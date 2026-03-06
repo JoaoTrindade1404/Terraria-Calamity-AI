@@ -1,0 +1,23 @@
+== Irradiated ==
+
+[DESCRIPTION]
+Irradiated is a debuff inflicted by several Sulphurous Sea related weapons and enemies. If inflicted on the player, they will receive various stat decreases. If inflicted on an enemy, their health decreases in addition to causing sickness debuffs to deal more damage over time. This sickness debuff damage buff works as follows:
+
+On ranged hits, the Scions Curio will increase the damage enemies take from the Irradiated debuff from 10 to 15, allowing its damage to scale based on the player's ranged damage and critical strike chance. It also increases its sickness debuff multiplier from 2x to 2.75x.
+
+[SECTION: Resistances]
+The player can become immune to Irradiated by equipping the following items:
+Item
+Nuclear Fuel Rod
+Nucleogenesis
+Star-Tainted Generator
+
+[SECTION: Causes]
+From player
+From Calamity NPCs
+
+[SECTION: Trivia]
+Irradiated's name was reverted after being previously known as
+Acid Rain, which was a debuff inflicted on the player during the
+Acid Rain
+event.

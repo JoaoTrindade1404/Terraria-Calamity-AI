@@ -1,0 +1,43 @@
+== A-PLS: Pulse Rifle ==
+
+[DESCRIPTION]
+The A-PLS: Pulse Rifle is a craftable post- Moon Lord ranged weapon . When used, it fires a purple hitscan beam that dissipates into 4 pulse orbs on enemy hits that deal 50% of the weapon's damage and pierce up to 3 times before dissipating. The pulse orbs briefly pause in place before aggressively tracking nearby enemies and get faster the more enemies they hit. If the target is killed by the pulse orb, the pierce is not used up and the orb gains 1.5 additional seconds of lifetime. If no enemies are present for the pulse orbs to hit, they will travel straight in the direction they are set in.
+
+Its best modifier is Unreal .
+
+[STATISTICS]
+Type: Weapon
+Damage: 530 Ranged
+Knockback: 0.25 (Extremely Weak)
+Critical chance: 4%
+Use time: 55 Snail
+Velocity: 5
+Tooltip: Fires an enhanced pulse beam that dissipates into 4 high-frequency pulse orbs on hit Pulse orbs aggressively track nearby targets and track faster the more they hit Pulse orb pierce will not decrease when killing enemies or dealing low damage 'My own personal weapon, used to stamp out failed creations. I have backed up the schematics in the event of the original's destruction.'
+Rarity: 
+Sell: 40
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+The A-PLS: Pulse Rifle cannot be crafted until the
+Encrypted Schematic
+from the
+Ice Bio-center Lab
+is decrypted. If the requirement has not been met, two lines of tooltip are added at the bottom of the item:
+You don't have sufficient knowledge to create this yet
+The Ice biome schematic must be deciphered first
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Mysterious Circuitry
+20
+Dubious Plating
+20
+Cosmilite Bar
+8
+Ascendant Spirit Essence
+2
+Result
+A-PLS: Pulse Rifle
+1

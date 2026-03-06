@@ -1,0 +1,31 @@
+== Whiskey ==
+
+[DESCRIPTION]
+Whiskey is a craftable Hardmode alcohol . Upon consumption, it inflicts the Whiskey debuff , which increases the damage of all classes by 15%, but holding a weapon decreases the held weapon's class damage linearly until it reaches -15% after 10 consecutive seconds of holding the item. Holding a weapon of a different class recovers the damage boost of all other classes, being able to revert linearly from -15% to +15% in 5 seconds.
+
+While the effects of the Whiskey debuff are mostly beneficial, it is still considered a debuff, and therefore cannot be removed by right-clicking the icon.
+
+[STATISTICS]
+Type: Potion – Alcohol
+Use time: 17 Average
+Tooltip: Provides between -15% and 15% damage to the held weapon's class Each class tracks this boost individually This boost lowers the longer you hold weapons of the same class, taking 10 seconds to fully decay This boost recharges when holding weapons of a different class, taking 5 seconds to fully recharge Drinking more than 3 different alcohols might not end well with your liver
+Inflicts Debuff: Whiskey
+Debuff duration: 6 minutes
+Debuff tooltip: Increased damage when swapping weapons
+Rarity: 
+Sell: 2
+Research: 20 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Keg
+Ingredient(s)
+Amount
+Bottle
+10
+Spicy Pepper
+1
+Result
+Whiskey
+10

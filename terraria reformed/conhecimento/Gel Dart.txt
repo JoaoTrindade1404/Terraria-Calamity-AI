@@ -1,0 +1,37 @@
+== Gel Dart ==
+
+[DESCRIPTION]
+The Gel Dart is a craftable Pre-Hardmode dagger . When used, it throws a gel dagger that travels a moderate distance before being affected by gravity and inflicts the Slime debuff . They pierce and bounce off tiles 3 times before breaking on the fourth impact.
+
+Performing a stealth strike with a Gel Dart causes the next dagger thrown to ignore gravity, bounce farther and faster upon tile collision, pierce or bounce 5 times, and release streams of slime as it travels.
+
+The Gel Dart cannot be reforged, and therefore cannot have modifiers .
+
+[STATISTICS]
+Type: Weapon
+Damage: 21 Rogue
+Knockback: 2.5 (Very Weak)
+Critical chance: 4%
+Use time: 11 Fast
+Velocity: 14
+Tooltip: Throws bouncing gel darts that cover struck enemies in slime Stealth strikes ignore gravity, bounce more vigorously, and constantly leak slime
+Inflicts Debuff: Slime 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: You are dripping goo
+Rarity: 
+Sell: 50
+Research: 99 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Solidifier
+Ingredient(s)
+Amount
+Purified Gel
+18
+Blighted Gel
+18
+Result
+Gel Dart
+1

@@ -1,0 +1,81 @@
+== Plague ==
+
+[DESCRIPTION]
+Plague is a debuff inflicted primarily by "plagued" enemies in the Jungle as well as weapons dropped by The Plaguebringer Goliath .
+
+[SECTION: Effects]
+It provides the following effects while inflicted:
+To an enemy:
+-
+50 HP/s
+-5% contact damage
+Upon dying, every enemy within a radius of 25 blocks will be inflicted with the Plague debuff for 5 seconds.
+To the player:
+-
+15 HP/s
+To any target:
+The target emits large green particles.
+
+[SECTION: Resistances]
+The player can become immune to Plague by equipping the following items:
+Item
+Plague Reaper Vest
+Plaguebringer Carapace
+The player can reduces the damage over time taken from the Plague debuff from -
+15 HP/s
+to -
+7.5 HP/s
+by equipping the
+Alchemical Decanter.
+
+[SECTION: Causes]
+From player
+From NPCs
+From
+Duration
+Chance
+Melter
+3 seconds
+100%
+Pestilent Slime
+3 seconds
+100%
+Plague Charger
+3 seconds (Large)
+2 second (Normal)
+100%
+Plague Homing Missile
+2 seconds
+100%
+Plague Mine
+3 seconds
+100%
+Plaguebringer
+4 seconds (Contact)
+2 seconds (Plague Rocket)
+1.5 seconds (Plague Stinger)
+100%
+Plagueshell
+3 seconds
+100%
+The Plaguebringer Goliath
+6 seconds (Contact)
+2 seconds (Plague Missile)
+2 seconds (Plague Stinger)
+100%
+Viruling
+3 seconds
+100%
+
+[SECTION: Trivia]
+The debuff's icon depicts a
+biohazard
+symbol (☣).
+According to the
+lore
+for
+The Plaguebringer Goliath, the Plague consists of infectious nano-machines.
+The Plague has a
+Draedon's Log
+entry dedicated to it that can be found in the
+Jungle Bio-center Lab.

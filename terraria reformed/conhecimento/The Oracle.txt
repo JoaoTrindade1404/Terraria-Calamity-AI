@@ -1,0 +1,44 @@
+== The Oracle ==
+
+[DESCRIPTION]
+The Oracle is a craftable post- Moon Lord yoyo . While deployed, it emits a yellow aura that constantly damages enemies within a 4-block radius. The aura effectively counts as the yoyo's hitbox (thus also dealing direct hits), despite being visually separate from the yoyo itself. On direct hits, the yoyo emits a lightning aura that damages nearby enemies, dealing 68 damage per hit, or 150 damage at maximum charge. The lightning aura's size and damage increase with every direct hit; the damage will continue to rise even after the aura stops growing. The aura shrinks and eventually dissipates when not doing direct hits. Once the the aura is larger than the yellow aura, it starts to fire 3 orbs in a triangular pattern in a random direction every 0.5 seconds. The orbs pierce infinitely and can pass through tiles. The yoyo itself can also pass through tiles.
+
+Its best modifier is Godly or Demonic . Both modifiers increase the average damage output by the same amount. However, Ruthless might be preferred if the player already has very high critical strike chance.
+
+[STATISTICS]
+Type: Weapon
+Damage: 192 Melee
+Knockback: 4 (Weak)
+Critical chance: 4%
+Use time: 20 Average
+Reach (tiles): 50
+Attack duration: ∞
+Velocity: 16
+Tooltip: Reach: 50 tiles Speed: 60 Infinite throw duration Emits an aura of lightning which charges up when hitting enemies Fires auric orbs when supercharged 'Gaze into the past, the present, the future... and the circumstances of your inevitable demise'
+Inflicts Debuff: Auric Rebuke 100% chance
+Debuff duration: 1.5 seconds (Yoyo) 3 seconds (Aura)
+Debuff tooltip: Your cells are violently bouncing off each other
+Rarity: 
+Sell: 48
+Research: 1 required
+
+[SECTION: Crafting]
+Recipe
+Crafting Station
+Cosmic Anvil
+Ingredient(s)
+Amount
+Burning Revelation
+1
+The Obliterator
+1
+Auric Bar
+5
+Result
+The Oracle
+1
+
+[SECTION: Trivia]
+An
+oracle
+is a person or thing considered to provide insight or foreknowledge; the tooltip also references this concept.

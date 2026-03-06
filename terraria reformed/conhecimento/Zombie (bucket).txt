@@ -1,0 +1,27 @@
+== Zombie (bucket) ==
+
+[DESCRIPTION]
+The Calamity Mod adds a new Zombie variant which retains all behavior that Zombies from the base game have. Additionally, this Zombie variant has a 10% chance to drop an Empty Bucket , and takes only 5% damage from sentries and their projectiles.
+
+[STATISTICS]
+Type: Enemy
+Environment: Surface – Night
+Damage: 16 / 32 / 48
+Max Life: 60 / 120 / 180
+Defense: 15
+KB Resist: 55%
+Banner: Zombie Banner
+
+[SECTION: Notes]
+Any item drops added to vanilla Zombies by other mods will also drop from this Zombie variant.
+
+[SECTION: Trivia]
+This Zombie variant is a reference to the
+Buckethead Zombies
+from the
+Plants vs Zombies
+franchise.
+Them taking reduced damage to sentries is a reference to how the games consists of the player using plant sentries to fight off zombies, including the Buckethead Zombie which are tankier than the average Zombie.
+In the
+Get fixed boi
+seed, sentry hits always deal 1 damage and bounce off the Zombie.

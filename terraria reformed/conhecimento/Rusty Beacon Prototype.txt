@@ -1,0 +1,25 @@
+== Rusty Beacon Prototype ==
+
+[DESCRIPTION]
+The Rusty Beacon Prototype is a Pre-Hardmode sentry that can be found in Rusty Chests . When used, it summons a stationary Rusty drone that bobs up and down. Every 2 seconds, starting 1 second after it is summoned, it fires a toxic wave pulse that inflicts the Irradiated debuff .
+
+Its best modifier is Mythical . While Ruthless may seem to provide a bigger damage by percentages, rounding reveals that Mythical and Ruthless boost the damage equally for this weapon.
+
+[STATISTICS]
+Type: Weapon
+Damage: 8 Summon
+Knockback: 0.5 (Extremely Weak)
+Mana cost: 10
+Use time: 34 Very Slow
+Tooltip: Summons a sentry Summons a long-abandoned drone that passively emits irradiated waves
+Inflicts Debuff: Irradiated 100% chance
+Debuff duration: 2 seconds
+Debuff tooltip: Your skin is burning off
+Rarity: 
+Sell: 20
+Research: 1 required
+
+[DROP SOURCE]
+Rusty Chest → 1 (1/4 (25%))
+Hydrothermal CrateSulphurous Crate → 1 (1/4 (25%))
+

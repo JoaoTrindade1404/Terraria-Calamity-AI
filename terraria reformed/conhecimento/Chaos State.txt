@@ -1,0 +1,24 @@
+== Chaos State ==
+
+[DESCRIPTION]
+Chaos State is a vanilla debuff caused by teleporting with the Rod of Discord and is also inflicted by other teleporting items in the Calamity Mod such as the Normality Relocator and Spectral Veil . Instead of dealing damage to players repeatedly using the Rod of Discord, the Calamity Mod changes the debuff to simply prevent teleporting again until the cooldown is over. The Calamity Mod also extends the time the Rod of Discord inflicts Chaos State from 6 seconds to 15. In addition, getting this effect in the Abyss will spawn the Primordial Wyrm .
+
+A custom sound plays when the cooldown is over.
+
+[SECTION: Causes]
+From items
+From
+Duration
+Chance
+Normality Relocator
+20 seconds (When used)
+6 seconds
+(When used if no boss is alive)
+100%
+Rod of Discord
+15 seconds (When used)
+100%
+Spectral Veil
+15 seconds (During boss)
+6 seconds (Outside of boss)
+100%

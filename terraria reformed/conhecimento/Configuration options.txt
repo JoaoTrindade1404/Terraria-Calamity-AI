@@ -1,0 +1,173 @@
+== Configuration options ==
+
+[DESCRIPTION]
+Several features of the Calamity Mod can be toggled though the usage of either tModLoader's in-game configuration menu or the external CalamityMod_CalamityClientConfig.json and CalamityMod_CalamityServerConfig.json files.
+
+CalamityMod_CalamityConfig.json resides in one of the following locations by default:
+
+If editing CalamityMod_CalamityConfig.json or CalamityMod_CalamityServerConfig.json manually, the player must quit Terraria completely, edit the settings in the file, and then start Terraria again in order for them to take effect.
+
+[SECTION: Calamity Main mod]
+Client Config
+The following settings are listed in the first page of Calamity Mod's in-game configuration menu and in the
+CalamityMod_CalamityClientConfig.json
+file.
+Server Config
+The following settings are listed in the second page of Calamity Mod's in-game configuration menu and in the
+CalamityMod_CalamityServerConfig.json
+file.
+
+[SECTION: Vanilla Calamity Mod Music]
+Music Config
+The following settings are listed in the first page of Vanilla Calamity Mod Music's in-game configuration menu and in the
+UnCalamityModMusic_MusicConfig.json
+file.
+Type
+Icon
+Configuration
+Options
+Tooltip
+Music Toggles
+Workshop Range
+(
+WorkshopRange
+)
+10
+to
+50
+(Default: 30)
+Adjusts the range at which the
+Workshop
+themes play, from 10 to 50 blocks.
+Workshop Themes
+(
+WorkshopThemes
+)
+true
+or
+false
+(Default: true)
+Toggles the Workshop themes that play when near certain
+crafting stations.
+If you're looking to disable the
+Town
+themes, use the separate
+No Town Music
+mod or use
+Shadow Candles.
+Hardmode Interlude
+(
+HardmodeInterlude
+)
+true
+or
+false
+(Default: true)
+Toggles a
+music
+event that plays when entering
+Hardmode.
+If you're looking to disable the
+Credits, use the separate
+No In-game Credits
+mod.
+Condition Changes
+Override Otherworldly Music
+(
+OverrideOtherworldlyMusic
+)
+true
+or
+false
+(Default: false)
+Toggles whether VCMM music will play over
+Otherworldly music.
+This option only works if the Party Girl's music toggle is enabled.
+Override Anahita's Lure
+(
+OverrideAnahitasLureTheme
+)
+true
+or
+false
+(Default: false)
+Toggles whether the
+Anahita's Lure
+theme will override the
+Ocean
+themes.
+Prioritize Music From Other Mods
+(
+PrioritizeMusicFromOtherMods
+)
+true
+or
+false
+(Default: false)
+Toggles whether other vanilla-replacing music should play over VCMM music.
+Any further music customization should be found in other mod configs.
+Other Config
+The following settings are listed in the second page of Vanilla Calamity Mod Music's in-game configuration menu and in the
+UnCalamityModMusic_OtherConfig.json
+file.
+Type
+Icon
+Configuration
+Options
+Tooltip
+Ambience Mode
+Ambience Frequency
+(
+AmbienceFrequency
+)
+0
+to
+100
+(Default: 0)
+Adjusts the frequency at which ambience will replace normal music, from 0% to 100%.
+If at 100%, all music except boss and event music will be disabled.
+Disable Bee Hive Ambience
+(
+DisableBeeHiveAmbience
+)
+true
+or
+false
+(Default: false)
+Toggles ambience in
+Bee Hives
+if ambience is enabled.
+Disable Spider Cave Ambience
+(
+DisableSpiderCaveAmbience
+)
+true
+or
+false
+(Default: false)
+Toggles ambience in
+Spider Caves
+if ambience is enabled.
+Other Changes
+Empty Music Box Resprite
+(
+MusicBoxResprite
+)
+true
+or
+false
+(Default: false)
+Toggles a resprite of the empty, unrecorded music box.
+
+[SECTION: Notes]
+The in-game configuration option menu features red background (
+#312024 ●
+) and buttons (
+#C03640 ●
+).
+There are several configuration options with sliders that are adjusted in increments.
+Boss Health Boost Percentage has an increment of 25.
+Rage and Adrenaline Meter Shake has an increment of 1.
+
+[SECTION: Trivia]
+The Disable Bee Hive Ambience and Disable Spider Cave Ambience options were added because one of the past developers for Vanilla Calamity Mod Music had a fear of the sounds.
