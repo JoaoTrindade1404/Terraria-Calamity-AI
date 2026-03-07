@@ -1,0 +1,27 @@
+{
+    "hardmode": [
+        "Post-Golem",
+        "Post-Mechanical Boss1",
+        "Post-Mechanical Boss2",
+        "Pre-Golem",
+        "Pre-Lunar Events",
+        "Pre-Mechanical Bosses",
+        "Pre-Moon Lord",
+        "Pre-Plantera"
+    ],
+    "post-moonlord": [
+        "Endgame",
+        "Pre-Devourer of Gods",
+        "Pre-Exo Mechs/Supreme Witch, Calamitas",
+        "Pre-Polterghast",
+        "Pre-Providence",
+        "Pre-Yharon"
+    ],
+    "pre-hardmode": [
+        "Pre-Boss",
+        "Pre-Eater of Worlds/Brain of Cthulhu",
+        "Pre-Skeletron",
+        "Pre-The Hive Mind/The Perforators",
+        "Pre-Wall of Flesh"
+    ]
+}

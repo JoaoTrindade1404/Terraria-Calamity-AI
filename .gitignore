@@ -13,6 +13,7 @@ venv.bak/
 # Banco de dados
 *.sqlite3
 chroma_data/
+chroma_db/
 
 # Outros
 .env

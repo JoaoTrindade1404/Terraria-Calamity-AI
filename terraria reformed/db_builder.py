@@ -24,8 +24,13 @@ metadatas = []
 ids = []
 
 for i, chunk in enumerate(dados):
-    content = chunk["page_content"]
-    documents.append(content)
+    metadata = chunk["metadata"]
+    titulo = metadata.get("title", "")
+    
+    content_raw = chunk["page_content"]
+    content_enriquecido = f"Title: {titulo}\n\n{content_raw}"
+    
+    documents.append(content_enriquecido)
     metadata = chunk["metadata"]
     metadatas.append(metadata)
     ids.append(str(i))

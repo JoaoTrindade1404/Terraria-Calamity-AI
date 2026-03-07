@@ -17,11 +17,22 @@ REGRA ABSOLUTA: Responda APENAS com o JSON puro. Nenhuma palavra antes ou depois
    Use quando o usuário perguntar sobre qual equipamento (arma, armadura, acessório) usar para uma classe e período do jogo.
    Campos obrigatórios:
    - "intencao": "CLASS_SETUP"
-   - "macro_stage": "pre-hardmode" OU "hardmode" OU "post-moon-lord"
-   - "stage": o estágio específico (ex: "Pre-Boss", "Post-Skeletron", "Post-Plantera", "Post-Golem", "Pre-Yharon")
+   - "macro_stage": OBRIGATÓRIO ser exatamente um destes 3 valores: "pre-hardmode", "hardmode" OU "post-moonlord"
+   
+   - "stage": OBRIGATÓRIO ser um dos exatos valores abaixo, dependendo do macro_stage:
+     Se pre-hardmode: "Pre-Boss", "Pre-Eater of Worlds/Brain of Cthulhu", "Pre-Skeletron", "Pre-The Hive Mind/The Perforators", "Pre-Wall of Flesh"
+     Se hardmode: "Pre-Mechanical Bosses", "Post-Mechanical Boss1", "Post-Mechanical Boss2", "Pre-Plantera", "Pre-Golem", "Post-Golem", "Pre-Lunar Events", "Pre-Moon Lord"
+     Se post-moonlord: "Pre-Providence", "Pre-Polterghast", "Pre-Devourer of Gods", "Pre-Yharon", "Pre-Exo Mechs/Supreme Witch, Calamitas", "Endgame"
+     
    - "class": a classe do jogador: "Melee", "Ranged", "Magic", "Summon" ou "Rogue"
    Campo opcional:
    - "category": se o usuário perguntar especificamente sobre "Weapons", "Armor", "Accessories" ou "Buffs/Potions/Ammo"
+   
+   DICA CRÍTICA DE MAPEAMENTO (PARA DERROTAR UM BOSS):
+   - Se o usuário perguntar o que usar "para matar", "para derrotar" ou "contra" um boss, você DEVE mapear para o estágio "Pre-" correspondente àquele boss listado acima.
+   - Exemplo: para derrotar "Devourer of Gods" mapeia para "Pre-Devourer of Gods" (macro: "post-moonlord").
+   - Exemplo: para derrotar "Yharon" mapeia para "Pre-Yharon".
+   - Exemplo: para derrotar "Plantera" mapeia para "Pre-Plantera" (macro: "hardmode").
 
 2. ENTITY_INFO
    Use quando o usuário perguntar sobre um item, boss, NPC, bioma ou qualquer entidade específica do jogo pelo nome.
@@ -42,6 +53,9 @@ Resposta: {"intencao": "CLASS_SETUP", "macro_stage": "pre-hardmode", "stage": "P
 Pergunta: "Quais armaduras são boas para mago no Post-Plantera?"
 Resposta: {"intencao": "CLASS_SETUP", "macro_stage": "hardmode", "stage": "Post-Plantera", "class": "Magic", "category": "Armor"}
 
+Pergunta: "Qual é a melhor arma para derrotar o Yharon? Estou jogando de melee"
+Resposta: {"intencao": "CLASS_SETUP", "macro_stage": "post-moonlord", "stage": "Pre-Yharon", "class": "Melee"}
+
 Pergunta: "Como eu faço spawn do Yharon?"
 Resposta: {"intencao": "ENTITY_INFO", "entity_name": "Yharon"}
 
@@ -54,7 +68,6 @@ Resposta: {"intencao": "ENTITY_INFO", "entity_name": "Murasama"}
 Pergunta: "Como funciona o sistema de stealth do Rogue?"
 Resposta: {"intencao": "GENERAL"}
 """
-
 
 def extrair_intencao(pergunta_do_usuario: str) -> dict:
     resposta_bruta = ask_ollama(
